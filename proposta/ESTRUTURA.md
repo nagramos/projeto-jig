@@ -42,7 +42,7 @@ Exemplo real completo: [dados/jigpara-short.json](dados/jigpara-short.json) (37 
 
 Exemplo: [dados/major-craft.json](dados/major-craft.json) — nome, nome em japonês, país, logo, resumo, links (site, YouTube, Instagram), vídeos da marca, e qual leitor usar.
 
-## Home (revisão 2 — ver [home.html](home.html))
+## Home (revisão 2 — ver [index.html](index.html))
 
 A home é a porta de entrada da enciclopédia, não de um fabricante:
 

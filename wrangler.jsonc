@@ -1,0 +1,9 @@
+// Configuração do Cloudflare Workers: publica a pasta "proposta" como site estático.
+// O "name" precisa ser igual ao nome do Worker no painel do Cloudflare.
+{
+  "name": "projeto-jig",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./proposta"
+  }
+}

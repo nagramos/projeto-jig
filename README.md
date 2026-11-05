@@ -31,6 +31,14 @@ node ferramentas/servidor-local.js proposta
 
 Depois abra http://localhost:4321/home.html
 
+## Publicação (Cloudflare Pages)
+
+Cada envio para a branch `main` no GitHub publica o site automaticamente.
+
+- Comando de build: nenhum
+- Pasta publicada: `proposta`
+- `proposta/_redirects` faz o endereço principal (`/`) mostrar `home.html`
+
 ## Próximos passos
 
 1. Projeto Astro com páginas de home, fabricante e jig.

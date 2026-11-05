@@ -1,9 +1,15 @@
-// Configuração do Cloudflare Workers: publica a pasta "proposta" como site estático.
+// Configuração do Cloudflare Workers.
+// A cada envio ao GitHub, o Cloudflare instala as dependências, roda
+// "npm run build" (o Astro gera o site em ./dist) e publica a pasta dist.
 // O "name" precisa ser igual ao nome do Worker no painel do Cloudflare.
 {
   "name": "projeto-jig",
   "compatibility_date": "2026-10-01",
+  "build": {
+    "command": "npm run build"
+  },
   "assets": {
-    "directory": "./proposta"
+    "directory": "./dist",
+    "not_found_handling": "404-page"
   }
 }

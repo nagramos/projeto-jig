@@ -2,6 +2,12 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "jigpedia",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["astro", "dev", "--port", "4330"],
+      "port": 4330
+    },
+    {
       "name": "proposta",
       "runtimeExecutable": "node",
       "runtimeArgs": ["ferramentas/servidor-local.js", "proposta"],

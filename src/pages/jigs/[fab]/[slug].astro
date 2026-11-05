@@ -1,0 +1,162 @@
+---
+import Base from '../../../layouts/Base.astro';
+import JigCard from '../../../components/JigCard.astro';
+import { jigs, fabricante, urlFab, pesos, textoPesos } from '../../../lib/dados.js';
+
+export function getStaticPaths() {
+  return jigs.map(jig => ({ params: { fab: jig.manufacturer, slug: jig.slug }, props: { jig } }));
+}
+
+const { jig } = Astro.props;
+const fab = fabricante(jig.manufacturer);
+const lista = pesos(jig);
+const num = n => String(n).replace('.', ',');
+const cores = jig.colors || [];
+const comprar = jig.links?.whereToBuy || [];
+const relacionados = fab.jigs
+  .filter(j => j.id !== jig.id && (jig.series ? j.series === jig.series : true))
+  .sort((a, b) => (b.images?.main ? 1 : 0) - (a.images?.main ? 1 : 0))
+  .slice(0, 4);
+const temPreco = (jig.sizes || []).some(s => s.priceJpy);
+const descricao = `${jig.name} (${fab.name}): ${textoPesos(lista) || 'pesos a cadastrar'}${cores.length ? `, ${cores.length} cores` : ''}.`;
+---
+<Base title={`${jig.name} — ${fab.name}`} description={descricao} ativo="jigs">
+  <div class="crumbs" slot="head" style="padding:0 0 14px"><a href="/">Início</a> › <a href={urlFab(fab)}>{fab.name}</a> › {jig.name}</div>
+
+  <main class="wrap">
+    <div class="jig-top">
+      <div class:list={['jig-photo', { vazio: !jig.images?.main }]} id="foto">
+        {jig.images?.main && <img id="foto-img" src={jig.images.main} alt={jig.name}>}
+        <span class="legenda" id="foto-legenda">{jig.images?.main ? '' : 'Foto ainda não cadastrada'}</span>
+      </div>
+
+      <div class="jig-info">
+        <a class:list={['maker-tile', { dark: fab.logoBg === 'dark' }]} href={urlFab(fab)} title={`Ver todos os jigs ${fab.name}`}>
+          {fab.logo ? <img src={fab.logo} alt={fab.name}> : <b>{fab.name}</b>}
+        </a>
+        <h1>{jig.name}{jig.discontinued && <span class="fora">Fora de linha</span>}</h1>
+        <div class="ja jp">{jig.nameJa || fab.name}{jig.series && ` · Série ${jig.series}`}</div>
+
+        {lista.length > 0 && (
+          <>
+            <div class="label">Pesos disponíveis</div>
+            <div class="pesos" id="pesos">
+              <button type="button" class="on" data-p="">Todos</button>
+              {lista.map(w => <button type="button" data-p={w}>{num(w)} g</button>)}
+            </div>
+
+            <div class="label">Pesos e medidas</div>
+            <table class="medidas">
+              <thead><tr><th>Peso</th><th>Comprimento</th>{temPreco && <th>Preço (sem imposto)</th>}</tr></thead>
+              <tbody>
+                {jig.sizes.map(s => (
+                  <tr>
+                    <td>{num(s.weightG)} g</td>
+                    {s.lengthMm ? <td>{num(s.lengthMm)} mm</td> : <td class="nc">Não cadastrado</td>}
+                    {temPreco && (s.priceJpy ? <td>¥{s.priceJpy.toLocaleString('pt-BR')}</td> : <td class="nc">—</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </>
+        )}
+
+        {jig.variants?.length > 0 && (
+          <>
+            <div class="label">Versões</div>
+            <div class="chips">{jig.variants.map(v => <span class="chip">{v}</span>)}</div>
+          </>
+        )}
+
+        <div class="acoes">
+          {jig.links?.manufacturer && <a class="btn" href={jig.links.manufacturer} target="_blank" rel="noopener">Ver no fabricante ↗</a>}
+          {comprar.length
+            ? comprar.map(l => <a class="btn ghost" href={l.url || l} target="_blank" rel="noopener">Onde comprar{l.store ? `: ${l.store}` : ''} ↗</a>)
+            : <span class="btn ghost" aria-disabled="true">Onde comprar · em breve</span>}
+        </div>
+        {jig.status === 'basic' && <div class="aviso">Cadastro básico (nome, pesos e link). Cores, fotos e medidas serão adicionadas em breve.</div>}
+      </div>
+    </div>
+
+    {cores.length > 0 && (
+      <section style="padding-top:10px">
+        <div class="sec-head">
+          <div><div class="kicker">Lineup <span class="jp">カラー</span></div><h2>Cores <span class="muted" style="font-weight:400" id="n-cores">({cores.length})</span></h2></div>
+          <span class="muted" style="font-size:14px" id="filtro-txt">Todas as cores</span>
+        </div>
+        <div class="cores" id="cores">
+          {cores.map(c => (
+            <div class="cor" data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={`#${c.code} ${c.name}`}>
+              {c.image && <img src={c.image} alt={c.name} loading="lazy" decoding="async">}
+              <b>#{c.code}{c.isNew && <span class="novo">NOVA</span>}</b>
+              <div class="n">{c.name}</div>
+              <div class="ja jp">{c.nameJa}</div>
+              <div class="p">{(c.weightsG || []).map(num).join(' · ')} g</div>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {jig.features?.length > 0 && (
+      <section style="padding-top:0">
+        <div class="sec-head"><div><div class="kicker">Do fabricante <span class="jp">特徴</span></div><h2>Características</h2></div></div>
+        <ul class="feats">{jig.features.map(f => <li>{f.pt || <span class="jp">{f.ja}</span>}</li>)}</ul>
+        {jig.description?.pt && <p>{jig.description.pt}</p>}
+      </section>
+    )}
+
+    <section style="padding-top:0">
+      <div class="sec-head"><div><div class="kicker">Vídeos <span class="jp">動画</span></div><h2>Jigs em ação</h2></div></div>
+      {jig.videos?.length
+        ? <div class="videos">{jig.videos.map(v => <div class="video"><iframe src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}`} title={v.title || jig.name} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>)}</div>
+        : <div class="vazio-box">Nenhum vídeo cadastrado para este modelo ainda.{fab.links?.youtube && <> Veja o <a href={fab.links.youtube} target="_blank" rel="noopener" style="color:var(--ai)">canal da {fab.name}</a>.</>}</div>}
+    </section>
+
+    <section style="padding-top:0">
+      <div class="howto">
+        <div class="k">釣</div>
+        <div>
+          <h3>Como pescar com jigs</h3>
+          <p>{jig.howToFish?.pt || 'Dicas de uso deste modelo em breve. Enquanto isso, veja o guia geral.'}</p>
+        </div>
+        <a href="/como-pescar/">Ler o guia →</a>
+      </div>
+    </section>
+
+    {relacionados.length > 0 && (
+      <section style="padding-top:0">
+        <div class="sec-head">
+          <div><div class="kicker">{jig.series ? `Série ${jig.series}` : fab.name}</div><h2>Outros modelos</h2></div>
+          <a class="more" href={urlFab(fab)}>Todos os {fab.jigs.length} modelos →</a>
+        </div>
+        <div class="grid-jigs">{relacionados.map(j => <JigCard jig={j} comFabricante={false} />)}</div>
+      </section>
+    )}
+  </main>
+</Base>
+
+<script>
+  // Filtra as cores pelo peso escolhido e troca a foto principal ao clicar numa cor
+  const botoes = document.querySelectorAll('#pesos button');
+  const cores = [...document.querySelectorAll('#cores .cor')];
+  const nCores = document.getElementById('n-cores');
+  const txt = document.getElementById('filtro-txt');
+  botoes.forEach(b => b.addEventListener('click', () => {
+    botoes.forEach(x => x.classList.toggle('on', x === b));
+    const p = b.dataset.p;
+    let n = 0;
+    cores.forEach(c => { const ok = !p || c.dataset.pesos.split(' ').includes(p); c.hidden = !ok; if (ok) n++; });
+    if (nCores) nCores.textContent = `(${n})`;
+    if (txt) txt.textContent = p ? `Cores disponíveis em ${p.replace('.', ',')} g` : 'Todas as cores';
+  }));
+  const foto = document.getElementById('foto-img');
+  const legenda = document.getElementById('foto-legenda');
+  cores.forEach(c => c.addEventListener('click', () => {
+    if (!foto || !c.dataset.img) return;
+    foto.src = c.dataset.img;
+    legenda.textContent = c.dataset.nome;
+    document.getElementById('foto').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }));
+  cores.forEach(c => { if (c.dataset.img) c.style.cursor = 'pointer'; });
+</script>

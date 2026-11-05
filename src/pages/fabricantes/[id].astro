@@ -1,0 +1,102 @@
+---
+import Base from '../../layouts/Base.astro';
+import JigCard from '../../components/JigCard.astro';
+import { fabricantes, FAIXAS, series, faixaTotal, totalCores, faixasDoJig } from '../../lib/dados.js';
+
+export function getStaticPaths() {
+  return fabricantes.map(fab => ({ params: { id: fab.id }, props: { fab } }));
+}
+const { fab } = Astro.props;
+const lista = series(fab);
+const faixasUsadas = FAIXAS.filter(f => fab.jigs.some(j => faixasDoJig(j).includes(f.id)));
+const cores = totalCores(fab.jigs);
+const site = fab.links?.website;
+---
+<Base title={fab.name} description={`${fab.name}: ${fab.jigs.length} jigs com pesos, cores e medidas.`} ativo="fabricantes">
+  <div class="maker-hero" slot="head">
+    <div class:list={['tile', { dark: fab.logoBg === 'dark' }]} style="width:180px;height:120px">
+      {fab.logo ? <img src={fab.logo} alt={fab.name} style="max-height:80px"> : <div class="wm">{fab.name}</div>}
+    </div>
+    <div>
+      <div class="crumbs"><a href="/">Início</a> › <a href="/fabricantes/">Fabricantes</a> › {fab.name}</div>
+      <h1>{fab.name}</h1>
+      {fab.nameJa && <div class="jp" style="opacity:.6">{fab.nameJa}</div>}
+      <div class="facts">
+        <div><b>{fab.jigs.length}</b><span>modelos</span></div>
+        <div><b>{faixaTotal(fab.jigs) || '—'}</b><span>pesos</span></div>
+        <div><b>{cores || '—'}</b><span>cores cadastradas</span></div>
+        <div><b>{fab.country || '—'}</b><span>origem</span></div>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section style="padding-bottom:20px">
+      <div class="historia">
+        <div>
+          <div class="kicker" style="margin-bottom:10px">História <span class="jp">歴史</span></div>
+          {fab.summary?.pt && <p style="font-size:18px">{fab.summary.pt}</p>}
+          {fab.history?.pt
+            ? fab.history.pt.split(/\n\n+/).map(p => <p>{p}</p>)
+            : <p class="muted">A história da {fab.name} ainda está sendo escrita: fundação, sede, filosofia e marcos da marca.</p>}
+        </div>
+        <aside class="lado">
+          <dl>
+            {fab.founded && <><dt>Fundação</dt><dd>{fab.founded}</dd></>}
+            {fab.headquarters && <><dt>Sede</dt><dd>{fab.headquarters}</dd></>}
+            <dt>País</dt><dd>{fab.country === 'JP' ? 'Japão' : fab.country || '—'}</dd>
+            {site && <><dt>Site oficial</dt><dd><a href={site} target="_blank" rel="noopener" style="color:var(--ai);word-break:break-all">{site.replace(/^https?:\/\//, '').replace(/\/$/, '')} ↗</a></dd></>}
+            {fab.links?.youtube && <><dt>YouTube</dt><dd><a href={fab.links.youtube} target="_blank" rel="noopener" style="color:var(--ai)">Canal oficial ↗</a></dd></>}
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section style="padding-top:20px">
+      <div class="sec-head"><div><div class="kicker">Catálogo <span class="jp">ラインナップ</span></div><h2>Modelos</h2></div></div>
+      {lista.length > 0 && (
+        <div class="chips" id="series" style="margin-bottom:16px">
+          <button type="button" class="chip on" data-s="">Todas as séries <span>{fab.jigs.length}</span></button>
+          {lista.map(s => <button type="button" class="chip" data-s={s.nome}>{s.nome} <span>{s.quantidade}</span></button>)}
+        </div>
+      )}
+      <div class="filtros">
+        <select id="peso" aria-label="Faixa de peso">
+          <option value="">Todos os pesos</option>
+          {faixasUsadas.map(f => <option value={f.id}>{f.label}</option>)}
+        </select>
+        <span class="contagem" id="contagem">{fab.jigs.length} modelos</span>
+      </div>
+      <div class="grid-jigs" id="lista">
+        {fab.jigs.map(j => <div class="item" data-serie={j.series || ''}><JigCard jig={j} comFabricante={false} /></div>)}
+      </div>
+    </section>
+  </main>
+</Base>
+
+<script>
+  const itens = [...document.querySelectorAll('#lista .item')];
+  const peso = document.getElementById('peso');
+  const contagem = document.getElementById('contagem');
+  const botoes = [...document.querySelectorAll('#series button')];
+  let serie = new URLSearchParams(location.search).get('serie') || '';
+  function aplicar() {
+    botoes.forEach(b => b.classList.toggle('on', b.dataset.s === serie));
+    let n = 0;
+    for (const it of itens) {
+      const card = it.firstElementChild;
+      const ok = (!serie || it.dataset.serie === serie) && (!peso.value || card.dataset.faixas.split(' ').includes(peso.value));
+      it.hidden = !ok;
+      if (ok) n++;
+    }
+    contagem.textContent = `${n} ${n === 1 ? 'modelo' : 'modelos'}`;
+  }
+  botoes.forEach(b => b.addEventListener('click', () => { serie = b.dataset.s; aplicar(); }));
+  peso.addEventListener('change', aplicar);
+  aplicar();
+</script>
+
+<style>
+  .item[hidden]{display:none}
+  .item>.card{height:100%}
+</style>

@@ -1,0 +1,21 @@
+{
+  "name": "jigpedia",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Jigpedia — a enciclopédia dos jigs",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "importar": "node ferramentas/importar-planilha.js",
+    "ler:majorcraft": "node ferramentas/ler-majorcraft.js"
+  },
+  "dependencies": {
+    "astro": "7.4.1"
+  },
+  "devDependencies": {
+    "fflate": "0.8.3",
+    "sharp": "0.35.5"
+  }
+}

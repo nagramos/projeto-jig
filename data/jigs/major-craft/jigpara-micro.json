@@ -1,0 +1,484 @@
+{
+  "id": "major-craft/jigpara-micro",
+  "slug": "jigpara-micro",
+  "manufacturer": "major-craft",
+  "name": "Jigpara Micro",
+  "nameJa": "ジグパラ マイクロ",
+  "series": "Jigpara",
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 1.5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 7,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 10,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 15,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "03",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/003.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_03.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/004.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_04.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/007.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_07.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "ケイムライワシ",
+      "name": "Keimura (UV) Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/015.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_15.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "ケイムラカタクチ",
+      "name": "Keimura (UV) Anchovy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/016.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_16.png"
+    },
+    {
+      "code": "17",
+      "nameJa": "ケイムラシラス",
+      "name": "Keimura (UV) シラス",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/017.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_17.png"
+    },
+    {
+      "code": "18",
+      "nameJa": "グローピンク",
+      "name": "Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/018.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_18.png"
+    },
+    {
+      "code": "19",
+      "nameJa": "ALL GLOW",
+      "name": "ALL GLOW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        3,
+        5,
+        7,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/019.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_19.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/011.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM15-11.png"
+    },
+    {
+      "code": "60",
+      "nameJa": "ピンクグロー",
+      "name": "Pink Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/060.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM15-60.png"
+    },
+    {
+      "code": "64",
+      "nameJa": "レッドゴールドゼブラ",
+      "name": "Red Gold Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/064.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/03/JPM15-64-2.png"
+    },
+    {
+      "code": "70",
+      "nameJa": "エッジオレンジシルバー",
+      "name": "Edge Orange Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": true,
+      "weightsG": [
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/070.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2026/09/JPM-15_70-UV.png"
+    },
+    {
+      "code": "71",
+      "nameJa": "エッジピンクシルバー",
+      "name": "Edge Pink Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": true,
+      "weightsG": [
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/071.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2026/09/JPM-15_71-UV.png"
+    },
+    {
+      "code": "72",
+      "nameJa": "エッジブラックシルバー",
+      "name": "Edge Black Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": true,
+      "weightsG": [
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/072.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2026/09/JPM-15_72.png"
+    },
+    {
+      "code": "80",
+      "nameJa": "ライブ イワシ（ケイムラ）",
+      "name": "Live Sardine （Keimura (UV) ）",
+      "nameReviewed": false,
+      "family": "live-bait",
+      "familyJa": "ライブベイトカラー",
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/080.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_80.png"
+    },
+    {
+      "code": "81",
+      "nameJa": "ライブ 金イワシ（ケイムラ）",
+      "name": "Live Gold Sardine （Keimura (UV) ）",
+      "nameReviewed": false,
+      "family": "live-bait",
+      "familyJa": "ライブベイトカラー",
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/081.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_81.png"
+    },
+    {
+      "code": "82",
+      "nameJa": "ライブ アジ（ケイムラ）",
+      "name": "Live Horse Mackerel（Keimura (UV) ）",
+      "nameReviewed": false,
+      "family": "live-bait",
+      "familyJa": "ライブベイトカラー",
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/082.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_82.png"
+    },
+    {
+      "code": "83",
+      "nameJa": "ライブ 金アジ（ケイムラ）",
+      "name": "Live Gold Horse Mackerel（Keimura (UV) ）",
+      "nameReviewed": false,
+      "family": "live-bait",
+      "familyJa": "ライブベイトカラー",
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/083.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_83.png"
+    },
+    {
+      "code": "84",
+      "nameJa": "ライブ サバ（ケイムラ）",
+      "name": "Live Mackerel（Keimura (UV) ）",
+      "nameReviewed": false,
+      "family": "live-bait",
+      "familyJa": "ライブベイトカラー",
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/084.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_84.png"
+    },
+    {
+      "code": "85",
+      "nameJa": "ライブ 金サバ（ケイムラ）",
+      "name": "Live Gold Mackerel（Keimura (UV) ）",
+      "nameReviewed": false,
+      "family": "live-bait",
+      "familyJa": "ライブベイトカラー",
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/085.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_85.png"
+    },
+    {
+      "code": "86",
+      "nameJa": "ライブ キビナゴ（ケイムラ）",
+      "name": "Live Silver-Stripe Herring（Keimura (UV) ）",
+      "nameReviewed": false,
+      "family": "live-bait",
+      "familyJa": "ライブベイトカラー",
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/086.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_86.png"
+    },
+    {
+      "code": "87",
+      "nameJa": "ライブ 腹グローキビナゴ",
+      "name": "Live Belly-Glow Silver-Stripe Herring",
+      "nameReviewed": false,
+      "family": "live-bait",
+      "familyJa": "ライブベイトカラー",
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "image": "/images/jigs/major-craft/jigpara-micro/087.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_87.png"
+    }
+  ],
+  "images": {
+    "main": "/images/jigs/major-craft/jigpara-micro/003.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.majorcraft.co.jp/lure/jpm/",
+    "additional": [],
+    "whereToBuy": [],
+    "janPdf": "https://www.majorcraft.co.jp/wp-content/uploads/2026/10/JPMICRO20261020.pdf"
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "addedAt": "2026-11-05",
+  "source": {
+    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
+    "importIds": [
+      "bulk-major-craft-79c3ccf1cb10"
+    ],
+    "reader": "majorcraft",
+    "url": "https://www.majorcraft.co.jp/lure/jpm/",
+    "fetchedAt": "2026-11-05",
+    "reviewedAt": null
+  },
+  "features": [
+    {
+      "ja": "ターゲット",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ライトゲームにマイクロジグのブームを巻き起こしたジグパラマイクが、生命を吹き込まれたライブベイトカラーとなって登場です。ジグパラライブベイトは、魚が居るのに釣れない…時合いが過ぎて釣れなくなった…という時でも、まさにライブベイトを餌として使用しているときの様にアタリが継続する事実が認めれれました。そんな餌のようなライブベイトカラーのジグパラマイクロには、マヅメやボトム付近の日光が届きにくい時間に効果のある「ケイムラ」塗装を施しました。ジグパラマイクロは、日中もマヅメも目立ち度抜群の究極の小魚となって誕生いたします。",
+    "pt": ""
+  },
+  "discontinued": false
+}

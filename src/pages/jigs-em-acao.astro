@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import { home, jigs, fabricante, urlJig } from '../lib/dados.js';
+// vídeos da home + vídeos cadastrados nos jigs
+const daHome = (home.videos || []).map(v => ({ ...v, jig: jigs.find(j => j.id === v.jig) }));
+const dosJigs = jigs.flatMap(j => (j.videos || []).filter(v => v.youtubeId).map(v => ({ ...v, jig: j })));
+const videos = [...daHome, ...dosJigs.filter(v => !daHome.some(h => h.youtubeId === v.youtubeId))];
+---
+<Base title="Jigs em ação" ativo="acao">
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href="/">Início</a> › Jigs em ação</div>
+    <h1>Jigs em ação</h1>
+    <p>Vídeos de pesca e demonstrações dos fabricantes, organizados por modelo.</p>
+  </div>
+  <main class="wrap">
+    <section>
+      {videos.length
+        ? <div class="videos">{videos.map(v => (
+            <div>
+              <div class="video"><iframe src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}`} title={v.title || 'Vídeo'} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              {v.jig && <p style="margin:8px 0 0;font-size:14px"><a href={urlJig(v.jig)} style="color:var(--ai);font-weight:600">{v.jig.name}</a> <span class="muted">· {fabricante(v.jig.manufacturer)?.name}</span></p>}
+            </div>
+          ))}</div>
+        : <div class="vazio-box">Os primeiros vídeos serão adicionados em breve.</div>}
+    </section>
+  </main>
+</Base>

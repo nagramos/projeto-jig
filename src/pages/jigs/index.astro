@@ -1,0 +1,67 @@
+---
+import Base from '../../layouts/Base.astro';
+import JigCard from '../../components/JigCard.astro';
+import { jigs, fabricantes, FAIXAS } from '../../lib/dados.js';
+---
+<Base title="Catálogo de jigs" ativo="jigs">
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href="/">Início</a> › Jigs</div>
+    <h1>Catálogo de jigs</h1>
+    <p>{jigs.length} modelos de {fabricantes.length} fabricantes. Filtre por marca, peso ou nome.</p>
+  </div>
+
+  <main class="wrap">
+    <section style="padding-top:28px">
+      <form class="filtros" id="filtros" onsubmit="return false">
+        <select name="fabricante" aria-label="Fabricante">
+          <option value="">Todos os fabricantes</option>
+          {fabricantes.map(f => <option value={f.id}>{f.name} ({f.jigs.length})</option>)}
+        </select>
+        <select name="peso" aria-label="Faixa de peso">
+          <option value="">Todos os pesos</option>
+          {FAIXAS.map(f => <option value={f.id}>{f.label}</option>)}
+        </select>
+        <input class="input" name="q" type="search" placeholder="Nome do jig…" aria-label="Buscar por nome">
+        <span class="contagem" id="contagem">{jigs.length} jigs</span>
+      </form>
+      <div class="grid-jigs" id="lista">
+        {jigs.map(j => <JigCard jig={j} />)}
+      </div>
+      <div class="vazio-box" id="nada" hidden>Nenhum jig encontrado com esses filtros.</div>
+    </section>
+  </main>
+</Base>
+
+<script>
+  const form = document.getElementById('filtros');
+  const cards = [...document.querySelectorAll('#lista .card')];
+  const contagem = document.getElementById('contagem');
+  const nada = document.getElementById('nada');
+  const params = new URLSearchParams(location.search);
+  for (const k of ['fabricante', 'peso', 'q']) if (params.get(k)) form.elements[k].value = params.get(k);
+
+  function aplicar() {
+    const fab = form.elements.fabricante.value;
+    const peso = form.elements.peso.value;
+    const q = form.elements.q.value.trim().toLowerCase();
+    let n = 0;
+    for (const c of cards) {
+      const ok = (!fab || c.dataset.fab === fab)
+        && (!peso || c.dataset.faixas.split(' ').includes(peso))
+        && (!q || c.dataset.busca.includes(q));
+      c.hidden = !ok;
+      if (ok) n++;
+    }
+    contagem.textContent = `${n} ${n === 1 ? 'jig' : 'jigs'}`;
+    nada.hidden = n > 0;
+    const u = new URL(location.href);
+    for (const k of ['fabricante', 'peso', 'q']) form.elements[k].value ? u.searchParams.set(k, form.elements[k].value.trim()) : u.searchParams.delete(k);
+    history.replaceState(null, '', u);
+  }
+  form.addEventListener('input', aplicar);
+  aplicar();
+</script>
+
+<style>
+  .card[hidden]{display:none}
+</style>

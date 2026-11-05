@@ -1,0 +1,22 @@
+---
+import { urlJig, pesos, textoPesos, faixasDoJig, fabricante } from '../lib/dados.js';
+const { jig, comFabricante = true } = Astro.props;
+const fab = fabricante(jig.manufacturer);
+const lista = pesos(jig);
+const cores = jig.colors?.length || 0;
+const busca = [jig.name, jig.nameJa, fab?.name, jig.series].filter(Boolean).join(' ').toLowerCase();
+---
+<a class="card" href={urlJig(jig)}
+   data-fab={jig.manufacturer} data-faixas={faixasDoJig(jig).join(' ')} data-busca={busca}>
+  {jig.images?.main
+    ? <div class="img"><img src={jig.images.main} alt={jig.name} loading="lazy" decoding="async"></div>
+    : <div class="img vazio" aria-hidden="true"></div>}
+  <div class="body">
+    {comFabricante && <div class="mk">{fab?.name}</div>}
+    <h3>{jig.name}{jig.discontinued && <span class="fora">Fora de linha</span>}</h3>
+    <div class="w">
+      {lista.length > 0 && <span>{textoPesos(lista)}</span>}
+      {cores > 0 && <span>{cores} cores</span>}
+    </div>
+  </div>
+</a>

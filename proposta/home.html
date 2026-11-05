@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jigpedia — a enciclopédia dos jigs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#1d2a4d; --indigo-2:#26365f; --ai:#3f5a8c;
+  --paper:#f6f2e9; --paper-2:#ede7da; --white:#fffdf8;
+  --ink:#1a1a1f; --muted:#6b6a72; --shu:#d0442b; --shu-soft:#f6e3dd; --line:#ddd5c4;
+  --seigaiha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40'%3E%3Cdefs%3E%3Cg id='w'%3E%3Ccircle r='38' fill='%231d2a4d' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.4'/%3E%3Ccircle r='28' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.4'/%3E%3Ccircle r='18' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.4'/%3E%3Ccircle r='8' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.4'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23w' x='40' y='-20'/%3E%3Cuse href='%23w' x='0' y='0'/%3E%3Cuse href='%23w' x='80' y='0'/%3E%3Cuse href='%23w' x='40' y='20'/%3E%3Cuse href='%23w' x='0' y='40'/%3E%3Cuse href='%23w' x='80' y='40'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.jp{font-family:"Noto Serif JP",serif}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.kicker .jp{letter-spacing:0;color:var(--shu);font-size:14px;margin-left:8px;text-transform:none}
+
+/* ---------- topo ---------- */
+.top{background:var(--indigo) var(--seigaiha);color:#f3eee3}
+nav{display:flex;align-items:center;gap:28px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;letter-spacing:.01em}
+.hanko{width:30px;height:30px;border-radius:6px;background:var(--shu);color:#fff;display:grid;place-items:center;font:700 16px "Noto Serif JP",serif}
+nav .links{display:flex;gap:22px;font-size:15px}
+nav .links a{opacity:.82}
+nav .links a:hover{opacity:1}
+nav .search{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-left:auto;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 16px;font-size:14px;color:#cfd5e4;min-width:250px}
+
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:52px 0 64px}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#e9b9ab}
+.eyebrow .bar{width:1px;height:14px;background:rgba(255,255,255,.3)}
+.hero h1{font-size:60px;line-height:1.02;margin:16px 0 18px;letter-spacing:-.025em}
+.hero h1 em{font-style:normal;color:#f1a48f}
+.hero p{max-width:470px;color:#d5d9e5;margin:0 0 28px;font-size:17px}
+.stats{display:flex;align-items:center;gap:22px}
+.stats b{font-size:44px;line-height:1;letter-spacing:-.02em}
+.stats span{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#aab3c9;margin-top:6px}
+.stats .slash{font-size:44px;color:var(--shu);font-weight:300}
+
+.art{position:relative;aspect-ratio:5/4}
+.art .sun{position:absolute;right:6%;top:4%;width:72%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#e0563c,var(--shu) 60%,#b8381f)}
+.art img{position:absolute;filter:drop-shadow(0 18px 18px rgba(0,0,0,.35))}
+.art .j1{width:52%;left:22%;top:22%}
+.art .j2{width:52%;left:36%;top:40%}
+.art .j3{width:52%;left:8%;top:4%}
+
+/* ---------- explorar: fabricantes + peso ---------- */
+.explore{background:var(--white);border-bottom:1px solid var(--line)}
+.explore-head{display:flex;align-items:center;justify-content:space-between;padding:30px 0 16px}
+.explore-head h2{margin:0;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+.explore-head h2 small{color:var(--muted);font-weight:500;letter-spacing:0;margin-left:6px}
+.arrows{display:flex;gap:8px}
+.arrows button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--white);font-size:18px;color:var(--indigo)}
+.arrows button:hover{border-color:var(--indigo)}
+.brands{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.brand{flex:0 0 128px;scroll-snap-align:start}
+.brand .tile{height:128px;border:1px solid var(--line);border-radius:12px;background:#fff;display:grid;place-items:center;padding:8px;transition:border-color .15s, box-shadow .15s}
+.brand:hover .tile{border-color:var(--indigo);box-shadow:0 8px 20px -14px rgba(29,42,77,.6)}
+.brand .tile .wm{font-weight:800;font-size:15px;letter-spacing:.02em;text-align:center;line-height:1.15;color:var(--indigo)}
+.brand .tile .wm i{display:block;font-style:normal;font-weight:500;font-size:9px;letter-spacing:.14em;color:#b3ad9f;margin-top:6px}
+.brand .cap{display:flex;justify-content:space-between;font-size:12px;margin-top:8px;padding:0 4px;color:#3c3b44}
+.brand .cap span:last-child{color:var(--muted)}
+.brand .tile img{max-width:96%;max-height:60px;object-fit:contain}
+.brand .tile.dark{background:var(--indigo);border-color:var(--indigo)}
+.brand .cap span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:84px}
+.brand.all .tile{background:var(--shu-soft);border:2px solid var(--shu)}
+.brand.all .tile .wm{color:var(--shu);font-size:17px}
+.brand.all .cap{color:var(--shu)}
+.letters{display:flex;flex-wrap:wrap;gap:4px;padding-bottom:18px}
+.letters button{border:0;background:none;padding:2px 7px;border-radius:6px;font-size:13px;color:var(--muted);font-weight:600}
+.letters button:hover{background:var(--paper-2);color:var(--indigo)}
+.letters button:disabled{opacity:.3;cursor:default;background:none}
+.weight{display:flex;align-items:center;gap:18px;border-top:1px solid var(--line);padding:18px 0 22px;flex-wrap:wrap}
+.weight label{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.weight select{font:inherit;font-size:15px;padding:9px 40px 9px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;min-width:200px;color:var(--ink)}
+.weight .go{margin-left:auto;background:var(--indigo);color:#fff;border:0;border-radius:999px;padding:10px 20px;font-weight:600;font-size:14px}
+
+/* ---------- seções ---------- */
+section{padding:60px 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:24px;border-bottom:1px solid var(--line);padding-bottom:14px;flex-wrap:wrap}
+.sec-head h2{margin:4px 0 0;font-size:30px;letter-spacing:-.01em}
+.sec-head .more{font-size:14px;color:var(--ai);font-weight:600}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--indigo);background:var(--paper-2);border-radius:999px;padding:4px 10px}
+.badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--shu)}
+
+.latest{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 5*16px)/6);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.card{scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s, box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(29,42,77,.45)}
+.card .img{aspect-ratio:1/1;display:grid;place-items:center;padding:14px;position:relative}
+.card .img img{max-width:100%;max-height:100%;object-fit:contain}
+.card .new{position:absolute;top:10px;left:10px;font-size:11px;font-weight:700;color:#fff;background:var(--shu);border-radius:5px;padding:2px 7px}
+.card .body{padding:12px 14px 14px;border-top:1px solid var(--paper-2)}
+.card .mk{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.card h3{margin:2px 0 6px;font-size:16px;line-height:1.25}
+.card .w{font-size:12px;color:#3c3b44}
+
+.feat{display:grid;grid-template-columns:420px 1fr;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.feat .story{background:var(--indigo) var(--seigaiha);color:#f1ece1;padding:34px;position:relative}
+.feat .logo-box{width:150px;height:76px;border-radius:12px;background:#fff;display:grid;place-items:center;color:var(--indigo);font-weight:800;margin-bottom:22px}
+.feat h3{margin:0;font-size:36px;letter-spacing:-.02em}
+.feat .ja{opacity:.6;margin-bottom:16px}
+.feat .story p{color:#d2d8e6;font-size:15px;margin:0 0 12px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}
+.facts div{background:rgba(255,255,255,.07);border-radius:10px;padding:10px 12px}
+.facts b{display:block;font-size:18px}
+.facts span{font-size:12px;color:#aab3c9}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--shu);color:#fff;padding:11px 20px;border-radius:999px;font-weight:600;font-size:14px}
+.feat .models{padding:28px;display:flex;flex-direction:column}
+.feat .models .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-content:start}
+.mini{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);border-radius:12px;padding:10px 10px 14px}
+.mini:hover{border-color:var(--ai)}
+.mini .im{background:var(--paper);border-radius:9px;aspect-ratio:1;display:grid;place-items:center;margin-bottom:2px}
+.mini .im img{width:86%}
+.mini h4{margin:0;font-size:16px}
+.mini .ja{font-size:12px;color:var(--muted)}
+.mini .w{font-size:12px;color:#3c3b44;margin-top:4px}
+.series .chips{display:flex;flex-wrap:wrap;gap:8px}.series a{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}.series a:hover{border-color:var(--indigo)}.series a span{color:var(--muted);margin-left:4px;font-size:12px}
+.facts b{white-space:nowrap}
+.feat .models .foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:20px;font-size:14px;color:var(--muted)}
+.feat .models .foot a{color:var(--ai);font-weight:600}
+
+.action{background:#11182e var(--seigaiha);color:#f1ece1;padding:64px 0}
+.action .sec-head{border-color:rgba(255,255,255,.12)}
+.action .kicker{color:#aab3c9}
+.action .more{color:#f1a48f}
+.player{display:grid;grid-template-columns:1.6fr 1fr;gap:24px}
+.video{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#26365f,#0d1326);display:grid;place-items:center}
+.video .play{width:76px;height:76px;border-radius:50%;background:var(--shu);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(208,68,43,.2)}
+.video .play::after{content:"";border-left:22px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px}
+.video .cap{position:absolute;left:20px;bottom:18px;right:20px;font-size:14px;color:#cfd5e4}
+.video .cap b{display:block;font-size:19px;color:#fff}
+.playlist{display:flex;flex-direction:column;gap:12px}
+.pl{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center;background:rgba(255,255,255,.05);border-radius:12px;padding:8px}
+.pl .th{aspect-ratio:16/9;border-radius:8px;background:linear-gradient(135deg,#2b3c6b,#151d36)}
+.pl b{font-size:14px;display:block}
+.pl span{font-size:12px;color:#aab3c9}
+footer{background:#0b1022;color:#8d95ab;font-size:14px;padding:28px 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media (max-width:1000px){
+  .latest{grid-auto-columns:calc((100% - 2*16px)/3)}
+  .feat{grid-template-columns:1fr} .feat .models .grid{grid-template-columns:repeat(2,1fr)}
+  .player{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding:36px 0 44px;gap:10px}
+  .hero h1{font-size:44px}
+  .art{max-width:440px;width:100%;margin:0 auto}
+  nav .links{display:none}
+  nav .search{min-width:0;flex:1}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .hero h1{font-size:36px}
+  .stats b,.stats .slash{font-size:34px}
+  .latest{grid-auto-columns:62%}
+  .feat .models .grid{grid-template-columns:repeat(2,1fr);gap:10px} .feat .story,.feat .models{padding:22px}
+  .brand{flex-basis:108px}.brand .tile{height:108px}
+  .weight .go{margin-left:0}
+  .sec-head h2{font-size:25px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#"><span class="hanko">ジ</span>Jigpedia</a>
+      <div class="links"><a href="#fabricantes">Fabricantes</a><a href="#">Jigs</a><a href="#jigs-em-acao">Jigs em ação</a><a href="#">Como pescar</a></div>
+      <div class="search">Buscar jig, fabricante ou cor…</div>
+    </nav>
+
+    <div class="hero">
+      <div>
+        <span class="eyebrow"><span class="jp" style="letter-spacing:0">ジグ百科</span><span class="bar"></span>A enciclopédia dos jigs</span>
+        <h1>Todos os jigs,<br>de todos os <em>fabricantes</em>.</h1>
+        <p>Cores, pesos, medidas e vídeos de cada modelo, organizados num só lugar. Começando pelo Japão.</p>
+        <div class="stats">
+          <div><b id="nBrands">37</b><span>fabricantes</span></div>
+          <div class="slash">/</div>
+          <div><b id="nModels">554</b><span>modelos</span></div>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="sun"></div>
+        <img class="j3" src="img/c81.png" alt="">
+        <img class="j1" src="img/c60.png" alt="">
+        <img class="j2" src="img/c03.png" alt="">
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ======= Explorar: fabricantes + faixa de peso ======= -->
+<div class="explore" id="fabricantes">
+  <div class="wrap">
+    <div class="explore-head">
+      <h2>Fabricantes <small>A–Z</small></h2>
+      <div class="arrows"><button id="prev" aria-label="Anterior">‹</button><button id="next" aria-label="Próximo">›</button></div>
+    </div>
+    <div class="letters" id="letters"></div>
+    <div class="brands" id="brands"></div>
+    <div class="weight">
+      <label for="peso">Faixa de peso</label>
+      <select id="peso">
+        <option>Todos</option><option>Até 6 g</option><option>7–10 g</option><option>Até 20 g</option><option>Até 30 g</option><option>Até 40 g</option><option>Até 50 g</option><option>Até 80 g</option><option>Até 120 g</option><option>+120 g</option>
+      </select>
+      <button class="go">Ver jigs →</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <!-- ======= Últimos jigs ======= -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="kicker">Atualizado toda semana <span class="jp">新着</span></div><h2>Últimos jigs cadastrados</h2></div>
+        <span class="badge">Semana 45 · 2 a 8 nov 2026</span>
+      </div>
+      <div class="latest">
+        <a class="card" href="#"><div class="img"><img src="img/daiwa-amber.jpg" alt=""></div><div class="body"><div class="mk">Daiwa</div><h3>Amber Jig</h3><div class="w">Pesos a confirmar</div></div></a>
+        <a class="card" href="#"><div class="img"><img src="img/beat-bobcat.webp" alt=""></div><div class="body"><div class="mk">Beat</div><h3>&amp;Bobcat</h3><div class="w">200–700 g</div></div></a>
+        <a class="card" href="#"><div class="img"><img src="img/c15.png" alt=""></div><div class="body"><div class="mk">Major Craft</div><h3>Jigpara Short</h3><div class="w">20–60 g · 37 cores</div></div></a>
+        <a class="card" href="#"><div class="img"><img src="img/jps-jet.png" alt=""></div><div class="body"><div class="mk">Major Craft</div><h3>Jigpara Jet</h3><div class="w">20–40 g · 18 cores</div></div></a>
+        <a class="card" href="#"><div class="img"><img src="img/jptg.png" alt=""></div><div class="body"><div class="mk">Major Craft</div><h3>Jigpara TG</h3><div class="w">10–120 g · 16 cores</div></div></a>
+        <a class="card" href="#"><div class="img"><img src="img/jpedtg.png" alt=""></div><div class="body"><div class="mk">Major Craft</div><h3>Jigpara Ender TG</h3><div class="w">40–100 g · 6 cores</div></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Fabricante em destaque ======= -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="kicker">Fabricante da semana <span class="jp">今週のメーカー</span></div><h2>Em destaque</h2></div>
+        <a class="more" href="#">Todos os fabricantes →</a>
+      </div>
+      <div class="feat">
+        <div class="story">
+          <div class="logo-box"><img src="logos/major-craft.svg" alt="Major Craft" style="max-width:82%;max-height:40px"></div>
+          <h3>Major Craft</h3>
+          <div class="ja jp">メジャークラフト</div>
+          <p>Fabricante japonesa de varas e iscas, conhecida por levar equipamento de qualidade a preço acessível. No shore jigging, a linha <b>Jigpara</b> virou referência e é uma das jigs mais vendidas do Japão.</p>
+          <p style="opacity:.7;font-size:13px">Espaço para a história completa: fundação, sede, filosofia e marcos da marca.</p>
+          <div class="facts"><div><b>32</b><span>modelos</span></div><div><b>JP</b><span>origem</span></div><div><b>1,5–180 g</b><span>pesos</span></div></div>
+          <a class="btn" href="#">Conhecer a Major Craft →</a>
+        </div>
+        <div class="models">
+          <div class="kicker" style="margin-bottom:14px">Modelos em destaque</div>
+          <div class="grid">
+            <a class="mini" href="#"><div class="im"><img src="img/c03.png" alt=""></div><div><h4>Jigpara Short</h4><div class="ja jp">ジグパラ ショート</div><div class="w">20–60 g · 37 cores</div></div></a>
+            <a class="mini" href="#"><div class="im"><img src="img/jps-jet.png" alt=""></div><div><h4>Jigpara Jet</h4><div class="ja jp">ジグパラ ジェット</div><div class="w">20–40 g · 18 cores</div></div></a>
+            <a class="mini" href="#"><div class="im"><img src="img/jptg.png" alt=""></div><div><h4>Jigpara TG</h4><div class="ja jp">ジグパラ タングステン</div><div class="w">10–120 g · 16 cores</div></div></a>
+            <a class="mini" href="#"><div class="im"><img src="img/jpedtg.png" alt=""></div><div><h4>Jigpara Ender TG</h4><div class="ja jp">ジグパラ エンダーTG</div><div class="w">40–100 g · 6 cores</div></div></a>
+          </div>
+          <div class="series"><div class="kicker" style="margin:26px 0 12px">Séries</div><div class="chips"><a href="#">Jigpara <span>18</span></a><a href="#">First Jig <span>4</span></a><a href="#">Maki Jig <span>3</span></a><a href="#">Crossride <span>2</span></a><a href="#">Tachijigi Dojo <span>2</span></a><a href="#">Giantkilling <span>1</span></a><a href="#">Metal Dragon <span>1</span></a><a href="#">Nano Aji Metaru <span>1</span></a></div></div>
+          <div class="foot"><span>4 de 32 modelos</span><a href="#">Ver os 32 modelos →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ======= Jigs em ação ======= -->
+<section class="action" id="jigs-em-acao">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="kicker">Vídeos <span class="jp" style="color:#f1a48f">実釣</span></div><h2>Jigs em ação</h2></div>
+      <a class="more" href="#">Ver todos os vídeos →</a>
+    </div>
+    <div class="player">
+      <div class="video"><div class="play"></div><div class="cap"><b>Jigpara Short — shore jigging</b>Vídeo do YouTube do fabricante (incorporado)</div></div>
+      <div class="playlist">
+        <div class="pl"><div class="th"></div><div><b>Vídeo 2</b><span>Fabricante · modelo</span></div></div>
+        <div class="pl"><div class="th"></div><div><b>Vídeo 3</b><span>Fabricante · modelo</span></div></div>
+        <div class="pl"><div class="th"></div><div><b>Vídeo 4</b><span>Fabricante · modelo</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Jigpedia — a enciclopédia dos jigs</span><span>Imagens e marcas © de cada fabricante</span></div></footer>
+
+<script>
+const BRANDS = [{"id":"beat","name":"BEAT","models":18,"logo":"logos/beat.svg","logoBg":"light","logoSource":"https://beat-jig.com/wp/wp-content/uploads/2024/12/logo.svg","fetchedAt":"2026-11-05"},{"id":"blueblue","name":"BLUEBLUE","models":12,"logo":"logos/blueblue.png","logoBg":"light","logoSource":"https://www.bluebluefishing.com/assets/images/global/header_logo.png","fetchedAt":"2026-11-05"},{"id":"bozles","name":"BOZLES","models":14,"logo":"logos/bozles.png","logoBg":"dark","logoSource":"https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/BOZLES-logo1_1727758843.png","fetchedAt":"2026-11-05"},{"id":"breaden","name":"BREADEN","models":2,"logo":"logos/breaden.png","logoBg":"dark","logoSource":"https://breaden.net/img/logo.png","fetchedAt":"2026-11-05"},{"id":"cb-one","name":"CB ONE","models":15,"logo":"logos/cb-one.webp","logoBg":"light","logoSource":"https://cb-one.co.jp/wp-content/uploads/2023/06/cbone-logo.webp","fetchedAt":"2026-11-05"},{"id":"crazy-ocean","name":"CRAZY OCEAN","models":6,"logo":"logos/crazy-ocean.jpg","logoBg":"light","logoSource":"https://crazy-ocean.com/wp-content/themes/co/images/common/h-logo-co.jpg","fetchedAt":"2026-11-05"},{"id":"d-claw","name":"D-CLAW","models":2,"logo":"logos/d-claw.png","logoBg":"light","logoSource":"https://www.d-claw.jp/images/top_logo.png","fetchedAt":"2026-11-05"},{"id":"daiwa","name":"DAIWA","models":45,"logo":"logos/daiwa.svg","logoBg":"light","logoSource":"https://www.daiwa.com/jp/ (header dvec.svg)","fetchedAt":"2026-11-05"},{"id":"deepliner","name":"DEEPLINER","models":15,"logo":"logos/deepliner.png","logoBg":"dark","logoSource":"https://www.deepliner.com/img/logo.png","fetchedAt":"2026-11-05"},{"id":"duel","name":"DUEL","models":1,"logo":"logos/duel.png","logoBg":"light","logoSource":"https://www.duel.co.jp/files/uploads/logo-pc.png (recorte)","fetchedAt":"2026-11-05"},{"id":"duo","name":"DUO","models":11,"logo":"logos/duo.svg","logoBg":"light","logoSource":"https://www.duo-inc.co.jp/_ipx/_/svg/duo-logo-black.svg","fetchedAt":"2026-11-05"},{"id":"ecogear","name":"ECOGEAR","models":2,"logo":"logos/ecogear.svg","logoBg":"light","logoSource":"https://ecogear.jp/wp/wp-content/themes/ecogear/images/common/logo_ecogear.svg","fetchedAt":"2026-11-05"},{"id":"evergreen","name":"EVERGREEN","models":9,"logo":null,"logoBg":"light","logoSource":null,"fetchedAt":"2026-11-05"},{"id":"hayabusa","name":"HAYABUSA","models":13,"logo":"logos/hayabusa.svg","logoBg":"light","logoSource":"https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/_assets/img/common/cmn_logo09.svg","fetchedAt":"2026-11-05"},{"id":"ima","name":"IMA","models":5,"logo":"logos/ima.svg","logoBg":"light","logoSource":"https://www.ima-ams.co.jp/wp2020/wp-content/themes/ima2020/assets/images/logo.svg","fetchedAt":"2026-11-05"},{"id":"issei","name":"ISSEI","models":9,"logo":"logos/issei.png","logoBg":"dark","logoSource":"https://issei.tv/wordpress/wp-content/uploads/2023/01/8f5b577f74f37f7f76cad5af15342e74.png","fetchedAt":"2026-11-05"},{"id":"jackall","name":"JACKALL","models":29,"logo":"logos/jackall.svg","logoBg":"dark","logoSource":"https://www.jackall.co.jp/jcl-main/assets/img/common/logo_brand_jackall_white.svg","fetchedAt":"2026-11-05"},{"id":"jackson","name":"JACKSON","models":19,"logo":"logos/jackson.png","logoBg":"light","logoSource":"https://jackson.jp/wp-content/themes/jackson/img/common/logo.png","fetchedAt":"2026-11-05"},{"id":"jazz","name":"JAZZ","models":9,"logo":"logos/jazz.gif","logoBg":"dark","logoSource":"https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/lo/logo.gif","fetchedAt":"2026-11-05"},{"id":"little-jack","name":"LITTLE JACK","models":3,"logo":"logos/little-jack.png","logoBg":"dark","logoSource":"https://www.little-jack-lure.com/hp/wp-content/uploads/2023/02/top_logo_wide45-1.png?1793910913","fetchedAt":"2026-11-05"},{"id":"magbite","name":"MAGBITE","models":4,"logo":"logos/magbite.svg","logoBg":"light","logoSource":"https://magbite.jp/wp-content/themes/magbite2022/img/logo_magbite_L.svg","fetchedAt":"2026-11-05"},{"id":"major-craft","name":"Major Craft","models":32,"logo":"logos/major-craft.svg","logoBg":"light","logoSource":"https://www.majorcraft.co.jp/wp-content/themes/twentytwentyone-child/assets/img/logo.svg","fetchedAt":"2026-11-05"},{"id":"megabass","name":"MEGABASS","models":16,"logo":"logos/megabass.svg","logoBg":"light","logoSource":"https://www.megabass.co.jp/site/wp-content/themes/megabass2021/assets/images/logo.svg","fetchedAt":"2026-11-05"},{"id":"nature-boys","name":"NATURE BOYS","models":14,"logo":"logos/nature-boys.svg","logoBg":"dark","logoSource":"https://www.e-natureboys.com/wp-content/uploads/2021/08/logo1.svg","fetchedAt":"2026-11-05"},{"id":"owner-cultiva","name":"OWNER / CULTIVA","models":10,"logo":"logos/owner-cultiva.png","logoBg":"light","logoSource":"https://www.owner.co.jp/common/img/hader_logo.png","fetchedAt":"2026-11-05"},{"id":"palms","name":"PALMS","models":29,"logo":"logos/palms.svg","logoBg":"light","logoSource":"https://www.palmsjapan.com/shared/css/img/header/logo.svg","fetchedAt":"2026-11-05"},{"id":"rudies","name":"RUDIE’S","models":3,"logo":"logos/rudies.png","logoBg":"light","logoSource":"https://rudies.co.jp/wp-content/uploads/tcd-w/logo.png?1793910943","fetchedAt":"2026-11-05"},{"id":"sea-falcon-bluing-hearts","name":"SEA FALCON / BLUING HEARTS","models":29,"logo":"logos/sea-falcon-bluing-hearts.png","logoBg":"light","logoSource":"https://bluing-hearts.com/wp/wp-content/themes/bluinghearts001/assets/images/common/header_logo.png","fetchedAt":"2026-11-05"},{"id":"seafloor-control","name":"SEAFLOOR CONTROL","models":21,"logo":"logos/seafloor-control.png","logoBg":"light","logoSource":"https://seafloor-control.com/wp-content/themes/sfc2022/img/index_sp/logo_footer.png","fetchedAt":"2026-11-05"},{"id":"shimano","name":"SHIMANO","models":43,"logo":"logos/shimano.svg","logoBg":"light","logoSource":"https://fish.shimano.com/etc.clientlibs/fish/clientlibs/clientlib-base/resources/logo.svg","fetchedAt":"2026-11-05"},{"id":"shout","name":"SHOUT!","models":20,"logo":"logos/shout.svg","logoBg":"dark","logoSource":"https://shout-net.com/wp-content/themes/shout/img/logo_w.svg","fetchedAt":"2026-11-05"},{"id":"smith","name":"SMITH","models":13,"logo":"logos/smith.jpg","logoBg":"light","logoSource":"https://www.smith.jp/img/00-logo2.jpg","fetchedAt":"2026-11-05"},{"id":"uroco","name":"UROCO","models":34,"logo":"logos/uroco.svg","logoBg":"light","logoSource":"https://urocolure.com/wp-content/themes/uroco/img/h_logo.svg","fetchedAt":"2026-11-05"},{"id":"valleyhill","name":"VALLEYHILL","models":3,"logo":"logos/valleyhill.png","logoBg":"dark","logoSource":"https://valleyhill1.jp/img/common/flogo.png","fetchedAt":"2026-11-05"},{"id":"xesta","name":"XESTA","models":29,"logo":"logos/xesta.png","logoBg":"light","logoSource":"https://xesta.jp/wp/wp-content/uploads/2021/05/xestalogo_lightbg_small.png","fetchedAt":"2026-11-05"},{"id":"yo-zuri","name":"YO-ZURI","models":4,"logo":"logos/yo-zuri.png","logoBg":"light","logoSource":"https://www.duel.co.jp/files/uploads/logo-pc.png (recorte)","fetchedAt":"2026-11-05"},{"id":"zeake","name":"ZEAKE","models":11,"logo":"logos/zeake.png","logoBg":"dark","logoSource":"https://zeake.jp/wp-content/uploads/brizy/imgs/top_desc-262x122x0x0x262x122x1657522933.png","fetchedAt":"2026-11-05"}];
+const box = document.getElementById('brands');
+const total = BRANDS.reduce((s, b) => s + b.models, 0);
+document.getElementById('nBrands').textContent = BRANDS.length;
+document.getElementById('nModels').textContent = total;
+const tile = b =>
+  '<a class="brand" href="#" data-l="' + b.name[0].toUpperCase() + '" title="' + b.name + '">' +
+    '<div class="tile ' + (b.logoBg === 'dark' ? 'dark' : '') + '">' +
+      (b.logo ? '<img src="' + b.logo + '" alt="' + b.name + '" loading="lazy">' : '<div class="wm">' + b.name + '</div>') +
+    '</div>' +
+    '<div class="cap"><span>' + b.name + '</span><span>' + b.models + '</span></div></a>';
+box.innerHTML =
+  '<a class="brand all" href="#"><div class="tile"><div class="wm">TODOS</div></div><div class="cap"><span>Todos</span><span>' + total + '</span></div></a>' +
+  BRANDS.map(tile).join('');
+// letras A–Z: pula para a primeira marca daquela letra
+const have = new Set(BRANDS.map(b => b.name[0].toUpperCase()));
+const L = document.getElementById('letters');
+'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').forEach(ch => {
+  const b = document.createElement('button'); b.textContent = ch; b.disabled = !have.has(ch);
+  b.onclick = () => { const el = box.querySelector(`.brand:not(.all)[data-l="${ch}"]`); box.scrollTo({ left: el.offsetLeft - box.offsetLeft, behavior: 'smooth' }); };
+  L.appendChild(b);
+});
+const step = () => box.clientWidth * 0.8;
+document.getElementById('prev').onclick = () => box.scrollBy({ left: -step(), behavior: 'smooth' });
+document.getElementById('next').onclick = () => box.scrollBy({ left: step(), behavior: 'smooth' });
+</script>
+</body>
+</html>

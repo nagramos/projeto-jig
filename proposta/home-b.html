@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jigpedia — Home B (Catálogo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#1d2a4d; --ai:#3f5a8c; --paper:#f7f4ec; --paper-2:#efe9dc; --white:#fffdf8;
+  --ink:#1a1a1f; --muted:#6b6a72; --shu:#d0442b; --line:#e0d8c7;
+  --seigaiha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40'%3E%3Cdefs%3E%3Cg id='w'%3E%3Ccircle r='38' fill='%23f7f4ec' stroke='%231d2a4d' stroke-opacity='.07' stroke-width='1.4'/%3E%3Ccircle r='28' fill='none' stroke='%231d2a4d' stroke-opacity='.07' stroke-width='1.4'/%3E%3Ccircle r='18' fill='none' stroke='%231d2a4d' stroke-opacity='.07' stroke-width='1.4'/%3E%3Ccircle r='8' fill='none' stroke='%231d2a4d' stroke-opacity='.07' stroke-width='1.4'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23w' x='40' y='-20'/%3E%3Cuse href='%23w' x='0' y='0'/%3E%3Cuse href='%23w' x='80' y='0'/%3E%3Cuse href='%23w' x='40' y='20'/%3E%3Cuse href='%23w' x='0' y='40'/%3E%3Cuse href='%23w' x='80' y='40'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.jp{font-family:"Noto Serif JP",serif}
+
+.bar{border-bottom:3px solid var(--indigo);background:var(--white)}
+.bar .wrap{display:flex;align-items:center;gap:26px;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;color:var(--indigo)}
+.hanko{width:28px;height:28px;border-radius:50%;background:var(--shu);color:#fff;display:grid;place-items:center;font:700 14px "Noto Serif JP",serif}
+.bar .links{display:flex;gap:20px;font-size:15px;color:#3c3b44;margin-left:auto}
+
+.intro{background:var(--seigaiha);border-bottom:1px solid var(--line);padding:44px 0 36px}
+.intro h1{margin:0;font-size:34px;letter-spacing:-.015em;color:var(--indigo)}
+.intro h1 span{color:var(--shu)}
+.intro p{margin:6px 0 20px;color:var(--muted)}
+.search{display:flex;background:var(--white);border:1.5px solid var(--indigo);border-radius:12px;overflow:hidden;max-width:720px;box-shadow:0 10px 30px -20px rgba(29,42,77,.6)}
+.search div{flex:1;padding:14px 18px;color:#8a8992}
+.search button{border:0;background:var(--indigo);color:#fff;font:600 15px Inter;padding:0 24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font-size:13px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:#3c3b44}
+.chip.on{background:var(--indigo);border-color:var(--indigo);color:#fff}
+
+.today{display:grid;grid-template-columns:340px 1fr;gap:28px;padding:40px 0}
+.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.label .jp{letter-spacing:0;color:var(--shu);font-size:14px}
+
+.maker{background:var(--indigo) ;color:#f1ece1;border-radius:16px;padding:26px;position:relative;overflow:hidden}
+.maker::after{content:"";position:absolute;inset:auto -20px -20px auto;width:200px;height:120px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.12'%3E%3Ccircle cx='40' cy='40' r='38'/%3E%3Ccircle cx='40' cy='40' r='28'/%3E%3Ccircle cx='40' cy='40' r='18'/%3E%3C/g%3E%3C/svg%3E")}
+.stamp{position:absolute;top:20px;right:20px;width:62px;height:62px;border:2px solid var(--shu);border-radius:8px;color:var(--shu);display:grid;place-items:center;text-align:center;font:700 13px/1.2 "Noto Serif JP",serif;transform:rotate(6deg);background:rgba(208,68,43,.08)}
+.maker h2{margin:0;font-size:30px}
+.maker .jp{opacity:.6}
+.maker p{color:#cdd3e1;font-size:15px}
+.maker .row{display:flex;gap:22px;margin:18px 0}
+.maker .row b{display:block;font-size:22px}
+.maker .row span{font-size:12px;color:#a9b2c8}
+.maker a.go{display:inline-block;color:#fff;border-bottom:2px solid var(--shu);font-weight:600;padding-bottom:2px}
+
+.list{display:flex;flex-direction:column;gap:12px}
+.item{display:grid;grid-template-columns:120px 1fr auto;gap:18px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:12px 18px 12px 12px;transition:border-color .15s}
+.item:hover{border-color:var(--ai)}
+.item .thumb{background:var(--paper-2);border-radius:10px;aspect-ratio:1/1;display:grid;place-items:center}
+.item .thumb img{width:88%}
+.item .brand{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.item h3{margin:0;font-size:19px}
+.item .jp{font-size:13px;color:var(--muted)}
+.weights{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.w{font-size:12px;font-variant-numeric:tabular-nums;background:var(--paper-2);border-radius:6px;padding:1px 7px;color:#3c3b44}
+.cols{display:flex;align-items:center}
+.cols img{width:38px;height:38px;border-radius:50%;border:2px solid var(--white);background:var(--paper-2);object-fit:cover;margin-left:-10px}
+.cols img:first-child{margin-left:0}
+.cols span{font-size:13px;color:var(--muted);margin-left:8px;white-space:nowrap}
+
+.makers{padding:10px 0 60px}
+.makers h2{font-size:22px;margin:0 0 16px}
+.mgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.m{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center}
+.m b{display:block;font-size:15px}
+.m span{font-size:12px;color:var(--muted)}
+.m.soon{opacity:.45;border-style:dashed}
+.how{margin-top:28px;display:flex;align-items:center;gap:20px;border:1px solid var(--line);border-left:5px solid var(--shu);background:var(--white);border-radius:12px;padding:18px 22px}
+.how .k{font:700 34px "Noto Serif JP",serif;color:var(--indigo)}
+.how h3{margin:0;font-size:18px}
+.how p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.how a{margin-left:auto;font-weight:600;color:var(--ai);white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
+
+@media (max-width:900px){
+  .today{grid-template-columns:1fr}
+  .mgrid{grid-template-columns:repeat(3,1fr)}
+  .bar .links{display:none}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .intro h1{font-size:27px}
+  .item{grid-template-columns:84px 1fr;padding-right:12px}
+  .item .cols{grid-column:1/-1}
+  .mgrid{grid-template-columns:repeat(2,1fr)}
+  .how{flex-wrap:wrap} .how a{margin-left:0}
+}
+</style>
+</head>
+<body>
+
+<header class="bar"><div class="wrap">
+  <a class="logo" href="#"><span class="hanko">ジ</span>Jigpedia</a>
+  <div class="links"><a href="#">Jigs</a><a href="#">Fabricantes</a><a href="#">Cores</a><a href="#">Como pescar</a></div>
+</div></header>
+
+<div class="intro"><div class="wrap">
+  <h1>O catálogo dos jigs <span>japoneses</span>.</h1>
+  <p>Todas as cores, pesos e medidas, direto das fontes de cada fabricante.</p>
+  <div class="search"><div>Ex.: Jigpara, Keimura, 40 g…</div><button>Buscar</button></div>
+  <div class="chips"><span class="chip on">Todos</span><span class="chip">Shore jigging</span><span class="chip">Slow jigging</span><span class="chip">Tungstênio</span><span class="chip">até 30 g</span><span class="chip">30–60 g</span><span class="chip">60 g +</span></div>
+</div></div>
+
+<main class="wrap">
+  <div class="today">
+    <div>
+      <div class="label">Fabricante do dia <span class="jp">本日のメーカー</span></div>
+      <div class="maker">
+        <div class="stamp">本日<br>11/5</div>
+        <h2>Major Craft</h2>
+        <div class="jp">メジャークラフト</div>
+        <p>Japonesa, especialista em shore jigging. Dona da linha Jigpara, uma das jigs mais populares do Japão.</p>
+        <div class="row"><div><b>14</b><span>jigs</span></div><div><b>77</b><span>cores</span></div><div><b>JP</b><span>origem</span></div></div>
+        <a class="go" href="#">Ver todos os jigs →</a>
+      </div>
+    </div>
+
+    <div>
+      <div class="label">Jigs do dia <span class="jp">本日のジグ</span></div>
+      <div class="list">
+        <a class="item" href="#">
+          <div class="thumb"><img src="img/c81.png" alt=""></div>
+          <div><div class="brand">Major Craft · JPS</div><h3>Jigpara Short</h3><div class="jp">ジグパラ ショート</div>
+            <div class="weights"><span class="w">20g</span><span class="w">30g</span><span class="w">40g</span><span class="w">50g</span><span class="w">60g</span></div></div>
+          <div class="cols"><img src="img/c15.png" alt=""><img src="img/c03.png" alt=""><img src="img/c27.png" alt=""><img src="img/c60.png" alt=""><img src="img/c130.png" alt=""><span>37 cores</span></div>
+        </a>
+        <a class="item" href="#">
+          <div class="thumb"><img src="img/jps-jet.png" alt=""></div>
+          <div><div class="brand">Major Craft</div><h3>Jigpara Jet</h3><div class="jp">ジグパラ ジェット</div>
+            <div class="weights"><span class="w">20g</span><span class="w">30g</span><span class="w">40g</span></div></div>
+          <div class="cols"><span>18 cores</span></div>
+        </a>
+        <a class="item" href="#">
+          <div class="thumb"><img src="img/jptg.png" alt=""></div>
+          <div><div class="brand">Major Craft</div><h3>Jigpara Tungsten</h3><div class="jp">ジグパラ タングステン</div>
+            <div class="weights"><span class="w">10g</span><span class="w">14g</span><span class="w">18g</span><span class="w">24g</span><span class="w">32g</span><span class="w">40g</span><span class="w">…120g</span></div></div>
+          <div class="cols"><span>16 cores</span></div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <section class="makers">
+    <h2>Fabricantes</h2>
+    <div class="mgrid">
+      <a class="m" href="#"><b>Major Craft</b><span>14 jigs</span></a>
+      <div class="m soon"><b>Em breve</b><span>—</span></div>
+      <div class="m soon"><b>Em breve</b><span>—</span></div>
+      <div class="m soon"><b>Em breve</b><span>—</span></div>
+      <div class="m soon"><b>Em breve</b><span>—</span></div>
+      <div class="m soon"><b>Em breve</b><span>—</span></div>
+    </div>
+    <div class="how">
+      <div class="k">釣</div>
+      <div><h3>Como pescar com jigs</h3><p>Guia em construção: pesos, ações e escolha de cores.</p></div>
+      <a href="#">Ler o guia →</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Jigpedia · Imagens e dados © de cada fabricante</div></footer>
+</body>
+</html>

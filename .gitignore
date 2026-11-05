@@ -1,0 +1,15 @@
+# Arquivos temporários do Excel (aparecem enquanto a planilha está aberta)
+~$*
+
+# Dependências e builds (quando o site em Astro existir)
+node_modules/
+dist/
+.astro/
+
+# Configurações locais do Claude Code (só deste computador)
+.claude/settings.local.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

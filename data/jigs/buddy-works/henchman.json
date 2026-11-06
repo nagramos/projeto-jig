@@ -1,0 +1,441 @@
+{
+  "id": "buddy-works/henchman",
+  "slug": "henchman",
+  "manufacturer": "buddy-works",
+  "name": "Henchman",
+  "nameJa": "ヘンチマン",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 32,
+      "lengthMm": 53,
+      "widthMm": null,
+      "priceJpy": 900
+    },
+    {
+      "weightG": 42,
+      "lengthMm": 59,
+      "widthMm": null,
+      "priceJpy": 950
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "HPP",
+      "nameJa": "ハイパーピンク",
+      "name": "ハイパーピンク",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/HPP.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3861/hench_hpp.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "SBL",
+      "nameJa": "スカッシュブルー",
+      "name": "スカッシュブルー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/SBL.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3863/hench_sbl.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "WRG",
+      "nameJa": "ワイルドアカキン",
+      "name": "ワイルドアカキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/WRG.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3865/hench_wrg.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "NKT",
+      "nameJa": "逃げろカタクチ",
+      "name": "逃げろカタクチ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/NKT.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3867/hench_nkt.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "YKT",
+      "nameJa": "油断カタクチ",
+      "name": "油断カタクチ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/YKT.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3869/hench_ykt.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "BRI",
+      "nameJa": "アカハライワシ",
+      "name": "アカハライワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/BRI.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3871/hench_bri.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "ZBL",
+      "nameJa": "ゼブラブルー",
+      "name": "ゼブラブルー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/ZBL.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3873/hench_zbl.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "ZPK",
+      "nameJa": "ゼブラピンキン",
+      "name": "ゼブラピンキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/ZPK.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3875/hench_zpk.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "ZOK",
+      "nameJa": "ゼブラオレキン",
+      "name": "ゼブラオレキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/ZOK.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/4977/hench_zok.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "RDP",
+      "nameJa": "レッドパンチ",
+      "name": "レッドパンチ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/RDP.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3889/hench_rdp.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "GCB",
+      "nameJa": "ゴルチャバイト",
+      "name": "ゴルチャバイト",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/GCB.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3893/hench_gcb.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "HGO",
+      "nameJa": "腹グロオレンジ",
+      "name": "腹グロオレンジ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/HGO.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3897/hench_hgo.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "MMM",
+      "nameJa": "メロメロメロン",
+      "name": "メロメロメロン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/MMM.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/4979/hench_mmm.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "BLK",
+      "nameJa": "シルエットブラック",
+      "name": "シルエットブラック",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/BLK.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3903/hench_blk.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "FGL",
+      "nameJa": "フラッシュグロー",
+      "name": "フラッシュグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/FGL.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/4981/hench_fgl.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "PNK",
+      "nameJa": "ピンクゼブラ",
+      "name": "ピンクゼブラ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/PNK.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3911/hench_pnk.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "APG",
+      "nameJa": "アピールピンキン",
+      "name": "アピールピンキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/APG.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/3913/hench_apg.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "SKR",
+      "nameJa": "サクラグロー（ケイムラ腹グロー）",
+      "name": "サクラグロー（ケイムラ腹グロー）",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/SKR.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/4983/hench_skr.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "NMK",
+      "nameJa": "夏みかん",
+      "name": "夏みかん",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/NMK.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5005/hench_nmk.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "DTM",
+      "nameJa": "デイタイムミント",
+      "name": "デイタイムミント",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/DTM.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5197/hench_dtm.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "RSG",
+      "nameJa": "リアル背黒",
+      "name": "リアル背黒",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/RSG.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5185/hench_rsg.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "MPC",
+      "nameJa": "マットピーチ",
+      "name": "マットピーチ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/MPC.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5187/hench_mpc.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "MML",
+      "nameJa": "マットメロン",
+      "name": "マットメロン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/MML.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5189/hench_mml.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "MOR",
+      "nameJa": "マットオレンジ",
+      "name": "マットオレンジ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/MOR.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5191/hench_mor.jpg?v=1771217949058",
+      "jan": []
+    },
+    {
+      "code": "MLM",
+      "nameJa": "マットレモン",
+      "name": "マットレモン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        42
+      ],
+      "image": "/images/jigs/buddy-works/henchman/MLM.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5193/hench_mlm.jpg?v=1771217949058",
+      "jan": []
+    }
+  ],
+  "features": [
+    {
+      "ja": "｜ボディ形状",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "巻きでクワせる！\nHENCHMAN［ヘンチマン］は上下非対称形状で細かなピッチで泳ぐ「巻きジグ」として開発。形状は全長を短く、テールにかけて太くデザインされていますが、体高は絞りボリューム感を抑えてデザイン。後方重心設計は圧倒的飛距離を確保。これはただの後方重心だとテールがアクションの際、慣性がつき暴れやすく引き抵抗が大きくなりがちですが、体高を抑え、丸みを持たせた形状にすることで、水流を逃し、テールの振りを抑えました。幅広前方で水を噛むことでアクションをおこし、テールで水流を逃がします。結果、心地良い引き抵抗、早巻きでの飛び出しにくさ、細かなピッチのアクション、圧倒的な飛距離、最小クラスのサイズ感を実現しました。また一口サイズでアクションする重いジグは、ベイトが小さい時にも有効的です。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/buddy-works/henchman/HPP.webp",
+    "gallery": []
+  },
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "jrZS1ApD9Ng",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
+  "links": {
+    "manufacturer": "https://www.buddyworks.jp/product/bluerunner/henchman.html",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-06",
+  "source": {
+    "reader": "novos/buddy-works",
+    "url": "https://www.buddyworks.jp/product/bluerunner/henchman.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "id": "buddy-works/offbait",
+  "slug": "offbait",
+  "manufacturer": "buddy-works",
+  "name": "OFF BAIT",
+  "nameJa": "オフベイト",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": 68,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 68,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 35,
+      "lengthMm": 68,
+      "widthMm": null,
+      "priceJpy": 1350
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 68,
+      "widthMm": null,
+      "priceJpy": 1350
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "ZGC",
+      "nameJa": "ゼブラグリチャ",
+      "name": "ゼブラグリチャ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/ZGC.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6467/oggbait_10th_zgc.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "ZPC",
+      "nameJa": "ゼブラピンチャ",
+      "name": "ゼブラピンチャ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/ZPC.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6513/oggbait_10th_zpc.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "ZGR",
+      "nameJa": "ゼブラグリーン",
+      "name": "ゼブラグリーン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/ZGR.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6515/oggbait_10th_zgr.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "PPD",
+      "nameJa": "ピンクパンダ（ケイムラ＋グロー）",
+      "name": "ピンクパンダ（ケイムラ＋グロー）",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": true,
+      "weightsG": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/PPD.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6704/oggbait_pkm.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "NJP",
+      "nameJa": "にじいろパンプキン",
+      "name": "にじいろパンプキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": true,
+      "weightsG": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/NJP.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6710/oggbait_njp.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "RZG",
+      "nameJa": "ロイヤルゼブラグロー（グロー）",
+      "name": "ロイヤルゼブラグロー（グロー）",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": true,
+      "weightsG": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/RZG.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6716/oggbait_rzg.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "PKM",
+      "nameJa": "ピンクモンスター（ケイムラ）",
+      "name": "ピンクモンスター（ケイムラ）",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": true,
+      "weightsG": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/PKM.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6722/oggbait_ppd.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "PNF",
+      "nameJa": "ピンクナイトフィーバー",
+      "name": "ピンクナイトフィーバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": true,
+      "weightsG": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/PNF.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6724/oggbait_pnf.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "AQM",
+      "nameJa": "アクアマリン",
+      "name": "アクアマリン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/AQM.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6491/oggbait_aqm.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "MXV",
+      "nameJa": "ミックスベジタブル",
+      "name": "ミックスベジタブル",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/MXV.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6517/oggbait_mxv.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "HCP",
+      "nameJa": "派手キャンピンク",
+      "name": "派手キャンピンク",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/HCP.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6499/oggbait_hcp.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "PPG",
+      "nameJa": "ポパイグリーン",
+      "name": "ポパイグリーン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/PPG.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6503/oggbait_ppg.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "GSR",
+      "nameJa": "ゴールドサンライズ",
+      "name": "ゴールドサンライズ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/GSR.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6507/oggbait_gsr.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "PGC",
+      "nameJa": "ピンキンキャンディ",
+      "name": "ピンキンキャンディ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/PGC.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5790/oggbait_pgc.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "ZPK",
+      "nameJa": "ゼブラピンキン",
+      "name": "ゼブラピンキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/ZPK.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5798/oggbait_zpk.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "FGL",
+      "nameJa": "フラッシュグロー",
+      "name": "フラッシュグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/FGL.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5812/oggbait_fgl.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "PNK",
+      "nameJa": "ピンクゼブラ",
+      "name": "ピンクゼブラ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/PNK.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/6521/oggbait_pnk.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "RSG",
+      "nameJa": "リアル背黒",
+      "name": "リアル背黒",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/RSG.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5822/oggbait_rsg.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "MPC",
+      "nameJa": "マットピーチ",
+      "name": "マットピーチ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/MPC.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5824/oggbait_mpc.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "MOR",
+      "nameJa": "マットオレンジ",
+      "name": "マットオレンジ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/MOR.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5828/oggbait_mor.jpg?v=1789538462987",
+      "jan": []
+    },
+    {
+      "code": "MLM",
+      "nameJa": "マットレモン",
+      "name": "マットレモン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        35,
+        40
+      ],
+      "image": "/images/jigs/buddy-works/offbait/MLM.webp",
+      "sourceImage": "https://www.buddyworks.jp/_src/5830/oggbait_mim.jpg?v=1789538462987",
+      "jan": []
+    }
+  ],
+  "features": [
+    {
+      "ja": "センターバランス",
+      "pt": ""
+    },
+    {
+      "ja": "“スイッチオフ”ユラユラ油断アクション",
+      "pt": ""
+    },
+    {
+      "ja": "ミディアムスローリトリーブ推奨",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ジグでしか届かないあのエリアを、もう少しスピードを落として巻きたい\nミディアムスローから浮き上がり、そのスピードでシンキングペンシルのようなユラユラとしたアクションをさせる。スピード・レンジ・アクションが重要となるフラットゲームにおいて、センターバランスのメタルジグでしか出せない“ゾーン”を新たに手に入れた。スイッチオフ状態の油断したベイトのように泳ぐ姿は、ヒラメには恰好のエサと映る事だろう。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/buddy-works/offbait/ZGC.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.buddyworks.jp/product/flat/offbait.html",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-06",
+  "source": {
+    "reader": "novos/buddy-works",
+    "url": "https://www.buddyworks.jp/product/flat/offbait.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  }
+}

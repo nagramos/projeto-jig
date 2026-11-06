@@ -1,0 +1,339 @@
+{
+  "id": "coreman/zettai",
+  "slug": "zettai",
+  "manufacturer": "coreman",
+  "name": "Zettai",
+  "nameJa": "ゼッタイ",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 45,
+      "lengthMm": 80,
+      "widthMm": null,
+      "priceJpy": 1400
+    }
+  ],
+  "variants": [
+    "CZ-30 ZETTAI",
+    "CZ-45 ZETTAI"
+  ],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "マコイワシ",
+      "name": "マコイワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        45
+      ],
+      "image": "/images/jigs/coreman/zettai/001.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/1a177d47faf4177f7e328995b9dd369a.jpg",
+      "jan": []
+    },
+    {
+      "code": "002",
+      "nameJa": "イワシゴールド",
+      "name": "イワシゴールド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        45
+      ],
+      "image": "/images/jigs/coreman/zettai/002.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/0ec87b6f21ee75962a577df633876a03.jpg",
+      "jan": []
+    },
+    {
+      "code": "003",
+      "nameJa": "ピンクヘッド",
+      "name": "ピンクヘッド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        45
+      ],
+      "image": "/images/jigs/coreman/zettai/003.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/16d4a9be7438ef5c949e7f202b6cac88.jpg",
+      "jan": []
+    },
+    {
+      "code": "004",
+      "nameJa": "イズミジャイアン",
+      "name": "イズミジャイアン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "image": "/images/jigs/coreman/zettai/004.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/5eefa5f9b940b05d2bb6fe2947684cf4.jpg",
+      "jan": []
+    },
+    {
+      "code": "005",
+      "nameJa": "キビナゴフラッシュ",
+      "name": "キビナゴフラッシュ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "image": "/images/jigs/coreman/zettai/005.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/4d839cb39178197537ffd5e04df6dc3b.jpg",
+      "jan": []
+    },
+    {
+      "code": "006",
+      "nameJa": "グリーンピンク",
+      "name": "グリーンピンク",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "image": "/images/jigs/coreman/zettai/006.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/8fd4a5b894e3989b2421c58d3392629c.jpg",
+      "jan": []
+    },
+    {
+      "code": "007",
+      "nameJa": "チャートヘッド",
+      "name": "チャートヘッド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "image": "/images/jigs/coreman/zettai/007.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/2abb327ea6f0aa1a29c8d1e9ec45bf1c.jpg",
+      "jan": []
+    },
+    {
+      "code": "009",
+      "nameJa": "イワシハラグロー",
+      "name": "イワシハラグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        45
+      ],
+      "image": "/images/jigs/coreman/zettai/009.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/1fea0763836ce89b5ee2b2c2e46717e8.jpg",
+      "jan": []
+    },
+    {
+      "code": "010",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        45
+      ],
+      "image": "/images/jigs/coreman/zettai/010.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/61b9961f1c5716ef09eb5c58a6fd7991.jpg",
+      "jan": []
+    },
+    {
+      "code": "011",
+      "nameJa": "シルバーフラッシュ",
+      "name": "シルバーフラッシュ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        45
+      ],
+      "image": "/images/jigs/coreman/zettai/011.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/f2c890314930eff0bd72b77e6768193f.jpg",
+      "jan": []
+    },
+    {
+      "code": "012",
+      "nameJa": "ピンクイワシ",
+      "name": "ピンクイワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        45
+      ],
+      "image": "/images/jigs/coreman/zettai/012.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/2d60e97310a588ff6a8df8d8c2b02b5d.jpg",
+      "jan": []
+    },
+    {
+      "code": "015",
+      "nameJa": "ピンククラッシュホロ",
+      "name": "ピンククラッシュホロ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "image": "/images/jigs/coreman/zettai/015.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/7e78f274be75940d510121f73525932f.jpg",
+      "jan": []
+    },
+    {
+      "code": "017",
+      "nameJa": "デイグリーン",
+      "name": "デイグリーン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        45
+      ],
+      "image": "/images/jigs/coreman/zettai/017.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/4c0cda27ac4228ba6fbe1dde8fc9bed2.jpg",
+      "jan": []
+    },
+    {
+      "code": "018",
+      "nameJa": "ボラコノシロ",
+      "name": "ボラコノシロ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "image": "/images/jigs/coreman/zettai/018.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/65e9076933722e31a45f03a01a42e2ce.jpg",
+      "jan": []
+    },
+    {
+      "code": "019",
+      "nameJa": "メタイワシ",
+      "name": "メタイワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        45
+      ],
+      "image": "/images/jigs/coreman/zettai/019.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/d3db7768eafa17bc943d892770935683.jpg",
+      "jan": []
+    },
+    {
+      "code": "021",
+      "nameJa": "ブルーフラッシュ",
+      "name": "ブルーフラッシュ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "image": "/images/jigs/coreman/zettai/021.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/ca13282217ad40b4ae106096a6f99a4f.jpg",
+      "jan": []
+    },
+    {
+      "code": "023",
+      "nameJa": "コットンキャンディ",
+      "name": "コットンキャンディ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        45
+      ],
+      "image": "/images/jigs/coreman/zettai/023.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/a069e1f927a2004cdbd9a49c2eb856dc.jpg",
+      "jan": []
+    },
+    {
+      "code": "040",
+      "nameJa": "オレキンフラッシュ",
+      "name": "オレキンフラッシュ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "image": "/images/jigs/coreman/zettai/040.webp",
+      "sourceImage": "https://www.coreman.jp/wp-content/uploads/2026/07/88ca9cebfde2d6e238432356f8b9ce4e.jpg",
+      "jan": []
+    }
+  ],
+  "features": [
+    {
+      "ja": "HOOK: コアマン こだわりアシストフック Mサイズ（がまかつ社/特注品）",
+      "pt": ""
+    },
+    {
+      "ja": "RING: コアマンオリジナル #2",
+      "pt": ""
+    },
+    {
+      "ja": "ACTION①: イナズマスライドフォール",
+      "pt": ""
+    },
+    {
+      "ja": "ACTION②: イレギュラーダート",
+      "pt": ""
+    },
+    {
+      "ja": "ACTION③: 強烈フラッシング",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "人生に絶対は無いが、\nシーバスにゼッタイはある。\nシーバスデイゲームにおける最強釣法のひとつ“岸壁ジギング”に完全特化したスペシャルメタルジグです。リアクションバイトを強烈に誘うことのできる、イナズマスライドフォールとイレギュラーダート。そのアクションのキレに徹底的にこだわっています。\n\r\nより強いフラッシングを生み出すために、ボディの面を意図的に広くして、釣るためのキモをきちんとインストール。老若男女問わず、誰でもルアーを岸壁の際にフォールさせるだけで釣れる。そのレベルにまでに性能を到達させています。\n\r\nもちろん横方向へのキャスティングゲームにおいても、その効果は絶大。まずその飛距離が圧倒的なんです。フォールとシャクリを細かくコンビネーションさせることによって、広範囲のターゲットを手中に収めることが可能です。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/coreman/zettai/001.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.coreman.jp/product_lure/cz-30-zettai-2/",
+    "additional": [
+      "https://www.coreman.jp/product_lure/cz-45-zettai/"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-06",
+  "source": {
+    "reader": "novos/coreman",
+    "url": "https://www.coreman.jp/product_lure/cz-30-zettai-2/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  }
+}

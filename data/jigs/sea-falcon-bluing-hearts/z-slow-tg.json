@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "extracted",
+  "status": "reviewed",
   "sizes": [
     {
       "weightG": 5,
@@ -67,7 +67,8 @@
       "bulk2-sea-falcon-84e6c526f896"
     ],
     "reader": "manual (loja online)",
-    "fetchedAt": "2026-11-06"
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": "2026-11-06"
   },
   "notes": "A loja online mostra só a cor 01; as demais cores ficam para conferir."
 }

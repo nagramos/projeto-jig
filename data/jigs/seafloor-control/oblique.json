@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "extracted",
+  "status": "reviewed",
   "sizes": [],
   "variants": [
     "oblique R",
@@ -125,6 +125,7 @@
       "import-20261102-seafloor-control-ddaa76c137"
     ],
     "reader": "seafloor-manual",
-    "fetchedAt": "2026-11-06"
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": "2026-11-06"
   }
 }

@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "extracted",
+  "status": "reviewed",
   "sizes": [
     {
       "weightG": 60,
@@ -57,6 +57,7 @@
       "import-20261102-seafloor-control-0bfd87c4f4"
     ],
     "reader": "seafloor-manual",
-    "fetchedAt": "2026-11-06"
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": "2026-11-06"
   }
 }

@@ -6,37 +6,140 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
-      "weightG": 20,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
       "weightG": 30,
-      "lengthMm": null,
+      "lengthMm": 87.5,
       "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 40,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 50,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 990
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "GS30-001",
+      "nameJa": "ブルピンイワシ",
+      "name": "ブルピンイワシ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-suke/001.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/226/0608181713_60bf3599f1f70.png"
+    },
+    {
+      "code": "GS30-002",
+      "nameJa": "ピンク",
+      "name": "ピンク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-suke/002.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/226/0608181717_60bf359ddc1e5.png"
+    },
+    {
+      "code": "GS30-003",
+      "nameJa": "玉彩",
+      "name": "玉彩",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-suke/003.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/226/0608181722_60bf35a267095.png"
+    },
+    {
+      "code": "GS30-004",
+      "nameJa": "ボーダーブルーグロー",
+      "name": "ボーダーブルーグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-suke/004.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/226/0608181726_60bf35a6478b4.png"
+    },
+    {
+      "code": "GS30-005",
+      "nameJa": "グリピンゴールド",
+      "name": "グリピンゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-suke/005.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/226/0608181729_60bf35a9dc76f.png"
+    },
+    {
+      "code": "GS30-006",
+      "nameJa": "チャートバックオレンジベリー",
+      "name": "チャートバックオレンジベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-suke/006.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/226/0608181734_60bf35ae5f550.png"
+    },
+    {
+      "code": "GS30-007",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-suke/007.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/226/0608181737_60bf35b19e657.png"
+    },
+    {
+      "code": "GS30-008",
+      "nameJa": "背黒",
+      "name": "背黒",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-suke/008.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/226/0608181740_60bf35b4ab5b2.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/ima/gun-suke/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -57,6 +160,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-ima-d783ef10f7"
-    ]
+    ],
+    "reader": "ima-navegador",
+    "url": "https://www.ima-ams.co.jp/product/products/detail/226",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "imaには以下の4つのブランドキーワードがあります。僕たちはこの考えのもと、人やものづくりと向き合い、ブランドを構築しています。\n\nスリムロングなシルエットから繰り出す絶大な飛距離、ジグザグフォールやローリングフォールを主体とした早い沈下速度、シャクった時に繰り出す反応のよいワイドなアクションが魅力のメタルジグです。ワンピッチジャークやハイピッチジャーク等の積極的にシャクる釣りで使いやすく設計しているため、青物やシーバス狙いには特に効果絶大。",
+    "pt": ""
   }
 }

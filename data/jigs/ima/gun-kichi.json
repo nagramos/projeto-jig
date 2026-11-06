@@ -6,55 +6,155 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 5,
-      "lengthMm": null,
+      "lengthMm": 41,
       "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 7,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 12,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 20,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 30,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 40,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 50,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 770
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "GK5-101",
+      "nameJa": "イワシ",
+      "name": "イワシ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-kichi/001.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/134/GK5-101.png"
+    },
+    {
+      "code": "GK5-103",
+      "nameJa": "ピンク",
+      "name": "ピンク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-kichi/002.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/134/GK5-103.png"
+    },
+    {
+      "code": "GK5-104",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-kichi/003.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/134/GK5-104.png"
+    },
+    {
+      "code": "GK5-105",
+      "nameJa": "グリピンゴールド",
+      "name": "グリピンゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-kichi/004.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/134/GK5-105.png"
+    },
+    {
+      "code": "GK5-106",
+      "nameJa": "玉彩",
+      "name": "玉彩",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-kichi/005.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/134/GK5-106.png"
+    },
+    {
+      "code": "GK5-107",
+      "nameJa": "シラス",
+      "name": "シラス",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-kichi/006.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/134/GK5-107.png"
+    },
+    {
+      "code": "GK5-108",
+      "nameJa": "ボーダーブルーグロー",
+      "name": "ボーダーブルーグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-kichi/007.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/134/GK5-108.png"
+    },
+    {
+      "code": "GK5-109",
+      "nameJa": "ボーダーグローレインボー",
+      "name": "ボーダーグローレインボー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-kichi/008.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/134/GK5-109.png"
+    },
+    {
+      "code": "GK5-110",
+      "nameJa": "ピンクグローキャンディー",
+      "name": "ピンクグローキャンディー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-kichi/009.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/134/GK5-110.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/ima/gun-kichi/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -78,6 +178,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-ima-598c1cd329"
-    ]
+    ],
+    "reader": "ima-navegador",
+    "url": "https://www.ima-ams.co.jp/product/products/detail/134",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "imaには以下の4つのブランドキーワードがあります。僕たちはこの考えのもと、人やものづくりと向き合い、ブランドを構築しています。\n\nフォール中のランダムなスライドアクションでバーチカルジギングゲームを攻略。安定した飛距離も魅力で、もちろん青物やフラットフィッシュ狙いのキャスティングゲームにも。あらゆる状況で活躍できる万能ジグです。",
+    "pt": ""
   }
 }

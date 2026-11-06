@@ -6,25 +6,260 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
-      "weightG": 33,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
       "weightG": 40,
-      "lengthMm": null,
+      "lengthMm": 76,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1870
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "ST40-001",
+      "nameJa": "ブルーチャートシャイナー",
+      "name": "ブルーチャートシャイナー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/001.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-001.png"
+    },
+    {
+      "code": "ST40-002",
+      "nameJa": "フラッシュピンク",
+      "name": "フラッシュピンク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/002.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-002.png"
+    },
+    {
+      "code": "ST40-003",
+      "nameJa": "チャートパールレッドベリー",
+      "name": "チャートパールレッドベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/003.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-003.png"
+    },
+    {
+      "code": "ST40-004",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/004.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-004.png"
+    },
+    {
+      "code": "ST40-005",
+      "nameJa": "イバラキキャンディー",
+      "name": "イバラキキャンディー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/005.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-005.png"
+    },
+    {
+      "code": "ST40-006",
+      "nameJa": "玉彩",
+      "name": "玉彩",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/006.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-006.png"
+    },
+    {
+      "code": "ST40-007",
+      "nameJa": "グリーンピンク",
+      "name": "グリーンピンク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/007.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-007.png"
+    },
+    {
+      "code": "ST40-008",
+      "nameJa": "ブルーピンク",
+      "name": "ブルーピンク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/008.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-008.png"
+    },
+    {
+      "code": "ST40-009",
+      "nameJa": "ピンクグローキャンディー",
+      "name": "ピンクグローキャンディー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/009.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-009.png"
+    },
+    {
+      "code": "ST40-010",
+      "nameJa": "グローテイルボラ",
+      "name": "グローテイルボラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/010.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-010.png"
+    },
+    {
+      "code": "ST40-011",
+      "nameJa": "マコイワシ",
+      "name": "マコイワシ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/011.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-011.png"
+    },
+    {
+      "code": "ST40-012",
+      "nameJa": "ピンクグローストライプ",
+      "name": "ピンクグローストライプ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/012.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-012.png"
+    },
+    {
+      "code": "ST40-013",
+      "nameJa": "ゴールドキャンディー",
+      "name": "ゴールドキャンディー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/013.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-013.png"
+    },
+    {
+      "code": "ST40-014",
+      "nameJa": "MAXフラッシュ",
+      "name": "MAXフラッシュ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/014.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-014.png"
+    },
+    {
+      "code": "ST40-015",
+      "nameJa": "アカピン",
+      "name": "アカピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/015.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-015.png"
+    },
+    {
+      "code": "ST40-016",
+      "nameJa": "マグマレインボー",
+      "name": "マグマレインボー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/santis/016.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/132/ST40-016.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/ima/santis/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -43,6 +278,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-ima-675fbf7e89"
-    ]
+    ],
+    "reader": "ima-navegador",
+    "url": "https://www.ima-ams.co.jp/product/products/detail/132",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "imaには以下の4つのブランドキーワードがあります。僕たちはこの考えのもと、人やものづくりと向き合い、ブランドを構築しています。\n\nより遠く、より深く、広範囲を探ることを得意とするSantis 40。ボディ全体が大きくなっていることにより水噛みが良くなり、より大ぶりなアクションでフラットフィッシュを誘います。また、新形状のブレードを搭載することにより、重量級ながらも軽快な使用感になっています。フラットフィッシュは勿論、様々な魚種に高い効果を上げ続けています。",
+    "pt": ""
   }
 }

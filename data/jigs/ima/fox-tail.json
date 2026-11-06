@@ -6,31 +6,170 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 40,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 50,
-      "lengthMm": null,
+      "lengthMm": 90,
       "widthMm": null,
       "priceJpy": null
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "FOX30-001",
+      "nameJa": "ブルーピンク",
+      "name": "ブルーピンク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/fox-tail/001.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/217/0219204454_602fa4b6189e9.png"
+    },
+    {
+      "code": "FOX30-002",
+      "nameJa": "ピンクバック",
+      "name": "ピンクバック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/fox-tail/002.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/217/0219204458_602fa4babccaf.png"
+    },
+    {
+      "code": "FOX30-003",
+      "nameJa": "ピンクバックグロー",
+      "name": "ピンクバックグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/fox-tail/003.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/217/0219204502_602fa4be6877d.png"
+    },
+    {
+      "code": "FOX30-004",
+      "nameJa": "ブラックバック",
+      "name": "ブラックバック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/fox-tail/004.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/217/0219204506_602fa4c291018.png"
+    },
+    {
+      "code": "FOX30-005",
+      "nameJa": "グリーンバック",
+      "name": "グリーンバック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/fox-tail/005.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/217/0219204510_602fa4c6953e7.png"
+    },
+    {
+      "code": "FOX30-006",
+      "nameJa": "スモルト",
+      "name": "スモルト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/fox-tail/006.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/217/0219204514_602fa4ca3a68b.png"
+    },
+    {
+      "code": "FOX30-007",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/fox-tail/007.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/217/0219204518_602fa4ce1bb0c.png"
+    },
+    {
+      "code": "FOX30-008",
+      "nameJa": "アクアマリン",
+      "name": "アクアマリン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/fox-tail/008.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/217/0219204522_602fa4d296340.png"
+    },
+    {
+      "code": "FOX30-009",
+      "nameJa": "ブラックバックパール",
+      "name": "ブラックバックパール",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/fox-tail/009.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/217/0219204526_602fa4d60f966.png"
+    },
+    {
+      "code": "FOX30-010",
+      "nameJa": "フロリダグロー",
+      "name": "フロリダグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/fox-tail/010.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/217/0219204529_602fa4d97b9b5.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/ima/fox-tail/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -50,6 +189,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-ima-b5bf22aca6"
-    ]
+    ],
+    "reader": "ima-navegador",
+    "url": "https://www.ima-ams.co.jp/product/products/detail/217",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "imaには以下の4つのブランドキーワードがあります。僕たちはこの考えのもと、人やものづくりと向き合い、ブランドを構築しています。\n\n海アメ・海サクラ狙いのスリムシェイプメタルジグ。細身&後方重心が生み出す抜群の遠投力。浮き上がりを抑えたレンジキープ力、軽快な引き心地のウォブリングアクションで一日中投げ続けられるキャスティングジグです。3つのウェイトであらゆる状況にマッチします。",
+    "pt": ""
   }
 }

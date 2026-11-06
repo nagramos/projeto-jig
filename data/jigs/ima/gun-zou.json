@@ -6,37 +6,140 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
-      "weightG": 20,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
       "weightG": 30,
-      "lengthMm": null,
+      "lengthMm": 63.5,
       "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 40,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 50,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 990
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "GZ30-001",
+      "nameJa": "ブルピンイワシ",
+      "name": "ブルピンイワシ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-zou/001.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/229/0616120527_60c96a77b0f2d.png"
+    },
+    {
+      "code": "GZ30-002",
+      "nameJa": "ピンク",
+      "name": "ピンク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-zou/002.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/229/0616120532_60c96a7c3e19d.png"
+    },
+    {
+      "code": "GZ30-003",
+      "nameJa": "玉彩",
+      "name": "玉彩",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-zou/003.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/229/0616120535_60c96a7f84a76.png"
+    },
+    {
+      "code": "GZ30-004",
+      "nameJa": "ボーダーブルーグロー",
+      "name": "ボーダーブルーグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-zou/004.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/229/0616120539_60c96a8398e7a.png"
+    },
+    {
+      "code": "GZ30-005",
+      "nameJa": "グリピンゴールド",
+      "name": "グリピンゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-zou/005.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/229/0616120543_60c96a87a3ec2.png"
+    },
+    {
+      "code": "GZ30-006",
+      "nameJa": "チャートバックオレンジベリー",
+      "name": "チャートバックオレンジベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-zou/006.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/229/0616120547_60c96a8b5841e.png"
+    },
+    {
+      "code": "GZ30-007",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-zou/007.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/229/0616120551_60c96a8f346d5.png"
+    },
+    {
+      "code": "GZ30-008",
+      "nameJa": "背黒",
+      "name": "背黒",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/ima/gun-zou/008.webp",
+      "sourceImage": "https://www.ima-ams.co.jp/product/html/upload/save_image/product_class/229/0616120555_60c96a930625f.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/ima/gun-zou/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -57,6 +160,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-ima-96fad615b6"
-    ]
+    ],
+    "reader": "ima-navegador",
+    "url": "https://www.ima-ams.co.jp/product/products/detail/229",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "imaには以下の4つのブランドキーワードがあります。僕たちはこの考えのもと、人やものづくりと向き合い、ブランドを構築しています。\n\nファットなシルエットにより、ひらひらと落ちるゆっくりとした沈下速度と、巻いた時のワイドなアクションが魅力のスロージギング向きメタルジグです。ボトムを取ってからの「リフト&フォール」やストップ&ゴー」といったゆっくりとした使い方が適しており、サーフのフラットフィッシュや根回りでのロックフィッシュ狙いで効果てきめんです。",
+    "pt": ""
   }
 }

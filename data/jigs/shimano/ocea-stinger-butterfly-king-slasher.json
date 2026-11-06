@@ -3,18 +3,323 @@
   "slug": "ocea-stinger-butterfly-king-slasher",
   "manufacturer": "shimano",
   "name": "OCEA STINGER BUTTERFLY KING SLASHER",
-  "nameJa": null,
+  "nameJa": "オシア キングスラッシャー 120g~300g",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": 165,
+      "widthMm": null,
+      "priceJpy": 1930
+    },
+    {
+      "weightG": 135,
+      "lengthMm": 174,
+      "widthMm": null,
+      "priceJpy": 1930
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 184,
+      "widthMm": null,
+      "priceJpy": 2040
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 195,
+      "widthMm": null,
+      "priceJpy": 2150
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 203,
+      "widthMm": null,
+      "priceJpy": 2270
+    },
+    {
+      "weightG": 240,
+      "lengthMm": 215,
+      "widthMm": null,
+      "priceJpy": 2490
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 238,
+      "widthMm": null,
+      "priceJpy": 2800
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "キョウリンシルバー",
+      "name": "キョウリンSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        135,
+        150,
+        180,
+        200,
+        240,
+        300
+      ],
+      "jan": [
+        "4969363642752",
+        "4969363642783",
+        "4969363642813",
+        "4969363642844",
+        "4969363642875",
+        "4969363642905",
+        "4969363181206"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT312P00.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "010",
+      "nameJa": "キョウリンイワシ",
+      "name": "キョウリンSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        135,
+        150,
+        180,
+        200,
+        240
+      ],
+      "jan": [
+        "4969363642769",
+        "4969363642790",
+        "4969363642820",
+        "4969363642851",
+        "4969363642882",
+        "4969363642912"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT312P09.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "011",
+      "nameJa": "キョウリンピンク",
+      "name": "キョウリンPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        135,
+        150,
+        180,
+        200,
+        240
+      ],
+      "jan": [
+        "4969363642776",
+        "4969363642806",
+        "4969363642837",
+        "4969363642868",
+        "4969363642899",
+        "4969363642929"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT312P0A.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "012",
+      "nameJa": "キョウリングロー",
+      "name": "キョウリンGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        135,
+        150,
+        180,
+        200,
+        240,
+        300
+      ],
+      "jan": [
+        "4969363556165",
+        "4969363556196",
+        "4969363556233",
+        "4969363556288",
+        "4969363556318",
+        "4969363556349",
+        "4969363181213"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT312P0B.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "013",
+      "nameJa": "キョウリンアカキン",
+      "name": "キョウリンRed-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        135,
+        150,
+        180,
+        200,
+        240,
+        300
+      ],
+      "jan": [
+        "4969363556172",
+        "4969363556202",
+        "4969363556264",
+        "4969363556295",
+        "4969363556325",
+        "4969363556356",
+        "4969363181220"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT312P0C.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "014",
+      "nameJa": "キョウリングリキン",
+      "name": "キョウリンGreen-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        135,
+        150,
+        180,
+        200,
+        240
+      ],
+      "jan": [
+        "4969363556189",
+        "4969363556226",
+        "4969363556271",
+        "4969363556301",
+        "4969363556332",
+        "4969363556363"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT312P0D.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "015",
+      "nameJa": "シルバーミラー",
+      "name": "Silver Mirror",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        135,
+        150,
+        180,
+        200,
+        240,
+        300
+      ],
+      "jan": [
+        "4969363181022",
+        "4969363181053",
+        "4969363181084",
+        "4969363181114",
+        "4969363181145",
+        "4969363181176",
+        "4969363181237"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000206428.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "016",
+      "nameJa": "グローヘッドゼブラ",
+      "name": "Glow Head Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        135,
+        150,
+        180,
+        200,
+        240,
+        300
+      ],
+      "jan": [
+        "4969363181039",
+        "4969363181060",
+        "4969363181091",
+        "4969363181121",
+        "4969363181152",
+        "4969363181183",
+        "4969363181244"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000206429.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "017",
+      "nameJa": "チャートフラッシュ",
+      "name": "Chartreuse Flash",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        135,
+        150,
+        180,
+        200,
+        240
+      ],
+      "jan": [
+        "4969363181046",
+        "4969363181077",
+        "4969363181107",
+        "4969363181138",
+        "4969363181169",
+        "4969363181190"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000206430.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "hk1RFDlREKA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c5csiqav_p.html",
     "additional": [],
@@ -23,11 +328,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-7d3626445804"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c5csiqav_p.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "魅せて落とす、すばやく探る。青物攻略のパイロットジグ。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "メリハリの効いたスライドアクションで、ヒラマサ、ブリ狙いのジギングに活躍するキングスラッシャー。細身シルエットによる沈下の速さですばやく底を取り、ポイントに着いてすぐに誘いを開始できます。サーチ能力が高く、魚からの反応を早く引き出したい場面で頼りになるジグです。\n\nスライド後のフォールでは、派手なウォブリングを伴う水平フォールで魚に強くアピールします。一方で、沈下が遅くなりすぎない範囲で適度にリアからの垂直落下へ移行するため、フォールで魅せながらも底取りのしやすさを損ないにくい設計です。潮に流されすぎず、一流しの中で誘える回数を稼ぎやすいため、効率的にゲームを組み立てることができます。\n\n抜け感を高めたボディは、ジャークの強弱やロッドワークの違いにも素直に反応。スピニングタックル、ベイトタックルを問わず、ライトクラスのロッドでのコンビネーションジャークから、張りのあるロッドによるインパクト重視のクイックジャークまで幅広く対応。ジグがしっかり動き、イレギュラーなスライドでターゲットの捕食スイッチを刺激します。\n\n水深10m前後の浅場から100mラインの深場、バーチカルからドテラ流しまで対応する懐の深さも魅力です。タフコンディションやイワシなどのスモールベイトパターンでも、細身シルエットが効果を発揮します。\n\nすばやく底を取り、広くサーチ、答えを出す。\n\nキングスラッシャーは、青物攻略の起点として信頼できるパイロットジグです。\n\nそのキングスラッシャーに最重量となる300gが新登場。もちろん切れ味鋭いアクションはこれまで通り。ディープレンジや潮のきいた海域において、よりアグレッシブな攻略を可能にします。",
+    "pt": ""
   }
 }

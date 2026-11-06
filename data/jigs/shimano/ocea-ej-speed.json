@@ -3,18 +3,235 @@
   "slug": "ocea-ej-speed",
   "manufacturer": "shimano",
   "name": "OCEA EJ SPEED",
-  "nameJa": null,
+  "nameJa": "EJスピード",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 230,
+      "lengthMm": 219,
+      "widthMm": null,
+      "priceJpy": 2600
+    },
+    {
+      "weightG": 260,
+      "lengthMm": 227,
+      "widthMm": null,
+      "priceJpy": 2800
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 239,
+      "widthMm": null,
+      "priceJpy": 2950
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "キョウリンシルバー",
+      "name": "キョウリンSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4969363658739",
+        "4969363658791",
+        "4969363658852"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJV223S00.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "002",
+      "nameJa": "キョウリンマイワシ",
+      "name": "キョウリンSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4969363658746",
+        "4969363658807",
+        "4969363658869"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJV223S01.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "006",
+      "nameJa": "メッキグローイワシ",
+      "name": "メッキGlow Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4969363658784",
+        "4969363658845",
+        "4969363658906"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJV223S05.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "007",
+      "nameJa": "Aシルバー",
+      "name": "A Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4969363832399",
+        "4969363832429",
+        "4969363832450"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJV223S06.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "008",
+      "nameJa": "Aケイムラベイト",
+      "name": "A Keimura (UV) Bait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4969363832405",
+        "4969363832436",
+        "4969363832467"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJV223S07.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "009",
+      "nameJa": "Tグロピン",
+      "name": "T グロピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4969363832412",
+        "4969363832443",
+        "4969363832474"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJV223S08.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "010",
+      "nameJa": "Sブルピン",
+      "name": "S Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4969363139764",
+        "4969363139795",
+        "4969363139825"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJV223S09.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "011",
+      "nameJa": "Sグリーンゴールド",
+      "name": "S Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4969363139771",
+        "4969363139801",
+        "4969363139832"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJV223S0A.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "012",
+      "nameJa": "Sナゴナゴ",
+      "name": "S ナゴナゴ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4969363139788",
+        "4969363139818",
+        "4969363139849"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJV223S0B.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "WaUGlYnr-oM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c5cwvqaf_p.html",
     "additional": [],
@@ -23,11 +240,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-84c8b20d1263"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c5cwvqaf_p.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "スピードで喰わせる電動ジギング専用ジグに、実績の高い3色が新たに登場。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "電動ジギングならではのスピードを活かしてターゲットにアピールする専用ジグ、EJスピードに新色が登場しました。仲間入りするのはSタイプのスケールブーストを採用した3色。定番色として人気の高いSブルーピンク。濁り潮や曇天、朝夕マヅメなどのローライト時に実績の高いSグリーンゴールド。ベイトフィッシュライクなキラメキでナチュラルにアピールするSナゴナゴ。それぞれに活躍が期待される2025年バージョンの新たなカラーです。",
+    "pt": ""
   }
 }

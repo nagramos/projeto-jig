@@ -3,18 +3,257 @@
   "slug": "soare-a-jig",
   "manufacturer": "shimano",
   "name": "SOARE A-JIG",
-  "nameJa": null,
+  "nameJa": "A-ジグ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 2,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 760
+    },
+    {
+      "weightG": 3.5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 780
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 800
+    },
+    {
+      "weightG": 6.5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 820
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "005",
+      "nameJa": "Sイワシ",
+      "name": "S Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2,
+        3.5,
+        5,
+        6.5
+      ],
+      "jan": [
+        "4969363101525",
+        "4969363101563",
+        "4969363101600",
+        "4969363101648"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VSS220Q04.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "006",
+      "nameJa": "Sブルピン",
+      "name": "S Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2,
+        3.5,
+        5,
+        6.5
+      ],
+      "jan": [
+        "4969363101532",
+        "4969363101570",
+        "4969363101617",
+        "4969363101655"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VSS220Q05.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "007",
+      "nameJa": "Sアカキン",
+      "name": "S Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2,
+        3.5,
+        5,
+        6.5
+      ],
+      "jan": [
+        "4969363101549",
+        "4969363101587",
+        "4969363101624",
+        "4969363101662"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VSS220Q06.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "008",
+      "nameJa": "Sオレンジグロー",
+      "name": "S Orange Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2,
+        3.5,
+        5,
+        6.5
+      ],
+      "jan": [
+        "4969363101556",
+        "4969363101594",
+        "4969363101631",
+        "4969363101679"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VSS220Q07.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "011",
+      "nameJa": "マゼラングロー",
+      "name": "マゼランGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2,
+        3.5,
+        5,
+        6.5
+      ],
+      "jan": [
+        "4969363151940",
+        "4969363152343",
+        "4969363152244",
+        "4969363152305"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VSS220Q0A.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "012",
+      "nameJa": "リンハッコウ",
+      "name": "リンハッコウ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2,
+        3.5,
+        5,
+        6.5
+      ],
+      "jan": [
+        "4969363151957",
+        "4969363152350",
+        "4969363152251",
+        "4969363152312"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VSS220Q0B.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "013",
+      "nameJa": "Sサブマリン",
+      "name": "S サブマリン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2,
+        3.5,
+        5,
+        6.5
+      ],
+      "jan": [
+        "4969363152237",
+        "4969363152329",
+        "4969363152268",
+        "4969363152282"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VSS220Q0C.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "014",
+      "nameJa": "Aミドキン",
+      "name": "A ミドキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2,
+        3.5,
+        5,
+        6.5
+      ],
+      "jan": [
+        "4969363152367",
+        "4969363152336",
+        "4969363152275",
+        "4969363152299"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VSS220Q0D.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "9lUohP_jUG8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "5kxN4XpzY38",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "almnANTjzwM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "p9o3Le_5qss",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/lightgame/jig_vibration_blade/a155f00000c5cugqav_p.html",
     "additional": [],
@@ -23,11 +262,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-e1a2aea510e7"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/lightgame/jig_vibration_blade/a155f00000c5cugqav_p.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

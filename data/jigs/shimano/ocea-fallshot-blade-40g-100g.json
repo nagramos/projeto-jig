@@ -3,18 +3,190 @@
   "slug": "ocea-fallshot-blade-40g-100g",
   "manufacturer": "shimano",
   "name": "OCEA FALLSHOT BLADE 40g~100g",
-  "nameJa": null,
+  "nameJa": "フォールショット ブレード 40g~100g",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": 63,
+      "widthMm": null,
+      "priceJpy": 1250
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 72,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 79,
+      "widthMm": null,
+      "priceJpy": 1350
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 85,
+      "widthMm": null,
+      "priceJpy": 1400
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "SRKイワシ",
+      "name": "SRK Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363123657",
+        "4969363123718",
+        "4969363123770",
+        "4969363123596"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUW04X00.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "002",
+      "nameJa": "AZシルバー",
+      "name": "AZ Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363123664",
+        "4969363123725",
+        "4969363123787",
+        "4969363123602"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUW04X01.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "003",
+      "nameJa": "Sグリキン",
+      "name": "S Green-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363123671",
+        "4969363123732",
+        "4969363123794",
+        "4969363123619"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUW04X02.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "004",
+      "nameJa": "Sアカキン",
+      "name": "S Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363123688",
+        "4969363123749",
+        "4969363123800",
+        "4969363123626"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUW04X03.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "005",
+      "nameJa": "SRKカタクチ",
+      "name": "SRK Anchovy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363123695",
+        "4969363123756",
+        "4969363123817",
+        "4969363123633"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUW04X04.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "006",
+      "nameJa": "エッジパールゴールド",
+      "name": "Edge Pearl Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363123701",
+        "4969363123763",
+        "4969363123824",
+        "4969363123640"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUW04X05.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "yXuyG3XdC54",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/blade/a155f00000eogoqqah.html",
     "additional": [],
@@ -23,11 +195,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-1c5634deedb8"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/blade/a155f00000eogoqqah.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "高速フォールが持ち味のコンパクトシルエットジグ・フォールショットにブレードチューン登場。",
+      "pt": ""
+    },
+    {
+      "ja": "濁り潮に強いゴールドカラーには、ゴールドブレードを搭載。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "フォールスピードでリアクションバイトを誘うSLJ対応コンパクトジグ、をコンセプトに生まれたオシア フォールショット。コンパクトボディと卓越したフォールスピード、センターバランスながらも軽い引き抵抗といった特性を生かし、一部のフロントランナーたちが密かに行っていたのがブレードチューン。サワラをターゲットにしたブレードジギングで話題になっていたこのフォールショットのブレードチューンがコンプリートモデルとして誕生。パッケージから取り出すだけで、これまでシークレットベイトとされてきた高性能ブレードジグを手にすることができます。\n\nブレードのカラーはボディカラーに合わせた配色。Sアカキン、Sグリキン、エッジパールゴールドなどのゴールド系ボディには濁り潮に強いゴールドブレードを搭載。SRKイワシ、SRKカタクチ、Aブルピンには安定感に秀でたシルバーブレードを搭載。さらにブレード交換は自由自在なので、ボディカラーだけでなくブレードカラーもローテーション可能です。別売りのスケールブーストコロラドブレードでフラッシング効果アップを狙うのもおすすめ。",
+    "pt": ""
   }
 }

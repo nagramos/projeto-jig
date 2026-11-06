@@ -3,18 +3,172 @@
   "slug": "coltsniper-paraboledge",
   "manufacturer": "shimano",
   "name": "COLTSNIPER PARABOLEDGE",
-  "nameJa": null,
+  "nameJa": "パラボレッジ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": 147,
+      "widthMm": null,
+      "priceJpy": 1700
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 153,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 168,
+      "widthMm": null,
+      "priceJpy": 1850
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "SRKイワシ",
+      "name": "SRK Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363164889",
+        "4969363164759",
+        "4969363164810"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000014344.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "002",
+      "nameJa": "Sブルピン",
+      "name": "S Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363164919",
+        "4969363164766",
+        "4969363164827"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000014347.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "003",
+      "nameJa": "STフルグローチャートバック",
+      "name": "ST Full Glow Chartreuse Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363164902",
+        "4969363164773",
+        "4969363164834"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000014346.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "004",
+      "nameJa": "Sグリキン",
+      "name": "S Green-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363164926",
+        "4969363164780",
+        "4969363164841"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000014348.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "005",
+      "nameJa": "Sアカキン",
+      "name": "S Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363164872",
+        "4969363164797",
+        "4969363164858"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000014343.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "006",
+      "nameJa": "シルバーミラー",
+      "name": "Silver Mirror",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363164896",
+        "4969363164803",
+        "4969363164865"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000014345.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "fqcmO3qoOSU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/rockyshore_etc/jig/a15f900000e5lgxiaf.html",
     "additional": [],
@@ -23,11 +177,42 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-8ec20bc24b39"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/rockyshore_etc/jig/a15f900000e5lgxiaf.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ロックショアの現場で徹底的に突き詰めた、喰わせのアクション",
+      "pt": ""
+    },
+    {
+      "ja": "求めたのは、ダートからフォールへのスムーズな移行",
+      "pt": ""
+    },
+    {
+      "ja": "アングラーの意図に合わせて多彩なアクションを繰り出せる喰わせのジグ",
+      "pt": ""
+    },
+    {
+      "ja": "しっかりとした自重で、太いPEを使用するロックショアゲームに対応",
+      "pt": ""
+    },
+    {
+      "ja": "コルトスナイパー ロングとの使い分けで、高度なゲーム展開が可能に",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "コルトスナイパー パラボレッジの最大の特長は、ロックショアの現場で鍛え上げた喰わせのアクションにあります。テスト段階で、スローピッチで繰り出される左右への放物線を描くスライドアクションに青物が好反応。この実績をもとに、さらにアクションを突き詰めてできたのがパラボレッジです。また、テンポの速いワンピッチジャークでは首振りアクションを発生。ワンピッチジャークとスローピッチの組み合わせで、緩急をつけて誘うことで、さらに効果的にターゲットを誘えます。\n\nコルトスナイパー パラボレッジはその名の通り、放物線状(パラボリック)のアクションを得意とする喰わせのメタルジグです。ロッド操作によるダートアクションから、滑らかにフォールへと移行。このアクションにこだわったのは、ロックショアの現場で青物が放物線状の動きをするジグに強い反応を見せたからに他なりません。実際に得た知見を元に開発されたパラボレッジは、コアなロックショアアングラーの高い要求に応える、喰わせの新定番メタルジグです。\n\nターゲットの存在が確信できるようなシチェーションでは、アクションで誘える喰わせのジグ、コルトスナイパー パラボレッジの使用が効果的。アングラーのロッドワークに応じて繰り出される多彩なアクションで青物のバイトを誘います。例えば、スピーディなショートピッチジャークでターゲットを誘い出し、スローピッチによるワイドかつスムーズな放物線状のアクションで喰わせるといった展開も可能。アクション時にはスケールブーストによるリアルなフラッシングを発生するので、バイトチャンス向上が期待できます。\n\n太い号数のPEラインで挑むロックショアゲーム。軽量のジグでは水中での踏ん張りが効かず、ラインが風に煽られたり、潮流で流されたりで、思うようなゲーム展開が難しくなります。その点、コルトスナイパー パラボレッジのサイズは100g、120g、150gをラインナップ。強風時や潮流が速いシチュエーションでも、ラインの影響を受けにくいため、アングラーの意図に応じた、本来のアクションを演出しやすくなっています。\n\nロックショアゲームにおいて、定番的なメタルジグとして知られるコルトスナイパー ロング。スリムなロングタイプのシルエットで、キレのあるスライド幅の大きなアクションが持ち味。そのため、ターゲットから見切られにくく、バイトまで持ち込めるのが特長です。スローピッチで放物線を描く、喰わせのアクションが特長のコルトスナイパー パラボレッジと使い分けることで、より幅広いターゲットの活性に対応。また、スライドフォールを見せるコルトスナイパー ロングと、フォール姿勢の違いで使い分けるのも効果的でしょう。特性のことなる2つのジグを使い分け、よりハイレベルなロックショアゲームをお楽しみ下さい。",
+    "pt": ""
   }
 }

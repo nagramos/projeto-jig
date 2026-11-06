@@ -3,18 +3,190 @@
   "slug": "coltsniper-long",
   "manufacturer": "shimano",
   "name": "COLTSNIPER LONG",
-  "nameJa": null,
+  "nameJa": "コルトスナイパー ロング",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": 148,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 163,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 175,
+      "widthMm": null,
+      "priceJpy": 1600
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 188,
+      "widthMm": null,
+      "priceJpy": 1700
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "015",
+      "nameJa": "SRKイワシ",
+      "name": "SRK Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4969363137982",
+        "4969363138040",
+        "4969363138101",
+        "4969363138163"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJM606R0E.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "016",
+      "nameJa": "Sブルピン",
+      "name": "S Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4969363137999",
+        "4969363138057",
+        "4969363138118",
+        "4969363138170"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJM606R0F.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "017",
+      "nameJa": "STフルグローチャートバック",
+      "name": "ST Full Glow Chartreuse Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4969363138002",
+        "4969363138064",
+        "4969363138125",
+        "4969363138187"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJM606R0G.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "018",
+      "nameJa": "Sグリキン",
+      "name": "S Green-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4969363138019",
+        "4969363138071",
+        "4969363138132",
+        "4969363138194"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJM606R0H.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "019",
+      "nameJa": "Sアカキン",
+      "name": "S Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4969363138026",
+        "4969363138088",
+        "4969363138149",
+        "4969363138200"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJM606R0J.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "020",
+      "nameJa": "シルバーミラー",
+      "name": "Silver Mirror",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4969363138033",
+        "4969363138095",
+        "4969363138156",
+        "4969363138217"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJM606R0K.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "fqcmO3qoOSU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/rockyshore_etc/jig/a155f00000c5cv8qaf_p.html",
     "additional": [],
@@ -23,11 +195,46 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-e440f2c182a0"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/rockyshore_etc/jig/a155f00000c5cv8qaf_p.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "軽い力で鋭いジャークを演出。喰わせの間を演出しやすいロングジグ。",
+      "pt": ""
+    },
+    {
+      "ja": "多面構造ボディを採用。喰わせの間に際立つフラッシング効果。",
+      "pt": ""
+    },
+    {
+      "ja": "水キレ良いスリムヘッド形状を採用。重たく疲れがちな操作をもっと楽に。",
+      "pt": ""
+    },
+    {
+      "ja": "ロングジグならではの浮遊時間と喰わせの間。捕食しやすいエサを演出してヒット率を高める。",
+      "pt": ""
+    },
+    {
+      "ja": "浮遊時間の長さがもたらす効果。タフコンディション時にも高い喰わせ効果を発揮。",
+      "pt": ""
+    },
+    {
+      "ja": "ラインナップは4種類。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "「コルトスナイパー ロング」は、キレのあるスライド幅の大きなアクションを簡単に演出できるメタルジグ。水キレの良いヘッド形状とスリムボディで、軽い力でも操作しやすい設計です。ロングタイプのメタルジグはアクション後の浮遊時間が長くなるよう演出しやすく、ターゲットに対してしっかりと見せながら誘えるのがメリットのひとつ。左右非対称ボディと多面構造が生み出す高いフラッシング効果で捕食本能を刺激します。また薄さにもこだわり、キャスト時の飛行姿勢が安定しやすい形状を追求。振り抜けが軽く、長時間使っていても疲れにくいメタルジグです。\n\n「コルトスナイパー ロング」は、形状が左右非対称の多面構造になっています。そこから生じるのは高いフラッシング効果。強く複雑なフラッシングで、広範囲のターゲットに存在感をアピールしつつ、近付いてきたターゲットを惑わせるようこだわっています。\n\nこのメタルジグは、水キレの良いヘッド形状とスリムボディも特徴。ロングタイプのメタルジグは、引き抵抗が重たくなりがちですが、軽い力で操作しやすいようにこだわりました。また水キレの良いヘッド形状は、鋭いジャークを演出するためにも効果を発揮。警戒心の高いターゲットを惑わせ、見切られにくいようこだわっています。\n\nロングタイプのメタルジグのメリットは、ジャーク後のフォールで浮遊時間を長くできること。ターゲットにしっかりとメタルジグを見せながら、喰わせの間を演出できます。特に「コルトスナイパー ロング」では、ジャーク後にラインスラッグを意図的に作ることで、その喰わせの間を演出しやすい設計。フォール中はボディを揺らしながら沈むため、弱って沈んでいくベイトを演出するイメージで操作するのが、このメタルジグを使いこなすコツとなります。\n\n「コルトスナイパー ロング」は、フォール時に横へスライドするような姿勢をとるのが特徴です。この時、弱って捕食しやすい小魚を演出できます。一般的なメタルジグでは、ジャークした後のフォールですぐに下へ沈んでしまいますが、ターゲットにメタルジグをしっかりと見せて、自然な沈下姿勢で捕食本能を刺激できるのが「コルトスナイパー ロング」です。浮遊時間の長さと自然な沈下姿勢でアピールするメタルジグとなっており、その特徴はタフコンディションの状況にも高い喰わせ効果を発揮します。\n\nサイズ展開は、60g、80g、100g、120gの4種類。ショアから青物を狙う際に使用頻度の高い4種類で、釣り場の水深や風の状況などに応じて調整しやすいようになっています。",
+    "pt": ""
   }
 }

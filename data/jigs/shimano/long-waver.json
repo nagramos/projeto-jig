@@ -3,18 +3,473 @@
   "slug": "long-waver",
   "manufacturer": "shimano",
   "name": "LONG WAVER",
-  "nameJa": null,
+  "nameJa": "ロングウェーバー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": 138,
+      "widthMm": null,
+      "priceJpy": 1360
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 151,
+      "widthMm": null,
+      "priceJpy": 1470
+    },
+    {
+      "weightG": 160,
+      "lengthMm": 162,
+      "widthMm": null,
+      "priceJpy": 1700
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 175,
+      "widthMm": null,
+      "priceJpy": 1930
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 191,
+      "widthMm": null,
+      "priceJpy": 2150
+    },
+    {
+      "weightG": 290,
+      "lengthMm": 202,
+      "widthMm": null,
+      "priceJpy": 2610
+    },
+    {
+      "weightG": 320,
+      "lengthMm": 215,
+      "widthMm": null,
+      "priceJpy": 2840
+    },
+    {
+      "weightG": 350,
+      "lengthMm": 217,
+      "widthMm": null,
+      "priceJpy": 3290
+    },
+    {
+      "weightG": 400,
+      "lengthMm": 246,
+      "widthMm": null,
+      "priceJpy": 3570
+    },
+    {
+      "weightG": 500,
+      "lengthMm": 271,
+      "widthMm": null,
+      "priceJpy": 3860
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "014",
+      "nameJa": "シルバーミラー",
+      "name": "Silver Mirror",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        290,
+        320,
+        350,
+        400,
+        500
+      ],
+      "jan": [
+        "4969363141293",
+        "4969363141408",
+        "4969363141514",
+        "4969363141620",
+        "4969363141736",
+        "4969363141842",
+        "4969363141958",
+        "4969363142061",
+        "4969363142177",
+        "4969363142283"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVL10U0D.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "015",
+      "nameJa": "Sイワシ",
+      "name": "S Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        290,
+        320,
+        350,
+        400,
+        500
+      ],
+      "jan": [
+        "4969363141309",
+        "4969363141415",
+        "4969363141521",
+        "4969363141637",
+        "4969363141743",
+        "4969363141859",
+        "4969363141965",
+        "4969363142078",
+        "4969363142184",
+        "4969363142290"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVL10U0E.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "016",
+      "nameJa": "Sブルピン",
+      "name": "S Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        290,
+        320,
+        350,
+        400,
+        500
+      ],
+      "jan": [
+        "4969363141316",
+        "4969363141422",
+        "4969363141538",
+        "4969363141644",
+        "4969363141750",
+        "4969363141866",
+        "4969363141972",
+        "4969363142085",
+        "4969363142191",
+        "4969363142306"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVL10U0F.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "017",
+      "nameJa": "Sエッジグローコパー",
+      "name": "S Edge Glow Copper",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        290,
+        320,
+        350,
+        400,
+        500
+      ],
+      "jan": [
+        "4969363141323",
+        "4969363141439",
+        "4969363141545",
+        "4969363141651",
+        "4969363141767",
+        "4969363141873",
+        "4969363141989",
+        "4969363142092",
+        "4969363142207",
+        "4969363142313"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVL10U0G.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "018",
+      "nameJa": "Sアカキン",
+      "name": "S Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        290,
+        320,
+        350,
+        400,
+        500
+      ],
+      "jan": [
+        "4969363141330",
+        "4969363141446",
+        "4969363141552",
+        "4969363141668",
+        "4969363141774",
+        "4969363141880",
+        "4969363141996",
+        "4969363142108",
+        "4969363142214",
+        "4969363142320"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVL10U0H.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "019",
+      "nameJa": "Sアカキンゼブラ",
+      "name": "S Red-Gold Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        290,
+        320,
+        350,
+        400,
+        500
+      ],
+      "jan": [
+        "4969363141347",
+        "4969363141453",
+        "4969363141569",
+        "4969363141675",
+        "4969363141781",
+        "4969363141897",
+        "4969363142009",
+        "4969363142115",
+        "4969363142221",
+        "4969363142337"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVL10U0J.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "020",
+      "nameJa": "Sグリキンゼブラ",
+      "name": "S Green-Gold Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        290,
+        320,
+        350,
+        400,
+        500
+      ],
+      "jan": [
+        "4969363141354",
+        "4969363141460",
+        "4969363141576",
+        "4969363141682",
+        "4969363141798",
+        "4969363141903",
+        "4969363142016",
+        "4969363142122",
+        "4969363142238",
+        "4969363142344"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVL10U0K.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "021",
+      "nameJa": "Sゼブラグロー",
+      "name": "S Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        290,
+        320,
+        350,
+        400,
+        500
+      ],
+      "jan": [
+        "4969363141361",
+        "4969363141477",
+        "4969363141583",
+        "4969363141699",
+        "4969363141804",
+        "4969363141910",
+        "4969363142023",
+        "4969363142139",
+        "4969363142245",
+        "4969363142351"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVL10U0L.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "022",
+      "nameJa": "Sパープルシルバーゼブラグロー",
+      "name": "S Purple Silver Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        290,
+        320,
+        350,
+        400,
+        500
+      ],
+      "jan": [
+        "4969363141378",
+        "4969363141484",
+        "4969363141590",
+        "4969363141705",
+        "4969363141811",
+        "4969363141927",
+        "4969363142030",
+        "4969363142146",
+        "4969363142252",
+        "4969363142368"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVL10U0M.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "023",
+      "nameJa": "Sケイムラシルバー",
+      "name": "S Keimura (UV) Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        290,
+        320,
+        350,
+        400,
+        500
+      ],
+      "jan": [
+        "4969363141385",
+        "4969363141491",
+        "4969363141606",
+        "4969363141712",
+        "4969363141828",
+        "4969363141934",
+        "4969363142047",
+        "4969363142153",
+        "4969363142269",
+        "4969363142375"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVL10U0N.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "024",
+      "nameJa": "STフルグローチャートバック",
+      "name": "ST Full Glow Chartreuse Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        290,
+        320,
+        350,
+        400,
+        500
+      ],
+      "jan": [
+        "4969363141392",
+        "4969363141507",
+        "4969363141613",
+        "4969363141729",
+        "4969363141835",
+        "4969363141941",
+        "4969363142054",
+        "4969363142160",
+        "4969363142276",
+        "4969363142382"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVL10U0P.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "ZYNJ1CusK84",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c6dj5qan_p.html",
     "additional": [],
@@ -23,11 +478,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-9b45823aca61"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c6dj5qan_p.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "移動距離の長いスライドアクション、ロング&イレギュラーフォールでアピール。",
+      "pt": ""
+    },
+    {
+      "ja": "抜けの良さを追求した薄型ヘッド・U字アイ。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ロングウェーバーは、スロー、ライト、ハイピッチと幅広いシーンに対応するロングシルエットのバーサタイルジグ。引き抵抗は小さく、わずかな入力でスライドアクションに移行。滑走距離が長く、滞空時間の長いスライドでターゲットにアピールします。ややリアに寄せたセンターウェイト重心のため、振り幅の大きい、イレギュラー&スローフォールでターゲットを誘惑。潮流の速さをしっかり把握して、潮に馴染ませるような使い方で威力を発揮するジグです。\n\nヘビーウェイトのドテラジギングでシャクり続けるのは楽な作業ではありません。そこで少しでもジャーク時の抵抗を低減すべく、ヘッドは極力薄型に設計し、ラインアイもできるだけ小さく成形できるU字アイを採用するなど、快適な操作性を目指して設計しています。",
+    "pt": ""
   }
 }

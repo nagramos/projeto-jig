@@ -3,18 +3,422 @@
   "slug": "ocea-stinger-butterfly-tg-gatling",
   "manufacturer": "shimano",
   "name": "OCEA STINGER BUTTERFLY TG GATLING",
-  "nameJa": null,
+  "nameJa": "スティンガーバタフライ TGガトリング",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": 60,
+      "widthMm": null,
+      "priceJpy": 2050
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 73,
+      "widthMm": null,
+      "priceJpy": 2150
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 81,
+      "widthMm": null,
+      "priceJpy": 2250
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 86,
+      "widthMm": null,
+      "priceJpy": 2550
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 93,
+      "widthMm": null,
+      "priceJpy": 2650
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 100,
+      "widthMm": null,
+      "priceJpy": 2950
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "008",
+      "nameJa": "SRケイムラアジ",
+      "name": "SR Keimura (UV) Horse Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363831040",
+        "4969363831095",
+        "4969363831149",
+        "4969363831194",
+        "4969363831248",
+        "4969363831293"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT804Q07.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "009",
+      "nameJa": "SRイワシ",
+      "name": "SR Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363831057",
+        "4969363831101",
+        "4969363831156",
+        "4969363831200",
+        "4969363831255",
+        "4969363831309"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT804Q08.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "010",
+      "nameJa": "SRサバ",
+      "name": "SR Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363831064",
+        "4969363831118",
+        "4969363831163",
+        "4969363831217",
+        "4969363831262",
+        "4969363831316"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT804Q09.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "011",
+      "nameJa": "ラメグリキン",
+      "name": "Glitter Green-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363831071",
+        "4969363831125",
+        "4969363831170",
+        "4969363831224",
+        "4969363831279",
+        "4969363831323"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT804Q0A.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "012",
+      "nameJa": "ラメブルピン",
+      "name": "Glitter Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363831088",
+        "4969363831132",
+        "4969363831187",
+        "4969363831231",
+        "4969363831286",
+        "4969363831330"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT804Q0B.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "013",
+      "nameJa": "シルバーミラー",
+      "name": "Silver Mirror",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363153159",
+        "4969363153210",
+        "4969363152893",
+        "4969363153050",
+        "4969363152954",
+        "4969363153067"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT804Q0C.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "014",
+      "nameJa": "Sブルピン",
+      "name": "S Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363153166",
+        "4969363153203",
+        "4969363152909",
+        "4969363153005",
+        "4969363152978",
+        "4969363153074"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT804Q0D.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "015",
+      "nameJa": "Sグリキン",
+      "name": "S Green-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363153128",
+        "4969363153227",
+        "4969363152916",
+        "4969363153012",
+        "4969363152985",
+        "4969363153104"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT804Q0E.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "016",
+      "nameJa": "STフルグローチャートバック",
+      "name": "ST Full Glow Chartreuse Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363153173",
+        "4969363153180",
+        "4969363152923",
+        "4969363153029",
+        "4969363152992",
+        "4969363153111"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT804Q0F.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "017",
+      "nameJa": "江戸前グラデーション",
+      "name": "江戸前グラデーション",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363153142",
+        "4969363153197",
+        "4969363152930",
+        "4969363153036",
+        "4969363152961",
+        "4969363153081"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT804Q0G.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "018",
+      "nameJa": "ピンクフラッシュYOKOHAMA",
+      "name": "Pink Flash YOKOHAMA",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363153135",
+        "4969363153234",
+        "4969363152947",
+        "4969363153043",
+        "4969363152886",
+        "4969363153098"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT804Q0H.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "01T",
+      "nameJa": "フルシルバー",
+      "name": "Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363524409",
+        "4969363524485",
+        "4969363524560",
+        "4969363524645",
+        "4969363524720",
+        "4969363524805"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "06T",
+      "nameJa": "アカキンシャイナー",
+      "name": "Red-Gold シャイナー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363524423",
+        "4969363524508",
+        "4969363524584",
+        "4969363524669",
+        "4969363524744",
+        "4969363524829"
+      ],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "dVns4X-CeKs",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "EjiG3ThD2Cs",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c5cteqaf_p.html",
     "additional": [],
@@ -23,11 +427,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-2b0459ad99a3"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c5cteqaf_p.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "2025年、全サイズに新色投入。 冴え渡る光の連射。",
+      "pt": ""
+    },
+    {
+      "ja": "ナチュラルにアピールするリアル&ラメカラー。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "タングステン内蔵によるコンパクトボディとその回頭性能の高さによって、直線的かつ細かな誘いを得意とします。糸ふけを作らないリトリーブ~ハーフピッチ~ショートピッチのアクションでは、海底から直線的に逃げるベイトを演出。そのアクションはタチウオやシーバス、マダイ等さまざまな魚種に効果的です。またリアアイにブレードをセッティングした「ブレードチューン」との相性も良く、深場のブレードジギングにも使用していただきたいジグです。\n\n豊富なカラーラインナップも魅力のTGガトリング。2025年は40g~150gまでの6サイズすべてにNEWカラーを投入。内訳はシルバーミラー、Sブルピン、Sグリキン、STフルグローチャートバック、江戸前グラデーション、ピンクフラッシュYOKOHAMA の6色。このうち江戸前グラデーション、ピンクフラッシュYOKOHAMAの2色はタチウオジギング最前線からの要望を形にしたスペシャルカラー。新色投入でいっそうパワーアップした光の連射が多彩なターゲットを魅了します。\n\nカラー:江戸前グラデーション\n\nカラー:ピンクフラッシュYOKOHAMA\n\n2022年の新色コンセプトはリアルとラメの2パターン。リアルカラーは細かい鱗を特徴とするSタイプのスケールブーストをベースに、超リアル柄を施したベイトフィッシュカラー。リアルさを追求したSRイワシ、SRサバに加え、ケイムラによるアピール力も兼備したSRケイムラアジをラインナップ。ラメカラーは過度に輝きすぎない、ラメによるナチュラルアピールを狙ったカラーパターン。ラメグリキン、ラメブルピンの2色をラインナップしています。",
+    "pt": ""
   }
 }

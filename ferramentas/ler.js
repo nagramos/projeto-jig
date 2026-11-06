@@ -9,6 +9,7 @@
 // Os dados ficam marcados como "extracted" até você conferir.
 //
 // Opcional: LER_CACHE=<pasta> usa <pasta>/<modelo>.html em vez de baixar a página.
+//           LER_SEM_FOTOS=1 não baixa as fotos (o endereço fica em colors[].sourceImage).
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -54,7 +55,7 @@ for (const arq of arquivos) {
     const pastaImg = path.join(PUBLIC, 'images/jigs', FAB, jig.slug);
     let baixadas = 0;
     for (const c of d.colors) {
-      if (!c.sourceImage) continue;
+      if (!c.sourceImage || process.env.LER_SEM_FOTOS) continue;
       const nome = c.code.padStart(3, '0') + '.webp';
       try {
         await salvarImagem(c.sourceImage, path.join(pastaImg, nome));
@@ -66,7 +67,7 @@ for (const arq of arquivos) {
 
     // galeria: imagens do fabricante que mostram várias cores juntas (g01.webp, g02.webp...)
     const galeria = [];
-    for (const [i, src] of (d.galeria || []).entries()) {
+    for (const [i, src] of (process.env.LER_SEM_FOTOS ? [] : d.galeria || []).entries()) {
       const nome = `g${String(i + 1).padStart(2, '0')}.webp`;
       try {
         await salvarImagem(new URL(src.replace(/&amp;/g, '&'), url).href, path.join(pastaImg, nome));

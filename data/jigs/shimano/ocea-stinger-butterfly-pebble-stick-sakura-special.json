@@ -3,18 +3,348 @@
   "slug": "ocea-stinger-butterfly-pebble-stick-sakura-special",
   "manufacturer": "shimano",
   "name": "OCEA STINGER BUTTERFLY PEBBLE STICK SAKURA SPECIAL",
-  "nameJa": null,
+  "nameJa": "オシア ペブルスティック サクラスペシャル 100g~180g",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": 135,
+      "widthMm": null,
+      "priceJpy": 1700
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 143,
+      "widthMm": null,
+      "priceJpy": 1850
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 154,
+      "widthMm": null,
+      "priceJpy": 1950
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 162,
+      "widthMm": null,
+      "priceJpy": 1900
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ラメブルピン",
+      "name": "Glitter Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363832801",
+        "4969363832849",
+        "4969363832887"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP10T04.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "02",
+      "nameJa": "ラメグリキン",
+      "name": "Glitter Green-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363832818",
+        "4969363832856",
+        "4969363832894"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP10T05.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "03",
+      "nameJa": "Aブラック",
+      "name": "A Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363832825",
+        "4969363832863",
+        "4969363832900"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP10T06.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "04",
+      "nameJa": "Tグロピン",
+      "name": "T グロピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4969363832832",
+        "4969363832870",
+        "4969363832917"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP10T07.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "05",
+      "nameJa": "キャンディスモルト",
+      "name": "Candy スモルト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150
+      ],
+      "jan": [
+        "4969363683465",
+        "4969363683502"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP12T00.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "06",
+      "nameJa": "グロースモルト",
+      "name": "Glow スモルト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150
+      ],
+      "jan": [
+        "4969363683472",
+        "4969363683519"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP12T01.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "07",
+      "nameJa": "グリキンスモルト",
+      "name": "Green-Gold スモルト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150
+      ],
+      "jan": [
+        "4969363683489",
+        "4969363683526"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP12T02.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "08",
+      "nameJa": "アカキンスモルト",
+      "name": "Red-Gold スモルト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150
+      ],
+      "jan": [
+        "4969363683496",
+        "4969363683533"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP12T03.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "09",
+      "nameJa": "Sブルピン",
+      "name": "S Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180
+      ],
+      "jan": [
+        "4969363176431"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204944.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "10",
+      "nameJa": "Sチャート",
+      "name": "S Chartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180
+      ],
+      "jan": [
+        "4969363176448"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204945.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "11",
+      "nameJa": "Sアシメグリピン",
+      "name": "S アシメグリピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180
+      ],
+      "jan": [
+        "4969363176455"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204946.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "12",
+      "nameJa": "Sアシメピンク",
+      "name": "S アシメPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180
+      ],
+      "jan": [
+        "4969363176462"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204947.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "13",
+      "nameJa": "ダイナマイトオレンジ",
+      "name": "ダイナマイトOrange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180
+      ],
+      "jan": [
+        "4969363176479"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204948.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "14",
+      "nameJa": "ミッドナイトパープル",
+      "name": "ミッドナイトPurple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180
+      ],
+      "jan": [
+        "4969363176486"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204949.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "15",
+      "nameJa": "ナチュラルサンセット",
+      "name": "Natural サンセット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180
+      ],
+      "jan": [
+        "4969363176493"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204950.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "16",
+      "nameJa": "インパクトチャートリュース",
+      "name": "インパクトChartreuse リュース",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180
+      ],
+      "jan": [
+        "4969363176509"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204951.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "I5lq1g_-DDU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c5cyfqaf_p.html",
     "additional": [],
@@ -23,11 +353,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-2a66f6751872"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c5cyfqaf_p.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "状況を正確に判断、把握するためのバランスに優れたパイロットジグ。",
+      "pt": ""
+    },
+    {
+      "ja": "サクラマスに向けたスペシャルカラーをラインナップ。",
+      "pt": ""
+    },
+    {
+      "ja": "サクラマスジグ選びのいろは",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ぺブルスティックはフロントに重心設定されたスティックタイプのロングジグ。スローピッチからハイピッチまで対応し、幅広いターゲットに威力を発揮します。ジャーク後の横姿勢への向きやすさ、扱いやすいスライド幅、中程度の滞空時間、引き抵抗、フォールスピードといった全ての要素でバランスの取れた使いやすいジグ。フォールではホバリング、フラッシングフォール、前後スライドなど多彩な動きでアピール。状況を判断するためのパイロットジグとして大いに活躍します。\n\n色覚を持ち、カラーによって反応が変わることが知られているサクラマスに対し、開発チームが考案したスペシャルカラーは全8色。Sブルピン、Sチャート、Sアシメグリピン、Sアシメピンク、ダイナマイトオレンジ、ミッドナイトパープル、ナチュラルサンセット、インパクトチャートリュースはいずれもセンターサーディンなどに先行投入されて高い実績を挙げているものばかり。特徴的なのはナチュラル系、ハイアピール系など強弱を意識したラインナップはもちろん、全てのカラーにグローを採用していること。パーマーク、ドット、エッジなどグローの着色パターンにも変化を持たせ、見せ方に細やかな工夫が凝らされている。このこだわりこそがサクラスペシャルの真骨頂。どんな状況にも対応可能な万全のカラーラインナップで価値ある一匹との出会いを演出する。\n\nサクラマスに適したジグは数多く存在しますが、「どんな状況で使えばいい?」「どう動かせばいい?」といった疑問を持つ方も多いはず。\n\nそんな悩みに応えるべく、サクラマスジギングに精通した山本啓人が、実釣経験をもとに徹底解説!\n\nジグの選び方から使い分け、操作方法、エリアごとの攻略法まで、サクラマスを狙うためのヒントが満載です。",
+    "pt": ""
   }
 }

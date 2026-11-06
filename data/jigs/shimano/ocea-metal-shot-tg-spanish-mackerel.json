@@ -3,13 +3,140 @@
   "slug": "ocea-metal-shot-tg-spanish-mackerel",
   "manufacturer": "shimano",
   "name": "OCEA METAL SHOT TG SPANISH MACKEREL",
-  "nameJa": null,
+  "nameJa": "メタルショットTG ボートサワラ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 32,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2250
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        32
+      ],
+      "jan": [
+        "4969363849328"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUT32W00.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "002",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        32
+      ],
+      "jan": [
+        "4969363849335"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUT32W01.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "003",
+      "nameJa": "ピンクキャンディ",
+      "name": "Pink Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        32
+      ],
+      "jan": [
+        "4969363849342"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUT32W02.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "004",
+      "nameJa": "ピンクシルバー",
+      "name": "Pink Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        32
+      ],
+      "jan": [
+        "4969363849359"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUT32W03.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "005",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        32
+      ],
+      "jan": [
+        "4969363849366"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUT32W04.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "006",
+      "nameJa": "シルバーUV",
+      "name": "Silver UV",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        32
+      ],
+      "jan": [
+        "4969363849373"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUT32W05.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "007",
+      "nameJa": "ブルピンイワシ",
+      "name": "Blue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        32
+      ],
+      "jan": [
+        "4969363849380"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUT32W06.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
@@ -23,11 +150,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-ab18a64e3775"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/blade/a155f00000cpdkhqa5.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "飛距離と高いレンジキープ力を発揮する、高性能ボートサワラ用ブレードジグ。",
+      "pt": ""
+    },
+    {
+      "ja": "サワラゲームでの実績に裏付けられた、7色のカラーラインナップ。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "オシア メタルショットTG ボートサワラは、これまで多くの実績を積み上げてきたソアレ メタルショットTGをブレードチューンしたボートサワラ用ブレードジグ。やや前方寄りに重心設計されたタングステン製ボディに、ベストバランスを追求したコロラドタイプのブレードとシングルフックを標準装備。タングステン製だからこそ得られる高比重なコンパクトボディは圧倒的な飛距離を生み出し、ナブラ撃ちでは大きなアドバンテージを与えてくれます。定番パターンである高速リーリングでも浮き上がりにくく一定レンジをキープ、効率的にサワラにアピールします。速巻きしてもボディは泳ぎすぎることなくブレードだけが回転、サワラを狂わせるキラメキと振動を発生します。サワラのボートゲームで求められる諸要素を徹底追及したオシア メタルショットTG ボートサワラ。\n\nメタルショットTGのカラーラインナップは実績に裏付けられた7色。ナチュラル系の代表色、マイワシをはじめ、濁り潮に威力を発揮するグリーンGOLD、アカキン、定番のアピールカラーであるピンクシルバー、ピンクキャンディのほか、迷ったときのブルピンイワシなど多彩なバリエーションを誇ります。曇天時などにケイムラ効果で威力を発揮する、シルバーUVも加えた万全のラインナップからお選びいただけます。",
+    "pt": ""
   }
 }

@@ -3,18 +3,266 @@
   "slug": "ocea-ej-slide",
   "manufacturer": "shimano",
   "name": "OCEA EJ SLIDE",
-  "nameJa": null,
+  "nameJa": "EJスライド",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 150,
+      "lengthMm": 129,
+      "widthMm": null,
+      "priceJpy": 1810
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 145,
+      "widthMm": null,
+      "priceJpy": 2150
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 153,
+      "widthMm": null,
+      "priceJpy": 2490
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 163,
+      "widthMm": null,
+      "priceJpy": 2720
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "キョウリンシルバー",
+      "name": "キョウリンSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4969363556714",
+        "4969363557247",
+        "4969363557308",
+        "4969363558282"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVE15U00.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "002",
+      "nameJa": "キョウリンマイワシ",
+      "name": "キョウリンSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4969363556868",
+        "4969363557254",
+        "4969363557315",
+        "4969363558299"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVE15U01.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "003",
+      "nameJa": "キョウリンピンク",
+      "name": "キョウリンPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4969363556875",
+        "4969363557261",
+        "4969363558022",
+        "4969363558343"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVE15U02.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "004",
+      "nameJa": "メッキシルバー",
+      "name": "メッキSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4969363557056",
+        "4969363557278",
+        "4969363558039",
+        "4969363558657"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVE15U03.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "005",
+      "nameJa": "ハーフグローイワシ",
+      "name": "ハーフGlow Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4969363557063",
+        "4969363557285",
+        "4969363558176",
+        "4969363559432"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVE15U04.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "006",
+      "nameJa": "フルグロー",
+      "name": "Full Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4969363557070",
+        "4969363557292",
+        "4969363558183",
+        "4969363559449"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVE15U05.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "007",
+      "nameJa": "Sブルピン",
+      "name": "S Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4969363140951",
+        "4969363140982",
+        "4969363141019",
+        "4969363141040"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVE15U06.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "008",
+      "nameJa": "Sグリーンゴールド",
+      "name": "S Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4969363140968",
+        "4969363140999",
+        "4969363141026",
+        "4969363141057"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVE15U07.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "009",
+      "nameJa": "Sナゴナゴ",
+      "name": "S ナゴナゴ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4969363140975",
+        "4969363141002",
+        "4969363141033",
+        "4969363141064"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVE15U08.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "9ujg_4guSfs",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "h3NVIqORnD8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c6dixqan_p.html",
     "additional": [],
@@ -23,11 +271,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-6b6db83e3da1"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c6dixqan_p.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "潮を掴んでアピールするEJスライドに実績重視のNEWカラー登場。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "キレのあるアクションを活かし、しっかり見せてアピールする電動ジギング専用ジグ、EJスライドに、実績重視で選び抜かれた新色が登場します。Sブルーピンクはアピール系にもナチュラル系にも捉えられる人気カラー。Sグリーンゴールドは濁り潮や曇天時、朝夕マヅメといった光量の少ない状況に投入したいアピール系カラー。Sナゴナゴは晴天や澄み潮時に効果的なナチュラル系カラー。いずれのカラーもSタイプのスケールブーストを採用。控え目ながらも細かいキラメキが青物やマグロ類を魅了します。",
+    "pt": ""
   }
 }

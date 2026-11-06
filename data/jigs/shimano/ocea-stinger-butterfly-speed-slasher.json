@@ -3,18 +3,208 @@
   "slug": "ocea-stinger-butterfly-speed-slasher",
   "manufacturer": "shimano",
   "name": "OCEA STINGER BUTTERFLY SPEED SLASHER",
-  "nameJa": null,
+  "nameJa": "スティンガーバタフライ スピードスラッシャー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 150,
+      "lengthMm": 189,
+      "widthMm": null,
+      "priceJpy": 2040
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 201,
+      "widthMm": null,
+      "priceJpy": 2150
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 208,
+      "widthMm": null,
+      "priceJpy": 2270
+    },
+    {
+      "weightG": 240,
+      "lengthMm": 221,
+      "widthMm": null,
+      "priceJpy": 2490
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 238,
+      "widthMm": null,
+      "priceJpy": 2800
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "キョウリンイワシ",
+      "name": "キョウリンSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        240,
+        300
+      ],
+      "jan": [
+        "4969363554505",
+        "4969363554536",
+        "4969363554604",
+        "4969363554635",
+        "4969363555175"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT215Q00.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "011",
+      "nameJa": "キョウリンシルバー",
+      "name": "キョウリンSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        240,
+        300
+      ],
+      "jan": [
+        "4969363554512",
+        "4969363554581",
+        "4969363554611",
+        "4969363554642",
+        "4969363555182"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT215Q0A.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "012",
+      "nameJa": "キョウリンアカキン",
+      "name": "キョウリンRed-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        240,
+        300
+      ],
+      "jan": [
+        "4969363554529",
+        "4969363554598",
+        "4969363554628",
+        "4969363554659",
+        "4969363556158"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJT215Q0B.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "01T",
+      "nameJa": "フルシルバー",
+      "name": "Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        240,
+        300
+      ],
+      "jan": [
+        "4969363550446",
+        "4969363550521",
+        "4969363550606",
+        "4969363550682",
+        "4969363550767"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "09T",
+      "nameJa": "グローヘッド",
+      "name": "Glow Head",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        240,
+        300
+      ],
+      "jan": [
+        "4969363550507",
+        "4969363550583",
+        "4969363550668",
+        "4969363550743",
+        "4969363550828"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "10T",
+      "nameJa": "グローベリー",
+      "name": "Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        240,
+        300
+      ],
+      "jan": [
+        "4969363550514",
+        "4969363550590",
+        "4969363550675",
+        "4969363550750",
+        "4969363550835"
+      ],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "hk1RFDlREKA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c5ctyqav_p.html",
     "additional": [],
@@ -23,11 +213,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-a77cc92a62e1"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c5ctyqav_p.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

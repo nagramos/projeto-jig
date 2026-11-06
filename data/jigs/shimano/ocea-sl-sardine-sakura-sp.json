@@ -3,13 +3,179 @@
   "slug": "ocea-sl-sardine-sakura-sp",
   "manufacturer": "shimano",
   "name": "OCEA SL SARDINE SAKURA SP",
-  "nameJa": null,
+  "nameJa": "SLサーディン サクラスペシャル 150g~180g",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 150,
+      "lengthMm": 160,
+      "widthMm": null,
+      "priceJpy": 1480
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 170,
+      "widthMm": null,
+      "priceJpy": 1580
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "Sブルピン",
+      "name": "S Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180
+      ],
+      "jan": [
+        "4969363176271",
+        "4969363176356"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204928.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "002",
+      "nameJa": "Sチャート",
+      "name": "S Chartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180
+      ],
+      "jan": [
+        "4969363176288",
+        "4969363176363"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204929.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "003",
+      "nameJa": "Sアシメグリピン",
+      "name": "S アシメグリピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180
+      ],
+      "jan": [
+        "4969363176295",
+        "4969363176370"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204930.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "004",
+      "nameJa": "Sアシメピンク",
+      "name": "S アシメPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180
+      ],
+      "jan": [
+        "4969363176301",
+        "4969363176387"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204931.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "005",
+      "nameJa": "ダイナマイトオレンジ",
+      "name": "ダイナマイトOrange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180
+      ],
+      "jan": [
+        "4969363176318",
+        "4969363176394"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204932.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "006",
+      "nameJa": "ミッドナイトパープル",
+      "name": "ミッドナイトPurple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180
+      ],
+      "jan": [
+        "4969363176325",
+        "4969363176400"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204933.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "007",
+      "nameJa": "ナチュラルサンセット",
+      "name": "Natural サンセット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180
+      ],
+      "jan": [
+        "4969363176332",
+        "4969363176417"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204934.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "008",
+      "nameJa": "インパクトチャートリュース",
+      "name": "インパクトChartreuse リュース",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180
+      ],
+      "jan": [
+        "4969363176349",
+        "4969363176424"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000204935.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
@@ -23,11 +189,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-7683c7282b7b"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a15fp00000bjwkvqaj.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "喰わせにきく可変スライドアクション。センターバランスにこだわりあり。",
+      "pt": ""
+    },
+    {
+      "ja": "サクラマスに向けたスペシャルカラーをラインナップ。",
+      "pt": ""
+    },
+    {
+      "ja": "サクラマスジグ選びのいろは",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "SLサーディン開発のきっかけは、センターサーディンのジェネラルな動きとオールラウンドな使い勝手はそのままに、より大きいシルエット、より大きいアクションのジグの必要性が高まったことにあります。その際こだわったのはセンターバランスのままのセミロング化。それにより、同じセミロングタイプでもフロントバランスのペブルスティック、リアバランスのシックスライドとはまた違った動きと微妙な喰わせの「間」を演出することが可能になりました。また、シルエットが大きくなってもシャクリやすさは変わらず、むしろ抜けが良くなってスピニングタックルでの使用感も向上。バックスライド幅の大きさ、アクションのアピール力アップも含め、センターサーディンのすべてがひと回り大きくなったSLサーディンの真価をご体感ください。\n\nカラーは既存のサクラスペシャル全8色展開。シマノが長年にわたって蓄積してきたデータをもとに、サクラマスがとくに好むカラーパターンを厳選。定番のブルピンをはじめ、潮に馴染むナチュラル系と、視認性の高いアピール系をバランスよくラインナップ。全てのカラーにグローのアクセントを施し、サクラマスの捕食スイッチを刺激します。\n\nサクラマスに適したジグは数多く存在しますが、「どんな状況で使えばいい?」「どう動かせばいい?」といった疑問を持つ方も多いはず。\n\nそんな悩みに応えるべく、サクラマスジギングに精通した山本啓人が、実釣経験をもとに徹底解説!\n\nジグの選び方から使い分け、操作方法、エリアごとの攻略法まで、サクラマスを狙うためのヒントが満載です。",
+    "pt": ""
   }
 }

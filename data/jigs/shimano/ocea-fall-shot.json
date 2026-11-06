@@ -3,18 +3,342 @@
   "slug": "ocea-fall-shot",
   "manufacturer": "shimano",
   "name": "OCEA FALL SHOT",
-  "nameJa": null,
+  "nameJa": "フォールショット",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": 63,
+      "widthMm": null,
+      "priceJpy": 900
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 72,
+      "widthMm": null,
+      "priceJpy": 1000
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 79,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 85,
+      "widthMm": null,
+      "priceJpy": 1200
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "SRKイワシ",
+      "name": "SRK Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363103888",
+        "4969363104007",
+        "4969363104120",
+        "4969363104243"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVA04W00.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "002",
+      "nameJa": "AZシルバー",
+      "name": "AZ Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363103895",
+        "4969363104014",
+        "4969363104137",
+        "4969363104250"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVA04W01.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "003",
+      "nameJa": "SRハデイワシ",
+      "name": "SR ハデSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363103901",
+        "4969363104021",
+        "4969363104144",
+        "4969363104267"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVA04W02.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "004",
+      "nameJa": "AZブルピン",
+      "name": "AZ Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363103918",
+        "4969363104038",
+        "4969363104151",
+        "4969363104274"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVA04W03.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "005",
+      "nameJa": "Sグリキン",
+      "name": "S Green-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363103925",
+        "4969363104045",
+        "4969363104168",
+        "4969363104281"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVA04W04.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "006",
+      "nameJa": "AZグリキン",
+      "name": "AZ Green-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363103932",
+        "4969363104052",
+        "4969363104175",
+        "4969363104298"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVA04W05.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "007",
+      "nameJa": "Sアカキン",
+      "name": "S Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363103949",
+        "4969363104069",
+        "4969363104182",
+        "4969363104304"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVA04W06.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "008",
+      "nameJa": "AZアカキン",
+      "name": "AZ Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363103956",
+        "4969363104076",
+        "4969363104199",
+        "4969363104311"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVA04W07.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "009",
+      "nameJa": "Aピンギン",
+      "name": "A ピンギン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363103963",
+        "4969363104083",
+        "4969363104205",
+        "4969363104328"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVA04W08.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "010",
+      "nameJa": "STGピンギン",
+      "name": "STG ピンギン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363103970",
+        "4969363104090",
+        "4969363104212",
+        "4969363104335"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVA04W09.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "011",
+      "nameJa": "フルシルバー",
+      "name": "Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363103987",
+        "4969363104106",
+        "4969363104229",
+        "4969363104342"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVA04W0A.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "012",
+      "nameJa": "Sナゴナゴ",
+      "name": "S ナゴナゴ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4969363103994",
+        "4969363104113",
+        "4969363104236",
+        "4969363104359"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVA04W0B.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "ulduvbnwAqw",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "0Nm8RNCnLQ4",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "ai4HdBuzcpk",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000dpohmqa1.html",
     "additional": [],
@@ -23,11 +347,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-2c002ae76cbf"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000dpohmqa1.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "薄皮を1枚ずつ剝がすようにシェイプして完成したボディ形状。 目指したのは、タングステンジグに匹敵するスペック。",
+      "pt": ""
+    },
+    {
+      "ja": "SLJやマイクロベイトパターン攻略はアシストフックがキモ。 アシストフックを軽視せず、バランスを徹底的に追及。",
+      "pt": ""
+    },
+    {
+      "ja": "幅広い状況に対応する充実の12色展開。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "無駄なアクションを抑え、フォールスピードのリアクションで誘うSLJ対応コンパクトジグ...をコンセプトにボディ形状を新規デザイン。使用するアシストフックの選定に始まり、フォールスピードと引きごこちのバランスを細かく煮詰め、薄皮を1枚ずつ剥がすようなシェイビング作業を重ね、これまでに見たこともないような独自のボディシェイプに辿りつきました。シャープエッジを排除した滑らかなボディで水を受け流し、沈下時の過剰な動きを抑制。また引き感の軽いセンターバランスでありながら、重心位置をわずかにリア寄りの51:49にすることで、フォールで水平姿勢を取りつつも斜め下方にも逃げるような推進力を与えることに成功しました。シックスサイド(※1)やタングマン(※2)さえ凌駕するフォールスピードを誇り、タングマンに肉薄するショートボディを実現しています。\n\nSLJやマイクロベイト対策は、単にジグのシルエットを小さくするだけではなく、サビキのようなフックを食わせることを意識することが釣果UPの秘訣です。フォールショット開発では、まず先にアシストフックを選定。良型イサキの口にぎりぎり収まるちょっと大きめのサイズ感で、中型青物でも獲れる強度のType-LJアシストフックの装着を前提にジグ本体のバランスを追求しました。青物狙いはフロントフックのみの装着により、逃げ惑うような高速フォールでのリアクションを誘発。SLJや鯛狙いではテールフックも装着することで水抵抗を増やし、動きを抑えたナチュラルフォールを発生。スイミングも得意で、キャスト&リトリーブで広範囲を探ることも可能です。タングマン同様、結節リング、アシストフック、ジグがなるべくアクションに干渉しないよう、ラインアイとフックアイを広く設計しました。\n\nフォールショットは様々な魚種、状況に対応するため、リアルな魚を模したカラー、光のアピールが強いAカラー、ナチュラルなSカラー、グローなど幅広い組み合わせを用意。カラーや光の強弱でローテーションし、その日のストロングパターンを見つけてください。",
+    "pt": ""
   }
 }

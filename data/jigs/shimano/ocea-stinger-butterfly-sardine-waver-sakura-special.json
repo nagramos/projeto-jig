@@ -3,18 +3,184 @@
   "slug": "ocea-stinger-butterfly-sardine-waver-sakura-special",
   "manufacturer": "shimano",
   "name": "OCEA STINGER BUTTERFLY SARDINE WAVER SAKURA SPECIAL",
-  "nameJa": null,
+  "nameJa": "スティンガーバタフライ サーディンウェーバー サクラスペシャル",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": 111,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 121,
+      "widthMm": null,
+      "priceJpy": 1600
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "005",
+      "nameJa": "ラメブルピン",
+      "name": "Glitter Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130
+      ],
+      "jan": [
+        "4969363832924",
+        "4969363832962"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVS10T04.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "006",
+      "nameJa": "ラメグリキン",
+      "name": "Glitter Green-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130
+      ],
+      "jan": [
+        "4969363832931",
+        "4969363832979"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVS10T05.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "007",
+      "nameJa": "Aブラック",
+      "name": "A Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130
+      ],
+      "jan": [
+        "4969363832948",
+        "4969363832986"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVS10T06.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "008",
+      "nameJa": "Tグロピン",
+      "name": "T グロピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130
+      ],
+      "jan": [
+        "4969363832955",
+        "4969363832993"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVS10T07.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "001",
+      "nameJa": "キャンディスモルト",
+      "name": "Candy スモルト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130
+      ],
+      "jan": [
+        "4969363683588"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "002",
+      "nameJa": "グロースモルト",
+      "name": "Glow スモルト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130
+      ],
+      "jan": [
+        "4969363683595"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "003",
+      "nameJa": "グリキンスモルト",
+      "name": "Green-Gold スモルト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130
+      ],
+      "jan": [
+        "4969363683601"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "004",
+      "nameJa": "アカキンスモルト",
+      "name": "Red-Gold スモルト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130
+      ],
+      "jan": [
+        "4969363683618"
+      ],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "I5lq1g_-DDU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c5cyiqaf_p.html",
     "additional": [],
@@ -23,11 +189,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-546380892510"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000c5cyiqaf_p.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "サクラマスに照準を合わせたスペシャルカラー登場。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "安定の釣獲力を誇るぺブルスティック&サーディンウェーバーにサクラマスゲームにフォーカスしたスペシャルカラーが登場。ラメ塗装でアレンジした新たなカラーは2022年の新提案。実績絶大のブルピンをラメ仕様に仕上げたラメブルピン、定番色のひとつグリーンゴールドをラメでアレンジしたラメグリキンの2色をラインナップ。Aタイプのスケールブーストが渋い輝きを放ってアピールするAブラック。キラめく鱗模様とグローカラーの組み合わせがこれまでにないアピールを生むTグロピン。選び抜かれた4色がサクラマスシーンを席捲します。",
+    "pt": ""
   }
 }

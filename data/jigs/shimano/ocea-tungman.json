@@ -3,18 +3,301 @@
   "slug": "ocea-tungman",
   "manufacturer": "shimano",
   "name": "OCEA TUNGMAN",
-  "nameJa": null,
+  "nameJa": "タングマン",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": 68,
+      "widthMm": null,
+      "priceJpy": 2800
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 75,
+      "widthMm": null,
+      "priceJpy": 3600
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "SRKイワシ",
+      "name": "SRK Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363104366",
+        "4969363104427"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVT06W00.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "002",
+      "nameJa": "Sグリキン",
+      "name": "S Green-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363104373",
+        "4969363104434"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVT06W01.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "003",
+      "nameJa": "AZアカキン",
+      "name": "AZ Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363104380",
+        "4969363104441"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVT06W02.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "004",
+      "nameJa": "Aブルピン",
+      "name": "A Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363104397",
+        "4969363104458"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVT06W03.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "005",
+      "nameJa": "Zミラー",
+      "name": "Z Mirror",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363104403",
+        "4969363104465"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVT06W04.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "006",
+      "nameJa": "STGピンギン",
+      "name": "STG ピンギン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363104410",
+        "4969363104472"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVT06W05.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "007",
+      "nameJa": "グリキンチャートゼブラ",
+      "name": "Green-Gold Chartreuse Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363167330",
+        "4969363167583"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000016561.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "008",
+      "nameJa": "ブルーバックチャートチャート",
+      "name": "Blue Back Chartreuse Chartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363167279",
+        "4969363167606"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000016555.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "009",
+      "nameJa": "ピンクピンク",
+      "name": "Pink Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363167286",
+        "4969363167613"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000016556.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "010",
+      "nameJa": "シェルアユ",
+      "name": "シェルアユ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363167293",
+        "4969363167620"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000016557.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "011",
+      "nameJa": "シェルワカサギ",
+      "name": "シェルワカサギ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363167309",
+        "4969363167637"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000016558.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "012",
+      "nameJa": "アナンデールチャート",
+      "name": "アナンデールChartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363167316",
+        "4969363167682"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000016559.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "013",
+      "nameJa": "50:50",
+      "name": "50:50",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [
+        "4969363167323",
+        "4969363167699"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_SC000016560.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "yT4n4AhPLMw",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "0Nm8RNCnLQ4",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "ai4HdBuzcpk",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000dprbmqat.html",
     "additional": [],
@@ -23,11 +306,42 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-eaa7ef5f99e7"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000dprbmqat.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "速やかに横を向くフロントバランス。 縦移動を抑えた狭いレンジの攻略が得意。",
+      "pt": ""
+    },
+    {
+      "ja": "スケールブーストとフラットボディによる明滅。大きな目玉もバイトマーカーとしてアピール。",
+      "pt": ""
+    },
+    {
+      "ja": "SLJやマイクロベイトパターン攻略のキモ アシストフックで魚を誘うためのジグアクション。",
+      "pt": ""
+    },
+    {
+      "ja": "ただ巻きは勿論、ブレードチューンもOK。スプーンのようなフラットボディはリトリーブ系にも強い。",
+      "pt": ""
+    },
+    {
+      "ja": "多魚種対応のカラーラインナップ。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "タングマンはセンターより若干前よりに重心が位置するフロントバランス設定。小回りの利く短いボディを活かしたショートジャークが得意で、ジャーク後は速やかに横を向き、水平姿勢で一瞬漂って喰わせの間を作ったあと、スムーズにランダムフォールに移行します。縦方向の移動距離を抑えたジャークで細かくタナを刻むことが可能で、狭いレンジを集中的に攻略するのに特におすすめ。根魚、マダイなどの縦移動が苦手な魚、狭いタナに密集するイサキやタチウオの中層攻略、底に張り付くイカナゴパターンの青物などに最適です。フォールアクションのバリエーションが多いうえに、細かい明滅でアピールしてジグが勝手に魚を誘ってくれます。しかし、テクニックを駆使した緻密な演出にもしっかり対応します。\n\n明滅を意識して面を広く設けたフラットボディは、タングマンの多彩なアクションとの相性抜群。複雑な輝きを放つスケールブーストとの組み合わせにより、休みなくターゲットを誘い続けます。可能な限り大きくした特徴的な目玉も、バイトマーカーとしてアピール十分。ただ単に魚っぽい顔や形にするのではなく、フィッシュイーターから見たリアリティのあるシルエットとボリューム感、さらに十分なアピール力をも実現するこだわりのデザインです。\n\n雑食系の魚を狙うSLJやシラスなどのマイクロベイトを偏食する青物の攻略では、単にジグのシルエットを小さくするだけでは不十分。ジグそのものではなく、むしろサビキのようなフックを喰わせることを意識してください。フロントバランスのタングマンは、アシストフック装着時でも水平姿勢を長く維持し、ランダムフォールアクションでアシストフックを揺らしながら沈みます。Type-LJアシストフックとの組み合わせで、フォール時にハリを揺らし、フックシャンクの輝きで誘う絶妙のバランスを実現します。結節リング、アシストフック、ジグがなるべくアクションに干渉しないよう、タングマンはラインアイとフックアイを広く設計しました。\n\nタングマンはリトリーブ系の用途にもおすすめ。キャストを伴うSLJではリアフック装着で泳ぎが安定し、スプーンのようなウォブリングを発生。巻き速度の変化で時折スライドアクションを起こし、ターゲットにスイッチを入れます。またサワラや青物狙いのブレードチューンでは、ブレードの抵抗で過剰な泳ぎが抑えられ、軌道が安定。ハイスピードリトリーブでもボディが回転せず、しっかりアピールします。高速リトリーブ時の巻きムラでわずかにスライドするような独特のアクションも魅力です。\n\nSLJのド定番として安定した実績を誇るSホロのグリキンをはじめ、マヅメ時や濁りに強いAZアカキン、グローを強調したい場面で効果的なSTGピンギン、逆にシルエットをぼかしたいときやマイクロベイトパターンで外せないZミラー、活性の高い魚や広範囲アピールが得意なAブルピン&ケイムラフィニッシュのSRKイワシと、状況に応じた適材適所のカラー選択が可能です。これらはSLJに欠かすことのできない、厳選のカラーラインナップです。またタングマンはソルトのみならず、ビワマスやレイクトラウト狙いの淡水ジギングにも効果絶大。色を認識できるともいわれるマス類に向け、テストで好釣果が出た実績カラーを中心にアユやワカサギなど淡水のベイトをイミテートしたカラー、ナチュラルで妖艶な輝きのシェル貼りカラーも展開。これらを使い分けることでターゲットや状況にアジャストし、その日のヒットカラーを探り当ててください。",
+    "pt": ""
   }
 }

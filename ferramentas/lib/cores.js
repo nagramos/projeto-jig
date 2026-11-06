@@ -6,7 +6,7 @@ const DICIONARIO = [
   ['2TONE', '2-Tone '], ['ライブ', 'Live '], ['ダメージ', 'Damage '], ['ケイムラ', 'Keimura (UV) '], ['腹グロー', 'Belly-Glow '],
   ['セグロイワシ', 'Black-Back Sardine'], ['キャンディイワシ', 'Candy Sardine'], ['マイワシ', 'Sardine '], ['イワシ', 'Sardine '], ['カタクチ', 'Anchovy'],
   ['キビナゴ', 'Silver-Stripe Herring'], ['アジ', 'Horse Mackerel'], ['サバ', 'Mackerel'], ['タチウオ', 'Hairtail '], ['イカナゴ', 'Sand Lance '],
-  ['シラス', 'Whitebait '], ['ブルピン', 'Blue-Pink '], ['アカキン', 'Red-Gold '], ['赤金', 'Red-Gold '], ['銀ピカ', 'Shiny Silver '],
+  ['シラス', 'Whitebait '], ['ブルピン', 'Blue-Pink '], ['アカキン', 'Red-Gold '], ['グリキン', 'Green-Gold '], ['赤金', 'Red-Gold '], ['コパー', 'Copper '], ['カッパー', 'Copper '], ['バック', 'Back '], ['銀ピカ', 'Shiny Silver '],
   ['ゼブラ', 'Zebra '], ['グロー', 'Glow '], ['ピンク', 'Pink '], ['レッド', 'Red '], ['ゴールド', 'Gold '], ['ブルー', 'Blue '],
   ['グリーン', 'Green '], ['シルバー', 'Silver '], ['パープル', 'Purple '], ['ディープ', 'Deep '], ['チャート', 'Chartreuse '],
   ['キャンディ', 'Candy '], ['ダークナイト', 'Dark Knight'], ['エッジ', 'Edge '], ['ブラック', 'Black '], ['オレンジ', 'Orange '],

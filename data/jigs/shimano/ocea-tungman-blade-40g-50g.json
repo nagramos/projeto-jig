@@ -3,18 +3,154 @@
   "slug": "ocea-tungman-blade-40g-50g",
   "manufacturer": "shimano",
   "name": "OCEA TUNGMAN BLADE 40g~50g",
-  "nameJa": null,
+  "nameJa": "タングマンブレード 40g~50g",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": 60,
+      "widthMm": null,
+      "priceJpy": 2700
+    },
+    {
+      "weightG": 50,
+      "lengthMm": 62,
+      "widthMm": null,
+      "priceJpy": 2900
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "SRKイワシ",
+      "name": "SRK Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50
+      ],
+      "jan": [
+        "4969363123473",
+        "4969363123534"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUB04X00.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "002",
+      "nameJa": "Sグリキン",
+      "name": "S Green-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50
+      ],
+      "jan": [
+        "4969363123480",
+        "4969363123541"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUB04X01.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "003",
+      "nameJa": "AZアカキン",
+      "name": "AZ Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50
+      ],
+      "jan": [
+        "4969363123497",
+        "4969363123558"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUB04X02.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "004",
+      "nameJa": "Aブルピン",
+      "name": "A Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50
+      ],
+      "jan": [
+        "4969363123503",
+        "4969363123565"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUB04X03.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "005",
+      "nameJa": "SRKカタクチ",
+      "name": "SRK Anchovy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50
+      ],
+      "jan": [
+        "4969363123510",
+        "4969363123572"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUB04X04.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "006",
+      "nameJa": "エッジパールゴールド",
+      "name": "Edge Pearl Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50
+      ],
+      "jan": [
+        "4969363123527",
+        "4969363123589"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJUB04X05.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "yXuyG3XdC54",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/blade/a155f00000ds01oqar.html",
     "additional": [],
@@ -23,11 +159,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-e83034c6de43"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/blade/a155f00000ds01oqar.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "コンパクトボディのタングステンジグ・タングマンにブレードチューン登場。",
+      "pt": ""
+    },
+    {
+      "ja": "濁り潮に強いゴールドカラーには、ゴールドブレードを搭載。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "LJ・SLJ用のタングステン製コンパクトシルエットジグとして誕生したタングマン。これまでの60g、80gのラインナップに加わった40g、50gにはブレードを標準装備。タングステン素材と独自のコンパクトボディの恩恵で、ブレードを装着しながらも高速フォールと軽い引き抵抗を実現。ベイトサイズが小さいときにもその小粒なボディが威力を発揮します。遠投性能に優れる安定した飛行姿勢、一定レンジを引きやすい高比重ボディの強みを生かし、インショアでのキャスティングゲームに幅広く対応します。\n\nブレードのカラーはボディカラーに合わせた配色。AZアカキン、Sグリキン、エッジパールゴールドなどのゴールド系ボディには濁り潮に強いゴールドブレードを搭載。SRKイワシ、SRKカタクチ、Aブルピンには安定感に秀でたシルバーブレードを搭載。さらにブレード交換は自由自在なので、ボディカラーだけでなくブレードカラーもローテーション可能です。別売りのスケールブーストコロラドブレードでフラッシング効果アップを狙うのもおすすめ。",
+    "pt": ""
   }
 }

@@ -3,18 +3,214 @@
   "slug": "ocea-pebble-light",
   "manufacturer": "shimano",
   "name": "OCEA PEBBLE LIGHT",
-  "nameJa": null,
+  "nameJa": "ペブルライト",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": 92,
+      "widthMm": null,
+      "priceJpy": 1350
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 105,
+      "widthMm": null,
+      "priceJpy": 1450
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 125,
+      "widthMm": null,
+      "priceJpy": 1500
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "SRイワシ",
+      "name": "SR Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4969363851918",
+        "4969363852137",
+        "4969363852298"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP04W00.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "002",
+      "nameJa": "SRケイムラアジ",
+      "name": "SR Keimura (UV) Horse Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4969363851925",
+        "4969363852144",
+        "4969363852311"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP04W01.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "003",
+      "nameJa": "Sグリキン",
+      "name": "S Green-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4969363851932",
+        "4969363852151",
+        "4969363852342"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP04W02.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "004",
+      "nameJa": "Sゼブラグロー",
+      "name": "S Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4969363851949",
+        "4969363852168",
+        "4969363852380"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP04W03.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "005",
+      "nameJa": "STGピンギン",
+      "name": "STG ピンギン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4969363851956",
+        "4969363852175",
+        "4969363852397"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP04W04.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "006",
+      "nameJa": "Sアカキン",
+      "name": "S Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4969363851963",
+        "4969363852182",
+        "4969363852434"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP04W05.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "007",
+      "nameJa": "Sケイムラベイト",
+      "name": "S Keimura (UV) Bait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4969363851970",
+        "4969363852199",
+        "4969363852441"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP04W06.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    },
+    {
+      "code": "008",
+      "nameJa": "Sブルーグリーン",
+      "name": "S Blue Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4969363851987",
+        "4969363852236",
+        "4969363852458"
+      ],
+      "image": null,
+      "sourceImage": "https://dassets2.shimano.com/content/dam/Shimanofish/Common/Productsrelated/cg2SHIFGlobalLURE/SICPlanningProducts/SKU/SKU_5VJVP04W07.jpg/jcr:content/renditions/cq5dam.web.962.962.jpeg"
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "znIWWvqNzO8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000dprbbqat.html",
     "additional": [],
@@ -23,11 +219,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-shimano-c8a4b7f77a5f"
-    ]
+    ],
+    "reader": "shimano",
+    "url": "https://fish.shimano.com/ja-JP/product/lure/offshorejigging/jig/a155f00000dprbbqat.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ジャーク&フォール全てでベストバランスを追求したSLJゲームのバーサタイルジグ。",
+      "pt": ""
+    },
+    {
+      "ja": "ツインタイプの太くて強いアシストフックを前後に標準装備。",
+      "pt": ""
+    },
+    {
+      "ja": "スモールベイトを多彩に演出!変化に富むローテーションを叶える8色のNEWカラー。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ぺブルライトはスリットを入れた肉厚ボディをスリムに仕上げることで、抵抗の少ない操作性を実現したSLJ仕様のセミロングジグ。アクションは兄貴分のぺブルスティックを踏襲。ジャークではすばやく横を向き、レンジ変化の少ないクイックスライドを演出。ジャーク後のフォールでは弱ったベイトが漂うようにゆっくりと落ちる様子をイミテート。肉厚ボディが暴れるような過剰なフォールアクションを抑制。違和感なくターゲットに口を使わせてしまう基本性能の高いジグです。\n\nこれまでの標準装備されていたアシストフックをパワーアップ!「太くて」、「強い」をコンセプトに40g、60g、80gすべてのアイテムの前後にツインタイプのフックをセット。小型魚をメインターゲットとしながらも大型魚がヒットすることが多いSLJゲーム。不意の一発にも余裕を持ったファイトの展開が可能です。フックは平打ち形状のタタキバリでアピール力も兼備。アシストラインは絡みの少なさにこだわった素材、太さ、長さをセレクトしています。\n\nスモールベイトの鱗を模したSタイプ、リアルさを加味したSRタイプ、透過性を加えたSTタイプのスケールブーストをベースとした全8色のNEWカラーが登場。リアルベイト系のSRイワシ、SRケイムラアジにはリアルプリントを採用。マッチ・ザ・ベイトを意識した攻略に活躍します。ボトム攻略、ロックフィッシュ狙いを意識した展開に推奨したいのはグロー系のSゼブラグロー、STGピンギン。SRケイムラアジ、Sケイムラベイトは、ケイムラによるアピールを狙った攻め色です。SRイワシ、SRケイムラアジ、Sゼブラグロー、STGピンギン、Sブルーグリーンは片面がオールシルバー仕様。表裏の面による明滅効果で、さらなるアピール効果を発揮します。",
+    "pt": ""
   }
 }

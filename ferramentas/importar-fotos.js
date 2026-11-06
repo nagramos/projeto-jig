@@ -2,7 +2,7 @@
 // deixa baixar as fotos por script, como a Shimano).
 //   npm run importar:fotos -- shimano "C:\Users\voce\Downloads\fotos-shimano"
 // Para cada cor, procura na pasta um arquivo cujo nome contenha o código da foto original
-// (ex.: "SKU_5VJWA28U00" em colors[].sourceImage). Converte para WebP 800 px e grava em
+// (ex.: "SKU_5VJWA28U00" em colors[].sourceImage) ou chamado "MODELO-COM-HIFENS_<código>.jpg". Converte para WebP 800 px e grava em
 // public/images/jigs/<fabricante>/<modelo>/NNN.webp, preenchendo colors[].image.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -30,8 +30,11 @@ for (const arq of fs.readdirSync(path.join(DATA, 'jigs', FAB)).filter(f => f.end
   for (const [i, c] of jig.colors.entries()) {
     total++;
     if (c.image) { achadas++; continue; }
-    const cod = codigoDe(c.sourceImage);
-    const foto = cod && arquivos.find(f => f.toUpperCase().includes(cod.toUpperCase()));
+    // 1º pelo código da foto original (SKU_...); 2º pelo nome "MODELO-COM-HIFENS_<código da cor>.jpg"
+    const cod = c.sourceImage ? codigoDe(c.sourceImage) : null;
+    const porModelo = `${jig.name.toUpperCase().replace(/[^A-Z0-9]+/g, '-').replace(/^-|-$/g, '')}_${c.code}`.toUpperCase();
+    const foto = (cod && arquivos.find(f => f.toUpperCase().includes(cod.toUpperCase())))
+      || arquivos.find(f => f.toUpperCase().replace(/\.\w+$/, '') === porModelo);
     if (!foto) { faltando.push(`${jig.slug} #${c.code} ${c.nameJa}`); continue; }
     const nome = `${String(i + 1).padStart(3, '0')}.webp`;
     const destino = path.join(PUBLIC, 'images/jigs', FAB, jig.slug, nome);

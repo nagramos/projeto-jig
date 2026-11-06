@@ -77,7 +77,10 @@ Leitores especiais (fora de `npm run ler`):
 
 Ainda sem dados:
 
-- **Shimano** (43): o site bloqueia acessos vindos de servidores na nuvem; rodar pelo seu computador.
+- **Shimano** (43): pesos, medidas, preços e cores já lidos, mas faltam as fotos (o servidor de
+  imagens `dassets2.shimano.com` respondeu 403). O site bloqueia acessos vindos de servidores na
+  nuvem; rodar pelo seu computador. Para ler só os dados, sem baixar fotos:
+  `LER_SEM_FOTOS=1 npm run ler -- shimano`.
 - **Xesta After Burner**: a página não traz pesos nem cores.
 
 Quando a página mostra várias cores numa imagem só, as fotos entram em `images.gallery`

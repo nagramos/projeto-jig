@@ -6,12 +6,234 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 850
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 900
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1050
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1150
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "ZBL002",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-blade/ZBL002.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/cf68bdcc42899cb98bddb128e4f4c091-315x210x42x18x263x175x1776140510.jpg"
+    },
+    {
+      "code": "ZBL003",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-blade/ZBL003.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/ee5b790c89a6e8811e7b3c97ee79534c-315x210x36x22x263x175x1776140463.jpg"
+    },
+    {
+      "code": "ZBL005",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-blade/ZBL005.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/03b33e9dfbd43322ad2a3bb4939765e6-315x210x36x22x263x175x1776140496.jpg"
+    },
+    {
+      "code": "ZBL007",
+      "nameJa": "レインボーキャンディー",
+      "name": "Rainbow Candy ー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-blade/ZBL007.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/244d0fbb2fb5c3d352437b5866b038ca-315x210x39x15x263x175x1776140569.jpg"
+    },
+    {
+      "code": "ZBL008",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-blade/ZBL008.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/4a151fb7dafcf37618b677eb59d6b2e8-315x210x29x15x263x175x1776140375.jpg"
+    },
+    {
+      "code": "ZBL009",
+      "nameJa": "ZGアカキン",
+      "name": "ZG Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-blade/ZBL009.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/3c3a9255492705d73dab82a44a35115a-315x210x39x22x263x175x1776140294.jpg"
+    },
+    {
+      "code": "ZBL010",
+      "nameJa": "ZGグリーンゴールド",
+      "name": "ZG Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-blade/ZBL010.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/af34ca407676510c24144df5b46e378e-315x210x36x22x263x175x1776140315.jpg"
+    },
+    {
+      "code": "ZBL013",
+      "nameJa": "パープルゼブラグロー",
+      "name": "Purple Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-blade/ZBL013.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/a154a4ede025130c2f26dedec11cd01d-315x210x36x22x263x175x1776140448.jpg"
+    },
+    {
+      "code": "ZBL024",
+      "nameJa": "マッドピンクグローテール",
+      "name": "マッドPink Glow Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-blade/ZBL024.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/6afe2c3a6819a226872a9a605d169b8d-315x210x36x20x263x175x1776140534.jpg"
+    },
+    {
+      "code": "ZBL113",
+      "nameJa": "ピンクUVゼブラ",
+      "name": "Pink UVZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-blade/ZBL113.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/d3a96317abe2696f3407cc0478e43a89-315x210x29x15x263x175x1776140476.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/zeake/z-blade/ZBL002.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +245,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "zeake-z-blade"
-    ]
+    ],
+    "reader": "zeake",
+    "url": "https://zeake.jp/items/z-blade/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "亜鉛合金(比重6.8)という低比重素材を採用したZサーディンをベースに、ブレイドチューンモデルとして再設計したZブレイド。左右対称の円柱型ボディに改良することで、ブレイドのアピール力と操作性を高いレベルで両立しました。低比重素材とブレイドの抵抗によってフォールスピードを抑え、狙ったレンジをより丁寧にトレース。フォール中にはブレイドが回転しながら強烈なフラッシングを生み、ターゲットの捕食本能を刺激します。また、後方重心設計と空気抵抗を抑えたボディ形状により、十分な飛距離も確保。広範囲を効率よく探ることができ、高速リトリーブ時でも水面へ飛び出しにくく、安定したスイミングでレンジをキープします。青物、フラットフィッシュ、太刀魚、ロックフィッシュなど、幅広いフィッシュイーターに対応するブレイド系メタルジグです。",
+    "pt": ""
   }
 }

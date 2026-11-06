@@ -6,34 +6,186 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1000
     },
     {
       "weightG": 40,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1050
     },
     {
       "weightG": 60,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1150
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "2",
+      "nameJa": "シルバーグローテール",
+      "name": "Silver Glow Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special/002.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/250bff09dd659ac7f459249b3049c432-1.jpg"
+    },
+    {
+      "code": "3",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special/003.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/e9f3d84673ddfa1625de70c67ca31025-1.jpg"
+    },
+    {
+      "code": "4",
+      "nameJa": "ピンクシルバー",
+      "name": "Pink Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special/004.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/6b03348106fa8b70041b39781c17fea8-1.jpg"
+    },
+    {
+      "code": "5",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special/005.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/40f396db1d5f97ab559ba37894d73155-1.jpg"
+    },
+    {
+      "code": "6",
+      "nameJa": "ミドキン",
+      "name": "ミドキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special/006.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/cfd95c0bbb2a81a62f388c04a6369b96-1.jpg"
+    },
+    {
+      "code": "7",
+      "nameJa": "ピンクグロー",
+      "name": "Pink Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special/007.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/09/3e9bca28e0b91f943fce6075929a2f1a.jpg"
+    },
+    {
+      "code": "8",
+      "nameJa": "ブラックゴースト",
+      "name": "Black ゴースト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special/008.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/09/e7e4b42929fb053969c33c3496e07cad.jpg"
+    },
+    {
+      "code": "14",
+      "nameJa": "UVフラッシュレインボー",
+      "name": "UV Flash Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special/014.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2025/10/bf98421c9a8fbf2fd8071b06af28fa55.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/magbite/iwashi-jig-maki-special/002.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "D-fZZ01Y1o4",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "pqIXEPFiEl4",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://magbite.jp/8497",
     "additional": [],
@@ -42,11 +194,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-magbite-9875303bde"
-    ]
+    ],
+    "reader": "magbite",
+    "url": "https://magbite.jp/8497",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

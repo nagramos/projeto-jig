@@ -6,12 +6,185 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 3,
+      "lengthMm": 30,
+      "widthMm": null,
+      "priceJpy": 550
+    },
+    {
+      "weightG": 5,
+      "lengthMm": 33,
+      "widthMm": null,
+      "priceJpy": 550
+    },
+    {
+      "weightG": 7,
+      "lengthMm": 36,
+      "widthMm": null,
+      "priceJpy": 550
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ブルーイワシ",
+      "name": "Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-ajing-sp/001.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/29.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "グリーンイワシ",
+      "name": "Green Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-ajing-sp/002.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/37.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "オールグロー",
+      "name": "オールGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-ajing-sp/003.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/95.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "ピンクバック",
+      "name": "Pink バック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-ajing-sp/004.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1112.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-ajing-sp/005.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1211.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "タチウオ",
+      "name": "Hairtail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-ajing-sp/006.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/157.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-ajing-sp/007.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1710.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-ajing-sp/008.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/196.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "チャートCC",
+      "name": "Chartreuse CC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-ajing-sp/009.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1074.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jazz/bakucho-jig-ii-ajing-sp/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +196,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-jazz-4e312595ae13"
-    ]
+    ],
+    "reader": "jazz",
+    "url": "https://www.jazz-lure.com/product/ajing_tune",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "近年新たなターゲットとして注目されているアジ。その中にフィッシュイーター化した良型のアジがいる。 そのデカアジを捕るためのメタルジグ攻略をそのまま出来るアジパッケージがこの「爆釣JIGIIアジングSP」。 ティンメッキ仕様のトレブルフックを標準装備。 リーリングとフォールの釣りにもってこい。カラーは爆釣JIGで定評のある12色をラインナップ、ホログラムは実釣での効果の高かったバーコードホロを使用しています。\n\n爆釣JIGIIアジングSP [バクチョウジグ2 アジングスペシャル] weight:3g~7g",
+    "pt": ""
   }
 }

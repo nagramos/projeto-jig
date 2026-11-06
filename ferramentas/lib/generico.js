@@ -63,12 +63,14 @@ export function separarCodigo(txt) {
   return { code: undefined, nome: t, novo };
 }
 
-const IGNORAR = /logo|icon|ico_|banner|btn|button|arrow|spacer|blank|loading|sns|twitter|facebook|insta|youtube|line_|pagetop|map/i;
+const IGNORAR = /logo|icon|ico_|banner|btn|button|arrow|spacer|blank|loading|sns|twitter|facebook|insta|youtube|line_|pagetop|(?<![a-z])map[._-]/i;
+// legendas que não são nome de cor (títulos de artigo, chamadas)
+const NAO_E_COR = s => s.length > 30 || /[!！?？]|\bby\b|[、。]|https?:/i.test(s);
 
 /** Fotos com nome a partir de um trecho de HTML. */
 export function fotosComNome(trecho) {
   const out = [];
-  const re = /(<a\b[^>]*>\s*)?<img\b([^>]*)>([\s\S]{0,400})/gi;
+  const re = /(<a\b[^>]*>\s*)?<img\b([^>]*)>(?=([\s\S]{0,400}))/gi;
   for (const m of trecho.matchAll(re)) {
     const a = m[1] || '', attrs = m[2], depois = m[3];
     const src = (attrs.match(/\b(?:data-src|data-lazy-src|src)="([^"]+)"/i) || [])[1];
@@ -82,7 +84,7 @@ export function fotosComNome(trecho) {
       (depois.match(/^(?:\s*<\/?(?:a|p|div|span|td|tr|table|br)\b[^>]*>)*\s*<(?:figcaption|strong|span|p|div)\b[^>]*>([^<]{2,60})</i) || [])[1],
       (depois.match(/^(?:\s*<\/?[a-z][^>]*>)*\s*([^<]{2,60})</i) || [])[1],
     ].map(limpar).filter(x => x && x.length >= 2 && !/^(image|photo|画像|img)\d*$/i.test(x));
-    if (!nomes.length) continue;
+    if (!nomes.length || NAO_E_COR(nomes[0])) continue;
     out.push({ src: href && !/resize|php/i.test(href) ? href : src, nome: nomes[0] });
   }
   return out;
@@ -96,14 +98,18 @@ export function fotosComNome(trecho) {
  */
 export function lerGenerico(html, opc = {}) {
   const h = semScripts(html);
-  const sizes = opc.sizes || tamanhosDasTabelas(h);
+  let sizes = opc.sizes || tamanhosDasTabelas(h);
+  // sem tabela: "20g ¥860(¥946) 30g ¥880" no texto
+  if (!sizes.length && opc.pesosNoTexto) {
+    sizes = montarTamanhos([...limpar(h).matchAll(/(\d+(?:\.\d+)?)\s*g\s*[¥￥]\s*([\d,]+)/g)].map(m => ({ weightG: parseFloat(m[1]), priceJpy: parseInt(m[2].replace(/,/g, ''), 10) })));
+  }
   const todos = sizes.map(s => s.weightG);
 
   const reIni = opc.inicioCores || /COLOR\s*(?:CHART|LINE ?UP|VARIATION)|カラー(?:チャート|ラインナップ|バリエーション|ラインアップ)|>\s*(?:COLOR|カラー)\s*</i;
   const iCor = h.search(reIni);
   let bloco = iCor >= 0 ? h.slice(iCor) : '';
   if (bloco && opc.fimCores) { const f = bloco.slice(30).search(opc.fimCores); if (f > 0) bloco = bloco.slice(0, f + 30); }
-  else if (bloco) { const f = bloco.slice(30).search(/<footer|関連商品|RELATED|related-products|お問い合わせ/i); if (f > 0) bloco = bloco.slice(0, f + 30); }
+  else if (bloco) { const f = bloco.slice(30).search(/<footer|<aside|関連商品|関連製品|RELATED|related-products|おすすめ|お問い合わせ/i); if (f > 0) bloco = bloco.slice(0, f + 30); }
 
   // tabela cor x peso: 1ª coluna com nomes, cabeçalho com pesos
   const pesosPorCor = new Map();
@@ -118,9 +124,26 @@ export function lerGenerico(html, opc = {}) {
     }
   }
 
+  // fotos com nome: pelos atributos/legendas, ou pela sequência "nome [foto]" do texto
+  let fotos = fotosComNome(bloco);
+  if (opc.sequencia === 'nome-foto') {
+    const seq = limpar(bloco.replace(/<img\b[^>]*\b(?:data-src|data-lazy-src|src)="([^"]+)"[^>]*>/gi, (m, u) => u.startsWith('data:') ? ' ' : ` [IMG ${u}] `));
+    fotos = [...seq.matchAll(/(?<=^|\])\s*([^\[\]]{2,40}?)\s*\[IMG (\S+)\]/g)].map(m => ({
+      // tira títulos grudados antes do nome ("LINEUP カラーラインナップ マイワシ", "UVカラー #15 ...")
+      nome: m[1].replace(/^.*?(?=#\s*\d)/, '').replace(/^(?:[>»\s]|LINEUP|COLOR|カラー\S*)+/i, '').trim(),
+      src: m[2],
+    })).filter(f => f.nome);
+  }
+  if (opc.sequencia === 'foto-nome') {
+    const seq = limpar(bloco.replace(/<img\b[^>]*\b(?:data-src|data-lazy-src|src)="([^"]+)"[^>]*>/gi, (m, u) => u.startsWith('data:') ? ' ' : ` [IMG ${u}] `));
+    fotos = [...seq.matchAll(/\[IMG (\S+)\](?:\s*\[IMG \S+\])*\s*(?:NEW\s*)?([^\[\]]{2,40}?)\s*(?=\[IMG|$)/g)]
+      .map(m => ({ src: m[1], nome: m[2].trim() })).filter(f => f.nome && !IGNORAR.test(f.src));
+  }
+  if (opc.fotoGrande) fotos = fotos.map(f => ({ ...f, src: f.src.replace(/-\d+x\d+(\.\w+)(\?.*)?$/, '$1') }));
+
   const vistos = new Set();
   const itens = [];
-  for (const f of fotosComNome(bloco)) {
+  for (const f of fotos) {
     if (opc.filtroFoto && !opc.filtroFoto(f.src, f.nome)) continue;
     let { code, nome, novo } = separarCodigo(f.nome);
     if (/^(weight|size|spec|color|colour|カラー|サイズ|ウエイト)$/i.test(nome)) continue;

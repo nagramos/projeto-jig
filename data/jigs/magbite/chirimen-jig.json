@@ -6,34 +6,176 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 1,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 610
     },
     {
       "weightG": 2,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 610
     },
     {
       "weightG": 3,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 610
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ターゲット: アジ / メバル / 五目対応 /",
+      "name": "ターゲット: Horse Mackerel / メバル / 五目対応 /",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        2,
+        3
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/chirimen-jig/001.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/feature-mbj04.jpg"
+    },
+    {
+      "code": "_レーザーイワシ",
+      "nameJa": "_レーザーイワシ",
+      "name": "_レーザーSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        2,
+        3
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/chirimen-jig/_レーザーイワシ.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/7efbab82893fe7d86c58df41385ecd9b.jpg"
+    },
+    {
+      "code": "_ブルピン",
+      "nameJa": "_ブルピン",
+      "name": "_Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        2,
+        3
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/chirimen-jig/_ブルピン.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/0e0e88f11fcb393375b8844de17721cd.jpg"
+    },
+    {
+      "code": "_アカラメゴールド",
+      "nameJa": "_アカラメゴールド",
+      "name": "_アカGlitter Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        2,
+        3
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/chirimen-jig/_アカラメゴールド.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/191d0785985cc6a1f1406bc8f23d8162.jpg"
+    },
+    {
+      "code": "_シルバースポットグロー",
+      "nameJa": "_シルバースポットグロー",
+      "name": "_Silver スポットGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        2,
+        3
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/chirimen-jig/_シルバースポットグロー.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/f43823bff5ee2efea68b8871d41ff620.jpg"
+    },
+    {
+      "code": "_チャートスポットグロー",
+      "nameJa": "_チャートスポットグロー",
+      "name": "_Chartreuse スポットGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        2,
+        3
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/chirimen-jig/_チャートスポットグロー.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/6dcde17dce7d050b074a0e4f4b5e668f.jpg"
+    },
+    {
+      "code": "_ピンクヒレグロー",
+      "nameJa": "_ピンクヒレグロー",
+      "name": "_Pink ヒレGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        2,
+        3
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/chirimen-jig/_ピンクヒレグロー.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/43e43b9d1a3e1132e486b86889f8af54.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/magbite/chirimen-jig/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "B25GVXe_ZWc",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "__boclqO1yI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "5Gd29zaMvm8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://magbite.jp/5612",
     "additional": [],
@@ -42,11 +184,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-magbite-be8f2c3caa"
-    ]
+    ],
+    "reader": "magbite",
+    "url": "https://magbite.jp/5612",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ブレードが生む抑力でスローリトリーブでもレンジキープが可能なのでとても操作しやすく、ライトゲームタックルにぴったりのアイテムです。",
+    "pt": ""
   }
 }

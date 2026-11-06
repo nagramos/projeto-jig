@@ -6,58 +6,424 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 900
     },
     {
       "weightG": 50,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1100
     },
     {
       "weightG": 75,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1300
     },
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1600
     },
     {
       "weightG": 130,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1700
     },
     {
       "weightG": 160,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1800
     },
     {
       "weightG": 200,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/001.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/crazyocean/images/item/flash/i-Img02-02.jpg"
+    },
+    {
+      "code": "2",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/002.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/crazyocean/images/item/flash/i-Img02-03.jpg"
+    },
+    {
+      "code": "3",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/003.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/crazyocean/images/item/flash/i-Img02-04.jpg"
+    },
+    {
+      "code": "4",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/004.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/crazyocean/images/item/flash/i-Img02-05.jpg"
+    },
+    {
+      "code": "5",
+      "nameJa": "ゼブラ",
+      "name": "Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/005.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/crazyocean/images/item/flash/i-Img02-06.jpg"
+    },
+    {
+      "code": "6",
+      "nameJa": "オールシルバー",
+      "name": "オールSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/006.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/crazyocean/images/item/flash/i-Img02-07.jpg"
+    },
+    {
+      "code": "7",
+      "nameJa": "ミドキン",
+      "name": "ミドキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/007.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/crazyocean/images/item/flash/i-Img02-08.jpg"
+    },
+    {
+      "code": "8",
+      "nameJa": "メッキアカキン",
+      "name": "メッキRed-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/008.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/crazyocean/images/item/flash/i-Img02-09.jpg"
+    },
+    {
+      "code": "9",
+      "nameJa": "メッキゼブラ",
+      "name": "メッキZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/009.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflash/i-Img02-10.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "ゼブライワシ",
+      "name": "Zebra Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/010.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflash/i-Img02-11.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "ゼブラピンク",
+      "name": "Zebra Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/011.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflash/i-Img02-12.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "ゼブラアカキン",
+      "name": "Zebra Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/012.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflash/i-Img02-13.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "生オキアミ",
+      "name": "生オキアミ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/013.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflash/i-Img02-14.jpg"
+    },
+    {
+      "code": "14",
+      "nameJa": "ボイルオキアミ",
+      "name": "ボイルオキアミ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/014.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2018/06/0611fe56c1cfabbeb0bfc30ff9250682.jpg"
+    },
+    {
+      "code": "15",
+      "nameJa": "ケイムラゼブラ",
+      "name": "Keimura (UV) Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/015.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2018/06/186d6ee88cfb9fd051294130c2f83ab0.jpg"
+    },
+    {
+      "code": "16",
+      "nameJa": "ゼブラミドキン",
+      "name": "Zebra ミドキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        50,
+        75,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash/016.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2018/06/ca2a94fe680508e29a1d32ca2c9521f7.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/crazy-ocean/ocean-flash/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "e4sZJdqI0js",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "JU2wuY_uFQ8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "JJ4lTGmmASE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "Caz6qvuDdmI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://crazy-ocean.com/itemlist/オーシャンフラッシュ",
     "additional": [],
@@ -66,11 +432,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-crazy-ocean-213f3a3eaa"
-    ]
+    ],
+    "reader": "crazy-ocean",
+    "url": "https://crazy-ocean.com/itemlist/オーシャンフラッシュ",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "このジグの特徴をもっとも表しているのは、スクリューカット。 独特の形状によりこのジグは動きに回転を伴う。 はたして早巻きで回転するジグなど、釣れるのだろうか。\n\nそのような疑問が生じるジグなのだが、よく考えてみると回転で釣果につながるルアーは意外と多い。例えば、スピナーやスピナーベイト。だが、それ以上に威力を発揮する回転系のルアーと言えば漁師が使用する弓角である。漁獲を得るプロともいえる漁師が使用するだけあって、その効果は絶大である。 そんな、弓角の特徴を取り入れたともいえるジグ。それがオーシャンフラッシュである。\n\nさらに、オーシャンフラッシュの威力はそれだけに止まらない。 フォールの際には非常に多彩なパターンでアクションする。むしろ、毎回同じフォールアクションをさせる方が難しいくらいである。このように滞空時間の長い多彩なアクションを見せるが故に、ターゲットから見切られにくく、またいずれかのアクションがターゲットの琴線に触れ、更に滞空時間の長さがフォールでのバイトに繋がるのである。\n\nまた、スクリューカットが故、距離の短い入力でジグが横に向きやすく、ヒットチャンスを生みやすい。タダ巻きでもテールを振るので、ミノーライクな演出が可能。回転するかしないかギリギリのスピードで巻くと、イレギュラーアクションを意識的に演出する事もできる。など、特徴がはっきりしているだけに、使い方次第でいろんな状況を打破することが出来るのである。",
+    "pt": ""
   }
 }

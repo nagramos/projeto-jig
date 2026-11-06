@@ -6,12 +6,195 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/001.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/120.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "ブルーイワシ",
+      "name": "Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/002.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/26.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "グリーンイワシ",
+      "name": "Green Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/003.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/34.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "オールグロー",
+      "name": "オールGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/004.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/94.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "ピンクバック",
+      "name": "Pink バック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/005.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1110.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/006.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/126.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/007.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/176.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/008.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/186.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "チャートバック",
+      "name": "Chartreuse バック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/009.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/195.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "オールレッド",
+      "name": "オールRed",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/010.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/101.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/011.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/102.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "レッドゴールド腹側",
+      "name": "Red Gold 腹側",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/012.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/102_2.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "ナイトレッドピンク",
+      "name": "ナイトRed Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/013.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/103.jpg"
+    },
+    {
+      "code": "14",
+      "nameJa": "ナイトレッドピンク腹側",
+      "name": "ナイトRed Pink 腹側",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-semilong/014.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/103_2.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jazz/bakucho-jig-semilong/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +206,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-jazz-0679bf459ede"
-    ]
+    ],
+    "reader": "jazz",
+    "url": "https://www.jazz-lure.com/product/semilong",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "その名のとおり「爆釣JIG」と「爆釣JIGロング」の中間的なシルエットのセミロングが登場。 リアバランスのボディーに基本カラー9色+夜ブリ設定のカラーを3色設定! ※本商品は 受注生産 となります。御注文の際は余裕をもって御注文ください。\n\n爆釣JIGセミロング [バクチョウジグ セミロング] BJ380SL length:220mm weight:380g",
+    "pt": ""
   }
 }

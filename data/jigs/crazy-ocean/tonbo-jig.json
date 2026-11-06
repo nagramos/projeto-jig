@@ -6,40 +6,110 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 250,
-      "lengthMm": null,
+      "lengthMm": 190,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2500
     },
     {
       "weightG": 300,
-      "lengthMm": null,
+      "lengthMm": 205,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2700
     },
     {
       "weightG": 350,
-      "lengthMm": null,
+      "lengthMm": 215,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2900
     },
     {
       "weightG": 400,
-      "lengthMm": null,
+      "lengthMm": 227,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3100
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ケイムラゼブラ ※ケイムラ塗装は裏面のみ",
+      "name": "Keimura (UV) Zebra ※Keimura (UV) 塗装は裏面のみ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/tonbo-jig/001.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2022/01/39d79e6359e43bf87a6061dd4bbaea26.jpg"
+    },
+    {
+      "code": "2",
+      "nameJa": "グローゼブラ ※グロー塗装は裏面のみ",
+      "name": "Glow Zebra ※Glow 塗装は裏面のみ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/tonbo-jig/002.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2022/01/3d12ee1b7dc49d64655dffc087670a1e.jpg"
+    },
+    {
+      "code": "3",
+      "nameJa": "グローヘッド(ブルー夜光)",
+      "name": "Glow Head (Blue Glow )",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/tonbo-jig/003.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2022/01/6e9841898411b116eceb7767f2c31586.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/crazy-ocean/tonbo-jig/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "DbpFdPUE9cQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "Caz6qvuDdmI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://crazy-ocean.com/itemlist/トンボジグ",
     "additional": [],
@@ -48,11 +118,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-crazy-ocean-a175c95e30"
-    ]
+    ],
+    "reader": "crazy-ocean",
+    "url": "https://crazy-ocean.com/itemlist/トンボジグ",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "通称トンジギと呼ばれる、三重沖を中心とした冬期のジギング。 それは、ビンナガが回遊してくる潮目を中心に想定のタナでひたすらジグを動かし続ける過酷な釣りである。\n\nジグをしゃくり続けるのはジギングなら全て同じであるのになぜ『過酷』と表現したか、それはトンジギを行う環境による。 水深500m以上のポイントで、タナは通常100m前後、時には200mを超える。そして季節風により船が1ノット以上で流れる事も珍しくない。 そのような状況で想定のタナへジグを入れていくには、風や潮流に負けない重量のジグを使用する必要がある。\n\nターゲットが回遊してくるタイミングにそのタナでジグが泳いでいることが最も重要な要素となる。 何時廻ってくるかも知れないそのタイミングまで、ひたすらジグを動かし続ける事、それが最重要課題であるのだ。\n\nもちろん、船長は魚探でそのタイミングとなるべきヒントを常に教えてくれるのだが、魚探に反応が合ってからジグを投入していては到底間に合うはずもない。故にジグに求められる性能は自然と決まってくるのである。",
+    "pt": ""
   }
 }

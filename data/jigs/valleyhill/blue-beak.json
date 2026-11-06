@@ -6,28 +6,288 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
       "lengthMm": null,
       "widthMm": null,
       "priceJpy": null
-    },
-    {
-      "weightG": 40,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ピンク/ボーダーホロ",
+      "name": "Pink /ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/001.webp",
+      "sourceImage": "https://valleyhill1.jp/img/product/lure/lure-color.png"
+    },
+    {
+      "code": "2",
+      "nameJa": "イワシ/ボーダーホロ",
+      "name": "Sardine /ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/002.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2020/07/1-1.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "ブルピン/ウェーブホロ",
+      "name": "Blue-Pink /ウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/003.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2020/07/3.png"
+    },
+    {
+      "code": "4",
+      "nameJa": "オレンジゴールド/ウェーブホロ",
+      "name": "Orange Gold /ウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/004.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2020/07/2-1.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "シルバー/ボーダーホロ",
+      "name": "Silver /ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/005.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2020/07/7.png"
+    },
+    {
+      "code": "6",
+      "nameJa": "グローヘッド/ウェーブホロ",
+      "name": "Glow Head /ウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/006.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2020/07/6.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "グリーンゴールドOB/ウェーブホロ",
+      "name": "Green Gold OB/ウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/007.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2020/07/5.png"
+    },
+    {
+      "code": "8",
+      "nameJa": "ハマイワシ",
+      "name": "ハSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/008.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2020/07/8.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "ケイムラシルバー/ウェーブホロ",
+      "name": "Keimura (UV) Silver /ウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/009.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2021/03/BLUEPEAK09.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "ピンクGグローテール/ボーダーホロ",
+      "name": "Pink GGlow Tail /ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/010.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2021/03/BLUEPEAK10.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "バレーヒルストア",
+      "name": "バレーヒルストア",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/011.webp",
+      "sourceImage": "https://valleyhill1.jp/img/common/contents-sub.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "スタッフブログ",
+      "name": "スタッフブログ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/012.webp",
+      "sourceImage": "https://valleyhill1.jp/img/common/sblog.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "バレーヒルTV",
+      "name": "バレーヒルTV",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/013.webp",
+      "sourceImage": "https://valleyhill1.jp/img/common/tv.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "谷山商事株式会社",
+      "name": "谷山商事株式会社",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/014.webp",
+      "sourceImage": "https://valleyhill1.jp/img/common/footer-b03.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "LOVE BLUE",
+      "name": "LOVE BLUE",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/015.webp",
+      "sourceImage": "https://valleyhill1.jp/img/common/love-blue180x56px.jpg"
+    },
+    {
+      "code": "16",
+      "nameJa": "海上保安庁",
+      "name": "海上保安庁",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak/016.webp",
+      "sourceImage": "https://valleyhill1.jp/img/common/wsg180x56px.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/valleyhill/blue-beak/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "NNJh0-SvLnw",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "DN742goHkPA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://valleyhill1.jp/27615",
     "additional": [],
@@ -36,11 +296,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-valleyhill-ab4d73b9e7ed"
-    ]
+    ],
+    "reader": "valleyhill",
+    "url": "https://valleyhill1.jp/27615",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ベイトフィッシュライクなスレンダーボディにより、鋭いスライドアクションからのヒラヒラしたフォールで多くのフィッシュイーターを魅了します。低速タダ巻きでは、ピッチの細かいウォブリングアクション!高速巻きではテールを振って安定したスイミングアクション!オフショアでのスーパーライトジギングはもちろん、サーフや堤防からのショアジギングにも対応!!",
+    "pt": ""
   }
 }

@@ -6,12 +6,290 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 25,
+      "lengthMm": 62,
+      "widthMm": null,
+      "priceJpy": 700
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 64,
+      "widthMm": null,
+      "priceJpy": 750
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": 800
+    },
+    {
+      "weightG": 50,
+      "lengthMm": 74,
+      "widthMm": null,
+      "priceJpy": 900
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 79,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 90,
+      "widthMm": null,
+      "priceJpy": 1050
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/001.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/pr/bj2_tai/17_thm.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/002.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/pr/bj2_tai/18_thm.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "コウナゴ",
+      "name": "コウナゴ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/003.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/pr/bj2_tai/25_thm.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "グローラメ",
+      "name": "Glow Glitter",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/004.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/pr/bj2_tai/106_thm.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "ピンクCC",
+      "name": "Pink CC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/005.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/pr/bj2_tai/107_thm.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "チャートCC",
+      "name": "Chartreuse CC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/006.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/pr/bj2_tai/108_thm.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "ゴールドブルーイワシ",
+      "name": "Gold Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/007.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/pr/bj2_tai/110_thm.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "ゴールドブルピン",
+      "name": "Gold Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/008.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/pr/bj2_tai/111_thm.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "レッドブラック",
+      "name": "Red Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/009.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/pr/bj2_tai/112_thm.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "パープルアイシャドウ",
+      "name": "Purple アイシャドウ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/010.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/pr/bj2_tai/113_thm.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "ケイムラピンクG",
+      "name": "Keimura (UV) Pink G",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/011.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/pr/bj2_tai/212_thm.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "パールオレンジ",
+      "name": "Pearl Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/012.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/themes/jazz_theme/css/images/pr/bj2_tai/305_thm.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jazz/bakucho-jig-ii-tai-jigi-tune/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +301,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-jazz-30531c30a2b6"
-    ]
+    ],
+    "reader": "jazz",
+    "url": "https://www.jazz-lure.com/product/bj2_taijigi",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "爆釣JIGII鯛ジギチューンは、その名の通り“真鯛ジギング”対応モデル。 センターバランスの新設計ショートボディーは、側面が緩い局面になりフラッシングが起こりやすく多方向へのアピールも可能にしました。 前後にオリジナルアシストフックを装着し、ボールベアリングスイベルまで付いた爆釣JIGの新たな可能性“即戦型真鯛ジグ”です。 鯛以外、青物やシーバスにも、もちろん使えます。",
+    "pt": ""
   }
 }

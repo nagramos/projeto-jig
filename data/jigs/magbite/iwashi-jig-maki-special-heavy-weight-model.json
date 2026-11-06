@@ -6,25 +6,106 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 80,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1300
     },
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1500
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "2",
+      "nameJa": "シルバーグローテール",
+      "name": "Silver Glow Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special-heavy-weight-model/002.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2024/08/58398e23f9b9901180e10dbf84c7ec7c.jpg"
+    },
+    {
+      "code": "3",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special-heavy-weight-model/003.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2024/08/4e3827d3a012ac349162c25656a0e028.jpg"
+    },
+    {
+      "code": "5",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special-heavy-weight-model/005.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2024/08/40f396db1d5f97ab559ba37894d73155.jpg"
+    },
+    {
+      "code": "6",
+      "nameJa": "ミドキン",
+      "name": "ミドキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special-heavy-weight-model/006.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2024/08/e0ad823e6302671f25b5e596adbcb2d1.jpg"
+    },
+    {
+      "code": "7",
+      "nameJa": "ピンクグロー",
+      "name": "Pink Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig-maki-special-heavy-weight-model/007.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2024/08/3e9bca28e0b91f943fce6075929a2f1a.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/magbite/iwashi-jig-maki-special-heavy-weight-model/002.webp",
     "gallery": []
   },
   "videos": [],
@@ -36,11 +117,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-magbite-6a03cbb3a4"
-    ]
+    ],
+    "reader": "magbite",
+    "url": "https://magbite.jp/15862",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ブレードジギングで大ヒット中のイワシジグマキスペに日本海エリアや深場攻略が可能な 80g 、 100g が追加!",
+    "pt": ""
   }
 }

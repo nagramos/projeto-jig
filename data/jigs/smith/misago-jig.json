@@ -6,12 +6,186 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 28,
+      "lengthMm": 85,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 38,
+      "lengthMm": 96,
+      "widthMm": null,
+      "priceJpy": 1000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/misago-jig/001.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/misagojig/c_01.png"
+    },
+    {
+      "code": "2",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/misago-jig/002.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/misagojig/c_02.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/misago-jig/003.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/misagojig/c_03.png"
+    },
+    {
+      "code": "4",
+      "nameJa": "カタクチレッドベリー",
+      "name": "AnchovyRed Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/misago-jig/004.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/misagojig/c_04.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "チャートオレンジベリー",
+      "name": "Chartreuse Orange Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/misago-jig/005.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/misagojig/c_05.png"
+    },
+    {
+      "code": "6",
+      "nameJa": "フルピンク",
+      "name": "Full Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/misago-jig/006.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/misagojig/c_06.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "オオナゴ",
+      "name": "オオナゴ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/misago-jig/007.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/misagojig/c_07.png"
+    },
+    {
+      "code": "8",
+      "nameJa": "サケチギョ",
+      "name": "サケチギョ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/misago-jig/008.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/misagojig/c_08.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "ピンクサケチギョ",
+      "name": "Pink サケチギョ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/misago-jig/009.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/misagojig/c_09.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "BBP(グローベリー仕様)",
+      "name": "BBP(Glow Belly 仕様)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/misago-jig/010.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/misagojig/c_10.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/smith/misago-jig/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +197,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-smith-39a3cc1b651a"
-    ]
+    ],
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/misagojig/misagojig.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "フロント部分をギリギリまで薄く仕上げ、後方へいくに連れてウエイトを詰め込んだ形状となります。 フロント部のシャープさは水噛みの良さを最大限に活かすため。 幅広いリトリーブスピードでの安定したスイミングアクションを実現。後方重心設定は強風時でも安定した飛距離をもたらします。 オオナゴやワカサギなどのベイトを模したリアルなシルエットは、海アメ海サクラはもちろん、設計段階から淡水域での実績も十分。 魚食性猛禽類である『鶚』の名を冠した実力を是非お試しください。",
+    "pt": ""
   }
 }

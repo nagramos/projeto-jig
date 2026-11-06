@@ -6,12 +6,35 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 28,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1600
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "SGH001",
+      "nameJa": "アカキングローベリー",
+      "name": "Red-Gold Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/s-gravityyhead/SGH001.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02980-290x193x25x0x263x175x1664433333.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/zeake/s-gravityyhead/SGH001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +46,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "zeake-s-gravityyhead"
-    ]
+    ],
+    "reader": "zeake",
+    "url": "https://zeake.jp/items/s-gravityyhead/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "SGravityy(サーフ、グラビティー)ヘッドは、従来のジグヘッドリグとは違うプラグヘッドを採用し、ヘッド部に浮力を設けることにより、今まで攻めにくかったシャローエリアから沖の急深エリアまで、幅広く攻めることができる。\n\nプラグボディーのフラッシング+ワームのナチュラルな泳ぎをハイブリッドさせたヘッド+ワームセットです。\n\nフィッシュイーターのメインベイトであるカタクチイワシのシルエットを元にデザインしたプラグヘッド。\n\n先端部の下に外付け沈下シンカーを装備。ヘッドの浮力とシンカーの重さで、水平姿勢を保ちながらゆっくりとフォール。",
+    "pt": ""
   }
 }

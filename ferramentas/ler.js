@@ -12,7 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
-import { DATA, PUBLIC, lerJson, gravarJson, hoje, baixar, pausa } from './lib/comum.js';
+import { DATA, PUBLIC, lerJson, gravarJson, hoje, baixar, pausa, decodificarHtml } from './lib/comum.js';
 
 const [FAB, ...filtro] = process.argv.slice(2);
 const leitores = fs.readdirSync(path.join(import.meta.dirname, 'leitores')).map(f => f.replace('.js', ''));
@@ -34,7 +34,7 @@ async function salvarImagem(url, destino) {
 
 async function pagina(slug, url) {
   const cache = process.env.LER_CACHE && path.join(process.env.LER_CACHE, slug + '.html');
-  if (cache && fs.existsSync(cache)) return fs.readFileSync(cache, 'utf8');
+  if (cache && fs.existsSync(cache)) return decodificarHtml(fs.readFileSync(cache));
   const html = await baixar(url);
   if (cache) { fs.mkdirSync(path.dirname(cache), { recursive: true }); fs.writeFileSync(cache, html); }
   return html;

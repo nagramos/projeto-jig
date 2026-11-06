@@ -6,64 +6,373 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1900
     },
     {
       "weightG": 40,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2300
     },
     {
       "weightG": 50,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2600
     },
     {
       "weightG": 60,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2700
     },
     {
       "weightG": 80,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3400
     },
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 4200
     },
     {
       "weightG": 125,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 4800
     },
     {
       "weightG": 150,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 5500
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "イワシ #02 グリーンベイト",
+      "name": "Sardine #02 Green Bait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/001.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2023/06/fmtg-col03.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "オールシルバー #04 ゼブラグロー",
+      "name": "オールSilver #04 Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/003.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2023/06/fmtg-col05.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "アカキン #06 クロキン",
+      "name": "Red-Gold #06 クロキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/005.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2023/06/fmtg-col0107.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "ブルピン #08 アカキングローベリー",
+      "name": "Blue-Pink #08 Red-Gold Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/007.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2023/06/fmtg-col0409.png"
+    },
+    {
+      "code": "1",
+      "nameJa": "ブルピン #02 ゼブラグロー",
+      "name": "Blue-Pink #02 Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/001.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2023/06/fmtg-col0308.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "←Prev TOP Next→",
+      "name": "←Prev TOP Next→",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/006.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/common/s-bnr-report-from.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "MOVIE すべて見る",
+      "name": "MOVIE すべて見る",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/007.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2024/03/side_jyoujyousolt_1.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "釣りビジョン番組配信中! 「上々SALT」",
+      "name": "釣りビジョン番組配信中! 「上々SALT」",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/008.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2019/11/f509d1966bb9254aed42c0030695a8cc.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "釣りビジョン番組配信中! 「Let's try ソルトゲーム」",
+      "name": "釣りビジョン番組配信中! 「Let's try ソルトゲーム」",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/009.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2019/04/thum-flashleader.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "「ノット革命」フラッシュリーダー",
+      "name": "「ノット革命」Flash リーダー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/010.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2019/04/thum-lntv.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "釣果動画を続々配信中! 「Lures.TV」",
+      "name": "釣果動画を続々配信中! 「Lures.TV」",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/011.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2026/10/20526-320x140.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "PICKUP ITEM すべて見る",
+      "name": "PICKUP ITEM すべて見る",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/012.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2018/05/pick-bnr-flashleader.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "facebook",
+      "name": "facebook",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/flash-metabo-tg/013.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/common/f_i_instagram.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/crazy-ocean/flash-metabo-tg/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "fY5bM6wM074",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "r4OniNzcDVM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "Caz6qvuDdmI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://crazy-ocean.com/itemlist/フラッシュメタボtg-3",
     "additional": [],
@@ -72,11 +381,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-crazy-ocean-ba66363ae9"
-    ]
+    ],
+    "reader": "crazy-ocean",
+    "url": "https://crazy-ocean.com/itemlist/フラッシュメタボtg-3",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "高比重タングステン素材採用!コンパクトシルエットが効く! 「ヌルッ」を泳ぎ「キラッ」と光る!魚種問わず使える、マルチスイムアクション!\n\nタングステン化により重心を腹よりに変更、潮を切り安定性のある泳ぎを実現。 沈下スピードが速いタングステンジグは潮の速い時にも有効で、水深100m以上のドテラ流しなど、巻き重視で食わせる場合に最適です。\n\nフラッシュメタボTGは着底させて巻き上げるだけのタダ巻きスタイルが基本! SLJからライトジギングまで幅広く使用可能!ブレードチューンとの相性も抜群です。\n\nメタボスイマーをベースにフラットサイドの面により、フラッシング効果を増幅! 基本アクション",
+    "pt": ""
   }
 }

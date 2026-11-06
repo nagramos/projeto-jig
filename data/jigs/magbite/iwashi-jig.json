@@ -6,31 +6,117 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 20,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 860
     },
     {
       "weightG": 30,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 880
     },
     {
       "weightG": 40,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 900
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig/001.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/a3df7ebeeb28d06a32e839088540ee12.jpg"
+    },
+    {
+      "code": "2",
+      "nameJa": "シルバーグローテール",
+      "name": "Silver Glow Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig/002.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/250bff09dd659ac7f459249b3049c432.jpg"
+    },
+    {
+      "code": "3",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig/003.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/e9f3d84673ddfa1625de70c67ca31025.jpg"
+    },
+    {
+      "code": "4",
+      "nameJa": "ピンクシルバー",
+      "name": "Pink Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig/004.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/6b03348106fa8b70041b39781c17fea8.jpg"
+    },
+    {
+      "code": "5",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/magbite/iwashi-jig/005.webp",
+      "sourceImage": "https://magbite.jp/wp-content/uploads/2022/01/40f396db1d5f97ab559ba37894d73155.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/magbite/iwashi-jig/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -42,11 +128,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-magbite-fe1d46c64f"
-    ]
+    ],
+    "reader": "magbite",
+    "url": "https://magbite.jp/7863",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "イワシを再現したリアルボディに、一枚ずつ貼り付けられた立体設計のウロコがメラメラと艶めかしい乱反射を発生させます。\n\n早いジャーク、ゆったりしたジャーク、スイミング、あらゆるアクションに対応できるよう設計されたボディ形状はシンプルで操作しやすく、アングラーの意のままに操作することができます。",
+    "pt": ""
   }
 }

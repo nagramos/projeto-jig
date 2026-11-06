@@ -6,13 +6,391 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 350,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        250,
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "02",
+      "nameJa": "ネイビー",
+      "name": "ネイビー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        250,
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        250,
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "06",
+      "nameJa": "ピンクG",
+      "name": "Pink G",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        250,
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "13",
+      "nameJa": "シルバー",
+      "name": "Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        250,
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "14",
+      "nameJa": "イカ金",
+      "name": "イカGold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        250,
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "15",
+      "nameJa": "スモーキー",
+      "name": "スモーキー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        250,
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "18",
+      "nameJa": "スローゼブラ",
+      "name": "スローZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        250,
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "70",
+      "nameJa": "ドット",
+      "name": "ドット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        250,
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "71G",
+      "nameJa": "KMドット",
+      "name": "KMドット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        250,
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "53",
+      "nameJa": "タグゴールド・ピンクリップ",
+      "name": "タグGold ・Pink リップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "54",
+      "nameJa": "タグピンク・ホットリップ",
+      "name": "タグPink ・ホットリップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "55",
+      "nameJa": "タグブルピン・ピンクリップ",
+      "name": "タグBlue-Pink ・Pink リップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "56",
+      "nameJa": "タグフルーツ・ダークリップ",
+      "name": "タグFull ーツ・ダークリップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "57",
+      "nameJa": "タグ・ケイムラグロー",
+      "name": "タグ・Keimura (UV) Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/owner-cultiva/gekito-jig-ultra-slow/g01.webp",
+    "gallery": [
+      "/images/jigs/owner-cultiva/gekito-jig-ultra-slow/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +401,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-owner-d790de630ab5"
-    ]
+    ],
+    "reader": "owner-cultiva",
+    "url": "https://www.gekito.com/products/slow/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "言い切ってしまおう。 ジグのバイトのほとんどはボトムだ。 このウルトラスロー、どんなに激しくジャークしても、ジグ自体が自走後半期に急激にブレーキをかける。 自走距離はスタンダードジグの半分以下だ。 よって、「跳び」を抑え、激潮エリア、ここぞというスポットでもボトムレンジをキープし続ける。 必要以上にボトムレンジから浮かない。 レンジを外れない。 しかも、水平フォールは、ユラユラと、スルーになまめかしい。 ボトムに張りついた魚や低活性な魚にすこぶる強い。 広範囲に探るジグではない。ボトムのみを狙い澄ますのがウルトラスロー。ジグ自体がバイトゾーンのみを集中的に狙い打ってくれる。 ショアスローを極める最終ジグだ。 ※使用するホログラムや色調などについては予告なく変更がございます。ご了承ください。",
+    "pt": ""
   }
 }

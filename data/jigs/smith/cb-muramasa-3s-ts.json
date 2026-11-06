@@ -6,15 +6,230 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 350,
+      "lengthMm": 232,
+      "widthMm": null,
+      "priceJpy": 3250
+    },
+    {
+      "weightG": 400,
+      "lengthMm": 242,
+      "widthMm": null,
+      "priceJpy": 3450
+    },
+    {
+      "weightG": 500,
+      "lengthMm": 264,
+      "widthMm": null,
+      "priceJpy": 3750
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "6",
+      "nameJa": "タチ",
+      "name": "タチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-muramasa-3s-ts/006.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbmuramasats/c_06.png"
+    },
+    {
+      "code": "8",
+      "nameJa": "アバロンタチ",
+      "name": "アバロンタチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-muramasa-3s-ts/008.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbmuramasats/c_08.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "フルレーザー",
+      "name": "Full レーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-muramasa-3s-ts/009.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbmuramasats/c_09.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "アバロンGH",
+      "name": "アバロンGH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-muramasa-3s-ts/010.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbmuramasats/c_10.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "アバロンゼブラ",
+      "name": "アバロンZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-muramasa-3s-ts/011.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbmuramasats/c_11.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "シェルピンクライン",
+      "name": "シェルPink ライン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": "https://www.smith.jp/product/salt/cbmuramasats/c_15.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "グローハモン",
+      "name": "Glow ハモン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-muramasa-3s-ts/016.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbmuramasats/c_16.png"
+    },
+    {
+      "code": "18",
+      "nameJa": "オレンジチャートゼブラ",
+      "name": "Orange Chartreuse Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-muramasa-3s-ts/018.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbmuramasats/c_18.png"
+    },
+    {
+      "code": "19",
+      "nameJa": "メガロパブルー",
+      "name": "メガロパBlue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-muramasa-3s-ts/019.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbmuramasats/c_19.png"
+    },
+    {
+      "code": "20",
+      "nameJa": "GCHTDグロー",
+      "name": "GCHTDGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-muramasa-3s-ts/020.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbmuramasats/c_20.png"
+    },
+    {
+      "code": "21",
+      "nameJa": "スモールベイトBL",
+      "name": "スモールBait BL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-muramasa-3s-ts/021.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbmuramasats/c_21.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/smith/cb-muramasa-3s-ts/006.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "2RdeModZvH0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.smith.jp/product/salt/cbmuramasats/cbmuramasats.html",
     "additional": [],
@@ -23,11 +238,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-smith-0ab1c7c63d88"
-    ]
+    ],
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/cbmuramasats/cbmuramasats.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "CB.ムラマサの3Sコンセプト(=スパイラル・スライド・ロングステイ)を継承しつつ、目玉の膨らみや顔周りの彫りといったギミックを一切排除して『引き抵抗』と言ったアングラーへの負担要素を軽減させました。 CB.ムラマサ3S同様に、ジャーク後のラインスラックを瞬時に出すことにより初期動作でクリンっとスパイラルしながら横方向に飛び、非対称の形状によって横向きになってスライドします。 ジャーク&フォールでの縦移動を抑えて、短いゾーン(層)を長時間横向きでアピールできるロングジグに仕上げてありますので、トンボ(ビンナガマグロ)狙いのジギングに最適です。 また、引き抵抗を極力減らしたジグに仕上げておりますので、リールに負荷をかけない意味に於いても電動ジギングにも最適なジグと言えます。",
+    "pt": ""
   }
 }

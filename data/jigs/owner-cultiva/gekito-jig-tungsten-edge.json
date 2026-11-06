@@ -6,13 +6,40 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/owner-cultiva/gekito-jig-tungsten-edge/g01.webp",
+    "gallery": [
+      "/images/jigs/owner-cultiva/gekito-jig-tungsten-edge/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +50,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-owner-9c7fee32e1d2"
-    ]
+    ],
+    "reader": "owner-cultiva",
+    "url": "https://www.gekito.com/products/edge/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "「ジャークしても動かない」、「すぐに尻落ちしてしまう」といった従来タングステンジグの泣き所を、フォルムデザインとウェイト配分によってクリアすることに成功。 「動くこと」「水平フォールすること」を実現しました。 それらは結果として動きで魚を誘い、食わせの間を確保し、釣果に直結するタングステンジグとなったわけです。 フルメタル、比重18のタングステン素材ですから飛距離も圧巻。 急潮攻略にも有効です。 なお、アイはレーザーカットラウンドアイですから抜けはありません。 大型魚にも対応します。 ※タングステンの素材特性上、ホログラムが剥離しやすくなっております。 ※使用するホログラムや色調などについては予告なく変更がございます。ご了承ください。",
+    "pt": ""
   }
 }

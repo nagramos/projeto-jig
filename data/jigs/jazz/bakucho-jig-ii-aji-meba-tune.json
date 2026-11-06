@@ -6,12 +6,185 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 3,
+      "lengthMm": 29,
+      "widthMm": null,
+      "priceJpy": 650
+    },
+    {
+      "weightG": 5,
+      "lengthMm": 34,
+      "widthMm": null,
+      "priceJpy": 650
+    },
+    {
+      "weightG": 7,
+      "lengthMm": 36,
+      "widthMm": null,
+      "priceJpy": 650
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ゼブラストライプピンク",
+      "name": "Zebra ストライプPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-aji-meba-tune/001.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2017/08/stripe_pink_270.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "ゼブラストライプチャート・OR",
+      "name": "Zebra ストライプChartreuse ・OR",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-aji-meba-tune/002.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2017/08/stripe_orange_270.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "ゼブラストライプレッドラメ",
+      "name": "Zebra ストライプRed Glitter",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-aji-meba-tune/003.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2017/08/stripe_red_270.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "ゼブラストライプブルーラメ",
+      "name": "Zebra ストライプBlue Glitter",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-aji-meba-tune/004.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2017/08/stripe_blue_270.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "フルシルバー",
+      "name": "Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-aji-meba-tune/005.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2017/08/muji_270.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "子持ちエビUV",
+      "name": "子持ちエビUV",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-aji-meba-tune/006.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2017/08/gara_orange_270.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "トロピカルエビ",
+      "name": "トロピカルエビ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-aji-meba-tune/007.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2017/08/gara_yellow_270.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "ピンクキャンディーBタイプ",
+      "name": "Pink Candy ーBタイプ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-aji-meba-tune/008.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2017/08/moya_pink_270.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "チャートキャンディーBタイプ",
+      "name": "Chartreuse Candy ーBタイプ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-aji-meba-tune/009.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2017/08/moya_yellow_270.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jazz/bakucho-jig-ii-aji-meba-tune/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +196,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-jazz-aeed8d924ec8"
-    ]
+    ],
+    "reader": "jazz",
+    "url": "https://www.jazz-lure.com/product/bj-amt",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "近年やっと定着してきたメタルジグによるアジング!メバリング!その面白さにいち早く着目し爆釣ジグアジングSP!ならびにメバルチューン!をリリースしてきました! その後継シリーズチューンとして爆釣ジグ鯵メバチューンのリリースとなります!! 鯵・メバルはワームの方が釣れる!?・・・否!! メタルジグの爆発力を知ってしまったら病みつきになること間違いなしです! メバリングやアジングシーンのあらゆる状況に対応し易い汎用性の高い仕様となっています!シングルアシストケプラーアシストリア・フロント標準装備!! オカッパリでもボートでもラフコンディションでも使い易い爆釣ジグ鯵メバチューン是非!!",
+    "pt": ""
   }
 }

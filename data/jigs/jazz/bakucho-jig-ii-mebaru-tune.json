@@ -6,12 +6,405 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 1.5,
+      "lengthMm": 20,
+      "widthMm": null,
+      "priceJpy": 500
+    },
+    {
+      "weightG": 2,
+      "lengthMm": 24,
+      "widthMm": null,
+      "priceJpy": 500
+    },
+    {
+      "weightG": 3,
+      "lengthMm": 27,
+      "widthMm": null,
+      "priceJpy": 500
+    },
+    {
+      "weightG": 5,
+      "lengthMm": 33,
+      "widthMm": null,
+      "priceJpy": 500
+    },
+    {
+      "weightG": 7,
+      "lengthMm": 36,
+      "widthMm": null,
+      "priceJpy": 500
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ブルーイワシ",
+      "name": "Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/001.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/28.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "グリーンイワシ",
+      "name": "Green Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/002.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/36.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/003.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1210.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "タチウオ",
+      "name": "Hairtail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/004.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/156.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/005.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/178.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/006.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/188.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "シラス",
+      "name": "Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/007.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/242.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "コウナゴ",
+      "name": "コウナゴ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/008.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/252.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "赤バチ",
+      "name": "Red バチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/009.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1012.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "グローラメ",
+      "name": "Glow Glitter",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/010.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1062.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "ピンクCC",
+      "name": "Pink CC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/011.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1072.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "チャートCC",
+      "name": "Chartreuse CC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/012.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1082.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "パープルアイシャドウ",
+      "name": "Purple アイシャドウ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/013.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1133.jpg"
+    },
+    {
+      "code": "14",
+      "nameJa": "Wピンク",
+      "name": "WPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/014.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1142.jpg"
+    },
+    {
+      "code": "15",
+      "nameJa": "Wチャート",
+      "name": "WChartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/015.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/1152.jpg"
+    },
+    {
+      "code": "16",
+      "nameJa": "ケイムラレッドゴールド",
+      "name": "Keimura (UV) Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/016.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/2111.jpg"
+    },
+    {
+      "code": "17",
+      "nameJa": "ケイムラピンクゴールド",
+      "name": "Keimura (UV) Pink Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/017.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/212.jpg"
+    },
+    {
+      "code": "18",
+      "nameJa": "ケイムラバイオレット",
+      "name": "Keimura (UV) バイオレット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/018.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/213.jpg"
+    },
+    {
+      "code": "19",
+      "nameJa": "パールオレンジ",
+      "name": "Pearl Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/019.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/3051.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jazz/bakucho-jig-ii-mebaru-tune/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +416,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-jazz-82fd023e820c"
-    ]
+    ],
+    "reader": "jazz",
+    "url": "https://www.jazz-lure.com/product/mebaru_tune",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "極小の1.5gから遠投や大物狙いにも効果的な7gまで揃えた、ライトゲーム専用小型メタルジグ。 メバル以外にもライトタックルで狙う魚全般に有効的で、付属のシングルフック以外にもアシストやトレブルとの相性も抜群なので、状況や場所に応じて変更してお使いいただけます。\n\n扱いやすいセンターバランスボディーならではの汎用性の高さを体感してください。 3g・5g・7gによりハイレベルなカラーローテーションを可能にする11色を追加! SPEC 爆釣JIGIIメバルチューン [バクチョウジグ2 メバルチューン] Weight:1.5~7g",
+    "pt": ""
   }
 }

@@ -6,14 +6,472 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": 78,
+      "widthMm": null,
+      "priceJpy": 850
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 88,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 85,
+      "lengthMm": 100,
+      "widthMm": null,
+      "priceJpy": 1050
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 100,
+      "widthMm": null,
+      "priceJpy": 1200
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 105,
+      "widthMm": null,
+      "priceJpy": 1350
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 115,
+      "widthMm": null,
+      "priceJpy": 1550
+    }
+  ],
   "variants": [
     "METAL FORCAST FL"
   ],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーイワシ",
+      "name": "Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/001.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_01.png"
+    },
+    {
+      "code": "2",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/002.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_02.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "キビナゴ",
+      "name": "Silver-Stripe Herring",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/003.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_03.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/005.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_05.png"
+    },
+    {
+      "code": "6",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/006.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_06.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "レーザーピンク",
+      "name": "レーザーPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/007.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_07.png"
+    },
+    {
+      "code": "8",
+      "nameJa": "チャートオレンジベリー",
+      "name": "Chartreuse Orange Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/008.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_08.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "パープル",
+      "name": "Purple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/009.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_09.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "クラッシュBLグロー",
+      "name": "クラッシュBLGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/013.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_13.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "クラッシュピンク",
+      "name": "クラッシュPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/014.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_14.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "アジ",
+      "name": "Horse Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/015.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_15.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "フルレーザー",
+      "name": "Full レーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/016.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_16.png"
+    },
+    {
+      "code": "17",
+      "nameJa": "セグロピンク",
+      "name": "セグロPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/017.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_17.png"
+    },
+    {
+      "code": "18",
+      "nameJa": "カタクチピンク",
+      "name": "AnchovyPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/018.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_18.png"
+    },
+    {
+      "code": "19",
+      "nameJa": "ピンクオレンジベリー",
+      "name": "Pink Orange Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/019.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_19.png"
+    },
+    {
+      "code": "20",
+      "nameJa": "フルピンク",
+      "name": "Full Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/020.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_20.png"
+    },
+    {
+      "code": "43",
+      "nameJa": "アバロンレーザーゼブラ",
+      "name": "アバロンレーザーZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/043.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_43.png"
+    },
+    {
+      "code": "44",
+      "nameJa": "クラッシュピンクゼブラ",
+      "name": "クラッシュPink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/044.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_44.png"
+    },
+    {
+      "code": "45",
+      "nameJa": "ブルピンヘッドグロー",
+      "name": "Blue-Pink Head Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/045.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_45.png"
+    },
+    {
+      "code": "1",
+      "nameJa": "アカキンFL",
+      "name": "Red-Gold FL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/001.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_fl01.png"
+    },
+    {
+      "code": "2",
+      "nameJa": "ミドキンFL",
+      "name": "ミドキンFL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        85,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/metal-forcast/002.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/metalforcast/c_fl02.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/smith/metal-forcast/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -25,11 +483,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-smith-e648280aba2d"
-    ]
+    ],
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/metalforcast/metalforcast.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "メタルフォーカスは、ショアからのジギングや船からのキャスティング用に専用設計されたジグです。そのシルエットはフィッシュイーターの大好物、イワシのフォルムをモチーフとしてデザインされています。 キャスティングジグの多くはテールを振るだけのアクションをするに過ぎないものですが、メタルフォーカスはその頭部下の深い切り込みがリトリーブに水の抵抗を受け、微妙なバイブレーションを頭部に発生させ、テールウォッブリングアクションとあいまってより効果的にアピールします。",
+    "pt": ""
   }
 }

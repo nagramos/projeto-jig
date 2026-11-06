@@ -6,12 +6,470 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 95,
+      "lengthMm": 185,
+      "widthMm": null,
+      "priceJpy": 1550
+    },
+    {
+      "weightG": 115,
+      "lengthMm": 185,
+      "widthMm": null,
+      "priceJpy": 1650
+    },
+    {
+      "weightG": 135,
+      "lengthMm": 185,
+      "widthMm": null,
+      "priceJpy": 1750
+    },
+    {
+      "weightG": 155,
+      "lengthMm": 185,
+      "widthMm": null,
+      "priceJpy": 1850
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーイワシ",
+      "name": "Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/001.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_01.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "サンマ",
+      "name": "サンマ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/003.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_03.png"
+    },
+    {
+      "code": "6",
+      "nameJa": "タチ",
+      "name": "タチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/006.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_06.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "レーザーピンク",
+      "name": "レーザーPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/009.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_09.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "ルミナスピンク",
+      "name": "ルミナスPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/010.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_10.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "フルレーザー",
+      "name": "Full レーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/013.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_13.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "ミディアムブルーSL",
+      "name": "ミディアムBlue SL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/014.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_14.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "ライトブルーWL",
+      "name": "ライトBlue WL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/015.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_15.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "グリーンゴールドSL",
+      "name": "Green Gold SL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/016.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_16.png"
+    },
+    {
+      "code": "17",
+      "nameJa": "アカキンWL",
+      "name": "Red-Gold WL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/017.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_17.png"
+    },
+    {
+      "code": "18",
+      "nameJa": "レーザータチ",
+      "name": "レーザータチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/018.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_18.png"
+    },
+    {
+      "code": "19",
+      "nameJa": "フルアバロン",
+      "name": "Full アバロン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/019.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_19.png"
+    },
+    {
+      "code": "20",
+      "nameJa": "ブルーピンクイワシ",
+      "name": "Blue Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/020.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_20.png"
+    },
+    {
+      "code": "21",
+      "nameJa": "コスモレーザー",
+      "name": "コスモレーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/021.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_21.png"
+    },
+    {
+      "code": "22",
+      "nameJa": "シェルLピンクライン",
+      "name": "シェルLPink ライン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/022.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_22.png"
+    },
+    {
+      "code": "26",
+      "nameJa": "ボーダーアバロン",
+      "name": "ボーダーアバロン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/026.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_26.png"
+    },
+    {
+      "code": "29",
+      "nameJa": "グローハモン",
+      "name": "Glow ハモン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/029.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_29.png"
+    },
+    {
+      "code": "30",
+      "nameJa": "アバロンインザグロー",
+      "name": "アバロンインザGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/030.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_30.png"
+    },
+    {
+      "code": "31",
+      "nameJa": "ブルピンアバロン",
+      "name": "Blue-Pink アバロン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/031.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_31.png"
+    },
+    {
+      "code": "33",
+      "nameJa": "フルレーザーGH",
+      "name": "Full レーザーGH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/033.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_33.png"
+    },
+    {
+      "code": "34",
+      "nameJa": "レーザータチGH",
+      "name": "レーザータチGH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/034.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_34.png"
+    },
+    {
+      "code": "35",
+      "nameJa": "アバロンタチGH",
+      "name": "アバロンタチGH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/035.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_35.png"
+    },
+    {
+      "code": "36",
+      "nameJa": "チャートハモン",
+      "name": "Chartreuse ハモン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/036.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_36.png"
+    },
+    {
+      "code": "37",
+      "nameJa": "ゴールドグローハモン",
+      "name": "Gold Glow ハモン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune/037.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune/c_37.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/smith/cb-masamune/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +481,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-smith-fa6cb255b9c0"
-    ]
+    ],
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/masamune/masamune.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "伝家の宝刀CB.マサムネは、近沿海でのジギングに焦点を当て、スロージギングのために開発したセンターバランスロングジグ。細身のロングボディーと水平志向の高アピール性を重視した結果、全ての長さを185mmで設計。 水切れの良さと多彩なアクションを演出させるため、ボディーは限界まで薄くしてエッヂを効かせ、水圧を受けやすいフラット面を長く狭くとって、ショート、ミディアムストロークのスロージャークでも、タイトなアクションを可能にさせたレーザーエッヂバック&フラット形状です。\n\nセンターバランスロングジグとして設計されたCB.マサムネは 細身のロングボディーと水平志向の高アピール性を重視した結果、全ての長さを185mmで設計。 95g、115g、135g、155g全て185mmで統一させ、それぞれ肉厚が異なります。 水切れの良さと多彩なアクションを演出させるため、ボディーは限界まで薄くしてエッヂを効かせ、水圧を受けやすいフラット面を長く狭くとって、ショート、ミディアムストロークのスロージャークでも、タイトなアクションを可能にさせたレーザーエッヂバック&フラット形状です。",
+    "pt": ""
   }
 }

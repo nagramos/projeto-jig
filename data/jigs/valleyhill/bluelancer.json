@@ -6,25 +6,99 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 300,
       "lengthMm": null,
       "widthMm": null,
       "priceJpy": null
-    },
-    {
-      "weightG": 400,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "シルバー/RSブルーグローゼブラ",
+      "name": "Silver /RSBlue Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": true,
+      "weightsG": [
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/bluelancer/001.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2024/10/blue-lancer1-set.png"
+    },
+    {
+      "code": "2",
+      "nameJa": "シルバー/UVゼブラ",
+      "name": "Silver /UVZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": true,
+      "weightsG": [
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/bluelancer/002.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2024/10/blue-lancer2-set.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "シルバー/Wグロー",
+      "name": "Silver /WGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": true,
+      "weightsG": [
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/bluelancer/003.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2024/10/blue-lancer3-set.png"
+    },
+    {
+      "code": "4",
+      "nameJa": "シャンパンゴールド/グローテール",
+      "name": "シャンパンGold /Glow Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": true,
+      "weightsG": [
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/bluelancer/004.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2024/10/blue-lancer4-set.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "レッドゴールド/グローMTP <div id=\"",
+      "name": "Red Gold /Glow MTP <div id=\"",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/bluelancer/005.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2024/10/blue-lancer5-set.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/valleyhill/bluelancer/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -36,11 +110,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-valleyhill-a41dec6f563c"
-    ]
+    ],
+    "reader": "valleyhill",
+    "url": "https://valleyhill1.jp/377025",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "BlueLancer“ブルーランサー”ビンチョウマグロをジギングで狙う、トンボジギング専用設計で船を流して行うドテラ釣法に完全対応したメタルジグです。トンジギに求められる「抜けの良さ」「フォールスピード」を両立。ジャークアクションは首振りスライドアクション、フォールでは垂直スピードフォールとスライドフォールがラインの角度で変化します。",
+    "pt": ""
   }
 }

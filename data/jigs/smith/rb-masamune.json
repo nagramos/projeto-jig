@@ -6,12 +6,326 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 95,
+      "lengthMm": 162,
+      "widthMm": null,
+      "priceJpy": 1700
+    },
+    {
+      "weightG": 115,
+      "lengthMm": 172,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 135,
+      "lengthMm": 182,
+      "widthMm": null,
+      "priceJpy": 1900
+    },
+    {
+      "weightG": 155,
+      "lengthMm": 194,
+      "widthMm": null,
+      "priceJpy": 2000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーイワシ",
+      "name": "Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/001.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_01.png"
+    },
+    {
+      "code": "2",
+      "nameJa": "ブルーピンクイワシ",
+      "name": "Blue Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/002.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_02.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "サンマ",
+      "name": "サンマ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/003.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_03.png"
+    },
+    {
+      "code": "4",
+      "nameJa": "ライトブルーWL",
+      "name": "ライトBlue WL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/004.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_04.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "レーザーピンク",
+      "name": "レーザーPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/005.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_05.png"
+    },
+    {
+      "code": "6",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/006.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_06.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/007.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_07.png"
+    },
+    {
+      "code": "8",
+      "nameJa": "タチ",
+      "name": "タチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/008.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_08.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "レーザータチ",
+      "name": "レーザータチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/009.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_09.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "レーザータチGH",
+      "name": "レーザータチGH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/010.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_10.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "フルレーザー",
+      "name": "Full レーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/011.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_11.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "ダブルレーザー01",
+      "name": "Double レーザー01",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/012.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_12.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "ボーダーアバロン",
+      "name": "ボーダーアバロン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/013.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_13.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "シェルピンクライン",
+      "name": "シェルPink ライン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/014.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_14.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "アバロンインザグロー",
+      "name": "アバロンインザGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/015.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_15.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "スルメグロー",
+      "name": "スルメGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        95,
+        115,
+        135,
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-masamune/016.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbmasamune/c_16.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/smith/rb-masamune/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +337,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-smith-9e18b26061cd"
-    ]
+    ],
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/rbmasamune/rbmasamune.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "素早いフォールスピードは無論、ややトリッキー気味のスライドや、スライドフォール時に異なる姿勢を追求したリアバランス(RB)設計。 ジャークすると鋭く立ち上がるショートスライド、ロッドの入力に対してのレスポンスが非常に良いため、早い潮流やどてら流しで、ラインが斜めに入るような条件下でも非常に使い易い設計です。 ボディは多面体構造でフラッシングが強くアピール力にも優れていますので、魚がボトムに張り付いている状況下や潮が全く動かないといった条件下でも非常に有効なジグに仕上がっています。",
+    "pt": ""
   }
 }

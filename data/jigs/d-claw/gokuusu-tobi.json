@@ -6,25 +6,25 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 180,
-      "lengthMm": null,
+      "lengthMm": 260,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2332
     },
     {
       "weightG": 260,
-      "lengthMm": null,
+      "lengthMm": 300,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2968
     },
     {
       "weightG": 340,
-      "lengthMm": null,
+      "lengthMm": 355,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3604
     }
   ],
   "variants": [],
@@ -42,11 +42,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-d-claw-d315210d0c"
-    ]
+    ],
+    "reader": "d-claw",
+    "url": "https://www.d-claw.jp/offshore_gokuusu_tobi.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "340g/355mm 極薄ダートロングジグ 強烈ダートでアピールするロングジグ! ワンピッチジャークで強烈ダートを見せるアピールのロングジグ! 潮流の速い時などにボトムに張り付いた太刀魚が、捕食者などに驚いて横に加速して逃げる様を再現します!\n\n※レスポンス優先に極限まで絞り込んだ極薄ボディは魚を掛けたあとや、保管状況において曲がるなどの変形が起きますので、使用時には必ず針などに注意して歪みを修正してくださるようお願いします。\n\n※カラーの具合は商品により若干異なる場合がございます。予めご了承ください。 ※製品は品質向上のため、予告なく仕様変更する場合がございます。 ※高温多湿および直射日光のあたる車内等に放置しないで下さい。",
+    "pt": ""
   }
 }

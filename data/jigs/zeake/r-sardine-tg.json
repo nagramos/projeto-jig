@@ -6,12 +6,91 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "RSTG001",
+      "nameJa": "ハガレシルバー",
+      "name": "ハガレSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/zeake/r-sardine-tg/RSTG001.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01157-525x350x126x91x263x175x1664322320.jpg"
+    },
+    {
+      "code": "RSTG005",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/zeake/r-sardine-tg/RSTG005.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01159-525x350x152x88x263x175x1664322322.jpg"
+    },
+    {
+      "code": "RSTG006",
+      "nameJa": "ハガレアカキン",
+      "name": "ハガレRed-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/zeake/r-sardine-tg/RSTG006.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01160-525x350x142x88x263x175x1664322323.jpg"
+    },
+    {
+      "code": "RSTG008",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/zeake/r-sardine-tg/RSTG008.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01161-525x350x137x84x263x175x1664322324.jpg"
+    },
+    {
+      "code": "RSTG009",
+      "nameJa": "ZGアカキン",
+      "name": "ZG Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/zeake/r-sardine-tg/RSTG009.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01162-525x350x142x95x263x175x1664322326.jpg"
+    },
+    {
+      "code": "RSTG010",
+      "nameJa": "ZGグリーンゴールド",
+      "name": "ZG Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/zeake/r-sardine-tg/RSTG010.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01156-525x350x142x81x263x175x1664322319.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/zeake/r-sardine-tg/RSTG001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +102,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "seed-zeaketg"
-    ]
+    ],
+    "reader": "zeake",
+    "url": "https://zeake.jp/items/r-sardine-tg/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "RサーディンTGは、高比重タングステンボディーにより、シルエットが小さく、更なる飛距離とレスポンスを実現。\n\n左右対称のセンター後方ウエイトバランスにより、安定した飛距離を確保します。\n\nショアキャスティングゲームからSLJに対応した上下Wフックを搭載。",
+    "pt": ""
   }
 }

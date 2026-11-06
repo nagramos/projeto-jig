@@ -6,34 +6,165 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
       "lengthMm": null,
       "widthMm": null,
       "priceJpy": null
-    },
-    {
-      "weightG": 40,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 60,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "2",
+      "nameJa": "イワシ/ボーダーホロ",
+      "name": "Sardine /ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak-tg/002.webp",
+      "sourceImage": "https://valleyhill1.jp/img/product/lure/lure-color.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "ブルピン/ウェーブホロ",
+      "name": "Blue-Pink /ウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak-tg/003.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2021/03/bluepeak_0016B-2.png"
+    },
+    {
+      "code": "4",
+      "nameJa": "オレンジゴールド/ウェーブホロ",
+      "name": "Orange Gold /ウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak-tg/004.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2021/03/bluepeak_0019B.png"
+    },
+    {
+      "code": "6",
+      "nameJa": "グローヘッド/ウェーブホロ",
+      "name": "Glow Head /ウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak-tg/006.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2021/03/bluepeak_0045B.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "ピンクGグローテール/ボーダーホロ",
+      "name": "Pink GGlow Tail /ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak-tg/010.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2021/03/bluepeak_0029B.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "ケイムラハマイワシ",
+      "name": "Keimura (UV) ハSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak-tg/011.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2021/03/bluepeak_0054B.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "ミラクルレインボー",
+      "name": "ミラクルRainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak-tg/012.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2021/03/bluepeak_0025B.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "グローヘッドグリーンG/ウェーブホロ <div id=\"",
+      "name": "Glow Head Green G/ウェーブHolo <div id=\"",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/valleyhill/blue-beak-tg/013.webp",
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2021/03/bluepeak_0040B.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/valleyhill/blue-beak-tg/002.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "DN742goHkPA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://valleyhill1.jp/28972",
     "additional": [],
@@ -42,11 +173,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-valleyhill-933e7b5401c0"
-    ]
+    ],
+    "reader": "valleyhill",
+    "url": "https://valleyhill1.jp/28972",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "従来の鉛製ブルービークのアクションを継承しつつ、潮流が速いエリアやより水深が深い場所を狙うことが可能になったタングステンバージョン。スレンダーボディーにより、鋭いスライドアクションやヒラヒラしたフォールはもちろん、ただ巻きから細かなジャークアクションまで幅広くご使用いただけます。オフショアでのスーパーライトジギングはもちろん、サーフや堤防からのショアジギングにも対応!",
+    "pt": ""
   }
 }

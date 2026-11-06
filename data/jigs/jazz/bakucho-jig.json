@@ -6,12 +6,245 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 25,
+      "lengthMm": 62,
+      "widthMm": null,
+      "priceJpy": 500
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 68,
+      "widthMm": null,
+      "priceJpy": 500
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 79,
+      "widthMm": null,
+      "priceJpy": 550
+    },
+    {
+      "weightG": 50,
+      "lengthMm": 87,
+      "widthMm": null,
+      "priceJpy": 600
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 92,
+      "widthMm": null,
+      "priceJpy": 900
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 103,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 112,
+      "widthMm": null,
+      "priceJpy": 1000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ブルーイワシ",
+      "name": "Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig/001.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/21.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "グリーンイワシ",
+      "name": "Green Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig/002.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/31.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "ピンクバック",
+      "name": "Pink バック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig/003.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/111.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig/004.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/121.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "タチウオ",
+      "name": "Hairtail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig/005.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/151.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig/006.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/171.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig/007.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/181.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "チャートバック",
+      "name": "Chartreuse バック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig/008.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/191.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "オールバイオレット",
+      "name": "オールバイオレット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/jazz/bakucho-jig/009.webp",
+      "sourceImage": "https://www.jazz-lure.com/wp-content/uploads/2014/12/7.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jazz/bakucho-jig/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +256,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-jazz-79da5822f84e"
-    ]
+    ],
+    "reader": "jazz",
+    "url": "https://www.jazz-lure.com/product/basic",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "青物はもちろん,根魚などのライトゲームからディープジギングまでこなせる25g~100gの豊富なラインナップとカラーバリエーションをご用意しました。",
+    "pt": ""
   }
 }

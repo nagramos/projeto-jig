@@ -6,12 +6,371 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 180,
+      "lengthMm": 215,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 230,
+      "widthMm": null,
+      "priceJpy": 2100
+    },
+    {
+      "weightG": 230,
+      "lengthMm": 245,
+      "widthMm": null,
+      "priceJpy": 2200
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 260,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 280,
+      "lengthMm": 280,
+      "widthMm": null,
+      "priceJpy": 2400
+    },
+    {
+      "weightG": 330,
+      "lengthMm": 320,
+      "widthMm": null,
+      "priceJpy": 2600
+    },
+    {
+      "weightG": 400,
+      "lengthMm": 345,
+      "widthMm": null,
+      "priceJpy": 2800
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーイワシ",
+      "name": "Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/001.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_01.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "タチ",
+      "name": "タチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/003.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_03.png"
+    },
+    {
+      "code": "6",
+      "nameJa": "レーザーピンク",
+      "name": "レーザーPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/006.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_06.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "フルレーザー",
+      "name": "Full レーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/007.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_07.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "アカキンWL",
+      "name": "Red-Gold WL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/010.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_10.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "レーザータチ",
+      "name": "レーザータチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/011.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_11.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "フルアバロン",
+      "name": "Full アバロン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/012.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_12.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "ブルーピンクイワシ",
+      "name": "Blue Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/013.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_13.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "コスモレーザー",
+      "name": "コスモレーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/014.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_14.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "シェルピンクライン",
+      "name": "シェルPink ライン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/015.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_15.png"
+    },
+    {
+      "code": "19",
+      "nameJa": "ボーダーアバロン",
+      "name": "ボーダーアバロン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/019.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_19.png"
+    },
+    {
+      "code": "22",
+      "nameJa": "グローハモン",
+      "name": "Glow ハモン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/022.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_22.png"
+    },
+    {
+      "code": "23",
+      "nameJa": "アバロンインザグロー",
+      "name": "アバロンインザGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/023.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_23.png"
+    },
+    {
+      "code": "24",
+      "nameJa": "フルレーザーGH",
+      "name": "Full レーザーGH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/024.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_24.png"
+    },
+    {
+      "code": "26",
+      "nameJa": "アバロンタチGH",
+      "name": "アバロンタチGH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa/026.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/cbnagamasa/c_26.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/smith/cb-nagamasa/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +382,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-smith-87d6df63cf2c"
-    ]
+    ],
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/cbnagamasa/cbnagamasa.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ロングフラットボディー・センターバランス・レーザーエッジバック設計のCB.ナガマサは、フォーリングの際のラインテンションをフリーにすればするほど、長い平面で水を受け、センターバランス重心により水平方向にロングスライドし、魚にアピールします。",
+    "pt": ""
   }
 }

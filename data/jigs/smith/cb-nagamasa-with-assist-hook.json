@@ -6,12 +6,158 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 180,
+      "lengthMm": 215,
+      "widthMm": null,
+      "priceJpy": 2400
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 230,
+      "widthMm": null,
+      "priceJpy": 2500
+    },
+    {
+      "weightG": 230,
+      "lengthMm": 245,
+      "widthMm": null,
+      "priceJpy": 2650
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 260,
+      "widthMm": null,
+      "priceJpy": 2750
+    },
+    {
+      "weightG": 280,
+      "lengthMm": 280,
+      "widthMm": null,
+      "priceJpy": 2850
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "3",
+      "nameJa": "タチ",
+      "name": "タチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa-with-assist-hook/003.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/nagamasa_assist/c_03.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "フルレーザー",
+      "name": "Full レーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa-with-assist-hook/007.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/nagamasa_assist/c_07.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "レーザータチ",
+      "name": "レーザータチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa-with-assist-hook/011.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/nagamasa_assist/c_11.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "シェルピンクライン",
+      "name": "シェルPink ライン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa-with-assist-hook/015.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/nagamasa_assist/c_15.png"
+    },
+    {
+      "code": "19",
+      "nameJa": "ボーダーアバロン",
+      "name": "ボーダーアバロン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-nagamasa-with-assist-hook/019.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/nagamasa_assist/c_19.png"
+    },
+    {
+      "code": "24",
+      "nameJa": "フルレーザーGH",
+      "name": "Full レーザーGH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        230,
+        250,
+        280
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": "https://www.smith.jp/product/salt/nagamasa_assist/c_24.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/smith/cb-nagamasa-with-assist-hook/003.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +169,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-smith-817910e9c56c"
-    ]
+    ],
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/nagamasa_assist/nagamasa_assist.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "センターバランス・フラットサイドロングボディーのCB.ナガマサにアシストフック装着モデルが加わりました。フックを別途お買い求めいただかなくてもパッケージから出してそのままご使用いただけます。 多種多様なアシストフックがある中、どれを選んだら良いのかわからないという声にお応えしました。",
+    "pt": ""
   }
 }

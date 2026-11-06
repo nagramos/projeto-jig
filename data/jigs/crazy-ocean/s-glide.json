@@ -6,46 +6,259 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 100,
-      "lengthMm": null,
+      "lengthMm": 85,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1550
     },
     {
       "weightG": 120,
-      "lengthMm": null,
+      "lengthMm": 90,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1700
     },
     {
       "weightG": 150,
-      "lengthMm": null,
+      "lengthMm": 99,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1800
     },
     {
       "weightG": 180,
-      "lengthMm": null,
+      "lengthMm": 105,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 210,
-      "lengthMm": null,
+      "lengthMm": 110,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2200
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ゼブラブルピン #02 ゼブラアカキン",
+      "name": "Zebra Blue-Pink #02 Zebra Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/s-glide/001.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2022/02/sglide-img_col03.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "ゼブラミドキン #04 ゼブラ",
+      "name": "Zebra ミドキン #04 Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/s-glide/003.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2022/02/sglide-img_col05.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "←Prev TOP Next→",
+      "name": "←Prev TOP Next→",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/s-glide/003.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/common/s-bnr-report-from.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "MOVIE すべて見る",
+      "name": "MOVIE すべて見る",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/s-glide/004.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2024/03/side_jyoujyousolt_1.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "釣りビジョン番組配信中! 「上々SALT」",
+      "name": "釣りビジョン番組配信中! 「上々SALT」",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/s-glide/005.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2019/11/f509d1966bb9254aed42c0030695a8cc.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "釣りビジョン番組配信中! 「Let's try ソルトゲーム」",
+      "name": "釣りビジョン番組配信中! 「Let's try ソルトゲーム」",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/s-glide/006.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2019/04/thum-flashleader.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "「ノット革命」フラッシュリーダー",
+      "name": "「ノット革命」Flash リーダー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/s-glide/007.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2019/04/thum-lntv.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "釣果動画を続々配信中! 「Lures.TV」",
+      "name": "釣果動画を続々配信中! 「Lures.TV」",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/s-glide/008.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2026/10/20526-320x140.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "PICKUP ITEM すべて見る",
+      "name": "PICKUP ITEM すべて見る",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/s-glide/009.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/uploads/2018/05/pick-bnr-flashleader.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "facebook",
+      "name": "facebook",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/s-glide/010.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/common/f_i_instagram.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/crazy-ocean/s-glide/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "WpMzRtdLMho",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "VLnZaIgEP6c",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "Caz6qvuDdmI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://crazy-ocean.com/itemlist/s-glide",
     "additional": [],
@@ -54,11 +267,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-crazy-ocean-d798a23380"
-    ]
+    ],
+    "reader": "crazy-ocean",
+    "url": "https://crazy-ocean.com/itemlist/s-glide",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ハイスピードのショートピッチアクションでパニックアクションを演出し、ジャークからのフォールではフラッシングの強いアクションでターゲットに口を使わせる。一瞬の停止からフォールに移れば滑空するように別方向へ逃げるベイトを演出。スローなアクションでのアピールも抜群!\n\n強く短いシャクリを連続で入れる事で、テールを跳ね上げながらもS字を描くようにアクションし、一度フォールを入れれば、左右に揺れながら滑空するように動き、ターゲットを魅了しバイトを誘発します。\n\nフラッシングでアピールする為に多方向に反射面を設定。(ウラ面にも) 53:47の比率でわずかに後方重心\n\n厚みを持たせたボディはやや引き重りするものの、しっかりとしたアクションを演出しターゲットにアピール!シャクリ時にカーブを描くボディ形状! フォール時へのこだわり",
+    "pt": ""
   }
 }

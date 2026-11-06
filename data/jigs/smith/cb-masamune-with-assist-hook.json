@@ -6,12 +6,155 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 155,
+      "lengthMm": 185,
+      "widthMm": null,
+      "priceJpy": 2200
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "6",
+      "nameJa": "タチ",
+      "name": "タチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune-with-assist-hook/006.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune_assist/c_06.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "レーザーピンク",
+      "name": "レーザーPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune-with-assist-hook/009.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune_assist/c_09.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "フルレーザー",
+      "name": "Full レーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune-with-assist-hook/013.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune_assist/c_13.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "グリーンゴールドSL",
+      "name": "Green Gold SL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune-with-assist-hook/016.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune_assist/c_16.png"
+    },
+    {
+      "code": "18",
+      "nameJa": "レーザータチ",
+      "name": "レーザータチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune-with-assist-hook/018.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune_assist/c_18.png"
+    },
+    {
+      "code": "20",
+      "nameJa": "ブルーピンクイワシ",
+      "name": "Blue Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune-with-assist-hook/020.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune_assist/c_20.png"
+    },
+    {
+      "code": "22",
+      "nameJa": "シェルピンクライン",
+      "name": "シェルPink ライン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune-with-assist-hook/022.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune_assist/c_22.png"
+    },
+    {
+      "code": "26",
+      "nameJa": "ボーダーアバロン",
+      "name": "ボーダーアバロン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune-with-assist-hook/026.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune_assist/c_26.png"
+    },
+    {
+      "code": "33",
+      "nameJa": "フルレーザーGH",
+      "name": "Full レーザーGH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/cb-masamune-with-assist-hook/033.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/masamune_assist/c_33.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/smith/cb-masamune-with-assist-hook/006.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +166,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-smith-882230b5c190"
-    ]
+    ],
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/masamune_assist/masamune_assist.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "センターバランスロングジグのCB.マサムネにアシストフック装着モデルが加わりました。フックを別途お買い求めいただかなくてもパッケージから出してそのままご使用いただけます。 多種多様なアシストフックがある中、どれを選んだら良いのかわからないという声にお応えしました。 ※アシストフック付きは155gのみとなります",
+    "pt": ""
   }
 }

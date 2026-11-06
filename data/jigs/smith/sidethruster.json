@@ -6,12 +6,253 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": 165,
+      "widthMm": null,
+      "priceJpy": 1750
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 185,
+      "widthMm": null,
+      "priceJpy": 1850
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 225,
+      "widthMm": null,
+      "priceJpy": 1950
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 245,
+      "widthMm": null,
+      "priceJpy": 2150
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 260,
+      "widthMm": null,
+      "priceJpy": 2350
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "HL23",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/sidethruster/HL23.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/sidethruster/c_hl23.png"
+    },
+    {
+      "code": "HS25",
+      "nameJa": "メジ",
+      "name": "メジ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/sidethruster/HS25.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/sidethruster/c_hs25.png"
+    },
+    {
+      "code": "HS63",
+      "nameJa": "イエローピンク",
+      "name": "Yellow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/sidethruster/HS63.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/sidethruster/c_hs63.png"
+    },
+    {
+      "code": "FL01",
+      "nameJa": "フルレーザー",
+      "name": "Full レーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/sidethruster/FL01.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/sidethruster/c_fl01.png"
+    },
+    {
+      "code": "FL02",
+      "nameJa": "フルプレーンレーザー",
+      "name": "Full プレーンレーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/sidethruster/FL02.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/sidethruster/c_fl02.png"
+    },
+    {
+      "code": "FL03",
+      "nameJa": "フルアバロンレーザー",
+      "name": "Full アバロンレーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/sidethruster/FL03.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/sidethruster/c_fl03.png"
+    },
+    {
+      "code": "LZ01",
+      "nameJa": "レーザーゼブラグロー",
+      "name": "レーザーZebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/sidethruster/LZ01.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/sidethruster/c_lz01.png"
+    },
+    {
+      "code": "IK01",
+      "nameJa": "グローイカ",
+      "name": "Glow イカ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/sidethruster/IK01.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/sidethruster/c_ik01.png"
+    },
+    {
+      "code": "PL01",
+      "nameJa": "シェルピンクライン",
+      "name": "シェルPink ライン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/sidethruster/PL01.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/sidethruster/c_pl01.png"
+    },
+    {
+      "code": "GH01",
+      "nameJa": "Aグローヘッド",
+      "name": "AGlow Head",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/sidethruster/GH01.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/sidethruster/c_gh01.png"
+    },
+    {
+      "code": "GS01",
+      "nameJa": "グローサイド",
+      "name": "Glow サイド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/sidethruster/GS01.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/sidethruster/c_gs01.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/smith/sidethruster/HL23.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +264,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-smith-94b3833d0f62"
-    ]
+    ],
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/sidethruster/sidethruster.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "サイドスラスターはジグが横方向へ動くカーブスライドが誰でも演出しやすいように設計されているため、特に水平方向にスライドするジグの動きを好むヒラマサに最適です。 6対4ウェイトバランスのサイドスラスターは、テールヘビー設定とヘッドヘビー設定の二つの設定が選べるデュアルバランスのリバーシブルジグだから、水深や魚の活性に応じて使い分けが可能です。",
+    "pt": ""
   }
 }

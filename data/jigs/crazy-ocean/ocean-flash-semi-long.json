@@ -6,52 +6,182 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 80,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1200
     },
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1350
     },
     {
       "weightG": 125,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1500
     },
     {
       "weightG": 150,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1800
     },
     {
       "weightG": 180,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 210,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2200
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "イワシ #2 ピンク",
+      "name": "Sardine #2 Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/001.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/03.jpg"
+    },
+    {
+      "code": "3",
+      "nameJa": "ブルピン #4 アカキン",
+      "name": "Blue-Pink #4 Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/003.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/05.jpg"
+    },
+    {
+      "code": "5",
+      "nameJa": "オールシルバー #6 ミドキン",
+      "name": "オールSilver #6 ミドキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/005.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/07.jpg"
+    },
+    {
+      "code": "7",
+      "nameJa": "アカキングローヘッド #8 ミドキングローヘッド",
+      "name": "Red-Gold Glow Head #8 ミドキンGlow Head",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/007.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/09.jpg"
+    },
+    {
+      "code": "9",
+      "nameJa": "グローヘッド #10 パープルグローヘッド",
+      "name": "Glow Head #10 Purple Glow Head",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/009.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/11.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/crazy-ocean/ocean-flash-semi-long/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "e4sZJdqI0js",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "JU2wuY_uFQ8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "JJ4lTGmmASE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "Caz6qvuDdmI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://crazy-ocean.com/itemlist/オーシャンフラッシュセミロング",
     "additional": [],
@@ -60,11 +190,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-crazy-ocean-a909d502f9"
-    ]
+    ],
+    "reader": "crazy-ocean",
+    "url": "https://crazy-ocean.com/itemlist/オーシャンフラッシュセミロング",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "オーシャンフラッシュの特徴を継承しつつ、全く違う特性を持たせたジグ。 それが、オーシャンフラッシュセミロングである。\n\n従来のオーシャンフラッシュが苦手とする横方向へのスライドアクションと、潮流の速いエリアでも攻略出来る事を想定して開発。硬い竿で強引にスライドさせるのではなく、柔らかい竿で軽くシャクるだけでスッとジグがスライドする。そんな動きを追求しました。\n\nヒットにつながるジグの動きをバランスよく追及した結果、サイズによる想定ターゲットや使用状況の違いを考慮に入れ、ジグのサイズにより、2パターンの基本形状から片方を採用すると言う結論に達した。\n\n一つは、スクリューカットを抑えめに施した150g、180g。 こちらはターゲットを青物中心に据えた結果、ジグが横を向く事より、ワンピッチ毎のジグの動きのうち伸びを重視した形状である。",
+    "pt": ""
   }
 }

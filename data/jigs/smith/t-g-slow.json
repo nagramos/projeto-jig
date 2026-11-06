@@ -6,15 +6,197 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 50,
+      "lengthMm": 68,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 65,
+      "lengthMm": 75,
+      "widthMm": null,
+      "priceJpy": 2450
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "2",
+      "nameJa": "カタクチグロー",
+      "name": "AnchovyGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/t-g-slow/002.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/tgslow/c_02.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "イカナゴ",
+      "name": "Sand Lance",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/t-g-slow/003.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/tgslow/c_03.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "ゼブラ",
+      "name": "Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/t-g-slow/005.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/tgslow/c_05.png"
+    },
+    {
+      "code": "6",
+      "nameJa": "ピンクゼブラ",
+      "name": "Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/t-g-slow/006.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/tgslow/c_06.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "ピンクシルバーグロー",
+      "name": "Pink Silver Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/t-g-slow/011.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/tgslow/c_11.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "オレンジCHゼブラ",
+      "name": "Orange CHZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/t-g-slow/012.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/tgslow/c_12.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "マットBKゼブラ",
+      "name": "Matte BKZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/t-g-slow/013.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/tgslow/c_13.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "ブルピンドットGL",
+      "name": "Blue-Pink ドットGL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/t-g-slow/014.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/tgslow/c_14.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "アンデールヨコエビ",
+      "name": "アンデールヨコエビ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/t-g-slow/015.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/tgslow/c_15.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "クロームピンク",
+      "name": "クロームPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/t-g-slow/016.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/tgslow/c_16.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/smith/t-g-slow/002.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "UAsPECyA8yk",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.smith.jp/product/salt/tgslow/tgslow.html",
     "additional": [],
@@ -23,11 +205,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-smith-be3f0fb72c7f"
-    ]
+    ],
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/tgslow/tgslow.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "T.G.スローはスローピッチ対応のフルタングステンジグ。高比重素材のメリットを活かしつつスローピッチジギングに対応した設計となっています。",
+    "pt": ""
   }
 }

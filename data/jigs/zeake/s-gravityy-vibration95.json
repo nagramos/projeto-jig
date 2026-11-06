@@ -6,12 +6,140 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 28,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1500
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "SGV95",
+      "nameJa": "グリーンゴールドオレンジベリー",
+      "name": "Green Gold Orange Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/s-gravityy-vibration95/SGV95.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02732-395x263x46x60x263x175x1664523363.jpg"
+    },
+    {
+      "code": "SGV95",
+      "nameJa": "レッドベリーマイワシ",
+      "name": "Red Belly Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/s-gravityy-vibration95/SGV95.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/a3e74943b3763f28c4bc2710e75b6096-394x263x54x65x263x175x1666248469.jpg"
+    },
+    {
+      "code": "SGV95",
+      "nameJa": "バーニングマイワシ",
+      "name": "バーニングSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/s-gravityy-vibration95/SGV95.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02721-395x263x42x73x263x175x1664523358.jpg"
+    },
+    {
+      "code": "SGV95",
+      "nameJa": "ピンクバックレインボーグローベリー",
+      "name": "Pink バックRainbow Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/s-gravityy-vibration95/SGV95.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/8ead09e4e3883abd6c41583816299dd1-394x263x62x57x263x175x1668046173.jpg"
+    },
+    {
+      "code": "SGV95",
+      "nameJa": "チャートバックレインボーオレンジベリー",
+      "name": "Chartreuse バックRainbow Orange Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/s-gravityy-vibration95/SGV95.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02722-394x263x58x70x263x175x1668046171.jpg"
+    },
+    {
+      "code": "SGV95",
+      "nameJa": "フラッシュピンクグローベリー",
+      "name": "Flash Pink Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/s-gravityy-vibration95/SGV95.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02716-397x264x56x71x263x175x1664523357.jpg"
+    },
+    {
+      "code": "SGV95",
+      "nameJa": "ピンクヘッドグロー",
+      "name": "Pink Head Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/s-gravityy-vibration95/SGV95.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/16930679c7437e60c3c200e2e22f17ba-394x263x62x70x263x175x1666248471.jpg"
+    },
+    {
+      "code": "SGV95",
+      "nameJa": "シルバーベイトグローベリー",
+      "name": "Silver Bait Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/s-gravityy-vibration95/SGV95.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/250309866a0e4b2a169ad3c6747abde6-394x263x54x73x263x175x1666248470.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/zeake/s-gravityy-vibration95/SGV95.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +151,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "zeake-s-gravityy-vibration95"
-    ]
+    ],
+    "reader": "zeake",
+    "url": "https://zeake.jp/items/s-gravityy-vibration95/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "SGravityy(サーフ、グラビティー)バイブレーションは、サーフゲームをメインフィールドとして開発したタイトローリング系バイブレーションです。\n\n内部構造は貫通ワイヤーによる強度アップ設計、フロントフックアイにはボールベアリングを内蔵することで、下からの食い上げ時のバイトを確実フッキング、バラシを軽減しています。\n\n薄型のボディー形状は空気抵抗を削減、飛距離を稼ぎ、リーリング時にはボディーが水を切り小刻みに震えローリングによるフラッシングでアピール。ジャークアクションを加えると左右にダートしながらギラ!と平打ちアクションを起こし、ターゲットの捕食スイッチを刺激します。手元までブルブルと伝わるタイトローリング波動の泳ぎでナチュラルアピール。ストップ&ゴーの簡単な誘い方とジャークアクションで誰でも使いやすいバイブレーションとなっています。フラットフィッシュ以外にも青物やシーバスといったランカーターゲットにも対応、操作性に優れストレス無くサーフゲームを満喫することができるタイトローリング系バイブレーションです。",
+    "pt": ""
   }
 }

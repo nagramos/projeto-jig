@@ -6,10 +6,781 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 230,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180,
+        230
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "02",
+      "nameJa": "ネイビー",
+      "name": "ネイビー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180,
+        230
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180,
+        230
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "06",
+      "nameJa": "ピンクG",
+      "name": "Pink G",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180,
+        230
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "10",
+      "nameJa": "ピンクグロー",
+      "name": "Pink Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180,
+        230
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "13",
+      "nameJa": "シルバー",
+      "name": "Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180,
+        230
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "14",
+      "nameJa": "イカ金",
+      "name": "イカGold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180,
+        230
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "15",
+      "nameJa": "スモーキー",
+      "name": "スモーキー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180,
+        230
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "16",
+      "nameJa": "ディープパープル",
+      "name": "Deep Purple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180,
+        230
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "17",
+      "nameJa": "エッジバーンシルバー",
+      "name": "Edge バーンSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180,
+        230
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "18",
+      "nameJa": "スローゼブラ",
+      "name": "スローZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180,
+        230
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "20",
+      "nameJa": "ピンクゼブラ",
+      "name": "Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180,
+        230
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "53",
+      "nameJa": "タグゴールド・ピンクリップ",
+      "name": "タグGold ・Pink リップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "54",
+      "nameJa": "タグピンク・ホットリップ",
+      "name": "タグPink ・ホットリップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "55",
+      "nameJa": "タグブルピン・ピンクリップ",
+      "name": "タグBlue-Pink ・Pink リップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "56",
+      "nameJa": "タグフルーツ・ダークリップ",
+      "name": "タグFull ーツ・ダークリップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "57",
+      "nameJa": "タグ・ケイムラグロー",
+      "name": "タグ・Keimura (UV) Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "35",
+      "nameJa": "きびなごいわし",
+      "name": "きびなごいわし",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "36",
+      "nameJa": "うっすらパールいわし",
+      "name": "うっすらPearl いわし",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "37",
+      "nameJa": "湾岸今永イワシ",
+      "name": "湾岸今永Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "38",
+      "nameJa": "フレイブゴールドゼブラ",
+      "name": "フレイブGold Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "39",
+      "nameJa": "ブルピンゼブラ",
+      "name": "Blue-Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "40",
+      "nameJa": "ケイムラゼブラスモークエッジ",
+      "name": "Keimura (UV) Zebra Smoke Edge",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "41",
+      "nameJa": "湾岸ゼブラ",
+      "name": "湾岸Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "46",
+      "nameJa": "居つきトウゴロ",
+      "name": "居つきトウゴロ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "57",
+      "nameJa": "タグ・ケイムラグロー 2020 LimitedColor 40g",
+      "name": "タグ・Keimura (UV) Glow 2020 LimitedColor 40g",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "60",
+      "nameJa": "g",
+      "name": "g",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "100",
+      "nameJa": "g #901 タグゴールド",
+      "name": "g #901 タグGold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "29",
+      "nameJa": "#902 タグピンク",
+      "name": "#902 タグPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "30",
+      "nameJa": "#903 タグブルピン",
+      "name": "#903 タグBlue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "31",
+      "nameJa": "#904 タグフルーツ",
+      "name": "#904 タグFull ーツ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "32",
+      "nameJa": "#905 タグ透けグロー",
+      "name": "#905 タグ透けGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "33",
+      "nameJa": "#906 タグフルグロー",
+      "name": "#906 タグFull Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "34",
+      "nameJa": "#907 タグトロピカル",
+      "name": "#907 タグトロピカル",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80,
+        100,
+        130
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
@@ -23,11 +794,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-owner-f0548f52c7b9"
-    ]
+    ],
+    "reader": "owner-cultiva",
+    "url": "https://www.gekito.com/products/level/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "レベルの目指したものはタメのきく水平フォール。 スローなジグ操作で真価を発揮します。 オフショアではすでに、スローコンセプトの優秀なジグがいくつか発表され、今まで口を使わなかった魚達を次々に引き出す成果を見せています。 スローな操作に使える、タメのきくジグがショア用にもあれば・・・。 しかしながら、撃投は「落とすジグ」ではなく「投げるジグ」 ハードなフィールドでの酷使に耐えなければなりません。 求められる機能は船からのそれとは異なります。 まずタフでなければなりません。 しかも飛ばなくてはなりません。 できれば、軽快でなくてはなりません。 着底感も、操作感も、魚のまとわりつきも・・・。 全てが鈍くなるのがショアの釣り。 だからこそ諦めずに、繊細な操作を極めたいと思う。 タメのきく、フロントウェイトジグ「レベル」 こいつなら、またひとつ新しい世界が拓ける事は、間違いありません。 ※使用するホログラムや色調などについては予告なく変更がございます。ご了承ください。",
+    "pt": ""
   }
 }

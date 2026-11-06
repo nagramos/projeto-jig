@@ -71,13 +71,22 @@ export function lerPeso(txt) {
   return m ? parseFloat(m[1].replace(',', '.')) : null;
 }
 
+/** Lê o HTML na codificação certa (UTF-8, Shift_JIS, EUC-JP), pelo cabeçalho ou pela tag <meta>. */
+export function decodificarHtml(buf, contentType = '') {
+  const cabeca = Buffer.from(buf).subarray(0, 4096).toString('latin1');
+  const cs = ((contentType.match(/charset=([\w-]+)/i) || cabeca.match(/charset=["']?([\w-]+)/i) || [])[1] || 'utf-8').toLowerCase();
+  const nome = /shift.?jis|sjis|x-sjis|windows-31j|cp932/.test(cs) ? 'shift_jis' : /euc.?jp/.test(cs) ? 'euc-jp' : 'utf-8';
+  return new TextDecoder(nome).decode(buf);
+}
+
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36';
 export async function baixar(url, { binario = false, tentativas = 2 } = {}) {
   for (let i = 0; ; i++) {
     try {
       const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(30000) });
       if (!r.ok) throw new Error('HTTP ' + r.status);
-      return binario ? Buffer.from(await r.arrayBuffer()) : await r.text();
+      const buf = Buffer.from(await r.arrayBuffer());
+      return binario ? buf : decodificarHtml(buf, r.headers.get('content-type') || '');
     } catch (e) {
       if (i + 1 >= tentativas) throw e;
       await new Promise(res => setTimeout(res, 1500));

@@ -6,12 +6,26 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "GS001",
+      "nameJa": "ハガレシルバー",
+      "name": "ハガレSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/zeake/g-slasher/GS001.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/c2e4bd754013249316949f304e38086b-368x245x49x57x263x175x1666311909.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/zeake/g-slasher/GS001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +37,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "zeake-g-slasher"
-    ]
+    ],
+    "reader": "zeake",
+    "url": "https://zeake.jp/items/g-slasher/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "Gスラッシャー(グラシリス スラッシャー)は、フィッシュイーターがメインベイトにしているキビナゴやトウゴロウイワシといった細身ベイトをイミテイトしたデザインを採用。\n\nセンター寄りの後方重心バランスで、安定した飛距離を確保します。\n\nスイミング時には水抵抗も少なく素早い泳ぎ出しとジャーキングスライドによる横っ飛び、スライドフォールによる小刻みヒラヒラアクションでターゲットを魅了しバイトに持ち込みます。\n\n後方についた左右のスリットは、飛行バランスを安定させ、フォール時には水絡みを向上。ヒラヒラとアピールしながらスライドフォールします。",
+    "pt": ""
   }
 }

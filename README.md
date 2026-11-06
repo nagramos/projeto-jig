@@ -60,8 +60,20 @@ npm run ler -- daiwa amber-jig tg-bait
 ```
 
 Cada fabricante tem o seu leitor em `ferramentas/leitores/<fabricante>.js`.
-Leitores prontos: `daiwa`, `major-craft`. A tradução automática dos nomes das cores fica em
+Há leitores para 30 fabricantes (veja a pasta `ferramentas/leitores/`). Vários usam o leitor
+genérico de `ferramentas/lib/generico.js`, que entende tabelas de especificação e fotos de cores
+com o nome no `alt`, no `title` ou numa legenda. A tradução automática dos nomes das cores fica em
 `ferramentas/lib/cores.js`.
+
+Ainda sem leitor automático:
+
+- **Shimano**: o site bloqueia acessos vindos de servidores na nuvem; rodar pelo seu computador.
+- **Uroco** e **Seafloor Control**: cores, pesos e preços estão só em imagens (PDF/figuras).
+- **Bozles**: o site monta a página com JavaScript (Square Online).
+- **IMA** e **Rudies**: as páginas não trazem as especificações em texto.
+
+Quando a página mostra várias cores numa imagem só, as fotos entram em `images.gallery`
+e aparecem na página do jig como "Fotos das cores".
 
 Gerar o site final na pasta `dist/`:
 

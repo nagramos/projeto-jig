@@ -6,15 +6,319 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 7,
+      "lengthMm": 40,
+      "widthMm": null,
+      "priceJpy": 870
+    },
+    {
+      "weightG": 14,
+      "lengthMm": 53,
+      "widthMm": null,
+      "priceJpy": 910
+    },
+    {
+      "weightG": 24,
+      "lengthMm": 64,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 75,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 45,
+      "lengthMm": 80,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 90,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 75,
+      "lengthMm": 100,
+      "widthMm": null,
+      "priceJpy": 1700
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "フルレーザー",
+      "name": "Full レーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        24,
+        30,
+        45,
+        60,
+        75
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/wobblin-s/001.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/wobblin/c_01.png"
+    },
+    {
+      "code": "2",
+      "nameJa": "アカキングロー",
+      "name": "Red-Gold Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        24,
+        30,
+        45,
+        60,
+        75
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/wobblin-s/002.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/wobblin/c_02.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "クロキンレッド",
+      "name": "クロキンRed",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        24,
+        30,
+        45,
+        60,
+        75
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/wobblin-s/003.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/wobblin/c_03.png"
+    },
+    {
+      "code": "4",
+      "nameJa": "フルピンク",
+      "name": "Full Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        24,
+        30,
+        45,
+        60,
+        75
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/wobblin-s/004.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/wobblin/c_04.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "ゼブラ",
+      "name": "Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        24,
+        30,
+        45,
+        60,
+        75
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/wobblin-s/005.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/wobblin/c_05.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "レーザーピンク",
+      "name": "レーザーPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        24,
+        30,
+        45,
+        60,
+        75
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/wobblin-s/007.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/wobblin/c_07.png"
+    },
+    {
+      "code": "8",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        24,
+        30,
+        45,
+        60,
+        75
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/wobblin-s/008.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/wobblin/c_08.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        24,
+        30,
+        45,
+        60,
+        75
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/wobblin-s/009.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/wobblin/c_09.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        24,
+        30,
+        45,
+        60,
+        75
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/wobblin-s/010.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/wobblin/c_10.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "ブラックピンク",
+      "name": "Black Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        24,
+        30,
+        45,
+        60,
+        75
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/wobblin-s/012.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/wobblin/c_12.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "ピンクシルバーEグロー",
+      "name": "Pink Silver EGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        24,
+        30,
+        45,
+        60,
+        75
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/wobblin-s/014.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/wobblin/c_14.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "クラッシュピンクゼブラ",
+      "name": "クラッシュPink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        24,
+        30,
+        45,
+        60,
+        75
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/wobblin-s/015.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/wobblin/c_15.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/smith/wobblin-s/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "C2MKiH3vUSA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.smith.jp/product/salt/wobblin/wobblin.html",
     "additional": [],
@@ -23,11 +327,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-smith-329b6a2a79a3"
-    ]
+    ],
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/wobblin/wobblin.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "中村豪氏監修。操作方法は極めて簡単、ただゆっくり巻くだけでその独特のフォルムによりミノーのようなウォブリングアクションで泳ぎます。 もちろん通常のゆっくりしたワンピッチ、スローピッチ、ロングフォール等でも水平方向にショートスライドし、その初動時に起こるウォブリング波動がアピール力をより増幅させ、根魚から青物・タチウオ・マダイ等様々な魚種を魅了する他に類を見ない新たな可能性を見出す新コンセプトのメタルジグです。",
+    "pt": ""
   }
 }

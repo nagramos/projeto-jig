@@ -6,12 +6,202 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 800
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 850
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 900
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "ZS002",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-sardine/ZS002.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC09477-410x273x61x63x263x175x1721801705.jpg"
+    },
+    {
+      "code": "ZS003",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-sardine/ZS003.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC09484-410x273x61x63x263x175x1721801752.jpg"
+    },
+    {
+      "code": "ZS005",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-sardine/ZS005.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC09481-410x273x61x63x263x175x1721801818.jpg"
+    },
+    {
+      "code": "ZS007",
+      "nameJa": "レインボーキャンディー",
+      "name": "Rainbow Candy ー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-sardine/ZS007.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC09485-410x273x61x63x263x175x1721801833.jpg"
+    },
+    {
+      "code": "ZS008",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-sardine/ZS008.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC09478-410x273x61x63x263x175x1721801881.jpg"
+    },
+    {
+      "code": "ZS009",
+      "nameJa": "ゼブラグローアカキン",
+      "name": "Zebra Glow Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-sardine/ZS009.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC09486-410x273x61x63x263x175x1721801986.jpg"
+    },
+    {
+      "code": "ZS010",
+      "nameJa": "ゼブラグローグリーンゴールド",
+      "name": "Zebra Glow Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-sardine/ZS010.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC09479-410x273x61x63x263x175x1721802040.jpg"
+    },
+    {
+      "code": "ZS013",
+      "nameJa": "パープルゼブラグロー",
+      "name": "Purple Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-sardine/ZS013.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC09480-410x273x61x63x263x175x1721802069.jpg"
+    },
+    {
+      "code": "ZS024",
+      "nameJa": "マッドピンクグローテール",
+      "name": "マッドPink Glow Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-sardine/ZS024.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC09482-410x273x78x54x263x175x1721802102.jpg"
+    },
+    {
+      "code": "ZS113",
+      "nameJa": "ピンクUVゼブラ",
+      "name": "Pink UVZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/zeake/z-sardine/ZS113.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC09476-410x273x78x54x263x175x1721802140.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/zeake/z-sardine/ZS002.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +213,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "zeake-z-sardine"
-    ]
+    ],
+    "reader": "zeake",
+    "url": "https://zeake.jp/items/z-sardine/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "低比重素材の亜鉛合金(比重6.8)を採用することで、フォールスピードを軽減し、\n\nより短い距離でギラギラとサイドフォールしながらアピールします。\n\n空気抵抗をなくした薄型センター後方重心設計で、しっかりと飛距離を稼ぎ広範囲を攻める事ができます。アピールカラーを重視した人気実績カラーを10色揃えました。\n\n青物、フラットフィッシュ、太刀魚、ロックフィッシュとフィッシュイーターの捕食スイッチをON!にさせる亜鉛合金メタルジグです。",
+    "pt": ""
   }
 }

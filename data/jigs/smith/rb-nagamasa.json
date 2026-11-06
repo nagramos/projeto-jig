@@ -6,12 +6,202 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 180,
+      "lengthMm": 215,
+      "widthMm": null,
+      "priceJpy": 2200
+    },
+    {
+      "weightG": 230,
+      "lengthMm": 235,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 280,
+      "lengthMm": 250,
+      "widthMm": null,
+      "priceJpy": 2550
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "2",
+      "nameJa": "ブルーピンクイワシ",
+      "name": "Blue Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-nagamasa/002.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbnagamasa/c_02.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "レーザーピンク",
+      "name": "レーザーPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-nagamasa/005.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbnagamasa/c_05.png"
+    },
+    {
+      "code": "8",
+      "nameJa": "タチ",
+      "name": "タチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-nagamasa/008.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbnagamasa/c_08.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "レーザータチ",
+      "name": "レーザータチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-nagamasa/009.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbnagamasa/c_09.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "レーザータチGH",
+      "name": "レーザータチGH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-nagamasa/010.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbnagamasa/c_10.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "フルレーザー",
+      "name": "Full レーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-nagamasa/011.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbnagamasa/c_11.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "ダブルレーザー01",
+      "name": "Double レーザー01",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-nagamasa/012.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbnagamasa/c_12.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "ボーダーアバロン",
+      "name": "ボーダーアバロン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-nagamasa/013.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbnagamasa/c_13.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "シェルピンクライン",
+      "name": "シェルPink ライン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-nagamasa/014.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbnagamasa/c_14.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "アバロンインザグロー",
+      "name": "アバロンインザGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/rb-nagamasa/015.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/rbnagamasa/c_15.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/smith/rb-nagamasa/002.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +213,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-smith-bf25517c271e"
-    ]
+    ],
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/rbnagamasa/rbnagamasa.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "素早いフォールスピードとスライドアクションを両立させたリアバランス(RB)設計のRBナガマサ。トリッキーなスライドアクションよりもロングスライドに重点を置き開発しました。 口の下からエッジを切り、全身エッジと面で構成される多面体構造デザインにより引き抵抗が軽く、早い潮流やドテラ流しでラインが斜めに入るような条件下でも非常に使いやすいジグです。",
+    "pt": ""
   }
 }

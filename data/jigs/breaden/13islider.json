@@ -7,138 +7,180 @@
   "series": null,
   "category": "metal-jig",
   "status": "reviewed",
-  "sizes": [],
-  "variants": [],
+  "sizes": [
+    {
+      "weightG": 4.5,
+      "lengthMm": 32,
+      "widthMm": null,
+      "priceJpy": 520
+    },
+    {
+      "weightG": 7,
+      "lengthMm": 46,
+      "widthMm": null,
+      "priceJpy": 630
+    },
+    {
+      "weightG": 10,
+      "lengthMm": 53,
+      "widthMm": null,
+      "priceJpy": 660
+    }
+  ],
+  "variants": [
+    "4,5 g",
+    "7 g",
+    "10 g"
+  ],
   "colors": [
     {
-      "code": "1",
+      "code": "01",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        4.5,
+        7,
+        10
+      ],
       "image": "/images/jigs/breaden/13islider/001.webp",
-      "sourceImage": "https://breaden.net/img/13islider45_01.png"
+      "sourceImage": null,
+      "jan": []
     },
     {
-      "code": "2",
+      "code": "02",
       "nameJa": "ブラックシルバー",
       "name": "Black Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        4.5,
+        7,
+        10
+      ],
       "image": "/images/jigs/breaden/13islider/002.webp",
-      "sourceImage": "https://breaden.net/img/13islider45_02.png"
+      "sourceImage": null,
+      "jan": []
     },
     {
-      "code": "3",
+      "code": "03",
       "nameJa": "ブルーイワシラメ",
       "name": "Blue Sardine Glitter",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        4.5,
+        7,
+        10
+      ],
       "image": "/images/jigs/breaden/13islider/003.webp",
-      "sourceImage": "https://breaden.net/img/13islider45_03.png"
+      "sourceImage": null,
+      "jan": []
     },
     {
-      "code": "4",
+      "code": "04",
       "nameJa": "チャートゴールド",
       "name": "Chartreuse Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        4.5,
+        7,
+        10
+      ],
       "image": "/images/jigs/breaden/13islider/004.webp",
-      "sourceImage": "https://breaden.net/img/13islider45_04.png"
+      "sourceImage": null,
+      "jan": []
     },
     {
-      "code": "5",
+      "code": "05",
       "nameJa": "ブルーピンク",
       "name": "Blue Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        4.5,
+        7,
+        10
+      ],
       "image": "/images/jigs/breaden/13islider/005.webp",
-      "sourceImage": "https://breaden.net/img/13islider45_05.png"
+      "sourceImage": null,
+      "jan": []
     },
     {
-      "code": "6",
+      "code": "06",
       "nameJa": "ピンクグロー",
       "name": "Pink Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        4.5,
+        7,
+        10
+      ],
       "image": "/images/jigs/breaden/13islider/006.webp",
-      "sourceImage": "https://breaden.net/img/13islider45_06.png"
+      "sourceImage": null,
+      "jan": []
     },
     {
-      "code": "7",
+      "code": "07",
       "nameJa": "モリマンゴー",
       "name": "モリマンゴー",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        4.5,
+        7,
+        10
+      ],
       "image": "/images/jigs/breaden/13islider/007.webp",
-      "sourceImage": "https://breaden.net/img/13islider45_07.png"
+      "sourceImage": null,
+      "jan": []
     },
     {
-      "code": "8",
+      "code": "08",
       "nameJa": "グローゼブラ",
       "name": "Glow Zebra",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        4.5,
+        7,
+        10
+      ],
       "image": "/images/jigs/breaden/13islider/008.webp",
-      "sourceImage": "https://breaden.net/img/13islider45_08.png"
+      "sourceImage": null,
+      "jan": []
     },
     {
-      "code": "9",
+      "code": "09",
       "nameJa": "サクラグロー",
       "name": "サクラGlow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
-      "image": "/images/jigs/breaden/13islider/009.webp",
-      "sourceImage": "https://breaden.net/img/09_sakuraglow.png"
-    },
-    {
-      "code": "22",
-      "nameJa": "BLADE/HOOK/LIGHT RIG",
-      "name": "BLADE/HOOK/LIGHT RIG",
-      "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
-      "isNew": false,
-      "weightsG": [],
-      "jan": [],
-      "image": "/images/jigs/breaden/13islider/022.webp",
-      "sourceImage": "https://breaden.net/img/20230223_081222453_ios.jpg"
+      "weightsG": [
+        7,
+        10
+      ],
+      "image": "https://breaden.net/img/09_sakuraglow.png",
+      "sourceImage": "https://breaden.net/img/09_sakuraglow.png",
+      "jan": []
     }
   ],
   "images": {
@@ -160,7 +202,7 @@
     "importIds": [
       "import-20261102-breaden-d632dd0ba6"
     ],
-    "reader": "breaden",
+    "reader": "versoes",
     "url": "https://breaden.net/product/Lure/13iSlider.html",
     "fetchedAt": "2026-11-06",
     "reviewedAt": "2026-11-06"
@@ -170,5 +212,460 @@
   "description": {
     "ja": "近距離やナイトゲーム対応設定。 港湾部のナイトメバリングではフロントヘビーセッティングでの揺らぎテンションフォールが効果的です。スローなただ巻きからそのままテンションフォールさせます。この際に重要なのは「ジグヘッド+ワーム」だと思って13isliderを操作する事です。本流のボトムを狙う時も非常に有効です。 思い切ってアップに打ち込み、ボトムをチョンチョンと小突きながら手前に寄せてきます。アジがフィッシュライクになってライズがある時などはこの13isliderの出番です。 リアヘビーセッティングで、着水後すぐシェイキングしながらのリトリーブや、中層では狭いピッチでのトゥイッチ&フリーフォールで攻めます。またボトム狙いではジャークからのフリーフォールが有効で、ワーミングを遥かに凌ぐ好釣もしばしばあります。\n\n基本は朝夕のマズメ時に、本流の中でフィーディングモードに入る瀬戸内巨メバルに対応するための設定です。 スライドアクションは10g と変わらぬスピードの滑り出しですが、スライド幅は少し小さく、追いの距離の短いメバルに絶好のアクションを産み出します。 まずはTRorTE83deep などでの抜群の飛距離を利用して本流のヨレへ撃ち込み、水面直下から上下1m 程度のゆっくりした振り幅でリフト&フォールで攻め、だんだんとレンジを落していきます。 アタリは概ねフリーフォール時に訪れますが、フォールに反応が悪い場合は逆付けで水面直下をステディにリトリーブさせます。デイタイムにボトムを攻める場合は、リアクション狙いですから比較的大きめに跳ね上げ、フォールもフリーでストンと落す事が肝要です。\n\nほぼ全てのジャンルで使用されている『メタルジグ』は近代ルアーゲームの主流でしょう。 色んなタイプのメタルジグが存在しますが、ライトゲームというジャンルにおいてもっとも普遍的に要求されるアクションは何かと考えた結果が「バックスライド」と「揺らぎフォール」の二大要素です。 したがってこのジグは前後を場面によって使い分ける事を前提として作り上げましたが、その機能が最も色濃く反映されているのが10g です。リアヘビーセッティング+リフト&フリーフォールでの素晴らしいバックスライドアクション(自走)と、フロントヘビーセッティング+リトリーブ&テンションフォールの適度なスピードと揺らぎがフィッシュライクになったマダイや巨アジやハタ類などを強く誘います。",
     "pt": ""
-  }
+  },
+  "versions": [
+    {
+      "id": "4-5g",
+      "name": "4,5 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://breaden.net/img/13islider45.png",
+      "sourceImage": "https://breaden.net/img/13islider45.png",
+      "url": null,
+      "sizes": [
+        {
+          "weightG": 4.5,
+          "lengthMm": 32,
+          "widthMm": null,
+          "priceJpy": 520,
+          "hooks": {
+            "ja": "SINGLE HOOK SH02 サイズSS",
+            "pt": "recomendado: Single Hook SH02, tamanho SS"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "01",
+          "nameJa": "レッドゴールド",
+          "name": "Red Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            4.5
+          ],
+          "image": "/images/jigs/breaden/13islider/001.webp",
+          "sourceImage": null
+        },
+        {
+          "code": "02",
+          "nameJa": "ブラックシルバー",
+          "name": "Black Silver",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            4.5
+          ],
+          "image": "/images/jigs/breaden/13islider/002.webp",
+          "sourceImage": null
+        },
+        {
+          "code": "03",
+          "nameJa": "ブルーイワシラメ",
+          "name": "Blue Sardine Glitter",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            4.5
+          ],
+          "image": "/images/jigs/breaden/13islider/003.webp",
+          "sourceImage": null
+        },
+        {
+          "code": "04",
+          "nameJa": "チャートゴールド",
+          "name": "Chartreuse Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            4.5
+          ],
+          "image": "/images/jigs/breaden/13islider/004.webp",
+          "sourceImage": null
+        },
+        {
+          "code": "05",
+          "nameJa": "ブルーピンク",
+          "name": "Blue Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            4.5
+          ],
+          "image": "/images/jigs/breaden/13islider/005.webp",
+          "sourceImage": null
+        },
+        {
+          "code": "06",
+          "nameJa": "ピンクグロー",
+          "name": "Pink Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            4.5
+          ],
+          "image": "/images/jigs/breaden/13islider/006.webp",
+          "sourceImage": null
+        },
+        {
+          "code": "07",
+          "nameJa": "モリマンゴー",
+          "name": "モリマンゴー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            4.5
+          ],
+          "image": "/images/jigs/breaden/13islider/007.webp",
+          "sourceImage": null
+        },
+        {
+          "code": "08",
+          "nameJa": "グローゼブラ",
+          "name": "Glow Zebra",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            4.5
+          ],
+          "image": "/images/jigs/breaden/13islider/008.webp",
+          "sourceImage": null
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Corpo próprio e menor (32 mm), para curta distância e pesca noturna. No porto à noite, com o peso na frente, a queda balançando sob tensão funciona muito bem para mebaru: recolha devagar e deixe cair sob tensão, como se fosse um jig head com soft. Com o peso atrás, vale tremer a vara logo após cair na água ou fazer twitches curtos e queda livre."
+      }
+    },
+    {
+      "id": "7g",
+      "name": "7 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://breaden.net/img/13islider07_2026_2.png",
+      "sourceImage": "https://breaden.net/img/13islider07_2026_2.png",
+      "url": null,
+      "sizes": [
+        {
+          "weightG": 7,
+          "lengthMm": 46,
+          "widthMm": null,
+          "priceJpy": 630,
+          "hooks": {
+            "ja": "13-ASSIST サイズS",
+            "pt": "recomendado: 13-Assist, tamanho S"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "01",
+          "nameJa": "レッドゴールド",
+          "name": "Red Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/01_redgold.png",
+          "sourceImage": "https://breaden.net/img/01_redgold.png"
+        },
+        {
+          "code": "02",
+          "nameJa": "ブラックシルバー",
+          "name": "Black Silver",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/02_blacksilver.png",
+          "sourceImage": "https://breaden.net/img/02_blacksilver.png"
+        },
+        {
+          "code": "03",
+          "nameJa": "ブルーイワシラメ",
+          "name": "Blue Sardine Glitter",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/03_blue_iwashi_rame.png",
+          "sourceImage": "https://breaden.net/img/03_blue_iwashi_rame.png"
+        },
+        {
+          "code": "04",
+          "nameJa": "チャートゴールド",
+          "name": "Chartreuse Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/04_chartgold.png",
+          "sourceImage": "https://breaden.net/img/04_chartgold.png"
+        },
+        {
+          "code": "05",
+          "nameJa": "ブルーピンク",
+          "name": "Blue Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/05_bluepink.png",
+          "sourceImage": "https://breaden.net/img/05_bluepink.png"
+        },
+        {
+          "code": "06",
+          "nameJa": "ピンクグロー",
+          "name": "Pink Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/06_pinkglow.png",
+          "sourceImage": "https://breaden.net/img/06_pinkglow.png"
+        },
+        {
+          "code": "07",
+          "nameJa": "モリマンゴー",
+          "name": "モリマンゴー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/07_morimango.png",
+          "sourceImage": "https://breaden.net/img/07_morimango.png"
+        },
+        {
+          "code": "08",
+          "nameJa": "グローゼブラ",
+          "name": "Glow Zebra",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/08_glowzebra.png",
+          "sourceImage": "https://breaden.net/img/08_glowzebra.png"
+        },
+        {
+          "code": "09",
+          "nameJa": "サクラグロー",
+          "name": "サクラGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/09_sakuraglow.png",
+          "sourceImage": "https://breaden.net/img/09_sakuraglow.png"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Pensado para os mebaru grandes que se alimentam na correnteza ao amanhecer e ao entardecer. Desliza tão rápido quanto o de 10 g, mas com deslocamento lateral menor, ideal para peixes que perseguem pouco. Arremesse longe, trabalhe com lift & fall curto perto da superfície e vá descendo; a batida costuma vir na queda livre."
+      }
+    },
+    {
+      "id": "10g",
+      "name": "10 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://breaden.net/img/13islider10_2026.png",
+      "sourceImage": "https://breaden.net/img/13islider10_2026.png",
+      "url": null,
+      "sizes": [
+        {
+          "weightG": 10,
+          "lengthMm": 53,
+          "widthMm": null,
+          "priceJpy": 660,
+          "hooks": {
+            "ja": "13-ASSIST サイズM",
+            "pt": "recomendado: 13-Assist, tamanho M"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "01",
+          "nameJa": "レッドゴールド",
+          "name": "Red Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/01_redgold.png",
+          "sourceImage": "https://breaden.net/img/01_redgold.png"
+        },
+        {
+          "code": "02",
+          "nameJa": "ブラックシルバー",
+          "name": "Black Silver",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/02_blacksilver.png",
+          "sourceImage": "https://breaden.net/img/02_blacksilver.png"
+        },
+        {
+          "code": "03",
+          "nameJa": "ブルーイワシラメ",
+          "name": "Blue Sardine Glitter",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/03_blue_iwashi_rame.png",
+          "sourceImage": "https://breaden.net/img/03_blue_iwashi_rame.png"
+        },
+        {
+          "code": "04",
+          "nameJa": "チャートゴールド",
+          "name": "Chartreuse Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/04_chartgold.png",
+          "sourceImage": "https://breaden.net/img/04_chartgold.png"
+        },
+        {
+          "code": "05",
+          "nameJa": "ブルーピンク",
+          "name": "Blue Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/05_bluepink.png",
+          "sourceImage": "https://breaden.net/img/05_bluepink.png"
+        },
+        {
+          "code": "06",
+          "nameJa": "ピンクグロー",
+          "name": "Pink Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/06_pinkglow.png",
+          "sourceImage": "https://breaden.net/img/06_pinkglow.png"
+        },
+        {
+          "code": "07",
+          "nameJa": "モリマンゴー",
+          "name": "モリマンゴー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/07_morimango.png",
+          "sourceImage": "https://breaden.net/img/07_morimango.png"
+        },
+        {
+          "code": "08",
+          "nameJa": "グローゼブラ",
+          "name": "Glow Zebra",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/08_glowzebra.png",
+          "sourceImage": "https://breaden.net/img/08_glowzebra.png"
+        },
+        {
+          "code": "09",
+          "nameJa": "サクラグロー",
+          "name": "サクラGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            7,
+            10
+          ],
+          "image": "https://breaden.net/img/09_sakuraglow.png",
+          "sourceImage": "https://breaden.net/img/09_sakuraglow.png"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "O peso em que o conceito do jig aparece melhor: com o peso atrás, lift & queda livre gera um back slide (o jig se afasta deslizando para trás); com o peso na frente, recolher e deixar cair sob tensão dá uma queda balançando. Atrai pargo, xaréu grande e garoupas."
+      }
+    }
+  ]
 }

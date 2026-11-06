@@ -6,49 +6,190 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 150,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2400
     },
     {
       "weightG": 180,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2500
     },
     {
       "weightG": 210,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2650
     },
     {
       "weightG": 240,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2750
     },
     {
       "weightG": 270,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2850
     },
     {
       "weightG": 300,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2950
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "シルバー",
+      "name": "シルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/nova/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "02",
+      "nameJa": "シルバーピンク",
+      "name": "シルバーピンク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/nova/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "03",
+      "nameJa": "ピンクブルー",
+      "name": "ピンクブルー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/nova/003.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "04",
+      "nameJa": "ゴールドレッド",
+      "name": "ゴールドレッド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/nova/004.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "05",
+      "nameJa": "ウォーターメロン",
+      "name": "ウォーターメロン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/nova/005.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "06",
+      "nameJa": "スクイッド",
+      "name": "スクイッド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/nova/006.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "07",
+      "nameJa": "シルバーゼブラグロー",
+      "name": "シルバーゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/nova/007.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/seafloor-control/nova/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -65,6 +206,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-seafloor-control-f8447f2a24"
-    ]
-  }
+    ],
+    "reader": "seafloor-manual",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "加里N01gyてドンjoe人PA24*へ4っ14る,たWa",
+    "pt": ""
+  },
+  "notes": "Cores 06 e 07: +¥150 em cada peso."
 }

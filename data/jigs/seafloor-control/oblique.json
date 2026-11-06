@@ -6,15 +6,107 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [
     "oblique R",
     "oblique F"
   ],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "カラー01",
+      "name": "カラー01",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/oblique/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "02",
+      "nameJa": "カラー02",
+      "name": "カラー02",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/oblique/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "03",
+      "nameJa": "カラー03",
+      "name": "カラー03",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/oblique/003.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "04",
+      "nameJa": "カラー04",
+      "name": "カラー04",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/oblique/004.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "05",
+      "nameJa": "カラー05",
+      "name": "カラー05",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/oblique/005.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "06",
+      "nameJa": "カラー06",
+      "name": "カラー06",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/oblique/006.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "07",
+      "nameJa": "カラー07",
+      "name": "カラー07",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/oblique/007.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/seafloor-control/oblique/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -31,6 +123,8 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-seafloor-control-ddaa76c137"
-    ]
+    ],
+    "reader": "seafloor-manual",
+    "fetchedAt": "2026-11-06"
   }
 }

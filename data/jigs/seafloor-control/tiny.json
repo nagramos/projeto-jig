@@ -6,8 +6,27 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1350
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1400
+    }
+  ],
   "variants": [
     "Tiny oblique",
     "Tiny rector",
@@ -17,8 +36,14 @@
   ],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/seafloor-control/tiny/g01.webp",
+    "gallery": [
+      "/images/jigs/seafloor-control/tiny/g01.webp",
+      "/images/jigs/seafloor-control/tiny/g02.webp",
+      "/images/jigs/seafloor-control/tiny/g03.webp",
+      "/images/jigs/seafloor-control/tiny/g04.webp",
+      "/images/jigs/seafloor-control/tiny/g05.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -34,6 +59,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-seafloor-control-d3b82e60ac"
-    ]
-  }
+    ],
+    "reader": "seafloor-manual",
+    "fetchedAt": "2026-11-06"
+  },
+  "notes": "Página com 5 versões: Tiny oblique (40g ¥1,320 / 60g ¥1,350), Tiny rector (40g ¥1,350 / 60g ¥1,400), Tiny abyss (30g ¥1,300 / 40g ¥1,350 / 60g ¥1,400), Tiny spunky e Tiny cranky (40g ¥1,350 / 60g ¥1,400)."
 }

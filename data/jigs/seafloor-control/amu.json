@@ -6,79 +6,276 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 130,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2350
     },
     {
       "weightG": 150,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2450
     },
     {
       "weightG": 180,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2550
     },
     {
       "weightG": 210,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2750
     },
     {
       "weightG": 240,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2850
     },
     {
       "weightG": 270,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2950
     },
     {
       "weightG": 300,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3050
     },
     {
       "weightG": 350,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3300
     },
     {
       "weightG": 400,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3500
     },
     {
       "weightG": 450,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3700
     },
     {
       "weightG": 500,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3900
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "シルバーグローベリー",
+      "name": "シルバーグローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        350,
+        400,
+        450,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/amu/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "02",
+      "nameJa": "シルバーチャートバックグローベリー",
+      "name": "シルバーチャートバックグローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/amu/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "03",
+      "nameJa": "ゴールドオレンジグローベリー",
+      "name": "ゴールドオレンジグローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/amu/003.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "04",
+      "nameJa": "ゴールドレッドグローベリー",
+      "name": "ゴールドレッドグローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/amu/004.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "05",
+      "nameJa": "ゴールドグリーングローベリー",
+      "name": "ゴールドグリーングローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/amu/005.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "06",
+      "nameJa": "チタンゼブラグロー",
+      "name": "チタンゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        350
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/amu/006.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "07",
+      "nameJa": "イエローチャートパールドットグロー",
+      "name": "イエローチャートパールドットグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        350
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/amu/007.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "08",
+      "nameJa": "ケイムラシルバーゼブラグロー",
+      "name": "ケイムラシルバーゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/amu/008.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "09",
+      "nameJa": "ケイムラチタンドットグロー",
+      "name": "ケイムラチタンドットグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        350
+      ],
+      "jan": [],
+      "image": "/images/jigs/seafloor-control/amu/009.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/seafloor-control/amu/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -95,6 +292,12 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-seafloor-control-6c9ce85f66"
-    ]
+    ],
+    "reader": "seafloor-imagens",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "QaITTU>2い】しブリ、カンパチ、サワラ、マグロリアバランスでありながら引き抵抗の軽いショートジグです。フォールスピビードは比較的速く、どの海域でも使いやすく設計しています。設計のこだわりは7面で形成した表裏左右非対称ボディ。ジャーク時には程よい潮抜けの良さとしっかりとしたステイで集魚し、フォール時には今までのメタルジグにはない変化で弱ったベイトをリアルに表現して食わせの間を演出します。上げ、下げ共に誘えて、海域、魚種を選ばないまさに万能メタルジグに仕上げています。",
+    "pt": ""
   }
 }

@@ -6,38 +6,40 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 60,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1200
     },
     {
       "weightG": 80,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1300
     },
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1400
     },
     {
       "weightG": 120,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1500
     }
   ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/seafloor-control/snap/g01.webp",
+    "gallery": [
+      "/images/jigs/seafloor-control/snap/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -53,6 +55,8 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-seafloor-control-0bfd87c4f4"
-    ]
+    ],
+    "reader": "seafloor-manual",
+    "fetchedAt": "2026-11-06"
   }
 }

@@ -1,0 +1,554 @@
+{
+  "id": "aquawave/metalmagic-tg",
+  "slug": "metalmagic-tg",
+  "manufacturer": "aquawave",
+  "name": "MetalMagic TG",
+  "nameJa": "メタルマジックTG",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2200
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2400
+    },
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2800
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3200
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "A13A",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A13A.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/a013a.jpg",
+      "jan": []
+    },
+    {
+      "code": "A14D",
+      "nameJa": "イワシ",
+      "name": "イワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A14D.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/a014d.jpg",
+      "jan": []
+    },
+    {
+      "code": "A70B",
+      "nameJa": "ピンクバック",
+      "name": "ピンクバック",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A70B.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/a070b.jpg",
+      "jan": []
+    },
+    {
+      "code": "A75A",
+      "nameJa": "ゼブラグロー",
+      "name": "ゼブラグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A75A.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/10/075a.jpg",
+      "jan": []
+    },
+    {
+      "code": "A104A",
+      "nameJa": "グリーンゴールド",
+      "name": "グリーンゴールド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A104A.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/a104a.jpg",
+      "jan": []
+    },
+    {
+      "code": "A106",
+      "nameJa": "ブルピン",
+      "name": "ブルピン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A106.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/a106.jpg",
+      "jan": []
+    },
+    {
+      "code": "A107",
+      "nameJa": "シルバー",
+      "name": "シルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A107.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/a107.jpg",
+      "jan": []
+    },
+    {
+      "code": "A108",
+      "nameJa": "ピンクゼブラグロー",
+      "name": "ピンクゼブラグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A108.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2023/03/108.jpg",
+      "jan": []
+    },
+    {
+      "code": "A118",
+      "nameJa": "UVマジシラス",
+      "name": "UVマジシラス",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A118.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/10/118.jpg",
+      "jan": []
+    },
+    {
+      "code": "A119",
+      "nameJa": "チャートゴールドO.B./グロー",
+      "name": "チャートゴールドO.B./グロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A119.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/10/119.jpg",
+      "jan": []
+    },
+    {
+      "code": "A124",
+      "nameJa": "UVピンクシグナルO.B.",
+      "name": "UVピンクシグナルO.B.",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A124.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/10/124.jpg",
+      "jan": []
+    },
+    {
+      "code": "A136",
+      "nameJa": "UVクロスオレンジゼブラ",
+      "name": "UVクロスオレンジゼブラ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A136.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2023/03/136.jpg",
+      "jan": []
+    },
+    {
+      "code": "A171",
+      "nameJa": "チャートバックゼブラ",
+      "name": "チャートバックゼブラ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A171.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2024/07/171.jpg",
+      "jan": []
+    },
+    {
+      "code": "A172",
+      "nameJa": "グロー／UVホロベリー",
+      "name": "グロー／UVホロベリー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A172.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2024/07/172.jpg",
+      "jan": []
+    },
+    {
+      "code": "190",
+      "nameJa": "UVマジハデシラス",
+      "name": "UVマジハデシラス",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/190.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2025/08/190.jpg",
+      "jan": []
+    },
+    {
+      "code": "191",
+      "nameJa": "ブルーサンダーUVグロー",
+      "name": "ブルーサンダーUVグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/191.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2025/08/191.jpg",
+      "jan": []
+    },
+    {
+      "code": "A135",
+      "nameJa": "ブラッディーレッド",
+      "name": "ブラッディーレッド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A135.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/a135.jpg",
+      "jan": []
+    },
+    {
+      "code": "A137",
+      "nameJa": "深川デザイア",
+      "name": "深川デザイア",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A137.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2023/06/a137.jpg",
+      "jan": []
+    },
+    {
+      "code": "A138",
+      "nameJa": "さわ浦ゴールデン",
+      "name": "さわ浦ゴールデン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A138.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/a138.jpg",
+      "jan": []
+    },
+    {
+      "code": "A139",
+      "nameJa": "渡辺ブラピン",
+      "name": "渡辺ブラピン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A139.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2023/06/a139.jpg",
+      "jan": []
+    },
+    {
+      "code": "A140",
+      "nameJa": "小峯ブルピンゼブラ",
+      "name": "小峯ブルピンゼブラ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A140.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2026/08/a140_2.jpg",
+      "jan": []
+    },
+    {
+      "code": "A141",
+      "nameJa": "守山パープルスノー",
+      "name": "守山パープルスノー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A141.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2023/06/a141.jpg",
+      "jan": []
+    },
+    {
+      "code": "A142",
+      "nameJa": "GoGoアンブレラプレーリー",
+      "name": "GoGoアンブレラプレーリー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A142.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2023/06/a142.jpg",
+      "jan": []
+    },
+    {
+      "code": "A143",
+      "nameJa": "すばるピンクヘッド",
+      "name": "すばるピンクヘッド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A143.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2026/08/a143_2.jpg",
+      "jan": []
+    },
+    {
+      "code": "A144",
+      "nameJa": "大翔ボンボン",
+      "name": "大翔ボンボン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A144.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2023/06/a144.jpg",
+      "jan": []
+    },
+    {
+      "code": "A145",
+      "nameJa": "泰光パープルシグナル",
+      "name": "泰光パープルシグナル",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A145.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2023/10/145.jpg",
+      "jan": []
+    },
+    {
+      "code": "A146",
+      "nameJa": "魚籠ガンメタリック",
+      "name": "魚籠ガンメタリック",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "image": "/images/jigs/aquawave/metalmagic-tg/A146.webp",
+      "sourceImage": "https://vivanet.co.jp/wordpress/wp-content/uploads/2023/10/146.jpg",
+      "jan": []
+    }
+  ],
+  "features": [
+    {
+      "ja": "ボディ素材をタングステンにすることで小型化。マイクロベイトのみを捕食しているセレクティブな状況でも効果抜群。",
+      "pt": ""
+    },
+    {
+      "ja": "三角形の形状は超高速巻きでもボディが回転しない超低重心設計。",
+      "pt": ""
+    },
+    {
+      "ja": "フロントヘビーな形状はボトムへの到達が容易。",
+      "pt": ""
+    },
+    {
+      "ja": "メタルマジック専用に設計されたブレードは引き抵抗の軽さとアピール力を両立。",
+      "pt": ""
+    },
+    {
+      "ja": "太めの平打ちスプリットリングで接続することでパワーファイトでも破断のリスクを軽減。",
+      "pt": ""
+    },
+    {
+      "ja": "30gから60gは太軸シングルフックを搭載。20gはフッキングを重視したダブルフックを採用。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "タングステン製ボディの高比重テールスピンジグ【メタルマジックTG】。小型ボディのメリットを生かしたテールフック１本仕様で、フッキング率を落とすことなくトラブルを低減しています。極小シルエットがマイクロベイトを偏食しているセレクティブな状況でも効果抜群！ 投げて巻くだけの簡単操作で多彩なフィッシュイーターを魅了します。タングステンボディは沈みが速く底取りが簡単。優れたボディバランスで低速から超高速リトリーブまで安定したスイム姿勢をキープします。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/aquawave/metalmagic-tg/A13A.webp",
+    "gallery": []
+  },
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "UJGW4ULsJjI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "5vUo1kya6Bw",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
+  "links": {
+    "manufacturer": "https://vivanet.co.jp/aquawave/metalmagic-tg/",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": true,
+  "addedAt": "2026-11-06",
+  "source": {
+    "reader": "novos/aquawave",
+    "url": "https://vivanet.co.jp/aquawave/metalmagic-tg/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  }
+}

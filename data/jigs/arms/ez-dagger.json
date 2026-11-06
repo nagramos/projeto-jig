@@ -1,0 +1,256 @@
+{
+  "id": "arms/ez-dagger",
+  "slug": "ez-dagger",
+  "manufacturer": "arms",
+  "name": "EZ-Dagger",
+  "nameJa": "イージーダガー",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 175,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 230,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2100
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2600
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2900
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "フルシルバー",
+      "name": "Full Silver",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        130,
+        175
+      ],
+      "image": "/images/jigs/arms/ez-dagger/001.webp",
+      "sourceImage": "https://arms-sw.jp/wp/wp-content/themes/hpb20S20230808215533/img/image16.png",
+      "jan": []
+    },
+    {
+      "code": "02",
+      "nameJa": "シルバードットグロー",
+      "name": "Silver Dot Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        130,
+        175,
+        230,
+        300
+      ],
+      "image": "/images/jigs/arms/ez-dagger/002.webp",
+      "sourceImage": "https://arms-sw.jp/wp/wp-content/themes/hpb20S20230808215533/img/image16.png",
+      "jan": []
+    },
+    {
+      "code": "03",
+      "nameJa": "レッドゴールドグロー",
+      "name": "Red Gold Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        130,
+        175,
+        230,
+        300
+      ],
+      "image": "/images/jigs/arms/ez-dagger/003.webp",
+      "sourceImage": "https://arms-sw.jp/wp/wp-content/themes/hpb20S20230808215533/img/image16.png",
+      "jan": []
+    },
+    {
+      "code": "04",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        130,
+        175
+      ],
+      "image": "/images/jigs/arms/ez-dagger/004.webp",
+      "sourceImage": "https://arms-sw.jp/wp/wp-content/themes/hpb20S20230808215533/img/image16.png",
+      "jan": []
+    },
+    {
+      "code": "05",
+      "nameJa": "ピンクドットグロー",
+      "name": "Pink Dot Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        130,
+        175,
+        230,
+        300
+      ],
+      "image": "/images/jigs/arms/ez-dagger/005.webp",
+      "sourceImage": "https://arms-sw.jp/wp/wp-content/themes/hpb20S20230808215533/img/image16.png",
+      "jan": []
+    },
+    {
+      "code": "06",
+      "nameJa": "ブラックドットグロー",
+      "name": "Black Dot Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        230,
+        300
+      ],
+      "image": "/images/jigs/arms/ez-dagger/006.webp",
+      "sourceImage": "https://arms-sw.jp/wp/wp-content/themes/hpb20S20230808215533/img/image16.png",
+      "jan": []
+    },
+    {
+      "code": "07",
+      "nameJa": "アルミゼブラグロー",
+      "name": "Aluminum Zebra Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        400
+      ],
+      "image": "/images/jigs/arms/ez-dagger/007.webp",
+      "sourceImage": "https://arms-sw.jp/wp/wp-content/themes/hpb20S20230808215533/img/image16.png",
+      "jan": []
+    },
+    {
+      "code": "08",
+      "nameJa": "レッドドットグロー",
+      "name": "Red Dot Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        130,
+        300,
+        400
+      ],
+      "image": "/images/jigs/arms/ez-dagger/008.webp",
+      "sourceImage": "https://arms-sw.jp/wp/wp-content/themes/hpb20S20230808215533/img/image16.png",
+      "jan": []
+    },
+    {
+      "code": "09",
+      "nameJa": "オレンジドットグロー",
+      "name": "Orange Dot Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        300,
+        400
+      ],
+      "image": "/images/jigs/arms/ez-dagger/009.webp",
+      "sourceImage": "https://arms-sw.jp/wp/wp-content/themes/hpb20S20230808215533/img/image16.png",
+      "jan": []
+    },
+    {
+      "code": "10",
+      "nameJa": "マットブラックグロー",
+      "name": "Matte Black Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        130,
+        400
+      ],
+      "image": "/images/jigs/arms/ez-dagger/010.webp",
+      "sourceImage": "https://arms-sw.jp/wp/wp-content/themes/hpb20S20230808215533/img/image16.png",
+      "jan": []
+    }
+  ],
+  "features": [
+    {
+      "ja": "ターゲットはハタ類・カサゴ類・ヒラメなどの根魚、アマダイ・タイ・タチウオ・アカムツ・タラやブリ・カンパチなどの青物などなど、ルアーに反応するあらゆる魚がターゲット",
+      "pt": ""
+    },
+    {
+      "ja": "リアキールデザイン",
+      "pt": ""
+    },
+    {
+      "ja": "スリムテール",
+      "pt": ""
+    },
+    {
+      "ja": "フロントフラットデザイン",
+      "pt": ""
+    },
+    {
+      "ja": "計算された重心",
+      "pt": ""
+    },
+    {
+      "ja": "極小ドットグロー（グロー系カラー）",
+      "pt": ""
+    },
+    {
+      "ja": "グローアイシール",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "根魚から青物、中深海のタラ・アカムツまであらゆる魚を魅了する新世代メタルジグ EZ-DAGGER(イージー・ダガー)\nスローから早巻まであらゆるスピードでの誘いに対応する計算されたフォルムはアングラーの創造力をかきたて最強のARMS(武器)となる！\n「EZ-DAGGER」は、従来のジギングでは狙いにくかった海底周辺に潜むターゲット(美味しい白身魚)を狙って獲るために開発されたメタルジグだ。センターバランスでありながらテールが絞り込まれたデザインは狙いの水深までストレスなく到達。かるいジャークで容易に横を向くクイックな回頭性は縦方向への移動距離をおさえ、狙いの棚を重点的に攻略可能。ジャーク後は、ひらひらとした水平フォールアクションでバイトを誘発！！\n考え抜かれた絶妙の重心配置によりスローからテンポの速い釣りまであらゆる速度域において、ゆらぎをまとった直線的な動きからテンションを抜いたときにすっと水平姿勢に移行し、ひらひらとフォールする。この一連の動きは弱ったベイトフィッシュを追う魚にも、巣をつくり縄張りを持ち威嚇行動に出る魚など白身・青物問わずあらゆる魚に効果的だ。特に水平姿勢でフォールに移行するあたりでバイトが集中するのでジャーク後の糸ふけの出しすぎには注意してもらいたい。マルチなメタルジグだがジャーク後の糸ふけをコントロールしやすいベイトタックルと特に相性が良いだろう。\nEZ-DAGGERは落下が速くストレスフリー。スライドはアングラーの意図する所で止められ、ジャーク後の慣性が働く間のみバイトを得やすい水平姿勢を保持する。いわばアングラーがコントロールを楽しめる「釣った満足感」を演出してくれるメタルジグだ。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/arms/ez-dagger/001.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://arms-sw.jp/?page_id=6#spb-image-4",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-06",
+  "source": {
+    "reader": "novos/arms",
+    "url": "https://arms-sw.jp/?page_id=6#spb-image-4",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  }
+}

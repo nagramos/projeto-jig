@@ -3,15 +3,255 @@
   "slug": "real-blade-tg",
   "manufacturer": "daiwa",
   "name": "REAL BLADE TG",
-  "nameJa": null,
+  "nameJa": "リアルブレードTG",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": 43.5,
+      "widthMm": null,
+      "priceJpy": 2100
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 47.5,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 50,
+      "widthMm": null,
+      "priceJpy": 2800
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 53.5,
+      "widthMm": null,
+      "priceJpy": 3400
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ピンクゼブラ",
+      "name": "Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133373893",
+        "4550133373916",
+        "4550133373930",
+        "4550133373954"
+      ],
+      "image": "/images/jigs/daiwa/real-blade-tg/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/real_blade_tg/__icsFiles/afieldfile/2023/03/15/RealBladeTG_80_PinkZebra.jpg?rev=d4f98241e7694b6a9ed831a23b6eb012"
+    },
+    {
+      "code": "02",
+      "nameJa": "ピンクコットンキャンディ",
+      "name": "Pink コットンCandy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133373909",
+        "4550133373923",
+        "4550133373947",
+        "4550133373961"
+      ],
+      "image": "/images/jigs/daiwa/real-blade-tg/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/real_blade_tg/__icsFiles/afieldfile/2023/03/15/RealBladeTG_60_PinkCottonCandy.jpg?rev=2d2852651d0c4b0b900830be67e01ca1"
+    },
+    {
+      "code": "03",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133335693",
+        "4550133335778",
+        "4550133354359"
+      ],
+      "image": "/images/jigs/daiwa/real-blade-tg/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/real_blade_tg/__icsFiles/afieldfile/2023/02/28/RealBladeTG_40_GreenGold.jpg?rev=9ebbf2b2591945dba29e976760378f8e"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムライワシ",
+      "name": "Keimura (UV) Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133335709",
+        "4550133335785",
+        "4550133354366"
+      ],
+      "image": "/images/jigs/daiwa/real-blade-tg/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/real_blade_tg/__icsFiles/afieldfile/2023/02/28/RealBladeTG_40_Keimura-Iwashi.jpg?rev=e49611863d2641b690b1999edb9a3316"
+    },
+    {
+      "code": "05",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133335716",
+        "4550133335792",
+        "4550133354373"
+      ],
+      "image": "/images/jigs/daiwa/real-blade-tg/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/real_blade_tg/__icsFiles/afieldfile/2023/02/28/RealBladeTG_40_BluePink.jpg?rev=52c4565f822540738d1e534ac070fefc"
+    },
+    {
+      "code": "06",
+      "nameJa": "ブルピンゴールド",
+      "name": "Blue-Pink Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133335723",
+        "4550133335808",
+        "4550133354380"
+      ],
+      "image": "/images/jigs/daiwa/real-blade-tg/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/real_blade_tg/__icsFiles/afieldfile/2023/02/28/RealBladeTG_40_BluePinkGold.jpg?rev=14d76160b3fe4432b64801cb51387d04"
+    },
+    {
+      "code": "07",
+      "nameJa": "ブルピンゼブラ",
+      "name": "Blue-Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133335730",
+        "4550133335815",
+        "4550133354397"
+      ],
+      "image": "/images/jigs/daiwa/real-blade-tg/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/real_blade_tg/__icsFiles/afieldfile/2023/02/28/RealBladeTG_40_BluePinkZebra.jpg?rev=100b4f137b144acf8b64bc170f42926a"
+    },
+    {
+      "code": "08",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133335747",
+        "4550133335822",
+        "4550133354403"
+      ],
+      "image": "/images/jigs/daiwa/real-blade-tg/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/real_blade_tg/__icsFiles/afieldfile/2023/02/28/RealBladeTG_40_ZebraGlow.jpg?rev=dc80c6d904ed46eca43b8ca2ca45c9c1"
+    },
+    {
+      "code": "09",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133335686",
+        "4550133335761",
+        "4550133354342"
+      ],
+      "image": "/images/jigs/daiwa/real-blade-tg/009.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/real_blade_tg/__icsFiles/afieldfile/2023/02/28/RealBladeTG_40_Akakin.jpg?rev=c933e99e11734a7a9ceddaf60c5101fe"
+    },
+    {
+      "code": "10",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133335679",
+        "4550133335754",
+        "4550133354335"
+      ],
+      "image": "/images/jigs/daiwa/real-blade-tg/010.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/real_blade_tg/__icsFiles/afieldfile/2023/02/28/RealBladeTG_40_Pink.jpg?rev=c58591bfdd264f19a3e84c1457d0a8f9"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/real-blade-tg/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +263,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-5bf9fb7cce80"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/c6ifd5a",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "絡まない&安定した泳ぎのテールフィン",
+      "pt": ""
+    },
+    {
+      "ja": "フッキングとアピールのコロラドブレード&フック構造",
+      "pt": ""
+    },
+    {
+      "ja": "タングステン素材",
+      "pt": ""
+    },
+    {
+      "ja": "ピンクゼブラ 夜光画像",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "近年脚光を浴びているブレードジギング(BLJ)。 鰆など青物をターゲットにしたこの釣りは、ボートからキャスティングして広く探る釣りが主流で、キャスティング&高速リトリーブというスタイルが広く認知されてきている。リアルブレードTGは、そのブレードジギングで求められる様々なアングラーの要求を高い次元で完成させていったモデル。 独自にデザインされたフィン構造は、キャスト&フォール時におけるライントラブルを回避するだけでなく、リトリーブの安定化によるフッキング性能の向上にも貢献。 素材は、高比重タングステンボディ。マッチザベイトに加え、飛距離と動きの速い群れにいち早く到達させるためこの素材を採用。ブレードはコロラドタイプで大きな波動でアピールするとともに、カタクチなどメインベイトの泳ぎにアジャストさせることを意識したブレードタイプとして採用。 フックは、こだわりの掛けタイプ中軸フックで、高速でブレードとともに回転することを意識して掛かりの速さとしっかり打ち抜く強さを兼ね備えたフックとして採用。このフック、ボディ、ブレードをボールベアリングスイベルで連結させ、回転とともに強烈なアタックにも耐えうる強靭なシステムが完成。",
+    "pt": ""
   }
 }

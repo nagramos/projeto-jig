@@ -3,15 +3,296 @@
   "slug": "saltiga-swim-chopper",
   "manufacturer": "daiwa",
   "name": "SALTIGA SWIM CHOPPER",
-  "nameJa": null,
+  "nameJa": "ソルティガ スイムチョッパー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 200,
+      "lengthMm": 212,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 230,
+      "lengthMm": 222,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 260,
+      "lengthMm": 233,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 264,
+      "widthMm": null,
+      "priceJpy": 2700
+    },
+    {
+      "weightG": 350,
+      "lengthMm": 306,
+      "widthMm": null,
+      "priceJpy": 3000
+    },
+    {
+      "weightG": 400,
+      "lengthMm": 350,
+      "widthMm": null,
+      "priceJpy": 3300
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "MLアカキンゼブラ",
+      "name": "ML Akakin Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        230,
+        260,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133459368",
+        "4550133459429",
+        "4550133459481",
+        "4550133459542",
+        "4550133459603",
+        "4550133459665"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-swim-chopper/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/0v9v9ys_SALTIGA_SWIM_CHOPPER/SALTIGA_SWIM_CHOPPER_260G_ML_AKAKIN_ZEBRA_4550133459481_1500px.jpg?rev=109f3edb2be04c37ab1f80a8438917bf"
+    },
+    {
+      "code": "02",
+      "nameJa": "MLオレンジゼブラグロー",
+      "name": "ML Orange Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        230,
+        260,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133459351",
+        "4550133459412",
+        "4550133459474",
+        "4550133459535",
+        "4550133459597",
+        "4550133459658"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-swim-chopper/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/0v9v9ys_SALTIGA_SWIM_CHOPPER/SALTIGA_SWIM_CHOPPER_260G_ML_ORANGE_ZEBRA_GLOW_4550133459474_1500px.jpg?rev=ba45963223ae418e96cac85ac4da6194"
+    },
+    {
+      "code": "03",
+      "nameJa": "MLケイムラフルシルバー",
+      "name": "ML Keimura Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        230,
+        260,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133459405",
+        "4550133459467",
+        "4550133459528",
+        "4550133459580",
+        "4550133459641",
+        "4550133459702"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-swim-chopper/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/0v9v9ys_SALTIGA_SWIM_CHOPPER/SALTIGA_SWIM_CHOPPER_260G_ML_KEIMURA_FULL_SILVER_4550133459528_1500px.jpg?rev=bc0a8b9ea7bd4e96b5565a6f1bf246e0"
+    },
+    {
+      "code": "04",
+      "nameJa": "MLゼブラグロー",
+      "name": "ML Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        230,
+        260,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133459375",
+        "4550133459436",
+        "4550133459498",
+        "4550133459559",
+        "4550133459610",
+        "4550133459672"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-swim-chopper/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/0v9v9ys_SALTIGA_SWIM_CHOPPER/SALTIGA_SWIM_CHOPPER_260G_ML_ZEBRA_GLOW_4550133459498_1500px.jpg?rev=1a4b48dedcab4c919c52828e762d68d4"
+    },
+    {
+      "code": "05",
+      "nameJa": "MLヘッド&テールグロー",
+      "name": "MLヘッド&テールGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        230,
+        260,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133459399",
+        "4550133459450",
+        "4550133459511",
+        "4550133459573",
+        "4550133459634",
+        "4550133459696"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-swim-chopper/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/0v9v9ys_SALTIGA_SWIM_CHOPPER/SALTIGASWIMCHOPPER260GMLHEADTAILGLOW45501334595111500px.jpg?rev=fdbe2dcca3514c9985ed0b79b57a3cc9"
+    },
+    {
+      "code": "06",
+      "nameJa": "MLチャートゼブラ",
+      "name": "ML Chart Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        230,
+        260,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133459382",
+        "4550133459443",
+        "4550133459504",
+        "4550133459566",
+        "4550133459627",
+        "4550133459689"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-swim-chopper/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/0v9v9ys_SALTIGA_SWIM_CHOPPER/SALTIGA_SWIM_CHOPPER_260G_ML_CHART_ZEBRA_4550133459504_1500px.jpg?rev=a4c8bd69cb684012876bcf1d327ddcfa"
+    },
+    {
+      "code": "07",
+      "nameJa": "MLヘッド&テールオレンジグロー",
+      "name": "MLヘッド&テールOrange Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        230,
+        260,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133556814",
+        "4550133556845",
+        "4550133556876",
+        "4550133556906",
+        "4550133556937",
+        "4550133556968"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-swim-chopper/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/0v9v9ys_SALTIGA_SWIM_CHOPPER/SALTIGASWIMCHOPPER300GMLHEADTAILORANGEGLOW4550133556920.jpg?rev=18353d775a1c4b8c9d383f2f90993d02"
+    },
+    {
+      "code": "08",
+      "nameJa": "MLヘッド&テールブルーグロー",
+      "name": "MLヘッド&テールBlue Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        230,
+        260,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133556821",
+        "4550133556852",
+        "4550133556883",
+        "4550133556913",
+        "4550133556944",
+        "4550133556975"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-swim-chopper/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/0v9v9ys_SALTIGA_SWIM_CHOPPER/SALTIGASWIMCHOPPER300GMLHEADTAILBLUEGLOW4550133556906.jpg?rev=b8a5d534a6a54599a9c78044c4d25cb7"
+    },
+    {
+      "code": "09",
+      "nameJa": "MLヘッド&テールパープルグロー",
+      "name": "MLヘッド&テールPurple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        230,
+        260,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133556838",
+        "4550133556869",
+        "4550133556890",
+        "4550133556920",
+        "4550133556951",
+        "4550133556982"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-swim-chopper/009.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/0v9v9ys_SALTIGA_SWIM_CHOPPER/SALTIGASWIMCHOPPER300GMLHEADTAILPURPLEGLOW4550133556913.jpg?rev=10de8deb0b434c089ba680b1a17818af"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/saltiga-swim-chopper/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +304,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-f198e8982e5b"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/0v9v9ys",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "独自にデザインされたセンターキールデザイン",
+      "pt": ""
+    },
+    {
+      "ja": "スライド幅と直進性を出すためのロング&スリム構造",
+      "pt": ""
+    },
+    {
+      "ja": "こだわりのホログラムアイデザイン",
+      "pt": ""
+    },
+    {
+      "ja": "清水一成",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "SLSDをベースに、清水自らがジグを削り出し、水噛みをよくするため複数のエッジを刻んだモデル。 更にスリムに、更にロングにしたことで、水中での引き抵抗を抑えつつ、スライド幅を大きくとってターゲットに猛烈アピール。もちろんラインコントロールによりテンションフォールの幅を操れば、自在にジグの角度を調整しやすくなっているのでベイトサイズに合わせたコントロールも意のまま。",
+    "pt": ""
   }
 }

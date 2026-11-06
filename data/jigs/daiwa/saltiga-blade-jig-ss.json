@@ -3,18 +3,228 @@
   "slug": "saltiga-blade-jig-ss",
   "manufacturer": "daiwa",
   "name": "SALTIGA BLADE JIG SS",
-  "nameJa": null,
+  "nameJa": "ソルティガ ブレードジグ SS",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": 7.6,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 50,
+      "lengthMm": 8.2,
+      "widthMm": null,
+      "priceJpy": 1350
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 9.1,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 10.2,
+      "widthMm": null,
+      "priceJpy": 1450
+    }
+  ],
   "variants": [
     "S",
     "D"
   ],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "S PHマイワシ",
+      "name": "S PHSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133776663",
+        "4550133776748",
+        "4550133776823",
+        "4550133776908"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-blade-jig-ss/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/pjh1d9g_SALTIGA_HI_SPIN_BRADE/SALTIGA_HI_SPIN_BRADE_40S_PH_MAIWASHI_4550133776663.jpg?rev=1de4bdd40b464f4e9ab16a3e9a2bdd3a"
+    },
+    {
+      "code": "02",
+      "nameJa": "S MGダブルオレンジゼブラグロー",
+      "name": "S MGDouble Orange Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133776670",
+        "4550133776755",
+        "4550133776830",
+        "4550133776915"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-blade-jig-ss/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/pjh1d9g_SALTIGA_HI_SPIN_BRADE/SALTIGA_HI_SPIN_BRADE_40S_MG_DOUBLE_ORANGE_ZEBRA_GLOW_4550133776670.jpg?rev=0da355bbc8a24ade857482775c4e6ff2"
+    },
+    {
+      "code": "03",
+      "nameJa": "S MLケイムラエメラルドグリーンG",
+      "name": "S MLKeimura (UV) エメラルドGreen G",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133776687",
+        "4550133776762",
+        "4550133776847",
+        "4550133776922"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-blade-jig-ss/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/pjh1d9g_SALTIGA_HI_SPIN_BRADE/SALTIGA_HI_SPIN_BRADE_40S_ML_KEIMURA_EMERALD_GREEN_GOLD_4550133776687.jpg?rev=6b74e12eeab6410aa11589591394246a"
+    },
+    {
+      "code": "04",
+      "nameJa": "S MLケイムライワシグローベリー",
+      "name": "S MLKeimura (UV) Sardine Glow ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133776694",
+        "4550133776779",
+        "4550133776854",
+        "4550133776939"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-blade-jig-ss/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/pjh1d9g_SALTIGA_HI_SPIN_BRADE/SALTIGA_HI_SPIN_BRADE_40S_ML_KEIMURA_IWASHI_GLOW_BERRY_4550133776694.jpg?rev=8ff1567b5fb747efa49d481005695731"
+    },
+    {
+      "code": "05",
+      "nameJa": "S MGパープルエッジピンク",
+      "name": "S MGPurple Edge Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133776700",
+        "4550133776786",
+        "4550133776861",
+        "4550133776946"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-blade-jig-ss/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/pjh1d9g_SALTIGA_HI_SPIN_BRADE/SALTIGA_HI_SPIN_BRADE_40S_MG_PURPLE_EDGE_PINK_4550133776700.jpg?rev=63b656eee0dc4311a43709b7f5031a57"
+    },
+    {
+      "code": "06",
+      "nameJa": "D DHグリーンシルバーレッドベリー",
+      "name": "D DHGreen Silver Red ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133776717",
+        "4550133776793",
+        "4550133776878",
+        "4550133776953"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-blade-jig-ss/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/pjh1d9g_SALTIGA_HI_SPIN_BRADE/SALTIGA_HI_SPIN_BRADE_40D_DH_GREEN_SILVER_RED_BERRY_4550133776717.jpg?rev=b0d5ee315e1c4e199e16d67649ddcf3e"
+    },
+    {
+      "code": "07",
+      "nameJa": "D DHライムチャート",
+      "name": "D DHライムChartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133776724",
+        "4550133776809",
+        "4550133776885",
+        "4550133776960"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-blade-jig-ss/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/pjh1d9g_SALTIGA_HI_SPIN_BRADE/SALTIGA_HI_SPIN_BRADE_40D_DH_LIME_CHART_4550133776724.jpg?rev=56b10f33690545f1929bfc99efb0b63d"
+    },
+    {
+      "code": "08",
+      "nameJa": "D PHパープルゴールドゼブラグロー",
+      "name": "D PHPurple Gold Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133776731",
+        "4550133776816",
+        "4550133776892",
+        "4550133776977"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-blade-jig-ss/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/pjh1d9g_SALTIGA_HI_SPIN_BRADE/SALTIGA_HI_SPIN_BRADE_40D_PH_PURPLE_GOLD_ZEBRA_GLOW_4550133776731.jpg?rev=159b0087a3e5436f809a6bbbc488e233"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/saltiga-blade-jig-ss/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -26,11 +236,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-dc291d3a2878"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/pjh1d9g",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "キャスト、リトリーブに安定感をもたらすリアバランス左右非対称ボディ",
+      "pt": ""
+    },
+    {
+      "ja": "高速回転、高強度を支えるブレードユニット",
+      "pt": ""
+    },
+    {
+      "ja": "シングルフック初期装備5色、ダブルフック搭載3色をラインナップ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "左右非対称・リアバランスボディが、キャスト時の安定した飛行姿勢と、リトリーブ時のブレないスイムアクションを両立。 スイベルにはサクサスボールベアリングスイベルを採用し、ブレード回転時の抵抗を軽減。 高強度オーバルリングにより、大物とのファイトにも高い信頼性を発揮する。 フックはシングルフック仕様とダブルフック仕様をラインナップ。 シングルフック仕様は高い貫通力で確実なフッキングを実現し、ダブルフック仕様はブレード回転の安定化とバラシの軽減に貢献する。\n\n2026.10",
+    "pt": ""
   }
 }

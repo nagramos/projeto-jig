@@ -3,15 +3,270 @@
   "slug": "saltiga-sl-jig-sd",
   "manufacturer": "daiwa",
   "name": "SALTIGA SL JIG SD",
-  "nameJa": null,
+  "nameJa": "ソルティガSLジグSD(スーパーディープ)",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 230,
+      "lengthMm": 193,
+      "widthMm": null,
+      "priceJpy": 1550
+    },
+    {
+      "weightG": 260,
+      "lengthMm": 200,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 290,
+      "lengthMm": 205,
+      "widthMm": null,
+      "priceJpy": 2050
+    },
+    {
+      "weightG": 330,
+      "lengthMm": 223,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 400,
+      "lengthMm": 228,
+      "widthMm": null,
+      "priceJpy": 2650
+    },
+    {
+      "weightG": 500,
+      "lengthMm": 245,
+      "widthMm": null,
+      "priceJpy": 3200
+    },
+    {
+      "weightG": 800,
+      "lengthMm": 318,
+      "widthMm": null,
+      "priceJpy": 4550
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "PHシルバー",
+      "name": "PH Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        290,
+        330
+      ],
+      "jan": [
+        "4550133126512",
+        "4550133126567",
+        "4550133126611",
+        "4550133126666"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-sl-jig-sd/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_sl_jig_sd/__icsFiles/afieldfile/2020/11/26/SG_SLJigSD_SuperDeep_PHSilver.jpg?rev=7a4aee3053fb40c1abf1bcecdfbe7445"
+    },
+    {
+      "code": "02",
+      "nameJa": "PHゼブラグロー",
+      "name": "PH Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        290,
+        330
+      ],
+      "jan": [
+        "4550133126529",
+        "4550133126574",
+        "4550133126628",
+        "4550133126673"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-sl-jig-sd/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_sl_jig_sd/__icsFiles/afieldfile/2020/11/26/SG_SLJigSD_SuperDeep_PHZebraGrow.jpg?rev=da35b348e999477a88c6db2945bce174"
+    },
+    {
+      "code": "03",
+      "nameJa": "PHオレンジゼブラ",
+      "name": "PH Orange Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        290,
+        330,
+        400,
+        500,
+        800
+      ],
+      "jan": [
+        "4550133126536",
+        "4550133126581",
+        "4550133126635",
+        "4550133126680",
+        "4550133037245",
+        "4550133037306",
+        "4550133037368"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-sl-jig-sd/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_sl_jig_sd/__icsFiles/afieldfile/2019/08/29/SG_SLJigSD_SuperDeep_PHOrangeZebra_front.jpg?rev=7d413caaf9b948f6925ddeb2d16b20de"
+    },
+    {
+      "code": "04",
+      "nameJa": "PHライムゼブラ",
+      "name": "PHライムZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        290,
+        330,
+        400,
+        500,
+        800
+      ],
+      "jan": [
+        "4550133126543",
+        "4550133126598",
+        "4550133126642",
+        "4550133126697",
+        "4550133037252",
+        "4550133037313",
+        "4550133037375"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-sl-jig-sd/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_sl_jig_sd/__icsFiles/afieldfile/2019/08/29/SG_SLJigSD_SuperDeep_PHLimeZebra_front.jpg?rev=1b83184c4dfb47968a4200cc57bdf9e7"
+    },
+    {
+      "code": "05",
+      "nameJa": "PHブルピンゼブラ",
+      "name": "PH Blue-Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        230,
+        260,
+        290,
+        330
+      ],
+      "jan": [
+        "4550133126550",
+        "4550133126604",
+        "4550133126659",
+        "4550133126703"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-sl-jig-sd/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_sl_jig_sd/__icsFiles/afieldfile/2020/11/26/SG_SLJigSD_SuperDeep_BlupinZebra.jpg?rev=6fd57ac6ade04f3da5b18e02af8c99bb"
+    },
+    {
+      "code": "06",
+      "nameJa": "PHピンクゼブラ",
+      "name": "PH Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        400,
+        500,
+        800
+      ],
+      "jan": [
+        "4550133037269",
+        "4550133037320",
+        "4550133037382"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-sl-jig-sd/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_sl_jig_sd/__icsFiles/afieldfile/2019/08/29/SG_SLJigSD_SuperDeep_PHPinkZebra_front.jpg?rev=2187caccb4c34afbb251961a1382a6e2"
+    },
+    {
+      "code": "07",
+      "nameJa": "PHレッドゼブラ",
+      "name": "PH Red Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        400,
+        500,
+        800
+      ],
+      "jan": [
+        "4550133037276",
+        "4550133037337",
+        "4550133037399"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-sl-jig-sd/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_sl_jig_sd/__icsFiles/afieldfile/2019/08/29/SG_SLJigSD_SuperDeep_PHRedZebra_front.jpg?rev=f8963eaf1931447e9d5770264a1fad25"
+    },
+    {
+      "code": "08",
+      "nameJa": "PHオレンジドット",
+      "name": "PH Orange ドット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        400,
+        500,
+        800
+      ],
+      "jan": [
+        "4550133037283",
+        "4550133037344",
+        "4550133037405"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-sl-jig-sd/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_sl_jig_sd/__icsFiles/afieldfile/2019/08/29/SG_SLJigSD_SuperDeep_PHOrangeDot_front.jpg?rev=efd05a6b17bd464e9c85e017a03bf3e2"
+    },
+    {
+      "code": "09",
+      "nameJa": "PHシルバードット",
+      "name": "PH Silver ドット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        400,
+        500,
+        800
+      ],
+      "jan": [
+        "4550133037290",
+        "4550133037351",
+        "4550133037412"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-sl-jig-sd/009.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_sl_jig_sd/__icsFiles/afieldfile/2019/08/29/SG_SLJigSD_SuperDeep_PHSilverDot_front.jpg?rev=ba2957a7e4964610a3f1b86cac88d6ea"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/saltiga-sl-jig-sd/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +278,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-b6f6cfd7c492"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/2f7g773",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "バルバスバウ理論採用の引き抵抗を軽減する新発想形状",
+      "pt": ""
+    },
+    {
+      "ja": "スーパーグロー採用の高輝度塗料採用",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "BREAK YOUR RECORD -夢を掴み獲れ- 「いつか、あの魚を。」アングラーの夢を叶えるために誕生したもの、「SALTIGA」。DAIWAオフショア最強の遺伝子を受け継ぎ、最新のテクノロジーで進化し続ける。 前提は、未知の大物との対峙。タックルとしての限界に挑み続け、あらゆる箇所の強度、使いやすく優位になる性能を追求する。ソルティガが課せられているのは、確実に夢の魚へと近づくタックルであるということ。その存在意義をかなえ続けることは、すなわちアングラーの夢がかなうこと。その信頼の性能は、世界中のアングラーの夢をサポートする。\n\n中深海におけるスロージギングシーンにおいて、特に強烈な水圧とその中で安定したジャークを繰り出す為には、アングラーの負荷を出来るだけ抑えたいという要望をうけて開発。セミロングタイプの形状に加え、スーパーディープを意識したことから、水を受ける先端部分の形状を半球状にし造波抵抗を軽減した、バルバスバウ理論搭載の入魂の逸品。さらに安定したジャーク&フォールを繰り出す為に細部にわたり細かい削り込みをフィールドで施し、同船したスロージギングの名手をもうならせたことも付けさせていただきたい。",
+    "pt": ""
   }
 }

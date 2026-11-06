@@ -3,15 +3,554 @@
   "slug": "saltiga-jive-chopper",
   "manufacturer": "daiwa",
   "name": "SALTIGA JIVE CHOPPER",
-  "nameJa": null,
+  "nameJa": "ソルティガ ジャイブチョッパー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 45,
+      "lengthMm": 74,
+      "widthMm": null,
+      "priceJpy": 850
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 82,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 90,
+      "widthMm": null,
+      "priceJpy": 1050
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 97,
+      "widthMm": null,
+      "priceJpy": 1150
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 122,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 127,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 137,
+      "widthMm": null,
+      "priceJpy": 1700
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 143,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 170,
+      "widthMm": null,
+      "priceJpy": 2200
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 188,
+      "widthMm": null,
+      "priceJpy": 2700
+    },
+    {
+      "weightG": 350,
+      "lengthMm": 200,
+      "widthMm": null,
+      "priceJpy": 3000
+    },
+    {
+      "weightG": 400,
+      "lengthMm": 230,
+      "widthMm": null,
+      "priceJpy": 3300
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "MLゼブラオレンジグロー",
+      "name": "ML Zebra Orange Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133568275",
+        "4550133568350",
+        "4550133568435",
+        "4550133568510",
+        "4550133568596",
+        "4550133568626",
+        "4550133568657",
+        "4550133568688",
+        "4550133568718",
+        "4550133568749",
+        "4550133568770",
+        "4550133568800"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/tsuika/SALTIGA_JIVE_CHOPPER_250G_ML_ZEBRA_ORANGE_GLOW_4550133568718.jpg?rev=8ad0455414fa4f1a9d9fd3b5659f993d"
+    },
+    {
+      "code": "02",
+      "nameJa": "MLゼブラブルーグロー",
+      "name": "ML Zebra Blue Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133568282",
+        "4550133568367",
+        "4550133568442",
+        "4550133568527",
+        "4550133568602",
+        "4550133568633",
+        "4550133568664",
+        "4550133568695",
+        "4550133568725",
+        "4550133568756",
+        "4550133568787",
+        "4550133568817"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/tsuika/SALTIGA_JIVE_CHOPPER_250G_ML_ZEBRA_BLUE_GLOW_4550133568725.jpg?rev=184541e70ece44b5884118963aac4d97"
+    },
+    {
+      "code": "03",
+      "nameJa": "MLゼブラパープルグロー",
+      "name": "ML Zebra Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133568299",
+        "4550133568374",
+        "4550133568459",
+        "4550133568534",
+        "4550133568619",
+        "4550133568640",
+        "4550133568671",
+        "4550133568701",
+        "4550133568732",
+        "4550133568763",
+        "4550133568794",
+        "4550133568824"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/tsuika/SALTIGA_JIVE_CHOPPER_250G_ML_ZEBRA_PURPLE_GLOW_4550133568732.jpg?rev=5a03b257274b4d26bfc247c32023f66d"
+    },
+    {
+      "code": "04",
+      "nameJa": "MLゼブラグロー",
+      "name": "ML Zebraglow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133568305",
+        "4550133568381",
+        "4550133568466",
+        "4550133568541",
+        "4550133550232",
+        "4550133459733",
+        "4550133459795",
+        "4550133459856",
+        "4550133459917",
+        "4550133459979",
+        "4550133460036",
+        "4550133460098"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/SALTIGA_JIVE_CHOPPER_200G_ML_ZEBRAGLOW_4550133459856_1500px.jpg?rev=f890e81291e44b95bcdf0887dd81618c"
+    },
+    {
+      "code": "05",
+      "nameJa": "MLブルピン",
+      "name": "ML Bluepin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4550133568312",
+        "4550133568398",
+        "4550133568473",
+        "4550133568558"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/tsuika/SALTIGA_JIVE_CHOPPER_60G_ML_BLUEPIN_4550133568398.jpg?rev=fdfb06fbcaad436898abe87491543ef0"
+    },
+    {
+      "code": "06",
+      "nameJa": "MLアカキン",
+      "name": "ML Akakin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4550133568329",
+        "4550133568404",
+        "4550133568480",
+        "4550133568565"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/tsuika/SALTIGA_JIVE_CHOPPER_60G_ML_AKAKIN_4550133568404.jpg?rev=046f91d02c7043c0adba1d5f204b6c8a"
+    },
+    {
+      "code": "07",
+      "nameJa": "MLグリーンゴールド",
+      "name": "ML Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4550133568336",
+        "4550133568411",
+        "4550133568497",
+        "4550133568572"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/tsuika/SALTIGA_JIVE_CHOPPER_60G_ML_GREEN_GOLD_4550133568411.jpg?rev=0976dadf64624a1b82267561e2ea837d"
+    },
+    {
+      "code": "08",
+      "nameJa": "MLチャートグローベリー",
+      "name": "ML Chart Glow Berry",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4550133568343",
+        "4550133568428",
+        "4550133568503",
+        "4550133568589"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/tsuika/SALTIGA_JIVE_CHOPPER_60G_ML_CHART_GLOW_BERRY_4550133568428.jpg?rev=f949914acac5449ba64bab3483bd4c20"
+    },
+    {
+      "code": "09",
+      "nameJa": "MLオレンジゼブラグロー",
+      "name": "ML Orange Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133550218",
+        "4550133459719",
+        "4550133459771",
+        "4550133459832",
+        "4550133459894",
+        "4550133459955",
+        "4550133460012",
+        "4550133460074"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/009.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/SALTIGA_JIVE_CHOPPER_200G_ML_ORANGE_ZEBRA_GLOW_4550133459832_1500px.jpg?rev=0f70f894df7c47df84f866358cfdbc5f"
+    },
+    {
+      "code": "10",
+      "nameJa": "MLアカキンゼブラ",
+      "name": "ML Akakin Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133550225",
+        "4550133459726",
+        "4550133459788",
+        "4550133459849",
+        "4550133459900",
+        "4550133459962",
+        "4550133460029",
+        "4550133460081"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/010.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/SALTIGA_JIVE_CHOPPER_200G_ML_AKAKIN_ZEBRA_4550133459849_1500px.jpg?rev=3a83661202694da099b919c7ff831118"
+    },
+    {
+      "code": "11",
+      "nameJa": "MLチャートゼブラ",
+      "name": "ML Chart Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133550249",
+        "4550133459740",
+        "4550133459801",
+        "4550133459863",
+        "4550133459924",
+        "4550133459986",
+        "4550133460043",
+        "4550133460104"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/011.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/SALTIGA_JIVE_CHOPPER_200G_ML_CHART_ZEBRA_4550133459863_1500px.jpg?rev=2187fcace3e5484a8267fed8bb210d07"
+    },
+    {
+      "code": "12",
+      "nameJa": "MLブルピンゼブラグロー",
+      "name": "ML Bluepin Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133550256",
+        "4550133459757",
+        "4550133459818",
+        "4550133459870",
+        "4550133459931",
+        "4550133459993",
+        "4550133460050",
+        "4550133460111"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/012.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/SALTIGA_JIVE_CHOPPER_200G_ML_BLUEPIN_ZEBRA_GLOW_4550133459870_1500px.jpg?rev=d5ba26d4c43341889c96ccf4aeabb199"
+    },
+    {
+      "code": "13",
+      "nameJa": "MLケイムラグローヘッドシルバー",
+      "name": "ML Glow Head Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133550263",
+        "4550133459764",
+        "4550133459825",
+        "4550133459887",
+        "4550133459948",
+        "4550133460005",
+        "4550133460067",
+        "4550133460128"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/013.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/SALTIGA_JIVE_CHOPPER_200G_ML_GLOW_HEAD_SILVER_4550133459887_1500px.jpg?rev=41549511da29430aba874ed64ef1d047"
+    },
+    {
+      "code": "14",
+      "nameJa": "MLブラックパープルグロー",
+      "name": "ML Black Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133550270",
+        "4550133550294",
+        "4550133550317",
+        "4550133550331",
+        "4550133550355",
+        "4550133550379",
+        "4550133550393",
+        "4550133550416"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/014.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/tsuika/SALTIGA_JIVE_CHOPPER_150G_ML_BLACK_PURPLE_GLOW_4550133550294.jpg?rev=80fb405fb35746e4b5793fe5361dac87"
+    },
+    {
+      "code": "15",
+      "nameJa": "MLライムグリーンブラック",
+      "name": "ML Lime Green Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [
+        "4550133550287",
+        "4550133550300",
+        "4550133550324",
+        "4550133550348",
+        "4550133550362",
+        "4550133550386",
+        "4550133550409",
+        "4550133550423"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-jive-chopper/015.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rnfg2fp_SALTIGA_JIVE_CHOPPER/tsuika/SALTIGA_JIVE_CHOPPER_150G_ML_LIME_GREEN_BLACK_4550133550300.jpg?rev=7df1fed1f4d742189dfd232388552c9b"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/saltiga-jive-chopper/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +562,42 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-b55923cec252"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/rnfg2fp",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "クイックにレンジを攻めるショートタイプのリアバランスジグ",
+      "pt": ""
+    },
+    {
+      "ja": "サイドエッジ",
+      "pt": ""
+    },
+    {
+      "ja": "新たな息吹を与える新シリーズアイ",
+      "pt": ""
+    },
+    {
+      "ja": "サイズ比較",
+      "pt": ""
+    },
+    {
+      "ja": "清水一成",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "BREAK YOUR RECORD -夢を掴み獲れ- 「いつか、あの魚を。」アングラーの夢を叶えるために誕生したもの、「SALTIGA」。DAIWAオフショア最強の遺伝子を受け継ぎ、最新のテクノロジーで進化し続ける。 前提は、未知の大物との対峙。タックルとしての限界に挑み続け、あらゆる箇所の強度、使いやすく優位になる性能を追求する。ソルティガが課せられているのは、確実に夢の魚へと近づくタックルであるということ。その存在意義をかなえ続けることは、すなわちアングラーの夢がかなうこと。その信頼の性能は、世界中のアングラーの夢をサポートする。\n\n清水一成監修 ショートタイプのベイトジギング用ジグ。 食わせるためのジグの姿勢にこだわり、いくつものテストピースを元に清水の追い求める引き心地とノイズの解消に注力した納得の一本。若干リアにバランスすることで、フォールからジャークに移る際のクイックスイッチバックアクションが、ターゲットを狂わせ捕食本能のスイッチを入れさせる。 サクラマスのジギングや近海青物のベイトジギングに対応の130gモデルを追加。 また、サクラマスジギングシーンで生まれたMLブラックパープルグローとMLライムグリーンブラックを追加。寒冷地でぜひとも使ってほしいカラーだ。",
+    "pt": ""
   }
 }

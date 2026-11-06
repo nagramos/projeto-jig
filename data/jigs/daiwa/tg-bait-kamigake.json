@@ -3,15 +3,161 @@
   "slug": "tg-bait-kamigake",
   "manufacturer": "daiwa",
   "name": "TG BAIT KAMIGAKE",
-  "nameJa": null,
+  "nameJa": "TGベイト神掛",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": 80,
+      "widthMm": null,
+      "priceJpy": 3700
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 87,
+      "widthMm": null,
+      "priceJpy": 4400
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 92,
+      "widthMm": null,
+      "priceJpy": 5200
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "PHグリーンゴールド",
+      "name": "PH Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4550133443190",
+        "4550133443251",
+        "4550133443312"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-kamigake/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/8mvsequ_TG-BAIT-KAMIGAKE/main/TG_BAIT_KAMIGAKE_80G_PH_GREEN_GOLD_4550133443190.jpg?rev=d0694451159c4d87acdd49d51d506849"
+    },
+    {
+      "code": "02",
+      "nameJa": "PHブルピン",
+      "name": "PH Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4550133443206",
+        "4550133443268",
+        "4550133443329"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-kamigake/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/8mvsequ_TG-BAIT-KAMIGAKE/main/TG_BAIT_KAMIGAKE_80G_PH_BLUE_PINK_4550133443206.jpg?rev=7e876c21965b47e7a81af8d23e203a38"
+    },
+    {
+      "code": "03",
+      "nameJa": "PHアカキン",
+      "name": "PH Akakin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4550133443213",
+        "4550133443275",
+        "4550133443336"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-kamigake/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/8mvsequ_TG-BAIT-KAMIGAKE/main/TG_BAIT_KAMIGAKE_80G_PH_AKAKIN_4550133443213.jpg?rev=e81cc8d146d843febcdf57a28a774b84"
+    },
+    {
+      "code": "04",
+      "nameJa": "PHチャート",
+      "name": "PH Chartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4550133443220",
+        "4550133443282",
+        "4550133443343"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-kamigake/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/8mvsequ_TG-BAIT-KAMIGAKE/main/TG_BAIT_KAMIGAKE_80G_PH_CHARTREUSE_4550133443220.jpg?rev=bea53a78d4214d8c965467da10fa7e6d"
+    },
+    {
+      "code": "05",
+      "nameJa": "PHゼブラグロー",
+      "name": "PH Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4550133443237",
+        "4550133443299",
+        "4550133443350"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-kamigake/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/8mvsequ_TG-BAIT-KAMIGAKE/main/TG_BAIT_KAMIGAKE_80G_PH_ZEBRA_GLOW_4550133443237.jpg?rev=4078d762e5da42119467dc1decdd4395"
+    },
+    {
+      "code": "06",
+      "nameJa": "PHベビーサゴシ",
+      "name": "PH Baby Sagoshi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4550133443244",
+        "4550133443305",
+        "4550133443367"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-kamigake/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/8mvsequ_TG-BAIT-KAMIGAKE/main/TG_BAIT_KAMIGAKE_80G_PH_BABY_SAGOSHI_4550133443244.jpg?rev=80ca1779717745b396dd94ffc4572eb5"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/tg-bait-kamigake/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +169,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-663238c03a65"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/8mvsequ",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "上下のフックセッティングで死角なし",
+      "pt": ""
+    },
+    {
+      "ja": "グローモデルは日本製スーパーグロー塗料採用",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ボディに噛みつかれてフッキングに至らないサワラ等の歯物系ターゲットに対し、フッキング性能を著しく向上させたチューンナップTG(タングステン)ベイト 。 TGベイトをベースにフッキング性能の向上を狙い、ボディ中央にフックポイントがくるよう、第三のフックアイでチューンナップ。 これにより 真ん中に食らいついてくるターゲットへのフッキング性能が格段に向上しキャッチ率が大幅にUP! ボディマテリアルは鉛の1.7倍ある高比重タングステン素材。素早いフォールで、ポイントを直撃し、小さなシルエットでターゲットに違和感なく食らいつかせる。",
+    "pt": ""
   }
 }

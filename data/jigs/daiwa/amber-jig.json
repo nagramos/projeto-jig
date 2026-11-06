@@ -3,15 +3,179 @@
   "slug": "amber-jig",
   "manufacturer": "daiwa",
   "name": "AMBER JIG",
-  "nameJa": null,
+  "nameJa": "アンバージグ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": 123,
+      "widthMm": null,
+      "priceJpy": 1000
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 134,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 152,
+      "widthMm": null,
+      "priceJpy": 1200
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 163,
+      "widthMm": null,
+      "priceJpy": 1300
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ブルーグロー",
+      "name": "Blue Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4550133662096",
+        "4550133662157",
+        "4550133662218",
+        "4550133662270"
+      ],
+      "image": "/images/jigs/daiwa/amber-jig/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/4tuuyak_AMBER-JIG/AMBER_JIG_80G_BLUE_GLOW_4550133662157.jpg?rev=2db7dd76d7ba4f19a8bbe317a472b3ef"
+    },
+    {
+      "code": "02",
+      "nameJa": "デュアルブルー",
+      "name": "Dual Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4550133662102",
+        "4550133662164",
+        "4550133662225",
+        "4550133662287"
+      ],
+      "image": "/images/jigs/daiwa/amber-jig/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/4tuuyak_AMBER-JIG/AMBER_JIG_80G_DUAL_BLUE_4550133662164.jpg?rev=dd8d5869d42d403c8aeedd148cdbc341"
+    },
+    {
+      "code": "03",
+      "nameJa": "カクタスグリーン",
+      "name": "Cactus Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4550133662119",
+        "4550133662171",
+        "4550133662232",
+        "4550133662294"
+      ],
+      "image": "/images/jigs/daiwa/amber-jig/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/4tuuyak_AMBER-JIG/AMBER_JIG_100G_CACTUS_GREEN_4550133662232.jpg?rev=e1f8db94551f4958a2fbac3a64ea59b4"
+    },
+    {
+      "code": "04",
+      "nameJa": "銀ピカ",
+      "name": "Ginpika",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4550133662126",
+        "4550133662188",
+        "4550133662249",
+        "4550133662300"
+      ],
+      "image": "/images/jigs/daiwa/amber-jig/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/4tuuyak_AMBER-JIG/AMBER_JIG_100G_GINPIKA_4550133662249.jpg?rev=381e6f682bca4b0e85049377dd3562a2"
+    },
+    {
+      "code": "05",
+      "nameJa": "キビナゴ",
+      "name": "Kibinago",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4550133662133",
+        "4550133662195",
+        "4550133662256",
+        "4550133662317"
+      ],
+      "image": "/images/jigs/daiwa/amber-jig/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/4tuuyak_AMBER-JIG/AMBER_JIG_100G_KIBINAGO_4550133662256.jpg?rev=65bc1d2b521a4f9c8176f1e48e83ce1a"
+    },
+    {
+      "code": "06",
+      "nameJa": "レッドスター",
+      "name": "Red Star",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4550133662140",
+        "4550133662201",
+        "4550133662263",
+        "4550133662324"
+      ],
+      "image": "/images/jigs/daiwa/amber-jig/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/4tuuyak_AMBER-JIG/AMBER_JIG_120G_RED_STAR_4550133662324.jpg?rev=4ab5afaf78574179a93d8564f23d0724"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/amber-jig/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +187,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-79bb2dcea319"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/4tuuyak",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "潰れにくい太軸ワイヤー採用!",
+      "pt": ""
+    },
+    {
+      "ja": "リズムを刻みやすい肉厚設計",
+      "pt": ""
+    },
+    {
+      "ja": "フラッシングを生み出す3面構造",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "アンバージグは、過酷なロックショアシーンでの使用を前提に設計された、実戦仕様のメタルジグである。 左右非対称の肉厚ボディが、空気抵抗を最小限に抑え、抜群の飛距離と安定した飛行姿勢を実現。 向かい風にも強く、沖のポイントをしっかりと捉えることができる。重心はわずかにフロント寄り。 しゃくった瞬間、大きく跳ね上がるようなアクションで広範囲にアピールし、肉厚ボディにより滞空時間を短く保ちつつ、テンポよくハイピッチな誘いが可能。 フォールでは、水平姿勢から一気に高速バックスライドさせ、遊泳力の高い青物に対して強烈なアピールをし、スイッチを入れる。 サイズ 60g=123mm(アイ含む133mm) 80g=134mm(アイ含む146mm) 100g=152mm(アイ含む163mm) 120g=163mm(アイ含む174mm)",
+    "pt": ""
   }
 }

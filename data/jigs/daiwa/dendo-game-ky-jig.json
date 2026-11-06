@@ -3,15 +3,124 @@
   "slug": "dendo-game-ky-jig",
   "manufacturer": "daiwa",
   "name": "DENDO GAME KY JIG",
-  "nameJa": null,
+  "nameJa": "電動ゲーム KYジグ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 220,
+      "lengthMm": 230,
+      "widthMm": null,
+      "priceJpy": 2800
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 250,
+      "widthMm": null,
+      "priceJpy": 3000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "シルバー",
+      "name": "Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        250
+      ],
+      "jan": [
+        "4550133259036",
+        "4550133259081"
+      ],
+      "image": "/images/jigs/daiwa/dendo-game-ky-jig/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/d_g_ky_jig/__icsFiles/afieldfile/2021/10/19/DendoGameKYJig_350_slv.jpg?rev=e1732a5ce8b84cb39cda12c97b5714ad"
+    },
+    {
+      "code": "02",
+      "nameJa": "GHシルバー",
+      "name": "GH Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        250
+      ],
+      "jan": [
+        "4550133259043",
+        "4550133259098"
+      ],
+      "image": "/images/jigs/daiwa/dendo-game-ky-jig/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/d_g_ky_jig/__icsFiles/afieldfile/2021/10/19/DendoGameKYJig_350_GHSilver.jpg?rev=b13c52786d614b70910af07e9fc01f44"
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルピングロー",
+      "name": "Blue-Pink Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        250
+      ],
+      "jan": [
+        "4550133259050",
+        "4550133259104"
+      ],
+      "image": "/images/jigs/daiwa/dendo-game-ky-jig/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/d_g_ky_jig/__icsFiles/afieldfile/2021/10/19/DendoGameKYJig_350_BulpinGlow.jpg?rev=7aa3eaec5eb04ef4a230ff4b359c66ef"
+    },
+    {
+      "code": "04",
+      "nameJa": "ピンクシルバー",
+      "name": "Pink Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        250
+      ],
+      "jan": [
+        "4550133259067",
+        "4550133259111"
+      ],
+      "image": "/images/jigs/daiwa/dendo-game-ky-jig/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/d_g_ky_jig/__icsFiles/afieldfile/2021/10/19/DendoGameKYJig_350_PinkSilver.jpg?rev=3042a82c67914650a83c70437cf61fb7"
+    },
+    {
+      "code": "05",
+      "nameJa": "ブラック",
+      "name": "Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        250
+      ],
+      "jan": [
+        "4550133259074",
+        "4550133259128"
+      ],
+      "image": "/images/jigs/daiwa/dendo-game-ky-jig/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/d_g_ky_jig/__icsFiles/afieldfile/2021/10/19/DendoGameKYJig_350_bk.jpg?rev=9941c9d066954d51b23a86e9d88668e6"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/dendo-game-ky-jig/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +132,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-fc8633c8515b"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/7fhsfgj",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "高速巻き対応!SaqSasスイベル標準装備!",
+      "pt": ""
+    },
+    {
+      "ja": "非対称丸型ロングボディ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "対象魚が豊富であり、エリア毎で魚のサイズ等違いがある為、初期装備でアシストフックは付けていない。一般的な推奨フックは図の通りとなっている。電動で巻き上げる為、通常のフックよりワンサイズ大きいフックがオススメ。",
+    "pt": ""
   }
 }

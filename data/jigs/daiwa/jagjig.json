@@ -3,15 +3,225 @@
   "slug": "jagjig",
   "manufacturer": "daiwa",
   "name": "JAGJIG",
-  "nameJa": null,
+  "nameJa": "ジャグジグ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": 76,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 86,
+      "widthMm": null,
+      "priceJpy": 1000
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 95,
+      "widthMm": null,
+      "priceJpy": 1050
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": 1100
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "MGピンクイワシ",
+      "name": "MG Pink Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133600890",
+        "4550133600999",
+        "4550133601095",
+        "4550133601194"
+      ],
+      "image": "/images/jigs/daiwa/jagjig/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/ly3bbev_JAGJIG/JAGJIG_20_MG_PINK_IWASHI_4550133600890.jpg?rev=5da34f6d34084da3828956997fc95b58"
+    },
+    {
+      "code": "02",
+      "nameJa": "MGマイワシ",
+      "name": "MG Maiwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133600906",
+        "4550133601002",
+        "4550133601101",
+        "4550133601200"
+      ],
+      "image": "/images/jigs/daiwa/jagjig/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/ly3bbev_JAGJIG/JAGJIG_20_MG_MAIWASHI_4550133600906.jpg?rev=0155210a384b41f7b28818ced956ab21"
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルピン",
+      "name": "Bluepin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133600913",
+        "4550133601019",
+        "4550133601118",
+        "4550133601217"
+      ],
+      "image": "/images/jigs/daiwa/jagjig/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/ly3bbev_JAGJIG/JAGJIG_40_BLUEPIN_4550133601118.jpg?rev=edd49d2be4a146309494bf8a3498ab67"
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキンゼブラ",
+      "name": "Akakin Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133600920",
+        "4550133601026",
+        "4550133601125",
+        "4550133601224"
+      ],
+      "image": "/images/jigs/daiwa/jagjig/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/ly3bbev_JAGJIG/JAGJIG_20_AKAKIN_ZEBRA_4550133600920.jpg?rev=85f2a448f6774c68b10d6cb523e72cf0"
+    },
+    {
+      "code": "05",
+      "nameJa": "MGグリキンゼブラ",
+      "name": "MG Greenkin Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133600937",
+        "4550133601033",
+        "4550133601132",
+        "4550133601231"
+      ],
+      "image": "/images/jigs/daiwa/jagjig/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/ly3bbev_JAGJIG/JAGJIG_20_MG_GREENKIN_ZEBRA_4550133600937.jpg?rev=e857d7efe83f4978806b3001d857102d"
+    },
+    {
+      "code": "06",
+      "nameJa": "MGゼブラグロー",
+      "name": "MG Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133600944",
+        "4550133601040",
+        "4550133601149",
+        "4550133601248"
+      ],
+      "image": "/images/jigs/daiwa/jagjig/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/ly3bbev_JAGJIG/JAGJIG_60_MG_ZEBRA_GLOW_4550133601248.jpg?rev=90fd437f43c1476d9b29f0372ba59d65"
+    },
+    {
+      "code": "07",
+      "nameJa": "シラス",
+      "name": "Sirasu",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133600951",
+        "4550133601057",
+        "4550133601156",
+        "4550133601255"
+      ],
+      "image": "/images/jigs/daiwa/jagjig/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/ly3bbev_JAGJIG/JAGJIG_20_SIRASU_4550133600951.jpg?rev=8c7a8d8311ed45cda343f54c7db81edf"
+    },
+    {
+      "code": "08",
+      "nameJa": "UVピンクゼブラ",
+      "name": "UV Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133600968",
+        "4550133601064",
+        "4550133601163",
+        "4550133601262"
+      ],
+      "image": "/images/jigs/daiwa/jagjig/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/ly3bbev_JAGJIG/JAGJIG_20_UV_PINK_ZEBRA_4550133600968.jpg?rev=e4fb16d37fb5407fbf157ad6146defa6"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/jagjig/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +233,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-3451d2ebc86e"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/ly3bbev",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "カップの作用で表層では、泡を含みながらスキッピングアクションが可能。バブル効果により、魚に見切らせずリアクションバイトを誘発。泳層を落とせばリップ代わりとなり、テールスイングアクションに移行。また、ジャーク時の動きすぎ、飛びすぎを制御する。 ショア・オフショアと場所を選ばず、ターゲットの反応レンジに即時に合わすことがができ、どのレンジでも釣りを成立させてしまうのがジャグジグである。 フロント:アシストシングルフック テール :トレブルフック",
+    "pt": ""
   }
 }

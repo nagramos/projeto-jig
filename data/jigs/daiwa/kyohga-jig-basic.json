@@ -3,15 +3,422 @@
   "slug": "kyohga-jig-basic",
   "manufacturer": "daiwa",
   "name": "KYOHGA JIG BASIC",
-  "nameJa": null,
+  "nameJa": "鏡牙ジグ ベーシック",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": 100,
+      "widthMm": null,
+      "priceJpy": 720
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": 780
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 120,
+      "widthMm": null,
+      "priceJpy": 900
+    },
+    {
+      "weightG": 160,
+      "lengthMm": 130,
+      "widthMm": null,
+      "priceJpy": 1000
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 135,
+      "widthMm": null,
+      "priceJpy": 1150
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "クラッシュホロパープル&グロー",
+      "name": "クラッシュHolo Purple &Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652112659",
+        "4960652112741",
+        "4960652112833",
+        "4960652112925",
+        "4960652113014"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/__icsFiles/afieldfile/2018/10/29/KyohgaJigBasic_CHPurple-Glow.jpg?rev=beb722157a5345b2a5c5c8f43861da30"
+    },
+    {
+      "code": "02",
+      "nameJa": "クラッシュホロパープルゼブラ",
+      "name": "クラッシュHolo Purple Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652112666",
+        "4960652112758",
+        "4960652112840",
+        "4960652112932",
+        "4960652113021"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/__icsFiles/afieldfile/2018/10/29/KyohgaJigBasic_CHPurpleZebra.jpg?rev=5ea953a9b12d455d963a96502fec8d0c"
+    },
+    {
+      "code": "03",
+      "nameJa": "パラレルホロアカキン&ゴールドラメ",
+      "name": "パラレルHolo Red-Gold &Gold ラメ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652112697",
+        "4960652112789",
+        "4960652112871",
+        "4960652112963",
+        "4960652113052"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/__icsFiles/afieldfile/2018/10/29/KyohgaJigBasic_PHAkakinGoldRame.jpg?rev=9bcf22d8157a47088e3cb3a48933be88"
+    },
+    {
+      "code": "04",
+      "nameJa": "パラレルホロシルバー&シルバーラメ",
+      "name": "パラレルHolo Silver &Silver ラメ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652112710",
+        "4960652112802",
+        "4960652112895",
+        "4960652112987",
+        "4960652113076"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/__icsFiles/afieldfile/2018/10/29/KyohgaJigBasic_PHSilver-SilverRame.jpg?rev=d1c55a9345564992bf131292d19f1cae"
+    },
+    {
+      "code": "05",
+      "nameJa": "フラッシュピンク",
+      "name": "Flash Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652112727",
+        "4960652112819",
+        "4960652112901",
+        "4960652112994",
+        "4960652113083"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/__icsFiles/afieldfile/2018/10/29/KyohgaJigBasic_FlashPink.jpg?rev=e4dbd10c083b4e4397b1a82892e7b8e8"
+    },
+    {
+      "code": "06",
+      "nameJa": "パラレルホロピンクパープル",
+      "name": "パラレルHolo Pink Purple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652233170",
+        "4960652233217",
+        "4960652233255",
+        "4960652233293",
+        "4960652233330"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/__icsFiles/afieldfile/2018/10/29/KyohgaJigBasic_PHPinkPurple.jpg?rev=92124cf1ebf54e9fb634020f4017b701"
+    },
+    {
+      "code": "07",
+      "nameJa": "FHピーチグロー",
+      "name": "FH Peach Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133443381",
+        "4550133443442",
+        "4550133443503",
+        "4550133443565",
+        "4550133443626"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/__icsFiles/afieldfile/2018/10/29/KYOHGA_JIG_BASIC_100G_FH_PEACH_GLOW_4550133443442.jpg?rev=1cfdbbdccff94556acffdd6f7c0abb1d"
+    },
+    {
+      "code": "08",
+      "nameJa": "FHブルピン",
+      "name": "FH Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133443398",
+        "4550133443459",
+        "4550133443510",
+        "4550133443572",
+        "4550133443633"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/__icsFiles/afieldfile/2018/10/29/KYOHGA_JIG_BASIC_100G_FH_BLUE_PINK_4550133443459.jpg?rev=62a3ac9e89d440dc8a04cecc64e78612"
+    },
+    {
+      "code": "09",
+      "nameJa": "フラッシュピンクゼブラグロー",
+      "name": "Flash Pink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133552939",
+        "4550133552960",
+        "4550133552991",
+        "4550133553028",
+        "4550133553059"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/009.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/tsuika_uwjv711/KYOHGA_JIG_BASIC_100G_FLASH_PINK_ZEBRA_GLOW_4550133552960.jpg?rev=1a88ec7f9884431895be2ac71f65b2c6"
+    },
+    {
+      "code": "10",
+      "nameJa": "MLゼブラグロー",
+      "name": "ML Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133552953",
+        "4550133552984",
+        "4550133553011",
+        "4550133553042",
+        "4550133553073"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/010.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/tsuika_uwjv711/KYOHGA_JIG_BASIC_100G_ML_ZEBRA_GLOW_4550133552984.jpg?rev=cb1b383d3b6a4866b511e5e173764683"
+    },
+    {
+      "code": "11",
+      "nameJa": "DHブラックピンクグローテール",
+      "name": "DH Black Pink Glow Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133743528",
+        "4550133743573",
+        "4550133743627",
+        "4550133743672",
+        "4550133743726"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/011.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/tsuika_uwjv711/260608/KYOHGA_JIG_BASIC_130G_DH_BLACK_PINK_GLOW_TAIL_4550133743627.jpg?rev=3114824a68f8470a9268f34c3af7143f"
+    },
+    {
+      "code": "12",
+      "nameJa": "DHパープルヘッドブラックグローテール",
+      "name": "DH Purple Head Black Glow Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133743535",
+        "4550133743580",
+        "4550133743634",
+        "4550133743689",
+        "4550133743733"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/012.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/tsuika_uwjv711/260608/KYOHGA_JIG_BASIC_130G_DH_PURPLE_HEAD_BLACK_GLOW_TAIL_4550133743634.jpg?rev=0ce1691baf2a4e6286ca6abfd038af1d"
+    },
+    {
+      "code": "13",
+      "nameJa": "3Dレッドヘッドオレンジ",
+      "name": "3D Red Head Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133743542",
+        "4550133743597",
+        "4550133743641",
+        "4550133743696",
+        "4550133743740"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/013.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/tsuika_uwjv711/260608/KYOHGA_JIG_BASIC_130G_3D_RED_HEAD_ORANGE_4550133743641.jpg?rev=2f7022e2088947e6affd0dbec3f60426"
+    },
+    {
+      "code": "14",
+      "nameJa": "MGブルーヘッドピンク",
+      "name": "MG Blue Head Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133743559",
+        "4550133743603",
+        "4550133743658",
+        "4550133743702",
+        "4550133743757"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/014.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/tsuika_uwjv711/260608/KYOHGA_JIG_BASIC_130G_MG_BLUE_HEAD_PINK_4550133743658.jpg?rev=bae62631b510422e955af23a3df65882"
+    },
+    {
+      "code": "15",
+      "nameJa": "ホロピンクヘッドクロキン",
+      "name": "Holo Pink Head Kurokin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133743566",
+        "4550133743610",
+        "4550133743665",
+        "4550133743719",
+        "4550133743764"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-basic/015.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_basic/tsuika_uwjv711/260608/KYOHGA_JIG_BASIC_130G_HOLO_PINK_HEAD_KUROKIN_4550133743665.jpg?rev=a187beec2de14bf3a3028768a828ae04"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/kyohga-jig-basic/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +430,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-e236d6ace5ce"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/uwjv711",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "タチウオジギングゲーム対応センターバランス設計",
+      "pt": ""
+    },
+    {
+      "ja": "側面にラメやグローカラーを配してアピール力アップ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "2026.08=DHブラックピンクグローテール、DHパープルヘッドブラックグローテール、3Dレッドヘッドオレンジ、MGブルーヘッドピンク、ホロピンクヘッドクロキン",
+    "pt": ""
   }
 }

@@ -14,24 +14,8 @@ const FAMILIAS = {
   'ライブベイトカラー ダメージ鱗': 'live-bait-damage',
 };
 
-// Tradução automática dos nomes das cores (sempre conferir no painel)
-const DICIONARIO = [
-  ['2TONE', '2-Tone '], ['ライブ', 'Live '], ['ダメージ', 'Damage '], ['ケイムラ', 'Keimura (UV) '], ['腹グロー', 'Belly-Glow '],
-  ['セグロイワシ', 'Black-Back Sardine'], ['キャンディイワシ', 'Candy Sardine'], ['イワシ', 'Sardine '], ['カタクチ', 'Anchovy'],
-  ['キビナゴ', 'Silver-Stripe Herring'], ['アジ', 'Horse Mackerel'], ['サバ', 'Mackerel'], ['タチウオ', 'Hairtail '], ['イカナゴ', 'Sand Lance '],
-  ['ゼブラ', 'Zebra '], ['グロー', 'Glow '], ['ピンク', 'Pink '], ['レッド', 'Red '], ['ゴールド', 'Gold '], ['ブルー', 'Blue '],
-  ['グリーン', 'Green '], ['シルバー', 'Silver '], ['パープル', 'Purple '], ['ディープ', 'Deep '], ['チャート', 'Chartreuse '],
-  ['キャンディ', 'Candy '], ['ダークナイト', 'Dark Knight'], ['エッジ', 'Edge '], ['ブラック', 'Black '], ['オレンジ', 'Orange '],
-  ['ホワイト', 'White '], ['イエロー', 'Yellow '], ['オリーブ', 'Olive '], ['ブラウン', 'Brown '], ['クリア', 'Clear '],
-  ['ホロ', 'Holo '], ['マット', 'Matte '], ['フラッシュ', 'Flash '], ['ベイト', 'Bait '], ['ナチュラル', 'Natural '],
-  ['レインボー', 'Rainbow '], ['ミラー', 'Mirror '], ['金', 'Gold '], ['銀', 'Silver '], ['赤', 'Red '], ['黒', 'Black '],
-  ['夜光', 'Glow '], ['蛍光', 'Fluorescent '],
-];
-export function traduzirCor(ja) {
-  let s = ja;
-  for (const [a, b] of DICIONARIO) s = s.split(a).join(b);
-  return s.replace(/\s+/g, ' ').trim();
-}
+import { traduzirCor } from '../lib/cores.js';
+export { traduzirCor };
 
 /** "20・30・40g" -> [20,30,40]   "1.5・3g" -> [1.5,3] */
 function pesosDoGrupo(g) {

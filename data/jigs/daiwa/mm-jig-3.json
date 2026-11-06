@@ -3,15 +3,156 @@
   "slug": "mm-jig-3",
   "manufacturer": "daiwa",
   "name": "MM JIG 3",
-  "nameJa": null,
+  "nameJa": "MMジグ3",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": 170,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 194,
+      "widthMm": null,
+      "priceJpy": 1950
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 229,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 256,
+      "widthMm": null,
+      "priceJpy": 2600
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アデルマイワシ",
+      "name": "アデルSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250
+      ],
+      "jan": [
+        "4550133249327",
+        "4550133249372",
+        "4550133249426",
+        "4550133249471"
+      ],
+      "image": "/images/jigs/daiwa/mm-jig-3/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/mmjig3/__icsFiles/afieldfile/2021/11/26/MMJig3_AdelMaiwashi.jpg?rev=e762591473ad48b8881d2c2af9a63121"
+    },
+    {
+      "code": "02",
+      "nameJa": "アデルピンク",
+      "name": "アデルPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250
+      ],
+      "jan": [
+        "4550133249334",
+        "4550133249389",
+        "4550133249433",
+        "4550133249488"
+      ],
+      "image": "/images/jigs/daiwa/mm-jig-3/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/mmjig3/__icsFiles/afieldfile/2021/11/26/MMJig3_AdelPink.jpg?rev=108f3207fcaa49d0b70081082e0dc275"
+    },
+    {
+      "code": "03",
+      "nameJa": "アデルブルピン",
+      "name": "アデルBlue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250
+      ],
+      "jan": [
+        "4550133249341",
+        "4550133249396",
+        "4550133249440",
+        "4550133249495"
+      ],
+      "image": "/images/jigs/daiwa/mm-jig-3/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/mmjig3/__icsFiles/afieldfile/2021/11/26/MMJig3_AdelBlupin.jpg?rev=7c142abe74d042dab336aa865fc72cda"
+    },
+    {
+      "code": "04",
+      "nameJa": "アデルアカキン",
+      "name": "アデルRed-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250
+      ],
+      "jan": [
+        "4550133249358",
+        "4550133249402",
+        "4550133249457",
+        "4550133249501"
+      ],
+      "image": "/images/jigs/daiwa/mm-jig-3/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/mmjig3/__icsFiles/afieldfile/2021/11/26/MMJig3_AdelAkakin.jpg?rev=46f016aa873c4ccdb3a629757e1a3df0"
+    },
+    {
+      "code": "05",
+      "nameJa": "アデルシルバー",
+      "name": "アデルSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        200,
+        250
+      ],
+      "jan": [
+        "4550133249365",
+        "4550133249419",
+        "4550133249464",
+        "4550133249518"
+      ],
+      "image": "/images/jigs/daiwa/mm-jig-3/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/mmjig3/__icsFiles/afieldfile/2021/11/26/MMJig3_AdelSilver.jpg?rev=d256f1fdfbcb4cce9905a2a54dd265de"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/mm-jig-3/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +164,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-ca2179f72fb1"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/5ebepm8",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "エビングにも最適なスリム形状",
+      "pt": ""
+    },
+    {
+      "ja": "ラインナップ",
+      "pt": ""
+    },
+    {
+      "ja": "アデルホロで細かい部分のチューンナップを実施",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "魚皮を科学した、アデルホロを装着し、細かいディテールをブラッシュアップ。リアウエイトで素早く沈み、軽い引き心地でファストリトリーブから、スロージャークまで多彩なアクションに対応。",
+    "pt": ""
   }
 }

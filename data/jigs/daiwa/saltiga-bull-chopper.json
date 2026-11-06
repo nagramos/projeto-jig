@@ -3,15 +3,251 @@
   "slug": "saltiga-bull-chopper",
   "manufacturer": "daiwa",
   "name": "SALTIGA BULL CHOPPER",
-  "nameJa": null,
+  "nameJa": "ソルティガ ブルチョッパー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": 1200
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 117,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 125,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 134,
+      "widthMm": null,
+      "priceJpy": 1650
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 142,
+      "widthMm": null,
+      "priceJpy": 1850
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 148,
+      "widthMm": null,
+      "priceJpy": 1950
+    },
+    {
+      "weightG": 230,
+      "lengthMm": 153,
+      "widthMm": null,
+      "priceJpy": 2150
+    },
+    {
+      "weightG": 260,
+      "lengthMm": 159,
+      "widthMm": null,
+      "priceJpy": 2450
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "MLオレンジゼブラグロー",
+      "name": "ML Orange Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150,
+        180,
+        200,
+        230,
+        260
+      ],
+      "jan": [
+        "4550133744587",
+        "4550133744648",
+        "4550133744709",
+        "4550133744761",
+        "4550133744822",
+        "4550133744884",
+        "4550133744945",
+        "4550133745003"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-bull-chopper/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/ddnpsiv_SALTIGA_BULL_CHOPPER/SALTIGA_BULL_CHOPPER_200G_ML_ORANGE_ZEBRA_GLOW_4550133744884.jpg?rev=cd54c0cff0334ab183280911b73fe046"
+    },
+    {
+      "code": "02",
+      "nameJa": "MLアカキンゼブラグロー",
+      "name": "ML Akakin Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150,
+        180,
+        200,
+        230,
+        260
+      ],
+      "jan": [
+        "4550133744594",
+        "4550133744655",
+        "4550133744716",
+        "4550133744778",
+        "4550133744839",
+        "4550133744891",
+        "4550133744952",
+        "4550133745010"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-bull-chopper/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/ddnpsiv_SALTIGA_BULL_CHOPPER/SALTIGA_BULL_CHOPPER_200G_ML_AKAKIN_ZEBRA_GLOW_4550133744891.jpg?rev=2cc24e94ab4447618916a2a5f2901dda"
+    },
+    {
+      "code": "03",
+      "nameJa": "MLブルピンゼブラグロー",
+      "name": "ML Bulupin Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150,
+        180,
+        200,
+        230,
+        260
+      ],
+      "jan": [
+        "4550133744600",
+        "4550133744662",
+        "4550133744723",
+        "4550133744785",
+        "4550133744846",
+        "4550133744907",
+        "4550133744969",
+        "4550133745027"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-bull-chopper/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/ddnpsiv_SALTIGA_BULL_CHOPPER/SALTIGA_BULL_CHOPPER_200G_ML_BULUPIN_ZEBRA_GLOW_4550133744907.jpg?rev=f32c30b899b6481992607f2ec7364364"
+    },
+    {
+      "code": "04",
+      "nameJa": "MLゼブラグロー",
+      "name": "ML Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150,
+        180,
+        200,
+        230,
+        260
+      ],
+      "jan": [
+        "4550133744617",
+        "4550133744679",
+        "4550133744730",
+        "4550133744792",
+        "4550133744853",
+        "4550133744914",
+        "4550133744976",
+        "4550133745034"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-bull-chopper/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/ddnpsiv_SALTIGA_BULL_CHOPPER/SALTIGA_BULL_CHOPPER_200G_ML_ZEBRA_GLOW_4550133744914.jpg?rev=c7ce7068546f465596faba7b443756a5"
+    },
+    {
+      "code": "05",
+      "nameJa": "MLパープルゼブラグロー",
+      "name": "ML Purple Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150,
+        180,
+        200,
+        230,
+        260
+      ],
+      "jan": [
+        "4550133744624",
+        "4550133744686",
+        "4550133744747",
+        "4550133744808",
+        "4550133744860",
+        "4550133744921",
+        "4550133744983",
+        "4550133745041"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-bull-chopper/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/ddnpsiv_SALTIGA_BULL_CHOPPER/SALTIGA_BULL_CHOPPER_200G_ML_PURPLE_ZEBRA_GLOW_4550133744921.jpg?rev=90e3a89e7b6049ef9ead680fdb28387f"
+    },
+    {
+      "code": "06",
+      "nameJa": "MLケイムラフルシルバー",
+      "name": "ML Keimura Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150,
+        180,
+        200,
+        230,
+        260
+      ],
+      "jan": [
+        "4550133744631",
+        "4550133744693",
+        "4550133744754",
+        "4550133744815",
+        "4550133744877",
+        "4550133744938",
+        "4550133744990",
+        "4550133745058"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-bull-chopper/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/ddnpsiv_SALTIGA_BULL_CHOPPER/SALTIGA_BULL_CHOPPER_200G_ML_KEIMURA_FULL_SILVER_4550133744938.jpg?rev=403ed5fa20c54047a83ffa9f57fe0ec2"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/saltiga-bull-chopper/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +259,74 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-51becc39eef1"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/ddnpsiv",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "フロント55:リア45のウエイトバランス",
+      "pt": ""
+    },
+    {
+      "ja": "抜け感を維持しつつ、意のままに止める",
+      "pt": ""
+    },
+    {
+      "ja": "グローにも意味を持たせるWグローの衝撃",
+      "pt": ""
+    },
+    {
+      "ja": "激戦区伊良湖沖中深海でテスト",
+      "pt": ""
+    },
+    {
+      "ja": "微調整を入れていく",
+      "pt": ""
+    },
+    {
+      "ja": "マトウダイ(※写真はプロトです)",
+      "pt": ""
+    },
+    {
+      "ja": "本アラ",
+      "pt": ""
+    },
+    {
+      "ja": "アラ連発(※写真はプロトです)",
+      "pt": ""
+    },
+    {
+      "ja": "30kgオーバーのオヒョウはブルチョッパーで仕留められた。",
+      "pt": ""
+    },
+    {
+      "ja": "(※写真はプロトです)",
+      "pt": ""
+    },
+    {
+      "ja": "レンコダイ",
+      "pt": ""
+    },
+    {
+      "ja": "アカムツ(※写真はプロトです)",
+      "pt": ""
+    },
+    {
+      "ja": "アカムツ(※写真はプロトです)",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ショートタイプのベイトジギング用ジグ。抜群の抜け感と意図したポジションでしっかり止められるコントロール性能にこだわった一本。 清水一成が提案する“パイロットジグ”として設計された本モデルは、まさにシリーズのセンターポジションを追求したものだ。 前後ウェイトレシオはフロント55:リア45に設定。ラインテンションをかけることで姿勢が安定し、ジャークのテンポを取りやすく、スムーズに横を向かせ、止めて魅せる間を作る。 ボディセンターのキールはショートジグのブレを抑制し、丸みを帯びたボディは、抜群の抜け感を演出。 最初に投入することで、その日の潮や魚の活性などの情報を読み取り、その後のゲームをどう組み立てるか。その方向性を探るベースとなるジグといえよう。 最適なバランスを導き出すため、実に2年以上の歳月を要したが、妥協なきレベルまで昇華されてリリースされた、清水渾身の一本である。 ※「ブルチョッパー」という名称は、ダーツの的の中心=“ブル(Bull)”に由来。狙い通りに操作できる性能を象徴している。\n\n2026.10",
+    "pt": ""
   }
 }

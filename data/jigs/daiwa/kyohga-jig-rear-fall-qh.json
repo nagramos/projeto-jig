@@ -3,15 +3,161 @@
   "slug": "kyohga-jig-rear-fall-qh",
   "manufacturer": "daiwa",
   "name": "KYOHGA JIG REAR FALL-QH",
-  "nameJa": null,
+  "nameJa": "鏡牙ジグ リアフォール-QH",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1350
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1600
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "赤金ときわゼブラ",
+      "name": "Red-Gold ときわZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4550133743092",
+        "4550133743153",
+        "4550133743214"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-rear-fall-qh/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/o8jc7mz_KYOHGA_JIG_REAR_FALL-QH/KYOHGA_JIG_REARFALL-QH120_AKAKIN_TOKIWA_ZEBRA_4550133743153.jpg?rev=baac8319841b45c58e6d94b86f97cd3c"
+    },
+    {
+      "code": "02",
+      "nameJa": "チャートゼブラ",
+      "name": "Chartreuse Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4550133743108",
+        "4550133743160",
+        "4550133743221"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-rear-fall-qh/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/o8jc7mz_KYOHGA_JIG_REAR_FALL-QH/KYOHGA_JIG_REARFALL-QH150_CHART_ZEBRA_4550133743221.jpg?rev=163dd4a25891491493c67985e2646846"
+    },
+    {
+      "code": "03",
+      "nameJa": "みちのくブラック夜光",
+      "name": "みちのくBlack Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4550133743115",
+        "4550133743177",
+        "4550133743238"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-rear-fall-qh/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/o8jc7mz_KYOHGA_JIG_REAR_FALL-QH/KYOHGA_JIG_REARFALL-QH150_MICHINOKU_BLACK_YAKOU_4550133743238.jpg?rev=b123e6cf21384c5284292b8246e32133"
+    },
+    {
+      "code": "04",
+      "nameJa": "ピーチグローケイムラSP",
+      "name": "ピーチGlow Keimura (UV) SP",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4550133743122",
+        "4550133743184",
+        "4550133743245"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-rear-fall-qh/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/o8jc7mz_KYOHGA_JIG_REAR_FALL-QH/KYOHGA_JIG_REARFALL-QH150_PEACH_GLOW_KEIMURA_SP_4550133743245.jpg?rev=857f4cf003544de8b0c3da45c415b3fa"
+    },
+    {
+      "code": "05",
+      "nameJa": "有明ブラック",
+      "name": "有明Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4550133743139",
+        "4550133743191",
+        "4550133743252"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-rear-fall-qh/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/o8jc7mz_KYOHGA_JIG_REAR_FALL-QH/KYOHGA_JIG_REARFALL-QH150_ARIAKE_BLACK_4550133743252.jpg?rev=d35f9ae64fe0469790648412307e93c3"
+    },
+    {
+      "code": "06",
+      "nameJa": "マットピンクゼブラ",
+      "name": "Matte Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4550133743146",
+        "4550133743207",
+        "4550133743269"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-rear-fall-qh/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/o8jc7mz_KYOHGA_JIG_REAR_FALL-QH/KYOHGA_JIG_REARFALL-QH150_MATTE_PINK_ZEBRA_4550133743269.jpg?rev=8311be2da0cf4e6ead90687c985817a2"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/kyohga-jig-rear-fall-qh/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +169,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-180bdcdb928a"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/o8jc7mz",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "鏡牙ジグ リアフォールの最大の特徴は、重心をリアに集中させたことによるフォールスピードの速さである。センターバランスのジグに比べ、狙ったレンジへ素早く到達できるため、一瞬の時合や群れの反応を逃さず、釣果を上げることができる。 アクションについては、ジャークやリトリーブ時のブレを抑え、決まった幅で規則正しく首を振る設計を追求。この安定したアクションがタチウオに口を使わせる。\n\n2026.08",
+    "pt": ""
   }
 }

@@ -3,15 +3,161 @@
   "slug": "saltiga-madder-jig",
   "manufacturer": "daiwa",
   "name": "SALTIGA MADDER JIG",
-  "nameJa": null,
+  "nameJa": "ソルティガ マダージグ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 110,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1600
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "シルバー",
+      "name": "Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        160
+      ],
+      "jan": [
+        "4550133702419",
+        "4550133702471",
+        "4550133702532"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-madder-jig/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/jns3ciz_SALTIGA_MADDER_JIG/SALTIGA_MADDER_JIG_160_SILVER_4550133702532.jpg?rev=cb49873c6df04842afd36f0589d6beca"
+    },
+    {
+      "code": "02",
+      "nameJa": "ネイビーボーン",
+      "name": "Navy Bone",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        160
+      ],
+      "jan": [
+        "4550133702426",
+        "4550133702488",
+        "4550133702549"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-madder-jig/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/jns3ciz_SALTIGA_MADDER_JIG/SALTIGA_MADDER_JIG_160_NAVY_BONE_4550133702549.jpg?rev=8c047252d13846b9ad9938c156f2954a"
+    },
+    {
+      "code": "03",
+      "nameJa": "グリーンバックシャイナー",
+      "name": "Green Back Shiner",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        160
+      ],
+      "jan": [
+        "4550133702433",
+        "4550133702495",
+        "4550133702556"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-madder-jig/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/jns3ciz_SALTIGA_MADDER_JIG/SALTIGA_MADDER_JIG_160_GREEN_BACK_SHINER_4550133702556.jpg?rev=d104bad4f4274259b05fa1580a908524"
+    },
+    {
+      "code": "04",
+      "nameJa": "マダーレッドボーン",
+      "name": "Madder Red Bone",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        160
+      ],
+      "jan": [
+        "4550133702440",
+        "4550133702501",
+        "4550133702563"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-madder-jig/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/jns3ciz_SALTIGA_MADDER_JIG/SALTIGA_MADDER_JIG_160_MADDER_RED_BONE_4550133702563.jpg?rev=7807c33a1ed849628f3c9e385ec433f1"
+    },
+    {
+      "code": "05",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        160
+      ],
+      "jan": [
+        "4550133702457",
+        "4550133702518",
+        "4550133702570"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-madder-jig/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/jns3ciz_SALTIGA_MADDER_JIG/SALTIGA_MADDER_JIG_160_GREEN_GOLD_4550133702570.jpg?rev=1564c81191ad46d08f002a126046bba1"
+    },
+    {
+      "code": "06",
+      "nameJa": "ブラックシャイナー",
+      "name": "Black Shainer",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        160
+      ],
+      "jan": [
+        "4550133702464",
+        "4550133702525",
+        "4550133702587"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-madder-jig/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/jns3ciz_SALTIGA_MADDER_JIG/SALTIGA_MADDER_JIG_160_BLACK_SHAINER_4550133702587.jpg?rev=dadb2f753f39411aa360c327cae55356"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/saltiga-madder-jig/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +169,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-8cf517458ed0"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/jns3ciz",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "薄型の左右非対称ボディにより引き抵抗を軽減",
+      "pt": ""
+    },
+    {
+      "ja": "ジャーク後の安定したスライド性能(ワンピッチジャークアクション)",
+      "pt": ""
+    },
+    {
+      "ja": "極限まで絞り込んだテールにより、素早いフォールを実現",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "SALTIGA MADDER JIGはドテラ流しでも、力強くキレのあるアクションを引き出すため、 ボディは薄くスリムな形状に設計。アクションは縦方向へ自走し、最後にクッと鋭くスライド。 横を向き切らず、縦方向への自走の余韻を残したまま、その後のフォールでは斜め方向へスライドすることで、 違和感のない自然な動きを演出。 重心はセンターからややフロント寄りに設定。ヘッド側に寄せすぎると飛び過ぎて横を向いてしまうため、 あえて安定感を重視したセンターバランスを採用。 ヒラマサの視界から一度消え去るような、適度なスライドアクション。 追わせて、喰わせるためのジグがここに完成した。",
+    "pt": ""
   }
 }

@@ -3,15 +3,161 @@
   "slug": "kyohga-jig-semilong-qh",
   "manufacturer": "daiwa",
   "name": "KYOHGA JIG SEMILONG-QH",
-  "nameJa": null,
+  "nameJa": "鏡牙ジグ セミロング-QH",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1650
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "赤金ときわゼブラ",
+      "name": "Red-Gold ときわZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133664946",
+        "4550133665004",
+        "4550133665066"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong-qh/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/qvk5i47_KYOHGA_JIG_SEMILONG-QH/KYOHGA_JIG_SEMILONG-QH130_AKAKIN_TOKIWA_ZEBRA_4550133664946.jpg?rev=69a058ab0eec4a4ab102aacbf3f7da92"
+    },
+    {
+      "code": "02",
+      "nameJa": "チャートゼブラ",
+      "name": "Chartreuse Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133664953",
+        "4550133665011",
+        "4550133665073"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong-qh/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/qvk5i47_KYOHGA_JIG_SEMILONG-QH/KYOHGA_JIG_SEMILONG-QH130_CHART_ZEBRA_4550133664953.jpg?rev=472e4c4844fd4eff924b877d6da43de0"
+    },
+    {
+      "code": "03",
+      "nameJa": "みちのくブラック夜光",
+      "name": "みちのくBlack Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133664960",
+        "4550133665028",
+        "4550133665080"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong-qh/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/qvk5i47_KYOHGA_JIG_SEMILONG-QH/KYOHGA_JIG_SEMILONG-QH130_MICHINOKU_BLACK_YAKOU_4550133664960.jpg?rev=69e8b706665647f98b00c834e0470a60"
+    },
+    {
+      "code": "04",
+      "nameJa": "ピーチグローケイムラSP",
+      "name": "ピーチGlow Keimura (UV) SP",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133664977",
+        "4550133665035",
+        "4550133665097"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong-qh/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/qvk5i47_KYOHGA_JIG_SEMILONG-QH/KYOHGA_JIG_SEMILONG-QH130_PEACH_GLOW_KEIMURA_SP_4550133664977.jpg?rev=1edb6ecc94484cb6b1569360e7b720d2"
+    },
+    {
+      "code": "05",
+      "nameJa": "有明ブラック",
+      "name": "有明Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133664984",
+        "4550133665042",
+        "4550133665103"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong-qh/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/qvk5i47_KYOHGA_JIG_SEMILONG-QH/KYOHGA_JIG_SEMILONG-QH130_ARIAKE_BLACK_4550133664984.jpg?rev=4de1fbdeb5da4ea0b6193ad583fba746"
+    },
+    {
+      "code": "06",
+      "nameJa": "マットピンクゼブラ",
+      "name": "Matte Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133664991",
+        "4550133665059",
+        "4550133665110"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong-qh/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/qvk5i47_KYOHGA_JIG_SEMILONG-QH/KYOHGA_JIG_SEMILONG-QH130_MATTE_PINK_ZEBRA_4550133664991.jpg?rev=cce35f211a3a4e4eaac72cd800c19ba5"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/kyohga-jig-semilong-qh/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +169,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-87fdaafb21ac"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/qvk5i47",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スローピッチジャークに素直に呼応し、ジャークでしっかりアピール、フォールでじっくり見せて食わせる。 タチウオジギングにおいて重要なのは、“喰わせの間”と“姿勢の安定”。 鏡牙ジグセミロングは、スロージギングの理論に基づいた設計で、横向きフォールによる長めの静止時間を確保。 細やかな入力にも敏感に反応し、低活性時や深場でもしっかりと食わせの間を演出する。 喰わせ重視のタチウオ攻略に最適な一本。 フックにはタチジギフック一閃SS クワトロを採用。 高いフッキング性能と貫通力を兼ね備え、ターゲットのアゴを瞬時に貫く。",
+    "pt": ""
   }
 }

@@ -47,11 +47,21 @@ Importar/atualizar a planilha de modelos (não apaga o que já foi revisado):
 npm run importar
 ```
 
-Completar os modelos da Major Craft lendo o site oficial (cores, fotos, pesos por cor):
+Completar os modelos de um fabricante lendo o site oficial (cores, fotos, pesos, medidas, preços):
 
 ```bash
-npm run ler:majorcraft
+npm run ler -- daiwa
 ```
+
+Só alguns modelos:
+
+```bash
+npm run ler -- daiwa amber-jig tg-bait
+```
+
+Cada fabricante tem o seu leitor em `ferramentas/leitores/<fabricante>.js`.
+Leitores prontos: `daiwa`, `major-craft`. A tradução automática dos nomes das cores fica em
+`ferramentas/lib/cores.js`.
 
 Gerar o site final na pasta `dist/`:
 

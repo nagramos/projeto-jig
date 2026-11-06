@@ -3,15 +3,271 @@
   "slug": "samurai-jig-r-sb",
   "manufacturer": "daiwa",
   "name": "SAMURAI JIG R SB",
-  "nameJa": null,
+  "nameJa": "サムライジグR SB",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": 56,
+      "widthMm": null,
+      "priceJpy": 700
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 64,
+      "widthMm": null,
+      "priceJpy": 750
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": 800
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 80,
+      "widthMm": null,
+      "priceJpy": 900
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "UVダブルピンクキャンディ",
+      "name": "UV Double Pink Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133481376",
+        "4550133481475",
+        "4550133481574",
+        "4550133481673"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r-sb/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rqtme0g_SAMURAI-JIG-R-SB/SAMURAI_JIG_R_SB_30_UV_DOUBLE_PINK_CANDY_4550133481475.jpg?rev=477aa481ccfa4e9cb95bf1ad09f3f59e"
+    },
+    {
+      "code": "02",
+      "nameJa": "アカキングローベリー",
+      "name": "Akakin Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133481383",
+        "4550133481482",
+        "4550133481581",
+        "4550133481680"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r-sb/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rqtme0g_SAMURAI-JIG-R-SB/SAMURAI_JIG_R_SB_30_AKAKIN_GLOW_BELLY_4550133481482.jpg?rev=7c4ec8b75e904134929f42f17122cbae"
+    },
+    {
+      "code": "03",
+      "nameJa": "UVリアルブルピンイワシ",
+      "name": "UV Real Bluepin Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133481390",
+        "4550133481499",
+        "4550133481598",
+        "4550133481697"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r-sb/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rqtme0g_SAMURAI-JIG-R-SB/SAMURAI_JIG_R_SB_30_UV_REAL_BLUEPIN_IWASHI_4550133481499.jpg?rev=34beee5d539d477fa1524c4f625604b7"
+    },
+    {
+      "code": "04",
+      "nameJa": "ピンクイワシ",
+      "name": "Pink Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133481406",
+        "4550133481505",
+        "4550133481604",
+        "4550133481703"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r-sb/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rqtme0g_SAMURAI-JIG-R-SB/SAMURAI_JIG_R_SB_30_PINK_IWASHI_4550133481505.jpg?rev=cc1b89e52b29457db02115a759cc2a8d"
+    },
+    {
+      "code": "05",
+      "nameJa": "ブルピン",
+      "name": "Bluepin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133481413",
+        "4550133481512",
+        "4550133481611",
+        "4550133481710"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r-sb/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rqtme0g_SAMURAI-JIG-R-SB/SAMURAI_JIG_R_SB_30_BLUEPIN_4550133481512.jpg?rev=a35a3435f56646c99e297c9da5a8f8a5"
+    },
+    {
+      "code": "06",
+      "nameJa": "マイワシ",
+      "name": "Maiwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133481420",
+        "4550133481529",
+        "4550133481628",
+        "4550133481727"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r-sb/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rqtme0g_SAMURAI-JIG-R-SB/SAMURAI_JIG_R_SB_30_MAIWASHI_4550133481529.jpg?rev=8e5355ce80f74fd6ab7bd957292d7ad6"
+    },
+    {
+      "code": "07",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133481437",
+        "4550133481536",
+        "4550133481635",
+        "4550133481734"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r-sb/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rqtme0g_SAMURAI-JIG-R-SB/SAMURAI_JIG_R_SB_30_ZEBRA_GLOW_4550133481536.jpg?rev=4f6e8b5927ac4e44ab68e607a77d4806"
+    },
+    {
+      "code": "08",
+      "nameJa": "シラス",
+      "name": "Shirasu",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133481444",
+        "4550133481543",
+        "4550133481642",
+        "4550133481741"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r-sb/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rqtme0g_SAMURAI-JIG-R-SB/SAMURAI_JIG_R_SB_30_SHIRASU_4550133481543.jpg?rev=bc1dcc54a32c4604b32dcbbb19dba2b6"
+    },
+    {
+      "code": "09",
+      "nameJa": "グリキンゼブラ",
+      "name": "Greenkin Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133481451",
+        "4550133481550",
+        "4550133481659",
+        "4550133481758"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r-sb/009.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rqtme0g_SAMURAI-JIG-R-SB/SAMURAI_JIG_R_SB_30_GREENKIN_ZEBRA_4550133481550.jpg?rev=13308d9ab28b45c0b697b109b2e4116d"
+    },
+    {
+      "code": "10",
+      "nameJa": "UVピンクゼブラ",
+      "name": "UV Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133481468",
+        "4550133481567",
+        "4550133481666",
+        "4550133481765"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r-sb/010.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/rqtme0g_SAMURAI-JIG-R-SB/SAMURAI_JIG_R_SB_30_UV_PINK_ZEBRA_4550133481567.jpg?rev=2ce0ab19576b4e918140cd9f781b9998"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/samurai-jig-r-sb/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +279,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-d6a2e7f739df"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/rqtme0g",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "肉厚コンパクト設計",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "イワシの幼魚など、スモールベイトを偏食する状況で活躍。 ボディ形状は、ただ肉厚コンパクトにするだけではなく、ベリー(腹)側にフラット面を設けることで水受けを良くし、レンジキープをしやすくするとともに、ボディフラット面のフラッシングでフィッシュイーターの捕食意欲を刺激する。 ウエイトバランスは、若干リアバランスに設定することで、コンパクトボディと相まって安定の飛距離を約束。",
+    "pt": ""
   }
 }

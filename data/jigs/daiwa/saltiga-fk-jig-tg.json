@@ -3,15 +3,224 @@
   "slug": "saltiga-fk-jig-tg",
   "manufacturer": "daiwa",
   "name": "SALTIGA FK JIG TG",
-  "nameJa": null,
+  "nameJa": "ソルティガ FKジグ TG",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 130,
+      "lengthMm": 105,
+      "widthMm": null,
+      "priceJpy": 3800
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": 4200
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 116,
+      "widthMm": null,
+      "priceJpy": 5000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "MG赤金",
+      "name": "MG Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133080364",
+        "4550133080449",
+        "4550133080524"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-tg/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_jig_tg/__icsFiles/afieldfile/2019/12/07/SG_FKJigTG_130g_MGAkakin_front.jpg?rev=0d82abb0e2634637aa79a2ba0671ed47"
+    },
+    {
+      "code": "02",
+      "nameJa": "MGグリーンゴールド",
+      "name": "MG Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133080371",
+        "4550133080456",
+        "4550133080531"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-tg/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_jig_tg/__icsFiles/afieldfile/2019/12/07/SG_FKJigTG_110g_MGGreenGold_front.jpg?rev=86e39ffb08954e27b7619d8cd6780c3b"
+    },
+    {
+      "code": "03",
+      "nameJa": "MGブルピン",
+      "name": "MG Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133080388",
+        "4550133080463",
+        "4550133080548"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-tg/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_jig_tg/__icsFiles/afieldfile/2019/12/07/SG_FKJigTG_130g_MGBlupin_front.jpg?rev=3533cce927004862bba5294d33e77207"
+    },
+    {
+      "code": "04",
+      "nameJa": "PHアカキングローヘッド",
+      "name": "PH Red-Gold Glow ヘッド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133080401",
+        "4550133080487",
+        "4550133080562"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-tg/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_jig_tg/__icsFiles/afieldfile/2019/12/07/SG_FKJigTG_150g_PHAkakinGB_front.jpg?rev=629dfcc49abf4983b88beaa1121296c8"
+    },
+    {
+      "code": "05",
+      "nameJa": "PHシルバーグローヘッド",
+      "name": "PH Silver Glow ヘッド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133080418",
+        "4550133080494",
+        "4550133080579"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-tg/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_jig_tg/__icsFiles/afieldfile/2019/12/07/SG_FKJigTG_110g_PHSilverGH_front.jpg?rev=db6be20d39d74b369f400efdf9209ec4"
+    },
+    {
+      "code": "06",
+      "nameJa": "PHグリーンゴールドグローベリー",
+      "name": "PH Green Gold Glow ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133080432",
+        "4550133080517",
+        "4550133080593"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-tg/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_jig_tg/__icsFiles/afieldfile/2019/12/07/SG_FKJigTG_150g_PHGreenGoldGB_front.jpg?rev=556d62c488c047468bef3c0758ea5af6"
+    },
+    {
+      "code": "07",
+      "nameJa": "PHシルバ-",
+      "name": "PH PH Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133446214",
+        "4550133446245",
+        "4550133446276"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-tg/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_jig_tg/__icsFiles/afieldfile/2019/12/07/SALTIGA_FK_JIG_TG_130G_PH_PH_SILVER_4550133446214.jpg?rev=4dfcb719af064bfb8d6acf6678ab8d3a"
+    },
+    {
+      "code": "08",
+      "nameJa": "PHチャートグローベリー",
+      "name": "PH Chart Glow Berry",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133446221",
+        "4550133446252",
+        "4550133446283"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-tg/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_jig_tg/__icsFiles/afieldfile/2019/12/07/SALTIGA_FK_JIG_TG_130G_PH_CHART_GLOW_BERRY_4550133446221.jpg?rev=d163b2efccb04e8880ef0bd23f817268"
+    },
+    {
+      "code": "09",
+      "nameJa": "PHゼブラグロー",
+      "name": "PH Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133446238",
+        "4550133446269",
+        "4550133446290"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-tg/009.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_jig_tg/__icsFiles/afieldfile/2019/12/07/SALTIGA_FK_JIG_TG_130G_PH_ZEBRA_GLOW_4550133446238.jpg?rev=4c3afef3f0294046bf0e9405243d8b1b"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/saltiga-fk-jig-tg/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +232,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-c26521368aa3"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/4gwzosd",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "同サイズでこれだけ違うサイズ比較",
+      "pt": ""
+    },
+    {
+      "ja": "薄型左右非対称ボディ",
+      "pt": ""
+    },
+    {
+      "ja": "ブルーアイは、タングステンの証",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "BREAK YOUR RECORD -夢を掴み獲れ- 「いつか、あの魚を。」アングラーの夢を叶えるために誕生したもの、「SALTIGA」。DAIWAオフショア最強の遺伝子を受け継ぎ、最新のテクノロジーで進化し続ける。 前提は、未知の大物との対峙。タックルとしての限界に挑み続け、あらゆる箇所の強度、使いやすく優位になる性能を追求する。ソルティガが課せられているのは、確実に夢の魚へと近づくタックルであるということ。その存在意義をかなえ続けることは、すなわちアングラーの夢がかなうこと。その信頼の性能は、世界中のアングラーの夢をサポートする。\n\n素早いフォールで魅せて食わせる。フォールキラータングステンモデル。フォール時のフラッシング性能に特化したフォールキラージグFKジグをベースに高比重マテリアルタングステンでチューンナップ。素材特性を活かし素早いフォールでレンジを直撃。更に非常に硬いという素材特性特から薄型化に成功。これにより引き抵抗を軽減し、様々なテクニックに対応できるようにしている。緩めのワンピッチでしっかり見せて食わせたり、スローピッチジャークアクションにも対応可能。",
+    "pt": ""
   }
 }

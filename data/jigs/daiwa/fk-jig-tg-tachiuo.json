@@ -3,15 +3,161 @@
   "slug": "fk-jig-tg-tachiuo",
   "manufacturer": "daiwa",
   "name": "FK JIG TG TACHIUO",
-  "nameJa": null,
+  "nameJa": "FKジグTG タチウオ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2400
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3000
+    },
+    {
+      "weightG": 110,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3700
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "PHアカキンゼブラ",
+      "name": "PH Akakin Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        110
+      ],
+      "jan": [
+        "4550133612879",
+        "4550133612930",
+        "4550133612992"
+      ],
+      "image": "/images/jigs/daiwa/fk-jig-tg-tachiuo/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/fbg0ifa_FK-JIG-TG-TACHIUO/FK_JIG_TG_TACHIUO_110_PH_AKAKIN_ZEBRA_4550133612992.jpg?rev=04de1d2fbbc042a7b7ec1cb331f673a4"
+    },
+    {
+      "code": "02",
+      "nameJa": "PHフルピンク",
+      "name": "PH Full Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        110
+      ],
+      "jan": [
+        "4550133612886",
+        "4550133612947",
+        "4550133613005"
+      ],
+      "image": "/images/jigs/daiwa/fk-jig-tg-tachiuo/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/fbg0ifa_FK-JIG-TG-TACHIUO/FK_JIG_TG_TACHIUO_110_PH_FULL_PINK_4550133613005.jpg?rev=0fd26ef1ae604a29b727c967c001c531"
+    },
+    {
+      "code": "03",
+      "nameJa": "PHダブルオレンジ",
+      "name": "PH Double Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        110
+      ],
+      "jan": [
+        "4550133612893",
+        "4550133612954",
+        "4550133613012"
+      ],
+      "image": "/images/jigs/daiwa/fk-jig-tg-tachiuo/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/fbg0ifa_FK-JIG-TG-TACHIUO/FK_JIG_TG_TACHIUO_110_PH_DOUBLE_ORANGE_4550133613012.jpg?rev=456fea59f2e744f28fd4e1255be35cb2"
+    },
+    {
+      "code": "04",
+      "nameJa": "PHパープルピンク",
+      "name": "PH Purple Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        110
+      ],
+      "jan": [
+        "4550133612909",
+        "4550133612961",
+        "4550133613029"
+      ],
+      "image": "/images/jigs/daiwa/fk-jig-tg-tachiuo/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/fbg0ifa_FK-JIG-TG-TACHIUO/FK_JIG_TG_TACHIUO_110_PH_PURPLE_PINK_4550133613029.jpg?rev=e041dd86b5d046bc91c8a0b7ebe4642c"
+    },
+    {
+      "code": "05",
+      "nameJa": "PHピンクゼブラグロー",
+      "name": "PH Pink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        110
+      ],
+      "jan": [
+        "4550133612916",
+        "4550133612978",
+        "4550133613036"
+      ],
+      "image": "/images/jigs/daiwa/fk-jig-tg-tachiuo/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/fbg0ifa_FK-JIG-TG-TACHIUO/FK_JIG_TG_TACHIUO_110_PH_PINK_ZEBRA_GLOW_4550133613036.jpg?rev=3e8cbe5fdb0b4a7cb88d6d88a8617fbe"
+    },
+    {
+      "code": "06",
+      "nameJa": "PHパープルクイーン",
+      "name": "PH Purple Queen",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        110
+      ],
+      "jan": [
+        "4550133612923",
+        "4550133612985",
+        "4550133613043"
+      ],
+      "image": "/images/jigs/daiwa/fk-jig-tg-tachiuo/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/fbg0ifa_FK-JIG-TG-TACHIUO/FK_JIG_TG_TACHIUO_110_PH_PURPLE_QUEEN_4550133613043.jpg?rev=efee17152fb341e1923cc7dd3e01333a"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/fk-jig-tg-tachiuo/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +169,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-f4b7dbcaae87"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/fbg0ifa",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "素早いフォールで魅せて食わせる、フォールキラー タングステンモデル。 左右非対称の形状により、フォール時にフラッシングしながら落下。さらに、タングステン素材を採用することで、素早いフォールが可能になり、狙いのレンジを直撃できる。 タングステンの特性として比重が高いため、シェイプを小さくし、ヘッド部を薄く設計。これにより、引き抵抗が大幅に減少し、ジグの動きがより明確に感じられるようになった。 アクションは、緩めのワンピッチで見せて食わせることが可能。また、スローな釣りにも対応し、フォールやストップの動きで狙ったタチウオに口を使わせる。",
+    "pt": ""
   }
 }

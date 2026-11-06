@@ -3,15 +3,179 @@
   "slug": "gleam-jig-semilong",
   "manufacturer": "daiwa",
   "name": "GLEAM JIG SEMILONG",
-  "nameJa": null,
+  "nameJa": "グリムジグ セミロング",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": 152,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 140,
+      "lengthMm": 165,
+      "widthMm": null,
+      "priceJpy": 1200
+    },
+    {
+      "weightG": 160,
+      "lengthMm": 177,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 189,
+      "widthMm": null,
+      "priceJpy": 1400
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アカキン",
+      "name": "Akakin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        180
+      ],
+      "jan": [
+        "4550133546983",
+        "4550133547041",
+        "4550133547102",
+        "4550133547164"
+      ],
+      "image": "/images/jigs/daiwa/gleam-jig-semilong/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/j6c1mhn_GLEAM-JIG-SEMILONG/GLEAM_JIG_SEMILONG_160g_AKAKIN_4550133547102.jpg?rev=ef035fb7f98b406298c512fc718876cb"
+    },
+    {
+      "code": "02",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        180
+      ],
+      "jan": [
+        "4550133546990",
+        "4550133547058",
+        "4550133547119",
+        "4550133547171"
+      ],
+      "image": "/images/jigs/daiwa/gleam-jig-semilong/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/j6c1mhn_GLEAM-JIG-SEMILONG/GLEAM_JIG_SEMILONG_160g_GREEN_GOLD_455013354711.jpg?rev=770618e38dfa42b5b7233a8ba33c68fd"
+    },
+    {
+      "code": "03",
+      "nameJa": "シルバー",
+      "name": "Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        180
+      ],
+      "jan": [
+        "4550133547003",
+        "4550133547065",
+        "4550133547126",
+        "4550133547188"
+      ],
+      "image": "/images/jigs/daiwa/gleam-jig-semilong/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/j6c1mhn_GLEAM-JIG-SEMILONG/GLEAM_JIG_SEMILONG_180g_SILVER_4550133547188.jpg?rev=7ca9137afc1247038b39fa535a9fb812"
+    },
+    {
+      "code": "04",
+      "nameJa": "ピンクバック",
+      "name": "Pink Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        180
+      ],
+      "jan": [
+        "4550133547010",
+        "4550133547072",
+        "4550133547133",
+        "4550133547195"
+      ],
+      "image": "/images/jigs/daiwa/gleam-jig-semilong/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/j6c1mhn_GLEAM-JIG-SEMILONG/GLEAM_JIG_SEMILONG_160g_PINK_BACK_4550133547133.jpg?rev=0ef39b5383264b6d87baeeac050988ef"
+    },
+    {
+      "code": "05",
+      "nameJa": "ブルピン",
+      "name": "Bluepin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        180
+      ],
+      "jan": [
+        "4550133547027",
+        "4550133547089",
+        "4550133547140",
+        "4550133547201"
+      ],
+      "image": "/images/jigs/daiwa/gleam-jig-semilong/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/j6c1mhn_GLEAM-JIG-SEMILONG/GLEAM_JIG_SEMILONG_140g_BLUEPIN_4550133547089.jpg?rev=8da4926de7f5498f9569511084b19196"
+    },
+    {
+      "code": "06",
+      "nameJa": "マイワシ",
+      "name": "Maiwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        180
+      ],
+      "jan": [
+        "4550133547034",
+        "4550133547096",
+        "4550133547157",
+        "4550133547218"
+      ],
+      "image": "/images/jigs/daiwa/gleam-jig-semilong/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/j6c1mhn_GLEAM-JIG-SEMILONG/GLEAM_JIG_SEMILONG_120g_MAIWASHI_4550133547034.jpg?rev=f0d77b92a7524966a3ede0b4ef5275c7"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/gleam-jig-semilong/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +187,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-135534abb4ee"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/j6c1mhn",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "アルミ貼りボディ採用!",
+      "pt": ""
+    },
+    {
+      "ja": "シングルフック初期装備",
+      "pt": ""
+    },
+    {
+      "ja": "ルアーアクション",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "グリムジグセミロングは、左右非対称形状のハイレスポンスジグである。 薄型ヘッドが引き抵抗を軽減し、サイドエッジ部分は水抜けが良く設計されており、キレの良いスライドアクションを生み出す。 また、ややフロントよりのバランスで、フォール時はゆったりとロールしながらバックスライドし、長い距離を自走する。 アルミ貼りのボディは魚に違和感を与えないような光の反射をし、思わず魚に口を使わせる。 フック付きのため、初めてのジギングにはおすすめ!",
+    "pt": ""
   }
 }

@@ -3,15 +3,242 @@
   "slug": "tg-bait-tachiuo",
   "manufacturer": "daiwa",
   "name": "TG BAIT TACHIUO",
-  "nameJa": null,
+  "nameJa": "TGベイトタチウオ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2800
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3700
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4400
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 5200
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 6000
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 6450
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "PHアカキンゼブラ",
+      "name": "PH Akakin Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133414794",
+        "4550133414855",
+        "4550133414916",
+        "4550133414978",
+        "4550133415036",
+        "4550133612800"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-tachiuo/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/eiei06q_TG_BAIT_TACHIUO/TG_BAIT_TACHIUO_80G_PH_AKAKIN_ZEBRA_4550133414855.jpg?rev=26bc9470672a4276923f91adb991af8a"
+    },
+    {
+      "code": "02",
+      "nameJa": "PHフルピンク",
+      "name": "PH Full Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133414800",
+        "4550133414862",
+        "4550133414923",
+        "4550133414985",
+        "4550133415043",
+        "4550133612817"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-tachiuo/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/eiei06q_TG_BAIT_TACHIUO/TG_BAIT_TACHIUO_100G_PH_FULL_PINK_4550133414923.jpg?rev=94e1bd2f50ab45a499a8e397d1031f9d"
+    },
+    {
+      "code": "03",
+      "nameJa": "PHダブルオレンジ",
+      "name": "PH Double Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133414817",
+        "4550133414879",
+        "4550133414930",
+        "4550133414992",
+        "4550133415050",
+        "4550133612824"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-tachiuo/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/eiei06q_TG_BAIT_TACHIUO/TG_BAIT_TACHIUO_80G_PH_DOUBLE_ORANGE_4550133414879.jpg?rev=78deed7232dd4ac194115d7082407290"
+    },
+    {
+      "code": "04",
+      "nameJa": "PHパープルピンク",
+      "name": "PH Purple Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133414824",
+        "4550133414886",
+        "4550133414947",
+        "4550133415005",
+        "4550133415067",
+        "4550133612831"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-tachiuo/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/eiei06q_TG_BAIT_TACHIUO/TG_BAIT_TACHIUO_100G_PH_PURPLE_PINK_4550133414947.jpg?rev=2fde656337fc47529115c442c0fff74d"
+    },
+    {
+      "code": "05",
+      "nameJa": "PHピンクゼブラグロー",
+      "name": "PH Pink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133414831",
+        "4550133414893",
+        "4550133414954",
+        "4550133415012",
+        "4550133415074",
+        "4550133612848"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-tachiuo/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/eiei06q_TG_BAIT_TACHIUO/TG_BAIT_TACHIUO_100G_PH_PINK_ZEBRA_GLOW_4550133414954.jpg?rev=93c6755960324e0d8ff13e4d618a3f57"
+    },
+    {
+      "code": "06",
+      "nameJa": "PHパープルクイーン",
+      "name": "PH Purple Queen",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133414848",
+        "4550133414909",
+        "4550133414961",
+        "4550133415029",
+        "4550133415081",
+        "4550133612855"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-tachiuo/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/eiei06q_TG_BAIT_TACHIUO/TG_BAIT_TACHIUO_80G_PH_PURPLE_QUEEN_4550133414909.jpg?rev=f498aabde6be4c0989fe868b469e7f92"
+    },
+    {
+      "code": "07",
+      "nameJa": "ハーフミラーピンク",
+      "name": "Half Mirror Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4550133510250",
+        "4550133510267",
+        "4550133510274",
+        "4550133510281",
+        "4550133510298",
+        "4550133612862"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-tachiuo/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/001/eiei06q_TG_BAIT_TACHIUO/tuika/TG_BAIT_TACHIUO_60G_HALF_MIRROR_PINK_4550133510250.jpg?rev=8c623f9121e6448598f61f04c8023849"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/tg-bait-tachiuo/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +250,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-53dd86bf9f25"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/eiei06q",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "鉛の1.7倍の比重であるタングステンを使用したことで、ボディのコンパクト化に成功。 鉛製のジグに比べ、フォールスピードが速くなり、二枚潮などの難しいシチュエーションにおいても、格段に底をとりやすくなる。 また、高比重ボディを素早くアクションさせるため非対称ボディを採用。 リトリーブ時にはスイミングアクション、フォール時には水平姿勢でスライドし、弱ったベイトを演出する。 東京湾を中心に人気のタチウオジギングで使用されているTGベイトにタチウオで人気のカラーを発売し、タチウオジギングを盛り上げる!",
+    "pt": ""
   }
 }

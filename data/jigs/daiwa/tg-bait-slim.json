@@ -3,15 +3,181 @@
   "slug": "tg-bait-slim",
   "manufacturer": "daiwa",
   "name": "TG BAIT SLIM",
-  "nameJa": null,
+  "nameJa": "TGベイトスリム",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4300
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 5100
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "FHシラス",
+      "name": "FH Shirasu",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [
+        "4550133592515",
+        "4550133592591"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-slim/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/rbyn161_TG-BAIT-SLIM/TG_BAIT_SLIM_100g_FH_SHIRASU_4550133592515.jpg?rev=3ba15f3664384017b3338893d641043f"
+    },
+    {
+      "code": "02",
+      "nameJa": "PHブルピン",
+      "name": "PH Bluepin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [
+        "4550133592522",
+        "4550133592607"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-slim/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/rbyn161_TG-BAIT-SLIM/TG_BAIT_SLIM_100g_PH_BLUEPIN_4550133592522.jpg?rev=fe3e25fca1e84f0381aef36438bcabea"
+    },
+    {
+      "code": "03",
+      "nameJa": "PHグローヘッドグリーンゴールド",
+      "name": "PH Glow Head Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [
+        "4550133592539",
+        "4550133592614"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-slim/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/rbyn161_TG-BAIT-SLIM/TG_BAIT_SLIM_100g_PH_GLOW_HEAD_GREEN_GOLD_4550133592539.jpg?rev=18ae0be0ecca485390c6d3cdbaf6db29"
+    },
+    {
+      "code": "04",
+      "nameJa": "PHグローヘッドアカキン",
+      "name": "PH Glow Head Akakin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [
+        "4550133592546",
+        "4550133592621"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-slim/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/rbyn161_TG-BAIT-SLIM/TG_BAIT_SLIM_100g_PH_GLOW_HEAD_AKAKIN_4550133592546.jpg?rev=b6d5a8f8423c4d04ae37c16c02956190"
+    },
+    {
+      "code": "05",
+      "nameJa": "PHマイワシアクセントピンク",
+      "name": "PH Maiwashi Accent Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [
+        "4550133592553",
+        "4550133592638"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-slim/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/rbyn161_TG-BAIT-SLIM/TG_BAIT_SLIM_100g_PH_MAIWASHI_ACCENT_PINK_4550133592553.jpg?rev=4eb7664bd58441c8b0081e06748eb169"
+    },
+    {
+      "code": "06",
+      "nameJa": "FHグローエッジシルバーアクセントピンク",
+      "name": "FH Glow Edge Silver Accent Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [
+        "4550133592560",
+        "4550133592645"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-slim/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/rbyn161_TG-BAIT-SLIM/TG_BAIT_SLIM_100g_FH_GLOW_EDGE_SILVER_ACCENT_PINK_4550133592560.jpg?rev=a771f2bb38a8403d93fcb38ae3952639"
+    },
+    {
+      "code": "07",
+      "nameJa": "MGケイムラグリーンゴールド",
+      "name": "MG Keimura Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [
+        "4550133592577",
+        "4550133592652"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-slim/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/rbyn161_TG-BAIT-SLIM/TG_BAIT_SLIM_100g_MG_KEIMURA_GREEN_GOLD_4550133592577.jpg?rev=96be634dba3a4878b47a5ce6b0d95d09"
+    },
+    {
+      "code": "08",
+      "nameJa": "MGケイムラアカキン",
+      "name": "MG Keimura Akakin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [
+        "4550133592584",
+        "4550133592669"
+      ],
+      "image": "/images/jigs/daiwa/tg-bait-slim/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/rbyn161_TG-BAIT-SLIM/TG_BAIT_SLIM_100g_MG_KEIMURA_AKAKIN_4550133592584.jpg?rev=e3dc9c951fc441bbada7724f674091b1"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/tg-bait-slim/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +189,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-33090360fba3"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/rbyn161",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "TGベイトスリムは鉛の1.7倍の比重であるタングステンを使用した、左右対称のスリムシェイプジグである。 スリムシェイプであるため、ベイトがシラスやコウナゴなど小さいパターンでもしっかりと魚を反応させることができる。 また、フロントに重心を寄せた左右対称ボディであるため、ジャークやストップモーションを入れた際、しっかりと食わせの間を作る。 さらに、柔らかいシャクリを入れた時には、ジグを跳ねさせ過ぎず、頭をフラフラと振り、弱ったベイトを演出できる。",
+    "pt": ""
   }
 }

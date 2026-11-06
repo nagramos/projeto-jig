@@ -3,15 +3,501 @@
   "slug": "kyohga-jig-semilong",
   "manufacturer": "daiwa",
   "name": "KYOHGA JIG SEMILONG",
-  "nameJa": null,
+  "nameJa": "鏡牙ジグ セミロング",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": 125,
+      "widthMm": null,
+      "priceJpy": 720
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 135,
+      "widthMm": null,
+      "priceJpy": 780
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 145,
+      "widthMm": null,
+      "priceJpy": 900
+    },
+    {
+      "weightG": 160,
+      "lengthMm": 155,
+      "widthMm": null,
+      "priceJpy": 1000
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 155,
+      "widthMm": null,
+      "priceJpy": 1000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "FHピーチグロー",
+      "name": "FHピーチGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80
+      ],
+      "jan": [
+        "4550133443701"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/tsuika_ktkkkzc/251127/KYOHGA_JIG_SEMILONG_130G_FH_PEACH_GLOW_4550133443824_re.jpg?rev=a339c083e39b43949c8919b0c03d4f7c"
+    },
+    {
+      "code": "02",
+      "nameJa": "MLケイムラフルシルバー",
+      "name": "ML Keimura Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133552809",
+        "4550133552830",
+        "4550133552861",
+        "4550133552892",
+        "4550133552922"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/tsuika_ktkkkzc/KYOHGA_JIG_SEMILONG_100G_ML_KEIMURA_FULL_SILVER_4550133552830.jpg?rev=91607ad304a94661954ed6f833ec2d32"
+    },
+    {
+      "code": "03",
+      "nameJa": "MLゼブラグロー",
+      "name": "ML Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133443671",
+        "4550133443732",
+        "4550133443794",
+        "4550133443855",
+        "4550133443916"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/__icsFiles/afieldfile/2018/10/29/KYOHGA_JIG_SEMILONG_130G_ML_ZEBRA_GLOW_4550133443794.jpg?rev=d26a03d65ef74ad18d63f83a0631d950"
+    },
+    {
+      "code": "04",
+      "nameJa": "PHゴールドレッドゼブラ",
+      "name": "PH Gold Red Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133443688",
+        "4550133443749",
+        "4550133443800",
+        "4550133443862",
+        "4550133443923"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/__icsFiles/afieldfile/2018/10/29/KYOHGA_JIG_SEMILONG_130G_PH_GOLD_RED_ZEBRA_4550133443800.jpg?rev=ea9308e5dbfd4c99a523b8376cccf2c8"
+    },
+    {
+      "code": "05",
+      "nameJa": "PHチャートグローベリー",
+      "name": "PH Chartreuse Glow ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80
+      ],
+      "jan": [
+        "4550133443725"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/tsuika_ktkkkzc/251127/KYOHGA_JIG_SEMILONG_130G_PH_CHART_BACK_GLOW_BERRY_4550133443848_re.jpg?rev=fb0c5bcbac9f4eaf811aea8f1c215b34"
+    },
+    {
+      "code": "06",
+      "nameJa": "オレンジゼブラ",
+      "name": "Orange Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652113113",
+        "4960652113205",
+        "4960652113298",
+        "4960652113380",
+        "4960652113472"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/__icsFiles/afieldfile/2018/10/29/KyohgaJigSemiLong_OrangeZebra.jpg?rev=909172ecc09040cd85422504dfd4bb12"
+    },
+    {
+      "code": "07",
+      "nameJa": "クラッシュホロパープル",
+      "name": "クラッシュHolo Purple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652113090",
+        "4960652113274",
+        "4960652113366",
+        "4960652113458"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/__icsFiles/afieldfile/2018/10/29/KyohgaJigSemiLong_CHPurple.jpg?rev=6e3506babbad4ddb9d063c21ecf136a4"
+    },
+    {
+      "code": "08",
+      "nameJa": "クラッシュホロパープルゼブラ",
+      "name": "クラッシュHolo Purple Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652113106",
+        "4960652113199",
+        "4960652113281",
+        "4960652113373",
+        "4960652113465"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/__icsFiles/afieldfile/2018/10/29/KyohgaJigSemiLong_CHPurpleZebra.jpg?rev=fbf22e04cb964976ac8b7b779367cdbb"
+    },
+    {
+      "code": "09",
+      "nameJa": "パラレルホロアカキン",
+      "name": "パラレルHolo Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652113151",
+        "4960652113243",
+        "4960652113335",
+        "4960652113427",
+        "4960652113519"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/009.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/__icsFiles/afieldfile/2018/10/29/KyohgaJigSemiLong_Akakin.jpg?rev=da96b0e61e2143e78b93a9de85e934eb"
+    },
+    {
+      "code": "10",
+      "nameJa": "パラレルホロシャドーピンクゼブラ",
+      "name": "パラレルHolo シャドーPink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652113137",
+        "4960652113229",
+        "4960652113311",
+        "4960652113403",
+        "4960652113496"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/010.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/__icsFiles/afieldfile/2018/10/29/KyohgaJigSemiLong_ShadowPinkZebra.jpg?rev=e8675fed37564dbbb9b260b08dfad113"
+    },
+    {
+      "code": "11",
+      "nameJa": "パラレルホロシルバー",
+      "name": "パラレルHolo Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652233347",
+        "4960652233385",
+        "4960652233422",
+        "4960652233460",
+        "4960652233507"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/011.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/__icsFiles/afieldfile/2018/10/29/KyohgaJigSemiLong_PHSilver.jpg?rev=fc3f2ef2e93b49148f95cec611ea12ce"
+    },
+    {
+      "code": "12",
+      "nameJa": "フラッシュピンク",
+      "name": "Flash Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        200
+      ],
+      "jan": [
+        "4960652113175",
+        "4960652113267",
+        "4960652113359",
+        "4960652113441",
+        "4960652113533"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/012.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/__icsFiles/afieldfile/2018/10/29/KyohgaJigSemiLong_FlashPink.jpg?rev=97d8bf0dcbbe42048ad3c4a5fba06543"
+    },
+    {
+      "code": "13",
+      "nameJa": "フラッシュピンクゼブラグロー",
+      "name": "Flash Pink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133552786",
+        "4550133552816",
+        "4550133552847",
+        "4550133552878",
+        "4550133552908"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/013.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/tsuika_ktkkkzc/KYOHGA_JIG_SEMILONG_100G_FLASH_PINK_ZEBRA_GLOW_4550133552816.jpg?rev=df006aa149004c6d976639c393bced96"
+    },
+    {
+      "code": "14",
+      "nameJa": "DHブラックピンクグローテール",
+      "name": "DH Black Pink Glow Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133742842",
+        "4550133742897",
+        "4550133742941",
+        "4550133742996",
+        "4550133743047"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/014.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/tsuika_ktkkkzc/260609/KYOHGA_JIG_SEMILONG_130G_DH_BLACK_PINK_GLOW_TAIL_4550133742941.jpg?rev=795bcf2e04bc4f2ea92b8f6d29d1651f"
+    },
+    {
+      "code": "15",
+      "nameJa": "3Dレッドヘッドディープブルー",
+      "name": "3D Red Head Deep Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133742859",
+        "4550133742903",
+        "4550133742958",
+        "4550133743009",
+        "4550133743054"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/015.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/tsuika_ktkkkzc/260609/KYOHGA_JIG_SEMILONG_130G_3D_RED_HEAD_DEEP_BLUE_4550133742958.jpg?rev=74ee75b7e3184860a38b2984b5937e5f"
+    },
+    {
+      "code": "16",
+      "nameJa": "MGブルーヘッドピンク",
+      "name": "MG Blue Head Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133742866",
+        "4550133742910",
+        "4550133742965",
+        "4550133743016",
+        "4550133743061"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/016.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/tsuika_ktkkkzc/260609/KYOHGA_JIG_SEMILONG_130G_MG_BLUE_HEAD_PINK_4550133742965.jpg?rev=a301dd85dc1a4552a4d1a4a4b5a2824b"
+    },
+    {
+      "code": "17",
+      "nameJa": "MGシルバーピンク",
+      "name": "MG Silver Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133742873",
+        "4550133742927",
+        "4550133742972",
+        "4550133743023",
+        "4550133743078"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/017.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/tsuika_ktkkkzc/260609/KYOHGA_JIG_SEMILONG_130G_MG_SILVER_PINK_4550133742972.jpg?rev=0cf515500e86448ead11473dbd98a731"
+    },
+    {
+      "code": "18",
+      "nameJa": "DHパープルピンクグロー",
+      "name": "DH Purple Pink Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4550133742880",
+        "4550133742934",
+        "4550133742989",
+        "4550133743030",
+        "4550133743085"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/018.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/tsuika_ktkkkzc/260609/KYOHGA_JIG_SEMILONG_130G_DH_PURPLE_PINK_GLOW_4550133742989.jpg?rev=6dd30dcdd5074e3494fb2b111a36c712"
+    },
+    {
+      "code": "19",
+      "nameJa": "パラレルホロライムゼブラ",
+      "name": "パラレルHolo ライムZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4960652113212",
+        "4960652113304",
+        "4960652113397",
+        "4960652113489"
+      ],
+      "image": "/images/jigs/daiwa/kyohga-jig-semilong/019.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/kyohga_jig_semilong/__icsFiles/afieldfile/2018/10/29/KyohgaJigSemiLong_PHLimeZebra.jpg?rev=e2b305c13ce04b52abe02ccac7b5d3a7"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/kyohga-jig-semilong/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +509,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-f48a2ea591d7"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/ktkkkzc",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "2026.08=DHブラックピンクグローテール、3Dレッドヘッドディープブルー、MGブルーヘッドピンク、MGシルバーピンク、DHパープルピンクグロー",
+    "pt": ""
   }
 }

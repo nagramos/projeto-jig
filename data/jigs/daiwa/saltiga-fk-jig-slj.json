@@ -3,15 +3,203 @@
   "slug": "saltiga-fk-jig-slj",
   "manufacturer": "daiwa",
   "name": "SALTIGA FK JIG SLJ",
-  "nameJa": null,
+  "nameJa": "ソルティガFKジグSLJ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 45,
+      "lengthMm": 87,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 99,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 109,
+      "widthMm": null,
+      "priceJpy": 1650
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "MGグリーンゴールド",
+      "name": "MG Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133029615",
+        "4550133029684",
+        "4550133029752"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-slj/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_slj/__icsFiles/afieldfile/2019/09/02/SG_FKJigSLJ_MGGreenGold_.jpg?rev=b6a89f6bb79147a9a882feb065317d30"
+    },
+    {
+      "code": "02",
+      "nameJa": "MGブルピン",
+      "name": "MG Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133029646",
+        "4550133029714",
+        "4550133029783"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-slj/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_slj/__icsFiles/afieldfile/2019/09/02/SG_FKJigSLJ_MGBlupin_.jpg?rev=f3aab713f6394afc971f047a73f7ef7d"
+    },
+    {
+      "code": "03",
+      "nameJa": "MGアカキングローヘッド",
+      "name": "MG Red-Gold Glow ヘッド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133029660",
+        "4550133029738",
+        "4550133029806"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-slj/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_slj/__icsFiles/afieldfile/2019/09/02/SG_FKJigSLJ_MGAkakinGrowHead_.jpg?rev=b3452b0c20b34143872c0464f463f034"
+    },
+    {
+      "code": "04",
+      "nameJa": "PHチャートグローベリー",
+      "name": "PH Chart Glow Berry",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133443138",
+        "4550133443152",
+        "4550133443176"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-slj/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_slj/__icsFiles/afieldfile/2019/09/02/SALTIGA_FK_JIG_SLJ_60G_PH_CHART_GLOW_BERRY_4550133443152.jpg?rev=a277ff5730344b22a177c5f7e41e1571"
+    },
+    {
+      "code": "05",
+      "nameJa": "PHカタクチ",
+      "name": "PH Katakuchi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133443145",
+        "4550133443169",
+        "4550133443183"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-slj/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_slj/__icsFiles/afieldfile/2019/09/02/SALTIGA_FK_JIG_SLJ_60G_PH_KATAKUCHI_4550133443169.jpg?rev=cfa5e5634569451e9e7daef8d18b7731"
+    },
+    {
+      "code": "06",
+      "nameJa": "CHピンクゼブラグロー",
+      "name": "CH Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133549489",
+        "4550133549519",
+        "4550133549540"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-slj/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_slj/tsuika_2wkka73/SALTIGA_FK_JIG_SLJ_60G_CH_PINK_ZEBRA_4550133549519.jpg?rev=7a9c76bcb97843f2a983720f40ec2f59"
+    },
+    {
+      "code": "07",
+      "nameJa": "ケイムラグローSVGイカ",
+      "name": "Keimura Glow Svg Ika",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133549496",
+        "4550133549526",
+        "4550133549557"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-slj/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_slj/tsuika_2wkka73/SALTIGA_FK_JIG_SLJ_60G_KEIMURA_GLOW_SVG_IKA_4550133549526.jpg?rev=fe80b4fd304741aba99f0235c024dfd1"
+    },
+    {
+      "code": "08",
+      "nameJa": "PHケイムラコットンキャンディ",
+      "name": "PH Keimura Cotton Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80
+      ],
+      "jan": [
+        "4550133549502",
+        "4550133549533",
+        "4550133549564"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-fk-jig-slj/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/saltiga_fk_slj/tsuika_2wkka73/SALTIGA_FK_JIG_SLJ_60G_PH_KEIMURA_COTTON_CANDY_4550133549533.jpg?rev=9539da1e6512483cb7beea4c0df734a6"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/saltiga-fk-jig-slj/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +211,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-876633531a7f"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/2wkka73",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "左右非対称。クイックフラッシングモデル",
+      "pt": ""
+    },
+    {
+      "ja": "こだわりのフラッシャー付フック",
+      "pt": ""
+    },
+    {
+      "ja": "バランスタックルが生み出すSLJゲーム",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "BREAK YOUR RECORD -夢を掴み獲れ- 「いつか、あの魚を。」アングラーの夢を叶えるために誕生したもの、「SALTIGA」。DAIWAオフショア最強の遺伝子を受け継ぎ、最新のテクノロジーで進化し続ける。 前提は、未知の大物との対峙。タックルとしての限界に挑み続け、あらゆる箇所の強度、使いやすく優位になる性能を追求する。ソルティガが課せられているのは、確実に夢の魚へと近づくタックルであるということ。その存在意義をかなえ続けることは、すなわちアングラーの夢がかなうこと。その信頼の性能は、世界中のアングラーの夢をサポートする。\n\nスーパーライトジギングシーンでもFKのコンセプトそのままにしっかり見せて食わせるジグとして誕生。 プロダクトを作り上げるために住澤テスター、鳴瀬テスター、戸出ダイワスタッフを中心に納得いくまで削りこみ、絶対の自信を持ってリリース。ジグのアクション決定に至っては、一切の妥協なし。ジャーク感、フォールに切り替わるレスポンスの速さ、フォール時のフラッシング性能に至るまで、納得のいくまで削りこみ、ダメにしたジグは数え切れず。この手に残されたミクロの削り幅がこのジグを絶対のモノにしていると自負しています。 ”とにかく快適。釣れる気しかしない。” と言わしめたSLJのニューフェース。\n\nサクサス",
+    "pt": ""
   }
 }

@@ -3,15 +3,599 @@
   "slug": "samurai-jig-r",
   "manufacturer": "daiwa",
   "name": "SAMURAI JIG R",
-  "nameJa": null,
+  "nameJa": "サムライジグR",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": 75,
+      "widthMm": null,
+      "priceJpy": 700
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 83,
+      "widthMm": null,
+      "priceJpy": 750
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 92,
+      "widthMm": null,
+      "priceJpy": 800
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 105,
+      "widthMm": null,
+      "priceJpy": 900
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "PHピンクイワシ",
+      "name": "PH Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133266836",
+        "4550133266935",
+        "4550133267031",
+        "4550133267130"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2021/11/26/SamuraiJigR_PHPinkIwashi.jpg?rev=68b907714acc429cb0bd3cd02b1fa48a"
+    },
+    {
+      "code": "02",
+      "nameJa": "PHマイワシ",
+      "name": "PH Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133266843",
+        "4550133266942",
+        "4550133267048",
+        "4550133267147"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2021/11/26/SamuraiJigR_PHMaiwashi.jpg?rev=d5c8286578fa45be93559e28627904dd"
+    },
+    {
+      "code": "03",
+      "nameJa": "PHブルピン",
+      "name": "PH Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133266850",
+        "4550133266959",
+        "4550133267055",
+        "4550133267154"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2021/11/26/SamuraiJigR_PHBlupin.jpg?rev=5fde3a00acad40ff85e27405714ffa4d"
+    },
+    {
+      "code": "04",
+      "nameJa": "PHアカキン",
+      "name": "PH Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133266867",
+        "4550133266966",
+        "4550133267062",
+        "4550133267161"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2021/11/26/SamuraiJigR_PHAkakin.jpg?rev=d825bc7316e74ad2bc944e16701e9654"
+    },
+    {
+      "code": "05",
+      "nameJa": "PHグリーンゴールド",
+      "name": "PH Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133266874",
+        "4550133266973",
+        "4550133267079",
+        "4550133267178"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2022/01/20/SamuraiJigR_PHGreenGold.jpg?rev=78bbb9e6e2a146aa956bc8b89a790c1e"
+    },
+    {
+      "code": "06",
+      "nameJa": "PHゼブラグロー",
+      "name": "PH Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133266881",
+        "4550133266980",
+        "4550133267086",
+        "4550133267185"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2021/11/26/SamuraiJigR_PHZebraGlow.jpg?rev=b532e98cb9b244009a4eb4e06f36eef2"
+    },
+    {
+      "code": "07",
+      "nameJa": "PHイワシグローベリー",
+      "name": "PH Sardine Glow ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133266898",
+        "4550133266997",
+        "4550133267093",
+        "4550133267192"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2021/11/26/SamuraiJigR_PHIwashiGlowBerry.jpg?rev=22a958fc7fd2403bb70b0be0a271b69c"
+    },
+    {
+      "code": "08",
+      "nameJa": "PHシルバー",
+      "name": "PH Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133266904",
+        "4550133267000",
+        "4550133267109",
+        "4550133267208"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2021/11/26/SamuraiJigR_PHSilver.jpg?rev=84ed9d5c2c7b4b1bae8152e1d68148bb"
+    },
+    {
+      "code": "09",
+      "nameJa": "UVリアルイワシ",
+      "name": "UVリアルSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133266911",
+        "4550133267017",
+        "4550133267116",
+        "4550133267215"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/009.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2021/11/26/SamuraiJigR_UVRealIwashi.jpg?rev=062c72845de2406b94541026bf74c112"
+    },
+    {
+      "code": "10",
+      "nameJa": "UVリアルブルピンイワシ",
+      "name": "UVリアルBlue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133266928",
+        "4550133267024",
+        "4550133267123",
+        "4550133267222"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/010.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2021/11/26/SamuraiJigR_UVRealBlupinIwashi.jpg?rev=6c2d926c58dd490192defd1ca29bdf3d"
+    },
+    {
+      "code": "11",
+      "nameJa": "ピンクキャンディ",
+      "name": "Pink Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133717659",
+        "4550133717710",
+        "4550133717772",
+        "4550133717833"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/011.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/7c5pl9f_SAMURAI_JIG_R/SAMURAI_JIG_R_40_PINK_CANDY_4550133717772.jpg?rev=88656c1adfae4028be08803308cecd88"
+    },
+    {
+      "code": "12",
+      "nameJa": "サンライズチャート",
+      "name": "Sunrise Chart",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133717666",
+        "4550133717727",
+        "4550133717789",
+        "4550133717840"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/012.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/7c5pl9f_SAMURAI_JIG_R/SAMURAI_JIG_R_40_SUNRISE_CHART_4550133717789.jpg?rev=9dddeff087834bf8aec6732d35ffd42c"
+    },
+    {
+      "code": "13",
+      "nameJa": "UVマズメブラックキャンディ",
+      "name": "UV Mazume Black Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133717673",
+        "4550133717734",
+        "4550133717796",
+        "4550133717857"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/013.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/7c5pl9f_SAMURAI_JIG_R/SAMURAI_JIG_R_40_UV_MAZUME_BLACK_CANDY_4550133717796.jpg?rev=589864684df049e19c52cf4ab13929dd"
+    },
+    {
+      "code": "14",
+      "nameJa": "UV赤腹グリキン",
+      "name": "UV Akahara Grikin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133717680",
+        "4550133717741",
+        "4550133717802",
+        "4550133717864"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/014.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/7c5pl9f_SAMURAI_JIG_R/SAMURAI_JIG_R_40_UV_AKAHARA_GRIKIN_4550133717802.jpg?rev=d1300bb8bb834b968e760c073cf7e118"
+    },
+    {
+      "code": "15",
+      "nameJa": "ダブルオレンジゼブラ",
+      "name": "Double Orange Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133717697",
+        "4550133717758",
+        "4550133717819",
+        "4550133717871"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/015.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/7c5pl9f_SAMURAI_JIG_R/SAMURAI_JIG_R_40_DOUBLE_ORANGE_ZEBRA_4550133717819.jpg?rev=5f25df9b339b4ef985d2edb93d647a0f"
+    },
+    {
+      "code": "16",
+      "nameJa": "UVプロパープルグリキン",
+      "name": "UV Pro Purple Grikin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4550133717703",
+        "4550133717765",
+        "4550133717826",
+        "4550133717888"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/016.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/003/7c5pl9f_SAMURAI_JIG_R/SAMURAI_JIG_R_40_UV_PRO_PURPLE_GRIKIN_4550133717826.jpg?rev=dbbd392ee71c44188e4fe8c3ee452e4b"
+    },
+    {
+      "code": "17",
+      "nameJa": "サゴシブルピンイワシ",
+      "name": "サゴシBlue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4550133361852",
+        "4550133361906"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/017.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2022/12/01/SamuraiJigR_30_SagoshiBluePinkIwashi.jpg?rev=e7e6403ea5ad48479adf9c8334ef54d8"
+    },
+    {
+      "code": "18",
+      "nameJa": "サゴシグリキンゼブラ",
+      "name": "サゴシグリキンZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4550133361869",
+        "4550133361913"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/018.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2022/12/01/SamuraiJigR_30_SagoshiGreenGoldZebra.jpg?rev=e56fe3c6a6824c91b5cb6c1bd3383cef"
+    },
+    {
+      "code": "19",
+      "nameJa": "サゴシ不夜城",
+      "name": "サゴシ不夜城",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4550133361876",
+        "4550133361920"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/019.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2022/12/01/SamuraiJigR_30_SagoshiFuyajyo.jpg?rev=e0c26b508736437a9868a44675cf3346"
+    },
+    {
+      "code": "20",
+      "nameJa": "サゴシUVメッキオレンジ",
+      "name": "サゴシUVメッキOrange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4550133361883",
+        "4550133361937"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/020.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2022/12/01/SamuraiJigR_30_SagoshiUVMekkiOrange.jpg?rev=22ea5f454574481bb981d74cb3758e59"
+    },
+    {
+      "code": "21",
+      "nameJa": "サゴシUVフルメッキ",
+      "name": "サゴシUVFull メッキ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4550133361890",
+        "4550133361944"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/021.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2022/12/01/SamuraiJigR_30_SagoshiUVFullMekki.jpg?rev=e5fba32bf7684552843aa701a69bc230"
+    },
+    {
+      "code": "22",
+      "nameJa": "フルルミノーバ",
+      "name": "Full ルミノーバ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4550133361951",
+        "4550133362002"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/022.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2022/12/01/SamuraiJigR_30_FullLuminova.jpg?rev=c5a5cb3156094aecbcb13f72c80c41a9"
+    },
+    {
+      "code": "23",
+      "nameJa": "ルミパープルゼブラ",
+      "name": "ルミPurple Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4550133361968",
+        "4550133362019"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/023.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2022/12/01/SamuraiJigR_30_LumiPurpleZebra.jpg?rev=c10739b021b3408b897fbb962078ebaa"
+    },
+    {
+      "code": "24",
+      "nameJa": "ルミピンクゼブラ",
+      "name": "ルミPink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4550133361975",
+        "4550133362026"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/024.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2022/12/01/SamuraiJigR_30_LumiBluePinkZebra.jpg?rev=d6c8f77c3dd14339b874556b5ac29a37"
+    },
+    {
+      "code": "25",
+      "nameJa": "ルミアカキンゼブラ",
+      "name": "ルミRed-Gold Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4550133361982",
+        "4550133362033"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/025.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2022/12/01/SamuraiJigR_30_LumiRedGoldZebra.jpg?rev=61b5769a5f544a1aa44b5462734a0d4b"
+    },
+    {
+      "code": "26",
+      "nameJa": "ルミイワシゼブラ",
+      "name": "ルミSardine Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4550133361999",
+        "4550133362040"
+      ],
+      "image": "/images/jigs/daiwa/samurai-jig-r/026.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/samuraijig_r/__icsFiles/afieldfile/2022/12/01/SamuraiJigR_30_LumiIwashiZebra.jpg?rev=5f307723d119439ea9dd08bb0d595720"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/samurai-jig-r/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +607,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-a4041066c7b3"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/7c5pl9f",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "松永昌己テスター(熊本県)",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "2026.07=ピンクキャンディ、サンライズチャート、UVマズメブラックキャンディ、UV赤腹グリキン、ダブルオレンジゼブラ、UVプロパープルグリキン",
+    "pt": ""
   }
 }

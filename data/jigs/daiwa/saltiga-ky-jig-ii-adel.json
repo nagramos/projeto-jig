@@ -3,15 +3,222 @@
   "slug": "saltiga-ky-jig-ii-adel",
   "manufacturer": "daiwa",
   "name": "SALTIGA KY JIG II ADEL",
-  "nameJa": null,
+  "nameJa": "ソルティガ KYジグII アデル",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 150,
+      "lengthMm": 200,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 220,
+      "widthMm": null,
+      "priceJpy": 2250
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 230,
+      "widthMm": null,
+      "priceJpy": 2350
+    },
+    {
+      "weightG": 220,
+      "lengthMm": 240,
+      "widthMm": null,
+      "priceJpy": 2600
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 250,
+      "widthMm": null,
+      "priceJpy": 2800
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アデルシルバー",
+      "name": "アデルSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [
+        "4550133247323",
+        "4550133247378",
+        "4550133247422",
+        "4550133247477",
+        "4550133247521"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-ky-jig-ii-adel/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/sg_ky_jig/__icsFiles/afieldfile/2021/09/24/SG_KYJig2Adel_180g_AdelSilver.jpg?rev=2fce08b9e47e4db69961f0f4e963530d"
+    },
+    {
+      "code": "02",
+      "nameJa": "アデルブルピン",
+      "name": "アデルBlue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [
+        "4550133247330",
+        "4550133247385",
+        "4550133247439",
+        "4550133247484",
+        "4550133247538"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-ky-jig-ii-adel/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/sg_ky_jig/__icsFiles/afieldfile/2021/09/24/SG_KYJig2Adel_180g_AdelBluePink.jpg?rev=b7c114eddd8d4a48874136b1d43edb4f"
+    },
+    {
+      "code": "03",
+      "nameJa": "アデルグローサークル",
+      "name": "アデルGlow サークル",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [
+        "4550133247354",
+        "4550133247408",
+        "4550133247453",
+        "4550133247507",
+        "4550133247552"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-ky-jig-ii-adel/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/sg_ky_jig/__icsFiles/afieldfile/2021/09/24/SG_KYJig2Adel_180g_AdelGlowCircle.jpg?rev=d9e5f06fe6a84a0baae63d2bf75835b8"
+    },
+    {
+      "code": "04",
+      "nameJa": "GHグリキンシルバー",
+      "name": "GHグリキンSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [
+        "4550133336850",
+        "4550133336898",
+        "4550133336935",
+        "4550133336973",
+        "4550133337017"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-ky-jig-ii-adel/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/sg_ky_jig/__icsFiles/afieldfile/2022/09/22/SG_KYJig2Adel_250g_GHGurikinSilver.jpg?rev=ebf086480e3340c2a2a81ba5ec061aff"
+    },
+    {
+      "code": "05",
+      "nameJa": "GHアカキンシルバー",
+      "name": "GH Red-Gold Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [
+        "4550133336867",
+        "4550133336904",
+        "4550133336942",
+        "4550133336980",
+        "4550133337024"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-ky-jig-ii-adel/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/sg_ky_jig/__icsFiles/afieldfile/2022/09/22/SG_KYJig2Adel_250g_GHAkakinSilver.jpg?rev=f74dbddc57694958b0d529600df89ad7"
+    },
+    {
+      "code": "06",
+      "nameJa": "ケイムラグローリアクションイカ",
+      "name": "Keimura (UV) Glow リアクションイカ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [
+        "4550133336874",
+        "4550133336911",
+        "4550133336959",
+        "4550133336997",
+        "4550133337031"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-ky-jig-ii-adel/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/sg_ky_jig/__icsFiles/afieldfile/2022/09/22/SG_KYJig2Adel_250g_KeimuraGlowReactionIka.jpg?rev=fa471af28e624f598f74b00bcb64ce63"
+    },
+    {
+      "code": "07",
+      "nameJa": "ケイムラグローブラックオイリー",
+      "name": "Keimura (UV) Glow Black オイリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [
+        "4550133336881",
+        "4550133336928",
+        "4550133336966",
+        "4550133337000",
+        "4550133337048"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-ky-jig-ii-adel/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/sg_ky_jig/__icsFiles/afieldfile/2022/09/22/SG_KYJig2Adel_250g_KeimuraGlowBlackOily.jpg?rev=5ff976e72cd84623bf197996a2bbd9f1"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/saltiga-ky-jig-ii-adel/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +230,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-579484bc2428"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/2de0vaw",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "非対称スリムロングボディ",
+      "pt": ""
+    },
+    {
+      "ja": "アデルホログラム",
+      "pt": ""
+    },
+    {
+      "ja": "大口径太軸ワイヤー採用",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "BREAK YOUR RECORD -夢を掴み獲れ- 「いつか、あの魚を。」アングラーの夢を叶えるために誕生したもの、「SALTIGA」。DAIWAオフショア最強の遺伝子を受け継ぎ、最新のテクノロジーで進化し続ける。 前提は、未知の大物との対峙。タックルとしての限界に挑み続け、あらゆる箇所の強度、使いやすく優位になる性能を追求する。ソルティガが課せられているのは、確実に夢の魚へと近づくタックルであるということ。その存在意義をかなえ続けることは、すなわちアングラーの夢がかなうこと。その信頼の性能は、世界中のアングラーの夢をサポートする。\n\n対ヒラマサ攻略スリムロングジグ 九州玄界灘で大政を獲るために開発されたKYジグ。 連日攻略され、クレバーになったヒラマサ相手にどのようにすれば口を使わせることができるか? ディープ、急流、ドテラ流しというアングラーにとって非常に過酷な状況下でも、一日を通して安定的なジャークを繰り出すにはどうすれば良いか? の2つの命題に応えるべく更にKYジグの細かい部分をブラッシュアップ。 より使いやすいスリムタイプのロングジグとしてアップデートさせたモデル。",
+    "pt": ""
   }
 }

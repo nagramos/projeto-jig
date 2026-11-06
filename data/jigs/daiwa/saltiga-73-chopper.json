@@ -3,15 +3,296 @@
   "slug": "saltiga-73-chopper",
   "manufacturer": "daiwa",
   "name": "SALTIGA 73 CHOPPER",
-  "nameJa": null,
+  "nameJa": "ソルティガ73チョッパー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 150,
+      "lengthMm": 157,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 165,
+      "widthMm": null,
+      "priceJpy": 1700
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 170,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 230,
+      "lengthMm": 177,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 260,
+      "lengthMm": 185,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 195,
+      "widthMm": null,
+      "priceJpy": 2700
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "MLブルピンゼブラグロー",
+      "name": "ML Blue-Pink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4550133643460",
+        "4550133643521",
+        "4550133643583",
+        "4550133643644",
+        "4550133643705",
+        "4550133643767"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-73-chopper/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/8kg3ks5_SALTIGA_73_CHOPPER/BLUEPIN-ZEBRA-GLOW_F.jpg?rev=560202869bd246048fa004060f455e04"
+    },
+    {
+      "code": "02",
+      "nameJa": "MLブルーチャートゼブラグロー",
+      "name": "ML Blue Chartreuse Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4550133643477",
+        "4550133643538",
+        "4550133643590",
+        "4550133643651",
+        "4550133643712",
+        "4550133643774"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-73-chopper/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/8kg3ks5_SALTIGA_73_CHOPPER/BLUE-CHART-ZEBRA-GLOW_F.jpg?rev=ea242772e2294942af28fe30c834ab6c"
+    },
+    {
+      "code": "03",
+      "nameJa": "MLアカキンゼブラグロー",
+      "name": "ML Red-Gold Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4550133643484",
+        "4550133643545",
+        "4550133643606",
+        "4550133643668",
+        "4550133643729",
+        "4550133643781"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-73-chopper/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/8kg3ks5_SALTIGA_73_CHOPPER/AKAKIN-ZEBRA-GLOW_B.jpg?rev=adc31a1dccc64b68a270799460c6e5ed"
+    },
+    {
+      "code": "04",
+      "nameJa": "MLケイムラパープル",
+      "name": "ML Keimura (UV) Purple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4550133643491",
+        "4550133643552",
+        "4550133643613",
+        "4550133643675",
+        "4550133643736",
+        "4550133643798"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-73-chopper/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/8kg3ks5_SALTIGA_73_CHOPPER/KEIMURA-PURPLE_B.jpg?rev=0ec43f3e20824b7886fd0175fd211ea2"
+    },
+    {
+      "code": "05",
+      "nameJa": "MLグローシルバー",
+      "name": "ML Glow Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4550133643507",
+        "4550133643569",
+        "4550133643620",
+        "4550133643682",
+        "4550133643743",
+        "4550133643804"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-73-chopper/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/8kg3ks5_SALTIGA_73_CHOPPER/GLOW-SILVER_B.jpg?rev=7bab90ab46ef4840b8b8c234bf125dc1"
+    },
+    {
+      "code": "06",
+      "nameJa": "MLグリーンゴールド",
+      "name": "ML Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4550133643514",
+        "4550133643576",
+        "4550133643637",
+        "4550133643699",
+        "4550133643750",
+        "4550133643811"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-73-chopper/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/8kg3ks5_SALTIGA_73_CHOPPER/GREEN-GOLD_F.jpg?rev=eaa8c5b2405145288c390b4044c6bce3"
+    },
+    {
+      "code": "07",
+      "nameJa": "MLゼブラオレンジグロー",
+      "name": "ML Zebra Orange Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4550133684814",
+        "4550133684845",
+        "4550133684876",
+        "4550133684906",
+        "4550133684937",
+        "4550133684968"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-73-chopper/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/8kg3ks5_SALTIGA_73_CHOPPER/tsuika/SALTIGA_73_CHOPPER_150G_ML_ZEBRA_ORANGE_GLOW_4550133684814.jpg?rev=8265210322aa4364b93392bc6c8ad44b"
+    },
+    {
+      "code": "08",
+      "nameJa": "MLゼブラブルーグロー",
+      "name": "ML Zebra Blue Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4550133684821",
+        "4550133684852",
+        "4550133684883",
+        "4550133684913",
+        "4550133684944",
+        "4550133684975"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-73-chopper/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/8kg3ks5_SALTIGA_73_CHOPPER/tsuika/SALTIGA_73_CHOPPER_150G_ML_ZEBRA_BLUE_GLOW_4550133684821.jpg?rev=5b46111171814f24a146ce4433a50168"
+    },
+    {
+      "code": "09",
+      "nameJa": "MLゼブラパープルグロー",
+      "name": "ML Zebra Pureple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200,
+        230,
+        260,
+        300
+      ],
+      "jan": [
+        "4550133684838",
+        "4550133684869",
+        "4550133684890",
+        "4550133684920",
+        "4550133684951",
+        "4550133684982"
+      ],
+      "image": "/images/jigs/daiwa/saltiga-73-chopper/009.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/001_product_photo/lure/002/8kg3ks5_SALTIGA_73_CHOPPER/tsuika/SALTIGA_73_CHOPPER_150G_ML_ZEBRA_PUREPLE_GLOW_4550133684838.jpg?rev=e7d6ab4b79894b249f51b11d8796f715"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/daiwa/saltiga-73-chopper/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +304,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-daiwa-5931a179a8ce"
-    ]
+    ],
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/8kg3ks5",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "フロント7:リア3のウエイトバランス",
+      "pt": ""
+    },
+    {
+      "ja": "理想的な斜めフラッシングフォールのための変則菱型形状",
+      "pt": ""
+    },
+    {
+      "ja": "ボックスで一目瞭然、デカ文字ウエイト表記",
+      "pt": ""
+    },
+    {
+      "ja": "清水テスター",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "フロント:リア=7:3のウエイトバランス&変則菱型断面構造のベイトジギング用メタルジグ。 少量のラインスラックジャークでも機敏に呼応。斜めにフラッシングしながらフォールすることで、クレバーなターゲットを狂わせ、バイトに持ちこむ。\n\n食い渋り時は、やる気のないターゲットの活性を上げ、強制的にバイトに持ち込ませるのが勝利のカギである。 しかし、金属の塊であるメタルジグにそれを演出させるのは、至難の業であるのは明白で、清水一成は、この命題と日々向き合っている。 清水一成は、考える。 食い渋り時でも本当に捕食しやすいベイトを演出できれば、ターゲットは口を使うのではないかと。 清水一成は、考える。 そこでのベイトは自然界での絶対的な弱者。 マストなのは、一度アタックを受けて瀕死のベイトの演出。 ここに今回のジグ造りのコンセプトの照準を合わせた。 瀕死のベイト・・・・・・ 考えてみる。 細かく体を震わせ、それでも懸命に尾を動かして、斜めにもがきながら沈んでいくが、逃げきれるすべもなく、下で待ち構えているターゲットに捕食されてしまう。 清水一成は、 ”この一連の動きをジグで表現するには、フラッシングしながら、斜めに落ちていくのが一番なのではないか” という考えに至った。 ”斜めフラッシングフォール” を具現化するために、 清水は、まず、自分のタックルボックスに山のようにある古いジグを見渡し、自分のイメージに合うような1本に目を付けた。そのジグは、今となっては、メーカーや作者もわからないようないわゆる”二軍”ジグだったのだが、清水の目には明確なイメージが沸きあがり、気が付けば、無心でそのジグを削り込んでいた。 原型もとどめないほど削りこまれたジグの断面は、”変則菱型”。ジグの両サイドには、左右の稜線からつながるメリハリのあるエッジが効かされている。これは少量のラインスラックジャークでも機敏に呼応させるのと同時に滞空時、フラッシングフォールをさせる狙いがある。 フラッシンングフォールさせつつ、斜めにフォールさせるため前後バランスは、このジグの場合フロント7:リア3。 偶然にも、上下の稜線の位置も様々な位置でテストした結果、腹側7:背中3という結果になった。 古くから73は、髪型の73分けや竿の73調子など清水の脳に刻み込まれたナンバー。刻み込まれたこの数字にこだわり必然的に導き出されたウエイトバランスが、このジグでは ”ハマった。” そして、ここにたぐいまれな 7:3に導かれたメタルジグ 73チョッパーが生まれた。",
+    "pt": ""
   }
 }

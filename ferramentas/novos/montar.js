@@ -47,7 +47,7 @@ export async function gravarModelo(m) {
       catch (e) { console.log(`   ! foto ${m.slug} ${code}: ${e.message}`); }
       await pausa(120);
     }
-    colors.push({ code, nameJa: c.nameJa || null, name: c.name || c.nameJa, nameReviewed: false, tags: c.tags || [], isNew: !!c.isNew,
+    colors.push({ code, nameJa: c.nameJa?.normalize('NFC') || null, name: c.name || c.nameJa, nameReviewed: false, tags: c.tags || [], isNew: !!c.isNew,
       weightsG: (c.weightsG?.length ? c.weightsG : todos).slice().sort((a, b) => a - b), image, sourceImage: c.fonte || c.image || null, jan: [] });
   }
   const galeria = [];
@@ -62,8 +62,8 @@ export async function gravarModelo(m) {
     category: 'metal-jig', status: velho?.status === 'reviewed' ? 'reviewed' : 'extracted',
     sizes: m.sizes.map(s => ({ weightG: s.weightG, lengthMm: s.lengthMm ?? null, widthMm: null, priceJpy: s.priceJpy ?? null })),
     variants: m.variants || [], colors,
-    features: (m.features || []).map(ja => ({ ja, pt: '' })),
-    description: { ja: m.description || '', pt: velho?.description?.pt || '' },
+    features: (m.features || []).map(ja => ({ ja: ja.normalize('NFC'), pt: '' })),
+    description: { ja: (m.description || '').normalize('NFC'), pt: velho?.description?.pt || '' },
     images: { main: colors.find(c => c.image)?.image || galeria[0] || null, gallery: galeria },
     videos: (m.videos || []).map(id => ({ provider: 'youtube', youtubeId: id, title: '', scope: 'model', lang: 'ja' })),
     links: { manufacturer: m.url, additional: m.urls || [], whereToBuy: [] },

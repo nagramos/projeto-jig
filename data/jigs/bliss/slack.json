@@ -1,0 +1,323 @@
+{
+  "id": "bliss/slack",
+  "slug": "slack",
+  "manufacturer": "bliss",
+  "name": "Slack",
+  "nameJa": "スラック",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": 142,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 152,
+      "widthMm": null,
+      "priceJpy": 2200
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 158,
+      "widthMm": null,
+      "priceJpy": 2400
+    },
+    {
+      "weightG": 170,
+      "lengthMm": 167,
+      "widthMm": null,
+      "priceJpy": 2600
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 175,
+      "widthMm": null,
+      "priceJpy": 2800
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "DS",
+      "nameJa": "ディーシルバー",
+      "name": "ディーシルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/0DS.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/DS.C.jpg",
+      "jan": []
+    },
+    {
+      "code": "DGS",
+      "nameJa": "ディーゴールドシルバー",
+      "name": "ディーゴールドシルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/DGS.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/DGS.C.jpg",
+      "jan": []
+    },
+    {
+      "code": "D20",
+      "nameJa": "ディーグリーンピンク",
+      "name": "ディーグリーンピンク",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/D20.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/D20.C.JPG",
+      "jan": []
+    },
+    {
+      "code": "RS1",
+      "nameJa": "ロックショアスペシャル グローエッジ",
+      "name": "ロックショアスペシャル グローエッジ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/RS1.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/RS1.C.JPG",
+      "jan": []
+    },
+    {
+      "code": "RS2",
+      "nameJa": "ロックショアスペシャル オールグローブルーバック",
+      "name": "ロックショアスペシャル オールグローブルーバック",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/RS2.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/RS2.C.JPG",
+      "jan": []
+    },
+    {
+      "code": "M11",
+      "nameJa": "マグマピンク",
+      "name": "マグマピンク",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/M11.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/m11.jpg",
+      "jan": []
+    },
+    {
+      "code": "MIW",
+      "nameJa": "マグマイワシ",
+      "name": "マグマイワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/MIW.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/miw.jpg",
+      "jan": []
+    },
+    {
+      "code": "MS",
+      "nameJa": "マグマシルバー",
+      "name": "マグマシルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/0MS.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/ms.jpg",
+      "jan": []
+    },
+    {
+      "code": "M21",
+      "nameJa": "マグマパイロット",
+      "name": "マグマパイロット",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/M21.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/m21.jpg",
+      "jan": []
+    },
+    {
+      "code": "MRG",
+      "nameJa": "マグマレッドゴールド",
+      "name": "マグマレッドゴールド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/MRG.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/mrg.jpg",
+      "jan": []
+    },
+    {
+      "code": "MBG",
+      "nameJa": "マグマブラックゴールド",
+      "name": "マグマブラックゴールド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/MBG.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/mbg.c.jpg",
+      "jan": []
+    },
+    {
+      "code": "M27",
+      "nameJa": "マグマゴールデンパイロット",
+      "name": "マグマゴールデンパイロット",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/M27.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/m27.c.jpg",
+      "jan": []
+    },
+    {
+      "code": "MGH",
+      "nameJa": "マグマグローヘッド",
+      "name": "マグマグローヘッド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/MGH.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/mgh.c.jpg",
+      "jan": []
+    },
+    {
+      "code": "TGL",
+      "nameJa": "オールグローホロ",
+      "name": "オールグローホロ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        170,
+        200
+      ],
+      "image": "/images/jigs/bliss/slack/TGL.webp",
+      "sourceImage": "https://www.blissjig.com/photo/slack/tgl.c.jpg",
+      "jan": []
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "近海用ショートタイプジグ「スラック」は、微妙に左右非対称ボディーのセンターバランスジグです。\nスラックを開発するにあたり、最も重視したのは「食わせの間での誘い」。\nジグの持つ機能として、ジャークとジャークの間の、最もジグまかせになる時に、高確率でバイトに持ち込む為のバランスとアクションにこだわって製作しました。\n左右に振り過ぎない引き方向への動きから、ジャーク後のテンションが抜けた状態に移行した時、横を向きユラユラフォールしたり、ヒラヒラとバックスライドしながら、魚にバイトさせる能力の高いジグです。\nこのジグの特長を生かすには、メリハリのある追わせと誘いを演出すること。それを行うことにより、ジグを追ってきても食わなかったであろう魚をバイトに持ち込むことが可能になりました。\n【基本的かつ効果的な使い方】\n早巻きで魚を引きつけた後、手元で大きく2,3回ラインスラックを出しながらシャクってバイトを誘います。ラインスラックを利用してジグをチョンと動かしたり、ユラユラフォールさせたりヒラヒラっとバックスライドさせます。この時にバイトが集中することが多い。\n追わせの距離や、食わせの誘いを入れる間合いは状況により変化します。状況を読み、追わせと食わせの誘いを上手く演出することが、好釣果を得るポイントになります。\nテスト釣行時には最も不利な釣り座でもバイトが集中し、ポテンシャルの高さを実証しました。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/bliss/slack/0DS.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.blissjig.com/photo/slack/slack.html",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-06",
+  "source": {
+    "reader": "novos/bliss",
+    "url": "https://www.blissjig.com/photo/slack/slack.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  }
+}

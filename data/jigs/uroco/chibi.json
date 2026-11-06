@@ -6,12 +6,326 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "ウロコシルバー",
+      "name": "ウロコシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "002G",
+      "nameJa": "ピンクシルバー/グローベリー",
+      "name": "ピンクシルバー/グローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "003G",
+      "nameJa": "イワシ/グローベリー",
+      "name": "イワシ/グローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/003.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "004G",
+      "nameJa": "アカキン/グローベリー",
+      "name": "アカキン/グローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/004.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "005",
+      "nameJa": "グリーンゴールド",
+      "name": "グリーンゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/005.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "006G",
+      "nameJa": "ウロコシルバー/ゼブラグロー",
+      "name": "ウロコシルバー/ゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/006.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "007G",
+      "nameJa": "ピンクゴールド/ゼブラグロー",
+      "name": "ピンクゴールド/ゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/007.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "008G",
+      "nameJa": "ブルピン/ゼブラグロー",
+      "name": "ブルピン/ゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/008.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "009G",
+      "nameJa": "カニコパー/ゼブラグロー",
+      "name": "カニコパー/ゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/009.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "010G",
+      "nameJa": "シルバーダブル/エンドグロー",
+      "name": "シルバーダブル/エンドグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/010.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "011UV",
+      "nameJa": "アルミシルバー/ケイムラコート",
+      "name": "アルミシルバー/ケイムラコート",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/011.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "012G",
+      "nameJa": "グロースクイッド/フルグロー&クリアホロ",
+      "name": "グロースクイッド/フルグロー&クリアホロ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/012.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "201GUV",
+      "nameJa": "アルミ/イワシ/ケイムラコート",
+      "name": "アルミ/イワシ/ケイムラコート",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/013.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "202GUV",
+      "nameJa": "アルミ/アジ/ケイムラコート",
+      "name": "アルミ/アジ/ケイムラコート",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/014.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "203GUV",
+      "nameJa": "アルミ/サバ/ケイムラコート",
+      "name": "アルミ/サバ/ケイムラコート",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/015.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "204GUV",
+      "nameJa": "アルミ/アカキン&グリーン/ケイムラコート",
+      "name": "アルミ/アカキン&グリーン/ケイムラコート",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi/016.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/uroco/chibi/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -20,7 +334,8 @@
     "additional": [
       "https://urocolure.com/wp-content/uploads/2026/03/CHIBI-PRICE-PDF-2025.12.26.pdf"
     ],
-    "whereToBuy": []
+    "whereToBuy": [],
+    "orderSheetPdf": "https://urocolure.com/wp-content/uploads/2026/03/CHIBI-PRICE-PDF-2025.12.26.pdf"
   },
   "howToFish": {
     "pt": ""
@@ -30,6 +345,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-uroco-3f81eab9078a"
-    ]
+    ],
+    "reader": "uroco-ficha-pdf",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
   }
 }

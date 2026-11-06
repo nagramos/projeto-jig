@@ -6,12 +6,168 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 90,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1550
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001UV",
+      "nameJa": "メッキシルバー",
+      "name": "メッキシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/urocoro-jig-blade-tune/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "002G",
+      "nameJa": "レッドグローエッジ",
+      "name": "レッドグローエッジ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/urocoro-jig-blade-tune/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "006UV",
+      "nameJa": "ブルーピンク",
+      "name": "ブルーピンク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/urocoro-jig-blade-tune/003.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "007G",
+      "nameJa": "アカキン/グローベリー",
+      "name": "アカキン/グローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/urocoro-jig-blade-tune/004.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "008",
+      "nameJa": "ミドキン/オレンジベリー",
+      "name": "ミドキン/オレンジベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/urocoro-jig-blade-tune/005.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "009GUV",
+      "nameJa": "チャートシルバー",
+      "name": "チャートシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/urocoro-jig-blade-tune/006.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "010G",
+      "nameJa": "フルグロー",
+      "name": "フルグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/urocoro-jig-blade-tune/007.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "011G",
+      "nameJa": "コットンピンク",
+      "name": "コットンピンク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/urocoro-jig-blade-tune/008.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/uroco/urocoro-jig-blade-tune/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -20,7 +176,8 @@
     "additional": [
       "https://urocolure.com/wp-content/uploads/2026/04/UROCORO-JIG-BLADE-TUNE-PRICE-PDF-2026.04.14.pdf"
     ],
-    "whereToBuy": []
+    "whereToBuy": [],
+    "orderSheetPdf": "https://urocolure.com/wp-content/uploads/2026/04/UROCORO-JIG-BLADE-TUNE-PRICE-PDF-2026.04.14.pdf"
   },
   "howToFish": {
     "pt": ""
@@ -30,6 +187,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-uroco-8cf0615bda59"
-    ]
+    ],
+    "reader": "uroco-ficha-pdf",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
   }
 }

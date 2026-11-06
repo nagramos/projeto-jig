@@ -6,12 +6,128 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "247G",
+      "nameJa": "ブルピン/FHグロー",
+      "name": "ブルピン/FHグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi-hiroto-models/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "248G",
+      "nameJa": "緑金パープル/FHグロー",
+      "name": "緑金パープル/FHグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi-hiroto-models/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "249G",
+      "nameJa": "チャートオレンジ/Zグロー",
+      "name": "チャートオレンジ/Zグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi-hiroto-models/003.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "250G",
+      "nameJa": "パープルゼブラ/フルグロー",
+      "name": "パープルゼブラ/フルグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi-hiroto-models/004.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "251G",
+      "nameJa": "BKスモーク/グローエンド",
+      "name": "BKスモーク/グローエンド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/chibi-hiroto-models/005.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/uroco/chibi-hiroto-models/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -20,7 +136,8 @@
     "additional": [
       "https://urocolure.com/wp-content/uploads/2026/03/CHIBI-HIROTO-MODELS-PRICE-PDF-2025.12.26.pdf"
     ],
-    "whereToBuy": []
+    "whereToBuy": [],
+    "orderSheetPdf": "https://urocolure.com/wp-content/uploads/2026/03/CHIBI-HIROTO-MODELS-PRICE-PDF-2025.12.26.pdf"
   },
   "howToFish": {
     "pt": ""
@@ -30,6 +147,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-uroco-ec8497c8174b"
-    ]
+    ],
+    "reader": "uroco-ficha-pdf",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
   }
 }

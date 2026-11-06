@@ -6,12 +6,164 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 210,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "257G",
+      "nameJa": "ゴールド/グローピンクエッジ",
+      "name": "ゴールド/グローピンクエッジ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short-hiroto-models/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "258G",
+      "nameJa": "ダブルハーフグロー",
+      "name": "ダブルハーフグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short-hiroto-models/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "247G",
+      "nameJa": "ブルピン/FHグロー",
+      "name": "ブルピン/FHグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short-hiroto-models/003.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "248G",
+      "nameJa": "緑金パープル/FHグロー",
+      "name": "緑金パープル/FHグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short-hiroto-models/004.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "249G",
+      "nameJa": "チャートオレンジ/Zグロー",
+      "name": "チャートオレンジ/Zグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short-hiroto-models/005.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "250G",
+      "nameJa": "パープルゼブラ/フルグロー",
+      "name": "パープルゼブラ/フルグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short-hiroto-models/006.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "251G",
+      "nameJa": "BKスモーク/グローエンド",
+      "name": "BKスモーク/グローエンド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short-hiroto-models/007.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/uroco/short-hiroto-models/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -20,7 +172,8 @@
     "additional": [
       "https://urocolure.com/wp-content/uploads/2026/03/SHORT-HIROTO-MODELS-PRICE-PDF-2026.02.17.pdf"
     ],
-    "whereToBuy": []
+    "whereToBuy": [],
+    "orderSheetPdf": "https://urocolure.com/wp-content/uploads/2026/03/SHORT-HIROTO-MODELS-PRICE-PDF-2026.02.17.pdf"
   },
   "howToFish": {
     "pt": ""
@@ -30,6 +183,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-uroco-c68f302d1293"
-    ]
+    ],
+    "reader": "uroco-ficha-pdf",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
   }
 }

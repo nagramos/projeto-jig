@@ -6,12 +6,92 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "234GUV",
+      "nameJa": "メロウド/パープルベリー/ケイムラコート",
+      "name": "メロウド/パープルベリー/ケイムラコート",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-ibic/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "235GUV",
+      "nameJa": "イワシ/スモークベリー/ケイムラコート",
+      "name": "イワシ/スモークベリー/ケイムラコート",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-ibic/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "236GUV",
+      "nameJa": "アカキン/パープルベリー/ケイムラコート",
+      "name": "アカキン/パープルベリー/ケイムラコート",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-ibic/003.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/uroco/original-ibic/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -20,7 +100,8 @@
     "additional": [
       "https://urocolure.com/wp-content/uploads/2026/03/ORIGINAL-IBIC-COLORS-PRICE-PDF-2026.02.12.pdf"
     ],
-    "whereToBuy": []
+    "whereToBuy": [],
+    "orderSheetPdf": "https://urocolure.com/wp-content/uploads/2026/03/ORIGINAL-IBIC-COLORS-PRICE-PDF-2026.02.12.pdf"
   },
   "howToFish": {
     "pt": ""
@@ -30,6 +111,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-uroco-af1bdddbdb0c"
-    ]
+    ],
+    "reader": "uroco-ficha-pdf",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
   }
 }

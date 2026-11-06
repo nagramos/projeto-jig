@@ -6,10 +6,90 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2200
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2400
+    },
+    {
+      "weightG": 210,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2600
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "259G",
+      "nameJa": "Pホワイトパープル/DHG",
+      "name": "Pホワイトパープル/DHG",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "260G",
+      "nameJa": "パープルゴールド/DHG",
+      "name": "パープルゴールド/DHG",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "261G",
+      "nameJa": "Dブルーエッジ/DHG",
+      "name": "Dブルーエッジ/DHG",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
@@ -20,7 +100,8 @@
     "additional": [
       "https://urocolure.com/wp-content/uploads/2026/03/SHORT-HIROTO-10TH-PRICE-PDF-2026.02.15.pdf"
     ],
-    "whereToBuy": []
+    "whereToBuy": [],
+    "orderSheetPdf": "https://urocolure.com/wp-content/uploads/2026/03/SHORT-HIROTO-10TH-PRICE-PDF-2026.02.15.pdf"
   },
   "howToFish": {
     "pt": ""
@@ -30,6 +111,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-uroco-c07335a65f3b"
-    ]
+    ],
+    "reader": "uroco-ficha-pdf",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
   }
 }

@@ -6,12 +6,120 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 350,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "011",
+      "nameJa": "アルミシルバー",
+      "name": "アルミシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-aluminum/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "012G",
+      "nameJa": "アルミシルバー/グローヘッド",
+      "name": "アルミシルバー/グローヘッド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-aluminum/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "013GUV",
+      "nameJa": "アルミシルバー/ゼブラグローティップ/ケイムラコート",
+      "name": "アルミシルバー/ゼブラグローティップ/ケイムラコート",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-aluminum/003.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "014GUV",
+      "nameJa": "アルミシルバー/ダブルエンドグロー/ケイムラコート",
+      "name": "アルミシルバー/ダブルエンドグロー/ケイムラコート",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-aluminum/004.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/uroco/original-aluminum/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -20,7 +128,8 @@
     "additional": [
       "https://urocolure.com/wp-content/uploads/2026/03/ORIGINAL-ALUMINUM-PRICE-PDF-2026.02.15.pdf"
     ],
-    "whereToBuy": []
+    "whereToBuy": [],
+    "orderSheetPdf": "https://urocolure.com/wp-content/uploads/2026/03/ORIGINAL-ALUMINUM-PRICE-PDF-2026.02.15.pdf"
   },
   "howToFish": {
     "pt": ""
@@ -30,6 +139,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-uroco-4ccd222b1f9d"
-    ]
+    ],
+    "reader": "uroco-ficha-pdf",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
   }
 }

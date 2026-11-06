@@ -6,12 +6,196 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 350,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 450,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "506UVZ",
+      "nameJa": "シェルシルバーUVゼブラ/フルグロー",
+      "name": "シェルシルバーUVゼブラ/フルグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-zebra-uv/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "507UVZ",
+      "nameJa": "ピンクチャートシェルUVゼブラ",
+      "name": "ピンクチャートシェルUVゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-zebra-uv/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "508UVZ",
+      "nameJa": "レッドバックシェルUVゼブラ",
+      "name": "レッドバックシェルUVゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-zebra-uv/003.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "501UVZ",
+      "nameJa": "アルミイワシUVゼブラ/ブルーグローティップ",
+      "name": "アルミイワシUVゼブラ/ブルーグローティップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-zebra-uv/004.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "502UVZ",
+      "nameJa": "ホロサンマUVゼブラ/ブルーグローティップ",
+      "name": "ホロサンマUVゼブラ/ブルーグローティップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-zebra-uv/005.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "503UVZ",
+      "nameJa": "ホロサバUVゼブラ/ブルーグローティップ",
+      "name": "ホロサバUVゼブラ/ブルーグローティップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-zebra-uv/006.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "504UVZ",
+      "nameJa": "ホロカマスUVゼブラ/ブルーグローティップ",
+      "name": "ホロカマスUVゼブラ/ブルーグローティップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-zebra-uv/007.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "505UVZ",
+      "nameJa": "ブルピンUVゼブラ/ブルーグローティップ",
+      "name": "ブルピンUVゼブラ/ブルーグローティップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-zebra-uv/008.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/uroco/original-zebra-uv/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -20,7 +204,8 @@
     "additional": [
       "https://urocolure.com/wp-content/uploads/2026/03/ORIGINAL-ZEBRA-UV-PRICE-PDF-2026.02.13.pdf"
     ],
-    "whereToBuy": []
+    "whereToBuy": [],
+    "orderSheetPdf": "https://urocolure.com/wp-content/uploads/2026/03/ORIGINAL-ZEBRA-UV-PRICE-PDF-2026.02.13.pdf"
   },
   "howToFish": {
     "pt": ""
@@ -30,6 +215,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-uroco-60f6d070dc7b"
-    ]
+    ],
+    "reader": "uroco-ficha-pdf",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
   }
 }

@@ -6,12 +6,234 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2850
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3100
+    },
+    {
+      "weightG": 350,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3350
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3600
+    },
+    {
+      "weightG": 450,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3850
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "ウロコシルバー",
+      "name": "ウロコシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-250up/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "002",
+      "nameJa": "ブルピン",
+      "name": "ブルピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-250up/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "003G",
+      "nameJa": "アカキン/グローベリー",
+      "name": "アカキン/グローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-250up/003.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "004",
+      "nameJa": "グリーンゴールド",
+      "name": "グリーンゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-250up/004.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "005G",
+      "nameJa": "ウロコシルバー/ゼブラグロー",
+      "name": "ウロコシルバー/ゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-250up/005.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "006G",
+      "nameJa": "ピンクゴールド/ゼブラグロー",
+      "name": "ピンクゴールド/ゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-250up/006.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "007G",
+      "nameJa": "ブルピン/ゼブラグロー",
+      "name": "ブルピン/ゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-250up/007.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "008G",
+      "nameJa": "シルバー/ダブルエンドグロー",
+      "name": "シルバー/ダブルエンドグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-250up/008.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "101G",
+      "nameJa": "レッド/グロードット",
+      "name": "レッド/グロードット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-250up/009.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "102G",
+      "nameJa": "パープル/グロードット",
+      "name": "パープル/グロードット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        250,
+        300,
+        350,
+        400,
+        450
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/original-250up/010.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/uroco/original-250up/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -20,7 +242,8 @@
     "additional": [
       "https://urocolure.com/wp-content/uploads/2026/03/ORIGINAL-250UP-PRICE-PDF-2026.02.10.pdf"
     ],
-    "whereToBuy": []
+    "whereToBuy": [],
+    "orderSheetPdf": "https://urocolure.com/wp-content/uploads/2026/03/ORIGINAL-250UP-PRICE-PDF-2026.02.10.pdf"
   },
   "howToFish": {
     "pt": ""
@@ -30,6 +253,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-uroco-da6120daa891"
-    ]
+    ],
+    "reader": "uroco-ficha-pdf",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
   }
 }

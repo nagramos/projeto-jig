@@ -6,12 +6,218 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 210,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "ウロコシルバー",
+      "name": "ウロコシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "002G",
+      "nameJa": "アカキン/グローベリー",
+      "name": "アカキン/グローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "003G",
+      "nameJa": "ミドキン/グローティップ",
+      "name": "ミドキン/グローティップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short/003.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "004G",
+      "nameJa": "シルバー/ゼブラグロー",
+      "name": "シルバー/ゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short/004.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "005G",
+      "nameJa": "ピンクゴールド/ゼブラグロー",
+      "name": "ピンクゴールド/ゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short/005.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "006G",
+      "nameJa": "ブルピン/ダブルエンドグロー",
+      "name": "ブルピン/ダブルエンドグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short/006.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "007G",
+      "nameJa": "シルバー/ダブルエンドグロー",
+      "name": "シルバー/ダブルエンドグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short/007.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "008G",
+      "nameJa": "イワシ/グローティップ",
+      "name": "イワシ/グローティップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short/008.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "009G",
+      "nameJa": "金イワシ/グローベリー",
+      "name": "金イワシ/グローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short/009.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "010G",
+      "nameJa": "スクイッドグロー",
+      "name": "スクイッドグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short/010.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/uroco/short/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -20,7 +226,8 @@
     "additional": [
       "https://urocolure.com/wp-content/uploads/2026/03/SHORT-PRICE-PDF-2025.02.17.pdf"
     ],
-    "whereToBuy": []
+    "whereToBuy": [],
+    "orderSheetPdf": "https://urocolure.com/wp-content/uploads/2026/03/SHORT-PRICE-PDF-2025.02.17.pdf"
   },
   "howToFish": {
     "pt": ""
@@ -30,6 +237,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-uroco-304cf2def547"
-    ]
+    ],
+    "reader": "uroco-ficha-pdf",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
   }
 }

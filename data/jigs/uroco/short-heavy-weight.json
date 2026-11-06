@@ -6,12 +6,117 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 240,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 270,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": "ウロコシルバー",
+      "name": "ウロコシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short-heavy-weight/001.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "003G",
+      "nameJa": "ミドキン/グローティップ",
+      "name": "ミドキン/グローティップ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short-heavy-weight/002.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "004G",
+      "nameJa": "シルバー/ゼブラグロー",
+      "name": "シルバー/ゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short-heavy-weight/003.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "006G",
+      "nameJa": "ブルピン/ダブルエンドグロー",
+      "name": "ブルピン/ダブルエンドグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short-heavy-weight/004.webp",
+      "sourceImage": null
+    },
+    {
+      "code": "011G",
+      "nameJa": "フルグロー",
+      "name": "フルグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        240,
+        270,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/uroco/short-heavy-weight/005.webp",
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/uroco/short-heavy-weight/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -20,7 +125,8 @@
     "additional": [
       "https://urocolure.com/wp-content/uploads/2026/03/SHORT-PROPER-HEAVY-PRICE-PDF-2026.02.25.pdf"
     ],
-    "whereToBuy": []
+    "whereToBuy": [],
+    "orderSheetPdf": "https://urocolure.com/wp-content/uploads/2026/03/SHORT-PROPER-HEAVY-PRICE-PDF-2026.02.25.pdf"
   },
   "howToFish": {
     "pt": ""
@@ -30,6 +136,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-uroco-e8769a098a9a"
-    ]
+    ],
+    "reader": "uroco-ficha-pdf",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
   }
 }

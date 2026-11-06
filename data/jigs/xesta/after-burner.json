@@ -6,12 +6,143 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "140",
+      "nameJa": "KSH ケイムラシラス",
+      "name": "KSH ケイムラシラス",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/xesta/after-burner/001.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/ab_140.jpg"
+    },
+    {
+      "code": "29",
+      "nameJa": "KPIW ケイムラピンクイワシ",
+      "name": "KPIW ケイムラピンクイワシ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/xesta/after-burner/002.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/ab_29.jpg"
+    },
+    {
+      "code": "39",
+      "nameJa": "KBPS ケイムラブルピン",
+      "name": "KBPS ケイムラブルピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/xesta/after-burner/003.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/ab_39.jpg"
+    },
+    {
+      "code": "134",
+      "nameJa": "RGDL アカキングローベリー",
+      "name": "RGDL アカキングローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/xesta/after-burner/004.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/ab_134.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "GGD グリーンゴールド",
+      "name": "GGD グリーンゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/xesta/after-burner/005.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/ab_11.jpg"
+    },
+    {
+      "code": "26",
+      "nameJa": "IKAG イカナゴ",
+      "name": "IKAG イカナゴ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/xesta/after-burner/006.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/ab_26.jpg"
+    },
+    {
+      "code": "146",
+      "nameJa": "REIW リアルマイワシ",
+      "name": "REIW リアルマイワシ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/xesta/after-burner/007.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/09/ab_146.jpeg"
+    },
+    {
+      "code": "70",
+      "nameJa": "SE セグロ",
+      "name": "SE セグロ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/xesta/after-burner/008.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/ab_70.jpg"
+    },
+    {
+      "code": "117",
+      "nameJa": "KZL ケイムラゼブラグロー",
+      "name": "KZL ケイムラゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/xesta/after-burner/009.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/ab_117.jpg"
+    },
+    {
+      "code": "151",
+      "nameJa": "CHCCL チャートコットンキャンディグローベリー",
+      "name": "CHCCL チャートコットンキャンディグローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/xesta/after-burner/010.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/ab_151.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/after-burner/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -28,6 +159,9 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-05dc260d7fb8"
-    ]
-  }
+    ],
+    "reader": "manual (fotos da página)",
+    "fetchedAt": "2026-11-06"
+  },
+  "notes": "A página oficial não informa os pesos."
 }

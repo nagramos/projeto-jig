@@ -6,32 +6,209 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
+    {
+      "weightG": 0.6,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 0.8,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 1,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 1.5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 2,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
     {
       "weightG": 5,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 650
     },
     {
       "weightG": 7,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 650
     },
     {
       "weightG": 10,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 650
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "キラキラベイト",
+      "name": "キラキラベイト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.6,
+        0.8,
+        1,
+        1.5,
+        2,
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "02",
+      "nameJa": "キラキラシラス",
+      "name": "キラキラシラス",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.6,
+        0.8,
+        1,
+        1.5,
+        2,
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルピンラメ",
+      "name": "ブルピンラメ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.6,
+        0.8,
+        1,
+        1.5,
+        2,
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキンラメ",
+      "name": "アカキンラメ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.6,
+        0.8,
+        1,
+        1.5,
+        2,
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "05",
+      "nameJa": "チャートスポットグロー",
+      "name": "チャートスポットグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.6,
+        0.8,
+        1,
+        1.5,
+        2,
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "06",
+      "nameJa": "キンアジゴ",
+      "name": "キンアジゴ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.6,
+        0.8,
+        1,
+        1.5,
+        2,
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/rudies/gyoshi-metal/g01.webp",
+    "gallery": [
+      "/images/jigs/rudies/gyoshi-metal/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -49,6 +226,8 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-rudies-980da6b067"
-    ]
+    ],
+    "reader": "rudies-manual (fichas em imagem)",
+    "fetchedAt": "2026-11-06"
   }
 }

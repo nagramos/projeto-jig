@@ -6,15 +6,122 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "リアル魚鱗ブルーイワシ網目夜光",
+      "name": "リアル魚鱗Blue Sardine 網目Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS437-1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ケイムラブルピンイワシ",
+      "name": "Keimura (UV) Blue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS437-2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ケイムラアカキン",
+      "name": "Keimura (UV) Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS437-3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラミドキン",
+      "name": "Keimura (UV) ミドキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS437-4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "シルバー青夜光ゼブラ",
+      "name": "Silver 青Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS437-5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "アカキン夜光ゼブラ",
+      "name": "Red-Gold Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin/006.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS437-6.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "ケイムラピンクキャンディ",
+      "name": "Keimura (UV) Pink Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin/007.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS437-7.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-sawara-supin/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "XrcrkJDAl1g",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "LUd7QzMplEM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.hayabusa.co.jp/hayabusa/products/FS437/",
     "additional": [],
@@ -23,11 +130,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-0a687a1f5095"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS437/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ホログラムブレードとフックは本体カラーに合わせたカラーを採用。",
+      "pt": ""
+    },
+    {
+      "ja": "塩嚙みに強く、回転が落ちにくいローリングスイベルを採用。",
+      "pt": ""
+    },
+    {
+      "ja": "カラー1の「リアル魚鱗ブルーイワシ網目夜光」は鱗の隙間が光る網目グロー仕様。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "全国で流行中のサワラキャスティングに特化したメタルジグが、ついにジャックアイシリーズから登場! ただ巻きでかんたんにアピールできるのはもちろん、長時間の使用でも疲れない引き抵抗の軽さを実現。 マイクロベイトパターンにマッチした「ブレードサイズ」&「全長設計」に加え、「低重心」&「スリムボディ」によりレンジキープ力も抜群。 また、サワラへのフッキングに特化し、大型が掛かった際にも安心の強靭太軸フックを採用。 使いやすさと実釣性能を極限まで追求した、サワラ専用メタルジグの登場です。 特集ページも公開中!",
+    "pt": ""
   }
 }

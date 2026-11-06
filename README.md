@@ -65,12 +65,20 @@ genérico de `ferramentas/lib/generico.js`, que entende tabelas de especificaç�
 com o nome no `alt`, no `title` ou numa legenda. A tradução automática dos nomes das cores fica em
 `ferramentas/lib/cores.js`.
 
-Ainda sem leitor automático:
+Leitores especiais (fora de `npm run ler`):
 
-- **Shimano**: o site bloqueia acessos vindos de servidores na nuvem; rodar pelo seu computador.
-- **Uroco** e **Seafloor Control**: cores, pesos e preços estão só em imagens (PDF/figuras).
-- **Bozles**: o site monta a página com JavaScript (Square Online).
-- **IMA** e **Rudies**: as páginas não trazem as especificações em texto.
+- `python3 ferramentas/ler-fichas-uroco.py <pasta-dos-pdfs>`: Uroco, lê as fichas de pedido em PDF
+  com OCR (precisa de `tesseract-ocr` e `tesseract-ocr-jpn`); correções em `ferramentas/correcoes-uroco.json`.
+- `python3 ferramentas/ler-seafloor.py <pasta-dos-html>`: Seafloor Control, lê as imagens do site com OCR;
+  correções em `ferramentas/correcoes-seafloor.json`.
+- `node ferramentas/ler-bozles.cjs`, `node ferramentas/ler-ima.cjs` e
+  `node ferramentas/ler-tabelas-navegador.cjs <fabricante/modelo>`: sites que só mostram os dados depois
+  de carregar o JavaScript; usam o Playwright com o Chromium.
+
+Ainda sem dados:
+
+- **Shimano** (43): o site bloqueia acessos vindos de servidores na nuvem; rodar pelo seu computador.
+- **Xesta After Burner**: a página não traz pesos nem cores.
 
 Quando a página mostra várias cores numa imagem só, as fotos entram em `images.gallery`
 e aparecem na página do jig como "Fotos das cores".

@@ -6,12 +6,104 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ケイムラブルーイワシ",
+      "name": "Keimura (UV) Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-makinomii/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS432-1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ケイムラピンクイワシ",
+      "name": "Keimura (UV) Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-makinomii/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS432-2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ケイムラブルピンイワシ",
+      "name": "Keimura (UV) Blue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-makinomii/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS432-3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラアカキンブルーグローベリー",
+      "name": "Keimura (UV) Red-Gold Blue Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-makinomii/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS432-4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "ケイムラミドキンブルーグローベリー",
+      "name": "Keimura (UV) ミドキンBlue Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-makinomii/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS432-5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "ケイムラアカミドキンブルーグローベリー",
+      "name": "Keimura (UV) アカミドキンBlue Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-makinomii/006.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS432-6.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "シルバーブルーグローゼブラ",
+      "name": "Silver Blue Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/hayabusa/jack-eye-makinomii/007.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS432-7.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-makinomii/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +115,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-569e0eec02f1"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS432/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ブレードにホログラムシートを貼り付けることで、フラッシング効果を向上させています。",
+      "pt": ""
+    },
+    {
+      "ja": "ダート後はわずかにロールしながら水平フォールし、瀕死のベイトフィッシュを演出。スモールベイトを捕食するターゲットを魅了します。",
+      "pt": ""
+    },
+    {
+      "ja": "フロントにホロフラッシュ仕様のイサキ鈎、リアに太軸のチヌ鈎を標準装備で即使用可能。",
+      "pt": ""
+    },
+    {
+      "ja": "左右で異なるフラッシングを演出する。瞬間的な視覚変化により、リアクション的にターゲットのスイッチをいれます。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "スモールサイズにこだわり、ボディサイズを極限まで抑えた丸呑みサイズのスーパーライト専用ジグです。ホログラムスピンブレードを装着したことにより、フラッシングと波動でターゲットを魅了するハイアピールモデルです。真鯛や小型青物、根魚を狙う際に特に有効 です。",
+    "pt": ""
   }
 }

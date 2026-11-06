@@ -23,6 +23,12 @@ export function lerPagina(html) {
   const fotos = new Map();
   for (const m of h.matchAll(/<img src="([^"]+)" alt="(\d+)[.,．、]\s*[^"]*"/g)) if (!fotos.has(m[2])) fotos.set(m[2], m[1]);
   for (const it of itens) it.image = fotos.get(String(numero(it.code))) || null;
+  // tabela vazia no site: as cores saem das legendas das fotos ("1.ケイムラブルーイワシ")
+  if (!itens.length) {
+    for (const m of h.matchAll(/<img src="([^"]+)" alt="(\d+)[.,．、]\s*([^"]+)"/g)) {
+      if (!itens.some(it => it.code === m[2])) itens.push({ code: m[2], nameJa: limpar(m[3]), image: m[1], weightsG: [] });
+    }
+  }
   const colors = montarCores(itens, sizes.map(s => s.weightG)).map(c => ({ ...c, code: String(c.code).padStart(2, '0') }));
 
   const description = [...h.matchAll(/class="contentText01"[^>]*>([\s\S]*?)<\/(?:p|div)>/g)].map(m => limpar(m[1])).filter(Boolean).join('\n\n');

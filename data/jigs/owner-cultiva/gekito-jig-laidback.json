@@ -6,53 +6,307 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 50,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 65,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 85,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 100,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 115,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 130,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 150,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1250
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ピンク",
+      "name": "ピンク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331169"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "02",
+      "nameJa": "ネイビー",
+      "name": "ネイビー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331176"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルピン",
+      "name": "ブルピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331183"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "10",
+      "nameJa": "ピンクグロー",
+      "name": "ピンクグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331190"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "13",
+      "nameJa": "シルバー",
+      "name": "シルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331206"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "14",
+      "nameJa": "イカ金",
+      "name": "イカ金",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331213"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "18",
+      "nameJa": "スローゼブラ",
+      "name": "スローゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331220"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "39",
+      "nameJa": "ブルピンゼブラ",
+      "name": "ブルピンゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331237"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "51",
+      "nameJa": "タイドグリーングロー",
+      "name": "タイドグリーングロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331244"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "52",
+      "nameJa": "リアルクリアベイト",
+      "name": "リアルクリアベイト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331251"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "58",
+      "nameJa": "カンパチゼブラ",
+      "name": "カンパチゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331862"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "59",
+      "nameJa": "ガーデン",
+      "name": "ガーデン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331879"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "60",
+      "nameJa": "アフロキャンディ",
+      "name": "アフロキャンディ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873331886"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "61",
+      "nameJa": "ピンクいわしグロー",
+      "name": "ピンクいわしグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873334412"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "62",
+      "nameJa": "サンセットグロー",
+      "name": "サンセットグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873334429"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "63",
+      "nameJa": "忍",
+      "name": "忍",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873334436"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "64",
+      "nameJa": "稚魚",
+      "name": "稚魚",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "jan": [
+        "4953873334443"
+      ],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
@@ -78,6 +332,8 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-owner-c4270116a5ef"
-    ]
+    ],
+    "reader": "tabelas-navegador",
+    "fetchedAt": "2026-11-06"
   }
 }

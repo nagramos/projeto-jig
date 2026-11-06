@@ -6,47 +6,392 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 15,
-      "lengthMm": null,
+      "lengthMm": 77,
       "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 20,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 25,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 30,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 40,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 50,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 880
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "22",
+      "nameJa": "ピンクD",
+      "name": "ピンクD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274008"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "23",
+      "nameJa": "イワシ",
+      "name": "イワシ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274015"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "24",
+      "nameJa": "ブルピンD",
+      "name": "ブルピンD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274022"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "25",
+      "nameJa": "イカ金D",
+      "name": "イカ金D",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274039"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "26",
+      "nameJa": "グロピンゼブラ",
+      "name": "グロピンゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274046"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "27",
+      "nameJa": "ヒラメゴールド",
+      "name": "ヒラメゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274053"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "28",
+      "nameJa": "ゼブラキャンディー",
+      "name": "ゼブラキャンディー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274060"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "29",
+      "nameJa": "ピンクイワシ",
+      "name": "ピンクイワシ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274077"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "35",
+      "nameJa": "きびなごいわし",
+      "name": "きびなごいわし",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274848"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "41",
+      "nameJa": "湾岸ゼブラ",
+      "name": "湾岸ゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274855"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "46",
+      "nameJa": "居つきトウゴロ",
+      "name": "居つきトウゴロ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274862"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "47",
+      "nameJa": "発光ケイムラ鱚サーフ",
+      "name": "発光ケイムラ鱚サーフ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274879"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "61",
+      "nameJa": "ピンクいわしグロー",
+      "name": "ピンクいわしグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873333767"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "62",
+      "nameJa": "サンセットグロー",
+      "name": "サンセットグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873333774"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "63",
+      "nameJa": "忍",
+      "name": "忍",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873333781"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "64",
+      "nameJa": "稚魚",
+      "name": "稚魚",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873333798"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "75",
+      "nameJa": "ブルーバック半ゼブラ",
+      "name": "ブルーバック半ゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274404"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "76",
+      "nameJa": "チャートバック半ゼブラ",
+      "name": "チャートバック半ゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274411"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "77",
+      "nameJa": "スモークゼブラグロー",
+      "name": "スモークゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274428"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "78",
+      "nameJa": "レッドゼブラグロー",
+      "name": "レッドゼブラグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274435"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "79",
+      "nameJa": "グリーンバックパーマーク",
+      "name": "グリーンバックパーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274442"
+      ],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "80",
+      "nameJa": "シルバーパーマーク",
+      "name": "シルバーパーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "jan": [
+        "4953873274459"
+      ],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
@@ -71,6 +416,8 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-owner-f012f0a5deb2"
-    ]
+    ],
+    "reader": "tabelas-navegador",
+    "fetchedAt": "2026-11-06"
   }
 }

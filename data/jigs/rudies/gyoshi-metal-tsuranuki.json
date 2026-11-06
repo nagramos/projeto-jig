@@ -6,13 +6,161 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 1.5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 2,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 2.5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 650
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ギラギラチーク",
+      "name": "ギラギラチーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        2.5,
+        3,
+        5
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "02",
+      "nameJa": "フラッシュキビナゴ",
+      "name": "フラッシュキビナゴ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        2.5,
+        3,
+        5
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルピン",
+      "name": "ブルピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        2.5,
+        3,
+        5
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "04",
+      "nameJa": "アピールチャート",
+      "name": "アピールチャート",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        2.5,
+        3,
+        5
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "05",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        2.5,
+        3,
+        5
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "06",
+      "nameJa": "ヘッドベリーグロー",
+      "name": "ヘッドベリーグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.5,
+        2,
+        2.5,
+        3,
+        5
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/rudies/gyoshi-metal-tsuranuki/g01.webp",
+    "gallery": [
+      "/images/jigs/rudies/gyoshi-metal-tsuranuki/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -28,6 +176,8 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-rudies-5f56718002"
-    ]
+    ],
+    "reader": "rudies-manual (fichas em imagem)",
+    "fetchedAt": "2026-11-06"
   }
 }

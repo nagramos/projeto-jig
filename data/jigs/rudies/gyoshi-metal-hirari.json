@@ -6,13 +6,161 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 1,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 1.5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 2,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 2.5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    },
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 620
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "コイワシ",
+      "name": "コイワシ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "02",
+      "nameJa": "アカラメシラス",
+      "name": "アカラメシラス",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルピンラメ",
+      "name": "ブルピンラメ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキンラメ",
+      "name": "アカキンラメ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "05",
+      "nameJa": "チャートスポットグロー",
+      "name": "チャートスポットグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "06",
+      "nameJa": "コメバル",
+      "name": "コメバル",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/rudies/gyoshi-metal-hirari/g01.webp",
+    "gallery": [
+      "/images/jigs/rudies/gyoshi-metal-hirari/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -28,6 +176,8 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-rudies-dfed532ae9"
-    ]
+    ],
+    "reader": "rudies-manual (fichas em imagem)",
+    "fetchedAt": "2026-11-06"
   }
 }

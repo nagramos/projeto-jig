@@ -6,12 +6,151 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2480
+    },
+    {
+      "weightG": 230,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2980
+    },
+    {
+      "weightG": 280,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3280
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/yukimura/001.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-4_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201_1736308998.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "02",
+      "nameJa": "ケイムラシルバー",
+      "name": "ケイムラシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/yukimura/002.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-4-02_1736308997.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルーピンク",
+      "name": "ブルーピンク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/yukimura/003.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-4-03_1736308997.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "04",
+      "nameJa": "グリーンゴールド",
+      "name": "グリーンゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/yukimura/004.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-4-04_1736308997.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "05",
+      "nameJa": "ゼブラシルバー",
+      "name": "ゼブラシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/yukimura/005.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-4-05_1736308997.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "06",
+      "nameJa": "グローヘッドシルバー",
+      "name": "グローヘッドシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/yukimura/006.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-4-06_1736308997.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "07",
+      "nameJa": "ピンクラインシルバー",
+      "name": "ピンクラインシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/yukimura/007.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-4-07_1736308998.png?width=2400&optimize=medium"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/bozles/yukimura/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -28,6 +167,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-bozles-7dadf653e677"
-    ]
+    ],
+    "reader": "bozles-navegador",
+    "url": "https://www.bozles.com/page-11",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "ジグを横に向けた後のフォールアクションで喰わせることをメインに開発。狭いレンジを丁寧に釣っていくことが得意ですが、ボディ側面に配されたエッジの効果でスイミングの安定感が向上、巻き上げ時の集魚力もアップしたことで上げでも下げでもヒットに持ち込めます。青物はもちろん、真鯛や底物など対象魚問わず喰わせられる万能ジグに成長しました。",
+    "pt": ""
   }
 }

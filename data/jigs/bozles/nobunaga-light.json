@@ -6,12 +6,102 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1000
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1200
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/nobunaga-light/001.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/2025-01-08_13-05-54_1736309163.png?width=400&dpr=1"
+    },
+    {
+      "code": "02",
+      "nameJa": "ケイムラシルバー",
+      "name": "ケイムラシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        0,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/nobunaga-light/002.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-04_1736308290.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "03",
+      "nameJa": "ゼブラゴールド",
+      "name": "ゼブラゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/nobunaga-light/003.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-05_1736308290.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "04",
+      "nameJa": "グリーンゴールド",
+      "name": "グリーンゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/nobunaga-light/004.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-06_1736308290.png?width=2400&optimize=medium"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/bozles/nobunaga-light/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -28,6 +118,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-bozles-4e7be59ddfaa"
-    ]
+    ],
+    "reader": "bozles-navegador",
+    "url": "https://www.bozles.com/page-10",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "コウナゴなど、ある程度シルエットの大きなベイトが浅場に差してきた状況。既存のジグではシルエットを合わせれば重くなり、沈みすぎてしまう。またウェイトを合わせればシルエットが小さくなりすぎ、ターゲットが反応しない。そんな状況を打破するべく生まれたシャロ-攻略のスペシャルジグです。亜鉛素材採用でただ巻きだけでもしっかり泳ぐ、抜群のアクションレスポンスも特筆ものです。",
+    "pt": ""
   }
 }

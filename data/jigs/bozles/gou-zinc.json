@@ -6,12 +6,197 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1650
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2700
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3000
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3100
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-zinc/001.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/2025-01-08_13-06-25_1736309195.png?width=400&dpr=1"
+    },
+    {
+      "code": "02",
+      "nameJa": "フルシルバー",
+      "name": "フルシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-zinc/002.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-03_1736302134.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "03",
+      "nameJa": "グリーンゴールド",
+      "name": "グリーンゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-zinc/003.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-07-03_1736302133.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "04",
+      "nameJa": "ピンクパープルゼブラ",
+      "name": "ピンクパープルゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-zinc/004.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-07-04_1736302133.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "05",
+      "nameJa": "パープルゴールドグローベリー",
+      "name": "パープルゴールドグローベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-zinc/005.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-07-05_1736302133.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "06",
+      "nameJa": "レッドゴールドゼブラ",
+      "name": "レッドゴールドゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-zinc/006.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-07-06_1736302134.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "07",
+      "nameJa": "オールグロー",
+      "name": "オールグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-zinc/007.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-05_1736302134.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "08",
+      "nameJa": "グローヘッドシルバー",
+      "name": "グローヘッドシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-zinc/008.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-04_1736302134.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "09",
+      "nameJa": "ピンクラインシルバー",
+      "name": "ピンクラインシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-zinc/009.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-06_1736302134.png?width=2400&optimize=medium"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/bozles/gou-zinc/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -28,6 +213,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-bozles-b230ab493206"
-    ]
+    ],
+    "reader": "bozles-navegador",
+    "url": "https://www.bozles.com/page-9",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "アクションレスポンスの良い亜鉛素材で成型されたゴウは、ただ巻きだけでもお尻をスイングさせバイトを生み出します。ジャーク時も鉛ジグより緩い入力で同等にアクションをつけられますので、アングラーはよりアタリや潮の変化に集中することが容易に。沈下姿勢の良いリアウェイトボディで素早くポイントにジグを入れられます。",
+    "pt": ""
   }
 }

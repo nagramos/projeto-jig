@@ -6,12 +6,170 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1050
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1150
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1250
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1350
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1680
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1980
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ゼブラシルバー",
+      "name": "ゼブラシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-lead/001.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-26_1783499196.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "02",
+      "nameJa": "グリーンゴールドゼブラ",
+      "name": "グリーンゴールドゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-lead/002.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-27_1783499196.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "03",
+      "nameJa": "ピンクパープルゼブラ",
+      "name": "ピンクパープルゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-lead/003.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-28_1783499196.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "04",
+      "nameJa": "レッドゴールドゼブラ",
+      "name": "レッドゴールドゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-lead/004.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-29_1783499196.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "05",
+      "nameJa": "ブルーパープルシルバー",
+      "name": "ブルーパープルシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-lead/005.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-30_1783499196.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "06",
+      "nameJa": "ファントムピンクパープル",
+      "name": "ファントムピンクパープル",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/gou-lead/006.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-31_1783499196.png?width=2400&optimize=medium"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/bozles/gou-lead/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -28,6 +186,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-bozles-5217fd15552c"
-    ]
+    ],
+    "reader": "bozles-navegador",
+    "url": "https://www.bozles.com/page-27",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "亜鉛モデル譲りのワイドなシルエットとリアバランス設計により、しっかりと水を掴みながら安定したアクションを発生。視認性とフラッシングで広範囲にアピールします。",
+    "pt": ""
   }
 }

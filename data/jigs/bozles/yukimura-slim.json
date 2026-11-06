@@ -6,13 +6,46 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1680
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1980
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2180
+    },
+    {
+      "weightG": 230,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2480
+    },
+    {
+      "weightG": 260,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2680
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/bozles/yukimura-slim/001.webp",
+    "gallery": [
+      "/images/jigs/bozles/yukimura-slim/001.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -28,6 +61,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-bozles-59e29f88b04e"
-    ]
+    ],
+    "reader": "bozles-navegador",
+    "url": "https://www.bozles.com/page-19",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "鉛製非対称スロースタイル幸村のスリムタイプ!ロング形状でありながら鉛素材ならではの『たゆみ』あるアクションを実現!キレのあるアクションと大きなスライド&ゆっくりフォールで喰わせの間を演出!",
+    "pt": ""
   }
 }

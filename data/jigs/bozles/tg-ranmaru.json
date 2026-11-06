@@ -6,12 +6,176 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2800
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3000
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3400
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4200
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4800
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-ranmaru/001.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/2025-01-08_13-11-16_1736309486.png?width=400&dpr=1"
+    },
+    {
+      "code": "02",
+      "nameJa": "ケイムラシルバー",
+      "name": "ケイムラシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-ranmaru/002.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-03_1736235969.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "03",
+      "nameJa": "ゼブラゴールド",
+      "name": "ゼブラゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-ranmaru/003.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-04_1736235969.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "04",
+      "nameJa": "グリーンゴールド",
+      "name": "グリーンゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-ranmaru/004.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-05_1736235969.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "05",
+      "nameJa": "甲殻ケイムラレッド",
+      "name": "甲殻ケイムラレッド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-ranmaru/005.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-06_1736235968.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "06",
+      "nameJa": "甲殻ケイムラブラウン",
+      "name": "甲殻ケイムラブラウン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-ranmaru/006.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-11_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201-01-07_1736235968.png?width=2400&optimize=medium"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/bozles/tg-ranmaru/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -28,6 +192,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-bozles-2cc2c17b1c58"
-    ]
+    ],
+    "reader": "bozles-navegador",
+    "url": "https://www.bozles.com/page-4",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "ただ巻きや緩いワンピッチではリズミカルなスイングアクションを発生、捕食範囲の狭いターゲットにも効果的にアピールし、バイトへと導きます。またフォール時にはスピード間のあるバイブレーションを伴ったランダムフォール。タングステンでなければ実現不可能、唯一無二のフォールアクションで捕食反応のスイッチを入れさせます。",
+    "pt": ""
   }
 }

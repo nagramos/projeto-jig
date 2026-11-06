@@ -6,13 +6,46 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 850
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1050
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1150
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1250
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1350
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/bozles/tokichiro-lead/001.webp",
+    "gallery": [
+      "/images/jigs/bozles/tokichiro-lead/001.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -28,6 +61,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-bozles-f0587257b7ea"
-    ]
+    ],
+    "reader": "bozles-navegador",
+    "url": "https://www.bozles.com/page-13",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "鉛になっても期待を裏切らない抜群の釣果!タングステンでは出せない鉛特有の浮遊感。トウキチロウの安定したアクションはそのままに、圧倒的なコストパフォーマンスを実現しました!",
+    "pt": ""
   }
 }

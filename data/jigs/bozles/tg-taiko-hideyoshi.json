@@ -6,12 +6,219 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 6800
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 8500
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 10000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "オールグロー",
+      "name": "オールグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-taiko-hideyoshi/001.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/2025-01-08_14-56-54_1736315823.png?width=400&dpr=1"
+    },
+    {
+      "code": "02",
+      "nameJa": "ゼブラシルバー",
+      "name": "ゼブラシルバー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-taiko-hideyoshi/002.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-7_-02_1736210039.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "03",
+      "nameJa": "ゼブラゴールド",
+      "name": "ゼブラゴールド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-taiko-hideyoshi/003.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-7_-03_1736210039.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "04",
+      "nameJa": "オレンジゼブラ",
+      "name": "オレンジゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-taiko-hideyoshi/004.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-7_-05_1736210039.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "05",
+      "nameJa": "レッドゼブラ",
+      "name": "レッドゼブラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-taiko-hideyoshi/005.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-7_-04_1736210039.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "06",
+      "nameJa": "オレンジゼブラドットグロー",
+      "name": "オレンジゼブラドットグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-taiko-hideyoshi/006.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-1-02_1736210124.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "07",
+      "nameJa": "ピンクゼブラドットグロー",
+      "name": "ピンクゼブラドットグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-taiko-hideyoshi/007.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-1-03_1736210107.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "08",
+      "nameJa": "グリーンゼブラドットグロー",
+      "name": "グリーンゼブラドットグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-taiko-hideyoshi/008.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-1_%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%89%201_1736210107.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "09",
+      "nameJa": "レッドブラックドットグロー",
+      "name": "レッドブラックドットグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-taiko-hideyoshi/009.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-1-04_1736210106.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "10",
+      "nameJa": "オールピンクドットグロー",
+      "name": "オールピンクドットグロー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-taiko-hideyoshi/010.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-1-05_1725003982.png?width=2400&optimize=medium"
+    },
+    {
+      "code": "11",
+      "nameJa": "オールグロードットオレンジ",
+      "name": "オールグロードットオレンジ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/bozles/tg-taiko-hideyoshi/011.webp",
+      "sourceImage": "https://e688d5975065d21cd72e.cdn6.editmysite.com/uploads/b/e688d5975065d21cd72ec43d2c822c43c17b95438477b1771bc9611862f7e99f/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-1-06_1736210106.png?width=2400&optimize=medium"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/bozles/tg-taiko-hideyoshi/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -28,6 +235,13 @@
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-bozles-01264d8142df"
-    ]
+    ],
+    "reader": "bozles-navegador",
+    "url": "https://www.bozles.com/page-1",
+    "fetchedAt": "2026-11-06"
+  },
+  "description": {
+    "ja": "使用するジグウェイトから今までどうしてもジグの大型化が避けられなかった深場、または潮流の早いポイントにて、一回りも二回りもコンパクトなジグの使用が可能になった事で、喰い渋りの状況や小型のベイトを偏食するターゲットをも効率的に釣っていく事を可能にします。",
+    "pt": ""
   }
 }

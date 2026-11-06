@@ -17,7 +17,12 @@ const relacionados = fab.jigs
   .filter(j => j.id !== jig.id && (jig.series ? j.series === jig.series : true))
   .sort((a, b) => (b.images?.main ? 1 : 0) - (a.images?.main ? 1 : 0))
   .slice(0, 4);
-const temPreco = (jig.sizes || []).some(s => s.priceJpy);
+// Versões: cada uma com seus pesos, medidas e cores. Modelos sem versões viram uma versão única.
+const versoes = jig.versions?.length
+  ? jig.versions
+  : [{ id: 'padrao', name: null, sizes: jig.sizes || [], colors: cores, image: jig.images?.main || null }];
+const comVersoes = versoes.length > 1;
+const pesosDe = v => [...new Set((v.sizes || []).map(s => s.weightG))].sort((a, b) => a - b);
 const descricao = `${jig.name} (${fab.name}): ${textoPesos(lista) || 'pesos a cadastrar'}${cores.length ? `, ${cores.length} cores` : ''}.`;
 ---
 <Base title={`${jig.name} — ${fab.name}`} description={descricao} ativo="jigs">
@@ -37,36 +42,57 @@ const descricao = `${jig.name} (${fab.name}): ${textoPesos(lista) || 'pesos a ca
         <h1>{jig.name}{jig.discontinued && <span class="fora">Fora de linha</span>}</h1>
         <div class="ja jp">{jig.nameJa || fab.name}{jig.series && ` · Série ${jig.series}`}</div>
 
-        {lista.length > 0 && (
+        {comVersoes && (
           <>
-            <div class="label">Pesos disponíveis</div>
-            <div class="pesos" id="pesos">
-              <button type="button" class="on" data-p="">Todos</button>
-              {lista.map(w => <button type="button" data-p={w}>{num(w)} g</button>)}
+            <div class="label">Versões <span class="muted" style="font-weight:400;letter-spacing:0;text-transform:none">({versoes.length}) · escolha uma para ver pesos, medidas e cores</span></div>
+            <div class="versoes" id="versoes" role="tablist">
+              {versoes.map((v, k) => (
+                <button type="button" role="tab" class:list={['versao', { on: k === 0 }]} data-v={v.id} data-img={v.image} aria-selected={k === 0 ? 'true' : 'false'}>
+                  {v.image && <img src={v.image} alt="" loading="lazy" decoding="async">}
+                  <span>{v.name}{v.isNew && <i class="novo">NOVA</i>}</span>
+                </button>
+              ))}
             </div>
-
-            <div class="label">Pesos e medidas</div>
-            <table class="medidas">
-              <thead><tr><th>Peso</th><th>Comprimento</th>{temPreco && <th>Preço (sem imposto)</th>}</tr></thead>
-              <tbody>
-                {jig.sizes.map(s => (
-                  <tr>
-                    <td>{num(s.weightG)} g</td>
-                    {s.lengthMm ? <td>{num(s.lengthMm)} mm</td> : <td class="nc">Não cadastrado</td>}
-                    {temPreco && (s.priceJpy ? <td>¥{s.priceJpy.toLocaleString('pt-BR')}</td> : <td class="nc">—</td>)}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
           </>
         )}
 
-        {jig.variants?.length > 0 && (
-          <>
-            <div class="label">Versões</div>
-            <div class="chips">{jig.variants.map(v => <span class="chip">{v}</span>)}</div>
-          </>
-        )}
+        {versoes.map((v, k) => {
+          const pv = pesosDe(v);
+          const preco = (v.sizes || []).some(s => s.priceJpy);
+          const anzol = (v.sizes || []).some(s => s.hooks);
+          return (
+            <div class="painel-versao" data-v={v.id} hidden={k > 0}>
+              {comVersoes && <h2 class="nome-versao">{jig.name} <b>{v.name}</b>{v.nameJa && <span class="jp"> · {v.nameJa}</span>}</h2>}
+              {pv.length > 0 && (
+                <>
+                  <div class="label">Pesos disponíveis</div>
+                  <div class="pesos">
+                    <button type="button" class="on" data-p="">Todos</button>
+                    {pv.map(w => <button type="button" data-p={w}>{num(w)} g</button>)}
+                  </div>
+
+                  <div class="label">Pesos e medidas</div>
+                  <div class="tabela-rolar">
+                    <table class="medidas">
+                      <thead><tr><th>Peso</th><th>Comprimento</th>{anzol && <th>Anzóis</th>}{preco && <th>Preço (sem imposto)</th>}</tr></thead>
+                      <tbody>
+                        {v.sizes.map(s => (
+                          <tr>
+                            <td>{num(s.weightG)} g</td>
+                            {s.lengthMm ? <td>{num(s.lengthMm)} mm</td> : <td class="nc">Não cadastrado</td>}
+                            {anzol && (s.hooks ? <td class="anzol" title={s.hooks.ja}>{s.hooks.pt}</td> : <td class="nc">—</td>)}
+                            {preco && (s.priceJpy ? <td>¥{s.priceJpy.toLocaleString('pt-BR')}</td> : <td class="nc">—</td>)}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </>
+              )}
+              {v.description?.pt && <p class="desc-versao">{v.description.pt}</p>}
+            </div>
+          );
+        })}
 
         <div class="acoes">
           {jig.links?.manufacturer && <a class="btn" href={jig.links.manufacturer} target="_blank" rel="noopener">Ver no fabricante ↗</a>}
@@ -78,23 +104,29 @@ const descricao = `${jig.name} (${fab.name}): ${textoPesos(lista) || 'pesos a ca
       </div>
     </div>
 
-    {cores.length > 0 && (
-      <section style="padding-top:10px">
-        <div class="sec-head">
-          <div><div class="kicker">Lineup <span class="jp">カラー</span></div><h2>Cores <span class="muted" style="font-weight:400" id="n-cores">({cores.length})</span></h2></div>
-          <span class="muted" style="font-size:14px" id="filtro-txt">Todas as cores</span>
-        </div>
-        <div class="cores" id="cores">
-          {cores.map(c => (
-            <div class="cor" data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={`#${c.code} ${c.name}`}>
-              {c.image && <img src={c.image} alt={c.name} loading="lazy" decoding="async">}
-              <b>#{c.code}{c.isNew && <span class="novo">NOVA</span>}</b>
-              <div class="n">{c.name}</div>
-              <div class="ja jp">{c.nameJa}</div>
-              <div class="p">{(c.weightsG || []).map(num).join(' · ')} g</div>
+    {versoes.some(v => v.colors?.length) && (
+      <section style="padding-top:10px" id="secao-cores">
+        {versoes.map((v, k) => (
+          <div class="painel-versao" data-v={v.id} hidden={k > 0}>
+            <div class="sec-head">
+              <div><div class="kicker">Lineup <span class="jp">カラー</span></div><h2>Cores{comVersoes && <> · {v.name}</>} <span class="muted n-cores" style="font-weight:400">({(v.colors || []).length})</span></h2></div>
+              <span class="muted filtro-txt" style="font-size:14px">Todas as cores</span>
             </div>
-          ))}
-        </div>
+            {(v.colors || []).length
+              ? <div class="cores">
+                  {v.colors.map(c => (
+                    <div class="cor" data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={`#${c.code} ${c.name}`}>
+                      {c.image && <img src={c.image} alt={c.name} loading="lazy" decoding="async">}
+                      <b>#{c.code}{c.isNew && <span class="novo">NOVA</span>}</b>
+                      <div class="n">{c.name}</div>
+                      <div class="ja jp">{c.nameJa}</div>
+                      <div class="p">{(c.weightsG || []).map(num).join(' · ')} g</div>
+                    </div>
+                  ))}
+                </div>
+              : <div class="vazio-box">Cores desta versão ainda não cadastradas.</div>}
+          </div>
+        ))}
       </section>
     )}
 
@@ -144,26 +176,46 @@ const descricao = `${jig.name} (${fab.name}): ${textoPesos(lista) || 'pesos a ca
 </Base>
 
 <script>
-  // Filtra as cores pelo peso escolhido e troca a foto principal ao clicar numa cor
-  const botoes = document.querySelectorAll('#pesos button');
-  const cores = [...document.querySelectorAll('#cores .cor')];
-  const nCores = document.getElementById('n-cores');
-  const txt = document.getElementById('filtro-txt');
-  botoes.forEach(b => b.addEventListener('click', () => {
-    botoes.forEach(x => x.classList.toggle('on', x === b));
-    const p = b.dataset.p;
-    let n = 0;
-    cores.forEach(c => { const ok = !p || c.dataset.pesos.split(' ').includes(p); c.hidden = !ok; if (ok) n++; });
-    if (nCores) nCores.textContent = `(${n})`;
-    if (txt) txt.textContent = p ? `Cores disponíveis em ${p.replace('.', ',')} g` : 'Todas as cores';
-  }));
+  // Versões (abas), filtro de cores por peso e troca da foto principal ao clicar numa cor
   const foto = document.getElementById('foto-img');
   const legenda = document.getElementById('foto-legenda');
-  cores.forEach(c => c.addEventListener('click', () => {
-    if (!foto || !c.dataset.img) return;
-    foto.src = c.dataset.img;
-    legenda.textContent = c.dataset.nome;
-    document.getElementById('foto').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-  }));
-  cores.forEach(c => { if (c.dataset.img) c.style.cursor = 'pointer'; });
+  const abas = [...document.querySelectorAll('#versoes .versao')];
+  const paineis = [...document.querySelectorAll('.painel-versao')];
+
+  function mostrarVersao(id, rolar) {
+    const aba = abas.find(a => a.dataset.v === id);
+    if (!aba) return;
+    abas.forEach(a => { const on = a === aba; a.classList.toggle('on', on); a.setAttribute('aria-selected', on ? 'true' : 'false'); });
+    paineis.forEach(p => { p.hidden = p.dataset.v !== id; });
+    if (foto && aba.dataset.img) { foto.src = aba.dataset.img; legenda.textContent = aba.textContent.trim(); }
+    if (rolar) history.replaceState(null, '', '#' + id);
+  }
+  abas.forEach(a => a.addEventListener('click', () => mostrarVersao(a.dataset.v, true)));
+  if (location.hash) mostrarVersao(decodeURIComponent(location.hash.slice(1)), false);
+
+  // filtro por peso: vale só para a versão em que o botão está
+  paineis.filter(p => p.querySelector('.pesos')).forEach(p => {
+    const botoes = p.querySelectorAll('.pesos button');
+    botoes.forEach(b => b.addEventListener('click', () => {
+      botoes.forEach(x => x.classList.toggle('on', x === b));
+      const alvo = document.querySelector(`#secao-cores .painel-versao[data-v="${p.dataset.v}"]`);
+      if (!alvo) return;
+      const pv = b.dataset.p;
+      let n = 0;
+      alvo.querySelectorAll('.cor').forEach(c => { const ok = !pv || c.dataset.pesos.split(' ').includes(pv); c.hidden = !ok; if (ok) n++; });
+      alvo.querySelector('.n-cores').textContent = `(${n})`;
+      alvo.querySelector('.filtro-txt').textContent = pv ? `Cores disponíveis em ${pv.replace('.', ',')} g` : 'Todas as cores';
+    }));
+  });
+
+  document.querySelectorAll('.cor').forEach(c => {
+    if (!c.dataset.img) return;
+    c.style.cursor = 'pointer';
+    c.addEventListener('click', () => {
+      if (!foto) return;
+      foto.src = c.dataset.img;
+      legenda.textContent = c.dataset.nome;
+      document.getElementById('foto').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  });
 </script>

@@ -11,6 +11,7 @@
     "importar": "node ferramentas/importar-planilha.js",
     "ler": "node ferramentas/ler.js",
     "ler:majorcraft": "node ferramentas/ler.js major-craft",
+    "ler:versoes": "node ferramentas/ler-versoes-navegador.cjs",
     "importar:fotos": "node ferramentas/importar-fotos.js"
   },
   "dependencies": {

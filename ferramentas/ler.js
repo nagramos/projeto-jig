@@ -13,6 +13,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import { createRequire } from 'node:module';
+const { contarVersoesHtml } = createRequire(import.meta.url)('./lib/coletar-versoes.cjs');
 import { DATA, PUBLIC, lerJson, gravarJson, hoje, baixar, pausa, decodificarHtml } from './lib/comum.js';
 
 const [FAB, ...filtro] = process.argv.slice(2);
@@ -47,8 +49,17 @@ for (const arq of arquivos) {
   const jig = lerJson(caminho);
   const url = jig.links?.manufacturer;
   if (!url) { console.log('— sem link do fabricante:', jig.name); continue; }
+  // modelos com várias versões na mesma página são lidos versão por versão (senão as cores se misturam)
+  if (jig.versions?.length) { console.log(`— ${jig.name}: tem versões; use  npm run ler:versoes -- ${FAB}/${jig.slug}`); continue; }
   try {
-    const d = lerPagina(await pagina(jig.slug, url), url, jig);
+    const html = await pagina(jig.slug, url);
+    const nVersoes = contarVersoesHtml(html, url);
+    if (nVersoes > 1) {
+      // não lê "achatado": as cores e medidas de cada versão ficariam misturadas
+      console.log(`⚠ ${jig.name}: a página tem ${nVersoes} versões. Rode:  npm run ler:versoes -- ${FAB}/${jig.slug}`);
+      continue;
+    }
+    const d = lerPagina(html, url, jig);
     for (const c of d.colors) if (c.sourceImage) c.sourceImage = new URL(c.sourceImage.replace(/&amp;/g, '&'), url).href.replace(/^http:/, 'https:');
     if (!d.colors.length && !d.sizes.length && !d.galeria?.length) throw new Error('nada encontrado na página');
 

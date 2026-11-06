@@ -7,98 +7,172 @@
   "series": null,
   "category": "metal-jig",
   "status": "extracted",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 15,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 28,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 42,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 55,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [
-    "SSBLADE",
-    "TG",
-    "Shot ヒラメセレクション",
     "Cast",
-    "ヒラメセレクション",
     "Slim",
-    "Slim ヒラメセレクション",
-    "Slim Tachiuo Limited",
-    "Slim TG",
-    "Shot",
-    "Shot Tachiuo Limited",
     "Slow",
-    "SSZ"
+    "Shot",
+    "SSZ",
+    "TG",
+    "Slim TG",
+    "Hirame Selection",
+    "Slim Hirame Selection",
+    "SSBLADE",
+    "Slim Tachiuo Limited",
+    "Shot Tachiuo Limited",
+    "Shot Hirame Selection"
   ],
   "colors": [
     {
-      "code": "PHH0568",
-      "nameJa": "リアル銀ナゴ",
-      "name": "リアルSilver ナゴ",
+      "code": "PGH0564",
+      "nameJa": "リアル金ナゴGB",
+      "name": "リアルGold ナゴGB",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_PGH0564.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_PGH0564.jpg",
+      "jan": []
+    },
+    {
+      "code": "PHH0568",
+      "nameJa": "リアル銀ナゴ",
+      "name": "リアルSilver ナゴ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
       "image": "/images/jigs/duo/drag-metal-cast/PHH0568.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_PHH0568.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_PHH0568.jpg",
+      "jan": []
     },
     {
       "code": "PMA0486",
       "nameJa": "リアルイワシ",
       "name": "リアルSardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
       "image": "/images/jigs/duo/drag-metal-cast/PMA0486.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PMA0486-1.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PMA0486-1.jpg",
+      "jan": []
     },
     {
       "code": "PNA0488",
       "nameJa": "リアルアジ",
       "name": "リアルHorse Mackerel",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
       "image": "/images/jigs/duo/drag-metal-cast/PNA0488.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PNA0488-1.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PNA0488-1.jpg",
+      "jan": []
     },
     {
       "code": "PNA0489",
       "nameJa": "リアルサバ",
       "name": "リアルMackerel",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
       "image": "/images/jigs/duo/drag-metal-cast/PNA0489.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PNA0489-1.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PNA0489-1.jpg",
+      "jan": []
     },
     {
       "code": "PHA0006",
       "nameJa": "アジ",
       "name": "Horse Mackerel",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         15,
@@ -106,52 +180,964 @@
         30,
         40
       ],
-      "jan": [],
       "image": "/images/jigs/duo/drag-metal-cast/PHA0006.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_PHA0006.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_PHA0006.jpg",
+      "jan": []
+    },
+    {
+      "code": "PJA0002",
+      "nameJa": "レインボー",
+      "name": "Rainbow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PDA0002.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PDA0002.jpg",
+      "jan": []
+    },
+    {
+      "code": "PJA0101",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PDA0101.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PDA0101.jpg",
+      "jan": []
+    },
+    {
+      "code": "PJA0270",
+      "nameJa": "ピンクキャンディー",
+      "name": "Pink Candy ー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_30_PDA0270.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_30_PDA0270.jpg",
+      "jan": []
+    },
+    {
+      "code": "PHA0055",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_30_PHA0055.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_30_PHA0055.jpg",
+      "jan": []
+    },
+    {
+      "code": "PHA0009",
+      "nameJa": "ピンクバック",
+      "name": "Pink Back",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0009.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0009.jpg",
+      "jan": []
+    },
+    {
+      "code": "PHA0011",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0011.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0011.jpg",
+      "jan": []
+    },
+    {
+      "code": "PHA0020",
+      "nameJa": "ブルーバック",
+      "name": "Blue Back",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0020.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0020.jpg",
+      "jan": []
+    },
+    {
+      "code": "PHA0026",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0026.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0026.jpg",
+      "jan": []
+    },
+    {
+      "code": "PHA0187",
+      "nameJa": "ブルピンイワシ",
+      "name": "Blue-Pink Sardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0187.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0187.jpg",
+      "jan": []
     },
     {
       "code": "PMA0487",
       "nameJa": "リアルキス",
       "name": "リアルキス",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
       "image": "/images/jigs/duo/drag-metal-cast/PMA0487.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PMA0487-1.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PMA0487-1.jpg",
+      "jan": []
     },
     {
-      "code": "07",
-      "nameJa": "遠州灘沖 カツオキャスティング",
-      "name": "遠州灘沖 カツオキャスティング",
+      "code": "PMA0490",
+      "nameJa": "リアルコノシロ",
+      "name": "リアルコノシロ",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
-      "image": "/images/jigs/duo/drag-metal-cast/007.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/staff-reports/thumbnail_images/1747741100/IMG_4044.jpg"
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PMA0490-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PMA0490-1.jpg",
+      "jan": []
     },
     {
-      "code": "08",
-      "nameJa": "「DragMetal ショアジギ入門」",
-      "name": "「DragMetal ショHorse Mackerelギ入門」",
+      "code": "GMA0486",
+      "nameJa": "リアルイワシ",
+      "name": "リアルSardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
-      "image": "/images/jigs/duo/drag-metal-cast/008.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/download_contents/thumbnail_image_pcs/1706521299/DM_2021_FP-1.jpg"
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GMA0486-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GMA0486-1.jpg",
+      "jan": []
+    },
+    {
+      "code": "PHA0040",
+      "nameJa": "ブルピンゼブラグロー",
+      "name": "Blue-Pink Zebra Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PHA0040.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PHA0040.jpg",
+      "jan": []
+    },
+    {
+      "code": "PJA0045",
+      "nameJa": "ピンクゴールドゼブラGR",
+      "name": "Pink Gold Zebra GR",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PJA0045.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PJA0045.jpg",
+      "jan": []
+    },
+    {
+      "code": "PJA0210",
+      "nameJa": "シラス",
+      "name": "Whitebait",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PJA0210.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PJA0210.jpg",
+      "jan": []
+    },
+    {
+      "code": "GMA0490",
+      "nameJa": "リアルコノシロ",
+      "name": "リアルコノシロ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GMA0490-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GMA0490-1.jpg",
+      "jan": []
+    },
+    {
+      "code": "PJA0171",
+      "nameJa": "ピンクゼブラグロー",
+      "name": "Pink Zebra Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PDA0171.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PDA0171.jpg",
+      "jan": []
+    },
+    {
+      "code": "PHA0270",
+      "nameJa": "ピンクキャンディー",
+      "name": "Pink Candy ー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/DM_SHOT_PHA0270.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/DM_SHOT_PHA0270.jpg",
+      "jan": []
+    },
+    {
+      "code": "PHA0572",
+      "nameJa": "UV RHホロ",
+      "name": "UV RHHolo",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/DM_SHOT_PHA0572.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/DM_SHOT_PHA0572.jpg",
+      "jan": []
+    },
+    {
+      "code": "PHA0002",
+      "nameJa": "レインボー",
+      "name": "Rainbow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0002.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0002.jpg",
+      "jan": []
+    },
+    {
+      "code": "PJA0395",
+      "nameJa": "チャートゴールドゼブラ",
+      "name": "Chartreuse Gold Zebra",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PJA0395.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PJA0395.jpg",
+      "jan": []
+    },
+    {
+      "code": "PJA0126",
+      "nameJa": "ゴールドゼブラグロー",
+      "name": "Gold Zebra Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PJA0126.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PJA0126.jpg",
+      "jan": []
+    },
+    {
+      "code": "PYA0811",
+      "nameJa": "フェイクベイト",
+      "name": "フェイクBait",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770017897/DMC_ACC0672.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770017897/DMC_ACC0672.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0706",
+      "nameJa": "UVブルピンゴールド",
+      "name": "UV Blue-Pink Gold",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715132818/DMC_PPA0706.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715132818/DMC_PPA0706.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0546",
+      "nameJa": "UVピーチグロー",
+      "name": "UVピーチGlow",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715132826/DMC_PPA0546.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715132826/DMC_PPA0546.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0280",
+      "nameJa": "UVヒラメピンクIII",
+      "name": "UVヒGlitter Pink III",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/cast_hirame_PPA0280.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/cast_hirame_PPA0280.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0799",
+      "nameJa": "UVデイフラッシャー",
+      "name": "UVデイフラッシャー",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741054053/DMC30_PPA0799.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741054053/DMC30_PPA0799.jpg",
+      "jan": []
+    },
+    {
+      "code": "ACC0016",
+      "nameJa": "マットピンク",
+      "name": "Matte Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/cast_hirame_ACC0016.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/cast_hirame_ACC0016.jpg",
+      "jan": []
+    },
+    {
+      "code": "ACC0028",
+      "nameJa": "マットチャート",
+      "name": "Matte Chartreuse",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770017960/DMC_ACC0028.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770017960/DMC_ACC0028.jpg",
+      "jan": []
+    },
+    {
+      "code": "ACC0672",
+      "nameJa": "マットチャートピンクOB",
+      "name": "Matte Chartreuse Pink OB",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715132808/DMC_ACC0672.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715132808/DMC_ACC0672.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0890",
+      "nameJa": "UVフラッシュ&チャートイワシG",
+      "name": "UV Flash &Chartreuse Sardine G",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968743/DM_SSB42_PPA0890.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968743/DM_SSB42_PPA0890.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0891",
+      "nameJa": "UVセクシーピンクZG",
+      "name": "UVセクシーPink ZG",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968779/DM_SSB42_PPA0891.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968779/DM_SSB42_PPA0891.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0892",
+      "nameJa": "UVシルバーPZG",
+      "name": "UV Silver PZG",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968807/DM_SSB42_PPA0892.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968807/DM_SSB42_PPA0892.jpg",
+      "jan": []
+    },
+    {
+      "code": "PKA0893",
+      "nameJa": "UVコットンキャンディGB",
+      "name": "UVコットンCandy GB",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968837/DM_SSB42_PKA08930.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968837/DM_SSB42_PKA08930.jpg",
+      "jan": []
+    },
+    {
+      "code": "PFA0621",
+      "nameJa": "UVブルピンイワシ",
+      "name": "UV Blue-Pink Sardine",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0621.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0621.jpg",
+      "jan": []
+    },
+    {
+      "code": "PFA0622",
+      "nameJa": "UVピンクイワシ",
+      "name": "UV Pink Sardine",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0622.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0622.jpg",
+      "jan": []
+    },
+    {
+      "code": "PFA0101",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0101.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0101.jpg",
+      "jan": []
+    },
+    {
+      "code": "PFA0623",
+      "nameJa": "UVアカキン",
+      "name": "UV Red-Gold",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0623.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0623.jpg",
+      "jan": []
+    },
+    {
+      "code": "PFA0045",
+      "nameJa": "ピンクゴールドゼブラGR",
+      "name": "Pink Gold Zebra GR",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0045.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0045.jpg",
+      "jan": []
+    },
+    {
+      "code": "PFA0604",
+      "nameJa": "マイワシグローベリー",
+      "name": "Sardine Glow Belly",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0604.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0604.jpg",
+      "jan": []
+    },
+    {
+      "code": "PFA0512",
+      "nameJa": "UVグリーンゴールド",
+      "name": "UV Green Gold",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0512.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0512.jpg",
+      "jan": []
+    },
+    {
+      "code": "PNA0624",
+      "nameJa": "UVカタボシイワシ",
+      "name": "UVカタボシSardine",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PNA0624.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PNA0624.jpg",
+      "jan": []
+    },
+    {
+      "code": "PSA0625",
+      "nameJa": "UVギンピカシルバー",
+      "name": "UVギンピカSilver",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PSA0625.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PSA0625.jpg",
+      "jan": []
+    },
+    {
+      "code": "PCC0605",
+      "nameJa": "ピンクグロー",
+      "name": "Pink Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        28,
+        42,
+        55,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PCC0605.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PCC0605.jpg",
+      "jan": []
+    },
+    {
+      "code": "PCC0736",
+      "nameJa": "ダブルピンクフルグロー",
+      "name": "ダBlue-Pink クFull Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715131891/DRAG_SLIM_30_PCC0736.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715131891/DRAG_SLIM_30_PCC0736.jpg",
+      "jan": []
+    },
+    {
+      "code": "PNA0474",
+      "nameJa": "夜更しピンク",
+      "name": "夜更しPink",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/06/DRAG_SLIM_30_PNA0474.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/06/DRAG_SLIM_30_PNA0474.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0431",
+      "nameJa": "ピンクムラサキゼブラグロー",
+      "name": "Pink ムラサキZebra Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/06/DRAG_SLIM_30_PNA0431.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/06/DRAG_SLIM_30_PNA0431.jpg",
+      "jan": []
+    },
+    {
+      "code": "PCC0439",
+      "nameJa": "フルグロー",
+      "name": "Full Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/06/DRAG_SLIM_30_PNA0439.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/06/DRAG_SLIM_30_PNA0439.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0436",
+      "nameJa": "ムラサキピンクゼブラグロー",
+      "name": "ムラサキPink Zebra Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/DM_cast_shot_tachi_PPA0436.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/DM_cast_shot_tachi_PPA0436.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0594",
+      "nameJa": "スーパーグローピンクゼブラ",
+      "name": "スーパーGlow Pink Zebra",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/DM_cast_shot_tachi_PPA0594.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/DM_cast_shot_tachi_PPA0594.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0595",
+      "nameJa": "UVパープルグローテール",
+      "name": "UV Purple Glow Tail",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/DM_cast_shot_tachi_PPA0595.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/DM_cast_shot_tachi_PPA0595.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0596",
+      "nameJa": "UVパープルイワシグローテール",
+      "name": "UV Purple Sardine Glow Tail",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/drag_metal_cast_shot_PPA0596.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/drag_metal_cast_shot_PPA0596.jpg",
+      "jan": []
     }
   ],
   "images": {
@@ -209,7 +1195,7 @@
     "importIds": [
       "duo-46"
     ],
-    "reader": "duo",
+    "reader": "versoes",
     "url": "https://www.duo-inc.co.jp/product/46",
     "fetchedAt": "2026-11-06",
     "reviewedAt": null
@@ -217,7 +1203,2685 @@
   "discontinued": false,
   "features": [],
   "description": {
-    "ja": "[15g] ¥825 税込 [20g] ¥880 税込 [30g] ¥935 税込 [40g] ¥990 税込",
+    "ja": "コンパクトなボディが生み出す使い易さで根強い人気!!ショアジグの勢力図を書き換えるドラッグメタルキャストコンパクトに仕上げられたファットボディのドラッグメタルキャスト。キャストに不慣れな初心者でも抜群の飛距離をマーク。また安定したスイミング性能と水平スライドフォールを併せ持ち、ただ巻き＆ジャーク時の素早い反応と軽妙な操作感の両立を実現。ぶっ飛んで、効率よくスッとフォール、シャクってもただ巻きでもテールを振ってハイアピールする万能モデル。ショアジグ最初の1本として選ぶのに最適です。",
     "pt": ""
-  }
+  },
+  "versions": [
+    {
+      "id": "cast",
+      "name": "Cast",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast-1.jpg",
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 15,
+          "lengthMm": 43.5,
+          "widthMm": null,
+          "priceJpy": 750,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#8,リア:トレブルフック#8",
+            "pt": "Frente: assist com tinsel #8 · Traseira: garateia #8"
+          }
+        },
+        {
+          "weightG": 20,
+          "lengthMm": 49,
+          "widthMm": null,
+          "priceJpy": 800,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#11,リア:トレブルフック#7",
+            "pt": "Frente: assist com tinsel #11 · Traseira: garateia #7"
+          }
+        },
+        {
+          "weightG": 30,
+          "lengthMm": 56,
+          "widthMm": null,
+          "priceJpy": 850,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13,リア:トレブルフック#6",
+            "pt": "Frente: assist com tinsel #13 · Traseira: garateia #6"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 60,
+          "widthMm": null,
+          "priceJpy": 900,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13,リア:トレブルフック#6",
+            "pt": "Frente: assist com tinsel #13 · Traseira: garateia #6"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PGH0564",
+          "nameJa": "リアル金ナゴGB",
+          "name": "リアルGold ナゴGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_PGH0564.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_PGH0564.jpg"
+        },
+        {
+          "code": "PHH0568",
+          "nameJa": "リアル銀ナゴ",
+          "name": "リアルSilver ナゴ",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/drag-metal-cast/PHH0568.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_PHH0568.jpg"
+        },
+        {
+          "code": "PMA0486",
+          "nameJa": "リアルイワシ",
+          "name": "リアルSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/drag-metal-cast/PMA0486.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PMA0486-1.jpg"
+        },
+        {
+          "code": "PNA0488",
+          "nameJa": "リアルアジ",
+          "name": "リアルHorse Mackerel",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/drag-metal-cast/PNA0488.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PNA0488-1.jpg"
+        },
+        {
+          "code": "PNA0489",
+          "nameJa": "リアルサバ",
+          "name": "リアルMackerel",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/drag-metal-cast/PNA0489.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PNA0489-1.jpg"
+        },
+        {
+          "code": "PHA0006",
+          "nameJa": "アジ",
+          "name": "Horse Mackerel",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/drag-metal-cast/PHA0006.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_PHA0006.jpg"
+        },
+        {
+          "code": "PJA0002",
+          "nameJa": "レインボー",
+          "name": "Rainbow",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PDA0002.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PDA0002.jpg"
+        },
+        {
+          "code": "PJA0101",
+          "nameJa": "ゼブラグロー",
+          "name": "Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PDA0101.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PDA0101.jpg"
+        },
+        {
+          "code": "PJA0270",
+          "nameJa": "ピンクキャンディー",
+          "name": "Pink Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_30_PDA0270.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_30_PDA0270.jpg"
+        },
+        {
+          "code": "PHA0055",
+          "nameJa": "グリーンゴールド",
+          "name": "Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_30_PHA0055.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_30_PHA0055.jpg"
+        },
+        {
+          "code": "PHA0009",
+          "nameJa": "ピンクバック",
+          "name": "Pink Back",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0009.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0009.jpg"
+        },
+        {
+          "code": "PHA0011",
+          "nameJa": "マイワシ",
+          "name": "Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0011.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0011.jpg"
+        },
+        {
+          "code": "PHA0020",
+          "nameJa": "ブルーバック",
+          "name": "Blue Back",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0020.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0020.jpg"
+        },
+        {
+          "code": "PHA0026",
+          "nameJa": "アカキン",
+          "name": "Red-Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0026.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0026.jpg"
+        },
+        {
+          "code": "PHA0187",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0187.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0187.jpg"
+        },
+        {
+          "code": "PMA0487",
+          "nameJa": "リアルキス",
+          "name": "リアルキス",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/drag-metal-cast/PMA0487.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PMA0487-1.jpg"
+        },
+        {
+          "code": "PMA0490",
+          "nameJa": "リアルコノシロ",
+          "name": "リアルコノシロ",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PMA0490-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PMA0490-1.jpg"
+        }
+      ],
+      "description": {
+        "ja": "コンパクトなボディが生み出す使い易さで根強い人気!!ショアジグの勢力図を書き換えるドラッグメタルキャストコンパクトに仕上げられたファットボディのドラッグメタルキャスト。キャストに不慣れな初心者でも抜群の飛距離をマーク。また安定したスイミング性能と水平スライドフォールを併せ持ち、ただ巻き＆ジャーク時の素早い反応と軽妙な操作感の両立を実現。ぶっ飛んで、効率よくスッとフォール、シャクってもただ巻きでもテールを振ってハイアピールする万能モデル。ショアジグ最初の1本として選ぶのに最適です。",
+        "pt": "A versão original: corpo compacto e encorpado, fácil de arremessar longe mesmo para iniciantes. Nada estável e cai deslizando na horizontal; funciona tanto em recolhimento contínuo quanto em jerks. Boa escolha como primeiro jig de costeira."
+      }
+    },
+    {
+      "id": "slim",
+      "name": "Slim",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_MAIN-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_MAIN-1.jpg",
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 20,
+          "lengthMm": 59,
+          "widthMm": null,
+          "priceJpy": 800,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#11,リア:トレブルフック#7",
+            "pt": "Frente: assist com tinsel #11 · Traseira: garateia #7"
+          }
+        },
+        {
+          "weightG": 30,
+          "lengthMm": 64,
+          "widthMm": null,
+          "priceJpy": 850,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13,リア:トレブルフック#6",
+            "pt": "Frente: assist com tinsel #13 · Traseira: garateia #6"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 74,
+          "widthMm": null,
+          "priceJpy": 900,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13,リア:トレブルフック#6",
+            "pt": "Frente: assist com tinsel #13 · Traseira: garateia #6"
+          }
+        },
+        {
+          "weightG": 60,
+          "lengthMm": 84,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#14,リア:トレブルフック#4",
+            "pt": "Frente: assist com tinsel #14 · Traseira: garateia #4"
+          }
+        },
+        {
+          "weightG": 80,
+          "lengthMm": 90,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#14×2,リア:なし",
+            "pt": "Frente: assist com tinsel #14×2 · Traseira: sem anzol"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PGH0564",
+          "nameJa": "リアル金ナゴGB",
+          "name": "リアルGold ナゴGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_PGH0564.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_PGH0564.jpg"
+        },
+        {
+          "code": "PHH0568",
+          "nameJa": "リアル銀ナゴ",
+          "name": "リアルSilver ナゴ",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_PHH0568.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_PHH0568.jpg"
+        },
+        {
+          "code": "GMA0486",
+          "nameJa": "リアルイワシ",
+          "name": "リアルSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GMA0486-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GMA0486-1.jpg"
+        },
+        {
+          "code": "PNA0488",
+          "nameJa": "リアルアジ",
+          "name": "リアルHorse Mackerel",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GNA0488-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GNA0488-1.jpg"
+        },
+        {
+          "code": "PNA0489",
+          "nameJa": "リアルサバ",
+          "name": "リアルMackerel",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GNA0489-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GNA0489-1.jpg"
+        },
+        {
+          "code": "PHA0009",
+          "nameJa": "ピンクバック",
+          "name": "Pink Back",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PHA0009.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PHA0009.jpg"
+        },
+        {
+          "code": "PHA0011",
+          "nameJa": "マイワシ",
+          "name": "Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PHA0011.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PHA0011.jpg"
+        },
+        {
+          "code": "PHA0026",
+          "nameJa": "アカキン",
+          "name": "Red-Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PHA0026.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PHA0026.jpg"
+        },
+        {
+          "code": "PHA0040",
+          "nameJa": "ブルピンゼブラグロー",
+          "name": "Blue-Pink Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PHA0040.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PHA0040.jpg"
+        },
+        {
+          "code": "PHA0187",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PHA0187.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PHA0187.jpg"
+        },
+        {
+          "code": "PJA0045",
+          "nameJa": "ピンクゴールドゼブラGR",
+          "name": "Pink Gold Zebra GR",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PJA0045.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PJA0045.jpg"
+        },
+        {
+          "code": "PJA0101",
+          "nameJa": "ゼブラグロー",
+          "name": "Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PJA0101.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PJA0101.jpg"
+        },
+        {
+          "code": "PJA0210",
+          "nameJa": "シラス",
+          "name": "Whitebait",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PJA0210.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_cast_slim_PJA0210.jpg"
+        },
+        {
+          "code": "PHA0055",
+          "nameJa": "グリーンゴールド",
+          "name": "Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slim_PHA0055.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slim_PHA0055.jpg"
+        },
+        {
+          "code": "PMA0487",
+          "nameJa": "リアルキス",
+          "name": "リアルキス",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GMA0487-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GMA0487-1.jpg"
+        },
+        {
+          "code": "GMA0490",
+          "nameJa": "リアルコノシロ",
+          "name": "リアルコノシロ",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GMA0490-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_SLIM_30_GMA0490-1.jpg"
+        }
+      ],
+      "description": {
+        "ja": "シーバスジギングにも最適のスリム!一般的なベイトフィッシュのフォルムに合わせたドラッグメタルキャストスリム。引き重り感が少なく、扱い易いセンターバランス設計により、タダ巻きはもちろん、多彩なロッド操作に機敏に対応。軽快でストレスのない安定したスイミング性能を誇ります。ロッドをシャクって止めて沈める『ジャーク＆フォール』アクションでは、ヒラを打ちながらの強烈なフラッシングと、一瞬の喰わせの間を演出するフォール姿勢で喰い渋るターゲットを攻略。状況に応じてロッドのシャクり方やリトリーブスピードを変えればさらに効果的です。",
+        "pt": "Versão alongada, no formato das iscas naturais mais comuns, e boa também para robalo. Equilíbrio central que reduz o peso na recuperação e responde bem a vários trabalhos de vara; no jerk-and-fall dá flashes laterais fortes e uma queda que provoca o ataque."
+      }
+    },
+    {
+      "id": "slow",
+      "name": "Slow",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_MAIN_4.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_MAIN_4.jpg",
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 15,
+          "lengthMm": 44,
+          "widthMm": null,
+          "priceJpy": 750,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#8×2,リア:トレブルフック#8",
+            "pt": "Frente: assist com tinsel #8×2 · Traseira: garateia #8"
+          }
+        },
+        {
+          "weightG": 20,
+          "lengthMm": 49,
+          "widthMm": null,
+          "priceJpy": 800,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#11×2,リア:アシストフック#11",
+            "pt": "Frente: assist com tinsel #11×2 · Traseira: assist #11"
+          }
+        },
+        {
+          "weightG": 30,
+          "lengthMm": 56,
+          "widthMm": null,
+          "priceJpy": 850,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13×2,リア:アシストフック#13",
+            "pt": "Frente: assist com tinsel #13×2 · Traseira: assist #13"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 60,
+          "widthMm": null,
+          "priceJpy": 900,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13×2,リア:アシストフック#13",
+            "pt": "Frente: assist com tinsel #13×2 · Traseira: assist #13"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PHA0006",
+          "nameJa": "アジ",
+          "name": "Horse Mackerel",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PHA0006.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PHA0006.jpg"
+        },
+        {
+          "code": "PJA0002",
+          "nameJa": "レインボー",
+          "name": "Rainbow",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PDA0002.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PDA0002.jpg"
+        },
+        {
+          "code": "PJA0045",
+          "nameJa": "ピンクゴールドゼブラGR",
+          "name": "Pink Gold Zebra GR",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PDA0045.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PDA0045.jpg"
+        },
+        {
+          "code": "PJA0101",
+          "nameJa": "ゼブラグロー",
+          "name": "Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PDA0101.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PDA0101.jpg"
+        },
+        {
+          "code": "PJA0171",
+          "nameJa": "ピンクゼブラグロー",
+          "name": "Pink Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PDA0171.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PDA0171.jpg"
+        },
+        {
+          "code": "PJA0270",
+          "nameJa": "ピンクキャンディー",
+          "name": "Pink Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PDA0270.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PDA0270.jpg"
+        },
+        {
+          "code": "PHA0055",
+          "nameJa": "グリーンゴールド",
+          "name": "Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PHA0055.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PHA0055.jpg"
+        },
+        {
+          "code": "PHA0011",
+          "nameJa": "マイワシ",
+          "name": "Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PHA0011.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PHA0011.jpg"
+        },
+        {
+          "code": "PHA0026",
+          "nameJa": "アカキン",
+          "name": "Red-Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PHA0026.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PHA0026.jpg"
+        },
+        {
+          "code": "PHA0187",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PHA0187.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_slow_PHA0187.jpg"
+        }
+      ],
+      "description": {
+        "ja": "絶妙なスローフォールとスイミングアクションが釣果の秘訣!!魚種を問わず優れた実績を残すドラッグメタルキャストスロー青物だけでなく、フラットフィッシュやロックフィッシュ等、様々な魚種に効果的なショアスロージギング専用ドラッグメタルキャストスロー。扁平ボディが生み出すピッチの細かいキラキラフォールでターゲットに喰わせの間を与え、ボディ形状の追求によりストレスとなる引き重り感を軽減。扁平ボディにありがちな飛びの悪さに対しても、絶妙なウェイトバランスで安定したキャスト性能を備えます。フック仕様はフロントにティンセル付ダブルアシストフック、リアにシングルアシストフックを採用。ボトムを攻めるための根掛かりしにくい設定です。",
+        "pt": "Feita para slow jigging de costeira: corpo achatado com queda lenta e brilhante, que dá tempo para o peixe atacar. Rende com vários peixes, inclusive linguados e peixes de pedra. Vem com assist duplo com tinsel na frente e assist simples atrás, que enrosca menos no fundo."
+      }
+    },
+    {
+      "id": "shot",
+      "name": "Shot",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/main_hook.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/main_hook.jpg",
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 15,
+          "lengthMm": 47,
+          "widthMm": null,
+          "priceJpy": 850,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#8 リア:トレブルフック&ブレード#8",
+            "pt": "Frente: assist com tinsel #8 · Traseira: garateia com blade #8"
+          }
+        },
+        {
+          "weightG": 20,
+          "lengthMm": 53,
+          "widthMm": null,
+          "priceJpy": 900,
+          "hooks": {
+            "ja": "アシストフック&ティンセル#11 リア:トレブルフック&ブレード#7",
+            "pt": "Frente: assist com tinsel #11 · Traseira: garateia com blade #7"
+          }
+        },
+        {
+          "weightG": 30,
+          "lengthMm": 60,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "アシストフック&ティンセル#13 リア:トレブルフック&ブレード#6",
+            "pt": "Frente: assist com tinsel #13 · Traseira: garateia com blade #6"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 67,
+          "widthMm": null,
+          "priceJpy": 1000,
+          "hooks": {
+            "ja": "アシストフック&ティンセル#13 リア:トレブルフック&ブレード#6",
+            "pt": "Frente: assist com tinsel #13 · Traseira: garateia com blade #6"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PHA0040",
+          "nameJa": "ブルピンゼブラグロー",
+          "name": "Blue-Pink Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/DM_SHOT_PHA0040.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/DM_SHOT_PHA0040.jpg"
+        },
+        {
+          "code": "PHA0270",
+          "nameJa": "ピンクキャンディー",
+          "name": "Pink Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/DM_SHOT_PHA0270.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/DM_SHOT_PHA0270.jpg"
+        },
+        {
+          "code": "PHA0572",
+          "nameJa": "UV RHホロ",
+          "name": "UV RHHolo",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/DM_SHOT_PHA0572.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/DM_SHOT_PHA0572.jpg"
+        },
+        {
+          "code": "PHA0002",
+          "nameJa": "レインボー",
+          "name": "Rainbow",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0002.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0002.jpg"
+        },
+        {
+          "code": "PHA0009",
+          "nameJa": "ピンクバック",
+          "name": "Pink Back",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0009.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0009.jpg"
+        },
+        {
+          "code": "PHA0011",
+          "nameJa": "マイワシ",
+          "name": "Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0011.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0011.jpg"
+        },
+        {
+          "code": "PHA0026",
+          "nameJa": "アカキン",
+          "name": "Red-Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0026.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0026.jpg"
+        },
+        {
+          "code": "PHA0055",
+          "nameJa": "グリーンゴールド",
+          "name": "Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0055.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0055.jpg"
+        },
+        {
+          "code": "PHA0187",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0187.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PHA0187.jpg"
+        },
+        {
+          "code": "PJA0045",
+          "nameJa": "ピンクゴールドゼブラグロー",
+          "name": "Pink Gold Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PJA0045.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PJA0045.jpg"
+        },
+        {
+          "code": "PJA0101",
+          "nameJa": "ゼブラグロー",
+          "name": "Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PJA0101.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/05/drag_metal_cast_shot_PJA0101.jpg"
+        }
+      ],
+      "description": {
+        "ja": "遠投能力＋ブレード効果で死角なし！！ドラッグメタルショットデビュー。遥か彼方へキャストするためのリア重心バランス設定と、フラットサイドボディ・ウィローブレードフックシステムを採用し、巻くだけで高出力フラッシングでハイアピール。広射程範囲から魚をサーチし、投げて巻くだけでターゲットを魅了し、手元に伝わる振動でアクションイメージがつきやすいルアーとなっている。",
+        "pt": "Centro de peso traseiro para arremessos muito longos, laterais planas e garateia com blade tipo salgueiro atrás. Basta recolher para gerar muito brilho e vibração, buscando peixes em uma área ampla."
+      }
+    },
+    {
+      "id": "ssz",
+      "name": "SSZ",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1756969135/DRAG_SSB_MAIN.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1756969135/DRAG_SSB_MAIN.jpg",
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 20,
+          "lengthMm": 70,
+          "widthMm": null,
+          "priceJpy": 850,
+          "hooks": {
+            "ja": "フロント:アシストフック#13,リア:トレブルフック#7",
+            "pt": "Frente: assist #13 · Traseira: garateia #7"
+          }
+        },
+        {
+          "weightG": 30,
+          "lengthMm": 80,
+          "widthMm": null,
+          "priceJpy": 900,
+          "hooks": {
+            "ja": "フロント:アシストフック#13,リア:トレブルフック#6",
+            "pt": "Frente: assist #13 · Traseira: garateia #6"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 88,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "フロント:アシストフック#13,リア:トレブルフック#6",
+            "pt": "Frente: assist #13 · Traseira: garateia #6"
+          }
+        },
+        {
+          "weightG": 60,
+          "lengthMm": 100,
+          "widthMm": null,
+          "priceJpy": 1000,
+          "hooks": {
+            "ja": "フロント:アシストフック#14,リア:トレブルフック#4",
+            "pt": "Frente: assist #14 · Traseira: garateia #4"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PHA0009",
+          "nameJa": "ピンクバック",
+          "name": "Pink Back",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PHA0009.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PHA0009.jpg"
+        },
+        {
+          "code": "PHA0011",
+          "nameJa": "マイワシ",
+          "name": "Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PHA0011.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PHA0011.jpg"
+        },
+        {
+          "code": "PHA0026",
+          "nameJa": "アカキン",
+          "name": "Red-Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PHA0026.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PHA0026.jpg"
+        },
+        {
+          "code": "PHA0055",
+          "nameJa": "グリーンゴールド",
+          "name": "Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PHA0055.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PHA0055.jpg"
+        },
+        {
+          "code": "PHA0187",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PHA0187.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PHA0187.jpg"
+        },
+        {
+          "code": "PJA0045",
+          "nameJa": "ピンクゴールドゼブラGR",
+          "name": "Pink Gold Zebra GR",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PJA0045.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PJA0045.jpg"
+        },
+        {
+          "code": "PJA0101",
+          "nameJa": "ゼブラグロー",
+          "name": "Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PJA0101.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PJA0101.jpg"
+        },
+        {
+          "code": "PJA0270",
+          "nameJa": "ピンクキャンディー",
+          "name": "Pink Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PJA0270.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DM_SSZ_PJA0270.jpg"
+        }
+      ],
+      "description": {
+        "ja": "サワラや青物にスーパースリム!堅い亜鉛合金だから実現出来た超スリムボディのドラッグメタルキャストSSZ。比重の軽い亜鉛ボディにより、浮き上がり易く表層でうわずった青物狙いに抜群の威力を発揮します。また、通常のメタルジグに比べスローに引け、フォールアクションにも優れることから、巻いて止めて沈めるの『ストップ＆ゴー』アクションでヒラメ狙いにも威力を発揮。空気抵抗の少ない超スリムボディが驚愕の飛距離を実現し、攻め切れなった沖のポイントを攻略します。",
+        "pt": "Corpo superslim de liga de zinco, mais leve que chumbo: sobe com facilidade e trabalha bem perto da superfície, ótimo para sawara (cavala) e peixes de passagem. Pode ser recolhido devagar e cai bem, então também funciona no stop-and-go para linguado."
+      }
+    },
+    {
+      "id": "tg",
+      "name": "TG",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/dragmetalcast_TG_hooks2.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/dragmetalcast_TG_hooks2.jpg",
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 30,
+          "lengthMm": 44,
+          "widthMm": null,
+          "priceJpy": 1800,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#11×2,リア:なし",
+            "pt": "Frente: assist com tinsel #11×2 · Traseira: sem anzol"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 49,
+          "widthMm": null,
+          "priceJpy": 2000,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13×2,リア:なし",
+            "pt": "Frente: assist com tinsel #13×2 · Traseira: sem anzol"
+          }
+        },
+        {
+          "weightG": 50,
+          "lengthMm": 52,
+          "widthMm": null,
+          "priceJpy": 2100,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13×2,リア:なし",
+            "pt": "Frente: assist com tinsel #13×2 · Traseira: sem anzol"
+          }
+        },
+        {
+          "weightG": 60,
+          "lengthMm": 56,
+          "widthMm": null,
+          "priceJpy": 2200,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13×2,リア:なし",
+            "pt": "Frente: assist com tinsel #13×2 · Traseira: sem anzol"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PJA0395",
+          "nameJa": "チャートゴールドゼブラ",
+          "name": "Chartreuse Gold Zebra",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PJA0395.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PJA0395.jpg"
+        },
+        {
+          "code": "PJA0126",
+          "nameJa": "ゴールドゼブラグロー",
+          "name": "Gold Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PJA0126.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PJA0126.jpg"
+        },
+        {
+          "code": "PHA0009",
+          "nameJa": "ピンクバック",
+          "name": "Pink Back",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PHA0009.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PHA0009.jpg"
+        },
+        {
+          "code": "PHA0026",
+          "nameJa": "アカキン",
+          "name": "Red-Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PHA0026.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PHA0026.jpg"
+        },
+        {
+          "code": "PHA0055",
+          "nameJa": "グリーンゴールド",
+          "name": "Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PHA0055.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PHA0055.jpg"
+        },
+        {
+          "code": "PHA0187",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PHA0187.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PHA0187.jpg"
+        },
+        {
+          "code": "PJA0101",
+          "nameJa": "ゼブラグロー",
+          "name": "Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PJA0101.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_DMC_TG_PJA0101.jpg"
+        }
+      ],
+      "description": {
+        "ja": "シルエットを小さく見せたい時はタングステン!タングステンを使用した高比重ボディのドラッグメタルキャストTG。鉛ボディのドラッグメタルキャストと比べて同サイズで約倍のウエイト設定を実現。シラスなど超小型のベイトフィッシュの偏食時や、喰い渋りの状況下で、ボディサイズを小さく見せたい時に絶対的な威力を発揮。高比重で沈下スピードが段違いに速いので、急深サーフや潮の流れが速い時にも最適です。TGでなければ釣れない状況が必ずあります。",
+        "pt": "Corpo de tungstênio: cerca do dobro do peso de um jig de chumbo do mesmo tamanho. Ideal quando o peixe está comendo isca miúda, quando está difícil, em praias fundas ou com correnteza forte."
+      }
+    },
+    {
+      "id": "slim-tg",
+      "name": "Slim TG",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/dragmetalcast_TG_hooks-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/dragmetalcast_TG_hooks-1.jpg",
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 30,
+          "lengthMm": 55,
+          "widthMm": null,
+          "priceJpy": 1800,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#11×2,リア:なし",
+            "pt": "Frente: assist com tinsel #11×2 · Traseira: sem anzol"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 60,
+          "widthMm": null,
+          "priceJpy": 2000,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13×2,リア:なし",
+            "pt": "Frente: assist com tinsel #13×2 · Traseira: sem anzol"
+          }
+        },
+        {
+          "weightG": 50,
+          "lengthMm": 65,
+          "widthMm": null,
+          "priceJpy": 2100,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13×2,リア:なし",
+            "pt": "Frente: assist com tinsel #13×2 · Traseira: sem anzol"
+          }
+        },
+        {
+          "weightG": 60,
+          "lengthMm": 70,
+          "widthMm": null,
+          "priceJpy": 2200,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13×2,リア:なし",
+            "pt": "Frente: assist com tinsel #13×2 · Traseira: sem anzol"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PHA0009",
+          "nameJa": "ピンクバック",
+          "name": "Pink Back",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/DRAG_SLIM_TG_PHA0009.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/DRAG_SLIM_TG_PHA0009.jpg"
+        },
+        {
+          "code": "PHA0026",
+          "nameJa": "アカキン",
+          "name": "Red-Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/DRAG_SLIM_TG_PHA0026.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/DRAG_SLIM_TG_PHA0026.jpg"
+        },
+        {
+          "code": "PHA0055",
+          "nameJa": "グリーンゴールド",
+          "name": "Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/DRAG_SLIM_TG_PHA0055.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/DRAG_SLIM_TG_PHA0055.jpg"
+        },
+        {
+          "code": "PHA0187",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/DRAG_SLIM_TG_PHA0187.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/DRAG_SLIM_TG_PHA0187.jpg"
+        },
+        {
+          "code": "PJA0101",
+          "nameJa": "ゼブラグロー",
+          "name": "Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/DRAG_SLIM_TG_PDA0101.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/DRAG_SLIM_TG_PDA0101.jpg"
+        },
+        {
+          "code": "PJA0395",
+          "nameJa": "チャートゴールドゼブラ",
+          "name": "Chartreuse Gold Zebra",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/DRAG_SLIM_TG_PJA0395.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/02/DRAG_SLIM_TG_PJA0395.jpg"
+        }
+      ],
+      "description": {
+        "ja": "スレた魚も思わず反応する一口サイズ!高比重タングステンボディなので、潮の速い状況に使い易い。また、鉛に比べシルエットが小さく、マイクロベイトに反応している時に威力を発揮！アタリがあるがなかなか食い込まない食い渋りの状況でも釣果を叩き出します！特に細身のベイトに合わせたスリムなボディが捕食本能を刺激し、ターゲットに口を使わせます。ロッドアクションはそのまま、ここ一番の時に有効的に使ってみましょう。",
+        "pt": "Tungstênio em corpo fino e pequeno: afunda rápido em correnteza forte e tem silhueta reduzida para quando o peixe está atrás de microiscas ou só belisca sem atacar."
+      }
+    },
+    {
+      "id": "hirame-selection",
+      "name": "Hirame Selection",
+      "nameJa": "ヒラメセレクション",
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1770017862/CAST_HIRAME_main_2026.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1770017862/CAST_HIRAME_main_2026.jpg",
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 20,
+          "lengthMm": 49,
+          "widthMm": null,
+          "priceJpy": 900,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#11,リア:ブレードフック#11",
+            "pt": "Frente: assist com tinsel #11 · Traseira: anzol com blade #11"
+          }
+        },
+        {
+          "weightG": 30,
+          "lengthMm": 56,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13,リア:ブレードフック#13",
+            "pt": "Frente: assist com tinsel #13 · Traseira: anzol com blade #13"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 60,
+          "widthMm": null,
+          "priceJpy": 1000,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13,リア:ブレードフック#13",
+            "pt": "Frente: assist com tinsel #13 · Traseira: anzol com blade #13"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PYA0811",
+          "nameJa": "フェイクベイト",
+          "name": "フェイクBait",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770017897/DMC_ACC0672.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770017897/DMC_ACC0672.jpg"
+        },
+        {
+          "code": "PPA0706",
+          "nameJa": "UVブルピンゴールド",
+          "name": "UV Blue-Pink Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715132818/DMC_PPA0706.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715132818/DMC_PPA0706.jpg"
+        },
+        {
+          "code": "PPA0546",
+          "nameJa": "UVピーチグロー",
+          "name": "UVピーチGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715132826/DMC_PPA0546.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715132826/DMC_PPA0546.jpg"
+        },
+        {
+          "code": "PPA0280",
+          "nameJa": "UVヒラメピンクIII",
+          "name": "UVヒGlitter Pink III",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/cast_hirame_PPA0280.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/cast_hirame_PPA0280.jpg"
+        },
+        {
+          "code": "PPA0799",
+          "nameJa": "UVデイフラッシャー",
+          "name": "UVデイフラッシャー",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741054053/DMC30_PPA0799.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741054053/DMC30_PPA0799.jpg"
+        },
+        {
+          "code": "ACC0016",
+          "nameJa": "マットピンク",
+          "name": "Matte Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/cast_hirame_ACC0016.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/cast_hirame_ACC0016.jpg"
+        },
+        {
+          "code": "ACC0028",
+          "nameJa": "マットチャート",
+          "name": "Matte Chartreuse",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770017960/DMC_ACC0028.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770017960/DMC_ACC0028.jpg"
+        },
+        {
+          "code": "ACC0672",
+          "nameJa": "マットチャートピンクOB",
+          "name": "Matte Chartreuse Pink OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715132808/DMC_ACC0672.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715132808/DMC_ACC0672.jpg"
+        }
+      ],
+      "description": {
+        "ja": "ドラッグメタルに『ヒラメセレクションカラー』登場。特許取得済み！集魚力抜群のブレードフックを標準装備！（特許第7264347号）コンパクトに仕上げられたファットボディのドラッグメタルキャスト。",
+        "pt": "Cores escolhidas para linguado (hirame) no corpo da Cast, com anzol com blade patenteado de série para atrair mais peixes."
+      }
+    },
+    {
+      "id": "slim-hirame-selection",
+      "name": "Slim Hirame Selection",
+      "nameJa": "Slim ヒラメセレクション",
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1770017997/DRAG_SLIM_MAIN_hook_2026.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1770017997/DRAG_SLIM_MAIN_hook_2026.jpg",
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 20,
+          "lengthMm": 59,
+          "widthMm": null,
+          "priceJpy": 900,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#11,リア:ブレードフック#11",
+            "pt": "Frente: assist com tinsel #11 · Traseira: anzol com blade #11"
+          }
+        },
+        {
+          "weightG": 30,
+          "lengthMm": 64,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13,リア:ブレードフック#13",
+            "pt": "Frente: assist com tinsel #13 · Traseira: anzol com blade #13"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 74,
+          "widthMm": null,
+          "priceJpy": 1000,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13,リア:ブレードフック#13",
+            "pt": "Frente: assist com tinsel #13 · Traseira: anzol com blade #13"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PYA0811",
+          "nameJa": "フェイクベイト",
+          "name": "フェイクBait",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770018033/DMCTSM_PYA0811.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770018033/DMCTSM_PYA0811.jpg"
+        },
+        {
+          "code": "PPA0706",
+          "nameJa": "UVブルピンゴールド",
+          "name": "UV Blue-Pink Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715133942/DMCS_PPA0706.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715133942/DMCS_PPA0706.jpg"
+        },
+        {
+          "code": "PPA0546",
+          "nameJa": "UVピーチグロー",
+          "name": "UVピーチGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715133963/DMCS_PPA00546.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715133963/DMCS_PPA00546.jpg"
+        },
+        {
+          "code": "PPA0280",
+          "nameJa": "UVヒラメピンクIII",
+          "name": "UVヒGlitter Pink III",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/cast-slim_hirame_PPA0280.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/cast-slim_hirame_PPA0280.jpg"
+        },
+        {
+          "code": "PPA0799",
+          "nameJa": "UVデイフラッシャー",
+          "name": "UVデイフラッシャー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741054258/DMCS40_PPA0799.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741054258/DMCS40_PPA0799.jpg"
+        },
+        {
+          "code": "ACC0016",
+          "nameJa": "マットピンク",
+          "name": "Matte Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/cast-slim_hirame_ACC0016.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/cast-slim_hirame_ACC0016.jpg"
+        },
+        {
+          "code": "ACC0028",
+          "nameJa": "マットチャート",
+          "name": "Matte Chartreuse",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770018064/DMCTSM__ACC0028.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770018064/DMCTSM__ACC0028.jpg"
+        },
+        {
+          "code": "ACC0672",
+          "nameJa": "マットチャートピンクOB",
+          "name": "Matte Chartreuse Pink OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715133895/DMCS_ACC0672.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715133895/DMCS_ACC0672.jpg"
+        }
+      ],
+      "description": {
+        "ja": "ドラッグメタルに『ヒラメセレクションカラー』登場。特許取得済み！集魚力抜群のブレードフックを標準装備！（特許第7264347号）一般的なベイトフィッシュのフォルムに合わせたドラッグメタルキャストスリム。引き重り感が少なく、扱い易いセンターバランス設計により、タダ巻きはもちろん、多彩なロッド操作に機敏に対応。軽快でストレスのない安定したスイミング性能を誇ります。",
+        "pt": "Cores para linguado (hirame) no corpo da Slim, com anzol com blade patenteado de série. Mantém o equilíbrio central e a natação estável da Slim."
+      }
+    },
+    {
+      "id": "ssblade",
+      "name": "SSBLADE",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1756968883/DRAG_SSB_MAIN.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1756968883/DRAG_SSB_MAIN.jpg",
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 28,
+          "lengthMm": 78,
+          "widthMm": null,
+          "priceJpy": 1000,
+          "hooks": {
+            "ja": "フロント/シングルアシスト#14 リア/ブレードフックシングル#13",
+            "pt": "Frente: assist simples #14 · Traseira: anzol simples com blade #13"
+          }
+        },
+        {
+          "weightG": 42,
+          "lengthMm": 88,
+          "widthMm": null,
+          "priceJpy": 1050,
+          "hooks": {
+            "ja": "フロント/シングルアシスト#14 リア/ブレードフックシングル#13",
+            "pt": "Frente: assist simples #14 · Traseira: anzol simples com blade #13"
+          }
+        },
+        {
+          "weightG": 55,
+          "lengthMm": 97,
+          "widthMm": null,
+          "priceJpy": 1100,
+          "hooks": {
+            "ja": "フロント/シングルアシスト#15 リア/ブレードフックシングル#15",
+            "pt": "Frente: assist simples #15 · Traseira: anzol simples com blade #15"
+          }
+        },
+        {
+          "weightG": 80,
+          "lengthMm": 111,
+          "widthMm": null,
+          "priceJpy": 1150,
+          "hooks": {
+            "ja": "フロント/シングルアシスト#15 リア/ブレードフックシングル#15",
+            "pt": "Frente: assist simples #15 · Traseira: anzol simples com blade #15"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PPA0890",
+          "nameJa": "UVフラッシュ&チャートイワシG",
+          "name": "UV Flash &Chartreuse Sardine G",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968743/DM_SSB42_PPA0890.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968743/DM_SSB42_PPA0890.jpg"
+        },
+        {
+          "code": "PPA0891",
+          "nameJa": "UVセクシーピンクZG",
+          "name": "UVセクシーPink ZG",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968779/DM_SSB42_PPA0891.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968779/DM_SSB42_PPA0891.jpg"
+        },
+        {
+          "code": "PPA0892",
+          "nameJa": "UVシルバーPZG",
+          "name": "UV Silver PZG",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968807/DM_SSB42_PPA0892.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968807/DM_SSB42_PPA0892.jpg"
+        },
+        {
+          "code": "PKA0893",
+          "nameJa": "UVコットンキャンディGB",
+          "name": "UVコットンCandy GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968837/DM_SSB42_PKA08930.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1756968837/DM_SSB42_PKA08930.jpg"
+        },
+        {
+          "code": "PFA0621",
+          "nameJa": "UVブルピンイワシ",
+          "name": "UV Blue-Pink Sardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0621.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0621.jpg"
+        },
+        {
+          "code": "PFA0622",
+          "nameJa": "UVピンクイワシ",
+          "name": "UV Pink Sardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0622.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0622.jpg"
+        },
+        {
+          "code": "PFA0101",
+          "nameJa": "ゼブラグロー",
+          "name": "Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0101.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0101.jpg"
+        },
+        {
+          "code": "PFA0623",
+          "nameJa": "UVアカキン",
+          "name": "UV Red-Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0623.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0623.jpg"
+        },
+        {
+          "code": "PFA0045",
+          "nameJa": "ピンクゴールドゼブラGR",
+          "name": "Pink Gold Zebra GR",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0045.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0045.jpg"
+        },
+        {
+          "code": "PFA0604",
+          "nameJa": "マイワシグローベリー",
+          "name": "Sardine Glow Belly",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0604.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0604.jpg"
+        },
+        {
+          "code": "PFA0512",
+          "nameJa": "UVグリーンゴールド",
+          "name": "UV Green Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0512.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PFA0512.jpg"
+        },
+        {
+          "code": "PNA0624",
+          "nameJa": "UVカタボシイワシ",
+          "name": "UVカタボシSardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PNA0624.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PNA0624.jpg"
+        },
+        {
+          "code": "PSA0625",
+          "nameJa": "UVギンピカシルバー",
+          "name": "UVギンピカSilver",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PSA0625.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PSA0625.jpg"
+        },
+        {
+          "code": "PCC0605",
+          "nameJa": "ピンクグロー",
+          "name": "Pink Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28,
+            42,
+            55,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PCC0605.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/DM_SSB_PCC0605.jpg"
+        }
+      ],
+      "description": {
+        "ja": "投げて巻くだけ！スリムボディのスイミングブレードジグ！スーパースリムボディは空気抵抗が少なく、圧倒的な飛距離を実現！ベイトラクなシルエットは喰い渋るターゲットにも効果を発揮します。標準装備のコロラドブレードは逃げ惑う小魚のフラッシングを演出！投げて巻くだけで広範囲から魚を誘い出し、誰でも簡単なショアジグゲームを実現します。",
+        "pt": "Jig de natação com blade: corpo superslim que voa longe e silhueta discreta para peixes desconfiados. A blade Colorado imita o brilho de peixinhos fugindo. É só arremessar e recolher."
+      }
+    },
+    {
+      "id": "slim-tachiuo-limited",
+      "name": "Slim Tachiuo Limited",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1715131773/DM_slim_limited_main.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1715131773/DM_slim_limited_main.jpg",
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 20,
+          "lengthMm": 59,
+          "widthMm": null,
+          "priceJpy": 800,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#11 リア:トレブルフック#7",
+            "pt": "Frente: assist com tinsel #11 · Traseira: garateia #7"
+          }
+        },
+        {
+          "weightG": 30,
+          "lengthMm": 64,
+          "widthMm": null,
+          "priceJpy": 850,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13 リア:トレブルフック#6",
+            "pt": "Frente: assist com tinsel #13 · Traseira: garateia #6"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 74,
+          "widthMm": null,
+          "priceJpy": 900,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13 リア:トレブルフック#6",
+            "pt": "Frente: assist com tinsel #13 · Traseira: garateia #6"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PCC0736",
+          "nameJa": "ダブルピンクフルグロー",
+          "name": "ダBlue-Pink クFull Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715131891/DRAG_SLIM_30_PCC0736.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715131891/DRAG_SLIM_30_PCC0736.jpg"
+        },
+        {
+          "code": "PNA0474",
+          "nameJa": "夜更しピンク",
+          "name": "夜更しPink",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/06/DRAG_SLIM_30_PNA0474.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/06/DRAG_SLIM_30_PNA0474.jpg"
+        },
+        {
+          "code": "PPA0431",
+          "nameJa": "ピンクムラサキゼブラグロー",
+          "name": "Pink ムラサキZebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/06/DRAG_SLIM_30_PNA0431.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/06/DRAG_SLIM_30_PNA0431.jpg"
+        },
+        {
+          "code": "PCC0439",
+          "nameJa": "フルグロー",
+          "name": "Full Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/06/DRAG_SLIM_30_PNA0439.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/06/DRAG_SLIM_30_PNA0439.jpg"
+        }
+      ],
+      "description": {
+        "ja": "太刀魚爆釣れカラーに新色追加！今年のタチウオ専用カラーはドットグローとケイムラ+グローが新たに追加！グローの中でもナチュラルにアピール出来るドットグローはフルグローやゼブラグローに反応してこない場合でも効率よく釣ることが出来ます。ケイムラカラーは薄暗いマズメ時にグローよりも自然にアピールが出来るカラーで効果抜群。デイゲームでも威力抜群なカラーです。",
+        "pt": "Cores especiais para peixe-espada (tachiuo) no corpo da Slim, incluindo glow pontilhado e cores UV com glow, que chamam atenção de forma mais natural no lusco-fusco e durante o dia."
+      }
+    },
+    {
+      "id": "shot-tachiuo-limited",
+      "name": "Shot Tachiuo Limited",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/main_hook-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/main_hook-1.jpg",
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 20,
+          "lengthMm": 53,
+          "widthMm": null,
+          "priceJpy": 900,
+          "hooks": null
+        },
+        {
+          "weightG": 30,
+          "lengthMm": 60,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": null
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 67,
+          "widthMm": null,
+          "priceJpy": 1000,
+          "hooks": null
+        }
+      ],
+      "colors": [
+        {
+          "code": "PPA0436",
+          "nameJa": "ムラサキピンクゼブラグロー",
+          "name": "ムラサキPink Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/DM_cast_shot_tachi_PPA0436.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/DM_cast_shot_tachi_PPA0436.jpg"
+        },
+        {
+          "code": "PPA0594",
+          "nameJa": "スーパーグローピンクゼブラ",
+          "name": "スーパーGlow Pink Zebra",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/DM_cast_shot_tachi_PPA0594.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/DM_cast_shot_tachi_PPA0594.jpg"
+        },
+        {
+          "code": "PPA0595",
+          "nameJa": "UVパープルグローテール",
+          "name": "UV Purple Glow Tail",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/DM_cast_shot_tachi_PPA0595.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/DM_cast_shot_tachi_PPA0595.jpg"
+        },
+        {
+          "code": "PPA0596",
+          "nameJa": "UVパープルイワシグローテール",
+          "name": "UV Purple Sardine Glow Tail",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/drag_metal_cast_shot_PPA0596.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/drag_metal_cast_shot_PPA0596.jpg"
+        }
+      ],
+      "description": {
+        "ja": "ドラッグメタルキャストショットに『タチウオ専用カラー』登場!!",
+        "pt": "Cores especiais para peixe-espada (tachiuo) na versão Shot."
+      }
+    },
+    {
+      "id": "shot-hirame-selection",
+      "name": "Shot Hirame Selection",
+      "nameJa": "Shot ヒラメセレクション",
+      "isNew": true,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537155/DM_SHOT_HIRAME_PPA0280.jpg",
+      "sourceImage": null,
+      "url": "https://www.duo-inc.co.jp/product/46",
+      "sizes": [
+        {
+          "weightG": 30,
+          "lengthMm": 60,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13 リア:ブレードフック#6",
+            "pt": "Frente: assist com tinsel #13 · Traseira: anzol com blade #6"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 67,
+          "widthMm": null,
+          "priceJpy": 1000,
+          "hooks": {
+            "ja": "フロント:アシストフック&ティンセル#13 リア:ブレードフック#6",
+            "pt": "Frente: assist com tinsel #13 · Traseira: anzol com blade #6"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PPA0280",
+          "nameJa": "UVヒラメピンクIII",
+          "name": "UVヒGlitter Pink III",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537155/DM_SHOT_HIRAME_PPA0280.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537155/DM_SHOT_HIRAME_PPA0280.jpg"
+        },
+        {
+          "code": "PPA0546",
+          "nameJa": "UVピーチグロー",
+          "name": "UVピーチGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537181/DM_SHOT_HIRAME_PPA0546.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537181/DM_SHOT_HIRAME_PPA0546.jpg"
+        },
+        {
+          "code": "PPA0706",
+          "nameJa": "UVブルピンゴールド",
+          "name": "UV Blue-Pink Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537240/DM_SHOT_HIRAME_PPA0706.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537240/DM_SHOT_HIRAME_PPA0706.jpg"
+        },
+        {
+          "code": "PPA0799",
+          "nameJa": "UVデイフラッシャー",
+          "name": "UVデイフラッシャー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537267/DM_SHOT_HIRAME_PPA0799.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537267/DM_SHOT_HIRAME_PPA0799.jpg"
+        },
+        {
+          "code": "PYA0811",
+          "nameJa": "フェイクベイト",
+          "name": "フェイクBait",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537121/DM_SHOT_HIRAME_PYA0811.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537121/DM_SHOT_HIRAME_PYA0811.jpg"
+        },
+        {
+          "code": "ACC0016",
+          "nameJa": "マットピンク",
+          "name": "Matte Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537299/DM_SHOT_HIRAME_ACC0016.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537299/DM_SHOT_HIRAME_ACC0016.jpg"
+        },
+        {
+          "code": "ACC0028",
+          "nameJa": "マットチャート",
+          "name": "Matte Chartreuse",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537324/DM_SHOT_HIRAME_ACC0028.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537324/DM_SHOT_HIRAME_ACC0028.jpg"
+        },
+        {
+          "code": "ACC0672",
+          "nameJa": "マットチャートピンクOB",
+          "name": "Matte Chartreuse Pink OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537349/DM_SHOT_HIRAME_ACC0672.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780537349/DM_SHOT_HIRAME_ACC0672.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Lançamento: cores para linguado (hirame) na versão Shot, com anzol com blade na traseira."
+      }
+    }
+  ]
 }

@@ -184,6 +184,20 @@ table.medidas{width:100%;border-collapse:collapse;font-size:14px}
 table.medidas th{text-align:left;font-weight:500;color:var(--muted);padding:8px 4px;border-bottom:1px solid var(--line)}
 table.medidas td{padding:9px 4px;border-bottom:1px solid var(--line)}
 table.medidas td.nc{color:var(--muted)}
+/* versões do modelo (abas com foto) */
+.versoes{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.versao{display:flex;flex-direction:column;align-items:center;gap:4px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 6px 8px;font:500 12px/1.25 Inter,sans-serif;color:var(--ink);cursor:pointer;text-align:center}
+.versao img{width:100%;aspect-ratio:4/3;object-fit:contain}
+.versao:hover{border-color:var(--indigo)}
+.versao.on{border-color:var(--shu);box-shadow:0 0 0 2px var(--shu) inset}
+.versao .novo{display:inline-block;font-style:normal;font-size:9px;font-weight:700;color:#fff;background:var(--shu);border-radius:4px;padding:1px 5px;margin-left:4px;vertical-align:1px}
+.painel-versao[hidden]{display:none}
+.nome-versao{margin:22px 0 0;font-size:20px;font-weight:500}
+.nome-versao b{color:var(--shu)}
+.nome-versao .jp{font-size:14px;color:var(--muted)}
+.tabela-rolar{overflow-x:auto}
+table.medidas td.anzol{font-size:13px;color:#3c3b44}
+.desc-versao{color:#3c3b44;font-size:15px}
 .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .aviso{font-size:13px;color:var(--muted);background:var(--paper-2);border-radius:10px;padding:10px 14px;margin-top:18px}
 .cores{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}

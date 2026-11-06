@@ -3,18 +3,250 @@
   "slug": "makinotane",
   "manufacturer": "megabass",
   "name": "MAKINOTANE",
-  "nameJa": null,
+  "nameJa": "MAKINOTANE",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 900
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "IWASHI",
+      "name": "Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makinotane/001.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_001_makippa_makinotane_20g_iwashi.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "SILVER GLOW",
+      "name": "Silver Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makinotane/002.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_002_makippa_makinotane_20g_silver_glow.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "PINK SILVER",
+      "name": "Pink Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makinotane/003.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_003_makippa_makinotane_20g_pink_silver.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "GREEN GOLD",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makinotane/004.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_004_makippa_makinotane_20g_green_gold.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "ORANGE GOLD",
+      "name": "Orange Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makinotane/005.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_005_makippa_makinotane_20g_orange_gold.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "AKAKIN",
+      "name": "Akakin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makinotane/006.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_006_makippa_makinotane_20g_akakin.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "PINK GLOW",
+      "name": "Pink Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makinotane/007.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_007_makippa_makinotane_20g_pink_glow.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "BLOOD PINK",
+      "name": "Blood Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makinotane/008.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_008_makippa_makinotane_20g_blood_pink.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "AKAKIN HALF GLOW",
+      "name": "Akakin Half Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makinotane/009.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/04/color_chart_009_makippa_makinotane_20g_AKAKIN-HALF-GLOW.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "GURIKIN HALF GLOW",
+      "name": "Gurikin Half Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makinotane/010.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/04/color_chart_010_makippa_makinotane_20g_GURIKIN-HALF-GLOW.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "KILLER PINK",
+      "name": "Killer Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makinotane/011.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/04/color_chart_011_makippa_makinotane_20g_KILLER-PINK.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "DO CHART OB",
+      "name": "Do Chart Ob",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makinotane/012.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/04/color_chart_012_makippa_makinotane_20g_DO-CHART-OB.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/megabass/makinotane/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "8bbYfJAuX6Q",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.megabass.co.jp/site/products/makinotane/",
     "additional": [],
@@ -23,11 +255,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-megabass-e64daa6e83e4"
-    ]
+    ],
+    "reader": "megabass",
+    "url": "https://www.megabass.co.jp/site/products/makinotane/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "使用方法 HOW TO USE",
+      "pt": ""
+    },
+    {
+      "ja": "タネ型ヘッド TEARDROP HEAD",
+      "pt": ""
+    },
+    {
+      "ja": "多魚種対応フックユニット HOOK UNIT FOR VARIOUS SPECIES",
+      "pt": ""
+    },
+    {
+      "ja": "サイズ表 Size",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "いよいよマキッパファミリー秘蔵の「巻きの種」が解禁。マキノタネは、フレアーベイトとシリコンラバーテールによる独特のコンビネーションアピールで、イカやタコ、ゴカイ等を捕食する魚に驚異的な爆釣力を発揮。使い方はいたって簡単。「底を取って巻く」、「浮き上がったらまた落とす」の繰り返し。たったこれだけです。誰にでも手軽に使えて圧倒的な釣果を叩きだしてしまうことから、メガバス開発陣からは、これまで「秘蔵」とされてきたほど。\n\nマキノタネは、ターゲットのレンジを探りながら、ここぞという深さを重点的に狙うのが爆釣のコツ。底を取ったあと、中層を狙うなら巻く回数を「多め」に。ボトムをメインに狙うなら巻く回数を「少なめ」に。とにかく常に底を取り直す動作を繰り返すだけで、魚がいれば即反応します。マキノタネを巻いて落とすだけで、ソルトゲームがもっと手軽で身近な「楽釣」ゲームになること請け合いです。\n\nヒラメ、マゴチ、ハタ、カサゴ、ブリ(イナダ、ワラサ)、サワラ、カンパチ、マダイ、クロダイ、シーバス etc...",
+    "pt": ""
   }
 }

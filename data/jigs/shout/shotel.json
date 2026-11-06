@@ -3,15 +3,241 @@
   "slug": "shotel",
   "manufacturer": "shout",
   "name": "SHOTEL",
-  "nameJa": null,
+  "nameJa": "ショーテル",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1600
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2600
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3000
+    },
+    {
+      "weightG": 500,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3500
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "24",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel/024.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/136SO_24.jpg"
+    },
+    {
+      "code": "37",
+      "nameJa": "ボーダー&オイルホロ",
+      "name": "ボーダー&オイルHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel/037.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/136SO_37.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "レッドゴールドピンクゼブラ",
+      "name": "Red Gold Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel/051.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/136SO_51.jpg"
+    },
+    {
+      "code": "54",
+      "nameJa": "ゴールドサンセット",
+      "name": "Gold サンセット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel/054.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/136SO_54.jpg"
+    },
+    {
+      "code": "55",
+      "nameJa": "イワシスクイッド",
+      "name": "Sardine スクイッド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel/055.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/136SO_55.jpg"
+    },
+    {
+      "code": "56",
+      "nameJa": "ブルピンゼブラグロードット",
+      "name": "Blue-Pink Zebra Glow ドット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel/056.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/136SO_56.jpg"
+    },
+    {
+      "code": "57",
+      "nameJa": "チャートゼブラレッドベリー",
+      "name": "Chartreuse Zebra Red Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel/057.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/136SO_57.jpg"
+    },
+    {
+      "code": "59",
+      "nameJa": "グロードットブラックゼブラ",
+      "name": "Glow ドットBlack Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel/059.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/136SO_59.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/shotel/024.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +249,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-19b27aae202d"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/254/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "「ショーテル」は太身の「ランス」と言えるジグ。前後にフックをセットした時のクレイドルフォールアクションがバイトを誘発する。\n\n「ランス」の弱点とは何だろうか。浅場で警戒心を煽るロングシルエット・・・。深場でのクレイドルフォールの持続性・・・。\n\n「ショーテル」はクレイドルフォールを武器として、浅場では短いスモールシルエットでナーバスなターゲットをバイトさせる。\n\n深場では極太ボディーがリーダーやメインラインの影響を抑えクレイドルフォールが持続しやすい。",
+    "pt": ""
   }
 }

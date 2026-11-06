@@ -6,12 +6,234 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "116",
+      "nameJa": "KS",
+      "name": "KS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/flap-slj/116.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flapslj_116.jpg"
+    },
+    {
+      "code": "39",
+      "nameJa": "KBPS",
+      "name": "KBPS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/flap-slj/039.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flap_slj_39.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "GGD",
+      "name": "GGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/flap-slj/011.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flap_slj_11.jpg"
+    },
+    {
+      "code": "17",
+      "nameJa": "RGD",
+      "name": "RGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/flap-slj/017.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flap_slj_17.jpg"
+    },
+    {
+      "code": "31",
+      "nameJa": "PGD",
+      "name": "PGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/flap-slj/031.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flap_slj_31.jpg"
+    },
+    {
+      "code": "117",
+      "nameJa": "KZL",
+      "name": "KZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/flap-slj/117.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flap_slj_117.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "ZLO",
+      "name": "ZLO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/flap-slj/051.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flap_slj_51.jpg"
+    },
+    {
+      "code": "137",
+      "nameJa": "ALS",
+      "name": "ALS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/flap-slj/137.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flap_slj_137.jpg"
+    },
+    {
+      "code": "52",
+      "nameJa": "PWBK・ZL",
+      "name": "PWBK・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/flap-slj/052.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flapslj_52.jpg"
+    },
+    {
+      "code": "143",
+      "nameJa": "CKPSL・GD",
+      "name": "CKPSL・GD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/flap-slj/143.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flap_slj_143.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/flap-slj/116.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +245,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-098d25ae1666"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/flap-slj/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スロージギング専用ジグをフラップをSLJ用にチューニング。素直な平打ちフォールはそのままにライトなロッドで操作しても引き抵抗が極力軽くなるようにボディのエッジを削った。専用のアシストフックを付属しており、フロントは鬼掛かりアシストのダブル、リアはティンセル付きのシングルフックを装着してアピール力を高めた。SLJの世界にもスロージギングの概念をミックスすることでこれまでにないアプローチが広がる。",
+    "pt": ""
   }
 }

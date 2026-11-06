@@ -3,15 +3,350 @@
   "slug": "bambluz-jig-semilong",
   "manufacturer": "jackall",
   "name": "BamBluz JIG SEMILONG",
-  "nameJa": null,
+  "nameJa": "バンブルズジグ セミロング",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1309
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1441
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1562
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1749
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1870
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2123
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "UVレーザーピンク",
+      "name": "Uv Laserpink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807262858",
+        "4525807262889",
+        "4525807262919",
+        "4525807262940",
+        "4525807262971",
+        "4525807263008"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilong/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/BamBluz-JIG-SEMILONG_2.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "イカナゴショルダーグロー",
+      "name": "Ikanago Shoulder Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807262865",
+        "4525807262896",
+        "4525807262926",
+        "4525807262957",
+        "4525807262988",
+        "4525807263015"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilong/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/BamBluz-JIG-SEMILONG_3.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "イワシショルダーグロー",
+      "name": "Iwashi Shoulder Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807262872",
+        "4525807262902",
+        "4525807262933",
+        "4525807262964",
+        "4525807262995",
+        "4525807263022"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilong/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/BamBluz-JIG-SEMILONG_1.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキンマグマウェーブ",
+      "name": "Red & Gold Magma Wave Hl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183450",
+        "4525807183535",
+        "4525807183610",
+        "4525807183696",
+        "4525807183771",
+        "4525807183856"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilong/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/7-800x533.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "スリムボーダーシルバー",
+      "name": "Slim Border Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183467",
+        "4525807183542",
+        "4525807183627",
+        "4525807183702",
+        "4525807183788",
+        "4525807183863"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilong/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/1-800x533.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "グレーメタリックマグマ",
+      "name": "Gray Metallic Magma",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183474",
+        "4525807183559",
+        "4525807183634",
+        "4525807183719",
+        "4525807183795",
+        "4525807183870"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilong/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/2-800x533.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "グローエッジマグマウェーブホロ",
+      "name": "Glow Edge Magma Wave Hl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183481",
+        "4525807183566",
+        "4525807183641",
+        "4525807183726",
+        "4525807183801",
+        "4525807183887"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilong/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/3-800x533.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "アルミイワシ",
+      "name": "Aluminum Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183498",
+        "4525807183573",
+        "4525807183658",
+        "4525807183733",
+        "4525807183818",
+        "4525807183894"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilong/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2020/04/Bumbluz_semilong_AL_IWASHI.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "ピンクバックマグマウェーブホロ",
+      "name": "Pink Back Magma",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183504",
+        "4525807183580",
+        "4525807183665",
+        "4525807183740",
+        "4525807183825",
+        "4525807183900"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilong/009.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/6-800x533.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "グリキンスリムボーダーホロ",
+      "name": "Grikin Slim Border Hl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183511",
+        "4525807183597",
+        "4525807183672",
+        "4525807183757",
+        "4525807183832",
+        "4525807183917"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilong/010.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/BBZ_sl_2-800x533.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "アルミシルバー",
+      "name": "Aluminum Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183528",
+        "4525807183603",
+        "4525807183689",
+        "4525807183764",
+        "4525807183849",
+        "4525807183924"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilong/011.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/BBZ_sl_1-800x533.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/bambluz-jig-semilong/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +358,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-2b7c1bf680f7"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluz-jig-semilong/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "俊敏なアクションレスポンス",
+      "pt": ""
+    },
+    {
+      "ja": "クイックな水中ダート",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "使い手を選ばないスタンダードジグ\n\n左右非対称形状が俊敏なアクションレスポンスを実現。瞬時フォールアクションに移行します。\n\n水を切る形状であるため、軽いしゃくりとクイックな水中ダートを実現。早潮の中でも抜群の使用感を誇ります。水中ダートを生かしたハイピッチからのロングジャークなど、そのポテンシャルを最大限に引き出します。",
+    "pt": ""
   }
 }

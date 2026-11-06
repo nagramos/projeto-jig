@@ -6,12 +6,310 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 110,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2400
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2700
+    },
+    {
+      "weightG": 170,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3100
+    },
+    {
+      "weightG": 220,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3600
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "SB-02K",
+      "nameJa": "SB-02K",
+      "name": "SB-02K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-02K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-02K.jpg"
+    },
+    {
+      "code": "SB-03K",
+      "nameJa": "SB-03K",
+      "name": "SB-03K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-03K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-03K.jpg"
+    },
+    {
+      "code": "SB-05K",
+      "nameJa": "SB-05K",
+      "name": "SB-05K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-05K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-05K.jpg"
+    },
+    {
+      "code": "SB-06K",
+      "nameJa": "SB-06K",
+      "name": "SB-06K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-06K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-06K.jpg"
+    },
+    {
+      "code": "SB-07K",
+      "nameJa": "SB-07K",
+      "name": "SB-07K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-07K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-07K.jpg"
+    },
+    {
+      "code": "SB-09K",
+      "nameJa": "SB-09K",
+      "name": "SB-09K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-09K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-09K.jpg"
+    },
+    {
+      "code": "SB-10K",
+      "nameJa": "SB-10K",
+      "name": "SB-10K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-10K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-10K.jpg"
+    },
+    {
+      "code": "SB-12K",
+      "nameJa": "SB-12K",
+      "name": "SB-12K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-12K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-12K.jpg"
+    },
+    {
+      "code": "SB-13K",
+      "nameJa": "SB-13K",
+      "name": "SB-13K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-13K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-13K.jpg"
+    },
+    {
+      "code": "SB-15K",
+      "nameJa": "SB-15K",
+      "name": "SB-15K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-15K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-15K.jpg"
+    },
+    {
+      "code": "SB-17K",
+      "nameJa": "SB-17K",
+      "name": "SB-17K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-17K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-17K.jpg"
+    },
+    {
+      "code": "SB-18K",
+      "nameJa": "SB-18K",
+      "name": "SB-18K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-18K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-18K.jpg"
+    },
+    {
+      "code": "SB-19K",
+      "nameJa": "SB-19K",
+      "name": "SB-19K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-19K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-19K.jpg"
+    },
+    {
+      "code": "SB-1AK",
+      "nameJa": "SB-1AK",
+      "name": "SB-1AK",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150,
+        170,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-bird/SB-1AK.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SB-1AK.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/nature-boys/swim-bird/SB-02K.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +321,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-nature-boys-23e9cc46fc53"
-    ]
+    ],
+    "reader": "nature-boys",
+    "url": "https://www.e-natureboys.com/lure/swim-bird",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "前方重心・シンメトリーボディが綺麗な弧を描く",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ただ巻きではミノーのように泳ぎ、ロングジャークでは綺麗な弧を描きバランスを崩しません。さまざまなアクションと安定した泳ぎは、絶妙のバランスとシルエットから生みだされています。",
+    "pt": ""
   }
 }

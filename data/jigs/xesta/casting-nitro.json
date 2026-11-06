@@ -6,12 +6,308 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 15,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "144",
+      "nameJa": "144 KSHL",
+      "name": "144 KSHL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/144.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_144_kshl.jpg"
+    },
+    {
+      "code": "146",
+      "nameJa": "146 REBIW",
+      "name": "146 REBIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/146.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_146_rebiw.jpg"
+    },
+    {
+      "code": "29",
+      "nameJa": "29 KPIW",
+      "name": "29 KPIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/029.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_29_kpiw.jpg"
+    },
+    {
+      "code": "39",
+      "nameJa": "39 KBPS",
+      "name": "39 KBPS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/039.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_39_kbps.jpg"
+    },
+    {
+      "code": "134",
+      "nameJa": "134 RGDL",
+      "name": "134 RGDL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/134.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_134_rgdl.jpg"
+    },
+    {
+      "code": "145",
+      "nameJa": "145 PENPEN",
+      "name": "145 PENPEN",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/145.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_145_penpen.jpg"
+    },
+    {
+      "code": "147",
+      "nameJa": "147 REKSAB",
+      "name": "147 REKSAB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/147.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_147_reksab.jpg"
+    },
+    {
+      "code": "70",
+      "nameJa": "70 SE",
+      "name": "70 SE",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/070.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_70_se.jpg"
+    },
+    {
+      "code": "71",
+      "nameJa": "71 RHBIW",
+      "name": "71 RHBIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/071.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_71_rhbiw.jpg"
+    },
+    {
+      "code": "88",
+      "nameJa": "88 ALZL",
+      "name": "88 ALZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/088.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_88_alzl.jpg"
+    },
+    {
+      "code": "82",
+      "nameJa": "82 PZL",
+      "name": "82 PZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/082.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_82_pzl.jpg"
+    },
+    {
+      "code": "86",
+      "nameJa": "86 BKPGR",
+      "name": "86 BKPGR",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/086.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_86_bkpgr.jpg"
+    },
+    {
+      "code": "148",
+      "nameJa": "148 CHCCO",
+      "name": "148 CHCCO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/148.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_148_chcco.jpg"
+    },
+    {
+      "code": "149",
+      "nameJa": "149 VLS",
+      "name": "149 VLS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/149.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_149_vls.jpg"
+    },
+    {
+      "code": "150",
+      "nameJa": "150 AILH",
+      "name": "150 AILH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/casting-nitro/150.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/cn_150_ailh.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/casting-nitro/144.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +319,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-7608e0a5a782"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/castingnitro/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スライドアクションを得意とするセンターバランスジグニトロのショアキャスティングバージョン。センターバランスでありながら空気抵抗の少ない薄いボディはロングキャストが決まりやすいだけでなくジャーク中の引き抵抗を軽減させる。軽いジャークで左右にスライドし、イレギュラーな平打ちフォールは青物から根魚まで幅広いターゲットを魅了する。フロントにティンセル付きシングルフック、リアにトリプルフックを標準装備することで即実践投入可能。スーパーライトショアジギング(SLS)からライトショアジギングまで幅広いゲームに対応するスライド系キャスティングジグである。\n\n15g : ¥860 (税込¥946) 20g : ¥890 (税込¥797) 30g : ¥930 (税込¥1,023) 40g : ¥980 (税込¥1,078)\n\n144.KSHL ケイムラシラスグローベリー 146.REBIW リアルマイワシ 29.KPIW ケイムラピンクイワシ 39.KBPS ケイムラブルピン 134.RGDL アカキングローベリー 145.PENPEN ペンペン 147.REKSAB リアルケイムラコサバ 70.SE セグロ 71.RHBIW レッドヘッドイワシ 88.AlZL アルミゼブラグロー 82.PZL ピンクゼブラグロー 86.BKPGR ブラックピンクゴールドラメ 148.CHCCO チャートキャンディオレンジベリー 149.VL・S パープルグロー・裏シルバー 150.AlLH アルミグローヘッド",
+    "pt": ""
   }
 }

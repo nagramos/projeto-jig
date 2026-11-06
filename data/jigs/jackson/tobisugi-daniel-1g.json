@@ -3,18 +3,191 @@
   "slug": "tobisugi-daniel-1g",
   "manufacturer": "jackson",
   "name": "Tobisugi Daniel 1g",
-  "nameJa": null,
+  "nameJa": "飛び過ぎダニエル 1g",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 1,
+      "lengthMm": 21,
+      "widthMm": null,
+      "priceJpy": 825
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "AMI",
+      "nameJa": "アミ",
+      "name": "アミ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-1g/AMI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729656387.pt01.jpg"
+    },
+    {
+      "code": "CLS",
+      "nameJa": "シラス",
+      "name": "Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-1g/CLS.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729656394.pt01.jpg"
+    },
+    {
+      "code": "DRD",
+      "nameJa": "どレッド",
+      "name": "どRed",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-1g/DRD.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729656400.pt01.jpg"
+    },
+    {
+      "code": "KAI",
+      "nameJa": "カタクチイワシ",
+      "name": "AnchovySardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-1g/KAI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729656417.pt01.jpg"
+    },
+    {
+      "code": "MMC",
+      "nameJa": "明滅チャート",
+      "name": "明滅Chartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-1g/MMC.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729656424.pt01.jpg"
+    },
+    {
+      "code": "PPG",
+      "nameJa": "ピカピカゴールド",
+      "name": "ピカピカGold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-1g/PPG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729656431.pt01.jpg"
+    },
+    {
+      "code": "PPS",
+      "nameJa": "ピカピカシルバー",
+      "name": "ピカピカSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-1g/PPS.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729656448.pt01.jpg"
+    },
+    {
+      "code": "SCG",
+      "nameJa": "シルバー/チャートグロー",
+      "name": "Silver /Chartreuse Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-1g/SCG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729656455.pt01.jpg"
+    },
+    {
+      "code": "UIW",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-1g/UIW.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729656462.pt01.jpg"
+    },
+    {
+      "code": "YOB",
+      "nameJa": "夜王ブラック",
+      "name": "夜王Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-1g/YOB.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729656479.pt01.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/tobisugi-daniel-1g/AMI.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "FuVfQqs2qj0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "hZbCSfPaGvM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://jackson.jp/products/tobisugi-daniel-1g",
     "additional": [],
@@ -23,11 +196,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-271692024f0f"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/tobisugi-daniel-1g",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "極小なのに飛び過ぎる! アジやメバル、カマス、セイゴ、カサゴ、ソイ、メッキ等々、近年益々人気が高まっているライトソルトゲームへの対応サイズ。1gは特にアジングを重視し、わずかな吸い込みでもフッキングできるよう、ティンセル付きのシングルフックを採用。3g・5gは汎用性を重視し、じゃれつくようなアタリでも掛かりやすいトレブルフックを採用しています。飛距離の差が釣果となって表れやすいライトゲームですが、シリーズ共通の飛び過ぎ性能で港湾はもちろん河口やちょっとした磯場など、極小ルアーが使いにくいようなフィールドでも快適に使え、今まで届かなかった群れにもルアーを送り込むことができます。また、フリーフォールの早さも魅力のひとつになります。他のルアーに比べ短時間でレンジを合わせることができ、魚の居るレンジが深い状況下では大きなアドバンテージになります。さらにラインにテンションを掛けるカーブフォールではボディを左右にロールさせながら沈むため、フォールでの誘いを意識した使い方も可能。フリーフォールとカーブフォール上手く組み込むことによって、素早く狙ったレンジを攻略できます。",
+    "pt": ""
   }
 }

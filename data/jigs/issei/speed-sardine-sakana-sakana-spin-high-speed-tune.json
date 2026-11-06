@@ -6,37 +6,200 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 880
     },
     {
       "weightG": 40,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 920
     },
     {
       "weightG": 50,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 960
     },
     {
       "weightG": 60,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1000
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "22",
+      "nameJa": "イワシグロー",
+      "name": "Sardine Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/speed-sardine-sakana-sakana-spin-high-speed-tune/022.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2025/09/fe935bbf35cf2bb8adaf62ed2d6b1a5c-2.jpg"
+    },
+    {
+      "code": "53",
+      "nameJa": "UVグリーンゴールド",
+      "name": "UV Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/speed-sardine-sakana-sakana-spin-high-speed-tune/053.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2025/09/f6be8a4fa14227203b0b7c89edd35f3a-2.jpg"
+    },
+    {
+      "code": "58",
+      "nameJa": "UVパワーピンク",
+      "name": "UVパワーPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/speed-sardine-sakana-sakana-spin-high-speed-tune/058.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2025/09/a9f405ea3bdf178242b274a3afaf0210-2.jpg"
+    },
+    {
+      "code": "60",
+      "nameJa": "大橋レインボー",
+      "name": "大橋Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/speed-sardine-sakana-sakana-spin-high-speed-tune/060.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2025/09/3c2e48b21537f072d26231ec3ad29805-2.jpg"
+    },
+    {
+      "code": "62",
+      "nameJa": "ピンクグローゼブラ",
+      "name": "Pink Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/speed-sardine-sakana-sakana-spin-high-speed-tune/062.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2025/09/e43fe19eb8250834eef79a635701abb9-2.jpg"
+    },
+    {
+      "code": "26",
+      "nameJa": "アカキングロー",
+      "name": "Red-Gold Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/speed-sardine-sakana-sakana-spin-high-speed-tune/026.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2025/09/4cbb3032c044dcdb419f1414108eaa46-1.jpg"
+    },
+    {
+      "code": "57",
+      "nameJa": "UVメッキシルバー",
+      "name": "UVメッキSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/speed-sardine-sakana-sakana-spin-high-speed-tune/057.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2025/09/6bd2ac6d23074f336b9cb49919500c0e-1.jpg"
+    },
+    {
+      "code": "59",
+      "nameJa": "UVレインボー",
+      "name": "UV Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/speed-sardine-sakana-sakana-spin-high-speed-tune/059.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2025/09/417e68ed4906ab1446849f50d15046dc-1.jpg"
+    },
+    {
+      "code": "61",
+      "nameJa": "チャートグローゼブラ",
+      "name": "Chartreuse Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/speed-sardine-sakana-sakana-spin-high-speed-tune/061.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2025/09/1b24679d022a8723798b0a4ed6676826-1.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/issei/speed-sardine-sakana-sakana-spin-high-speed-tune/022.webp",
     "gallery": []
   },
   "videos": [],
@@ -48,11 +211,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-issei-bc67ce5723"
-    ]
+    ],
+    "reader": "issei",
+    "url": "https://issei.tv/umitaro/68809.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

@@ -6,12 +6,219 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1210
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1320
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1485
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1650
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "リアル魚鱗ブルーイワシ網目夜光",
+      "name": "リアル魚鱗Blue Sardine 網目Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        200,
+        250
+      ],
+      "jan": [
+        "4993722158684",
+        "4993722158752",
+        "4993722158820",
+        "4993722158899",
+        "4993722158967"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-airjerk-scale/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS402_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "リアル魚鱗ブルピンイワシ網目夜光",
+      "name": "リアル魚鱗Blue-Pink Sardine 網目Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        200,
+        250
+      ],
+      "jan": [
+        "4993722158691",
+        "4993722158769",
+        "4993722158837",
+        "4993722158905",
+        "4993722158974"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-airjerk-scale/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS402_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "リアル魚鱗アカキン網目夜光",
+      "name": "リアル魚鱗Red-Gold 網目Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        200,
+        250
+      ],
+      "jan": [
+        "4993722158707",
+        "4993722158776",
+        "4993722158844",
+        "4993722158912",
+        "4993722158981"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-airjerk-scale/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS402_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "リアル魚鱗ミドキン網目夜光",
+      "name": "リアル魚鱗ミドキン網目Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        200,
+        250
+      ],
+      "jan": [
+        "4993722158714",
+        "4993722158783",
+        "4993722158851",
+        "4993722158929",
+        "4993722158998"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-airjerk-scale/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS402_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "リアル魚鱗シルバー青夜光ゼブラ",
+      "name": "リアル魚鱗Silver 青Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        200,
+        250
+      ],
+      "jan": [
+        "4993722158721",
+        "4993722158790",
+        "4993722158868",
+        "4993722158936",
+        "4993722159001"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-airjerk-scale/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS402_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "リアル魚鱗フルシルバー",
+      "name": "リアル魚鱗Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        200,
+        250
+      ],
+      "jan": [
+        "4993722158738",
+        "4993722158806",
+        "4993722158875",
+        "4993722158943",
+        "4993722159018"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-airjerk-scale/006.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS402_6.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "リアル魚鱗ブラックシルバー",
+      "name": "リアル魚鱗Black Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        200,
+        250
+      ],
+      "jan": [
+        "4993722158745",
+        "4993722158813",
+        "4993722158882",
+        "4993722158950",
+        "4993722159025"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-airjerk-scale/007.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS402_7.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-airjerk-scale/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +230,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-0fef7f39a182"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS402/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ベイトさながらのリアルフィニッシュ。ターゲットに強烈にアピールします。",
+      "pt": ""
+    },
+    {
+      "ja": "カラーNo.1~4は鱗の隙間から発光する網目グローを採用。リアル魚鱗ホロ+グローのダブルアピール仕様です。",
+      "pt": ""
+    },
+    {
+      "ja": "ロッドワークに素早く反応し、軽いシャクりでも切れのあるダートとイレギュラーフォールを演出する薄型ボディ設計。",
+      "pt": ""
+    },
+    {
+      "ja": "カラーNo.5「リアル魚鱗シルバー青夜光ゼブラ」はカラーが左右非対称仕様。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ロッドワークに素早く反応し、軽いシャクリでもキレのあるダートとイレギュラーフォールを演出するNEWスタンダードジグ・ジャックアイ エアジャークがさらなる進化を遂げました。 2023年に登場した、ベイトさながらのリアルフィニッシュが強烈にアピールする「リアル魚鱗ホロ」を全カラーに採用。リアル魚鱗を身にまとった新しいエアジャーク スケイルが、オフショアジギングのさらなる可能性を拡げます。",
+    "pt": ""
   }
 }

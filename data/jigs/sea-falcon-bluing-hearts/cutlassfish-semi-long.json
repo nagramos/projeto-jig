@@ -3,15 +3,180 @@
   "slug": "cutlassfish-semi-long",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Cutlassfish Semi-Long",
-  "nameJa": null,
+  "nameJa": "まんま太刀魚",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 75,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 90,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 110,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ミラーホロ太刀魚",
+      "name": "Mirror Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-semi-long/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Cutlass-Semi-Long01.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "クラッシュホロ太刀魚グローベリー",
+      "name": "Crash Holo Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-semi-long/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Cutlass-Semi-long02.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "オニカマス",
+      "name": "Barracuda",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-semi-long/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Cutlass-Semi-Long09.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "カマス",
+      "name": "CAMAS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-semi-long/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Cutlass-Semi-Long08.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "イワシグローベリー",
+      "name": "Sardine Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-semi-long/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Cutlass-Semi-Long03.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "ピンクイワシグローベリー",
+      "name": "Pink Sardine Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-semi-long/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Cutlass-Semi-Long04.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "コウナゴ",
+      "name": "Sand Lance",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-semi-long/007.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Cutlass-Semi-Long05.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-semi-long/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +188,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-a7115d618a69"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2020/03/06/cutlassfish-semi-long/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "This iconic metal jig keeps the flat fluttering fall of minnow jigs and offers superb castability. The flashing effect from the holographic sticker on belly is very efficient and adds to the appeal of the lure.",
+    "pt": ""
   }
 }

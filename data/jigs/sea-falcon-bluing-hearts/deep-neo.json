@@ -3,15 +3,173 @@
   "slug": "deep-neo",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Deep Neo",
-  "nameJa": null,
+  "nameJa": "Zスロー ディープネオ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 320,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 500,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ピンク夜光虫グロー",
+      "name": "Noctiluca Glowing Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        320,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/deep-neo/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_deepneo_-5.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "シルバー夜光虫グロー",
+      "name": "Noctiluca Glowing Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        320,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/deep-neo/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_deepneo_-3.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "オールグローイナズマピンク",
+      "name": "Lighting Glowing Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        320,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/deep-neo/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_deepneo_-2.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "イナズマアカキンフチグロー",
+      "name": "Lighting Red Gold Glowing Edge",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        320,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/deep-neo/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_deepneo_-4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "イナズマグローレインボー",
+      "name": "Lighting Glow Raibow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        320,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/deep-neo/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_deepneo_-1.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "スクイッドグロー",
+      "name": "Squid",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        200,
+        250,
+        320,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/deep-neo/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_deepneo_-6.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/deep-neo/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +181,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-506bd9c3a4bb"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2020/03/06/z-slow-deep-neo/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ZスローネオのDeepバージョンがセミロングになりました。フォール時にはV面を下にし、バイブレーションフォールで最速沈下。スロージャーク時にはロールアクションでスライドし水平バイブレーションフォールでターゲットにアピール。",
+    "pt": ""
   }
 }

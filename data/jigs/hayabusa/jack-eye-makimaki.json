@@ -6,15 +6,377 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1045
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1089
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1133
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1199
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1320
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ライブリーイワシ",
+      "name": "Live リーSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722939870",
+        "4993722939962",
+        "4993722940050",
+        "4993722940142"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417-1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ケイムラブルピンイワシ",
+      "name": "Keimura (UV) Blue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4993722939887",
+        "4993722939979",
+        "4993722940067",
+        "4993722940159",
+        "4993722212508"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417-2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ケイムラアカキン",
+      "name": "Keimura (UV) Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722939894",
+        "4993722939986",
+        "4993722940074",
+        "4993722940166"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417-3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラアカミドキン",
+      "name": "Keimura (UV) アカミドキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4993722939900",
+        "4993722939993",
+        "4993722940081",
+        "4993722940173",
+        "4993722212515"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417-4.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "流血シルバー",
+      "name": "流血Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722939948",
+        "4993722940036",
+        "4993722940128",
+        "4993722940210"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/008.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417-8.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "シルバー青夜光ゼブラ",
+      "name": "Silver 青Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4993722939955",
+        "4993722940043",
+        "4993722940135",
+        "4993722940227",
+        "4993722212522"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/009.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417-9.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "リアル魚鱗ブルーイワシ網目夜光",
+      "name": "リアル魚鱗Blue Sardine 網目Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4993722147534",
+        "4993722147572",
+        "4993722147633",
+        "4993722147695",
+        "4993722212539"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/012.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417-12.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "リアル魚鱗ピンクイワシ網目夜光",
+      "name": "リアル魚鱗Pink Sardine 網目Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4993722147541",
+        "4993722147589",
+        "4993722147640",
+        "4993722147701",
+        "4993722212546"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/013.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417-13.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "リアル魚鱗チャートゴールド",
+      "name": "リアル魚鱗Chartreuse Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722147558",
+        "4993722147596",
+        "4993722147657",
+        "4993722147718"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/014.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417-14.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "リアル魚鱗ブラックシルバー",
+      "name": "リアル魚鱗Black Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722147565",
+        "4993722147602",
+        "4993722147664",
+        "4993722147725"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/015.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417-15.png"
+    },
+    {
+      "code": "24",
+      "nameJa": "トリプルチャートグロー",
+      "name": "トリプルChartreuse Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4993722321859",
+        "4993722321880",
+        "4993722321910",
+        "4993722321941",
+        "4993722321972"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/024.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417_24n.png"
+    },
+    {
+      "code": "25",
+      "nameJa": "リアル魚鱗UVフラッシュオレピン",
+      "name": "リアル魚鱗UVFlash オレピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4993722321866",
+        "4993722321897",
+        "4993722321927",
+        "4993722321958",
+        "4993722321989"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/025.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417_25n.png"
+    },
+    {
+      "code": "26",
+      "nameJa": "リアル魚鱗シラスダブルグロー",
+      "name": "リアル魚鱗Whitebait Double Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4993722321873",
+        "4993722321903",
+        "4993722321934",
+        "4993722321965",
+        "4993722321996"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki/026.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS417_26n.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-makimaki/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "8HOmIeW7x0E",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "2baAQ85eCto",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.hayabusa.co.jp/hayabusa/products/FS417/",
     "additional": [],
@@ -23,11 +385,46 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-7c5339bd5e37"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS417/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ブレードにホログラムシートを貼り付けることで、フラッシング効果を向上させています。",
+      "pt": ""
+    },
+    {
+      "ja": "スロージグのような形状を採用。スローフォールさせることでフックもしっかり喰わせてバイトミスを減らします。",
+      "pt": ""
+    },
+    {
+      "ja": "左右で異なるフラッシングを演出し、瞬間的な視覚変化により、リアクション的にターゲットのスイッチをいれます。",
+      "pt": ""
+    },
+    {
+      "ja": "ジグのカラーにマッチした擬餌付きアシストを標準装備。アピール力を高めながら違和感なくフックを喰わせます。",
+      "pt": ""
+    },
+    {
+      "ja": "鱗のような網目模様が特徴の4色です。No.12(リアル魚鱗ブルーイワシ網目夜光)・No.13(リアル魚鱗ピンクイワシ網目夜光)は夜光で鱗の隙間が光る網目グロー仕様。",
+      "pt": ""
+    },
+    {
+      "ja": "※写真はNo.12リアル魚鱗ブルーイワシ網目夜光",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "マキマキは、「巻くだけで魚が釣れる」誰でも手軽に使えるジグです。 巻きのアクションには特にこだわり、アングラーの操作(巻きスピード)でアクションを変化させることができるようになっています。 状況に合わせてアピールの仕方を変えることで、ただ巻きゲームを攻略しましょう。",
+    "pt": ""
   }
 }

@@ -3,15 +3,239 @@
   "slug": "slide-actor",
   "manufacturer": "shout",
   "name": "SLIDE ACTOR",
-  "nameJa": null,
+  "nameJa": "スライドアクター",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": 230,
+      "widthMm": null,
+      "priceJpy": 1850
+    },
+    {
+      "weightG": 160,
+      "lengthMm": 243,
+      "widthMm": null,
+      "priceJpy": 2150
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 255,
+      "widthMm": null,
+      "priceJpy": 2450
+    },
+    {
+      "weightG": 240,
+      "lengthMm": 275,
+      "widthMm": null,
+      "priceJpy": 2650
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "18",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/slide-actor/018.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/121SA_18.jpg"
+    },
+    {
+      "code": "22",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/slide-actor/022.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/121SA_22.jpg"
+    },
+    {
+      "code": "24",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/slide-actor/024.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/121SA_24.jpg"
+    },
+    {
+      "code": "31",
+      "nameJa": "ブルー",
+      "name": "Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/slide-actor/031.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/121SA_31.jpg"
+    },
+    {
+      "code": "32",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/slide-actor/032.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/121SA_32.jpg"
+    },
+    {
+      "code": "38",
+      "nameJa": "アルミタチウオ",
+      "name": "アルミHairtail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/slide-actor/038.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/121SA_38.jpg"
+    },
+    {
+      "code": "40",
+      "nameJa": "クラッシュホロ",
+      "name": "クラッシュHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/slide-actor/040.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/121SA_40.jpg"
+    },
+    {
+      "code": "41",
+      "nameJa": "タテホロ",
+      "name": "タテHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/slide-actor/041.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/121SA_41.jpg"
+    },
+    {
+      "code": "42",
+      "nameJa": "ボーダーホロ",
+      "name": "ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/slide-actor/042.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/121SA_42.jpg"
+    },
+    {
+      "code": "43",
+      "nameJa": "ソードフィッシュ",
+      "name": "ソードフィッシュ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/slide-actor/043.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/121SA_43.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "レッドゴールドピンクゼブラ",
+      "name": "Red Gold Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/slide-actor/051.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/121SA_51.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/slide-actor/018.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +247,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-5112ea820d87"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/108/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "アシストオンリーのワンピッチジャークで驚異的なダートを見せるロングジグ「スライドアクター」。\n\nダート時にジグの天地を明確にし、最も失速せず水中を突き進む形状を追求した結果生まれた非対称デルタフォルム。\n\n長距離ダートの後はヒラヒラと水平姿勢でローリングフォールし、3つのフラット面がディープの僅かな光でも乱反射させます。",
+    "pt": ""
   }
 }

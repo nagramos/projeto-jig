@@ -6,19 +6,260 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 35,
-      "lengthMm": null,
+      "lengthMm": 56,
       "widthMm": null,
       "priceJpy": null
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "HJ02",
+      "nameJa": "ブルーピンクイワシ",
+      "name": "Blue Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/HJ02.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/HJ01_.jpg"
+    },
+    {
+      "code": "HJ04",
+      "nameJa": "コットンキャンディー",
+      "name": "コットンCandy ー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/HJ04.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/HJ_03-300x79.jpg"
+    },
+    {
+      "code": "HJ05",
+      "nameJa": "赤金",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/HJ05.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/HJ04_.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "FRONT",
+      "name": "FRONT",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/004.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/HJ06_.jpg"
+    },
+    {
+      "code": "HJ08",
+      "nameJa": "グロウストライプシルバー",
+      "name": "グロウストライプSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/HJ08.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/HJ07_.jpg"
+    },
+    {
+      "code": "HJ09",
+      "nameJa": "グロウストライプレッド",
+      "name": "グロウストライプRed",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/HJ09.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/HJ08_.jpg"
+    },
+    {
+      "code": "HJ10",
+      "nameJa": "グロウストライプパープル",
+      "name": "グロウストライプPurple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/HJ10.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/HJ09_.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "アジチョンヘッド",
+      "name": "Horse MackerelチョンHead",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/008.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/index_jh_aji_chon_head.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "エコギアジグヘッド",
+      "name": "エコギHorse MackerelグHead",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/009.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/INDEX_ECOGEAR-JIG-HEAD.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "サーフヘッド",
+      "name": "サーフHead",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/010.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2021/07/index_surf_head.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "コールアップヘッド",
+      "name": "コールアップHead",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/011.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2025/12/INDEX_CALL-UP_HEAD.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "オーバルテンヤ",
+      "name": "オーバルテンヤ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/012.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/index_jh_oval_tenya.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "ダブルコバリ",
+      "name": "Double コバリ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/013.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/index_jh_double_kobari.jpg"
+    },
+    {
+      "code": "14",
+      "nameJa": "堤防ジグII",
+      "name": "堤防ジグII",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/014.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/index_jh_teibo_jig_2.jpg"
+    },
+    {
+      "code": "15",
+      "nameJa": "パワーオイル",
+      "name": "パワーオイル",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/015.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/index_jhac_power_oil-1.jpg"
+    },
+    {
+      "code": "16",
+      "nameJa": "ポケットイン メバルセット",
+      "name": "ポケットイン メバルセット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/hata-jig/016.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2021/08/index_pocket_in_mebaru.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/ecogear/hata-jig/HJ02.webp",
     "gallery": []
   },
   "videos": [],
@@ -30,11 +271,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-ecogear-b2bd8ffcce"
-    ]
+    ],
+    "reader": "ecogear",
+    "url": "https://ecogear.jp/ecogear/hata_jig/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "「ハタジグ」はハタ系ロックフィッシュをターゲットに想定したキャスティングジグ。ヒラ打ちを誘発するテールベンドと、テーリング(フックの糸絡み)が起きにくいウエイトバランスを持たせてあり、さらに立ち上がりの早さは特筆ものです。フォール時は側面で抵抗を受け、横姿勢での不規則なスライドフォールを発生。フリーでもテンションフォールでもレスポンスのよい攻めが可能です。ロッドアクションに対しては横への移動距離が極めて短いうえ、ラインスラックが水平姿勢を生み出すことでアピールする間を極力長く効果的に取ることができます。ハタ系ロックフィッシュはもちろん、フラットフィッシュにも高実績。深化を続けるハタゲームにおいて、新たなアプローチの武器となるでしょう。",
+    "pt": ""
   }
 }

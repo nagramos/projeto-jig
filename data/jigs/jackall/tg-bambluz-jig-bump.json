@@ -3,18 +3,236 @@
   "slug": "tg-bambluz-jig-bump",
   "manufacturer": "jackall",
   "name": "TG BAMBLUZ JIG BUMP",
-  "nameJa": null,
+  "nameJa": "TGバンブルズジグ バンプ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3520
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3872
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4400
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4895
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アカキン/マグマウェーブホロ",
+      "name": "Red-Gold /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4525807262087",
+        "4525807262162",
+        "4525807262247",
+        "4525807262322"
+      ],
+      "image": "/images/jigs/jackall/tg-bambluz-jig-bump/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/d839510446141909ce14f7b2d556f174.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "シルバー/マグマウェーブホロ",
+      "name": "Silver /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4525807262094",
+        "4525807262179",
+        "4525807262254",
+        "4525807262339"
+      ],
+      "image": "/images/jigs/jackall/tg-bambluz-jig-bump/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/bcbb3be136d59f64914a9470f02cea61.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "グリキン/ボーダーホロ",
+      "name": "グリキン/ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4525807262100",
+        "4525807262186",
+        "4525807262261",
+        "4525807262346"
+      ],
+      "image": "/images/jigs/jackall/tg-bambluz-jig-bump/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/9820c8ea9561ffb9e20d3c3e74bf030d.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ブルピン/マグマウェーブホロ",
+      "name": "Blue-Pink /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4525807262117",
+        "4525807262193",
+        "4525807262278",
+        "4525807262353"
+      ],
+      "image": "/images/jigs/jackall/tg-bambluz-jig-bump/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/58208f13b724ab089a3311f6dfdf1da2.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "イワシ/レンズホロ",
+      "name": "Sardine /レンズHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4525807262124",
+        "4525807262209",
+        "4525807262285",
+        "4525807262360"
+      ],
+      "image": "/images/jigs/jackall/tg-bambluz-jig-bump/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/347c7ba2d921e616055cfd1bfe2a1523.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "インパクトグロー",
+      "name": "インパクトGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4525807262131",
+        "4525807262216",
+        "4525807262292",
+        "4525807262377"
+      ],
+      "image": "/images/jigs/jackall/tg-bambluz-jig-bump/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a04cb4a366740659311e6e18da2d095a.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "ダブルエンドグロー/レンズホロ",
+      "name": "Double エンドGlow /レンズHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4525807262148",
+        "4525807262223",
+        "4525807262308",
+        "4525807262384"
+      ],
+      "image": "/images/jigs/jackall/tg-bambluz-jig-bump/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/c0daffb4348f571a1962d9c994657130.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "シグナルチャート",
+      "name": "シグナルChartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [
+        "4525807262155",
+        "4525807262230",
+        "4525807262315",
+        "4525807262391"
+      ],
+      "image": "/images/jigs/jackall/tg-bambluz-jig-bump/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/cc1d1bc8e33c4d817b6fd1b63d20378d.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/tg-bambluz-jig-bump/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "z27xSyT4b-o",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.jackall.co.jp/saltwater/offshore-casting/products/tg-bambluz-jig-bump/",
     "additional": [],
@@ -23,11 +241,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-f409d8da4832"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/tg-bambluz-jig-bump/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "スピードフォール",
+      "pt": ""
+    },
+    {
+      "ja": "喰わせのマイクロシルエット",
+      "pt": ""
+    },
+    {
+      "ja": "魅惑のアクション",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "スピードフォール特化のタングステンジグ\n\nリアバランス設計により、潮流を突き抜ける素早いフォールを実現。 いち早くターゲットがいる層にルアーを到達させます。\n\nやや厚めに設計された形状は、タングステンが持つ高比重特性と相まってマイクロシルエット化を実現。シャクリ抵抗が大きくなってしまうところを、ワンランク軽いウェイトでシルエットのコンパクトさを保ったまま快適に使用できます。\n\nロッドアクション入力時はルアー前方に持たせたフラット面で水をつかみ、左右に適度な首振りを見せます。",
+    "pt": ""
   }
 }

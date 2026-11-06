@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -216,8 +216,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/slow-skip-fb/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/slow-skip-fb/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -228,11 +230,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-dd86f318237f"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/slowskip_fb.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "クイックダート",
+      "pt": ""
+    },
+    {
+      "ja": "スパイラルフォール",
+      "pt": ""
+    },
+    {
+      "ja": "スラローム",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "スロースキップシリーズの中では、強烈な個性こそは無いがよくできた優等生というべきタイプの「スロースキップFB」。しかし逆に言えばすべての特徴を兼ね備えたようなタイプでもあり、その時の状況を知るためのパイロットルアーには最適とも言える。ジグをしゃくった時の飛びもシャープで安定したフォールも他のモデルに引けはとらない。",
+    "pt": ""
   }
 }

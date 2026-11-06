@@ -3,15 +3,120 @@
   "slug": "makippa-ffs",
   "manufacturer": "megabass",
   "name": "MAKIPPA FFS",
-  "nameJa": null,
+  "nameJa": "MAKIPPA FFS",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "G HASU",
+      "name": "G Hasu",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-ffs/001.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2026/01/color_chart_001_MAKIPPA-FFS_G-HASU.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "LZ WAKASAGI",
+      "name": "Lz Wakasagi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-ffs/002.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2026/01/color_chart_001__MAKIPPA-FFS_LZ-WAKASAGI.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "LZ CHIAYU",
+      "name": "Lz Chiayu",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-ffs/003.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2026/01/color_chart_001__MAKIPPA-FFS_LZ-CHIAYU.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "G CB-SS",
+      "name": "G Cb-Ss",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-ffs/004.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2026/01/color_chart_001_MAKIPPA-FFS_G-CB-SS.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "LZ SILVER SHAD",
+      "name": "Lz Silver Shad",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-ffs/005.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2026/01/color_chart_001_MAKIPPA-FFS_LZ-SILVER.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "G MEGABASS KINKURO",
+      "name": "G Megabass Kinkuro",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-ffs/006.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2026/01/color_chart_001_MAKIPPA-FFS_G-MEGABASS-KINKURO.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "G PRO BLUE",
+      "name": "G Pro Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-ffs/007.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2026/01/color_chart_001_MAKIPPA-FFS_G-PRO-BLUE.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "FRENCH PEARL",
+      "name": "French Pearl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-ffs/008.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2026/01/color_chart_001_MAKIPPA-FFS_FRENCH-PEARL.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/megabass/makippa-ffs/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +128,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-megabass-e38a4efb164e"
-    ]
+    ],
+    "reader": "megabass",
+    "url": "https://www.megabass.co.jp/site/products/makippa_ffs/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "「マキッパFFS」は、ブランドン・パラニュークをはじめ、メガバスUSAプロスタッフの熱烈な要望から生まれた、FFS(Forward Facing Sonar)専用の「勝つための」ブレードジグです。コンパクトでスリムなMAKIPPAボディに、定評あるメガバス独自のブレードフックシステム(PAT.P)を搭載。ターゲットに見切られずにブレードバイトを積極的に絡め獲る、競技志向のフィネス・ブレードジグです。 高比重ウエイト設計により、狙いのレンジへ素早く到達。軽いトゥイッチやシェイクなどの繊細な操作に即応し、ボディ&ブレードが放つフラッシングは、ターゲットに対してひと口サイズながらも強烈な存在感を発揮。レンジキープリトリーブと意図的なラインシェイクを組み合わせることで、低活性時でもバイトを引き出します。 リトリーブスピードを上げれば、ブレードの高速回転が逃走するベイトを想起させる鮮烈な閃光と波動を発生。FFSでは、他のルアーでは口を使わなかったターゲットがMAKIPPA FFSにリアクションバイトしてしまう、一線を画した反応がご覧いただけます。",
+    "pt": ""
   }
 }

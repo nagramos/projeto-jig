@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -210,8 +210,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/slow-skip-ovo/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/slow-skip-ovo/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -222,11 +224,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-a1b09c470bb4"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/slowskip_ovo.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ショートダート",
+      "pt": ""
+    },
+    {
+      "ja": "バイブレーションフォール",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "複雑な障害物や、底質の判断が難しくなる深場において、特にステップジャークのようなアプローチでは、海中からの微小な情報をいかに得ることができるかが重要になる。スロースキップオーヴォは必要最小限のテンションをかけたまま、海中で今起きている出来事を伝えてくれる。",
+    "pt": ""
   }
 }

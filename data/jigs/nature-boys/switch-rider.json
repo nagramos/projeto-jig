@@ -6,12 +6,270 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 900
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1300
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "SH-01K",
+      "nameJa": "SH-01K",
+      "name": "SH-01K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-01K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-01K.jpg"
+    },
+    {
+      "code": "SH-02K",
+      "nameJa": "SH-02K",
+      "name": "SH-02K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-02K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-02K.jpg"
+    },
+    {
+      "code": "SH-03K",
+      "nameJa": "SH-03K",
+      "name": "SH-03K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-03K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-03K.jpg"
+    },
+    {
+      "code": "SH-04K",
+      "nameJa": "SH-04K",
+      "name": "SH-04K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-04K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-04K.jpg"
+    },
+    {
+      "code": "SH-05K",
+      "nameJa": "SH-05K",
+      "name": "SH-05K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-05K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-05K.jpg"
+    },
+    {
+      "code": "SH-06K",
+      "nameJa": "SH-06K",
+      "name": "SH-06K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-06K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-06K.jpg"
+    },
+    {
+      "code": "SH-07K",
+      "nameJa": "SH-07K",
+      "name": "SH-07K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-07K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-07K.jpg"
+    },
+    {
+      "code": "SH-08K",
+      "nameJa": "SH-08K",
+      "name": "SH-08K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-08K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-08K.jpg"
+    },
+    {
+      "code": "SH-09K",
+      "nameJa": "SH-09K",
+      "name": "SH-09K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-09K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-09K.jpg"
+    },
+    {
+      "code": "SH-10K",
+      "nameJa": "SH-10K",
+      "name": "SH-10K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-10K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-10K.jpg"
+    },
+    {
+      "code": "SH-11K",
+      "nameJa": "SH-11K",
+      "name": "SH-11K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-11K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-11K.jpg"
+    },
+    {
+      "code": "SH-12K",
+      "nameJa": "SH-12K",
+      "name": "SH-12K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-12K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-12K.jpg"
+    },
+    {
+      "code": "SH-13K",
+      "nameJa": "SH-13K",
+      "name": "SH-13K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-13K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-13K.jpg"
+    },
+    {
+      "code": "SH-14K",
+      "nameJa": "SH-14K",
+      "name": "SH-14K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/switch-rider/SH-14K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/SH-14K.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/nature-boys/switch-rider/SH-01K.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +281,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-nature-boys-260c324be336"
-    ]
+    ],
+    "reader": "nature-boys",
+    "url": "https://www.e-natureboys.com/lure/switchrider",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "軽比重亜鉛製 2WAYスイッチアクションスイミングジグ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "比重の軽い亜鉛系素材を使用したメタルジグ素材に亜鉛を使用することで、鉛よりも比重 が軽く、遠浅のサーフ等でもしっかりと足元まで引き切ることが可能です。また、ヘッド 部とフロント部にアイを配置し、取り付け位置をスイッチすることで、デッドスローでの ナチュラルスイミングからウォブリングまで1本で2通りの演出が可能です。上下アイに シングルフックを標準搭載し、不意のビッグフィッシュにも対応します。",
+    "pt": ""
   }
 }

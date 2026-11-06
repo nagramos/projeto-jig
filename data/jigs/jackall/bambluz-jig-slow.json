@@ -3,18 +3,280 @@
   "slug": "bambluz-jig-slow",
   "manufacturer": "jackall",
   "name": "BamBluz JIG SLOW",
-  "nameJa": null,
+  "nameJa": "バンブルズジグ スロー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1837
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1892
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1947
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1980
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2112
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2189
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "MAGMA WAVE HL / G048アカキン/マグマウェーブホロ",
+      "name": "G048 Red & Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807217995",
+        "4525807218077",
+        "4525807218152",
+        "4525807218237",
+        "4525807218312",
+        "4525807218398"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-slow/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/Bumbluz_slow_A1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "MAGMA WAVE HL / G049イワシ/マグマウェーブホロ",
+      "name": "G049 Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807218015",
+        "4525807218091",
+        "4525807218176",
+        "4525807218251",
+        "4525807218336",
+        "4525807218411"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-slow/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/Bumbluz_slow_A6.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "G205 セクシーブルピン",
+      "name": "G205 Sexy Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807218039",
+        "4525807218114",
+        "4525807218190",
+        "4525807218275",
+        "4525807218350",
+        "4525807218435"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-slow/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/Bumbluz_slow_A8.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "SLIM BORDER HL / G208グリキン/スリムボーダーホロ",
+      "name": "G208 Grikin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807218060",
+        "4525807218145",
+        "4525807218220",
+        "4525807218305",
+        "4525807218381",
+        "4525807218466"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-slow/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/Bumbluz_slow_A2.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "G435グローベリーアカキンストライプ",
+      "name": "G435 Glow Belly Red & Gold Stripe",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807218008",
+        "4525807218084",
+        "4525807218169",
+        "4525807218244",
+        "4525807218329",
+        "4525807218404"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-slow/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/Bumbluz_slow_A3.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "G436 グローベリーレンズイワシ",
+      "name": "G436 Glow Belly Lens Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807218022",
+        "4525807218107",
+        "4525807218183",
+        "4525807218268",
+        "4525807218343",
+        "4525807218428"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-slow/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/Bumbluz_slow_A5.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "G437 シルバーグローストライプ",
+      "name": "G437 Silver Glow Stripe",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807218046",
+        "4525807218121",
+        "4525807218206",
+        "4525807218282",
+        "4525807218367",
+        "4525807218442"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-slow/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/Bumbluz_slow_A9.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "G438チャートバックストライプ",
+      "name": "G438 Chartreuse Back Stripe",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807218053",
+        "4525807218138",
+        "4525807218213",
+        "4525807218299",
+        "4525807218374",
+        "4525807218459"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-slow/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/Bumbluz_slow_A7.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/bambluz-jig-slow/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "KiGbzMpd0Zg",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluz-jig-slow/",
     "additional": [],
@@ -23,11 +285,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-9f46d271592f"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluz-jig-slow/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "スローフォール特化型のバンブルズジグ",
+      "pt": ""
+    },
+    {
+      "ja": "特徴的なボディシェイプ",
+      "pt": ""
+    },
+    {
+      "ja": "様々なアクションに対応",
+      "pt": ""
+    },
+    {
+      "ja": "スローなフォールは多くの魚種に効果的",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "鋭く煌めき、スローに舞う\n\nバンブルズジグ共通のフォールアクションへの移行レスポンスをさらに向上させ、滞空時間を延ばした“スローフォール特化型”ジグです。速いフォールでは追いきれない魚にじっくり見せてバイトへと導くことが出来ます。\n\n片面は大きく張り出し、もう片面はカップ状になっている左右非対称ボディシェイプ。“フォール姿勢への移行を速く” “フォールスピードを遅く”を両立し得られる長いフォール時間は、じっくりと魚にジグを魅せ続け食わせの間を確保します。\n\nスローピッチジャークはもちろん、ハイピッチジャークやジャカジャカ巻き後のフォールでも、一瞬止まったような浮遊感を演出し食わせの間を作ります。\n\nブリやサワラなどの青物から、速い動きのジグを捕食するのが苦手なハタやカサゴといった根魚、そしてヒラメや真鯛などにも効果的です。",
+    "pt": ""
   }
 }

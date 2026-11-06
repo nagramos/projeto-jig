@@ -3,15 +3,256 @@
   "slug": "z-remain",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Z Remain",
-  "nameJa": null,
+  "nameJa": "ファルコンZリメイン",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 110,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 140,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 170,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 260,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "リアル マイワシ",
+      "name": "Real Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170,
+        200,
+        260
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-remain/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/falcon_z_remain_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "リアル ピンクバック",
+      "name": "Real Pink Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170,
+        200,
+        260
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-remain/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/falcon_z_remain_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "リアル レッドゴールド",
+      "name": "Real Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170,
+        200,
+        260
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-remain/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/falcon_z_remain_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "リアル ケイムラシルバー",
+      "name": "Real Neon Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170,
+        200,
+        260
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-remain/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/falcon_z_remain_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "リアル グリーンゴールド",
+      "name": "Real Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170,
+        200,
+        260
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-remain/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/falcon_z_remain_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "リアル ブルーピンク",
+      "name": "Real Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170,
+        200,
+        260
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-remain/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/falcon_z_remain_6.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "シルバー プレーンオーロラホロ",
+      "name": "Silver Plane Aurora Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170,
+        200,
+        260
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-remain/007.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/falcon_z_remain_7.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "シルバー プレーンレーザーホロ",
+      "name": "Silver Plane Leaer Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170,
+        200,
+        260
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-remain/008.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/falcon_z_remain_8.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "レッドゴールド ゼブラグロー",
+      "name": "Red Gold Zebra-Stripe Glowing",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170,
+        200,
+        260
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-remain/009.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/falcon_z_remain_9.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "ピンク ゼブラグロー",
+      "name": "Pink Zebra-Stripe Glowing",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170,
+        200,
+        260
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-remain/010.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/falcon_z_remain_10.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "シルバー ゼブラグロー",
+      "name": "Red Gold Zebra-Stripe Glowing",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170,
+        200,
+        260
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-remain/011.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/falcon_z_remain_11.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/z-remain/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +264,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-d4e2321e07f1"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2019/03/27/falcon-z-remain/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ボディ本体に最高の輝きと強度を誇るクロムメッキを施し、メリハリの効いた静と動の複合アクション。フォール時に水平姿勢を長時間キープし、バイトチャンスを意図的に作り出すことができます。",
+    "pt": ""
   }
 }

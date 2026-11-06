@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -138,8 +138,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/cx-beta/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/cx-beta/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -150,11 +152,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-a8a86d7ca27a"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/cx-beta.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "クイックダート",
+      "pt": ""
+    },
+    {
+      "ja": "スパイラルフォール",
+      "pt": ""
+    },
+    {
+      "ja": "スラローム",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "シルエットがより細身にできている分フォールも若干早めで、より&ldquo;飛び&rdquo;を意識したタイプとなり、潮の速い時にはVBよりも優位性が増す。 遊泳力の高いターゲットへのアピールが強いのがCXの\u0003特徴。『VB &beta;』と同様に基本アクションを残し、アングラーのジャーク&ldquo;入力&rdquo;を軽減! アングラーの求める軽い力でのジグコントロールを実現し、ヒットに持ち込みます。中深海や早潮海域でも優れたコントロール性能と、ヒット率を発揮できます。",
+    "pt": ""
   }
 }

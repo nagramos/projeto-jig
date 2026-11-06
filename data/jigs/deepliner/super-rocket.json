@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -78,8 +78,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/super-rocket/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/super-rocket/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -90,11 +92,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-a7ee4749e629"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/super-rocket.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ロングスライド",
+      "pt": ""
+    },
+    {
+      "ja": "ロングスパイラルダート",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "潮の速い海域や水深にあるポイントを得意とし、ハイピッチ系のジグでありながらジャーク後の垂直落下を防ぎ魚の警戒心を和らげています。タックルは高弾性、高反発ロッドを使用する事により楽に軽くハイピッチジャークができます。",
+    "pt": ""
   }
 }

@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -198,8 +198,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/slow-skip-cx/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/slow-skip-cx/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -210,11 +212,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-65746055003a"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/slowskip_cx.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "クイックダート",
+      "pt": ""
+    },
+    {
+      "ja": "ストップ&ゴーフォール",
+      "pt": ""
+    },
+    {
+      "ja": "バイブレーション",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "「スロースキップVB」と同時期に開発されたモデルで、そのシルエットがより細身にできている分フォールも若干速めであり、より「飛び」を意識したタイプとなり、潮の速い時にはVBよりも優位性が増す。 それぞれの特徴を生かし使い分けていくことが釣果の差に繋がる。",
+    "pt": ""
   }
 }

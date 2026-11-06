@@ -6,15 +6,194 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 935
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 979
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1023
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1089
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ライブリーイワシ",
+      "name": "Live リーSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722939153",
+        "4993722939245",
+        "4993722939337",
+        "4993722939429"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-ace/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS415-1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ケイムラブルピンイワシ",
+      "name": "Keimura (UV) Blue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722939160",
+        "4993722939252",
+        "4993722939344",
+        "4993722939436"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-ace/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS415-2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ケイムラアカキン",
+      "name": "Keimura (UV) Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722939177",
+        "4993722939269",
+        "4993722939351",
+        "4993722939443"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-ace/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS415-3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラアカミドキン",
+      "name": "Keimura (UV) アカミドキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722939184",
+        "4993722939276",
+        "4993722939368",
+        "4993722939450"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-ace/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS415-4.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "流血シルバー",
+      "name": "流血Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722939221",
+        "4993722939313",
+        "4993722939405",
+        "4993722939498"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-ace/008.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS415-8.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "シルバー青夜光ゼブラ",
+      "name": "Silver 青Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722939238",
+        "4993722939320",
+        "4993722939412",
+        "4993722939504"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-ace/009.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS415-9.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-ace/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "zISulANGfBM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "bCzPBlAmwwU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.hayabusa.co.jp/hayabusa/products/FS415/",
     "additional": [],
@@ -23,11 +202,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-813401a6084a"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS415/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "遠投性能とアピール性能を両立するボディ形状。",
+      "pt": ""
+    },
+    {
+      "ja": "左右で異なるフラッシングを演出し、瞬間的な視覚変化により、リアクション的にターゲットのスイッチをいれます。",
+      "pt": ""
+    },
+    {
+      "ja": "ジグのカラーにマッチした擬餌付きアシストを標準装備。アピール力を高めながら違和感なくフックを喰わせます。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "遠投性能とアピール力を兼ね添えたジグです。ショアジギングにおいて飛距離は最も大きなアドバンテージのひとつといえます。エースは圧倒的な飛距離を誇り、だれでもかんたんに遠投することが可能です。また、ワンピッチジャークやジャカジャカ巻き、ただ巻き等どんなアクションにも高次元で対応します。",
+    "pt": ""
   }
 }

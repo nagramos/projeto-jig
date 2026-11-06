@@ -6,12 +6,270 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 65,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2100
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2200
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2400
+    },
+    {
+      "weightG": 145,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2500
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2700
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "IK-01K",
+      "nameJa": "IK-01K",
+      "name": "IK-01K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        80,
+        100,
+        120,
+        145,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/ikatetsu/IK-01K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/IK-01K.jpg"
+    },
+    {
+      "code": "IK-02K",
+      "nameJa": "IK-02K",
+      "name": "IK-02K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        80,
+        100,
+        120,
+        145,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/ikatetsu/IK-02K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/IK-02K.jpg"
+    },
+    {
+      "code": "IK-03K",
+      "nameJa": "IK-03K",
+      "name": "IK-03K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        80,
+        100,
+        120,
+        145,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/ikatetsu/IK-03K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/IK-03K.jpg"
+    },
+    {
+      "code": "IK-04K",
+      "nameJa": "IK-04K",
+      "name": "IK-04K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        80,
+        100,
+        120,
+        145,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/ikatetsu/IK-04K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/IK-04K.jpg"
+    },
+    {
+      "code": "IK-05K",
+      "nameJa": "IK-05K",
+      "name": "IK-05K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        80,
+        100,
+        120,
+        145,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/ikatetsu/IK-05K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/IK-05K.jpg"
+    },
+    {
+      "code": "IK-06K",
+      "nameJa": "IK-06K",
+      "name": "IK-06K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        80,
+        100,
+        120,
+        145,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/ikatetsu/IK-06K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/IK-06K.jpg"
+    },
+    {
+      "code": "IK-07K",
+      "nameJa": "IK-07K",
+      "name": "IK-07K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        80,
+        100,
+        120,
+        145,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/ikatetsu/IK-07K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/IK-07K.jpg"
+    },
+    {
+      "code": "IK-08K",
+      "nameJa": "IK-08K",
+      "name": "IK-08K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        80,
+        100,
+        120,
+        145,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/ikatetsu/IK-08K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/IK-08K.jpg"
+    },
+    {
+      "code": "IK-09K",
+      "nameJa": "IK-09K",
+      "name": "IK-09K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        80,
+        100,
+        120,
+        145,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/ikatetsu/IK-09K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/IK-09K.jpg"
+    },
+    {
+      "code": "IK-10K",
+      "nameJa": "IK-10K",
+      "name": "IK-10K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        80,
+        100,
+        120,
+        145,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/ikatetsu/IK-10K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/IK-10K.jpg"
+    },
+    {
+      "code": "IK-11K",
+      "nameJa": "IK-11K",
+      "name": "IK-11K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        80,
+        100,
+        120,
+        145,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/ikatetsu/IK-11K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/IK-11K.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/nature-boys/ikatetsu/IK-01K.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +281,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-nature-boys-36a1f9a0888d"
-    ]
+    ],
+    "reader": "nature-boys",
+    "url": "https://www.e-natureboys.com/lure/ikatetsu",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "イカを魅了するダート性能と水平姿勢",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "鉄ジグの中でも水平姿勢を長く保てるスピンライダーをベースにしたイカ専用鉄ジグ。レスポンスの良い小刻みなダート性能と長い浮遊アクション。キレのあるダートアクションでイカを寄せ、水平スローフォールで抱かせます。対象はケンサキイカ、スルメ イカ、ヤリイカなどのツツイカをメインとしながら、テストではアオリイカの実績も出ています。単体での使用はもちろん、ドロッパーとの併用も可能としています。",
+    "pt": ""
   }
 }

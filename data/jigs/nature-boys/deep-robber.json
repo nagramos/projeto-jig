@@ -6,12 +6,329 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 210,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3300
+    },
+    {
+      "weightG": 310,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3900
+    },
+    {
+      "weightG": 380,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4100
+    },
+    {
+      "weightG": 500,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4500
+    },
+    {
+      "weightG": 600,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4900
+    },
+    {
+      "weightG": 700,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 5500
+    },
+    {
+      "weightG": 800,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 6000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "DR-01K",
+      "nameJa": "DR-01K",
+      "name": "DR-01K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-01K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-01K.jpg"
+    },
+    {
+      "code": "DR-02K",
+      "nameJa": "DR-02K",
+      "name": "DR-02K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-02K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-02K.jpg"
+    },
+    {
+      "code": "DR-03K",
+      "nameJa": "DR-03K",
+      "name": "DR-03K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-03K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-03K.jpg"
+    },
+    {
+      "code": "DR-04K",
+      "nameJa": "DR-04K",
+      "name": "DR-04K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-04K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-04K.jpg"
+    },
+    {
+      "code": "DR-05K",
+      "nameJa": "DR-05K",
+      "name": "DR-05K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-05K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-05K.jpg"
+    },
+    {
+      "code": "DR-06K",
+      "nameJa": "DR-06K",
+      "name": "DR-06K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-06K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-06K.jpg"
+    },
+    {
+      "code": "DR-07K",
+      "nameJa": "DR-07K",
+      "name": "DR-07K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-07K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-07K.jpg"
+    },
+    {
+      "code": "DR-08K",
+      "nameJa": "DR-08K",
+      "name": "DR-08K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-08K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-08K.jpg"
+    },
+    {
+      "code": "DR-09K",
+      "nameJa": "DR-09K",
+      "name": "DR-09K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-09K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-09K.jpg"
+    },
+    {
+      "code": "DR-10K",
+      "nameJa": "DR-10K",
+      "name": "DR-10K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-10K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-10K.jpg"
+    },
+    {
+      "code": "DR-11K",
+      "nameJa": "DR-11K",
+      "name": "DR-11K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-11K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-11K.jpg"
+    },
+    {
+      "code": "DR-12K",
+      "nameJa": "DR-12K",
+      "name": "DR-12K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-12K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-12K.jpg"
+    },
+    {
+      "code": "DR-13K",
+      "nameJa": "DR-13K",
+      "name": "DR-13K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        310,
+        380,
+        500,
+        600,
+        700,
+        800
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/deep-robber/DR-13K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/DR-13K.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/nature-boys/deep-robber/DR-01K.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +340,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-nature-boys-468e041c9dc0"
-    ]
+    ],
+    "reader": "nature-boys",
+    "url": "https://www.e-natureboys.com/lure/deep-robber",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "鉄ジグに拘り続けたパパ大津留の答え",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "DEEP ROBBER(深場の強盗)と名を打ったそのジグは、前後比率を4:6とやや後方重心にすることで、ディープ攻略に欠かせないフォールスピードを向上させた。それでいてジャーク時の引き抵抗の軽さはスイムライダー同様に軽く、体力を必要とするディーブジギングにおいて大きなアドパンテージとなる。また、前後を入れ換えて逆付けすることで、パックスライド移行の時間を長くとり、より水平姿勢を長く見せることを可能にする。ベイトの種類によってぜひ使い分けたい。",
+    "pt": ""
   }
 }

@@ -6,12 +6,254 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "140",
+      "nameJa": "140 KSH",
+      "name": "140 KSH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/baby-flare-slj/140.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/bfs_slj_140_ksh.jpg"
+    },
+    {
+      "code": "141",
+      "nameJa": "141 MKBIW",
+      "name": "141 MKBIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/baby-flare-slj/141.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/bfs_slj_141_mkbiw.jpg"
+    },
+    {
+      "code": "141",
+      "nameJa": "141 KBPIW",
+      "name": "141 KBPIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/baby-flare-slj/141.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/bfs_slj_141_kbpiw.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "11 GGD",
+      "name": "11 GGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/baby-flare-slj/011.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/bfs_slj_11_ggd.jpg"
+    },
+    {
+      "code": "17",
+      "nameJa": "17 RGD",
+      "name": "17 RGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/baby-flare-slj/017.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/bfs_slj_17_rgd.jpg"
+    },
+    {
+      "code": "31",
+      "nameJa": "31 PGD",
+      "name": "31 PGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/baby-flare-slj/031.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/bfs_slj_31_pgd.jpg"
+    },
+    {
+      "code": "88",
+      "nameJa": "88 ALZL",
+      "name": "88 ALZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/baby-flare-slj/088.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/bfs_slj_88alzl.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "51 ZLO",
+      "name": "51 ZLO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/baby-flare-slj/051.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/bfs_slj_51_zlo.jpg"
+    },
+    {
+      "code": "137",
+      "nameJa": "137 ALS",
+      "name": "137 ALS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/baby-flare-slj/137.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/bfs_slj_137_als.jpg"
+    },
+    {
+      "code": "101",
+      "nameJa": "101 X_PWSBL",
+      "name": "101 X_PWSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/baby-flare-slj/101.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/bfs_slj_101x_pwsbl.jpg"
+    },
+    {
+      "code": "133",
+      "nameJa": "133 FOSBLGD",
+      "name": "133 FOSBLGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/baby-flare-slj/133.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/bfs_slj_133_fosblgd.jpg"
+    },
+    {
+      "code": "143",
+      "nameJa": "143 CKPSLGD",
+      "name": "143 CKPSLGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/baby-flare-slj/143.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/bfs_slj_143_ckpslgd.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/baby-flare-slj/140.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +265,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-c735eff3262b"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/baby-flare-slj/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "細めのシルエットで弱々しいベイトの動きを再現。キャスティング&スーパーライトジギングに最適。すぐ使える鬼掛かりフック、カルティバ製ジガーライト『早掛』付き。ケイムラファイバー付きアシストフックがアミ・シラスパターンに効く!クイックなジャークでスライドアクションを演出。強めのジャーク又はタダ引きでウォブリングアクション。ゆらゆらとイレギュラーなフォールでバイトを誘う!\n\n30g : ¥1,000 (税込¥1,100) 40g : ¥1,100 (税込¥1,210) 60g : ¥1,200 (税込¥1,320) 80g : ¥1,350 (税込¥1,485)\n\n140.KSH ケイムラシラス 141.MKBIW メッキマイワシ 142.KBPIW ケイムブルピンイワシ 11.GGD ミドキン 17.RGD アカキン 31.PGD ピンキン 88.ALZL アルミゼブラグロー 51.ZLO ゼブラグローオレンジ 137.ASL アルミシルバー 101.PWSBL パールホワイトスポットブルーグロー 133.FOSBL・GD フルオレンジスポットブルーグロー・ゴールド 143.CKPSL・GD クリアケイムラピンクスポットグロー・ゴールド",
+    "pt": ""
   }
 }

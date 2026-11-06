@@ -6,15 +6,132 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 1,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 627
+    },
+    {
+      "weightG": 1.5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 627
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ケイムラブルーイワシパール",
+      "name": "Keimura (UV) Blue Sardine Pearl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        1.5
+      ],
+      "jan": [
+        "4993722963394",
+        "4993722963448"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-hirarin/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS436_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ケイムラピンクイワシ蛍光ピンク",
+      "name": "Keimura (UV) Pink Sardine Fluorescent Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        1.5
+      ],
+      "jan": [
+        "4993722963400",
+        "4993722963455"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-hirarin/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS436_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ケイムラアカキン蛍光オレンジ",
+      "name": "Keimura (UV) Red-Gold Fluorescent Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        1.5
+      ],
+      "jan": [
+        "4993722963417",
+        "4993722963462"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-hirarin/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS436_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラミドキン蛍光イエロー",
+      "name": "Keimura (UV) ミドキンFluorescent Yellow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        1.5
+      ],
+      "jan": [
+        "4993722963424",
+        "4993722963479"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-hirarin/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS436_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "シルバー青夜光",
+      "name": "Silver 青Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1,
+        1.5
+      ],
+      "jan": [
+        "4993722963431",
+        "4993722963486"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-hirarin/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS436_5.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-mame-hirarin/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "V5Nq_NsCwMs",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.hayabusa.co.jp/hayabusa/products/FS436/",
     "additional": [],
@@ -23,11 +140,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-8db24a637cc3"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS436/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "鉛より比重が軽いすず合金を採用することで、超スローフォールが可能に!",
+      "pt": ""
+    },
+    {
+      "ja": "ジグならではの遠投性能に、ゆっくり誘えるスーパースローが合わさっています。",
+      "pt": ""
+    },
+    {
+      "ja": "表裏で異なるカラーリングによる視覚変化でバイトを誘発!また視認性が良く目視で操作しやすいカラーをチョイス。",
+      "pt": ""
+    },
+    {
+      "ja": "メバルが沈んでいる時も浮いている状況も、どちらも有効なスーパースロージグ。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "鉛と比べて比重が軽いすず合金を使用することにより、鉛ではできなかった超絶スローフォールが可能になりました。魚が思わずバイトしてしまう喰わせの最終兵器です。",
+    "pt": ""
   }
 }

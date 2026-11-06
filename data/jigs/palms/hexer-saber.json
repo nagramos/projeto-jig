@@ -3,18 +3,224 @@
   "slug": "hexer-saber",
   "manufacturer": "palms",
   "name": "HEXER SABER",
-  "nameJa": null,
+  "nameJa": "ヘキサー サーベル",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": 102,
+      "widthMm": null,
+      "priceJpy": 850
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": 920
+    },
+    {
+      "weightG": 125,
+      "lengthMm": 118,
+      "widthMm": null,
+      "priceJpy": 970
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 125,
+      "widthMm": null,
+      "priceJpy": 1060
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 138,
+      "widthMm": null,
+      "priceJpy": 1320
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "G-315",
+      "nameJa": "コットングローピンク",
+      "name": "コットンGlow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-saber/G-315.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-saber/color/g-315.jpg"
+    },
+    {
+      "code": "H-309",
+      "nameJa": "UVシルバー",
+      "name": "UV Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-saber/H-309.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-saber/color/h-309.jpg"
+    },
+    {
+      "code": "H-314",
+      "nameJa": "ハーフペイントピンク",
+      "name": "ハーフペイントPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-saber/H-314.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-saber/color/h-314.jpg"
+    },
+    {
+      "code": "KM-09",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-saber/KM-09.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-saber/color/km-09.jpg"
+    },
+    {
+      "code": "KM-310",
+      "nameJa": "UVアカキン",
+      "name": "UV Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-saber/KM-310.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-saber/color/km-310.jpg"
+    },
+    {
+      "code": "KM-311",
+      "nameJa": "UVゼブラグロー",
+      "name": "UV Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-saber/KM-311.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-saber/color/km-311.jpg"
+    },
+    {
+      "code": "KM-312",
+      "nameJa": "ゴールドアピールチャート",
+      "name": "Gold アピールChartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-saber/KM-312.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-saber/color/km-312.jpg"
+    },
+    {
+      "code": "KM-313",
+      "nameJa": "ステルスパープル",
+      "name": "ステルスPurple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-saber/KM-313.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-saber/color/km-313.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/hexer-saber/G-315.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "I5t0Gl5EbDE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "bmupA1rQ2Sw",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "SoBD4c5TjkE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=hexer-saber",
     "additional": [],
@@ -23,11 +229,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-9882310fb4db"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=hexer-saber",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "多面体ボディデザイン",
+      "pt": ""
+    },
+    {
+      "ja": "やや後方重心のウエイトバランス",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ボートからのバーチカルゲームで狙うタチウオゲームにおいて、ハイアピールとイレギュラーアクションのバランスは非常に大切です。極端にアクションに頼りすぎると、ミスバイトやリーダーカットの可能性が高まります。 ヘキサーサーベルがめざしたのは、リニアなレスポンスを発揮しながらも、過剰なアクションを抑え、それを多面体ボディによるフラッシングによるアピールとバランスさせることで、ジグのシルエットを崩す事無くタチウオのバイトを誘発すること。時に水深100mを超えるレンジにも素直にフォールし、アクションを入れてからは的確にジグのシルエットをタチウオにアピールするハイバランス。シーズン終盤のスレた大型タチウオにも口を使わせる秘密は、このバランスにあるのです。 ※フックレス",
+    "pt": ""
   }
 }

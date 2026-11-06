@@ -6,18 +6,412 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [
     "Standard",
     "Tachiuo Limited"
   ],
-  "colors": [],
+  "colors": [
+    {
+      "code": "40",
+      "nameJa": "P",
+      "name": "P",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/040.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/40.P.jpg"
+    },
+    {
+      "code": "87",
+      "nameJa": "PV",
+      "name": "PV",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/087.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/87.PV_.jpg"
+    },
+    {
+      "code": "262",
+      "nameJa": "GDO",
+      "name": "GDO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/262.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/262.GOD_.jpg"
+    },
+    {
+      "code": "263",
+      "nameJa": "RGDZ",
+      "name": "RGDZ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/263.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/263.RGDZ_.jpg"
+    },
+    {
+      "code": "264",
+      "nameJa": "GGDZ",
+      "name": "GGDZ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/264.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/264.GGDZ_.jpg"
+    },
+    {
+      "code": "265",
+      "nameJa": "SEXYPL",
+      "name": "SEXYPL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/265.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/265.SEXYPL.jpg"
+    },
+    {
+      "code": "266",
+      "nameJa": "UGKSH",
+      "name": "UGKSH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/266.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/266.UGKSH_.jpg"
+    },
+    {
+      "code": "267",
+      "nameJa": "LHSCHT",
+      "name": "LHSCHT",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "268",
+      "nameJa": "PSZL",
+      "name": "PSZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/268.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/268.PSZL_.jpg"
+    },
+    {
+      "code": "140",
+      "nameJa": "KSH",
+      "name": "KSH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/140.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/01/140.KSH_.jpg"
+    },
+    {
+      "code": "141",
+      "nameJa": "MKBIW",
+      "name": "MKBIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/141.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/12/141.MKBIW_.jpg"
+    },
+    {
+      "code": "184",
+      "nameJa": "PHBIW/td >",
+      "name": "PHBIW/td >",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/184.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/12/184.PHBIW_-1.jpg"
+    },
+    {
+      "code": "185",
+      "nameJa": "MKSE",
+      "name": "MKSE",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/185.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/12/185.MKSE_.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "GGD",
+      "name": "GGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/011.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/12/11.GGD_.jpg"
+    },
+    {
+      "code": "17",
+      "nameJa": "RGD",
+      "name": "RGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/017.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/12/17.RGD_.jpg"
+    },
+    {
+      "code": "31",
+      "nameJa": "PGD",
+      "name": "PGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "186",
+      "nameJa": "ALRM",
+      "name": "ALRM",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/186.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/12/186.ALRM_.jpg"
+    },
+    {
+      "code": "187",
+      "nameJa": "PLCC",
+      "name": "PLCC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/187.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/12/187.PLCC_.jpg"
+    },
+    {
+      "code": "188",
+      "nameJa": "CHCC",
+      "name": "CHCC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turboslj/188.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/12/188.CHCC_.jpg"
+    },
+    {
+      "code": "116",
+      "nameJa": "KS",
+      "name": "KS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/scramble-turboslj/040.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "P3ugYv8Ng7I",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "pqzDksSSeyk",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "8AJAdos1t2I",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/scramble-turboslj/",
     "additional": [],
@@ -26,11 +420,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-63408c064291"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/scramble-turboslj/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "東京湾やマイクロベイトを捕食しているタチウオ攻略に「太刀魚LIMITED」カラーが追加ラインナップ!(60g、80gのみ)また、グロー&ケイムラからーの追加色もラインナップ! ショアジギングシーンで定番となったターボをSLJ専用にチューニング。 左右非対称に形状を変更したことでテールバランスでありながら素早いフォールを行いつつもヒラ打ちフォールで狭いヒットレンジを効果的にアピールする。 特にシャローレンジや朝晩のターゲットのレンジが上ずっている状況であればスイミングアクションでもしっかりとウォブリングを行い止めた瞬間に平打ちフォールに移行するためターゲットの捕食スイッチを入れやすい。 縦方向のアクションに有効な既存のフラップSLJやbabyFLAREなどとローテーションしてアプローチすることでより多角的なアプローチが可能となり、攻めの幅が広がる。",
+    "pt": ""
   }
 }

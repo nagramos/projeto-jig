@@ -3,15 +3,140 @@
   "slug": "flag-trap-tachiuo-color",
   "manufacturer": "jackall",
   "name": "FLAG TRAP TACHIUO color",
-  "nameJa": null,
+  "nameJa": "フラッグトラップ タチウオcolor",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 880
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 990
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1100
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "シラスアカキン/クラッシュホロ",
+      "name": "Whitebait Red-Gold /クラッシュHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807315424",
+        "4525807315479",
+        "4525807315523"
+      ],
+      "image": "/images/jigs/jackall/flag-trap-tachiuo-color/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/d5cec4762ec5afec1908b26bbddf4fa2-800x533.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "シラスグリキン/クラッシュホロ",
+      "name": "Whitebait グリキン/クラッシュHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807315431",
+        "4525807315486",
+        "4525807315530"
+      ],
+      "image": "/images/jigs/jackall/flag-trap-tachiuo-color/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/bbf247a75420a22aa0f5d8a7cf885f05-800x533.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "シラスブルピン/クラッシュホロ",
+      "name": "Whitebait Blue-Pink /クラッシュHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807315448",
+        "4525807315493",
+        "4525807315547"
+      ],
+      "image": "/images/jigs/jackall/flag-trap-tachiuo-color/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/65d7e88c19b2b5b7be2faa6900847a58-800x533.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "誘惑ピンクグロー",
+      "name": "誘惑Pink Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807315455",
+        "4525807315509",
+        "4525807315554"
+      ],
+      "image": "/images/jigs/jackall/flag-trap-tachiuo-color/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/0b77ddee17b1df2e739d36475afd6f95-800x533.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "UVミラーシルバー",
+      "name": "UV Mirror Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807315462",
+        "4525807315516",
+        "4525807315561"
+      ],
+      "image": "/images/jigs/jackall/flag-trap-tachiuo-color/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a7ec5a937b49494f422989dd0d60a736-800x533.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/flag-trap-tachiuo-color/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +148,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-be58e0dad92c"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/flag-trap-tachiuo/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "全5色「タチウオ専用カラー」 鉛でもコンパクトサイズなメタルジグ",
+    "pt": ""
   }
 }

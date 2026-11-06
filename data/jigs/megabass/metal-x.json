@@ -3,15 +3,185 @@
   "slug": "metal-x",
   "manufacturer": "megabass",
   "name": "METAL-X",
-  "nameJa": null,
+  "nameJa": "METAL-X",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 7,
+      "lengthMm": 38,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 14,
+      "lengthMm": 50,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 21,
+      "lengthMm": 60,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 28,
+      "lengthMm": 68,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "LZ WAKASAGI",
+      "name": "Lz Wakasagi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        21,
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/metal-x/001.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2025/02/Metal-X_CC01_LZ-WAKASAGI.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "G HASU",
+      "name": "G Hasu",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        21,
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/metal-x/002.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2025/02/Metal-X_CC02_G-HASU.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "LZ AYU",
+      "name": "Lz Ayu",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        21,
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/metal-x/003.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2025/02/Metal-X_CC03_LZ-AYU.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "G CHART BACK GILL",
+      "name": "G Chart Back Gill",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        21,
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/metal-x/004.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2025/02/Metal-X_CC04_G-CHART-BACK-GILL.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "LZ SILVER SHAD",
+      "name": "Lz Silver Shad",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        21,
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/metal-x/005.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2025/02/Metal-X_CC05_LZ-SILVER-SHAD-YF.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "G MEGABASS KINKURO",
+      "name": "G Megabass Kinkuro",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        21,
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/metal-x/006.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2025/02/Metal-X_CC06_G-MEGABASS-KINKURO.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "LZ BABY TROUT",
+      "name": "Lz Baby Trout",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        21,
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/metal-x/007.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2025/02/Metal-X_CC07_LZ-BABY-TROUT.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "LZ JUKUCHO REACTION",
+      "name": "Lz Jukucho Reaction",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        7,
+        14,
+        21,
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/metal-x/008.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2025/02/Metal-X_CC08_LZ-JUKUCHO-PINK-REACTION.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/megabass/metal-x/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +193,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-megabass-2660ddbfdb08"
-    ]
+    ],
+    "reader": "megabass",
+    "url": "https://www.megabass.co.jp/site/products/metal-x/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "サイズ比較",
+      "pt": ""
+    },
+    {
+      "ja": "非対称フォルム",
+      "pt": ""
+    },
+    {
+      "ja": "水平フォール",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "METAL-Xは、独自の非対称フォルムとウエイトバランスによる水平フォールが、ベイトライクなナチュラルシルエットとフォールスピードを最適化。あらゆるターゲットに見切られる事なく捕食本能に火を点けます。 ボディマテリアルは軽比重の特殊合金を採用し、絶妙なフォールスピードでリアクションバイトを誘発、高確率でフッキングへ持ち込みます。 ディープエリアや低水温期はもちろん、ハイプレッシャーなタフコンディションや、リアクションでしか口を使わない状況において、他のルアーとは一線を画した釣果をもたらすシークレット・ベイトです。\n\nボディの偏重心化と水流を受け流すハイドロダイナミクス設計による独自の非対称フォルムは、暴れ過ぎない安定したフォールやスイミングアクションを生み出し、ナチュラルシルエットを際立たせてバイトを誘います。\n\n軽比重の特殊合金ボディと非対称フォルムが生み出す、絶妙なスピードによる水平フォールは、ターゲットのリアクションバイトを誘発すると共に、高いフッキング率を確保します。",
+    "pt": ""
   }
 }

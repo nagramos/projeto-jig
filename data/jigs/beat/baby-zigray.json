@@ -3,67 +3,208 @@
   "slug": "baby-zigray",
   "manufacturer": "beat",
   "name": "Baby ZIGRAY",
-  "nameJa": null,
+  "nameJa": "ベビージグレイ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1000
     },
     {
       "weightG": 45,
-      "lengthMm": null,
+      "lengthMm": 74,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1250
     },
     {
       "weightG": 55,
-      "lengthMm": null,
+      "lengthMm": 77.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1300
     },
     {
       "weightG": 65,
-      "lengthMm": null,
+      "lengthMm": 83,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1400
     },
     {
       "weightG": 75,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1500
     },
     {
       "weightG": 85,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1600
     },
     {
       "weightG": 95,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1700
     },
     {
       "weightG": 110,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1800
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "#026 シルバー",
+      "name": "#026 Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/baby-zigray/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/babyzigray-05_25012.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "#027 UVマイワシ",
+      "name": "#027 UVSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/baby-zigray/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/babyzigray-01_2501.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "#028 ゼブラグロー",
+      "name": "#028 Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/baby-zigray/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/babyzigray-06_25012.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "#029 大橋レインボー",
+      "name": "#029 大橋Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/baby-zigray/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/babyzigray-02_25012.webp"
+    },
+    {
+      "code": "05",
+      "nameJa": "#030 さあや完熟バナナ",
+      "name": "#030 さあや完熟バナナ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/baby-zigray/005.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/babyzigray-03_25012.webp"
+    },
+    {
+      "code": "06",
+      "nameJa": "#031 村上シャッドイワシゴールド",
+      "name": "#031 村上シャッドSardine Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        55,
+        65,
+        75,
+        85,
+        95,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/baby-zigray/006.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/babyzigray-04_2501.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/baby-zigray/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "zhKeHX4XTBA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://beat-jig.com/product-item/169",
     "additional": [],
@@ -72,11 +213,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-280bd572ab"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/169",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "これぞスーパーライトジギングの定番\n\n『ジグレイ』をベースにシルエットを小型化したスーパーライトジギング専用モデル。 ただ小型化したのではなく、『ジグレイ』ならではのスローリフトからのロングフォールアクションをベースに、水平姿勢でのフラッシング&スローフォールを強化。 イワシやコウナゴなどスモールフィッシュを捕食しているターゲットに効果的なだけでなく、浅場で釣ることが多いスーパーライトジギングにおいて食わせの間を長く作り出してくれます。 また、細いPEラインを用いるスーパーライトジギングでの使用を前提にラインへかかる水圧を考慮して最適なアクションが出せるように仕上げており、ベイト、スピニング問わずアングラーの思いどおりにジグを操ることができます。 スーパーライトジギング定番のターゲットであるイサキに抜群の効果を誇り、マダイ、青物にも有効です。『ベビージグレイ』でよりスーパーライトジギングの楽しさが加速します。",
+    "pt": ""
   }
 }

@@ -6,15 +6,123 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーブルー",
+      "name": "Blue Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide/001.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_searaid_new2022_searide_01_w500px_h138px.png"
+    },
+    {
+      "code": "4",
+      "nameJa": "アカキングロー",
+      "name": "Red-Gold Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide/004.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_searaid_new2022_searide_04_w500px_h139px.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide/007.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_searaid_new2022_searide_07_w500px_h138px.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "グローヘッドシルバー",
+      "name": "Glow Head Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide/009.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_searaid_new2022_searide_09_w500px_h138px.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "オレンジキャンディ",
+      "name": "Orange Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide/011.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_searaid_new2022_searide_11_w500px_h138px.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "キャスティング ジグの新定番!",
+      "name": "キャスティング ジグの新定番!",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide/006.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/searaid/searaid/new2022/searide_pr01.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/blueblue/searide/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "K0QxxzUyPx8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "oaiIhcRLH5g",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "it1oux2w_IU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "lFZvvANX-7I",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.bluebluefishing.com/item/detail/004265/",
     "additional": [],
@@ -23,11 +131,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-blueblue-33e711257293"
-    ]
+    ],
+    "reader": "blueblue",
+    "url": "https://www.bluebluefishing.com/item/detail/004265/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

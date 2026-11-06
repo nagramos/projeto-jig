@@ -3,18 +3,301 @@
   "slug": "gallop-assist-fall-edition",
   "manufacturer": "jackson",
   "name": "Gallop Assist Fall Edition",
-  "nameJa": null,
+  "nameJa": "ギャロップアシストフォールエディション",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 15,
+      "lengthMm": 53,
+      "widthMm": null,
+      "priceJpy": 770
+    },
+    {
+      "weightG": 20,
+      "lengthMm": 59,
+      "widthMm": null,
+      "priceJpy": 858
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 67,
+      "widthMm": null,
+      "priceJpy": 924
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 74,
+      "widthMm": null,
+      "priceJpy": 968
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 84,
+      "widthMm": null,
+      "priceJpy": 1045
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "WHE",
+      "nameJa": "ヒラメノエサ",
+      "name": "ヒGlitter ノエサ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/WHE.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729646821.pt01.jpg"
+    },
+    {
+      "code": "CIW",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/CIW.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729660094.pt01.jpg"
+    },
+    {
+      "code": "CRB",
+      "nameJa": "レインボー",
+      "name": "Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/CRB.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729660100.pt01.jpg"
+    },
+    {
+      "code": "SBP",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/SBP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729660117.pt01.jpg"
+    },
+    {
+      "code": "SGR",
+      "nameJa": "ゴールドレインボー",
+      "name": "Gold Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/SGR.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729660124.pt01.jpg"
+    },
+    {
+      "code": "SPK",
+      "nameJa": "ホロピンク",
+      "name": "Holo Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/SPK.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729660131.pt01.jpg"
+    },
+    {
+      "code": "SRI",
+      "nameJa": "アカハライワシ",
+      "name": "アカハラSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/SRI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729660148.pt01.jpg"
+    },
+    {
+      "code": "WRD",
+      "nameJa": "ダブルアカキン",
+      "name": "Double Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/WRD.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729660155.pt01.jpg"
+    },
+    {
+      "code": "ZBG",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/ZBG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729660162.pt01.jpg"
+    },
+    {
+      "code": "ZGP",
+      "nameJa": "ゼブラグローピンク (15gの規格のみ)",
+      "name": "Zebra Glow Pink (15gの規格のみ)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/ZGP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729660179.pt01.jpg"
+    },
+    {
+      "code": "LKK",
+      "nameJa": "ライブカタクチ",
+      "name": "Live Anchovy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/LKK.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729671106.pt01.jpg"
+    },
+    {
+      "code": "ZLC",
+      "nameJa": "ゼブラUVレモンキャンディ",
+      "name": "Zebra UVレモンCandy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/ZLC.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729671113.PT01.jpg"
+    },
+    {
+      "code": "ZPC",
+      "nameJa": "ゼブラUVピンクキャンディ",
+      "name": "Zebra UVPink Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-assist-fall-edition/ZPC.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729671120.PT01.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/gallop-assist-fall-edition/WHE.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "n_hZ7CNFBZM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "bQD_9y5-IrU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://jackson.jp/products/gallop-assist-fall-edition",
     "additional": [],
@@ -23,11 +306,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-b4c769bf2def"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/gallop-assist-fall-edition",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "「ギャロップ」の遺伝子を継承したフォール特化モデル シャープなエッジに、コンパクトかつ厚みを持たせたボディシルエットが特徴。そのフォールアクションは、弱ったベイトの動きをリアルに再現し、爆発的バイトを誘因します。",
+    "pt": ""
   }
 }

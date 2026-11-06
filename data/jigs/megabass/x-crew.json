@@ -3,18 +3,233 @@
   "slug": "x-crew",
   "manufacturer": "megabass",
   "name": "X-CREW",
-  "nameJa": null,
+  "nameJa": "X-CREW",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 21,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "G IWASHI",
+      "name": "G Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        21,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/x-crew/001.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/08/XCREW-40_01_G-IWASHI_Hook.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "G BLUE PINK",
+      "name": "G Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        21,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/x-crew/002.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/08/XCREW-40_02_G-BLUE-PINK_Hook.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "G SAPPA",
+      "name": "G Sappa",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        21,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/x-crew/003.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/08/XCREW-40_03_G-SAPPA_Hook.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "G RAINBOW",
+      "name": "G Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        21,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/x-crew/004.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/08/XCREW-40_04_G-RAINBOW_Hook.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "G ALL PINK",
+      "name": "G All Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        21,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/x-crew/005.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/08/XCREW-40_05_G-ALL-PINK_Hook.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "G AKAKIN",
+      "name": "G Akakin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        21,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/x-crew/006.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/08/XCREW-40_06_G-AKAKIN_Hook.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "G CHART GOLD",
+      "name": "G Chart Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        21,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/x-crew/007.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/08/XCREW-40_07_G-CHART-GOLD_Hook.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "G RED GLOW STRIPE",
+      "name": "G Red Glow Stripe",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        21,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/x-crew/008.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/08/XCREW-40_08_G-RED-GLOW-STRIPE_Hook.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "G GLOW HEAD",
+      "name": "G Glow Head",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        21,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/x-crew/009.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/08/XCREW-40_09_G-GLOW-HEAD_Hook.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "G PINK HEAD",
+      "name": "G Pink Head",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        21,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/x-crew/010.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/08/XCREW-40_10_G-PINK-HEAD_Hook.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "SHELL SKIN PINK",
+      "name": "Shell Skin Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        21,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/x-crew/011.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2024/08/XCREW-40_11_SHELL-SKIN-PINK_Hook.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/megabass/x-crew/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "xxlPFLdyU8g",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.megabass.co.jp/site/products/x-crew/",
     "additional": [],
@@ -23,11 +238,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-megabass-42909e87285d"
-    ]
+    ],
+    "reader": "megabass",
+    "url": "https://www.megabass.co.jp/site/products/x-crew/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "1つで2役!用途に合わせて切り替えられる 2WAYフックシステム",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "X-CREW(エクスクルー)はサーフや大河川河口等、広大なフィールドでのキャスタビリティと使い勝手にこだわった、マルチパーパスメタルベイト。 リアに装着した抵抗の少ないコロラドブレードは、メタルジグと同等の飛距離を実現しつつ、アピール力やスタビリティ、レンジキープ能力を高め、安定した釣果をもたらします。フロント・リアには共にトリプルフックを装着してバラシを軽減しつつ、ロングボディにより糸絡みやフック絡み等のトラブルを徹底排除しています。\n\nまた、リアブレードを外すと、コンパクトなヘビーバイブレーションとしても使用が可能。 スリムボディとボディバランスの追及により、鉄板バイブ並のアクションレスポンスとナチュラルなスイム姿勢を兼ね備えています。 従来、メタルジグでしかアプローチできなかったポイントへ、アピールベイトを届かせるべく開発されたX-CREWは、シーバス、フラットフィッシュ、青物等の回遊するホットゾーンに圧倒的インパクトを持って迫ります。",
+    "pt": ""
   }
 }

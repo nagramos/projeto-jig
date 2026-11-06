@@ -6,13 +6,52 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 35,
+      "lengthMm": 68,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 45,
+      "lengthMm": 73,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 82,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 89,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 93,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/zero2/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/zero2/g01.webp",
+      "/images/jigs/cb-one/zero2/g02.webp",
+      "/images/jigs/cb-one/zero2/g03.webp",
+      "/images/jigs/cb-one/zero2/g04.webp",
+      "/images/jigs/cb-one/zero2/g05.webp",
+      "/images/jigs/cb-one/zero2/g06.webp",
+      "/images/jigs/cb-one/zero2/g07.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +62,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-99b1f06c5913"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/zero2/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "小さく重く成型できる、鉛より約1.7倍の比重の大きさを持つタングステン合金のボディ。重心を後方へ集中させ大きく非対称にウエイトを振ることで、重みのあるボディも軽やかに起動し艶やかなアクションで誘います。キャスト&ジャークでは優れた飛距離で、ボトムまで速攻到達。\n\nキャスト&低速でのタダ曳き。水中では側面に水流を受け止めて細かい振幅のウォブリングアクションを展開。時折りバランスを崩したり、潮流の変化で起こす平打ちのリアクションがバイトを誘発します。\n\n◇全長は金属部分を除く長さです。 ◇特色(グローやケイムラ)はASKアップとなります。",
+    "pt": ""
   }
 }

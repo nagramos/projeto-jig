@@ -3,15 +3,157 @@
   "slug": "tobisugi-daniel-3g5g",
   "manufacturer": "jackson",
   "name": "Tobisugi Daniel 3g5g",
-  "nameJa": null,
+  "nameJa": "飛び過ぎダニエル 3g / 5g",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 3,
+      "lengthMm": 35,
+      "widthMm": null,
+      "priceJpy": 990
+    },
+    {
+      "weightG": 5,
+      "lengthMm": 42,
+      "widthMm": null,
+      "priceJpy": 1023
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "CIW",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-3g5g/CIW.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-3_5g-CIW.jpg"
+    },
+    {
+      "code": "CLS",
+      "nameJa": "シラス",
+      "name": "Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-3g5g/CLS.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-3_5g-CLS.jpg"
+    },
+    {
+      "code": "LBT",
+      "nameJa": "ライブベイト",
+      "name": "Live Bait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-3g5g/LBT.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-3_5g-LBT.jpg"
+    },
+    {
+      "code": "PKI",
+      "nameJa": "ピンクイワシ",
+      "name": "Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-3g5g/PKI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-3_5g-PKI.jpg"
+    },
+    {
+      "code": "SBP",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-3g5g/SBP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-3_5g-SBP.jpg"
+    },
+    {
+      "code": "WRD",
+      "nameJa": "ダブルアカキン",
+      "name": "Double Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-3g5g/WRD.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-3_5g-WRD.jpg"
+    },
+    {
+      "code": "ZBG",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-3g5g/ZBG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-3_5g-ZBG.jpg"
+    },
+    {
+      "code": "ZGP",
+      "nameJa": "ゼブラグローピンク",
+      "name": "Zebra Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-3g5g/ZGP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-3_5g-ZGP.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/tobisugi-daniel-3g5g/CIW.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +165,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-096a624bb97a"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/tobisugi-daniel-3g-5g",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "極小なのに飛び過ぎる! アジやメバル、カマス、セイゴ、カサゴ、ソイ、メッキ等々、近年益々人気が高まっているライトソルトゲームへの対応サイズ。1gは特にアジングを重視し、わずかな吸い込みでもフッキングできるよう、ティンセル付きのシングルフックを採用。3g・5gは汎用性を重視し、じゃれつくようなアタリでも掛かりやすいトレブルフックを採用しています。飛距離の差が釣果となって表れやすいライトゲームですが、シリーズ共通の飛び過ぎ性能で港湾はもちろん河口やちょっとした磯場など、極小ルアーが使いにくいようなフィールドでも快適に使え、今まで届かなかった群れにもルアーを送り込むことができます。また、フリーフォールの早さも魅力のひとつになります。他のルアーに比べ短時間でレンジを合わせることができ、魚の居るレンジが深い状況下では大きなアドバンテージになります。さらにラインにテンションを掛けるカーブフォールではボディを左右にロールさせながら沈むため、フォールでの誘いを意識した使い方も可能。フリーフォールとカーブフォール上手く組み込むことによって、素早く狙ったレンジを攻略できます。",
+    "pt": ""
   }
 }

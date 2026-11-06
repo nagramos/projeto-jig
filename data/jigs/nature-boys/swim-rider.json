@@ -6,12 +6,476 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 65,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1900
+    },
+    {
+      "weightG": 90,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2100
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 135,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2400
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2700
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3100
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3300
+    },
+    {
+      "weightG": 230,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3600
+    },
+    {
+      "weightG": 260,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3800
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3900
+    },
+    {
+      "weightG": 350,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4100
+    },
+    {
+      "weightG": 420,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4400
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "SR-02K",
+      "nameJa": "SR-02K",
+      "name": "SR-02K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-02K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-02K.jpg"
+    },
+    {
+      "code": "SR-03K",
+      "nameJa": "SR-03K",
+      "name": "SR-03K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-03K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-03K.jpg"
+    },
+    {
+      "code": "SR-05K",
+      "nameJa": "SR-05K",
+      "name": "SR-05K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-05K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-05K.jpg"
+    },
+    {
+      "code": "SR-06K",
+      "nameJa": "SR-06K",
+      "name": "SR-06K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-06K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-06K.jpg"
+    },
+    {
+      "code": "SR-07K",
+      "nameJa": "SR-07K",
+      "name": "SR-07K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-07K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-07K.jpg"
+    },
+    {
+      "code": "SR-09K",
+      "nameJa": "SR-09K",
+      "name": "SR-09K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-09K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-09K.jpg"
+    },
+    {
+      "code": "SR-10K",
+      "nameJa": "SR-10K",
+      "name": "SR-10K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-10K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-10K.jpg"
+    },
+    {
+      "code": "SR-12K",
+      "nameJa": "SR-12K",
+      "name": "SR-12K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-12K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-12K.jpg"
+    },
+    {
+      "code": "SR-13K",
+      "nameJa": "SR-13K",
+      "name": "SR-13K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-13K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-13K.jpg"
+    },
+    {
+      "code": "SR-15K",
+      "nameJa": "SR-15K",
+      "name": "SR-15K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-15K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-15K.jpg"
+    },
+    {
+      "code": "SR-16K",
+      "nameJa": "SR-16K",
+      "name": "SR-16K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-16K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-16K.jpg"
+    },
+    {
+      "code": "SR-17K",
+      "nameJa": "SR-17K",
+      "name": "SR-17K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-17K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-17K.jpg"
+    },
+    {
+      "code": "SR-18K",
+      "nameJa": "SR-18K",
+      "name": "SR-18K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-18K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-18K.jpg"
+    },
+    {
+      "code": "SR-19K",
+      "nameJa": "SR-19K",
+      "name": "SR-19K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-19K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-19K.jpg"
+    },
+    {
+      "code": "SR-1AK",
+      "nameJa": "SR-1AK",
+      "name": "SR-1AK",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        65,
+        90,
+        120,
+        135,
+        150,
+        180,
+        200,
+        230,
+        260,
+        300,
+        350,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/swim-rider/SR-1AK.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SR-1AK.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/nature-boys/swim-rider/SR-02K.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +487,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-nature-boys-1b5804d0150a"
-    ]
+    ],
+    "reader": "nature-boys",
+    "url": "https://www.e-natureboys.com/lure/swim-rider",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "センターバランス・左右非対称のレスポンス",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

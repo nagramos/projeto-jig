@@ -3,18 +3,210 @@
   "slug": "metal-effect-sagoshi-tune",
   "manufacturer": "jackson",
   "name": "Metal Effect Sagoshi Tune",
-  "nameJa": null,
+  "nameJa": "メタルエフェクト サゴシチューン",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": 53,
+      "widthMm": null,
+      "priceJpy": 880
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 53,
+      "widthMm": null,
+      "priceJpy": 924
+    },
+    {
+      "weightG": 50,
+      "lengthMm": 63,
+      "widthMm": null,
+      "priceJpy": 968
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 63,
+      "widthMm": null,
+      "priceJpy": 1012
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "CLM",
+      "nameJa": "チャラレモン",
+      "name": "チャラレモン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-sagoshi-tune/CLM.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/09/Metal-Effect-SAGOSHI-TUNE_CLM__1200x744.jpg"
+    },
+    {
+      "code": "CRP",
+      "nameJa": "チャラピーチ",
+      "name": "チャラピーチ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-sagoshi-tune/CRP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/09/Metal-Effect-SAGOSHI-TUNE_CRP__1200x744.jpg"
+    },
+    {
+      "code": "JFN",
+      "nameJa": "情熱フェニックス",
+      "name": "情熱フェニックス",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-sagoshi-tune/JFN.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/09/Metal-Effect-SAGOSHI-TUNE_JFN__1200x744.jpg"
+    },
+    {
+      "code": "PGB",
+      "nameJa": "プラチナギャルブルピン",
+      "name": "プラチナギャルBlue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-sagoshi-tune/PGB.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/09/Metal-Effect-SAGOSHI-TUNE_PGB__1200x744.jpg"
+    },
+    {
+      "code": "PGS",
+      "nameJa": "プラチナギャルシルバー",
+      "name": "プラチナギャルSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-sagoshi-tune/PGS.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/09/Metal-Effect-SAGOSHI-TUNE_PGS__1200x744.jpg"
+    },
+    {
+      "code": "SEG",
+      "nameJa": "サゴシノエサゴールド",
+      "name": "サゴシノエサGold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-sagoshi-tune/SEG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/09/Metal-Effect-SAGOSHI-TUNE_SEG__1200x744.jpg"
+    },
+    {
+      "code": "SGE",
+      "nameJa": "サゴシノエサ",
+      "name": "サゴシノエサ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-sagoshi-tune/SGE.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/09/Metal-Effect-SAGOSHI-TUNE_SGE__1200x744.jpg"
+    },
+    {
+      "code": "SMI",
+      "nameJa": "そのまんま鰯",
+      "name": "そのまんま鰯",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-sagoshi-tune/SMI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/09/Metal-Effect-SAGOSHI-TUNE_SMI__1200x744.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/metal-effect-sagoshi-tune/CLM.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "Q_WheiJtuUE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "WzQBANa0bss",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "goU-z3qdXDQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://jackson.jp/products/metal-effect-sagoshi-tune",
     "additional": [],
@@ -23,11 +215,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-85fdc5407c58"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/metal-effect-sagoshi-tune",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "サゴシチューンのDNAを受け継いだ最終兵器 広範囲に点在したサゴシ・サワラを初めとした青物を狙うため、ガイド船アンリミテッドの池上日明が監修したブレードジグ「メタルエフェクトサゴシチューン」。アイの位置やウェイトバランスを調整し、フォール姿勢と高速リトリーブでの直進安定性能を向上。ルアー後部に採用されたフィンが姿勢の安定性をさらに高めます。青物は遊泳スピードが速く、ヒットした瞬間にフックへ掛かる重量が大きいため、トリプルフックよりも強度の強いシングルフックを採用。ナブラや跳ねがなく、どうしてもターゲットが浮かない日のシークレットルアーとしてお使いください。",
+    "pt": ""
   }
 }

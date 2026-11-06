@@ -6,10 +6,108 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 350,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "116",
+      "nameJa": "KS",
+      "name": "KS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "51",
+      "nameJa": "ZLO",
+      "name": "ZLO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "189",
+      "nameJa": "PSCC",
+      "name": "PSCC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "190",
+      "nameJa": "FRSL",
+      "name": "FRSL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "191",
+      "nameJa": "ZRCHGD",
+      "name": "ZRCHGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "192",
+      "nameJa": "PCPZL",
+      "name": "PCPZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
     "main": null,
     "gallery": []
@@ -23,11 +121,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-ec370797370b"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/slow-emotion-flare-slim-long/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "通常のフレアスリムよりも軽い引き抵抗でジャーク後、長く自走することでカンパチやヒラマサ、深場での使用感を追求したスペシャルモデル。ハイピッチでも広範囲にアピールできスローピッチではジャーク、フォールの間をしっかりと確保できることで一定レンジをしっかりと攻めることができる。実績の高い6色は様々な状況をカバーできるラインナップとなっている。",
+    "pt": ""
   }
 }

@@ -6,13 +6,81 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 45,
+      "lengthMm": 88,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 97,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 118,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 127,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 144,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 175,
+      "lengthMm": 152,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 160,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 180,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/c1/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/c1/g01.webp",
+      "/images/jigs/cb-one/c1/g02.webp",
+      "/images/jigs/cb-one/c1/g03.webp",
+      "/images/jigs/cb-one/c1/g04.webp",
+      "/images/jigs/cb-one/c1/g05.webp",
+      "/images/jigs/cb-one/c1/g06.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +91,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-8e8ac5eecd89"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/c1/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "派手にシャープなアクションを起こす、全体にウエイトを分散させたセンターバランスの設計。ロング、ショート、ハイピッチ、スローとさまざまなロッドワークに追従し、ベイト、スピニング共に対応するオールマイティジグです。幅広なサイド面が水流を受けてスライドを起こし、扁平で輝度の高いレーザー面が大きなフラッシュアピールを生みだします。ライトジギング、キャスティング、ディープジギング、あらゆるカテゴリに対応する30~300gまでの幅広いラインアップとなっています。\n\n派手にシャープなアクションを起こす、ウエイトを全体に分散させたセンターバランス設計です。ソフトで短いピッチの操作では横向きから平打ち、強い入力でハーフスライドを起こします。ヒラマサ、ブリ、カンパチなどの大型魚種からタチウオやマダイ、シーバスなど、ジギングで狙うあらゆるターゲットに効くスタンダードジグです。\n\n◇全長は金属部分を除く長さです。 ◇特色(グローやケイムラ)はASKアップとなります。",
+    "pt": ""
   }
 }

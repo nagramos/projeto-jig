@@ -3,18 +3,270 @@
   "slug": "metal-effect-long-cast",
   "manufacturer": "jackson",
   "name": "Metal Effect Long Cast",
-  "nameJa": null,
+  "nameJa": "メタルエフェクト ロングキャスト",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 16,
+      "lengthMm": 41,
+      "widthMm": null,
+      "priceJpy": 869
+    },
+    {
+      "weightG": 22,
+      "lengthMm": 45.5,
+      "widthMm": null,
+      "priceJpy": 902
+    },
+    {
+      "weightG": 32,
+      "lengthMm": 51.5,
+      "widthMm": null,
+      "priceJpy": 957
+    },
+    {
+      "weightG": 42,
+      "lengthMm": 56.5,
+      "widthMm": null,
+      "priceJpy": 1012
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "BLP",
+      "nameJa": "バブリーピンク",
+      "name": "バブリーPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        16,
+        22,
+        32,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-long-cast/BLP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2023/01/Metal-Effect-Long-Cast_BLP_white_1200x744.jpg"
+    },
+    {
+      "code": "BPS",
+      "nameJa": "ブルピンシグナル",
+      "name": "Blue-Pink シグナル",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        16,
+        22,
+        32,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-long-cast/BPS.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2023/01/Metal-Effect-Long-Cast_BPS_white_1200x744.jpg"
+    },
+    {
+      "code": "FLS",
+      "nameJa": "フラッシュミラーボール",
+      "name": "Flash Mirror ボール",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        16,
+        22,
+        32,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-long-cast/FLS.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2023/01/Metal-Effect-Long-Cast_FLS_white_1200x744.jpg"
+    },
+    {
+      "code": "JFN",
+      "nameJa": "情熱フェニックス",
+      "name": "情熱フェニックス",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        16,
+        22,
+        32,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-long-cast/JFN.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2023/01/Metal-Effect-Long-Cast_JFN_white_1200x744.jpg"
+    },
+    {
+      "code": "KSG",
+      "nameJa": "黒の衝撃",
+      "name": "Black の衝撃",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        16,
+        22,
+        32,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-long-cast/KSG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2023/01/Metal-Effect-Long-Cast_KSG_white_1200x744.jpg"
+    },
+    {
+      "code": "PGP",
+      "nameJa": "プラチナギャルピンク",
+      "name": "プラチナギャルPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        16,
+        22,
+        32,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-long-cast/PGP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2023/01/Metal-Effect-Long-Cast_PGP_white_1200x744.jpg"
+    },
+    {
+      "code": "PGS",
+      "nameJa": "プラチナギャルシルバー",
+      "name": "プラチナギャルSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        16,
+        22,
+        32,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-long-cast/PGS.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2023/01/Metal-Effect-Long-Cast_PGS_white_1200x744.jpg"
+    },
+    {
+      "code": "SMI",
+      "nameJa": "そのまんま鰯",
+      "name": "そのまんま鰯",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        16,
+        22,
+        32,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-long-cast/SMI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2023/01/Metal-Effect-Long-Cast_SMI_white_1200x744.jpg"
+    },
+    {
+      "code": "SYN",
+      "nameJa": "シラスやないと (16gの規格のみ)",
+      "name": "Whitebait やないと (16gの規格のみ)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        16,
+        22,
+        32,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-long-cast/SYN.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/12/Metal-Effect-Long-Cast-16g_SYN_white.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/metal-effect-long-cast/BLP.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "2jM-Sj3uasQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "06loH_pQkrY",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "v3CfSo0VYWU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "36XgVLwRMd0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "UniQOgVgAEE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "36NZ9GH6dAw",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "xmsYx_RF7ho",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "gMKYq2bThDU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "8qoA_on5ckc",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://jackson.jp/products/metal-effect-long-cast",
     "additional": [],
@@ -23,11 +275,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-e6295b30f841"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/metal-effect-long-cast",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "届かなかったその先へ メタルエフェクトシリーズに待望のロングキャストモデルが登場。メタルエフェクトStay Fallは縦の釣り、メタルエフェクトBladeは横の釣りなのに対して、メタルエフェクトLong Castは飛距離を最大の武器とし、今まで届かなかったポイントを攻める為だけに焦点を合わせ開発を行った。ウェイトの配分はややリアバランスに設定し、安定的な飛距離を出す為に特徴的な断面を持つボディー形状としている。ベリーとバック部分には窪みを設け、飛行時に空気の流れる部分を作り、ブレを無くす事でより飛距離を確保。この窪みは水中においても水を掴むため、シャクッた時にもジグが不必要に水中で暴れる事を防ぎ、ライントラブルの減少にも貢献している。側面に関してはこのLong Castには窪みは設けず、平面を採用することで、あらゆる角度からの光の入射に対応し、水中でのフラッシング効果を最大限に引き出す事が可能になり、集魚効果を高めました。届かなかったその先を攻めるのに、必要な要素を全て詰め込んだルアーの完成です。",
+    "pt": ""
   }
 }

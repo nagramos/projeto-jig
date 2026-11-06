@@ -6,15 +6,164 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 759
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 814
+    },
+    {
+      "weightG": 7,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 836
+    },
+    {
+      "weightG": 10,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 858
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ケイムラブルーイワシ",
+      "name": "Keimura (UV) Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [
+        "4993722962991",
+        "4993722963042",
+        "4993722963097",
+        "4993722963141"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-makimaki/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS434_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ケイムラピンクイワシ",
+      "name": "Keimura (UV) Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [
+        "4993722963004",
+        "4993722963059",
+        "4993722963103",
+        "4993722963158"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-makimaki/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS434_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ケイムラブルピンイワシ",
+      "name": "Keimura (UV) Blue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [
+        "4993722963011",
+        "4993722963066",
+        "4993722963110",
+        "4993722963165"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-makimaki/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS434_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラアカキン",
+      "name": "Keimura (UV) Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [
+        "4993722963028",
+        "4993722963073",
+        "4993722963127",
+        "4993722963172"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-makimaki/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS434_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "シルバー青夜光ゼブラ",
+      "name": "Silver 青Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [
+        "4993722963035",
+        "4993722963080",
+        "4993722963134",
+        "4993722963189"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-makimaki/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS434_5.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-mame-makimaki/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "fMXa9CrZctA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.hayabusa.co.jp/hayabusa/products/FS434/",
     "additional": [],
@@ -23,11 +172,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-fd7ccd5ec645"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS434/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ただ巻きするだけブレードが回転しターゲットを誘います。",
+      "pt": ""
+    },
+    {
+      "ja": "フォール時もブレードが回転しバイトを誘発します。",
+      "pt": ""
+    },
+    {
+      "ja": "小型青物狙いのスーパーライトショアジギングにおすすめ。",
+      "pt": ""
+    },
+    {
+      "ja": "ライトゲームでもかんたんただ巻きでOK!",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "「巻くだけで魚が釣れる」要素を完全に残し、小型青物からメバルやアジ、カマスなどのライトターゲットまでカバーする、ジャックアイマキマキのダウンサイジングモデル。基本性能はそのままに、バランスが崩れないよう細部まで計算して作り込みました。",
+    "pt": ""
   }
 }

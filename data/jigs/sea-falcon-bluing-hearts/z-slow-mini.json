@@ -3,15 +3,137 @@
   "slug": "z-slow-mini",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Z Slow Mini",
-  "nameJa": null,
+  "nameJa": "Zスローミニ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 35,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 65,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "01 イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-mini/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0120SARDINE.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "02 イナズマグローシルバー",
+      "name": "Lighting Glowing Siler",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-mini/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0220LIGHTNING20GLOWING20SILVER.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "03 イナズマグローピンク",
+      "name": "Lighting Glowing Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-mini/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0320LIGHTNING20GLOWING20PINK.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "04 イナズマグローブルーピンク",
+      "name": "Lighting Glowing Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-mini/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0420LIGHTNING20GLOWING20BLUE20PINK.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "05 グローピンク",
+      "name": "Full Glowing Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-mini/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0520FULL20GLOWING20PINK.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "06 イナズマグローレインボー",
+      "name": "Lightning Glowing Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        65
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-mini/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0620LIGHTNING20GLOWING20RAINBOW.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/z-slow-mini/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +145,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-ccee22863347"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2021/02/08/z-slow-mini/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "A casting version of our iconic “Z Slow”, “Z Slow Mini”`s delta shape produces a sharp action and a strong flashing effect. It can also maintain a flat fluttering fall for a long time to appeal to your target.",
+    "pt": ""
   }
 }

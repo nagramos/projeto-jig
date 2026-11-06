@@ -3,70 +3,209 @@
   "slug": "beeline-skim",
   "manufacturer": "beat",
   "name": "BEELINE SKIM",
-  "nameJa": null,
+  "nameJa": "ビーラインスキム",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1750
     },
     {
       "weightG": 130,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 160,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2200
     },
     {
       "weightG": 180,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2350
     },
     {
       "weightG": 200,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2500
     },
     {
       "weightG": 250,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2750
     },
     {
       "weightG": 300,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3100
     },
     {
       "weightG": 350,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3300
     },
     {
       "weightG": 400,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3400
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "カラー01",
+      "name": "Color 01",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/beeline-skim/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/beeline-skim-01.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "カラー02",
+      "name": "Color 02",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/beeline-skim/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/beeline-skim-02.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "カラー03",
+      "name": "Color 03",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/beeline-skim/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/beeline-skim-03.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "カラー04",
+      "name": "Color 04",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/beeline-skim/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/beeline-skim-04.webp"
+    },
+    {
+      "code": "05",
+      "nameJa": "カラー05",
+      "name": "Color 05",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/beeline-skim/005.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/beeline-skim-05.webp"
+    },
+    {
+      "code": "06",
+      "nameJa": "カラー06",
+      "name": "Color 06",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/beeline-skim/006.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/beeline-skim-06.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/beeline-skim/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -78,11 +217,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-125d365b30"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/192",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ビーラインよりもスライド幅を強化\n\n障害物にタイトに着いているカンパチなどの青物を誘い出して食わせる『ビーライン』。その流れを汲みながらもさらに水切れのいいバランスで仕上げたのがこの『ビーラインスキム』です。 軽い力でもジグを横方向へ長い距離スライド(ジグ5~7個分)させ、あたかもダメージを負ったベイトフィッシュがフラフラと逃げる動きを演出。リアクションバイトを誘発させます。 この独自のスライドアクションでボトム、障害物へタイトに着いているカンパチなどの青物を誘い出し、効率よくヒットさせることができます。 また短いピッチのジャーク&ポーズで誘えば、ハタ系などの根魚の捕食本能を強く刺激してバイトを誘います。 スライド幅を自由自在に調整してこれまでにないスロージギングを体験してみてください。",
+    "pt": ""
   }
 }

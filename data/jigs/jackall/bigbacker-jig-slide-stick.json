@@ -3,15 +3,368 @@
   "slug": "bigbacker-jig-slide-stick",
   "manufacturer": "jackall",
   "name": "BIGBACKER JIG SLIDE STICK",
-  "nameJa": null,
+  "nameJa": "BIGBACKER JIG SLIDE STICK",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 15,
+      "lengthMm": 67,
+      "widthMm": null,
+      "priceJpy": 726
+    },
+    {
+      "weightG": 20,
+      "lengthMm": 73,
+      "widthMm": null,
+      "priceJpy": 935
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 85,
+      "widthMm": null,
+      "priceJpy": 979
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 93,
+      "widthMm": null,
+      "priceJpy": 1023
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 107,
+      "widthMm": null,
+      "priceJpy": 1089
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "トロピカルグロー",
+      "name": "トロピカルGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807239003",
+        "4525807239027",
+        "4525807239041",
+        "4525807239065"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a89cd22e575241bd852939e04c26da30.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "UVキャンディ",
+      "name": "UV Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807239010",
+        "4525807239034",
+        "4525807239058",
+        "4525807239072"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/2636be40827e79a189f8368d59969307.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ピンクバック/ボーダーホロ",
+      "name": "Pink バック/ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807165302",
+        "4525807165388",
+        "4525807165463",
+        "4525807165548",
+        "4525807165623"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/5fea5f78031972def31c80eca53a1779.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキン/マグマウェーブホロ",
+      "name": "Red-Gold /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807165319",
+        "4525807165395",
+        "4525807165470",
+        "4525807165555",
+        "4525807165630"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/b78c15a0606bd11a8f630880bc9ea1e3.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "イワシ/マグマウェーブホロ",
+      "name": "Sardine /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807165326",
+        "4525807166149",
+        "4525807165487",
+        "4525807165562",
+        "4525807165647"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/22ccac00bcf28f3817fae0b924e5532f.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "ブルピン / ボーダーホロ",
+      "name": "Blue-Pink / ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807165333",
+        "4525807165418",
+        "4525807165494",
+        "4525807165579",
+        "4525807165654"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/c8ca56d6df66ce2befd46e3583c9557c.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "シラスシルバー / ボーダーホロ",
+      "name": "Whitebait Silver / ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807165340",
+        "4525807165425",
+        "4525807165401",
+        "4525807165586",
+        "4525807165661"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/cf8621452039fe14a573bd8d5c9752de.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "グローストライプ / ボーダーホロ",
+      "name": "Glow ストライプ / ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807165357",
+        "4525807165432",
+        "4525807165517",
+        "4525807165593",
+        "4525807165678"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/5924a9c2d3d9e94786b2569d32644e07.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "グローピンク&パープル / レンズホロ",
+      "name": "Glow Pink &Purple / レンズHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807165364",
+        "4525807165449",
+        "4525807165524",
+        "4525807165500",
+        "4525807165685"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/009.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/32b029c6643437aaf79266df48e7bea4.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "イワシグローベリー / ボーダーホロ",
+      "name": "Sardine Glow ベリー / ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807165371",
+        "4525807165456",
+        "4525807165531",
+        "4525807165616",
+        "4525807165692"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/010.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/bc7426e51273f8280a345debe0b6e7c4.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "ブルピン / グロードット",
+      "name": "Blue-Pink / Glow ドット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807182644",
+        "4525807182675",
+        "4525807182705",
+        "4525807182736",
+        "4525807182767"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/011.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/4bece696c504683578b39a69bb0012fa.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "ピンクキャンディー / グロードット",
+      "name": "Pink Candy ー / Glow ドット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807182651",
+        "4525807182682",
+        "4525807182712",
+        "4525807182743",
+        "4525807182774"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/012.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/82d3f47268c87ccc32ca47cec83e1409.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "グリキン / グロードット",
+      "name": "グリキン / Glow ドット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807182668",
+        "4525807182699",
+        "4525807182729",
+        "4525807182750",
+        "4525807182781"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig-slide-stick/013.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/c5a9fb6f5b82a9d06ecec5816cc0b10f.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/bigbacker-jig-slide-stick/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +376,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-d4f2247e2e73"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/blue-fish/bigbacker-jig-slide-stick/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "スライド、フォール重視",
+      "pt": ""
+    },
+    {
+      "ja": "ナブラ撃ちにも最適",
+      "pt": ""
+    },
+    {
+      "ja": "様々な魚種がターゲット",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "『誘い』特化のメタルジグ\n\n飛行性能に特化したオリジナルのビッグバッカージグに対し、スライドスティックは、『誘い』特化。ジャーク時の鋭くトリッキーなスライドと、水平姿勢でのシーソーフォールは、フラッシングと波動で強烈にアピールします。\n\n前方重心ボディによる表層速巻きでの飛び出し難さ、そして滞空時間の長い水平フォールは、ナブラ撃ちで非常に有効です。\n\nサゴシやハマチなどの青物には、ラインスラッグを用いたワンピッチジャークが有効。フラットフィッシュや根魚、真鯛などの底生魚やタチウオには、じっくりとスローに誘えるリフト&フォールが有効です。",
+    "pt": ""
   }
 }

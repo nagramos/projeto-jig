@@ -3,15 +3,193 @@
   "slug": "real-mackerel",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Real Mackerel",
-  "nameJa": null,
+  "nameJa": "まんまサバ (海外販売のみ 2021.4.1現在)",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 10,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 280,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 350,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "Blue Mackerel",
+      "name": "Blue Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        280,
+        350
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/real-mackerel/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/E99D92E382B5E38390E382B8E382B0.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "Green Mackerel",
+      "name": "Green Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        280,
+        350
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/real-mackerel/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/E7B791E382B5E38390E382B8E382B0.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "Pink Mackerel",
+      "name": "Pink Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        280,
+        350
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/real-mackerel/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/E38394E383B3E382AFE382B5E38390E382B8E382B0.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "Orange Mackerel",
+      "name": "Orange Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40,
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        280,
+        350
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/real-mackerel/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/E382AAE383ACE383B3E382B8E382B5E38390E382B8E382B0.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/real-mackerel/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +201,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-3c55dec8fc3c"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2021/02/12/real-mackerel/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "“Real Mackerel” is a well rounded jig that fishes well on both slow and fast jigging cadences. Rigged with Decoy JS-3 assist on the nose and a Decoy JS-1 inline jigging single on the tail end these are ready to be fished straight out of the package. The realistic finish makes this a great option for a wide variety of bottom dwelling and pelagic species of gamefish.",
+    "pt": ""
   }
 }

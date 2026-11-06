@@ -3,18 +3,351 @@
   "slug": "jigaro-qr",
   "manufacturer": "palms",
   "name": "JIGARO QR",
-  "nameJa": null,
+  "nameJa": "ジガロQR",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": 135,
+      "widthMm": null,
+      "priceJpy": 1250
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 152,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 163,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 115,
+      "lengthMm": 170,
+      "widthMm": null,
+      "priceJpy": 1650
+    },
+    {
+      "weightG": 135,
+      "lengthMm": 180,
+      "widthMm": null,
+      "priceJpy": 1750
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 186,
+      "widthMm": null,
+      "priceJpy": 1850
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "G-04",
+      "nameJa": "グローピンク",
+      "name": "Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/G-04.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/g_04.jpg"
+    },
+    {
+      "code": "H-116",
+      "nameJa": "マスキングブラック",
+      "name": "マスキングBlack",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/H-116.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/h_116.jpg"
+    },
+    {
+      "code": "H-35",
+      "nameJa": "オレンジゴールド",
+      "name": "Orange Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/H-35.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/h_35.jpg"
+    },
+    {
+      "code": "H-612",
+      "nameJa": "ラグーン",
+      "name": "ラグーン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/H-612.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/h_612.jpg"
+    },
+    {
+      "code": "H-615",
+      "nameJa": "UVグリーン",
+      "name": "UV Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/H-615.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/h_615.jpg"
+    },
+    {
+      "code": "H-616",
+      "nameJa": "スケールフルシルバー",
+      "name": "スケールFull Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/H-616.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/h_616.jpg"
+    },
+    {
+      "code": "H-727",
+      "nameJa": "フォググロピン",
+      "name": "フォググロピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/H-727.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/h_727.jpg"
+    },
+    {
+      "code": "MG-10",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/MG-10.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/mg_10.jpg"
+    },
+    {
+      "code": "MG-616",
+      "nameJa": "マグマフルシルバー",
+      "name": "マグマFull Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/MG-616.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/mg_616.jpg"
+    },
+    {
+      "code": "RZ-728",
+      "nameJa": "グローヘッドシルバー",
+      "name": "Glow ヘッドSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/RZ-728.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/rz_728.jpg"
+    },
+    {
+      "code": "SH-528",
+      "nameJa": "ピンクバックグローベリー",
+      "name": "Pink バックGlow ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/SH-528.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/sh_528.jpg"
+    },
+    {
+      "code": "TDA-616",
+      "nameJa": "DNAフルシルバー",
+      "name": "DNA Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/TDA-616.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/tda_616.jpg"
+    },
+    {
+      "code": "TDA-782",
+      "nameJa": "DNAチタン",
+      "name": "DNAチタン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/TDA-782.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/tda_782.jpg"
+    },
+    {
+      "code": "TDA-783",
+      "nameJa": "DNAマジョーラ",
+      "name": "DNAマジョーラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-qr/TDA-783.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-qr/color/tda_783.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/jigaro-qr/G-04.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "rtq8s22Jfm4",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "b1Mj0xlE-sQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=jigaro-qr",
     "additional": [],
@@ -23,11 +356,42 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-83b07c26959e"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=jigaro-qr",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "Zライトメタル",
+      "pt": ""
+    },
+    {
+      "ja": "Top View",
+      "pt": ""
+    },
+    {
+      "ja": "サイズバリエーション",
+      "pt": ""
+    },
+    {
+      "ja": "パッケージ",
+      "pt": ""
+    },
+    {
+      "ja": "SPEC",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "2018年Zライトメタルによる低比重ボディを纏ったジガロQRがファミリーに加わりました。飛距離のバランスとジガロアクションを追究したセンターウエイトバランスボディは、ロッドワークに対してシリーズ最高峰のアクションレスポンスを発揮します。意図的にシンクレートを落とすことで、金属ボディとは思えないスローフォールを実現。下方向へ向かう力が小さいことは、入力したパワーをすべて上、もしくは横方向へのアクションに変換できることを表します。低活性のターゲットにスイッチを入れ、視野内にジグを留めることを可能にするジグ。それはショアジギング、ジギングの世界に新たなタクティクスを提案します。",
+    "pt": ""
   }
 }

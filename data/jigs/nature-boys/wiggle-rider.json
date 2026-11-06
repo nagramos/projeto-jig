@@ -6,12 +6,436 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2400
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2600
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2800
+    },
+    {
+      "weightG": 190,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3100
+    },
+    {
+      "weightG": 225,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3700
+    },
+    {
+      "weightG": 265,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3900
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4100
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4400
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "WR-01K",
+      "nameJa": "WR-01K",
+      "name": "WR-01K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-01K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-01K.jpg"
+    },
+    {
+      "code": "WR-02K",
+      "nameJa": "WR-02K",
+      "name": "WR-02K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-02K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-02K.jpg"
+    },
+    {
+      "code": "WR-03K",
+      "nameJa": "WR-03K",
+      "name": "WR-03K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-03K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-03K.jpg"
+    },
+    {
+      "code": "WR-04K",
+      "nameJa": "WR-04K",
+      "name": "WR-04K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-04K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-04K.jpg"
+    },
+    {
+      "code": "WR-05K",
+      "nameJa": "WR-05K",
+      "name": "WR-05K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-05K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-05K.jpg"
+    },
+    {
+      "code": "WR-06K",
+      "nameJa": "WR-06K",
+      "name": "WR-06K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-06K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-06K.jpg"
+    },
+    {
+      "code": "WR-07K",
+      "nameJa": "WR-07K",
+      "name": "WR-07K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-07K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-07K.jpg"
+    },
+    {
+      "code": "WR-08K",
+      "nameJa": "WR-08K",
+      "name": "WR-08K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-08K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-08K.jpg"
+    },
+    {
+      "code": "WR-09K",
+      "nameJa": "WR-09K",
+      "name": "WR-09K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-09K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-09K.jpg"
+    },
+    {
+      "code": "WR-10K",
+      "nameJa": "WR-10K",
+      "name": "WR-10K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-10K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-10K.jpg"
+    },
+    {
+      "code": "WR-11K",
+      "nameJa": "WR-11K",
+      "name": "WR-11K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-11K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-11K.jpg"
+    },
+    {
+      "code": "WR-12K",
+      "nameJa": "WR-12K",
+      "name": "WR-12K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-12K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-12K.jpg"
+    },
+    {
+      "code": "WR-13K",
+      "nameJa": "WR-13K",
+      "name": "WR-13K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-13K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-13K.jpg"
+    },
+    {
+      "code": "WR-14K",
+      "nameJa": "WR-14K",
+      "name": "WR-14K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-14K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-14K.jpg"
+    },
+    {
+      "code": "WR-15K",
+      "nameJa": "WR-15K",
+      "name": "WR-15K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-15K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-15K.jpg"
+    },
+    {
+      "code": "WR-16K",
+      "nameJa": "WR-16K",
+      "name": "WR-16K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-16K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-16K.jpg"
+    },
+    {
+      "code": "WR-17K",
+      "nameJa": "WR-17K",
+      "name": "WR-17K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        190,
+        225,
+        265,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/wiggle-rider/WR-17K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/WR-17K.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/nature-boys/wiggle-rider/WR-01K.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +447,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-nature-boys-e04e2df8a75e"
-    ]
+    ],
+    "reader": "nature-boys",
+    "url": "https://www.e-natureboys.com/lure/wiggle-rider",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "軽い引き味とローリングフォールを両立",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "全長の短いセミロング形状とこだわりのの軽比重肉薄シェイプにより、ワンピッチジャーク時にも軽い操作でキレのあるスライド発生、Wiggle(ウィグル=クネクネ動くの意)+ローリングフォールで強烈フラッシングでのハイ・アピールを実現しました。加工難度の高い鉄素材でエッジに曲面加工を施し、類まれな流体性能をブラッシュアップ。",
+    "pt": ""
   }
 }

@@ -3,15 +3,86 @@
   "slug": "swimming-squid",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Swimming Squid",
-  "nameJa": null,
+  "nameJa": "スイミングスクイッド",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "01 ピンクスクイッド",
+      "name": "Pink/Clear",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/swimming-squid/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/swimmingsquid02.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "02 リアルスクイッド",
+      "name": "Brown/ Clear",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/swimming-squid/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/swimmingsquid03.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "05 クリアースクイット",
+      "name": "Clear",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        45,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/swimming-squid/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/swimmingsquid01.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/swimming-squid/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +94,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-3c1026c7de58"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2021/02/08/swimming-squid/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "Spoon shape producing distressing action\n\nSwimming Squid series is supported by Sea Falcon`s high performance and originality and realism. The appeal of the casting model swimming squid is not only its visual realism, but also the spoon shape of the lead in the core for a realistic swimming action. It has a smooth, rugid but streamlined body that helps its swim fluidly throughout the water.\n\nIt has a proven track record of catching seabass, flatfish, flounder, gomati, black sea bream, mackerel, scorpionfish, bluefish, and large bluefish from off-shore and shore.",
+    "pt": ""
   }
 }

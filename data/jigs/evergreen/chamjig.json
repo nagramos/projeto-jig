@@ -6,15 +6,281 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 2.5,
+      "lengthMm": 22,
+      "widthMm": null,
+      "priceJpy": 630
+    },
+    {
+      "weightG": 5,
+      "lengthMm": 27,
+      "widthMm": null,
+      "priceJpy": 650
+    },
+    {
+      "weightG": 7,
+      "lengthMm": 34,
+      "widthMm": null,
+      "priceJpy": 680
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "= グロー(蓄光カラー)",
+      "name": "= Glow (蓄光カラー)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/001.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/img/products/color_flg_circle_lg.gif"
+    },
+    {
+      "code": "02",
+      "nameJa": "ヒットマンブルピン",
+      "name": "ヒットマンBlue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/002.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15102825/15102825_03.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "銀粉ミドキン",
+      "name": "Silver 粉ミドキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/003.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15102835/15102835_03.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキングローベリー",
+      "name": "Red-Gold Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/004.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15102841/15102841_03.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "イワシ・UV",
+      "name": "Sardine ・UV",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/005.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15102849/15102849_03.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "ブルーグローシラス",
+      "name": "Blue Glow Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/006.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15102850/15102850_03.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "ザコ",
+      "name": "ザコ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/007.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15102851/15102851_03.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "ピンクキャンディ",
+      "name": "Pink Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/008.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15102852/15102852_03.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "BBチャートダズラー",
+      "name": "BB Chartreuse ダズラー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/009.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15102853/15102853_03.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "必殺ハク",
+      "name": "必殺ハク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/010.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15102854/15102854_03.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "チャートライン・UV",
+      "name": "Chartreuse ライン・UV",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/011.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15102902/15102902_03.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "必殺カタクチ・GL・UV",
+      "name": "必殺Anchovy・GL・UV",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/012.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15102903/15102903_03.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "ゴールデンパワー",
+      "name": "ゴールデンパワー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/013.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15102904/15102904_03.jpg"
+    },
+    {
+      "code": "14",
+      "nameJa": "※製品の価格、仕様などは、予告なく変更となる場合があります。",
+      "name": "※製品の価格、仕様などは、予告なく変更となる場合があります。",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        2.5,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/chamjig/014.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/news_html/img/chamjig_package.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/evergreen/chamjig/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "jGSyJQUHiEA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.evergreen-fishing.com/goods_list/Chamjig.html",
     "additional": [],
@@ -23,11 +289,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-evergreen-752f6f40f24d"
-    ]
+    ],
+    "reader": "evergreen",
+    "url": "https://www.evergreen-fishing.com/goods_list/Chamjig.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "【メインターゲット】アジ・メバル・シーバス・マダイ・サバ・メッキ・カマス・カサゴ・小型青物 etc... 【基本操作】ジャーク&フォール 【推奨タックル】ライトゲームロッド6~8フィート + PE0.2~0.6号 + フロロカーボン4~10lb 【推奨シチュエーション】堤防・磯・サーフ etc... 抜群の飛距離とスピーディな沈下速度によるサーチの速さ、ソフトベイトとは異なる波動やフラッシングによるアピールから、使い手にアドバンテージをもたらすメタルジグ。そうしたメタルジグが持つ特性に、ライトゲームエキスパートが現場で導き出した特別に釣れるボディデザインを融合し完成したのがチャムジグです。 特別に釣れるボディデザインとは、意外にもシンプルなコロンと詰まったセンター重心のボディデザイン。それは、飛距離や沈下速度といったメタルジグならではのアドバンテージを最大限活かししつつ、アジ・メバルを始めとするライトターゲット全般が非常に好む「小粒フォルム」と「控え目なアクション」を実現するために導き出された形です。 基本操作のジャーク&フォールでは、大きく飛びすぎないコンパクトなダートで小魚が逃げる動きを再現しナチュラルにアピール、そして、バタつきを抑えた静かなフォールで臆病なライトターゲットでも安心して喰える絶妙な間を作り出し強力にバイトを誘発します。 もちろん、任意のレンジまで沈めてからのタダ巻き、シェイキングリトリーブなど、様々な操作にもバッチリ対応します。 ▶ チャムジグアクション動画",
+    "pt": ""
   }
 }

@@ -3,18 +3,207 @@
   "slug": "makippa-50g-60g",
   "manufacturer": "megabass",
   "name": "MAKIPPA 50g/60g",
-  "nameJa": null,
+  "nameJa": "MAKIPPA 50g/60g",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1000
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1050
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "IWASHI",
+      "name": "Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-50g-60g/001.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2022/05/color_chart_001_MAKIPPA50g_IWASHI.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "BLUE PINK",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-50g-60g/002.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2022/05/color_chart_002_MAKIPPA50g_BLUE-PINK.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "PINK IWASHI",
+      "name": "Pink Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-50g-60g/003.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2022/05/color_chart_003_MAKIPPA50g_PINK-IWASHI.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "AKAKIN",
+      "name": "Akakin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-50g-60g/004.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2022/05/color_chart_004_MAKIPPA50g_AKAKIN.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "GREEN GOLD",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-50g-60g/005.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2022/05/color_chart_005_MAKIPPA50g_GREEN-GOLD.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "UV KATAKUCHI IWASHI",
+      "name": "Uv Katakuchi Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-50g-60g/006.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2022/05/color_chart_006_MAKIPPA50g_UV-KATAKUCHI-IWASHI.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "UV CRASH SILVER",
+      "name": "Uv Crash Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-50g-60g/007.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2022/05/color_chart_007_MAKIPPA50g_UV-CRASH-SILVER.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "BLUPIN GOLD",
+      "name": "Blupin Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-50g-60g/008.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2022/05/color_chart_008_MAKIPPA50g_BLUPIN-GOLD.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "CHART CANDY OB",
+      "name": "Chart Candy Ob",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-50g-60g/009.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2022/05/color_chart_009_MAKIPPA50g_CHART-CANDY-OB.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "GLOW ZEBRA",
+      "name": "Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-50g-60g/010.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2022/05/color_chart_010_MAKIPPA50g_GLOW-ZEBRA.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/megabass/makippa-50g-60g/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "DXTLNOk9Iak",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "sgYtP_HZKdY",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.megabass.co.jp/site/products/makippa_50g_60g/",
     "additional": [],
@@ -23,11 +212,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-megabass-7d0e6bde5f52"
-    ]
+    ],
+    "reader": "megabass",
+    "url": "https://www.megabass.co.jp/site/products/makippa_50g_60g/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "おまかせアイ Customization eyes",
+      "pt": ""
+    },
+    {
+      "ja": "ブレードフックシステム (PAT.P) BLADE HOOK SYSTEM (PAT.P)",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "マキッパはその名の通り、投げて巻くだけの新感覚キャスティング・ブレードジグ。ソルトウォーターシーンにおいて、キャスティングジグは飛距離性能と多様な魚種に有効なことから定番のルアーとなっていますが、思い描いたアクションを出すのが難しかったり、狙ったレンジをキープしづらかったりと、使うには慣れや経験が必要なルアーといえます。マキッパは、キャスティングジグの使いにくさをカバーし、誰もが簡単に扱えるよう、徹底チューンを施しました。テールには巻くだけで集魚効果の高いブレードを装着し、さらにブレードの回転を阻害せずにブレードバイトを高確率でフックアップ可能な、ブレードフックシステム(PAT.)を搭載。計算されたボディバランスと各パーツの配置により、ボディが回転することなく安定したスイミング&フラッシングでターゲットを誘います。 使い方は着水後、即リーリングすれば表層を、沈めてからリーリングすれば中層やボトム付近をレンジキープするため、ターゲットの泳層に合わせた攻略ができます。 あらゆる魚種に効果的なティンセル付きアシストフックを標準装備しており、また腹部に設けたおまかせアイにより、好みに合わせてダブル、トリプルフックなどを追加装着可能です。特にボトムからバイトしてくる魚には、おまかせアイへのフック装着が効果的。対象魚は、シーバス、ヒラメ、マゴチ、ブリ(イナダ、ワラサ)、サワラ、カンパチ、アジ、サバ、タチウオ、マダイ、クロダイ、根魚類と、多種多様なターゲット。マキッパを貴方のソルトウォーター釣行に常備すれば、あらゆる釣り場で活躍してくれることでしょう。\n\nシーバス、ヒラメ、マゴチ、サワラ、カンパチ、ブリ(イナダ、ワラサ)、アジ、サバ、タチウオ、マダイ、クロダイ、キビレ、根魚類 etc...",
+    "pt": ""
   }
 }

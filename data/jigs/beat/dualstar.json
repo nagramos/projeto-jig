@@ -3,67 +3,208 @@
   "slug": "dualstar",
   "manufacturer": "beat",
   "name": "Dualstar",
-  "nameJa": null,
+  "nameJa": "デュアルスター",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 130,
-      "lengthMm": null,
+      "lengthMm": 142.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 160,
-      "lengthMm": null,
+      "lengthMm": 152.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2200
     },
     {
       "weightG": 180,
-      "lengthMm": null,
+      "lengthMm": 159,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2350
     },
     {
       "weightG": 200,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2500
     },
     {
       "weightG": 250,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2750
     },
     {
       "weightG": 300,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3100
     },
     {
       "weightG": 350,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3300
     },
     {
       "weightG": 400,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3400
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "#036 UVゼブラグロー",
+      "name": "#036 UVZebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/dualstar/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/dualstar-06_2501.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "#037 RGゼブラグロー",
+      "name": "#037 RGZebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/dualstar/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/dualstar-05_2501.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "#038 ピンクゼブラグロー",
+      "name": "#038 Pink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/dualstar/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/dualstar-04_25012.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "#039 PPゼブラグロー",
+      "name": "#039 PPZebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/dualstar/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/dualstar-03_2501.webp"
+    },
+    {
+      "code": "05",
+      "nameJa": "#040 PPスポットグロー",
+      "name": "#040 PPスポットGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/dualstar/005.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/dualstar-01_2501.webp"
+    },
+    {
+      "code": "06",
+      "nameJa": "#041 UVバイカラーSG",
+      "name": "#041 UVバイカラーSG",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/dualstar/006.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/dualstar-02_2501.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/dualstar/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "_ucpnWo2-pU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://beat-jig.com/product-item/177",
     "additional": [],
@@ -72,11 +213,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-56daea1dee"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/177",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "「 静」から「動」への可変悩殺アクション\n\nこれはターゲットを警戒させにくい「静」のアクション。縦方向へ長く追わせることができます。\n\n一転してフォールさせるとそれまでの「静」アクションとは真反対の「動」アクションへ変貌。エッジの効いたリア部分が乱流を発生させて斜め方向に暴れながらフォール。\n\nその姿はまるで下方へのナチュラルなトゥイッチング。ベイトフィッシュが逃げ惑うさまを演出します。\n\nこのアクションはタチウオに非常に効果的で、高い実績を誇ります。\n\nそしてこのジグは使い慣れてくると、スライドの角度を調整でき、フォールアクションも変化させることができます。\n\n縦方向へ静かに長く誘ってからの派手派手しいロングフォールでの誘いを基本に、スローピッチで大きくリフトしてスライドさせたあとのバックスライドフォールも効果的です。\n\nタチウオだけでなく、青物、根魚、マダイにも対応。それぞれのフィールドや状況に合わせながら、静と動の可変アクションをアングラーがコントロールできるメタルジグ、それがデュアルスターです。",
+    "pt": ""
   }
 }

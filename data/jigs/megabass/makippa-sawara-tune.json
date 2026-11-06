@@ -3,18 +3,131 @@
   "slug": "makippa-sawara-tune",
   "manufacturer": "megabass",
   "name": "MAKIPPA SAWARA TUNE",
-  "nameJa": null,
+  "nameJa": "MAKIPPA SAWARA TUNE",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "UV IWASHI",
+      "name": "Uv Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-sawara-tune/001.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/02/color_chart_001_makippa_sawara_tune_uv_iwashi.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "UV PINK IWASHI",
+      "name": "Uv Pink Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-sawara-tune/002.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/02/color_chart_002_makippa_sawara_tune_uv_pink_iwashi.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "UV KATAKUCHI IWASHI",
+      "name": "Uv Katakuchi Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-sawara-tune/003.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/02/color_chart_003_makippa_sawara_tune_uv_katakuchi_iwashi.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "UV CRASH SILVER",
+      "name": "Uv Crash Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-sawara-tune/004.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/02/color_chart_004_makippa_sawara_tune_uv_crash_silver.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "UV AKAKIN",
+      "name": "Uv Akakin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-sawara-tune/005.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/02/color_chart_005_makippa_sawara_tune_uv_akakin.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "UV GREEN GOLD",
+      "name": "Uv Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/makippa-sawara-tune/006.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/02/color_chart_006_makippa_sawara_tune_uv_green_gold.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/megabass/makippa-sawara-tune/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "rHiZg89FeyU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "sgYtP_HZKdY",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.megabass.co.jp/site/products/makippa_sawara_tune/",
     "additional": [],
@@ -23,11 +136,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-megabass-724ba9295623"
-    ]
+    ],
+    "reader": "megabass",
+    "url": "https://www.megabass.co.jp/site/products/makippa_sawara_tune/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "おまかせアイ Customization eyes",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "「マキッパ」シリーズから、サワラやタチウオなど歯の鋭い魚に特化したチューンアップモデルが登場。フックの接続パーツはスプリットリング&スイベルで構成されており、鋭利な歯でアシストリーダーが切られる可能性を完全に排除。リアフックに搭載されたコロラドブレードは、水面から飛び出すことなく安定したスイミングを保持。ターゲットに見切られないハイスピードフラッシングアクションと強烈な波動を発生させ、フィッシュイーターへ猛アピールします。状況に応じてフロントフックを外し、お腹のおまかせアイにシングルフックやトレブルフックを換装可能。さらに、全てのカラーにはUVケイムラ塗装を採用し、ターゲットの活性が上がる朝夕のマズメ時にも深いバイトを得られます。抜け目なくセッティングされ尽くしたマキッパサワラチューンが、キャスティングゲームの新たな主戦力となるでしょう。",
+    "pt": ""
   }
 }

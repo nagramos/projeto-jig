@@ -6,15 +6,143 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "PHA0621",
+      "nameJa": "UVブルピンイワシ",
+      "name": "UV Blue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-bletch/PHA0621.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1783072095/DM_Bletch_PHA0621.jpg"
+    },
+    {
+      "code": "PHA0991",
+      "nameJa": "UVミドキン",
+      "name": "UVミドキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-bletch/PHA0991.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1783072171/DM_Bletch_PHA0991.jpg"
+    },
+    {
+      "code": "PHA0992",
+      "nameJa": "アカキンゼブラUV",
+      "name": "Red-Gold Zebra UV",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-bletch/PHA0992.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1783072240/DM_Bletch_PHA0992.jpg"
+    },
+    {
+      "code": "PPA1011",
+      "nameJa": "オレキンゼブラグロー",
+      "name": "オレキンZebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-bletch/PPA1011.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1783072319/DM_Bletch_PPA1011.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "高速域でも巻き抵抗を抑える低負荷設計により、",
+      "name": "高速域でも巻き抵抗を抑える低負荷設計により、",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-bletch/005.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/body_images/1786934248/01_1.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "ブレッチとシラスパターン",
+      "name": "ブレッチとWhitebait パターン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-bletch/006.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/staff-reports/thumbnail_images/1791967558/IMG_7656.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "サワラキャスティング HOW TO",
+      "name": "サワラキャスティング HOW TO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-bletch/007.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/download_contents/thumbnail_image_pcs/1788421743/sawara01.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/duo/drag-metal-bletch/PHA0621.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "FrP7vJbSm_g",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "w4kDhpiKKtQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "KIGz5pcM8SA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "jfAtPUkFs_M",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "D2HZdDL1Tes",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.duo-inc.co.jp/product/214",
     "additional": [],
@@ -23,11 +151,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "duo-214"
-    ]
+    ],
+    "reader": "duo",
+    "url": "https://www.duo-inc.co.jp/product/214",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

@@ -3,15 +3,297 @@
   "slug": "flag-trap",
   "manufacturer": "jackall",
   "name": "FLAG TRAP",
-  "nameJa": null,
+  "nameJa": "フラッグトラップ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1210
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1265
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1320
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1430
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1650
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "グリキンハラグロー",
+      "name": "グリキンハラGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807282054",
+        "4525807282078",
+        "4525807282092",
+        "4525807282689",
+        "4525807282702"
+      ],
+      "image": "/images/jigs/jackall/flag-trap/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/425134d1c3ff4d9d7555362be56ec731.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "アラウンドグロー",
+      "name": "アラウンドGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807282061",
+        "4525807282085",
+        "4525807282108",
+        "4525807282696",
+        "4525807282719"
+      ],
+      "image": "/images/jigs/jackall/flag-trap/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/48942885550c02a970f560a3c80390d3.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "アカキン/マグマウェーブホロ",
+      "name": "Red-Gold /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807203073",
+        "4525807203158",
+        "4525807203233",
+        "4525807247848",
+        "4525807247923"
+      ],
+      "image": "/images/jigs/jackall/flag-trap/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a5c3b29d8257de2d50fa0624392c69d0.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "イワシ/マグマウェーブホロ",
+      "name": "Sardine /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807203080",
+        "4525807203165",
+        "4525807203240",
+        "4525807247855",
+        "4525807247930"
+      ],
+      "image": "/images/jigs/jackall/flag-trap/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/ddf6155e7c3baf675f9ead33406d996d.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "ブルピン/ボーダーホロ",
+      "name": "Blue-Pink /ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807203097",
+        "4525807203172",
+        "4525807203257",
+        "4525807247862",
+        "4525807247947"
+      ],
+      "image": "/images/jigs/jackall/flag-trap/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/7b25934dbda41752d363b305b9c166dd.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "シラスシルバー/マグマウェーブホロ",
+      "name": "Whitebait Silver /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807203103",
+        "4525807203189",
+        "4525807203264",
+        "4525807247879",
+        "4525807247954"
+      ],
+      "image": "/images/jigs/jackall/flag-trap/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/fa5c7683ed51d90a795099e574a7d5db.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "グローストライプ/ボーダーホロ",
+      "name": "Glow ストライプ/ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807203110",
+        "4525807203196",
+        "4525807203271",
+        "4525807247886",
+        "4525807247961"
+      ],
+      "image": "/images/jigs/jackall/flag-trap/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/3f6417d090e5d83dfc52c749eb409e4c.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "グリキン/ボーダーホロ",
+      "name": "グリキン/ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807203127",
+        "4525807203202",
+        "4525807203288",
+        "4525807247893",
+        "4525807247978"
+      ],
+      "image": "/images/jigs/jackall/flag-trap/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/728c298931f68db0c6ec932e4bf577a7.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "超リアルイワシ",
+      "name": "超リアルSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807203134",
+        "4525807203219",
+        "4525807203295",
+        "4525807247909",
+        "4525807247985"
+      ],
+      "image": "/images/jigs/jackall/flag-trap/009.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a8424c4e1c9efa26bb6e36c1cc9a1a80-2.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "超リアル赤金イワシ",
+      "name": "超リアルRed-Gold Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807203141",
+        "4525807203226",
+        "4525807203301",
+        "4525807247916",
+        "4525807247992"
+      ],
+      "image": "/images/jigs/jackall/flag-trap/010.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/17e25bc7cfe691b4c1baa551e4bfee03-1.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/flag-trap/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +305,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-5a71999904f1"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/flagtrap/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "魅惑のフラッグネクタイ",
+      "pt": ""
+    },
+    {
+      "ja": "スムースなフォール&フラッタリング",
+      "pt": ""
+    },
+    {
+      "ja": "あらゆる魚種がターゲットの”SLJゲーム”",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ターゲットを選ばない魅惑のトラップ\n\nオリジナルのシリコンラバー製のネクタイがセットされておりフォール時やアクション時になびくことでアピールします。フックの位置を目立たせることで、魚が食いつく際の目印にもなり、しっかりとフッキングに持ち込みます。\n\n中心部からやや後方のウエイトバランス設計。スムースなフォールと、ヒラヒラとしたフラッタリングでの食わせ能力を持ち併せています。\n\nハマチ、真鯛、イサキ、カサゴやアコウなどのロックフィッシュまであらゆる魚種がターゲット。SLJ(スーパーライトジギング)ゲームを楽しむことが可能です。",
+    "pt": ""
   }
 }

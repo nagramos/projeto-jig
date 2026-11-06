@@ -6,13 +6,70 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 35,
+      "lengthMm": 76,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 45,
+      "lengthMm": 82,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 93,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 125,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 130,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 135,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 160,
+      "lengthMm": 150,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 190,
+      "lengthMm": 160,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/zero1/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/zero1/g01.webp",
+      "/images/jigs/cb-one/zero1/g02.webp",
+      "/images/jigs/cb-one/zero1/g03.webp",
+      "/images/jigs/cb-one/zero1/g04.webp",
+      "/images/jigs/cb-one/zero1/g05.webp",
+      "/images/jigs/cb-one/zero1/g06.webp",
+      "/images/jigs/cb-one/zero1/g07.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +80,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-0bb953389f7c"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/zero1/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "狙った層で連続した誘い&喰わせの間を演出できるピンスポットアクションジグ。初動に必要な力を最小限に抑えて、軽いロッドワークでショートダート、ヒラ打ちを決められるハイレスポンス設計です。誘いの後に喰わせのタイミングを決めるボディ側面に際立つゼロエッジ。水流を左右に分散して受け流し、安定した水平ゼロ姿勢を持続します。ヒラヒラとロールしながら起こす4つの平面が織り成すフラッシングがアピールを増強しています。\n\n手首を返す程度のインパクトで行うワンピッチショートジャークで、しっかりと横を向かせて落とす、横を向かせて落とす、その連続動作でネチネチと捕食層を誘い続けます。またベイトタックルではリーリングとロッドの反発力でインパクトを高め入力します。ダート幅は短く、低~中速での誘いに向いたジグです。\n\n◇全長は金属部分を除く長さです。 ◇特色(グローやケイムラ)はASKアップとなります。",
+    "pt": ""
   }
 }

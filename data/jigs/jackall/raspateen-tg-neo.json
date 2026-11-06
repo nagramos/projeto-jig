@@ -3,15 +3,225 @@
   "slug": "raspateen-tg-neo",
   "manufacturer": "jackall",
   "name": "RASPATEEN TG NEO",
-  "nameJa": null,
+  "nameJa": "ラスパティーンTG NEO",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2178
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2431
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2904
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3652
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アカキン/マグマウェーブホロ",
+      "name": "Red-Gold /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807318302",
+        "4525807318388",
+        "4525807318463",
+        "4525807318548"
+      ],
+      "image": "/images/jigs/jackall/raspateen-tg-neo/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/30b7c582c16215b4e718640ca1cbdcb1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ブルピン/ボーダーホロ",
+      "name": "Blue-Pink /ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807318319",
+        "4525807318395",
+        "4525807318470",
+        "4525807318555"
+      ],
+      "image": "/images/jigs/jackall/raspateen-tg-neo/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/cac05250b42c57ebc6645ba80ff9c82a.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "シラスシルバー/マグマウェーブホロ",
+      "name": "Whitebait Silver /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807318326",
+        "4525807318401",
+        "4525807318487",
+        "4525807318562"
+      ],
+      "image": "/images/jigs/jackall/raspateen-tg-neo/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/3fcc15a645f2411cd5e832c060e12e76.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "グローストライプ/ボーダーホロ",
+      "name": "Glow ストライプ/ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807318333",
+        "4525807318418",
+        "4525807318494",
+        "4525807318579"
+      ],
+      "image": "/images/jigs/jackall/raspateen-tg-neo/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/176a25a349bfd3a5a7909103e0d6367b.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "グリキン/ボーダーホロ",
+      "name": "グリキン/ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807318340",
+        "4525807318425",
+        "4525807318500",
+        "4525807318586"
+      ],
+      "image": "/images/jigs/jackall/raspateen-tg-neo/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/23875d2fb83c94091745e64883a899ad.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "インパクトグロー",
+      "name": "インパクトGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807318357",
+        "4525807318432",
+        "4525807318517",
+        "4525807318593"
+      ],
+      "image": "/images/jigs/jackall/raspateen-tg-neo/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a0bc31b5e6b0afae9f7dd8b569397047.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "UVレーザーピンク",
+      "name": "UVレーザーPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807318364",
+        "4525807318449",
+        "4525807318524",
+        "4525807318609"
+      ],
+      "image": "/images/jigs/jackall/raspateen-tg-neo/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/e6ad238474eb1a73bf5972f96d4e7a6e.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "UVイワシ/マグマウェーブホロ",
+      "name": "UV Sardine /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807318371",
+        "4525807318456",
+        "4525807318531",
+        "4525807318616"
+      ],
+      "image": "/images/jigs/jackall/raspateen-tg-neo/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a9147343a12a83ebfe3b5f31466cc0d9.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/raspateen-tg-neo/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +233,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-2096db00a17f"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/raspateentg/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "コンパクトシルエット&ハイレスポンスアクション",
+      "pt": ""
+    },
+    {
+      "ja": "フラッシングで誘い、フォールで喰わせる",
+      "pt": ""
+    },
+    {
+      "ja": "小粒だから出会える幅広いターゲット",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "SLJを制すTGジグ\n\nシラスなどの小型ベイトを偏食する状況において、タングステン製のコンパクトなシルエットでアプローチ。大きなジグでは見切ってしまうセレクティブな魚をバイトに持ち込みます。 極薄のボディ設計が水抵抗を抑え、鋭くキレのあるアクションと扱いやすさをもたらし、スローピッチからハイピッチまで多彩なアクションを可能にします。\n\n極薄のボディ設計が生み出す強烈なフラッシングは、ジャーク中だけでなく、フォール時にもターゲットの捕食本能を刺激。スローピッチからハイピッチまで幅広いアクションに対応し、多様な誘いを可能にします。\n\n超コンパクトなシルエットで、イサキなどの小〜中型魚や、小型ベイトを偏食している青物をメインターゲットとします。 さらに、そのボディサイズにからヒラメや根魚、真鯛などの幅広い魚に出会えます。",
+    "pt": ""
   }
 }

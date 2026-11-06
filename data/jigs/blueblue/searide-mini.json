@@ -6,12 +6,130 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーブルー",
+      "name": "Blue Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-mini/001.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_min_renewal2023_searidemini_01_w500px_h172px.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "アンティークゴールド",
+      "name": "アンティークGold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-mini/003.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_min_renewal2023_searidemini_03_w500px_h172px.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "フラッシュアズール",
+      "name": "Flash アズール",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-mini/005.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_min_renewal2023_searidemini_05_w500px_h172px.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "サケ稚魚",
+      "name": "サケ稚魚",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-mini/007.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_min_renewal2023_searidemini_07_w500px_h172px.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "テントウ",
+      "name": "テントウ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-mini/009.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_min_renewal2023_searidemini_09_gl_w500px_h172px.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "シルバーグローイワシ",
+      "name": "Silver Glow Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-mini/011.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_min_renewal2023_searidemini_11_gl_w500px_h172px.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "ケイムラドピンク",
+      "name": "Keimura (UV) ドPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-mini/007.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_min_renewal2023_searidemini_pkuv01_uv_w500px_h172px.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "『グロードットシルバー』",
+      "name": "『Glow ドットSilver 』",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-mini/008.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/searaid/min/renewal2023/choka/mini_pr02.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "『オールグロー』",
+      "name": "『オールGlow 』",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-mini/009.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/searaid/min/renewal2023/choka/mini_pr03.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/blueblue/searide-mini/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +141,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-blueblue-84bb9fd04b7b"
-    ]
+    ],
+    "reader": "blueblue",
+    "url": "https://www.bluebluefishing.com/item/detail/004618/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

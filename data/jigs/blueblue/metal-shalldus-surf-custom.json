@@ -6,15 +6,63 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "房総ファイナル",
+      "name": "房総ファイナル",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus-surf-custom/001.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_Surf%20Custom_ms35_bof_w500px_h206px.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "パッションオレンジ",
+      "name": "パッションOrange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus-surf-custom/002.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_Surf%20Custom_ms35sc_po_w500px_h206px.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "チェリーヘッド",
+      "name": "チェリーHead",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus-surf-custom/003.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_Surf%20Custom_ms35sc_ch_w500px_h206px.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/blueblue/metal-shalldus-surf-custom/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "wDtrDlhFFh8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.bluebluefishing.com/item/detail/005254/",
     "additional": [],
@@ -23,11 +71,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-blueblue-b45d7cbab1c2"
-    ]
+    ],
+    "reader": "blueblue",
+    "url": "https://www.bluebluefishing.com/item/detail/005254/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

@@ -6,15 +6,283 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 90,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 110,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "162",
+      "nameJa": "SBLT シルバーブルーグローテイル",
+      "name": "SBLT Silver Blue Glow Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        110,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam/162.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/10/ag_162sblt.jpg"
+    },
+    {
+      "code": "163",
+      "nameJa": "SKPRBLT スモークピンクラメグローテイル",
+      "name": "SKPRBLT Smoke Pink Glitter Glow Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        110,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam/163.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/10/ag_163skpr.jpg"
+    },
+    {
+      "code": "164",
+      "nameJa": "GPCHT グリーンピンクチャートテイル",
+      "name": "GPCHT Green Pink Chartreuse Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        110,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam/164.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/10/ag_164gpcht.jpg"
+    },
+    {
+      "code": "169",
+      "nameJa": "PCHGD ピンクチャートゴールド",
+      "name": "PCHGD Pink Chartreuse Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        110,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam/169.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/10/ag_169pchgd.jpg"
+    },
+    {
+      "code": "170",
+      "nameJa": "PO ドピンクフラッシュオレンジ",
+      "name": "PO ドPink Flash Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        110,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam/170.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/10/ag_170po.jpg"
+    },
+    {
+      "code": "87",
+      "nameJa": "PV ピンクフチパープル",
+      "name": "PV Pink フチPurple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        110,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam/087.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/10/ag_87pv.jpg"
+    },
+    {
+      "code": "171",
+      "nameJa": "SRIW チカチカカイワシ",
+      "name": "SRIW チカチカカSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        110,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam/171.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/10/ag_171sriw.jpg"
+    },
+    {
+      "code": "182",
+      "nameJa": "ZRGDL ゼブラアカキンフチグロー",
+      "name": "ZRGDL Zebra Red-Gold フチGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        110,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam/182.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/10/ag_182zrgdl.jpg"
+    },
+    {
+      "code": "80",
+      "nameJa": "VGZL パープルゼブラグロー",
+      "name": "VGZL Purple Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        110,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam/080.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/10/ag_80vgzl.jpg"
+    },
+    {
+      "code": "82",
+      "nameJa": "PZL ピンクゼブラグロー",
+      "name": "PZL Pink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        110,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam/082.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/10/ag_82pzl.jpg"
+    },
+    {
+      "code": "183",
+      "nameJa": "VECPSL パープルエッジクリアピンクスポットグロー",
+      "name": "VECPSL Purple Edge Clear Pink スポットGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        110,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "85",
+      "nameJa": "PEV ピンクエッジパープル",
+      "name": "PEV Pink Edge Purple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        110,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam/085.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/10/ag_85pev.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/scramble-agraam/162.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "-7rdLJqP6AQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/scramble-agraam-2/",
     "additional": [],
@@ -23,11 +291,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-c91bcd9ff02b"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/scramble-agraam-2/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "XESTA発足以来、近海のタチウオジギングをはじめとするライトジギングシーンをけん引し多くの実績を残してきたメタルジグ「アグラーム」。\n\n2018年よりその役目を終え惜しまれつつもアグラームの幕は一旦閉じた。時は流れ、アグラームの復活を多く希望する声に応え、リバイバルする。\n\n形状を4.5対5.5の弱リアバランスはそのままに現在のライトジギングシーンにマッチすべく、水中抵抗や引き抵抗、アクションのキレを重視したフォルムへアップデート。特にアイは3Dアイからシールアイへ、ボディのエッジをより立たせている。これにより今までのアグラームと比較してよりクイックにアクションに応答し、スムーズなフォールアクションへと移行するようになった。ロッドのしなやかなジャークを繰り返すライトジギングにおいてもジグが弱々しく左右にスライドし、フォールに入った瞬間にウォブリングフォールを行う。このアクションはタチウオだけでなく、青物やタイなど様々な魚種の捕食のスイッチを入れる。",
+    "pt": ""
   }
 }

@@ -3,15 +3,125 @@
   "slug": "jigaro-massive-offshore-spec",
   "manufacturer": "palms",
   "name": "JIGARO MASSIVE Offshore Spec",
-  "nameJa": null,
+  "nameJa": "ジガロ マッシブオフショアスペック",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 180,
+      "lengthMm": 150,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 155,
+      "widthMm": null,
+      "priceJpy": 2100
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "CL-256",
+      "nameJa": "スクイッドゴールドグロー",
+      "name": "スクイッドGold Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive-offshore-spec/CL-256.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive-offshore-spec/color/cl-256.jpg"
+    },
+    {
+      "code": "H-616",
+      "nameJa": "スケールフルシルバー",
+      "name": "スケールFull Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive-offshore-spec/H-616.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive-offshore-spec/color/h-616.jpg"
+    },
+    {
+      "code": "MG-257",
+      "nameJa": "ラスタゴールド",
+      "name": "ラスタGold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive-offshore-spec/MG-257.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive-offshore-spec/color/mg-257.jpg"
+    },
+    {
+      "code": "MG-258",
+      "nameJa": "UVミミックグロー",
+      "name": "UVミミックGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive-offshore-spec/MG-258.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive-offshore-spec/color/mg-258.jpg"
+    },
+    {
+      "code": "RZ-259",
+      "nameJa": "UVイワシGB",
+      "name": "UV Sardine GB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive-offshore-spec/RZ-259.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive-offshore-spec/color/rz-259.jpg"
+    },
+    {
+      "code": "RZ-260",
+      "nameJa": "UVチャートラインGB",
+      "name": "UV Chartreuse ラインGB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive-offshore-spec/RZ-260.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive-offshore-spec/color/rz-260.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/jigaro-massive-offshore-spec/CL-256.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +133,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-77b0e14f83a1"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=jigaro-massive-offshore-spec",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "オフショアスペック",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "スモールシルエット×ハイレスポンスを求めた性能はショアだけではなくオフショアゲームでも活躍します。 既存の150gまでのウエイトでは攻めきれなかった水深、潮流に影響される状況に対応するべく、180gと200gを追加。派手なスライドアクションではなく”動きすぎない”アピールで、直線的な動きを得意としながらロッドワークとラインスラックのコントロールによりジガロリーズの持つ回頭性能も発揮。 カラーラインアップも新たに、シルエットの近いベイトカラーに加え、様々な状況で明滅効果やアピールを生むUVやグローカラーを施しジグの性能を高めます。",
+    "pt": ""
   }
 }

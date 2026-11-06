@@ -3,18 +3,210 @@
   "slug": "metal-effect-blade",
   "manufacturer": "jackson",
   "name": "Metal Effect Blade",
-  "nameJa": null,
+  "nameJa": "メタルエフェクト ブレード",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": 56,
+      "widthMm": null,
+      "priceJpy": 1045
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 64.5,
+      "widthMm": null,
+      "priceJpy": 1089
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 71,
+      "widthMm": null,
+      "priceJpy": 1133
+    },
+    {
+      "weightG": 50,
+      "lengthMm": 75,
+      "widthMm": null,
+      "priceJpy": 1177
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "BLP",
+      "nameJa": "バブリーピンク",
+      "name": "バブリーPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-blade/BLP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/01/Metal-Efect-Blade_BLP_1200x744.jpg"
+    },
+    {
+      "code": "BPS",
+      "nameJa": "ブルピンシグナル",
+      "name": "Blue-Pink シグナル",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-blade/BPS.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/01/Metal-Efect-Blade_BPS_1200x744.jpg"
+    },
+    {
+      "code": "FLS",
+      "nameJa": "フラッシュミラーボール",
+      "name": "Flash Mirror ボール",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-blade/FLS.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/01/Metal-Efect-Blade_FLS_1200x744.jpg"
+    },
+    {
+      "code": "JFN",
+      "nameJa": "情熱フェニックス",
+      "name": "情熱フェニックス",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-blade/JFN.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/01/Metal-Efect-Blade_JFN_1200x744.jpg"
+    },
+    {
+      "code": "KSG",
+      "nameJa": "黒の衝撃",
+      "name": "Black の衝撃",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-blade/KSG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/01/Metal-Efect-Blade_KSG_1200x744.jpg"
+    },
+    {
+      "code": "PGP",
+      "nameJa": "プラチナギャルピンク",
+      "name": "プラチナギャルPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-blade/PGP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/01/Metal-Efect-Blade_PGP_1200x744.jpg"
+    },
+    {
+      "code": "PGS",
+      "nameJa": "プラチナギャルシルバー",
+      "name": "プラチナギャルSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-blade/PGS.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/01/Metal-Efect-Blade_PGS_1200x744.jpg"
+    },
+    {
+      "code": "SMI",
+      "nameJa": "そのまんま鰯",
+      "name": "そのまんま鰯",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-blade/SMI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2022/01/Metal-Efect-Blade_SMI_1200x744.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/metal-effect-blade/BLP.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "Cou7yS7mdLk",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "goU-z3qdXDQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "36NZ9GH6dAw",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://jackson.jp/products/metal-effect-blade",
     "additional": [],
@@ -23,11 +215,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-ff50f41abf3b"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/metal-effect-blade",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ワンチャンスを物にする為の煌めきアピール メタルエフェクトStayfallでは縦の釣りを意識した喰わせの間を演出。このメタルエフェクトBladeは巻きの釣りを意識した横の釣りに焦点を合わせ開発しました。Stayfallでは窪みを設けた面と、左右非対称エッジによるフォール専用でしたが、このBladeモデルでは、窪みとエッジを対照にする事でボディーの細かな揺れでフラッシングの強弱を発生させるように設計しています。ブレードによる煌めきアピール+強さの違うフラッシングは、高速で回遊する青物に対しダブルのフラッシング効果で集魚力をとことんまで高めました。青物の回遊スピードはとても早く、ヒットした瞬間にフックへ掛かる重量は大きい為、トリプルフックよりも強度の強いシングルフックを採用。ワンチャンスを物にする、掛けた獲物は逃さないメタルジグの完成です。",
+    "pt": ""
   }
 }

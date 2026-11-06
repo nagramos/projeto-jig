@@ -6,12 +6,766 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 210,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 350,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "116",
+      "nameJa": "116",
+      "name": "116",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/116.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/116.jpg"
+    },
+    {
+      "code": "8",
+      "nameJa": "8 08",
+      "name": "8 08",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/008.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/08.jpg"
+    },
+    {
+      "code": "17",
+      "nameJa": "17",
+      "name": "17",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/017.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/17.jpg"
+    },
+    {
+      "code": "135",
+      "nameJa": "135",
+      "name": "135",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/135.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/135.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "11",
+      "name": "11",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/011.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/11.jpg"
+    },
+    {
+      "code": "128",
+      "nameJa": "128",
+      "name": "128",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/128.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/128.jpg"
+    },
+    {
+      "code": "137",
+      "nameJa": "137",
+      "name": "137",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/137.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/137.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "51",
+      "name": "51",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/051.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/51.jpg"
+    },
+    {
+      "code": "88",
+      "nameJa": "88",
+      "name": "88",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/088.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/88.jpg"
+    },
+    {
+      "code": "101",
+      "nameJa": "101",
+      "name": "101",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/101.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/101.jpg"
+    },
+    {
+      "code": "108",
+      "nameJa": "108",
+      "name": "108",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/108.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/108.jpg"
+    },
+    {
+      "code": "130",
+      "nameJa": "130",
+      "name": "130",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/130.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/130.jpg"
+    },
+    {
+      "code": "54",
+      "nameJa": "54",
+      "name": "54",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/054.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/54.jpg"
+    },
+    {
+      "code": "179",
+      "nameJa": "179",
+      "name": "179",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/179.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/179.jpg"
+    },
+    {
+      "code": "1",
+      "nameJa": "1",
+      "name": "1",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/001.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/116-1.jpg"
+    },
+    {
+      "code": "134",
+      "nameJa": "134",
+      "name": "134",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/134.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/134.jpg"
+    },
+    {
+      "code": "136",
+      "nameJa": "136",
+      "name": "136",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/136.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/136.jpg"
+    },
+    {
+      "code": "56",
+      "nameJa": "56",
+      "name": "56",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/056.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/56.jpg"
+    },
+    {
+      "code": "138",
+      "nameJa": "138",
+      "name": "138",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/138.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/138.jpg"
+    },
+    {
+      "code": "204",
+      "nameJa": "204",
+      "name": "204",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/204.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/204.jpg"
+    },
+    {
+      "code": "190",
+      "nameJa": "190",
+      "name": "190",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/190.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/190.jpg"
+    },
+    {
+      "code": "209",
+      "nameJa": "209",
+      "name": "209",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/209.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/209.jpg"
+    },
+    {
+      "code": "161",
+      "nameJa": "161",
+      "name": "161",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/161.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/161.jpg"
+    },
+    {
+      "code": "132",
+      "nameJa": "132",
+      "name": "132",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/132.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/132.jpg"
+    },
+    {
+      "code": "197",
+      "nameJa": "197",
+      "name": "197",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/197.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/197.jpg"
+    },
+    {
+      "code": "198",
+      "nameJa": "198",
+      "name": "198",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/198.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/198.jpg"
+    },
+    {
+      "code": "200",
+      "nameJa": "200",
+      "name": "200",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/200.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/200.jpg"
+    },
+    {
+      "code": "369",
+      "nameJa": "369 IMG_6369",
+      "name": "369 IMG_6369",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/369.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2020/05/IMG_6369.jpg"
+    },
+    {
+      "code": "300",
+      "nameJa": "300 IMG_6300",
+      "name": "300 IMG_6300",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/300.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2020/05/IMG_6300.jpg"
+    },
+    {
+      "code": "299",
+      "nameJa": "299 IMG_6299",
+      "name": "299 IMG_6299",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/299.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2020/05/IMG_6299.jpg"
+    },
+    {
+      "code": "455",
+      "nameJa": "455 IMG_0455",
+      "name": "455 IMG_0455",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/455.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2020/05/IMG_0455.jpg"
+    },
+    {
+      "code": "471",
+      "nameJa": "471 IMG_0471",
+      "name": "471 IMG_0471",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim/471.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2020/05/IMG_0471.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/slow-emotion-flare-slim/116.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +777,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-a369e2bb57e3"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/slow-emotion-flare-slim/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スロー、ハイピッチ共に強烈なスライドモーションでターゲットに喰わせるフレアをスリム化。ノーマル以上に引き抵抗が軽減されるだけでなくスライド幅が大きくなりアピールが非常に強くなった。これは青物だけに限らず中深海の釣りもロッドのわずかな入力だけで簡単に動く事を意味する。マニアックな熱練ジギンガーだけでなくスロージギング入門者や女性アングラーでも快適に扱えるスリム形状はこれまで以上にジギングを楽にそして軽快に愉しませてくれるはずだ。\n\n120g~210gカラーラインナップ 116.KS ケイムラシルバー 08.BPS ブルピンウラスモーク 17.RGD アカキン 135. PGD・ZL ピンキンウラゼブラ 11.GGD グリーンゴールド 128.KALET ケイムラルミアース 137.ALS アルミシルバー 51.ZLO ゼブラグローオレンジ 88.ALZL アルミゼブラグロー 101.PWSBL パールホワイトスポットブルーグロー 108.FOLSBL フルオレンジグロースポットブルーグロー 130.FRSBL フルレッドスポットブルーグロー 54.KZRGD ケイムラアルミゼブラ 179.LHS ヘッドグローシルバー\n\n250g~400gカラーラインナップ 116.KS ケイムラシルバー 134.RGDL アカキングローベリー 136.GOGD・SBL グリオレキンウラスポット 51.ZLO ゼブラグローオレンジ 56 SKSL スモークスポットグロー 101 PWSBL パールホワイトスポットブルーグロー 108 FOLSBL フルオレンジグロースポットブルーグロー 138 MFGSBL マットグリーンスポットブルーグロー 204.BPSCC ブルピンコットンキャンディー 190.FRSL レッドスポットグロー 209.KZRGDCH ゼブラケイムラアカキンチャート 161.KPZL・S ケイムラピンクゼブラグローシルバー 132.ALSBL アルミスポットブルーグロー 197.KSNM ケイムラサンマ 198.LHMS ヘッドグローマッドシルバー 200.RGDMSY・ZLO アカキンマサイ・ゼブラグローオレンジ",
+    "pt": ""
   }
 }

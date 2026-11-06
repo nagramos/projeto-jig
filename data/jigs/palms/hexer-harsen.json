@@ -3,18 +3,182 @@
   "slug": "hexer-harsen",
   "manufacturer": "palms",
   "name": "HEXER Harsen",
-  "nameJa": null,
+  "nameJa": "ヘキサー ハーセン",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": 65,
+      "widthMm": null,
+      "priceJpy": 500
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 72,
+      "widthMm": null,
+      "priceJpy": 500
+    },
+    {
+      "weightG": 50,
+      "lengthMm": 77,
+      "widthMm": null,
+      "priceJpy": 500
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "G-315",
+      "nameJa": "コットングローピンク",
+      "name": "コットンGlow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-harsen/G-315.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-harsen/color/g-315.jpg"
+    },
+    {
+      "code": "H-309",
+      "nameJa": "UVシルバー",
+      "name": "UV Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-harsen/H-309.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-harsen/color/h-309.jpg"
+    },
+    {
+      "code": "H-314",
+      "nameJa": "ハーフペイントピンク",
+      "name": "ハーフペイントPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-harsen/H-314.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-harsen/color/h-314.jpg"
+    },
+    {
+      "code": "KM-09",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-harsen/KM-09.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-harsen/color/km-09.jpg"
+    },
+    {
+      "code": "KM-310",
+      "nameJa": "UVアカキン",
+      "name": "UV Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-harsen/KM-310.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-harsen/color/km-310.jpg"
+    },
+    {
+      "code": "KM-311",
+      "nameJa": "UVゼブラグロー",
+      "name": "UV Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-harsen/KM-311.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-harsen/color/km-311.jpg"
+    },
+    {
+      "code": "KM-312",
+      "nameJa": "ゴールドアピールチャート",
+      "name": "Gold アピールChartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-harsen/KM-312.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-harsen/color/km-312.jpg"
+    },
+    {
+      "code": "KM-313",
+      "nameJa": "ステルスパープル",
+      "name": "ステルスPurple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-harsen/KM-313.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-harsen/color/km-313.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/hexer-harsen/G-315.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "vPJZ-UFUTgM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=hexer-harsen",
     "additional": [],
@@ -23,11 +187,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-129a86c90218"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=hexer-harsen",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "後方重心のウエイトバランス",
+      "pt": ""
+    },
+    {
+      "ja": "即実戦仕様",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "多面体が生み出すアピール。後方重心による圧倒的な飛距離。リーリングでのスイムアクションと、ロッドワークに対するレスポンスの融合。すべてはショアから狙うタチウオそしてサゴシに向けて磨き上げた性能です。この2つのターゲットは泳層を変えることや、バイトの仕方、色やルアーアクションへの反応が偏るなど、多くの共通点が見られる鋭い歯を持つターゲットです。むやみに大きなアクションをすればリーダーへのミスバイトが起こりがちなこれらの対象魚には、しっかりとアピールしながらも、ジグのシルエットを崩さないことが不可欠な要素です。平面を多用した多面体ボディならではのフラッシングは、一定速でのリトリーブでもしっかりとスイムアクションを発揮します。また、ロッドワークを入れた際にはその場で回頭することで、ターゲットのスイッチを入れます。専用カラーに絞り込んだラインナップとともに、狡猾なターゲットをも魅了する”ヘキサー ハーセン”の実力、是非体感してください。",
+    "pt": ""
   }
 }

@@ -3,15 +3,221 @@
   "slug": "rayzaa",
   "manufacturer": "palms",
   "name": "RAYZAA",
-  "nameJa": null,
+  "nameJa": "レイザー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": 80,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 85,
+      "widthMm": null,
+      "priceJpy": 1600
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "AL-38A",
+      "nameJa": "銀炎",
+      "name": "Silver 炎",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/rayzaa/AL-38A.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/rayzaa/color/al-38a.jpg"
+    },
+    {
+      "code": "AL-42A",
+      "nameJa": "金炎",
+      "name": "Gold 炎",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/rayzaa/AL-42A.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/rayzaa/color/al-42a.jpg"
+    },
+    {
+      "code": "DH-41A",
+      "nameJa": "タフピンク2",
+      "name": "タフPink 2",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/rayzaa/DH-41A.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/rayzaa/color/dh-41a.jpg"
+    },
+    {
+      "code": "DH-46A",
+      "nameJa": "カクレゼブラチャート",
+      "name": "カクレZebra Chartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/rayzaa/DH-46A.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/rayzaa/color/dh-46a.jpg"
+    },
+    {
+      "code": "DNA-954",
+      "nameJa": "サイドマリン",
+      "name": "サイドマリン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/rayzaa/DNA-954.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/rayzaa/color/dna-954.jpg"
+    },
+    {
+      "code": "GL-42A",
+      "nameJa": "紅炎",
+      "name": "紅炎",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/rayzaa/GL-42A.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/rayzaa/color/gl-42a.jpg"
+    },
+    {
+      "code": "MG-39A",
+      "nameJa": "UVチタンヘッド",
+      "name": "UVチタンヘッド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/rayzaa/MG-39A.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/rayzaa/color/mg39a.jpg"
+    },
+    {
+      "code": "MG-44A",
+      "nameJa": "カクレゼブラブルーピンク",
+      "name": "カクレZebra Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/rayzaa/MG-44A.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/rayzaa/color/mg-44a.jpg"
+    },
+    {
+      "code": "PRA-40A",
+      "nameJa": "カクレゼブラグロー",
+      "name": "カクレZebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/rayzaa/PRA-40A.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/rayzaa/color/pra-40a.jpg"
+    },
+    {
+      "code": "PRA-906",
+      "nameJa": "チャートバックグローホロOB",
+      "name": "Chartreuse バックGlow Holo OB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/rayzaa/PRA-906.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/rayzaa/color/pra-906.jpg"
+    },
+    {
+      "code": "TDA-45A",
+      "nameJa": "オーブ",
+      "name": "オーブ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/rayzaa/TDA-45A.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/rayzaa/color/tda-45a.jpg"
+    },
+    {
+      "code": "TDA-953",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/rayzaa/TDA-953.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/rayzaa/color/tda-953.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/rayzaa/AL-38A.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +229,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-0bc368dc9a08"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=rayzaa",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "オリジナルブレード, デコイ製リング&フック",
+      "pt": ""
+    },
+    {
+      "ja": "大きく4面、最大10面を持つ多面体ブロック形状",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ブレードジギングのメインターゲットとなるサワラに対し、ベイトフィッシュの鱗が放つような瞬間的な輝きを、より強く、より変化に富んだかたちで届けることを目指して製作しました。対称的なブロック形状を採用したボディは、側面、背面、腹面の全周にわたって広い平面を持ち、当たった光を面全体で強く反射します。フォール中や巻き上げ中に生じる軌道の変化、巻きスピードの変化、潮の境目を通過する時に生じる揺らぎなど、ジグが僅かに動き姿勢を変えるたび、広い「面」が強く瞬間的な反射を生み、離れた魚に対してもその存在を示します。専用設計のブレードは、低速で巻くと軽やかな抵抗でヒラヒラと動き、巻きスピードを上げるほど水を強く捉えて回転とフラッシングが大幅に増していきます。巻き速度を変える事で、ジグ本体とブレードの動き、フラッシング、引き抵抗に明確な変化を生み出せる設計です。巻くこと(リトリーブ)を基本とするブレードジギングにおいて、手元に伝わる変化は水中の状況を把握するための重要な情報です。同時に、巻き続ける動作を単調にせず、集中力を保ちながら釣りを組み立てる楽しさにもつながります。ジグ本体が放つ鋭く瞬間的な反射と、ブレードが生み出す連続的な輝き。二つの異なるフラッシングが変化を重ね、サワラに気づかせ、追わせ、食わせる。そのアピール力と、巻き方によって表情を変える「レイザー」の操作感を、ぜひ体感してください。",
+    "pt": ""
   }
 }

@@ -6,12 +6,267 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 220,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 270,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 320,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "292",
+      "nameJa": "KBSBL・ZKB",
+      "name": "KBSBL・ZKB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/292.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/292.KBSBL%E3%83%BBZKB-1.jpg"
+    },
+    {
+      "code": "293",
+      "nameJa": "KCHSL・ZGL",
+      "name": "KCHSL・ZGL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/293.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/293.KCHSL%E3%83%BBZGL-1.jpg"
+    },
+    {
+      "code": "294",
+      "nameJa": "KZBK",
+      "name": "KZBK",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/294.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/294.KZBK_-1.jpg"
+    },
+    {
+      "code": "296",
+      "nameJa": "CBCHZBL",
+      "name": "CBCHZBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/296.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/296.CBCHZBL-1.jpg"
+    },
+    {
+      "code": "297",
+      "nameJa": "LPSL・S",
+      "name": "LPSL・S",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/297.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/297.LPSL%E3%83%BBS-1.jpg"
+    },
+    {
+      "code": "298",
+      "nameJa": "GPY・L",
+      "name": "GPY・L",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/298.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/298.GPY%E3%83%BBL-1.jpg"
+    },
+    {
+      "code": "299",
+      "nameJa": "MGLCH",
+      "name": "MGLCH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/299.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/299.MGLCH_-1.jpg"
+    },
+    {
+      "code": "300",
+      "nameJa": "CHBKSL・L",
+      "name": "CHBKSL・L",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/300.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/300.CHBKSL%E3%83%BBL-1.jpg"
+    },
+    {
+      "code": "275",
+      "nameJa": "ZL・GS",
+      "name": "ZL・GS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/275.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/275.-ZL%EF%BD%A5GS-1.png"
+    },
+    {
+      "code": "51",
+      "nameJa": "ZLO",
+      "name": "ZLO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/051.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/51.-ZLO-2.png"
+    },
+    {
+      "code": "276",
+      "nameJa": "NVZL",
+      "name": "NVZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/276.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/276.-NVZL-1.png"
+    },
+    {
+      "code": "233",
+      "nameJa": "KBAV・ZL",
+      "name": "KBAV・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/233.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/233.-KBAV%EF%BD%A5ZL-1.png"
+    },
+    {
+      "code": "277",
+      "nameJa": "MNGO",
+      "name": "MNGO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/villa-rica/277.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/277.-MNGO-1.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/villa-rica/292.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +278,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-2d505380d7ca"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/villa-rica/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "エッジレスかつ流線形にシェイプされたスリムロングタイプ。潮の抜けが良いセミロングタイプであるが両サイドのエッジを立たせないことでジャーク後に違和感なくステイに移行しナチュラルにフォール。この違和感が無いことが喰わせのスイッチを入れ喰い渋りのターゲットに絶大な威力を発揮する。ロッドの反発力を活かすことでジャーク後の幅広いスライドアクションも得意とし遊泳力のあるターゲットにも的確にアピールする。喰い渋り時の「救世主」的ジグである。",
+    "pt": ""
   }
 }

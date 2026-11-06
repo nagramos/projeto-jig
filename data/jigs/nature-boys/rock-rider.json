@@ -6,12 +6,155 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2300
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "RR-01K",
+      "nameJa": "RR-01K",
+      "name": "RR-01K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/rock-rider/RR-01K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/RR-01K.jpg"
+    },
+    {
+      "code": "RR-02K",
+      "nameJa": "RR-02K",
+      "name": "RR-02K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/rock-rider/RR-02K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/RR-02K.jpg"
+    },
+    {
+      "code": "RR-03K",
+      "nameJa": "RR-03K",
+      "name": "RR-03K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/rock-rider/RR-03K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/RR-03K.jpg"
+    },
+    {
+      "code": "RR-04K",
+      "nameJa": "RR-04K",
+      "name": "RR-04K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/rock-rider/RR-04K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/RR-04K.jpg"
+    },
+    {
+      "code": "RR-05K",
+      "nameJa": "RR-05K",
+      "name": "RR-05K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/rock-rider/RR-05K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/RR-05K.jpg"
+    },
+    {
+      "code": "RR-06K",
+      "nameJa": "RR-06K",
+      "name": "RR-06K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/rock-rider/RR-06K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/RR-06K.jpg"
+    },
+    {
+      "code": "RR-07K",
+      "nameJa": "RR-07K",
+      "name": "RR-07K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/rock-rider/RR-07K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/RR-07K.jpg"
+    },
+    {
+      "code": "RR-08K",
+      "nameJa": "RR-08K",
+      "name": "RR-08K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/rock-rider/RR-08K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/RR-08K.jpg"
+    },
+    {
+      "code": "RR-09K",
+      "nameJa": "RR-09K",
+      "name": "RR-09K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/rock-rider/RR-09K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/RR-09K.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/nature-boys/rock-rider/RR-01K.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +166,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-nature-boys-00643de99db5"
-    ]
+    ],
+    "reader": "nature-boys",
+    "url": "https://www.e-natureboys.com/lure/rock-rider",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "荒磯・荒波へキャストで狙い撃つ前方重心・肉厚コンパクト鉄ジグ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "キャスティングで大型ヒラマサ、ブリ、マグロ類を狙う鉄ジグ。ロックショア、オフショアで求められる飛距離とシャクリ続けられる軽快な引き抵抗、斜め引きでも潮流を掴む前方重心・肉厚設計。鋭いダートからキリモミして漂うようにフォールし、前後をスイッチした「逆付け」では連続的な縦の釣りにも対応し、捕食レンジを細かく刻むことが可能。大物ジガーの夢と希望の鉄片となる。",
+    "pt": ""
   }
 }

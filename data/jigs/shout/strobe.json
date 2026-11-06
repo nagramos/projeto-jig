@@ -3,15 +3,239 @@
   "slug": "strobe",
   "manufacturer": "shout",
   "name": "STROBE",
-  "nameJa": null,
+  "nameJa": "ストロボ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1900
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2100
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2500
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "22",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        150,
+        180,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/strobe/022.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/171ST_22.jpg"
+    },
+    {
+      "code": "24",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        150,
+        180,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/strobe/024.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/171ST_24.jpg"
+    },
+    {
+      "code": "32",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        150,
+        180,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/strobe/032.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/171ST_32.jpg"
+    },
+    {
+      "code": "165",
+      "nameJa": "ゼブラパープルグロー",
+      "name": "Zebra Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        150,
+        180,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/strobe/165.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/171ST_165.jpg"
+    },
+    {
+      "code": "166",
+      "nameJa": "エッジパープルグロー",
+      "name": "Edge Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        150,
+        180,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/strobe/166.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/171ST_166.jpg"
+    },
+    {
+      "code": "167",
+      "nameJa": "ドットパープルグロー",
+      "name": "ドットPurple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        150,
+        180,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/strobe/167.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/171ST_167.jpg"
+    },
+    {
+      "code": "184",
+      "nameJa": "カタクチレッドベリー",
+      "name": "AnchovyRed Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        150,
+        180,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/strobe/184.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/171ST_184.jpg"
+    },
+    {
+      "code": "185",
+      "nameJa": "フルグロー",
+      "name": "Full Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        150,
+        180,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/strobe/185.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/171ST_185.jpg"
+    },
+    {
+      "code": "186",
+      "nameJa": "フルパープルグロー",
+      "name": "Full Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        150,
+        180,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/strobe/186.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/171ST_186.jpg"
+    },
+    {
+      "code": "187",
+      "nameJa": "グリーンゴールドゼブラグロー",
+      "name": "Green Gold Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        150,
+        180,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/strobe/187.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/171ST_187.jpg"
+    },
+    {
+      "code": "188",
+      "nameJa": "オレンジゼブラエッジグロー",
+      "name": "Orange Zebra Edge Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        150,
+        180,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/strobe/188.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/171ST_188.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/strobe/022.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +247,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-aaae2261224f"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/7028/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "単にスローなジギングを強要するのではない。センターバランスジグのポテンシャルを発揮するジャークをしてこそ、活きたアクションを引き出せる。\n\nそれがスローピッチジャーク。ロッドバットに荷重をかけたままのジャークでロッドの反発力だけでジグを操作する。\n\nスローピッチジャークやロングフォールジャークに適したセンターバランス設計の二つのジグ。\n\n明滅する光のスピードの違いを状況により使い分け、ターゲットのあらゆる生体反応を導き出す。",
+    "pt": ""
   }
 }

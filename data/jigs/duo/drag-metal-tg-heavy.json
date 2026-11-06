@@ -6,15 +6,102 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "PHA0026",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-tg-heavy/PHA0026.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/06/DMTG_HEAVY_PHA0026.jpg"
+    },
+    {
+      "code": "PHA0055",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-tg-heavy/PHA0055.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/06/DMTG_HEAVY_PHA0055.jpg"
+    },
+    {
+      "code": "PJA0005",
+      "nameJa": "フルシルバー",
+      "name": "Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-tg-heavy/PJA0005.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/06/DMTG_HEAVY_PJA0005.jpg"
+    },
+    {
+      "code": "PJA0101",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-tg-heavy/PJA0101.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/06/DMTG_HEAVY_PJA0101.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "Drag Metal Hayagake Assist Hook",
+      "name": "Drag Metal Hayagake Assist Hook",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-tg-heavy/005.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_hayagake_hooks-1.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "Vigor",
+      "name": "Vigor",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-tg-heavy/006.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/03/DM_Vigor_all-1.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/duo/drag-metal-tg-heavy/PHA0026.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "zdvBvOOi96c",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.duo-inc.co.jp/product/45",
     "additional": [],
@@ -23,11 +110,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "duo-45"
-    ]
+    ],
+    "reader": "duo",
+    "url": "https://www.duo-inc.co.jp/product/45",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "[80g] ¥3,190 税込 [100g] ¥3,410 税込 [120g] ¥3,740 税込 [150g] ¥4,290 税込",
+    "pt": ""
   }
 }

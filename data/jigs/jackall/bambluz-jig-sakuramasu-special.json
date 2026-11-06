@@ -3,18 +3,458 @@
   "slug": "bambluz-jig-sakuramasu-special",
   "manufacturer": "jackall",
   "name": "BAMBLUZ JIG SAKURAMASU Special",
-  "nameJa": null,
+  "nameJa": "バンブルズジグ サクラマスSpecial",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1793
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1903
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2068
+    }
+  ],
   "variants": [
     "SHORT",
     "SEMILONG"
   ],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "オボロブラックグロー(ショート)",
+      "name": "オボロBlack Glow (ショート)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807330922",
+        "4525807330953",
+        "4525807330984"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/c95fbbee3dc47881a142515b07953bfe.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "オボロピンクグロー(ショート)",
+      "name": "オボロPink Glow (ショート)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807330939",
+        "4525807330960",
+        "4525807330991"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/f63254872b86acf75b6be8dc2d34a2e9.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "チャーキンググローストライプ(ショート)",
+      "name": "チャーキングGlow ストライプ(ショート)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807330946",
+        "4525807330977",
+        "4525807331004"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/d2fbe77e0ff81f0af605e312b73d22df.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ブルピングロードット(ショート)",
+      "name": "Blue-Pink Glow ドット(ショート)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807262544",
+        "4525807262568",
+        "4525807262582"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/8e4da2a07f8d3813c6cedfafd353c22c.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "パープルピンクグローエッジ(ショート)",
+      "name": "Purple Pink Glow Edge (ショート)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807262551",
+        "4525807262575",
+        "4525807262599"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a07087ea717031c4efc71e0ab261ebb2.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "グリキン/グローストライプ(ショート)",
+      "name": "グリキン/Glow ストライプ(ショート)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807223637",
+        "4525807223682",
+        "4525807223736"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/cfcf8d8a2e3429563f7f73a1941bd56e.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "アカキン/グローストライプ(ショート)",
+      "name": "Red-Gold /Glow ストライプ(ショート)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807223644",
+        "4525807223699",
+        "4525807223743"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/73d995254e115a1b36bc125eac51cc8c.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "イワシグローベリー(ショート)",
+      "name": "Sardine Glow ベリー(ショート)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807223651",
+        "4525807223705",
+        "4525807223750"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/543fbaf2de2d3c7aa4268d8ced51df3f.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "ジンベエグロー(ショート)",
+      "name": "ジンベエGlow (ショート)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807223668",
+        "4525807223712",
+        "4525807223767"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/009.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/0480278b410bad79393ae2c5c875fc9d.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "活めろうどグローベリー(ショート)",
+      "name": "活めろうどGlow ベリー(ショート)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807223675",
+        "4525807223729",
+        "4525807223774"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/010.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/0bd2556c0ce0d54beb999182c8271e9a.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "オボロブラックグロー(セミロング)",
+      "name": "オボロBlack Glow (セミロング)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807331011",
+        "4525807331042",
+        "4525807331073"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/011.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/10edf5c3169300d2c98f75e1b5d04b86.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "オボロピンクグロー(セミロング)",
+      "name": "オボロPink Glow (セミロング)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807331028",
+        "4525807331059",
+        "4525807331080"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/012.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/8b04db5439ad3d67c39690505c114f12.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "チャーキンググローストライプ(セミロング)",
+      "name": "チャーキングGlow ストライプ(セミロング)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807331035",
+        "4525807331066",
+        "4525807331097"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/013.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/21b4d6c9c607e43ee8123c77303eba78.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "ブルピングロードット(セミロング)",
+      "name": "Blue-Pink Glow ドット(セミロング)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807262605",
+        "4525807262629",
+        "4525807262643"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/014.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/8e4da2a07f8d3813c6cedfafd353c22c-1.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "パープルピンクグローエッジ(セミロング)",
+      "name": "Purple Pink Glow Edge (セミロング)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807262612",
+        "4525807262636",
+        "4525807262650"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/015.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a07087ea717031c4efc71e0ab261ebb2-1.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "グリキン/グローストライプ(セミロング)",
+      "name": "グリキン/Glow ストライプ(セミロング)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807223781",
+        "4525807223835",
+        "4525807223880"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/016.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/cfcf8d8a2e3429563f7f73a1941bd56e-1.png"
+    },
+    {
+      "code": "17",
+      "nameJa": "アカキン/グローストライプ(セミロング)",
+      "name": "Red-Gold /Glow ストライプ(セミロング)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807223798",
+        "4525807223842",
+        "4525807223897"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/017.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/73d995254e115a1b36bc125eac51cc8c-1.png"
+    },
+    {
+      "code": "18",
+      "nameJa": "イワシグローベリー(セミロング)",
+      "name": "Sardine Glow ベリー(セミロング)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807223804",
+        "4525807223859",
+        "4525807223903"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/018.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/543fbaf2de2d3c7aa4268d8ced51df3f-1.png"
+    },
+    {
+      "code": "19",
+      "nameJa": "ジンベエグロー(セミロング)",
+      "name": "ジンベエGlow (セミロング)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807223811",
+        "4525807223866",
+        "4525807223910"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/019.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/0480278b410bad79393ae2c5c875fc9d-1.png"
+    },
+    {
+      "code": "20",
+      "nameJa": "活めろうどグローベリー(セミロング)",
+      "name": "活めろうどGlow ベリー(セミロング)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180
+      ],
+      "jan": [
+        "4525807223828",
+        "4525807223873",
+        "4525807223927"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/020.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/0bd2556c0ce0d54beb999182c8271e9a-1.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/bambluz-jig-sakuramasu-special/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -26,11 +466,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-4fbfe994ea29"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluzjig_sakuramasu/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "専用仕様のフックを前後に搭載",
+      "pt": ""
+    },
+    {
+      "ja": "2type×10colorをラインナップ",
+      "pt": ""
+    },
+    {
+      "ja": "特徴的なボディシェイプ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "装いを新たに、白銀の桜を狙い撃つ。\n\n独自に開発されたサクラマス ジギング専用設計のフックを前後に搭載。サクラマス特有のジグにジャレつくあたりもフッキングに持ち込むために、コンタクト性能の高いストレートポイントを採用。 また、平打ちの箇所をシャンク部のみに絞ることで、身質の柔らかいサクラマス特有の身切れによるバラシを軽減します。\n\n潮が緩い時にもしっかり水を噛んでアクションする“SHORT”タイプ、潮抜けがよく、潮が早い時にも抜群の操作性を誇る“SEMILONG”タイプの2種類。また、カラーにもこだわり、グローとシルバーの明滅で食い気を誘う左右非対称カラーや、北日本のベイトとして名高いメロウド(オオナゴ)カラーなどを採用。\n\n片面が大きく張り出し、鋭いエッジを効かせた左右非対称ボディシェイプ。ジャークから素早くフォール姿勢へ移行し、一瞬止まったような浮遊感を演出。食わせの間を確保します。",
+    "pt": ""
   }
 }

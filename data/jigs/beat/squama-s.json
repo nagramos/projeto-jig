@@ -3,46 +3,161 @@
   "slug": "squama-s",
   "manufacturer": "beat",
   "name": "SQUAMA S",
-  "nameJa": null,
+  "nameJa": "スクエマショート",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 130,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 150,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2100
     },
     {
       "weightG": 170,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2300
     },
     {
       "weightG": 190,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2400
     },
     {
       "weightG": 220,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2650
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "カラー01",
+      "name": "Color 01",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        170,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/squama-s/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/squama-s-01.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "カラー02",
+      "name": "Color 02",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        170,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/squama-s/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/squama-s-02.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "カラー03",
+      "name": "Color 03",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        170,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/squama-s/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/squama-s-03.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "カラー04",
+      "name": "Color 04",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        170,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/squama-s/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/squama-s-04.webp"
+    },
+    {
+      "code": "05",
+      "nameJa": "カラー05",
+      "name": "Color 05",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        170,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/squama-s/005.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/squama-s-05.webp"
+    },
+    {
+      "code": "06",
+      "nameJa": "カラー06",
+      "name": "Color 06",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        170,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/squama-s/006.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/squama-s-06.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/squama-s/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -54,11 +169,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-0cf773ca10"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/146",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "水圧を味方にした食わせのフォールを実現\n\nSquama(スクエマ=ウロコ)という名の通り、ボディに規則正しくウロコ目が刻まれています。 このウロコ目がジャーク時にはボディ表面にかかる水圧を軽減(サメ肌効果)して、キレのよいスライドアクションを生み出します。 一方、スライドスライド後に水平姿勢に移行してフォールしはじめるとこのウロコ目が水をかむことにより沈下速度をスローにして魚に食わせる間を長く作り出して、バイトを誘発する時間も長くできます。 ショートモデルはスライド距離よりもテンポよくアクションさせたのち横向き姿勢でのステイを重視。ボディに厚みはありますが、シルエットがコンパクトなので低活性時にも威力を発揮します。 操作性に優れるジグなので、スピニングでもベイトでもタックルを問わず使うことができます。 また、前後4本にフックをセットしてもテーリングを起こしにくいバランスですので使い勝手がとてもよく、青物をはじめ根魚やマダイにもおすすめです。",
+    "pt": ""
   }
 }

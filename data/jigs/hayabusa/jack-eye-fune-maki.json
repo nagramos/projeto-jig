@@ -6,15 +6,180 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1650
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1760
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1870
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1980
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2090
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "リアル魚鱗ブルーイワシ網目夜光",
+      "name": "リアル魚鱗Blue Sardine 網目Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "jan": [
+        "4993722154570",
+        "4993722154624",
+        "4993722154679",
+        "4993722154723",
+        "4993722154778"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-fune-maki/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS401_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "リアル魚鱗ピンクイワシ網目夜光",
+      "name": "リアル魚鱗Pink Sardine 網目Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "jan": [
+        "4993722154587",
+        "4993722154631",
+        "4993722154686",
+        "4993722154730",
+        "4993722154785"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-fune-maki/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS401_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ケイムラブルピンイワシ",
+      "name": "Keimura (UV) Blue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "jan": [
+        "4993722154594",
+        "4993722154648",
+        "4993722154693",
+        "4993722154747",
+        "4993722154792"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-fune-maki/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS401_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラアカキン",
+      "name": "Keimura (UV) Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "jan": [
+        "4993722154600",
+        "4993722154655",
+        "4993722154709",
+        "4993722154754",
+        "4993722154808"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-fune-maki/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS401_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "フルシルバー",
+      "name": "Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "jan": [
+        "4993722154617",
+        "4993722154662",
+        "4993722154716",
+        "4993722154761",
+        "4993722154815"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-fune-maki/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS401_5.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-fune-maki/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "QgYSWDXpmK0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.hayabusa.co.jp/hayabusa/products/FS401/",
     "additional": [],
@@ -23,11 +188,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-76ad9ef6e9d8"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS401/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "鈎にホロシールを直貼りしたアピール重視のアシストフック。",
+      "pt": ""
+    },
+    {
+      "ja": "フラッシングと波動で青物はもちろん根魚など様々なターゲットを魅了。",
+      "pt": ""
+    },
+    {
+      "ja": "カラー1・2は網目夜光を採用。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ただ巻きで、ボディー後方を左右に振りながらターゲットにアピールするウォブンロールアクション!さらにブレードのフラッシングとひらひらフォールでフォール中もしっかりアピールします。",
+    "pt": ""
   }
 }

@@ -3,18 +3,263 @@
   "slug": "sabull-swim-metal",
   "manufacturer": "jackall",
   "name": "SABULL SWIM METAL",
-  "nameJa": null,
+  "nameJa": "SABULL SWIM METAL",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 25,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": 1540
+    },
+    {
+      "weightG": 35,
+      "lengthMm": 79,
+      "widthMm": null,
+      "priceJpy": 1595
+    },
+    {
+      "weightG": 45,
+      "lengthMm": 86,
+      "widthMm": null,
+      "priceJpy": 1650
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ヒラメロン",
+      "name": "ヒラメロン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "jan": [
+        "4525807310443",
+        "4525807310467",
+        "4525807310481"
+      ],
+      "image": "/images/jigs/jackall/sabull-swim-metal/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a8f727fea9b186acb720071b49bd7499-2.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "オールマットピンク",
+      "name": "オールMatte Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "jan": [
+        "4525807310450",
+        "4525807310474",
+        "4525807310498"
+      ],
+      "image": "/images/jigs/jackall/sabull-swim-metal/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/c8765593fd00a54399ce28d10754a3b6-1.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "jan": [
+        "4525807250381",
+        "4525807250466",
+        "4525807250541"
+      ],
+      "image": "/images/jigs/jackall/sabull-swim-metal/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2023/01/344182a9f71634cf5b77a3fba9c70d95.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "チャートゴールド",
+      "name": "Chartreuse Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "jan": [
+        "4525807250398",
+        "4525807250473",
+        "4525807250558"
+      ],
+      "image": "/images/jigs/jackall/sabull-swim-metal/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2023/01/ff7737ecd5a1c5523ee4d1e2b2b56efb.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "セクシーピンク",
+      "name": "セクシーPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "jan": [
+        "4525807250404",
+        "4525807250480",
+        "4525807250565"
+      ],
+      "image": "/images/jigs/jackall/sabull-swim-metal/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2023/01/a64a5418480f98eb7dafdc1ee9d58519.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "超ヒラメストライプ",
+      "name": "超ヒラメストライプ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "jan": [
+        "4525807250411",
+        "4525807250497",
+        "4525807250572"
+      ],
+      "image": "/images/jigs/jackall/sabull-swim-metal/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2023/01/0d419d9b8d2f47261b8dce54309c7b92.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "レッドベリーイワシ",
+      "name": "Red ベリーSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "jan": [
+        "4525807250428",
+        "4525807250503",
+        "4525807250589"
+      ],
+      "image": "/images/jigs/jackall/sabull-swim-metal/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2023/01/88c4b278dc51ce172417003c3aed4a9c.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "UVシロギス",
+      "name": "UVシロギス",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "jan": [
+        "4525807250435",
+        "4525807250510",
+        "4525807250596"
+      ],
+      "image": "/images/jigs/jackall/sabull-swim-metal/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2023/01/7bd75ffceb90a6f730b9932e481db664.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "ウロコグロー",
+      "name": "ウロコGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "jan": [
+        "4525807250442",
+        "4525807250527",
+        "4525807250602"
+      ],
+      "image": "/images/jigs/jackall/sabull-swim-metal/009.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2023/01/0ff325c71f7ae979a057d4f3581eb256.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "ブルピンキャンディ",
+      "name": "Blue-Pink Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "jan": [
+        "4525807250459",
+        "4525807250534",
+        "4525807250619"
+      ],
+      "image": "/images/jigs/jackall/sabull-swim-metal/010.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2023/01/6b59d28cb04b8791a5ff4fa1a03568fc.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/sabull-swim-metal/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "ROrgme6QxH8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "tGZCfgv4_4w",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/surf/sabull-swim-metal/",
     "additional": [],
@@ -23,11 +268,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-6a3bcc4d4e68"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/surf/sabull-swim-metal/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "未踏の沖で自然なアピール",
+      "pt": ""
+    },
+    {
+      "ja": "頭部のトサカ(スタビライザー)",
+      "pt": ""
+    },
+    {
+      "ja": "サーフ攻略のために",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ぶっ飛びナチュラルスイムメタルジグ\n\n100mOVERの飛距離が狙えるメタルジグでありながらも、シンペンのようなナチュラルなスイミング姿勢をキープ。暴れすぎず、違和感を持たせにくいアピールが可能です。 ※35gで計測 ROD:BRS106M+SURF PE:0.8号 LEADER:フロロ5号\n\n頭部に設置されたトサカは、ボディの頭部~背中側に発生する複雑な水流を安定させるスタビライザーの役割を果たす。ボディの暴れや横倒れを抑え、よりナチュラルなスイミング姿勢に貢献します。\n\n圧倒的な飛距離をもたらす後方重心設計。また、顎下のラインアイと低比重亜鉛素材により、リトリーブ時に適度に浮き上がり、遠浅サーフでも快適に使用できます。鉛よりも比重の小さい亜鉛ボディは、大きいシルエットによるアピールが可能です。",
+    "pt": ""
   }
 }

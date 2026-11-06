@@ -3,15 +3,142 @@
   "slug": "stay-real-color",
   "manufacturer": "shout",
   "name": "Stay Real Color",
-  "nameJa": null,
+  "nameJa": "ステイ リアルカラー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1550
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1650
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1950
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2200
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2500
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "26",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/stay-real-color/026.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/113SR_26-1.jpg"
+    },
+    {
+      "code": "27",
+      "nameJa": "サンマ",
+      "name": "サンマ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/stay-real-color/027.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/113SR_27-1.jpg"
+    },
+    {
+      "code": "68",
+      "nameJa": "キビナゴ",
+      "name": "Silver-Stripe Herring",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/stay-real-color/068.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/113SR_68-1.jpg"
+    },
+    {
+      "code": "109",
+      "nameJa": "アジ",
+      "name": "Horse Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/stay-real-color/109.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/113SR_109-1.jpg"
+    },
+    {
+      "code": "110",
+      "nameJa": "サバ",
+      "name": "Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/stay-real-color/110.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/113SR_110-1.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/stay-real-color/026.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +150,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-03ec8dacc31b"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/3617/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "シャウトを代表する定番ジグ「ステイ」のベイトフィッシュを模した【リアルカラー】モデル。\n\nベイトに対しセレクティブになった魚にも、違和感なく口を使わせるリアルカラー。 代表的なベイトフィッシュ(アジ・サバ・イワシ)に、シャローエリアでベイトとなり、キャスティングにも対応するサンマ・キビナゴの計5色をラインアップ。\n\nナチュラルなカラーは魚に対しプレッシャーを与えないため、ナーバスになった大型魚や同じポイントでの数釣りにも有効。",
+    "pt": ""
   }
 }

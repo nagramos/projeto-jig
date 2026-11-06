@@ -3,18 +3,124 @@
   "slug": "tg-squid",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "TG Squid",
-  "nameJa": null,
+  "nameJa": "TGスクイド",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "01 ピンクスクイッド",
+      "name": "Pink Squid (Front)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/tg-squid/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0120PINK20SQUID.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "02 茶スクイッド",
+      "name": "Brown Squid (Front)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/tg-squid/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0220BROWN20SQUID.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "05 クリアースクイッド",
+      "name": "Clear Squid (Front)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/tg-squid/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0520CLEAR20SQUID.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "06 グローリアルスクイッド",
+      "name": "Glow Real Squid (Front)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/tg-squid/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0620GLOW20REAL20SQUID.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "07 グロー赤イカ",
+      "name": "Glow Red Squid (Front)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/tg-squid/007.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0720GLOW20RED20SQUID.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "08 ブルーピンクラメ",
+      "name": "Blue Pink Glitter (Front)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/tg-squid/008.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0820BLUE20PINK20GLITTER.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/tg-squid/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "cai2ESHkxOY",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://bluing-hearts.com/2021/02/08/tg-squid/",
     "additional": [],
@@ -23,11 +129,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-95e1d910f7a1"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2021/02/08/tg-squid/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "The “TG Squid” fully utilizes its tungsten core. Packing 30 grams of weight in a compact body, the jig offers wide application by reacting actively to slow or fast retrieve, slow pitch or high pitch. That makes it a versatile weapon for shore (seabass, bluerunners...) or for off-shore application for super light jigging.",
+    "pt": ""
   }
 }

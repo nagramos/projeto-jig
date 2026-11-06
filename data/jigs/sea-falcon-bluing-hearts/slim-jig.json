@@ -3,15 +3,333 @@
   "slug": "slim-jig",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Slim Jig",
-  "nameJa": null,
+  "nameJa": "スリムジグ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ピンクバック",
+      "name": "Pink Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "アカキン",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラ シルバー",
+      "name": "Neon Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "セグロ",
+      "name": "Black Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "ピンク ゼブラグロー",
+      "name": "Pink Zebra-Stripe Glowing",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_6.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "レッドゴールド ゼブラグロー",
+      "name": "Red Gold Zebra-Stripe Glowing",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/007.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_7.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "シルバー ゼブラグロー",
+      "name": "Silver Zebra-Stripe Glowing",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/008.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_8.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/009.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_9.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "アカキン グローベリー",
+      "name": "Red Gold Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/010.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_10.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "オレンジ グローベリー",
+      "name": "Orange Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/011.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_11.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "コウナゴ",
+      "name": "Young Sand Lance",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/012.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_12.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "ゴールドピンク",
+      "name": "Gold Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/013.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_13.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "パールピンク",
+      "name": "Pearl Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/014.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slim_jig_14.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/slim-jig/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +341,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-be54b7ac426a"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2019/03/27/slim-jig/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スリムなベイトを偏食場合に有効なジグです。水平フォール、ダートアクションでアピールします。",
+    "pt": ""
   }
 }

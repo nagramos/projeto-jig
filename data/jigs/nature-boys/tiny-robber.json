@@ -6,12 +6,219 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 110,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2400
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2700
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "TR-01K",
+      "nameJa": "TR-01K",
+      "name": "TR-01K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tiny-robber/TR-01K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/TR-01K.jpg"
+    },
+    {
+      "code": "TR-02K",
+      "nameJa": "TR-02K",
+      "name": "TR-02K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tiny-robber/TR-02K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/TR-02K.jpg"
+    },
+    {
+      "code": "TR-03K",
+      "nameJa": "TR-03K",
+      "name": "TR-03K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tiny-robber/TR-03K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/TR-03K.jpg"
+    },
+    {
+      "code": "TR-04K",
+      "nameJa": "TR-04K",
+      "name": "TR-04K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tiny-robber/TR-04K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/TR-04K.jpg"
+    },
+    {
+      "code": "TR-05K",
+      "nameJa": "TR-05K",
+      "name": "TR-05K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tiny-robber/TR-05K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/TR-05K.jpg"
+    },
+    {
+      "code": "TR-06K",
+      "nameJa": "TR-06K",
+      "name": "TR-06K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tiny-robber/TR-06K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/TR-06K.jpg"
+    },
+    {
+      "code": "TR-07K",
+      "nameJa": "TR-07K",
+      "name": "TR-07K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tiny-robber/TR-07K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/TR-07K.jpg"
+    },
+    {
+      "code": "TR-08K",
+      "nameJa": "TR-08K",
+      "name": "TR-08K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tiny-robber/TR-08K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/TR-08K.jpg"
+    },
+    {
+      "code": "TR-09K",
+      "nameJa": "TR-09K",
+      "name": "TR-09K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tiny-robber/TR-09K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/TR-09K.jpg"
+    },
+    {
+      "code": "TR-10K",
+      "nameJa": "TR-10K",
+      "name": "TR-10K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tiny-robber/TR-10K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/TR-10K.jpg"
+    },
+    {
+      "code": "TR-SS22",
+      "nameJa": "TR-SS22",
+      "name": "TR-SS22",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        130,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tiny-robber/TR-SS22.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/TR-SS22.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/nature-boys/tiny-robber/TR-01K.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +230,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-nature-boys-e3f74702d9d9"
-    ]
+    ],
+    "reader": "nature-boys",
+    "url": "https://www.e-natureboys.com/lure/tiny-robber",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "鉄ジグ同クラス最小・最速フォール!リヤヘビー型ライトジグ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ジャークではあえて横を向かせず、ダートを抑えながらお尻を跳ね上げ、小刻みにレンジを刻む。フォールでは斜め上方を向いた状態でステイした瞬間、その体勢で沈下し、リアクションバイトを誘発。対象魚はフィッシュイーター全般。特にサクラマス、タチウオ、スズキに自信あり。小さいシルエットが有効な時やダートを嫌う状況下で、鉄ジグの新たな引き出しとなること間違いなし!",
+    "pt": ""
   }
 }

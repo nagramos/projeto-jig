@@ -3,17 +3,223 @@
   "slug": "general",
   "manufacturer": "shout",
   "name": "GENERAL",
-  "nameJa": null,
+  "nameJa": "ジェネラル",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2150
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2600
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3000
+    }
+  ],
   "variants": [
     "General +AH"
   ],
-  "colors": [],
+  "colors": [
+    {
+      "code": "18",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/general/018.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/001GL-0.jpg"
+    },
+    {
+      "code": "22",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/general/022.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/001GL-4.jpg"
+    },
+    {
+      "code": "24",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/general/024.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/001GL-5.jpg"
+    },
+    {
+      "code": "32",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/general/032.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/001GL-6.jpg"
+    },
+    {
+      "code": "35",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/general/035.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/001GL-7.jpg"
+    },
+    {
+      "code": "50",
+      "nameJa": "ブルーピンクゼブラグロー",
+      "name": "Blue Pink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/general/050.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/001GL-8.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "レッドゴールドピンクゼブラ",
+      "name": "Red Gold Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/general/051.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/001GL-9.jpg"
+    },
+    {
+      "code": "61",
+      "nameJa": "シルバーホロ",
+      "name": "Silver Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/general/061.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/001GL-10.jpg"
+    },
+    {
+      "code": "165",
+      "nameJa": "ゼブラパープルグロー",
+      "name": "Zebra Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/general/165.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/001GL-11.jpg"
+    },
+    {
+      "code": "166",
+      "nameJa": "エッジパープルグロー",
+      "name": "Edge Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/general/166.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/001GL-12.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/general/018.webp",
     "gallery": []
   },
   "videos": [],
@@ -25,11 +231,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-38ca758d7c6c"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/14670/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "全てのジグの基本となるアクション要素を研ぎ出した、これがまさしく「王道ジグの破壊力」。 あらゆる状況下で喰わせるチカラを持ち、パイロットジグとしても最適な一本。\n\nスペシャリスト集団、シャウトのジグシリーズに新たに誕生したジェネラリスト、それがジェネラル。 条件やメソッドを選ばず使いやすいジグが欲しい。難しい状況下でもジグの選択に悩みたくない。そんな想いからこのジグは生まれた。 例えば、強風下のドテラ流しや2枚潮...そんな状況下では、ラインスラッグを出してジグをダートさせることは困難。 左右対称形状で立ち上がりの良いジェネラルは、ラインテンションのかかった状態でもきれいなスイミングを見せる。 また、すぐに使えるアシストフック付きも用意。 フックに迷ったら、まずはこちらを使ってみて欲しい。 ジェネラルは、誰もが簡単に使えて使い手もメソッドも海況も選ばない。 幅広い対応力を見せる、それがジェネラリスト。",
+    "pt": ""
   }
 }

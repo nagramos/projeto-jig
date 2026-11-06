@@ -6,15 +6,607 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 185,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "255",
+      "nameJa": "BKSEL・PGDPPM ロメオ",
+      "name": "BKSEL・PGDPPM ロメオ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "256",
+      "nameJa": "BKSEL・PO キャロット",
+      "name": "BKSEL・PO キャロット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "257",
+      "nameJa": "CHSEL・GD エネル",
+      "name": "CHSEL・GD エネル",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "258",
+      "nameJa": "PSEL・SK ドフィー",
+      "name": "PSEL・SK ドフィー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "282",
+      "nameJa": "BPSPML25",
+      "name": "BPSPML25",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        160
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "283",
+      "nameJa": "GGDPML25",
+      "name": "GGDPML25",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        160
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "284",
+      "nameJa": "CHXSP・ZL",
+      "name": "CHXSP・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        160
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "285",
+      "nameJa": "ZP・PL",
+      "name": "ZP・PL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        160
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "286",
+      "nameJa": "BKHPDSP・GD",
+      "name": "BKHPDSP・GD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        160
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "287",
+      "nameJa": "RGD・KZRGD",
+      "name": "RGD・KZRGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        160,
+        185
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "288",
+      "nameJa": "GGD・ZL",
+      "name": "GGD・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        160,
+        185
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "298",
+      "nameJa": "RGDZDSP",
+      "name": "RGDZDSP",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        160,
+        185
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "290",
+      "nameJa": "GGDZDSP",
+      "name": "GGDZDSP",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        160,
+        185
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "152",
+      "nameJa": "LHSPML グローヘッドパーマーク",
+      "name": "LHSPML Glow Head パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/152.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/sakura_152.jpg"
+    },
+    {
+      "code": "153",
+      "nameJa": "BPSPML ブルピンパーマーク",
+      "name": "BPSPML Blue-Pink パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/153.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/sakura_153.jpg"
+    },
+    {
+      "code": "154",
+      "nameJa": "GGDBKPML グリキンブラックパーマーク",
+      "name": "GGDBKPML グリキンBlack パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/154.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/sakura_154ggdbkpml%E3%82%B5%E3%82%AF%E3%83%A9_154.jpg"
+    },
+    {
+      "code": "155",
+      "nameJa": "RGDBKPML アカキンブラックパーマーク",
+      "name": "RGDBKPML Red-Gold Black パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/155.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/sakura_155_rgdbkpml.jpg"
+    },
+    {
+      "code": "156",
+      "nameJa": "VPML/GDPML パープルパーマーク・ゴールド",
+      "name": "VPML/GDPML Purple パーマーク・Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/156.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/sakura_156.jpg"
+    },
+    {
+      "code": "157",
+      "nameJa": "BKPML/GDPML ブラックパーマーク・ゴールド",
+      "name": "BKPML/GDPML Black パーマーク・Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/157.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/sakura_157.jpg"
+    },
+    {
+      "code": "158",
+      "nameJa": "PPML/LPML ドピンクパーマーク・グロー",
+      "name": "PPML/LPML ドPink パーマーク・Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/158.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/sakura_158.jpg"
+    },
+    {
+      "code": "192",
+      "nameJa": "GGDPML グリキンパーマーク",
+      "name": "GGDPML グリキンパーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/192.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/09/192.GGDPML.jpg"
+    },
+    {
+      "code": "193",
+      "nameJa": "KBOPM ケイムラブルーオレンジパーマーク",
+      "name": "KBOPM Keimura (UV) Blue Orange パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/193.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/09/193.KBOPM_.jpg"
+    },
+    {
+      "code": "194",
+      "nameJa": "CHRML チャートレッドパーマーク",
+      "name": "CHRML Chartreuse Red パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/194.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/09/194.CHRPML.jpg"
+    },
+    {
+      "code": "195",
+      "nameJa": "OCHPML オレンジチャートパーマーク",
+      "name": "OCHPML Orange Chartreuse パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/195.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/09/195.OCHPML.jpg"
+    },
+    {
+      "code": "218",
+      "nameJa": "SKBPL サクラブラックピンクグロー",
+      "name": "SKBPL サクラBlack Pink Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/218.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/12/218.SKBPL_.jpg"
+    },
+    {
+      "code": "219",
+      "nameJa": "BPCH ブルピンチャート",
+      "name": "BPCH Blue-Pink Chartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/219.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/12/219.BPCH_.jpg"
+    },
+    {
+      "code": "220",
+      "nameJa": "PPHG パステルピンクハートゴールド",
+      "name": "PPHG パステルPink ハートGold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/220.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/12/220.PPHG_.jpg"
+    },
+    {
+      "code": "221",
+      "nameJa": "CHLHPPM チャートヘッドグローピンクパーマーク",
+      "name": "CHLHPPM Chartreuse Head Glow Pink パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/221.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/12/221.CHLPPM.jpg"
+    },
+    {
+      "code": "237",
+      "nameJa": "ONGKPM オオナゴケイムラパーマーク",
+      "name": "ONGKPM オオナゴKeimura (UV) パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/237.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/10/AG_237.ONGKPM.jpg"
+    },
+    {
+      "code": "238",
+      "nameJa": "VGBRKPM パープルブラウンケイムラパーマーク",
+      "name": "VGBRKPM Purple Brown Keimura (UV) パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/238.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/10/AG_238.VGBRKPM.jpg"
+    },
+    {
+      "code": "239",
+      "nameJa": "CGKPM クリアグリーンケイムラパーマーク",
+      "name": "CGKPM Clear Green Keimura (UV) パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/239.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/10/AG_239.CGKPM_.jpg"
+    },
+    {
+      "code": "31",
+      "nameJa": "PGDKPM ピンクゴールドケイムラパーマーク",
+      "name": "PGDKPM Pink Gold Keimura (UV) パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/031.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/10/AG_31.PGDKPM.jpg"
+    },
+    {
+      "code": "240",
+      "nameJa": "PCHSKPM パールチャートケイムラパーマーク",
+      "name": "PCHSKPM Pearl Chartreuse Keimura (UV) パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/240.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/10/AG_240.PCSKPM.jpg"
+    },
+    {
+      "code": "241",
+      "nameJa": "CRGKPM クラッシュグリーンケイムラパーマーク",
+      "name": "CRGKPM クラッシュGreen Keimura (UV) パーマーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        185
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/241.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/10/AG_241.CRGKPM.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/scramble-agraam-sakuramasu-edition/152.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "8l0ahkPZgu0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/scramble-agraam-sakuramasu-edition-2024/",
     "additional": [],
@@ -23,11 +615,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-a440a57a6dcd"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/scramble-agraam-sakuramasu-edition-2024/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "アグラームは弱リアバランスから繰り出されるダート&ウォブリングフォールが特徴的で、浅棚にいるサクラマスには平打ちしない小刻みなウォブリングフォールが効く。 ショートピッチジャークにおいてジグをロッドのテイップ部で弾くように動かし大きく飛ばさずに、規則正しく小さく断続的にダートさせ、フォールを少なめで上に上にあげてくるイメージで動かす事で釣果に繋げる。 また強いジャーク時にはジグがスライドしその後ウォブリングフォールとなる。一定層を狙うサクラマスジギングにおいて強弱双方のアクションでの攻略が可能のメタルジグだ。",
+    "pt": ""
   }
 }

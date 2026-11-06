@@ -6,15 +6,167 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーブルー",
+      "name": "Blue Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus/001.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_8-35g_metalshalldus_01_w500px_h124px.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "ケイムラマイワシ",
+      "name": "Keimura (UV) Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus/003.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_8-35g_metalshalldus_03_w500px_h124px.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus/005.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_8-35g_metalshalldus_05_w500px_h124px.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus/007.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_8-35g_metalshalldus_07_w500px_h124px.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "レッドシーガ",
+      "name": "Red シーガ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus/012.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_8-35g_metalshalldus_12_w500px_h124px.png"
+    },
+    {
+      "code": "17",
+      "nameJa": "イガイブラック",
+      "name": "イガイBlack",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus/017.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_8-35g_metalshalldus_17_w500px_h124px.png"
+    },
+    {
+      "code": "27",
+      "nameJa": "エクストリームキャロット",
+      "name": "エクストリームキャロット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus/027.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_8-35g_metalshalldus_27_w500px_h124px.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "羽田アンチョベータ",
+      "name": "羽田アンチョベータ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus/008.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_8-35g_metalshalldus_ha02_w500px_h124px.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "フルシルバー(UV)",
+      "name": "Full Silver (UV)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus/009.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_8-35g_metalshalldus_osuv02_w500px_h124px.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "メタルシャルダスを使ってショアから狙う回遊魚ゲーム",
+      "name": "メタルシャルダスを使ってショアから狙う回遊魚ゲーム",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus/010.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/shalldus/metal/8-35g/choka/metalshalldus835_pr02.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "メタルシャルダス(サーフカスタム)",
+      "name": "メタルシャルダス(サーフカスタム)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/metal-shalldus/011.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_shalldus_metal_Surf%20Custom_SurfCustom_bn01_w274px_h206px.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/blueblue/metal-shalldus/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "wDtrDlhFFh8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.bluebluefishing.com/item/detail/003633/",
     "additional": [],
@@ -23,11 +175,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-blueblue-f6f275d81e20"
-    ]
+    ],
+    "reader": "blueblue",
+    "url": "https://www.bluebluefishing.com/item/detail/003633/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

@@ -3,15 +3,171 @@
   "slug": "s-impact",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "S Impact",
-  "nameJa": null,
+  "nameJa": "Sインパクト",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/s-impact/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/s_impact_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ピンクバック",
+      "name": "Pink Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/s-impact/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/s_impact_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/s-impact/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/s_impact_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラシルバー",
+      "name": "Neon Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/s-impact/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/s_impact_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "ブラックアワビ風ホログローヘッド",
+      "name": "Black Abalone Holo Glowing Head",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/s-impact/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/s_impact_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "イナズマグローシルバー",
+      "name": "Lightning Glowing Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/s-impact/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/s_impact_6.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "ゴールドイナズマグリーン",
+      "name": "Gold Lightning Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/s-impact/007.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/s_impact_7.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "オレンジピンクイナズマグロー",
+      "name": "Lightning Glowing Orange Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/s-impact/008.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/s_impact_8.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/s-impact/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +179,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-bec040434337"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2019/03/27/s-impact/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ロングフォール、ロングリフトに特化したS字ジグ。ヒラヒラフォール、ジャーク時にはS字スプーン形状により、イレギュラーなダートを演出します。",
+    "pt": ""
   }
 }

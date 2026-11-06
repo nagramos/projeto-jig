@@ -6,133 +6,139 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 1.2,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 700
     },
     {
       "weightG": 2,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 700
     },
     {
       "weightG": 3,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 790
     },
     {
       "weightG": 5,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 790
     },
     {
       "weightG": 7,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 20,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 30,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 40,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 50,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 60,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 80,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 100,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 120,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 150,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 180,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 210,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 260,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 320,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 380,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
-    },
-    {
-      "weightG": 460,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 790
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "グローシラス",
+      "name": "Glow Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.2,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal/001.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2020/05/umi_2020nekometal_clr001.jpg"
+    },
+    {
+      "code": "5",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.2,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal/005.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2020/05/umi_2020nekometal_clr005.jpg"
+    },
+    {
+      "code": "8",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.2,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal/008.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2020/05/umi_2020nekometal_clr008.jpg"
+    },
+    {
+      "code": "18",
+      "nameJa": "金銀パープル",
+      "name": "Gold Silver Purple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.2,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal/018.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2020/05/umi_2020nekometal_clr018.jpg"
+    },
+    {
+      "code": "22",
+      "nameJa": "イワシグロー",
+      "name": "Sardine Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        1.2,
+        2,
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal/022.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2021/12/umi_2020nekometal7g_clr022.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/issei/neko-metal/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -148,11 +154,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-issei-949d54914a"
-    ]
+    ],
+    "reader": "issei",
+    "url": "https://issei.tv/umitaro/49504.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

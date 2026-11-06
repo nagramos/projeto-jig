@@ -6,12 +6,110 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 130,
+      "lengthMm": 82,
+      "widthMm": null,
+      "priceJpy": 3900
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ゴールドオレンジ",
+      "name": "Gold Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/wolfram/001.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15713003/15713003_03.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "ゴールドグリーン",
+      "name": "Gold Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/wolfram/002.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15713004/15713004_03.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "サーベルシルバー",
+      "name": "サーベルSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/wolfram/003.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15713005/15713005_03.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/wolfram/004.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15713011/15713011_03.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "シルバーピンクイワシ",
+      "name": "Silver Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/wolfram/005.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15713018/15713018_03.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "イカナゴ",
+      "name": "Sand Lance",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/wolfram/006.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15713019/15713019_03.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/evergreen/wolfram/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +121,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-evergreen-66f9fc840036"
-    ]
+    ],
+    "reader": "evergreen",
+    "url": "https://www.evergreen-fishing.com/goods_list/Wolfram.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ジギングという釣りにおいて、メタルジグを落として、巻き上げる行程の半分を占めるフォーリング。タングステンジグ「ウルフラム」は、ありえない速さのフォーリングで今までにないアプローチが可能です。 また、ジャークとジャークの間の一瞬のフォーリングで、あたかも鋭くジャークしたかの様な切れのあるフォールアクションを引き起こし、リアクションバイトを誘います。ジャーク時のアクションを犠牲にすることなく、とことん小さなシルエットにデザイン。 「ウルフラム」は今までとは次元の違うジギングを可能にします。",
+    "pt": ""
   }
 }

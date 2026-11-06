@@ -3,34 +3,86 @@
   "slug": "squama-d",
   "manufacturer": "beat",
   "name": "SQUAMA D",
-  "nameJa": null,
+  "nameJa": "スクエマディープ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 280,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2900
     },
     {
       "weightG": 330,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3200
     },
     {
       "weightG": 360,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3300
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "カラー01",
+      "name": "Color 01",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        280,
+        330,
+        360
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/squama-d/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/squama-d-01.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "カラー02",
+      "name": "Color 02",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        280,
+        330,
+        360
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/squama-d/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/squama-d-02.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "カラー03",
+      "name": "Color 03",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        280,
+        330,
+        360
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/squama-d/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/squama-d-03.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/squama-d/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -42,11 +94,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-784757996a"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/158",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ディープエリア専用設計 のスクエマ\n\nスクエマDの開発コンセプトは深いレンジでより軽く軽快に操れるジグ。Squama(スクエマ=ウロコ)は名前の通りボディに規則正しくウロコ目を刻むことにより水圧を味方に。 ジャーク時にはサメ肌効果により水圧の掛かるボディー表面の摩擦が軽減。 一方ひと度ジグ本体がスライドから水平姿勢に入りフォールを始めると表面増加によりジグの沈下速度は遅くなりバイトを誘発する時間もそれに伴います。 スクエマDのテストではジグを操るのには不利な太いPEラインを使用してのディープレンジの大型カンパチ狙いでいかにアングラーへの負担を軽減し、いかにディープレンジでも確実にキレのある動きを出せるか?度重なるテストを繰り返し出来上がったボディ形状はスクエマシリーズで最もファットでコンパクトなボディ形状でした。勿論スローピッチジグメーカーbeatでは前後2×2の4本針でもテーリングを起こしにくい本体バランスも考慮しており細い糸を使用する近海での中深海でもその効果は顕著です。",
+    "pt": ""
   }
 }

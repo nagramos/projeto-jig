@@ -3,18 +3,323 @@
   "slug": "hexer-b",
   "manufacturer": "palms",
   "name": "HEXER B",
-  "nameJa": null,
+  "nameJa": "ヘキサー B",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": 65,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 72,
+      "widthMm": null,
+      "priceJpy": 1050
+    },
+    {
+      "weightG": 50,
+      "lengthMm": 77,
+      "widthMm": null,
+      "priceJpy": 1100
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "AL-219",
+      "nameJa": "UVミミックイワシ",
+      "name": "UVミミックSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/AL-219.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/al-219.jpg"
+    },
+    {
+      "code": "AL-220",
+      "nameJa": "UVミミックグロー",
+      "name": "UVミミックGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/AL-220.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/al-220.jpg"
+    },
+    {
+      "code": "AL-405",
+      "nameJa": "マジックパープル",
+      "name": "マジックPurple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/AL-405.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/al-405.jpg"
+    },
+    {
+      "code": "G-04",
+      "nameJa": "グローピンク",
+      "name": "Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/G-04.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/g-04.jpg"
+    },
+    {
+      "code": "H-221",
+      "nameJa": "UVミミックチャート",
+      "name": "UVミミックChartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/H-221.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/h-221.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "UVシルバー",
+      "name": "UV Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/006.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/h-309.jpg"
+    },
+    {
+      "code": "H-406",
+      "nameJa": "UVアカキン",
+      "name": "UV Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/H-406.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/h-406.jpg"
+    },
+    {
+      "code": "H-407",
+      "nameJa": "UVゴールドグリーン",
+      "name": "UV Gold Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/H-407.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/h-407.jpg"
+    },
+    {
+      "code": "H-408",
+      "nameJa": "スーパーチャート",
+      "name": "スーパーChartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/H-408.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/h-408.jpg"
+    },
+    {
+      "code": "H-409",
+      "nameJa": "タフピンク",
+      "name": "タフPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/H-409.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/h-409.jpg"
+    },
+    {
+      "code": "H-410",
+      "nameJa": "UVブルーピンクイワシ",
+      "name": "UV Blue Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/H-410.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/h-410.jpg"
+    },
+    {
+      "code": "WP-222",
+      "nameJa": "UVゼブラブルーピンク",
+      "name": "UV Zebra Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/WP-222.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/wp-222.jpg"
+    },
+    {
+      "code": "WP-223",
+      "nameJa": "UVゼブラグロー",
+      "name": "UV Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/hexer-b/WP-223.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/hexer-b/color/wp-223.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/hexer-b/AL-219.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "0jEzxNXT_P8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "j4L0S6buLkI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "xzIgGi4pwBI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "BgbUXbvwWC4",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "nf1sQ8fuSB8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "NIJfkHOgzaQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "OEkxCr9o7qc",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "Ap3vel_e4PI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "sAcjKlq_mUs",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=hexer-b",
     "additional": [],
@@ -23,11 +328,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-26fb5031c930"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=hexer-b",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "強い波動のコロラドブレード",
+      "pt": ""
+    },
+    {
+      "ja": "やや後方のウエイトバランス",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "各地に広がりを見せるブレードジグを使用する全ジギングゲームに、「ヘキサーハーセン」をブレードチューン&専用カラーを身に纏った「ヘキサーB」。 ハーセン譲りの安定した飛行姿勢や素早いフォールはそのままに、ただ巻きでブレードが回転し、コンパクトなシルエットがターゲットのバイトを誘発。太軸のシングルフック装着により大型狙いも安心。高速巻きにも対応することで、巻き速度のコントロールによる更なるアピールも可能。ショア、オフショア問わず、魚種も問わず、様々なターゲットに向けて使える事が「ヘキサー B」の魅力です。",
+    "pt": ""
   }
 }

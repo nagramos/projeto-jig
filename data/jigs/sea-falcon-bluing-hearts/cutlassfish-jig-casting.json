@@ -3,15 +3,154 @@
   "slug": "cutlassfish-jig-casting",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Cutlassfish Jig Casting",
-  "nameJa": null,
+  "nameJa": "まんま太刀魚",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 55,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "01 ミラーホロ",
+      "name": "Mirror Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        55
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-jig-casting/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0120Morror20Holo.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "02 クラッシュホロGB",
+      "name": "Crash Holo Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        55
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-jig-casting/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0220Crash20Holo20Glowing20Belly.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "03 オニカマス",
+      "name": "Barracuda",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        55
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-jig-casting/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0320Barracuda.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "04 カマス",
+      "name": "Camas",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        55
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-jig-casting/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0420Camas.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "05 イワシGB",
+      "name": "Sardine Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        55
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-jig-casting/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0520Sardine20Glowing20Belly.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "06 ピンクイワシGB",
+      "name": "Pink Sardine Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        55
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-jig-casting/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0620Pink20Sardine20Glowing20Belly.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "07 コウナゴ",
+      "name": "Sand Lance",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        55
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-jig-casting/007.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0720Sand20Lance.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/cutlassfish-jig-casting/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +162,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-225d72d6ed09"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2021/02/08/cutlassfish-jig-casting/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "Balanced​",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "A casting version of our iconic “Real Cutlassfish”, “Cutlassfish Jig Casting” comes equipped with wire assist hook, so that the jig is applicable also for target with sharp tooth as well as larger fish.",
+    "pt": ""
   }
 }

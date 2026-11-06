@@ -3,15 +3,131 @@
   "slug": "lance-real-color",
   "manufacturer": "shout",
   "name": "Lance Real Color",
-  "nameJa": null,
+  "nameJa": "ランス リアルカラー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2200
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2600
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "27",
+      "nameJa": "サンマ",
+      "name": "サンマ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-real-color/027.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/176LR_27.jpg"
+    },
+    {
+      "code": "68",
+      "nameJa": "キビナゴ",
+      "name": "Silver-Stripe Herring",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-real-color/068.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/176LR_68.jpg"
+    },
+    {
+      "code": "110",
+      "nameJa": "サバ",
+      "name": "Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-real-color/110.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/176LR_110.jpg"
+    },
+    {
+      "code": "131",
+      "nameJa": "イカ",
+      "name": "イカ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-real-color/131.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/176LR_131.jpg"
+    },
+    {
+      "code": "132",
+      "nameJa": "イカナゴ",
+      "name": "Sand Lance",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-real-color/132.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/176LR_132.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/lance-real-color/027.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +139,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-1b65e9d43e21"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/4061/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ベイトに対してセレクティブになった魚に捕食スイッチを入れさせる有効な手段のひとつがリアルカラー。\n\nランスの突き進む逃げ惑うようなアクションに、リアルなカラーリングが合わされば、それはもう生命感溢れる小魚そのもの。\n\nスレきったターゲットを翻弄し、駆り立て、違和感なく喰わせる。ナーバスになった大型魚にも有効。",
+    "pt": ""
   }
 }

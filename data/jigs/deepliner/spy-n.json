@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -156,8 +156,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/spy-n/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/spy-n/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -168,11 +170,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-034908782915"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/spy-n.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ロングスライド",
+      "pt": ""
+    },
+    {
+      "ja": "ロングスパイラルダート",
+      "pt": ""
+    },
+    {
+      "ja": "バイブレーション",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "潮流もベイトフィッシュの反応も申し分ないにもかかわらず、なぜかジグには全く反応を示さない、そんな時にこそ真価を発揮する。室戸沖の船上で誰もがノーフィッシュの中、幾度も10kg以上のカンパチをヒットさせたプロトモデルをついに製品化。SPYのフォール特性を維持しつつ引き重りをさせてより軽快にチューニング。比較的流れのある場所で、遊泳力がありかつ中型以上のマグロ、カンパチ、マハタなどのターゲットに。",
+    "pt": ""
   }
 }

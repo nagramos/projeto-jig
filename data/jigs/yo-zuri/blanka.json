@@ -6,31 +6,134 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 18,
-      "lengthMm": null,
+      "lengthMm": 50,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 28,
-      "lengthMm": null,
+      "lengthMm": 65,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 40,
-      "lengthMm": null,
+      "lengthMm": 75,
       "widthMm": null,
       "priceJpy": null
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "C2",
+      "name": "C2",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka/001.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698049065cYSeFVZkyUrTqstB.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "C3",
+      "name": "C3",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka/002.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698049069fYARMGJTzcpPrvtu.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "C5",
+      "name": "C5",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka/003.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698049073K2536ZWk8tFXnMwS.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "CLIW",
+      "name": "CLIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka/004.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698049077nvc6rJAjZk7QF53w.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "GR",
+      "name": "GR",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka/005.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698049080Ky4rG7Um8gj9VPwR.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "IW",
+      "name": "IW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka/006.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698049083YAy0hxZmbcdDgRq8.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/yo-zuri/blanka/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -42,11 +145,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-yo-zuri-523f04ae20eb"
-    ]
+    ],
+    "reader": "yo-zuri",
+    "url": "https://www.duel.co.jp/products/detail.php?pid=327",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

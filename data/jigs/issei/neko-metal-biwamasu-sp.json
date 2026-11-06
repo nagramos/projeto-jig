@@ -6,31 +6,66 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 40,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1170
     },
     {
       "weightG": 50,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1200
     },
     {
       "weightG": 60,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1250
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "46",
+      "nameJa": "ピンクドットグロー",
+      "name": "Pink ドットGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal-biwamasu-sp/046.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2023/04/bb7cc1c873cb2dde5c38f6b8459ff7b1.jpg"
+    },
+    {
+      "code": "48",
+      "nameJa": "ゴールドグローゼブラ",
+      "name": "Gold Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal-biwamasu-sp/048.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2023/04/bca1e9d91eab5092193ddfc6f719d438.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/issei/neko-metal-biwamasu-sp/046.webp",
     "gallery": []
   },
   "videos": [],
@@ -42,11 +77,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-issei-596174d05d"
-    ]
+    ],
+    "reader": "issei",
+    "url": "https://issei.tv/umitaro/59448.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "※ビワマス釣りはレギュレーションにより、フックはシングルフック1本仕様と決まっておりますのでご注意ください",
+    "pt": ""
   }
 }

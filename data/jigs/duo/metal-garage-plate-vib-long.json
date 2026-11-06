@@ -6,15 +6,213 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "PHA0001",
+      "nameJa": "レッドヘッドホロ",
+      "name": "Red Head Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/PHA0001.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/MG_PLATE-VIBLONG_PHA0001.jpg"
+    },
+    {
+      "code": "PHA0034",
+      "nameJa": "サヨリ",
+      "name": "サヨリ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/PHA0034.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/MG_PLATE-VIBLONG_PHA0034.jpg"
+    },
+    {
+      "code": "PHA0094",
+      "nameJa": "チゴモリイワシ",
+      "name": "チゴモリSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/PHA0094.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/MG_PLATE-VIBLONG_PHA0094.jpg"
+    },
+    {
+      "code": "PHA0278",
+      "nameJa": "ブルーバックキャンディー",
+      "name": "Blue バックCandy ー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/PHA0278.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/MG_PLATE-VIBLONG_PHA0278.jpg"
+    },
+    {
+      "code": "PMA0027",
+      "nameJa": "コノシロ",
+      "name": "コノシロ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/PMA0027.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/MG_PLATE-VIBLONG_PMA0027.jpg"
+    },
+    {
+      "code": "PPA0063",
+      "nameJa": "ヒラメゴールド",
+      "name": "ヒGlitter Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/PPA0063.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/MG_PLATE-VIBLONG_PPA0063.jpg"
+    },
+    {
+      "code": "PXA0471",
+      "nameJa": "ピンクキャンディ",
+      "name": "Pink Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/PXA0471.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/MG_PLATE-VIBLONG_PXA0471.jpg"
+    },
+    {
+      "code": "ACC0016",
+      "nameJa": "マットピンク",
+      "name": "Matte Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/ACC0016.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/MG_PLATE-VIBLONG_ACC0016.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "ビギナーからベテランまで多大な支持を得た「プレートバイブ」に「ロング」モデルが登場!",
+      "name": "ビギナーからベテランまで多大な支持を得た「プレートバイブ」に「ロング」モデルが登場!",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/009.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/long_img2.jpg"
+    },
+    {
+      "code": "PPA0289",
+      "nameJa": "チャートバックキャンディー",
+      "name": "Chartreuse バックCandy ー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/PPA0289.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/body_images/1751333689/PLATEVIBLONG_4.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "筑後川終盤戦もランカー連発!",
+      "name": "筑後川終盤戦もランカー連発!",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/011.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/staff-reports/thumbnail_images/1784636514/IMG_3627.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "筑後川にはプレートバイブロング!",
+      "name": "筑後川にはプレートバイブロング!",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/012.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/staff-reports/thumbnail_images/1750828516/S__13770777.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "Metal Garage PLATE-VIB",
+      "name": "Metal Garage PLATE-VIB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/013.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_plate-vib.jpg"
+    },
+    {
+      "code": "14",
+      "nameJa": "Metal Garage PLATE-JIG",
+      "name": "Metal Garage PLATE-JIG",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/metal-garage-plate-vib-long/014.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/MG_plate-jig-1.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/duo/metal-garage-plate-vib-long/PHA0001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "M3RSUoZ01DU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "DUdURUNx7B8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.duo-inc.co.jp/product/57",
     "additional": [],
@@ -23,11 +221,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "duo-57"
-    ]
+    ],
+    "reader": "duo",
+    "url": "https://www.duo-inc.co.jp/product/57",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

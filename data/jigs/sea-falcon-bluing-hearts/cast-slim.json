@@ -3,15 +3,137 @@
   "slug": "cast-slim",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Cast Slim",
-  "nameJa": null,
+  "nameJa": "キャストスリム",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 35,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "マジョーラ イワシ",
+      "name": "Color-Shifting Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-slim/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_slim_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "セグロ",
+      "name": "Black Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-slim/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_slim_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-slim/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_slim_3-1.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-slim/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_slim_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "ケイムラ シルバー",
+      "name": "Neon Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-slim/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_slim_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "ケイムラ シラス",
+      "name": "Neon Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-slim/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_slim_6.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/cast-slim/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +145,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-f9cd2b06d87f"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2019/03/27/cast-slim/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "キャストジグのスリムバージョン。シラスなどベイトが小さい時に非常に有効です。",
+    "pt": ""
   }
 }

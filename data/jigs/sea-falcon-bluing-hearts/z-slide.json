@@ -3,15 +3,273 @@
   "slug": "z-slide",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Z Slide",
-  "nameJa": null,
+  "nameJa": "Zスライド",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 90,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 220,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        90,
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slide/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slide_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        90,
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slide/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slide_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        90,
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slide/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slide_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキン ゼブラグロー",
+      "name": "Red Gold Zebra-Stripe Glowing",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        90,
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slide/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slide_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "ピンク ゼブラグロー",
+      "name": "Pink Zebra-Stripe Glowing",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        90,
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slide/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slide_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "シルバー ゼブラグロー",
+      "name": "Silver Zebra-Stripe Glowing",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        90,
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slide/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slide_6.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "アカキン",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        90,
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slide/007.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slide_7.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "ピンク イワシ",
+      "name": "Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        90,
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slide/008.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slide_8.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "ケイムラ シルバー",
+      "name": "Neon Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        90,
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slide/009.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slide_9.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "シルバー プレーンホロ",
+      "name": "Silver Plane Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        90,
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slide/010.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slide_10.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "シルバー ウォーターウェーブホロ",
+      "name": "Silver Water-Wave Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        90,
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slide/011.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slide_11.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/z-slide/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +281,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-ae0d6c5a1bea"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2019/03/27/z-slide/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ショートピッチジャークではレスポンスのいいZアクション。ロングジャークでは幅広いアクションを演出。",
+    "pt": ""
   }
 }

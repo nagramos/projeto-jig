@@ -3,40 +3,167 @@
   "slug": "kick",
   "manufacturer": "beat",
   "name": "KICK",
-  "nameJa": null,
+  "nameJa": "キック",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 130,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 160,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2200
     },
     {
       "weightG": 180,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2350
     },
     {
       "weightG": 200,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2500
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "シルバー",
+      "name": "Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kick/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/02/kick-01.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "カラー02",
+      "name": "Color 02",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kick/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/02/kick-02.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "カラー03",
+      "name": "Color 03",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kick/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/02/kick-03.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "カラー04",
+      "name": "Color 04",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kick/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/02/kick-04.webp"
+    },
+    {
+      "code": "05",
+      "nameJa": "カラー05",
+      "name": "Color 05",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kick/005.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/02/kick-05.webp"
+    },
+    {
+      "code": "06",
+      "nameJa": "カラー06",
+      "name": "Color 06",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kick/006.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/02/kick-06.webp"
+    },
+    {
+      "code": "07",
+      "nameJa": "カラー07",
+      "name": "Color 07",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kick/007.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/02/kick-07.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/kick/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -48,11 +175,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-580c01b966"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/561",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スピニングタックル・ライトアクションのベイトタックルに特化したジグ\n\n薄型のボディの両面に凹凸のウロコ目加工を施しました。 薄型ボディによって水切れがよく、力のかけ具合へのレスポンスに優れているので、大小強弱のアクションを自在に生み出すことができます。 独自のウロコ目は、アクション後のステイからのフォールに大きく作用。ウロコ目が水を噛みながら生命感に溢れるヒラ打ちフォール。弱って沈むベイトフィッシュを演出します。 ドテラの釣りからスローピッチまで幅広く使うことができ、BOTH-Fに並ぶ万能型ジグです。",
+    "pt": ""
   }
 }

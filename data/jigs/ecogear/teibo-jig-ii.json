@@ -6,25 +6,170 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 14,
-      "lengthMm": null,
+      "lengthMm": 55,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 20,
-      "lengthMm": null,
+      "lengthMm": 63,
       "widthMm": null,
       "priceJpy": null
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アジチョンヘッド",
+      "name": "Horse MackerelチョンHead",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/teibo-jig-ii/001.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/index_jh_aji_chon_head.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "エコギアジグヘッド",
+      "name": "エコギHorse MackerelグHead",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/teibo-jig-ii/002.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/INDEX_ECOGEAR-JIG-HEAD.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "サーフヘッド",
+      "name": "サーフHead",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/teibo-jig-ii/003.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2021/07/index_surf_head.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "コールアップヘッド",
+      "name": "コールアップHead",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/teibo-jig-ii/004.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2025/12/INDEX_CALL-UP_HEAD.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "オーバルテンヤ",
+      "name": "オーバルテンヤ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/teibo-jig-ii/005.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/index_jh_oval_tenya.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "ダブルコバリ",
+      "name": "Double コバリ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/teibo-jig-ii/006.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/index_jh_double_kobari.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "堤防ジグII",
+      "name": "堤防ジグII",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/teibo-jig-ii/007.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/index_jh_teibo_jig_2.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "パワーオイル",
+      "name": "パワーオイル",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/teibo-jig-ii/008.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2020/11/index_jhac_power_oil-1.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "ポケットイン メバルセット",
+      "name": "ポケットイン メバルセット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/ecogear/teibo-jig-ii/009.webp",
+      "sourceImage": "https://ecogear.jp/wp/wp-content/uploads/2021/08/index_pocket_in_mebaru.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/ecogear/teibo-jig-ii/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -36,11 +181,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-ecogear-5761856c58"
-    ]
+    ],
+    "reader": "ecogear",
+    "url": "https://ecogear.jp/ecogear/teibo_jig_2/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "堤防からのキャスティングゲーム専用に開発された「堤防ジグII」。 ライトタックルでも良く飛び、ただ巻きするだけでテールを小刻みにプルプルと震わせ、小魚が逃げ惑うアクションを演出。重心を腹部においたセンターバランスでキラキラと輝きながら沈むスライドフォールも実現。さらにシャクった時のフック絡みも抑えています。トリプル+アシストフック標準装備でフッキングも高確率。堤防で遭遇するあらゆるルアー対象魚に効く本格仕様です。",
+    "pt": ""
   }
 }

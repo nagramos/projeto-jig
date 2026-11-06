@@ -3,73 +3,220 @@
   "slug": "kaeri",
   "manufacturer": "beat",
   "name": "KAERI",
-  "nameJa": null,
+  "nameJa": "カエリ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 40,
-      "lengthMm": null,
+      "lengthMm": 81.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1200
     },
     {
       "weightG": 60,
-      "lengthMm": null,
+      "lengthMm": 93.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1350
     },
     {
       "weightG": 80,
-      "lengthMm": null,
+      "lengthMm": 102.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1550
     },
     {
       "weightG": 100,
-      "lengthMm": null,
+      "lengthMm": 109,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1750
     },
     {
       "weightG": 120,
-      "lengthMm": null,
+      "lengthMm": 115.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1900
     },
     {
       "weightG": 135,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2050
     },
     {
       "weightG": 150,
-      "lengthMm": null,
+      "lengthMm": 135.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2100
     },
     {
       "weightG": 180,
-      "lengthMm": null,
+      "lengthMm": 146,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2350
     },
     {
       "weightG": 210,
-      "lengthMm": null,
+      "lengthMm": 152.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2575
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "#016 シルバー",
+      "name": "#016 Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        135,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kaeri/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/kaeri-03_25012.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "#017 UVマイワシ",
+      "name": "#017 UVSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        135,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kaeri/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/kaeri-01_2502.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "#018 ゼブラグロー",
+      "name": "#018 Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        135,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kaeri/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/kaeri-04_25012.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "#019 大橋レインボー",
+      "name": "#019 大橋Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        135,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kaeri/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/kaeri-06_2501.webp"
+    },
+    {
+      "code": "05",
+      "nameJa": "#020 さあや完熟バナナ",
+      "name": "#020 さあや完熟バナナ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        135,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kaeri/005.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/kaeri-02_2501.webp"
+    },
+    {
+      "code": "06",
+      "nameJa": "#021 村上シャッドイワシゴールド",
+      "name": "#021 村上シャッドSardine Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        120,
+        135,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/kaeri/006.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/kaeri-05_2501.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/kaeri/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "SXK_0vKVSY8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://beat-jig.com/product-item/510",
     "additional": [],
@@ -78,11 +225,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-72bb5e8d00"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/510",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ノンバックスライド&水平フォールで食わせる\n\nカタクチイワシの動きを再現し、微動だにしない水平フォールを実現したメタルジグ。 ジャーク時はウォブリングしながら左右へスライドしてクイックに横姿勢へと移行します。 その無駄のない動きはまさに逃げ惑うカタクチイワシ。ジャーク後のフォールではカエリ独特のバックスライドしない水平姿勢でフォール。これがターゲットの目には弱った食べごろのカタクチイワシに映ります。 スレ切って過度なアクションを即座に見切ってしまうターゲットにはこの水平フォールがとても効果的です。 ヒラマサ、ブリをはじめ、カンパチや大型の根魚と種々様々な魚へ対応してくれます。狙いのレンジでゆっくり大きくシャクって見せたのち、水平フォールで誘ってください。",
+    "pt": ""
   }
 }

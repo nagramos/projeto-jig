@@ -3,64 +3,197 @@
   "slug": "and-kai-sl",
   "manufacturer": "beat",
   "name": "&Kai-SL",
-  "nameJa": null,
+  "nameJa": "アンドカイ セミロング",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 130,
-      "lengthMm": null,
+      "lengthMm": 145,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 160,
-      "lengthMm": null,
+      "lengthMm": 152.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2200
     },
     {
       "weightG": 180,
-      "lengthMm": null,
+      "lengthMm": 156.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2350
     },
     {
       "weightG": 200,
-      "lengthMm": null,
+      "lengthMm": 163,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2650
     },
     {
       "weightG": 250,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2750
     },
     {
       "weightG": 300,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3100
     },
     {
       "weightG": 350,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3300
     },
     {
       "weightG": 400,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3400
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "#030 シルバー",
+      "name": "#030 Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-kai-sl/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-kai-sl-05_25012.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "#031 UVマイワシ",
+      "name": "#031 UVSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-kai-sl/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-kai-sl-01_25012.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "#032 ゼブラグロー",
+      "name": "#032 Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-kai-sl/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-kai-sl-06_25012.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "#033 大橋レインボー",
+      "name": "#033 大橋Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-kai-sl/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-kai-sl-02_25012.webp"
+    },
+    {
+      "code": "05",
+      "nameJa": "#034 さあや完熟バナナ",
+      "name": "#034 さあや完熟バナナ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-kai-sl/005.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-kai-sl-03_25012.webp"
+    },
+    {
+      "code": "06",
+      "nameJa": "#035 村上シャッドイワシゴールド",
+      "name": "#035 村上シャッドSardine Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        160,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-kai-sl/006.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-kai-sl-04_25012.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/and-kai-sl/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -72,11 +205,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-525038e304"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/481",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スローかつ大きなスライドが魚を誘う\n\n『アンドカイ』が持つ、軽くスローな力で横方向へスライドするアクションを強化したモデル。 長く肉厚なボディは余分な波動を除去してスライドしながらも水を強く押して周囲の魚へその存在をアピールします。 食い気がある魚を誘うのはもちろん、食い渋っている魚にもこの強いアピール力が補食スイッチを入れるきっかけとなります。 従来のセミロングジグのようにキビキビと動かすタイプではなく、ワンジャークごと丁寧にゆっくり行い、ジャークとジャークの合間にはインターバルを入れる「スロースライド」が基本アクションです。 ボトムのムツ系や根魚にもっとも効果的ですが、漁探に映っているが底に張り付いて口を使わない大型青物攻略にも最適です。",
+    "pt": ""
   }
 }

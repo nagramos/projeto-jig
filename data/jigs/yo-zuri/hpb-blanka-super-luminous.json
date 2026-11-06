@@ -6,31 +6,66 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 18,
-      "lengthMm": null,
+      "lengthMm": 50,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 28,
-      "lengthMm": null,
+      "lengthMm": 65,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 40,
-      "lengthMm": null,
+      "lengthMm": 75,
       "widthMm": null,
       "priceJpy": null
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "H2",
+      "name": "H2",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/hpb-blanka-super-luminous/001.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698051023DVwRtzSEh9fJcgjW.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "H3",
+      "name": "H3",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/hpb-blanka-super-luminous/002.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698051026fuiFQS0bGjDVdrke.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/yo-zuri/hpb-blanka-super-luminous/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -42,11 +77,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-yo-zuri-dbb44322dcfa"
-    ]
+    ],
+    "reader": "yo-zuri",
+    "url": "https://www.duel.co.jp/products/detail.php?pid=304",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

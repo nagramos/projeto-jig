@@ -3,18 +3,232 @@
   "slug": "sokoppa",
   "manufacturer": "megabass",
   "name": "SOKOPPA",
-  "nameJa": null,
+  "nameJa": "SOKOPPA",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 10,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 740
+    },
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 780
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 820
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 860
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "IWASHI",
+      "name": "Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/sokoppa/001.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_001_sokoppa_10g_iwashi.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "BLUE PINK",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/sokoppa/002.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_002_sokoppa_10g_blue_pink.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "AKAKIN",
+      "name": "Akakin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/sokoppa/003.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_003_sokoppa_10g_akakin.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "ORANGE GOLD",
+      "name": "Orange Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/sokoppa/004.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_004_sokoppa_10g_orange_gold.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "GREEN GOLD",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/sokoppa/005.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_005_sokoppa_10g_green_gold.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "PINK CANDY",
+      "name": "Pink Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/sokoppa/006.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_006_sokoppa_10g_pink_candy.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "GREEN CANDY",
+      "name": "Green Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/sokoppa/007.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_007_sokoppa_10g_green_candy.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "ALL PINK",
+      "name": "All Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/sokoppa/008.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_008_sokoppa_10g_all_pink.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "GLOW ZEBRA",
+      "name": "Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/sokoppa/009.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_009_sokoppa_10g_glow_zebra.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "RED GLOW ZEBRA",
+      "name": "Red Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/sokoppa/010.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_010_sokoppa_10g_red_glow_zebra.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/megabass/sokoppa/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "8bbYfJAuX6Q",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.megabass.co.jp/site/products/sokoppa/",
     "additional": [],
@@ -23,11 +237,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-megabass-44cce5d1dbc1"
-    ]
+    ],
+    "reader": "megabass",
+    "url": "https://www.megabass.co.jp/site/products/sokoppa/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "おまかせアイ Customization eyes",
+      "pt": ""
+    },
+    {
+      "ja": "ブレードフックシステム (PAT.P) BLADE HOOK SYSTEM (PAT.P)",
+      "pt": ""
+    },
+    {
+      "ja": "サイズ表 Size",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "世界中の海を席巻する大人気のマキッパシリーズの中でも、手軽に底釣りが楽しめる「ソコッパ」。 使い方は、あまりにも簡単。「底を取って巻くだけ」です。\n\nソコッパは、海底からあらゆる魚を惹き寄せる、ボトムの釣りに特化したメガバス独自のキャスティング・ブレードベイトです。立ち上がりに優れた低重心ボディと背中に装着されたブレードフックは、根掛かりを徹底回避。根掛かりが多発する岩礁帯やゴロタサーフなど、通常のスピンテールジグなどがスタックしやすい難関フィールドで活躍。ブレードアタックも釣果へと変えるブレードフックシステム(PAT.)は、マキッパオリジナルと同様、触れアタリを確実な釣果へと変えるメガバス独自のシステム。ソコッパはとことんゆっくり引いてアピールできるため、通常のルアーアクションを追い切れないヒラメ、マゴチなどのフラットフィッシュ、キジハタ、アカハタなどのハタ類、カサゴ、ソイ、アイナメからクロダイに至るまで、底を意識したあらゆる魚種に効果てきめん。 底釣りをもっと手軽に爆釣するための、ソコッパならではの楽釣アイテムです。\n\nメバル、カサゴ、ソイ、ハタ、アイナメ、ヒラメ、マゴチ、サワラ、ブリ(イナダ、ワラサ)、シーバス、マダイ、クロダイ、 etc...",
+    "pt": ""
   }
 }

@@ -6,15 +6,233 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 7,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 12,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 15,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "140",
+      "nameJa": "KSH ケイムラシラス",
+      "name": "KSH Keimura (UV) Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12,
+        15
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/afterburner-mini/140.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/09/140.KSH_.jpg"
+    },
+    {
+      "code": "29",
+      "nameJa": "KPIW ケイムラピンクイワシ",
+      "name": "KPIW Keimura (UV) Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12,
+        15
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/afterburner-mini/029.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/09/29.KPIW_.jpg"
+    },
+    {
+      "code": "39",
+      "nameJa": "KBPS ケイムラブルピン",
+      "name": "KBPS Keimura (UV) Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12,
+        15
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/afterburner-mini/039.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/09/39.KBPS_.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "GGD グリーンゴールド",
+      "name": "GGD Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12,
+        15
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/afterburner-mini/011.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/09/11.GGD_.jpg"
+    },
+    {
+      "code": "134",
+      "nameJa": "RGDL アカキングローベリー",
+      "name": "RGDL Red-Gold Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12,
+        15
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/afterburner-mini/134.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/09/134.RGDL_.jpg"
+    },
+    {
+      "code": "59",
+      "nameJa": "SAB コサバ",
+      "name": "SAB コMackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12,
+        15
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/afterburner-mini/059.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/09/59.SAB_.jpg"
+    },
+    {
+      "code": "70",
+      "nameJa": "SE セグロ",
+      "name": "SE セグロ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12,
+        15
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/afterburner-mini/070.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/09/70.SE_.jpg"
+    },
+    {
+      "code": "117",
+      "nameJa": "KZL ケイムラゼブラグロー",
+      "name": "KZL Keimura (UV) Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12,
+        15
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/afterburner-mini/117.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/09/117.KZL_.jpg"
+    },
+    {
+      "code": "242",
+      "nameJa": "PHFL ピンクヘッドフルグロー",
+      "name": "PHFL Pink Head Full Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12,
+        15
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/afterburner-mini/242.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/09/242.PHFL_.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/afterburner-mini/140.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "CVkcc19NDaE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "hxqNj3ICxNY",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/after-burner-mini-2024/",
     "additional": [],
@@ -23,11 +241,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-0e9483dda595"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/after-burner-mini-2024/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スーパーライトショアジギング(SLS)ゲームで必須とも言える小型メタルジグの決定版「アフターバーナーミニ」がフルリニューアル。飛行姿勢とスイミング姿勢をより安定化させるためボディシェイプを再設計し、スイミング時のウォブリングアクションがより安定しただけでなく各ウェイトによるアクションのバラつきを極限まで無くすことに成功。さらにフックシステムが充実しリアのトリプルフックは勿論、フロントフックにティンセル付きの専用アシストフックを装着させることで喰わせ能力とフッキング率が向上した仕様となった。より実践向けとなったアフターバーナーミニでSLSゲームはより進化することだろう。",
+    "pt": ""
   }
 }

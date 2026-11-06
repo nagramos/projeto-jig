@@ -6,12 +6,330 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 500,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 600,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 700,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 800,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 1000,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 1200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "73",
+      "nameJa": "BPZL",
+      "name": "BPZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/073.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/slowemotionflare3.jpg"
+    },
+    {
+      "code": "74",
+      "nameJa": "RGDZL",
+      "name": "RGDZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/074.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare1.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "ZLO",
+      "name": "ZLO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/051.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare2.jpg"
+    },
+    {
+      "code": "72",
+      "nameJa": "RZBL",
+      "name": "RZBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/072.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare3.jpg"
+    },
+    {
+      "code": "96",
+      "nameJa": "FOL・GD",
+      "name": "FOL・GD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/096.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare4.jpg"
+    },
+    {
+      "code": "107",
+      "nameJa": "MBKSBL",
+      "name": "MBKSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/107.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare5.jpg"
+    },
+    {
+      "code": "101",
+      "nameJa": "PWSBL",
+      "name": "PWSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/101.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare6.jpg"
+    },
+    {
+      "code": "116",
+      "nameJa": "KS",
+      "name": "KS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/116.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare7.jpg"
+    },
+    {
+      "code": "137",
+      "nameJa": "ALS",
+      "name": "ALS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/137.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare8.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "GGD",
+      "name": "GGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/011.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare9.jpg"
+    },
+    {
+      "code": "117",
+      "nameJa": "KZL",
+      "name": "KZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/117.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare10.jpg"
+    },
+    {
+      "code": "88",
+      "nameJa": "ALZL",
+      "name": "ALZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/088.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare11.jpg"
+    },
+    {
+      "code": "129",
+      "nameJa": "BBKSL",
+      "name": "BBKSL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/129.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare12.jpg"
+    },
+    {
+      "code": "171",
+      "nameJa": "BKOSBL",
+      "name": "BKOSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700,
+        800,
+        1000,
+        1200
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-heavy/171.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/07/flare13.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/slow-emotion-flare-heavy/073.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +341,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-be7248bb69de"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/slow-emotion-flare/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "深場での引き抵抗の軽さがキンメダイやアブラボウズ狙いの深海でのジギングの負担を軽減させ、精度の高いジギングを楽しむことが出来る。\n\n更に、潮が極端に早い状況下でヘビーウエイトのジグを必要とする場合でも切り込んだノーズとスリムな形状が潮の壁を突破しいち早く狙いのレンジに到達するためヒットチャンスを上げる。深場や大型青物に実績のあるカラーラインナップとなっている。",
+    "pt": ""
   }
 }

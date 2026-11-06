@@ -6,13 +6,58 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": 105,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 115,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 128,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 133,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 145,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 210,
+      "lengthMm": 155,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/z4/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/z4/g01.webp",
+      "/images/jigs/cb-one/z4/g02.webp",
+      "/images/jigs/cb-one/z4/g03.webp",
+      "/images/jigs/cb-one/z4/g04.webp",
+      "/images/jigs/cb-one/z4/g05.webp",
+      "/images/jigs/cb-one/z4/g06.webp",
+      "/images/jigs/cb-one/z4/g07.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +68,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-50f4c36da779"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/z4/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "素早いフォールと軽快な引き心地、繊細な入力へと反応する鋭いレスポンス。計算された重心軸がリアバランスジグの弱点を克服し、リーフ形状のボディが水抵抗を動きへと変えて機敏にライブリーに海中を舞います。抜群のアクション成功率、フックのシステムに動きをとらわれにくい完成されたボディバランス。マダイやタチウオをはじめ、ブリなどの青物にも実績が高いメタルジグです。\n\n入力するとテールを跳ね上げ水平方向へと姿勢を変えて、瀕死のベイトをノーアクションのナチュラルフォールで演出。バーチカルでベイトタックルを使用したワンピッチスローでの操作がZ4の特徴を最大に引き出せます。横方向へのスライドを抑えており、ディープゾーンや濁り潮でもターゲットの視界から外れずに長時間捕食層を緩やかに漂い魅了をし続けます。\n\n◇全長は金属部分を除く長さです。 ◇特色(グローやケイムラ)はASKアップとなります。",
+    "pt": ""
   }
 }

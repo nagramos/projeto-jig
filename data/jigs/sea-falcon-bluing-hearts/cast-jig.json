@@ -3,15 +3,205 @@
   "slug": "cast-jig",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Cast Jig",
-  "nameJa": null,
+  "nameJa": "キャストジグ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "H01",
+      "nameJa": "ホロイワシ",
+      "name": "Holo Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-jig/H01.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_jig_1.png"
+    },
+    {
+      "code": "H02",
+      "nameJa": "ホロカタクチ",
+      "name": "Holo Anchovy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-jig/H02.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_jig_2.png"
+    },
+    {
+      "code": "H03",
+      "nameJa": "ホロセグロ",
+      "name": "Holo Black Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-jig/H03.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_jig_3.png"
+    },
+    {
+      "code": "H04",
+      "nameJa": "ホロピンク",
+      "name": "Holo Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-jig/H04.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_jig_4.png"
+    },
+    {
+      "code": "H05",
+      "nameJa": "ホロブルーピンク",
+      "name": "Holo Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-jig/H05.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_jig_5.png"
+    },
+    {
+      "code": "H06",
+      "nameJa": "ホロケイムラシルバー",
+      "name": "Holo Neon Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-jig/H06.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_jig_6.png"
+    },
+    {
+      "code": "A01",
+      "nameJa": "ブラックアワビ",
+      "name": "Black Abalone",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-jig/A01.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_jig_7.png"
+    },
+    {
+      "code": "A02",
+      "nameJa": "ブラックアワビ ブルーバック",
+      "name": "Black Abalone Blue Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-jig/A02.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_jig_8.png"
+    },
+    {
+      "code": "A03",
+      "nameJa": "ホワイトアワビ",
+      "name": "White Abalone",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-jig/A03.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_jig_9.png"
+    },
+    {
+      "code": "A04",
+      "nameJa": "ホワイトアワビ ピンクバック",
+      "name": "White Abalone Pink Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/cast-jig/A04.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/cast_jig_10.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/cast-jig/H01.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +213,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-267d718d954b"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2019/03/27/cast-jig/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ロッドアクションに忠実に反応し、切れのいいダートアクションを演出します。カツオ、メジに実績抜群です。",
+    "pt": ""
   }
 }

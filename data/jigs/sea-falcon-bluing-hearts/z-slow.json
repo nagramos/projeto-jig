@@ -3,15 +3,646 @@
   "slug": "z-slow",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Z Slow",
-  "nameJa": null,
+  "nameJa": "Zスロージグ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 70,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 90,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 220,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 280,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 350,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_1.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラシルバー",
+      "name": "Neon Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "ケイムラシルバー フチグロー",
+      "name": "Neon Silver Glowing Edge",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "ブラックアワビ フチグロー",
+      "name": "Black Abalone Holo Glowing Edge",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_6.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "イナズマ グロー ピンク",
+      "name": "Lightning Glowing Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/011.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_7.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "イナズマ グロー アカキン",
+      "name": "Lightning Glowing Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/012.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_8.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "イナズマ グロー シルバー",
+      "name": "Lightning Glowing Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/013.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_9.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "イナズマ グロー ブルーピンク",
+      "name": "Lightning Glowing Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/014.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_10.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "イナズマ グロー ブラックアワビ",
+      "name": "Lightning Glowing Black Abalone",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/015.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_11.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "ゴールド イナズマ ピンク",
+      "name": "Gold Lightning Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/016.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_12.png"
+    },
+    {
+      "code": "17",
+      "nameJa": "ゴールド イナズマ オレンジ",
+      "name": "Gold Lightning Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/017.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_13.png"
+    },
+    {
+      "code": "19",
+      "nameJa": "オールグロー イナズマ ピンク",
+      "name": "Full-Glowing Lightning Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/019.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_15.png"
+    },
+    {
+      "code": "20",
+      "nameJa": "オレンジピンク イナズマ グロー",
+      "name": "Lightning Glowing Orange Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/020.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_16.png"
+    },
+    {
+      "code": "21",
+      "nameJa": "ゴールドピンク ウラグロー",
+      "name": "Back-Glowing Gold Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/021.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_jig_17.png"
+    },
+    {
+      "code": "27",
+      "nameJa": "シルバーグローヘッド",
+      "name": "Silver Glowing Head",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/027.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_27.png"
+    },
+    {
+      "code": "28",
+      "nameJa": "ブルピングローヘッド",
+      "name": "Blue Pink Glowing Head",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/028.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_28.png"
+    },
+    {
+      "code": "29",
+      "nameJa": "ゴールドグリーンヘッド",
+      "name": "Gold Green Head",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/029.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_29.png"
+    },
+    {
+      "code": "30",
+      "nameJa": "ゴールドピンクヘッド",
+      "name": "Gold Ping Head",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/030.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_30.png"
+    },
+    {
+      "code": "31",
+      "nameJa": "ブラックアワビ風グローヘッド",
+      "name": "Black Abalone Holo Glowing Head",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/031.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_31.png"
+    },
+    {
+      "code": "32",
+      "nameJa": "ピンクイナズマグロー裏ブルーバック",
+      "name": "Pink Lighting Clowing Blue Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/032.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_32.png"
+    },
+    {
+      "code": "33",
+      "nameJa": "グリーンゴールドイナズマグロー裏アカキン",
+      "name": "Green Gold Lighting Glowing Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/033.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_33.png"
+    },
+    {
+      "code": "34",
+      "nameJa": "カクレクマノミ",
+      "name": "Crownfish",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/034.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_34.png"
+    },
+    {
+      "code": "36",
+      "nameJa": "カタクチイワシグローベリー",
+      "name": "Anchovy Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/036.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_36.png"
+    },
+    {
+      "code": "37",
+      "nameJa": "コウナゴグローベリー",
+      "name": "Sand Lance Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/037.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_37.png"
+    },
+    {
+      "code": "38",
+      "nameJa": "スクイッド",
+      "name": "Squid",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90,
+        120,
+        150,
+        180,
+        220,
+        280,
+        350,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow/038.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2020/03/Zslow_38.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/z-slow/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +654,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-9548e9bd47ff"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2019/03/27/z-slow-jig/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "クイックに誘い、フォールで喰わせるスロースタイルに完全対応ジグ。",
+    "pt": ""
   }
 }

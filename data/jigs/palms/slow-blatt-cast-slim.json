@@ -3,18 +3,375 @@
   "slug": "slow-blatt-cast-slim",
   "manufacturer": "palms",
   "name": "Slow Blatt Cast SLIM",
-  "nameJa": null,
+  "nameJa": "スローブラットキャスト スリム",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": 56,
+      "widthMm": null,
+      "priceJpy": 1050
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 76,
+      "widthMm": null,
+      "priceJpy": 1150
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 82,
+      "widthMm": null,
+      "priceJpy": 1200
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "AL-491",
+      "nameJa": "ギラギラシルバー",
+      "name": "ギラギラSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/AL-491.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/al-491.jpg"
+    },
+    {
+      "code": "C-492",
+      "nameJa": "明滅ゼブラ",
+      "name": "明滅Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/C-492.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/c-492.jpg"
+    },
+    {
+      "code": "H-10",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/H-10.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/h-10.jpg"
+    },
+    {
+      "code": "H-49",
+      "nameJa": "コットンキャンディ",
+      "name": "コットンCandy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/H-49.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/h-49.jpg"
+    },
+    {
+      "code": "H-493",
+      "nameJa": "Wグリーン",
+      "name": "WGreen",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/H-493.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/h-493.jpg"
+    },
+    {
+      "code": "H-528",
+      "nameJa": "ピンクバックグロー",
+      "name": "Pink バックGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/H-528.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/h-528.jpg"
+    },
+    {
+      "code": "MG-09",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/MG-09.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/mg-09.jpg"
+    },
+    {
+      "code": "MG-158",
+      "nameJa": "ロッキークラブ",
+      "name": "ロッキークラブ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/MG-158.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/mg-158.jpg"
+    },
+    {
+      "code": "MG-529",
+      "nameJa": "クリアマグマ",
+      "name": "Clear マグマ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/MG-529.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/mg-529.jpg"
+    },
+    {
+      "code": "MG-530",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/MG-530.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/mg-530.jpg"
+    },
+    {
+      "code": "MG-547",
+      "nameJa": "ゼブラゴールド",
+      "name": "Zebra Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/MG-547.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/mg-547.jpg"
+    },
+    {
+      "code": "MG-556",
+      "nameJa": "ゼブラRG",
+      "name": "Zebra RG",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/MG-556.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/mg-556.jpg"
+    },
+    {
+      "code": "MG-98",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/MG-98.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/mg-98.jpg"
+    },
+    {
+      "code": "RA-160",
+      "nameJa": "UVキビナゴ",
+      "name": "UV Silver-Stripe Herring",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/RA-160.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/ra-160.jpg"
+    },
+    {
+      "code": "RZ-494",
+      "nameJa": "UVWオレンジ",
+      "name": "UVW Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/RZ-494.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/rz-494.jpg"
+    },
+    {
+      "code": "RZ-495",
+      "nameJa": "ピンクエッジグロー",
+      "name": "Pink Edge Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-slim/RZ-495.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-slim/color/rz-495.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/slow-blatt-cast-slim/AL-491.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "FYh2dQ7XRss",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "-B5jvRw61Dc",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "m6n3eWHU3rs",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "X29t8vNWC5w",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "fBOJnko2IBE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "ajZEkvavU1k",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=slow-blatt-cast-slim",
     "additional": [],
@@ -23,11 +380,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-b9ce06e8e9f2"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=slow-blatt-cast-slim",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ウエイトバランス",
+      "pt": ""
+    },
+    {
+      "ja": "専用フックを標準装備",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "多彩な魚種に効果的なスロージギングを、ショアスタイルと融合することで生まれたショアスロー。ピッチを刻み、的確にレンジを攻略することにより、幅広いターゲットを狙うことが可能になります。通常のショアジギングでは一瞬で通過してしまうバイトレンジを、徹底して攻めることができるショアジギングの新しい形。これこそがショアスローの強みであり、面白さです。回遊魚はもとより、フラットフィッシュ、ロックフィッシュなど、多くの魚がターゲットになります。ウエイトバランスの異なるスリムとワイドを使い分けて攻略の幅を広げます。\n\n遠距離&急深フィールド攻略のためのスリム スローブラットキャスト・スリムはレスポンスを最優先にしたほぼセンターのウエイトバランス設計。的確にバイトチャンスを獲得しながらも、テーリングリスクを最小限に抑えるバランスを追求しました。",
+    "pt": ""
   }
 }

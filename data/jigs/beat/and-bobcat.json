@@ -3,82 +3,283 @@
   "slug": "and-bobcat",
   "manufacturer": "beat",
   "name": "&BOBCAT",
-  "nameJa": null,
+  "nameJa": "&ボブキャット",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 200,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2500
     },
     {
       "weightG": 250,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2750
     },
     {
       "weightG": 300,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3100
     },
     {
       "weightG": 350,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3300
     },
     {
       "weightG": 400,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3400
     },
     {
       "weightG": 450,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3500
     },
     {
       "weightG": 500,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3800
     },
     {
       "weightG": 550,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3900
     },
     {
       "weightG": 600,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 4000
     },
     {
       "weightG": 650,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 4100
     },
     {
       "weightG": 700,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 4200
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600,
+        650,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-bobcat/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-bobcat-01.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "カラー02",
+      "name": "Color 02",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600,
+        650,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-bobcat/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-bobcat-02.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "カラー03",
+      "name": "Color 03",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600,
+        650,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-bobcat/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-bobcat-03.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "カラー04",
+      "name": "Color 04",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600,
+        650,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-bobcat/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-bobcat-04.webp"
+    },
+    {
+      "code": "05",
+      "nameJa": "カラー05",
+      "name": "Color 05",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600,
+        650,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-bobcat/005.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-bobcat-05.webp"
+    },
+    {
+      "code": "06",
+      "nameJa": "カラー06",
+      "name": "Color 06",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600,
+        650,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-bobcat/006.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-bobcat-06.webp"
+    },
+    {
+      "code": "07",
+      "nameJa": "カラー07",
+      "name": "Color 07",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600,
+        650,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-bobcat/007.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-bobcat-07.webp"
+    },
+    {
+      "code": "08",
+      "nameJa": "カラー08",
+      "name": "Color 08",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600,
+        650,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-bobcat/008.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-bobcat-08.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/and-bobcat/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -90,11 +291,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-441f3f8217"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/200",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "中深海特化 型ジグ\n\nディープレンジや複雑な潮流でのウォータープレッシャー、ラインの伸びまでを計算し尽くし、アングラーの意思のままに速い動きからゆっくりとしたアクションまで、敏感にストレスフリーで操ることがdきる次世代型ヘビーウエイトジグ。 弱い力でもスライドさせることができ、アクション後にフォールへ移行するまでの浮遊時間が長く設定されています。 一転フォールしはじめると激しいフラッシングを生み出し、フィッシュイーターの本能を強烈に刺激してバイトを誘います。 タフコンディション時の大型カンパチ、またディープレンジの根魚などへの効果はこれまでのジグにはないポテンシャル。ぜひ体験してみてください。 サイズバリエーションも豊富で200〜700gまで50g刻みでラインナップ。潮流、レンジに合わせて使い分けることができます。",
+    "pt": ""
   }
 }

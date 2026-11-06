@@ -6,13 +6,70 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 110,
+      "lengthMm": 154,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 140,
+      "lengthMm": 174,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 170,
+      "lengthMm": 185,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 191,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 230,
+      "lengthMm": 215,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 241,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 350,
+      "lengthMm": 259,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": 276,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/c1-longlide/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/c1-longlide/g01.webp",
+      "/images/jigs/cb-one/c1-longlide/g02.webp",
+      "/images/jigs/cb-one/c1-longlide/g03.webp",
+      "/images/jigs/cb-one/c1-longlide/g04.webp",
+      "/images/jigs/cb-one/c1-longlide/g05.webp",
+      "/images/jigs/cb-one/c1-longlide/g06.webp",
+      "/images/jigs/cb-one/c1-longlide/g07.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +80,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-f378b4857c38"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/c1-longlide/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "C1の基本性能はそのままに、大きくワイドなスライドで誘えるロングタイプのメタルジグ。薄くシェイプされたヘッド部と鋭いエッジのボディデザインが水抵抗を切り流し、軽快な引き心地でワイドなスライドアクションを展開します。サイド面を大きくフラットにし光線を大きく捉えることにより、ディープエリアや濁り潮にもハイアピール。トルクのあるリールに強いロッドの組み合わせで、スピードののったロングスライドでターゲットを魅了します。\n\nインパクトを強めたワンピッチ入力で、初速スピードを高めたスライドアクションの連続で誘います。スピードを得るために、アシストフックはシングルがお勧めです。またフォールスライドにも長けており、マグロジギングのパワースローアクションで高い実績があります。\n\n◇全長は金属部分を除く長さです。 ◇特色(グローやケイムラ)はASKアップとなります。",
+    "pt": ""
   }
 }

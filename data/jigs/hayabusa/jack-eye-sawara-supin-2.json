@@ -6,12 +6,233 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 990
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1045
+    },
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1155
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1265
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1375
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "リアル魚鱗ブルーイワシ網目夜光",
+      "name": "リアル魚鱗Blue Sardine 網目Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4993722241256",
+        "4993722241461",
+        "4993722241539",
+        "4993722242420",
+        "4993722328346",
+        "4993722328414"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin-2/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS445_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ブルピン青夜光ゼブラ",
+      "name": "Blue-Pink 青Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [
+        "4993722241348",
+        "4993722241478",
+        "4993722241669",
+        "4993722242437",
+        "4993722328353"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin-2/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS445_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "リアル魚鱗チャートアカキン",
+      "name": "リアル魚鱗Chartreuse Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4993722241379",
+        "4993722241485",
+        "4993722241676",
+        "4993722242444",
+        "4993722328360",
+        "4993722328421"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin-2/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS445_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "マットピンク",
+      "name": "Matte Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4993722241423",
+        "4993722241492",
+        "4993722241683",
+        "4993722242451",
+        "4993722328377",
+        "4993722328438"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin-2/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS445_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "シルバー青夜光ゼブラ",
+      "name": "Silver 青Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [
+        "4993722241430",
+        "4993722241508",
+        "4993722242390",
+        "4993722242468",
+        "4993722328384"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin-2/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS445_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "リアル魚鱗蛍光オレキン",
+      "name": "リアル魚鱗Fluorescent オレキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80
+      ],
+      "jan": [
+        "4993722241447",
+        "4993722241515",
+        "4993722242406",
+        "4993722242475",
+        "4993722328391"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin-2/006.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS445_6.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "ケイムラピンクキャンディ",
+      "name": "Keimura (UV) Pink Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60,
+        80,
+        100
+      ],
+      "jan": [
+        "4993722241454",
+        "4993722241522",
+        "4993722242413",
+        "4993722242482",
+        "4993722328407",
+        "4993722328445"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-sawara-supin-2/007.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS445_7.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-sawara-supin-2/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +244,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-425039922691"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS445/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "フックが回らず、常に上を向いた状態をキープ。",
+      "pt": ""
+    },
+    {
+      "ja": "鉛製ながらもマイクロベイトパターンに対応する全長設計。コンパクトシルエットを実現。",
+      "pt": ""
+    },
+    {
+      "ja": "安定したスイム姿勢を維持しながら、高速巻きに対応する軽い引き抵抗を実現。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "フッキング性能が大幅に向上したリニューアルモデル「サワラスピン2」。 フックが上を向いた状態を保ちながら泳ぐことで、しっかりとした鈎掛かりを実現。バラシも軽減され貴重なサワラのキャッチ率にも貢献します。鉛製ながらコンパクトシルエット、高い直進性能を誇るサワラ専用ジグとなっています。",
+    "pt": ""
   }
 }

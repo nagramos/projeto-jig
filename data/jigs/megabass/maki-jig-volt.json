@@ -3,15 +3,294 @@
   "slug": "maki-jig-volt",
   "manufacturer": "megabass",
   "name": "MAKI JIG VOLT",
-  "nameJa": null,
+  "nameJa": "MAKI JIG VOLT",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 210,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 240,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "G BLOODY IWASHI",
+      "name": "G Bloody Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/001.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_001_maki_jig_volt_g_bloody_iwashi.jpg"
+    },
+    {
+      "code": "02",
+      "nameJa": "G KONAGO",
+      "name": "G Konago",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/002.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_002_maki_jig_volt_g_konago.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "G CORAL PINKBACK",
+      "name": "G Coral Pinkback",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/003.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_003_maki_jig_volt_g_coral_pink_back.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "G BLUE PINK GOLD",
+      "name": "G Blue Pink Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/004.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_004_maki_jig_volt_g_blupin_gold.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "G AKAKIN RB",
+      "name": "G Akakin Rb",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/005.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_005_maki_jig_volt_g_akakin_rb.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "G ORANGE GOLD",
+      "name": "G Orange Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/006.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_006_maki_jig_volt_g_orange_gold.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "DEEP SQUID",
+      "name": "Deep Squid",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/007.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_007_maki_jig_volt_deep_squid.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "GLOW STRIPE SHINER",
+      "name": "Glow Stripe Shiner",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/008.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_008_maki_jig_volt_glow_stripe_shiner.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "PEARL PINK GB",
+      "name": "Pearl Pink Gb",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/009.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_009_maki_jig_volt_pearl_pink_gb.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "G PINK STRIPE",
+      "name": "G Pink Stripe",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/010.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_010_maki_jig_volt_g_pink_stripe.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "MAT BLACK",
+      "name": "Mat Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/011.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_011_maki_jig_volt_mat_black.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "MAT CHART",
+      "name": "Mat Chart",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/012.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_012_maki_jig_volt_mat_chart.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "FULL GROW BLACK BELLY",
+      "name": "Full Grow Black Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/megabass/maki-jig-volt/013.webp",
+      "sourceImage": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/color_chart_013_maki_jig_volt_full_grow_black_belly.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/megabass/maki-jig-volt/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +302,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-megabass-14d45dc0e813"
-    ]
+    ],
+    "reader": "megabass",
+    "url": "https://www.megabass.co.jp/site/products/maki-jig-volt/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "巻きジグ・ボルトは、ロッドアクションやリトリーブでのテクニカルな誘いを必要としない、新感覚のバーチカル・スイミングジグ。使用方法は、基本的にタダ巻き。着底後一定のスピードでリトリーブするだけで、ボディの微細なウォブンロールアクションと後方への乱水流が、タコベイトの艶かしいアクションを発生。余計なアクションをつける事なく、ただ巻いてくるだけであらゆるフィシュイーターを狂わせます。青物をはじめ、マダイ、シーバス、根魚まで魅了してしまう魔法のようなジグ・「ボルト」は、オフショアのバーチカルジギングシーンに革命を起こすほどの絶大な力を秘めています。\n\nタダ巻きするとタコベイトがゆらゆらとアクションし、ターゲットの食わせを誘発します。",
+    "pt": ""
   }
 }

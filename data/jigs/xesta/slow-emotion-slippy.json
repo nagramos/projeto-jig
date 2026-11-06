@@ -6,12 +6,458 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 500,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "13",
+      "nameJa": "13",
+      "name": "13",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/013.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_13.jpg"
+    },
+    {
+      "code": "43",
+      "nameJa": "43",
+      "name": "43",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/043.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_43.jpg"
+    },
+    {
+      "code": "54",
+      "nameJa": "54",
+      "name": "54",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/054.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_54.jpg"
+    },
+    {
+      "code": "48",
+      "nameJa": "48",
+      "name": "48",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/048.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_48.jpg"
+    },
+    {
+      "code": "44",
+      "nameJa": "44",
+      "name": "44",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/044.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_44.jpg"
+    },
+    {
+      "code": "73",
+      "nameJa": "73",
+      "name": "73",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/073.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_73.jpg"
+    },
+    {
+      "code": "74",
+      "nameJa": "74",
+      "name": "74",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/074.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_74.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "51",
+      "name": "51",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/051.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_51.jpg"
+    },
+    {
+      "code": "75",
+      "nameJa": "75",
+      "name": "75",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/075.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_75.jpg"
+    },
+    {
+      "code": "56",
+      "nameJa": "56",
+      "name": "56",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/056.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_56.jpg"
+    },
+    {
+      "code": "76",
+      "nameJa": "76",
+      "name": "76",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/076.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_76.jpg"
+    },
+    {
+      "code": "77",
+      "nameJa": "77",
+      "name": "77",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/077.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_77.jpg"
+    },
+    {
+      "code": "78",
+      "nameJa": "78",
+      "name": "78",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/078.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_78.jpg"
+    },
+    {
+      "code": "89",
+      "nameJa": "89",
+      "name": "89",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/089.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_89.jpg"
+    },
+    {
+      "code": "72",
+      "nameJa": "72",
+      "name": "72",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/072.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_72.jpg"
+    },
+    {
+      "code": "106",
+      "nameJa": "106",
+      "name": "106",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/106.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_106.jpg"
+    },
+    {
+      "code": "108",
+      "nameJa": "108",
+      "name": "108",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/108.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_108.jpg"
+    },
+    {
+      "code": "101",
+      "nameJa": "101",
+      "name": "101",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        200,
+        250,
+        300,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-slippy/101.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/slippy_101.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/slow-emotion-slippy/013.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +469,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-9c0aedc1e00e"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/slow-emotion-slippy/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スロージギングに対応したフォール専用形状。左右に入った切り込みによりジャークした時の引き抵抗を軽減させる。シリーズ中最も派手な平打ちフォールを行い強烈にアピールする。特に深場でのアピール力は絶大で多くの魚種で実績を残す灰アピールジグだ。\n\n120g : ¥1,600 (税込¥1,760) 150g : ¥1,800 (税込¥1,980) 180g : ¥2,000 (税込¥2,200) 200g : ¥2,200 (税込¥2,420) 250g : ¥2,700 (税込¥2,970) 300g : ¥3,000 (税込¥3,300) 400g : ¥3,500 (税込¥3,850) 500g : ¥3,800 (税込¥4,180)\n\n13 S フルシルバー(レンズ) 43 ZKB・LL ゼブラケイムラブルー・ドットグローライン 54 KZRGD・LL ケイムラゼブラアカキン・ドットグローライン 48 SKZO スモークゼブラオレンジ 44 ZL ゼブラグロー 73 BPZL ブルピンゼブラグロー 74 RGDZL アカキンゼブラグロー 51 ZLO ゼブラグローオレンジ 75 CBZL クリアブルーゼブラグロー 56 SKSL スモークスポットグロー 76 ZPSL ゼブラピンクスポットグロー 77 PRSL パールレッドスポットグロー 78 CGZL クリアグリーンゼブラグロー 89 BPCGD ブルピンシャンパンゴールド 72 RZBL レッドゼブラブルーグロー 106 MBKZL マットブラックゼブラグロー 108 FOLSBL フルオレンジグロースポットブルーグロー 101 PWSBL パールホワイトスポットブルーグロー",
+    "pt": ""
   }
 }

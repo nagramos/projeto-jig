@@ -3,109 +3,292 @@
   "slug": "and-kai",
   "manufacturer": "beat",
   "name": "&Kai",
-  "nameJa": null,
+  "nameJa": "&カイ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 45,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1250
     },
     {
       "weightG": 65,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1400
     },
     {
       "weightG": 80,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1550
     },
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1750
     },
     {
       "weightG": 130,
-      "lengthMm": null,
+      "lengthMm": 123,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 160,
-      "lengthMm": null,
+      "lengthMm": 128,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2200
     },
     {
       "weightG": 180,
-      "lengthMm": null,
+      "lengthMm": 133,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2350
     },
     {
       "weightG": 200,
-      "lengthMm": null,
+      "lengthMm": 134,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2500
     },
     {
       "weightG": 220,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2650
     },
     {
       "weightG": 250,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2750
     },
     {
       "weightG": 300,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3100
     },
     {
       "weightG": 350,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3300
     },
     {
       "weightG": 400,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3400
     },
     {
       "weightG": 500,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3800
     },
     {
       "weightG": 600,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 4000
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "#030 シルバー",
+      "name": "#030 Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        80,
+        100,
+        130,
+        160,
+        180,
+        200,
+        220,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-kai/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-kai-03_2501.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "#031 UVマイワシ",
+      "name": "#031 UVSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        80,
+        100,
+        130,
+        160,
+        180,
+        200,
+        220,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-kai/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-kai-01.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "#032 ゼブラグロー",
+      "name": "#032 Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        80,
+        100,
+        130,
+        160,
+        180,
+        200,
+        220,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-kai/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-kai-04_2501.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "#033 大橋レインボー",
+      "name": "#033 大橋Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        80,
+        100,
+        130,
+        160,
+        180,
+        200,
+        220,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-kai/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-kai-06.webp"
+    },
+    {
+      "code": "05",
+      "nameJa": "#034 さあや完熟バナナ",
+      "name": "#034 さあや完熟バナナ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        80,
+        100,
+        130,
+        160,
+        180,
+        200,
+        220,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-kai/005.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-kai-02.webp"
+    },
+    {
+      "code": "06",
+      "nameJa": "#035 村上シャッドイワシゴールド",
+      "name": "#035 村上シャッドSardine Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        80,
+        100,
+        130,
+        160,
+        180,
+        200,
+        220,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/and-kai/006.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/and-kai-05.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/and-kai/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "roT4TY7ep4w",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://beat-jig.com/product-item/138",
     "additional": [],
@@ -114,11 +297,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-b4ff6d073a"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/138",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "タフコンディションも克服するマルチジグ\n\n肉厚でコンパクトなボディながら、側面に潮の抵抗を受け流すドレンを備えているので、ジャーク時の負荷が非常に軽くテンポのいい連続アクションが可能です。 流れが速いとき、2枚潮などでも思いのまま操ることができ、ハイピッチ、スローピッチと多様なアクションにも対応。サイズごとに最適なチューニングを施しているので、場所、海域を問わず、また、どんな状況でも使うことができ、タフコンディションにも頼れる1本です。 また、シャクり続けても余計な波動を起こさずに確実に横姿勢にシフトして、ステイからのフォールではこの横姿勢でのフォールが絶妙な喰わせの間を作り出します。 ウエイトラインナップが豊富なので、ヒラマサやブリなどの青物はもちろん、細糸を使ってのバーチカルスーパーライトジギングから中深海の釣り、大型の根魚やカンパチ狙いまで幅広くカバーしてくれます。",
+    "pt": ""
   }
 }

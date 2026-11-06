@@ -6,31 +6,117 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 3,
-      "lengthMm": null,
+      "lengthMm": 36,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 790
     },
     {
       "weightG": 5,
-      "lengthMm": null,
+      "lengthMm": 43,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 790
     },
     {
       "weightG": 7,
-      "lengthMm": null,
+      "lengthMm": 49,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 790
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "グローシラス",
+      "name": "Glow Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/ame-jig/001.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2026/03/f6d3f2c2a5e6e77aec8e0a2912b8c03e.jpg"
+    },
+    {
+      "code": "5",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/ame-jig/005.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2026/03/5c135f5b197a89fb09e987139d876644.jpg"
+    },
+    {
+      "code": "19",
+      "nameJa": "真メッキ",
+      "name": "真メッキ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/ame-jig/019.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2026/03/7321f00c6341ba93cb9eba62c78e463d.jpg"
+    },
+    {
+      "code": "29",
+      "nameJa": "金銀パープルグロー",
+      "name": "Gold Silver Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/ame-jig/029.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2026/03/a755466a834bebeeeed33b4f3afddc2e.jpg"
+    },
+    {
+      "code": "54",
+      "nameJa": "チャート/シルバーグローベリー",
+      "name": "Chartreuse /Silver Glow Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/ame-jig/054.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2026/03/24fe78d45630d111ec01f06b57f41b36.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/issei/ame-jig/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -42,11 +128,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-issei-972c41858e"
-    ]
+    ],
+    "reader": "issei",
+    "url": "https://issei.tv/umitaro/70074.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

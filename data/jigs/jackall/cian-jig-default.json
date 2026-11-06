@@ -3,18 +3,280 @@
   "slug": "cian-jig-default",
   "manufacturer": "jackall",
   "name": "CiAN JIG DEFAULT",
-  "nameJa": null,
+  "nameJa": "CiAN JIG DEFAULT",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": 141,
+      "widthMm": null,
+      "priceJpy": 1188
+    },
+    {
+      "weightG": 85,
+      "lengthMm": 157,
+      "widthMm": null,
+      "priceJpy": 1298
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 166,
+      "widthMm": null,
+      "priceJpy": 1386
+    },
+    {
+      "weightG": 115,
+      "lengthMm": 174,
+      "widthMm": null,
+      "priceJpy": 1496
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 181,
+      "widthMm": null,
+      "priceJpy": 1595
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 189,
+      "widthMm": null,
+      "priceJpy": 1771
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        85,
+        100,
+        115,
+        130,
+        150
+      ],
+      "jan": [
+        "4525807237719",
+        "4525807237795",
+        "4525807237870",
+        "4525807237955",
+        "4525807238037",
+        "4525807238112"
+      ],
+      "image": "/images/jigs/jackall/cian-jig-default/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/90cfdc33ccfe50e3efc2ca07e1246a60.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        85,
+        100,
+        115,
+        130,
+        150
+      ],
+      "jan": [
+        "4525807237726",
+        "4525807237801",
+        "4525807237887",
+        "4525807237962",
+        "4525807238044",
+        "4525807238129"
+      ],
+      "image": "/images/jigs/jackall/cian-jig-default/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/c0e246c8153ca248bec0f37509fd4101.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        85,
+        100,
+        115,
+        130,
+        150
+      ],
+      "jan": [
+        "4525807237733",
+        "4525807237818",
+        "4525807237894",
+        "4525807237979",
+        "4525807238051",
+        "4525807238136"
+      ],
+      "image": "/images/jigs/jackall/cian-jig-default/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/46a04a2d0aeb30036c12046c58019544.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "マグマシルバー",
+      "name": "マグマSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        85,
+        100,
+        115,
+        130,
+        150
+      ],
+      "jan": [
+        "4525807237740",
+        "4525807237825",
+        "4525807237900",
+        "4525807237986",
+        "4525807238068",
+        "4525807238143"
+      ],
+      "image": "/images/jigs/jackall/cian-jig-default/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/171793213b1d71f3fcc9bed7137ad5e2.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "ピンクバック",
+      "name": "Pink バック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        85,
+        100,
+        115,
+        130,
+        150
+      ],
+      "jan": [
+        "4525807237757",
+        "4525807237832",
+        "4525807237917",
+        "4525807237993",
+        "4525807238075",
+        "4525807238150"
+      ],
+      "image": "/images/jigs/jackall/cian-jig-default/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/932c3dda5d0ada22d9c7db860440a66b.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "トロピカルグロー",
+      "name": "トロピカルGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        85,
+        100,
+        115,
+        130,
+        150
+      ],
+      "jan": [
+        "4525807237764",
+        "4525807237849",
+        "4525807237924",
+        "4525807238006",
+        "4525807238082",
+        "4525807238167"
+      ],
+      "image": "/images/jigs/jackall/cian-jig-default/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/e9c3a7df1e420b0dc71f18ac7eb25dc8.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "ヒラスブラック",
+      "name": "ヒラスBlack",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        85,
+        100,
+        115,
+        130,
+        150
+      ],
+      "jan": [
+        "4525807237771",
+        "4525807237856",
+        "4525807237931",
+        "4525807238013",
+        "4525807238099",
+        "4525807238174"
+      ],
+      "image": "/images/jigs/jackall/cian-jig-default/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/ea32d18bc3592092a0054f00384c294e.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "ヒラススパーク",
+      "name": "ヒラススパーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        85,
+        100,
+        115,
+        130,
+        150
+      ],
+      "jan": [
+        "4525807237788",
+        "4525807237863",
+        "4525807237948",
+        "4525807238020",
+        "4525807238105",
+        "4525807238181"
+      ],
+      "image": "/images/jigs/jackall/cian-jig-default/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/00347b366b9cd9c5b91f1f413741b944.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/cian-jig-default/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "hVT1VoFta3c",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/cian/cian_jig_default/",
     "additional": [],
@@ -23,11 +285,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-73e08025b484"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/cian/cian_jig_default/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ロックショアにおけるスタンダード",
+      "pt": ""
+    },
+    {
+      "ja": "ハイレスポンス設定",
+      "pt": ""
+    },
+    {
+      "ja": "浮遊感で喰わせる水平フォール",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "目指したのは、ロックショアジギングのど真ん中\n\nメタルジグのスタンダードではなく、あくまでも“ロックショアメタルジグのスタンダード”。ベースとなるアクションは、青物各種に有効な、鋭いロングスライド&ひらひらと舞うような水平フォール。まさに、ロックショアのデフォルト装備にふさわしい仕上がりです。\n\nラインアイを開いた口に収め、力点を重心へと近づけることで高いアクションレスポンスを発揮。アングラーが意図するジャークアクションを高次元で表現。\n\nフリーフォールで発生する、ロールを伴った水平姿勢かつスローなフォールは、キレのあるスライドとの緩急差により一瞬止まったかのような浮遊感を演出。ジャークで追ってきた青物に対し喰わせの間を確保します。",
+    "pt": ""
   }
 }

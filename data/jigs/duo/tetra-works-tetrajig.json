@@ -6,15 +6,157 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 3,
+      "lengthMm": 32,
+      "widthMm": null,
+      "priceJpy": 770
+    },
+    {
+      "weightG": 5,
+      "lengthMm": 37,
+      "widthMm": null,
+      "priceJpy": 770
+    },
+    {
+      "weightG": 7,
+      "lengthMm": 41,
+      "widthMm": null,
+      "priceJpy": 825
+    },
+    {
+      "weightG": 10,
+      "lengthMm": 46,
+      "widthMm": null,
+      "priceJpy": 825
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "PHA0009",
+      "nameJa": "ピンクバック",
+      "name": "Pink バック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/tetra-works-tetrajig/PHA0009.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/TW_TETRAJIG_PHA0009.jpg"
+    },
+    {
+      "code": "PJA0210",
+      "nameJa": "シラス",
+      "name": "Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/tetra-works-tetrajig/PJA0210.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/TW_TETRAJIG_PJA0210.jpg"
+    },
+    {
+      "code": "PHA0040",
+      "nameJa": "ブルピンゼブラグロー",
+      "name": "Blue-Pink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/tetra-works-tetrajig/PHA0040.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/TW_TETRAJIG_PHA0040.jpg"
+    },
+    {
+      "code": "PJA0045",
+      "nameJa": "ピンクゴールドゼブラGR",
+      "name": "Pink Gold Zebra GR",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/tetra-works-tetrajig/PJA0045.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/TW_TETRAJIG_PJA0045.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "夢の秘境小笠原でライトゲーム",
+      "name": "夢の秘境小笠原でライトゲーム",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/tetra-works-tetrajig/005.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/staff-reports/thumbnail_images/1745986812/IMG_4644.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "長崎離島アジング",
+      "name": "長崎離島Horse Mackerelング",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/tetra-works-tetrajig/006.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/11/a7f455421a0b9f84118ee6cc9d02156b.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/duo/tetra-works-tetrajig/PHA0009.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "DVCMhcF-VYo",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.duo-inc.co.jp/product/12",
     "additional": [],
@@ -23,11 +165,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "duo-12"
-    ]
+    ],
+    "reader": "duo",
+    "url": "https://www.duo-inc.co.jp/product/12",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "[3g] ¥770 税込 [5g] ¥770 税込 [7g] ¥825 税込 [10g] ¥825 税込",
+    "pt": ""
   }
 }

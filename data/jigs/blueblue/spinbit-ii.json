@@ -6,15 +6,115 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーブルー",
+      "name": "Blue Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/spinbit-ii/001.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_spinbit_spinbit%202_spinbit%202_01_w500px_h115px.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/spinbit-ii/003.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_spinbit_spinbit%202_spinbit-2_03gl_w500px_h115px.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "パッションオレンジ",
+      "name": "パッションOrange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/spinbit-ii/005.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_spinbit_spinbit%202_spinbit%202_05_w500px_h115px.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/spinbit-ii/007.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_spinbit_spinbit%202_spinbit%202_07_w500px_h115px.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "グリーンゴールドオレンジベリー",
+      "name": "Green Gold Orange Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/spinbit-ii/009.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_spinbit_spinbit%202_spinbit%202_09_w500px_h115px.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "オールピンク",
+      "name": "オールPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/spinbit-ii/011.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_spinbit_spinbit%202_spinbit%202_11_w500px_h115px.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "スピンビットがリニューアル! 注目すべきは集魚効果!!",
+      "name": "スピンビットがリニューアル! 注目すべきは集魚効果!!",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/spinbit-ii/007.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/spinbit/spinbit%202/choka/spinbit-2_pr03.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/blueblue/spinbit-ii/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "qFqTBRJHd2k",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.bluebluefishing.com/item/detail/005693/",
     "additional": [],
@@ -23,11 +123,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-blueblue-9b2014a2afef"
-    ]
+    ],
+    "reader": "blueblue",
+    "url": "https://www.bluebluefishing.com/item/detail/005693/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

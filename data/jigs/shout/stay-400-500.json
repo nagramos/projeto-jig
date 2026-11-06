@@ -3,15 +3,141 @@
   "slug": "stay-400-500",
   "manufacturer": "shout",
   "name": "STAY 400 500",
-  "nameJa": null,
+  "nameJa": "ステイ 400 500",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3000
+    },
+    {
+      "weightG": 500,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3400
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "18",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/stay-400-500/018.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/118SY_18-1.jpg"
+    },
+    {
+      "code": "22",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/stay-400-500/022.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/118SY_22-1.jpg"
+    },
+    {
+      "code": "24",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/stay-400-500/024.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/118SY_24-1.jpg"
+    },
+    {
+      "code": "31",
+      "nameJa": "ブルー",
+      "name": "Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/stay-400-500/031.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/118SY_31-1.jpg"
+    },
+    {
+      "code": "32",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/stay-400-500/032.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/118SY_32-1.jpg"
+    },
+    {
+      "code": "39",
+      "nameJa": "レッドゼブラグロー",
+      "name": "Red Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/stay-400-500/039.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/118SY_39-1.jpg"
+    },
+    {
+      "code": "61",
+      "nameJa": "シルバーホロ",
+      "name": "Silver Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/stay-400-500/061.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/118SY_61-1.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/stay-400-500/018.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +149,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-3873e2abfb53"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/7281/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

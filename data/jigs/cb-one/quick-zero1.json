@@ -6,13 +6,100 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 45,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 55,
+      "lengthMm": 75,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 94,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 100,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 106,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 116,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 120,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 230,
+      "lengthMm": 124,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 128,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 136,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 350,
+      "lengthMm": 142,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": 150,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/quick-zero1/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/quick-zero1/g01.webp",
+      "/images/jigs/cb-one/quick-zero1/g02.webp",
+      "/images/jigs/cb-one/quick-zero1/g03.webp",
+      "/images/jigs/cb-one/quick-zero1/g04.webp",
+      "/images/jigs/cb-one/quick-zero1/g05.webp",
+      "/images/jigs/cb-one/quick-zero1/g06.webp",
+      "/images/jigs/cb-one/quick-zero1/g07.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +110,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-54eb16958f32"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/quickzero1/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "カンパチ、マダイ、サワラ、ハタ類など、ボトムを回遊するターゲットを微入力の繊細なアクションで誘えるハイレスポンスメタルジグです。短くデザインされたフォルムは横方向への回頭スピードを高めており、ショートピッチの連続入力では細かな首振りのクイックアクションで誘います。またフォールではスパイラルに多方向へと波動、乱反射で複雑なアピールを行い、小粒ながらも水平保持に優れます。特に大型のブリに効果的なアクションです。\n\nベイトタックルを使用して、巻き上げではショートピッチの連続アクション。またフォールの釣りでは巻き上げで誘った後にロッドティップを送り込み、ラインスラッグを大きく与えて長めのフォールで喰わせます。\n\n◇全長は金属部分を除く長さです。 ◇特色(グローやケイムラ)はASKアップとなります。",
+    "pt": ""
   }
 }

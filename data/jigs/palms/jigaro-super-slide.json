@@ -3,18 +3,351 @@
   "slug": "jigaro-super-slide",
   "manufacturer": "palms",
   "name": "JIGARO Super Slide",
-  "nameJa": null,
+  "nameJa": "ジガロ スーパースライド",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": 150,
+      "widthMm": null,
+      "priceJpy": 1250
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 165,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 182,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 115,
+      "lengthMm": 193,
+      "widthMm": null,
+      "priceJpy": 1650
+    },
+    {
+      "weightG": 135,
+      "lengthMm": 203,
+      "widthMm": null,
+      "priceJpy": 1750
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 210,
+      "widthMm": null,
+      "priceJpy": 1850
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "G-04",
+      "nameJa": "グローピンク",
+      "name": "Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/G-04.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/g_04.jpg"
+    },
+    {
+      "code": "H-116",
+      "nameJa": "マスキングブラック",
+      "name": "マスキングBlack",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/H-116.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/h_116.jpg"
+    },
+    {
+      "code": "H-35",
+      "nameJa": "オレンジゴールド",
+      "name": "Orange Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/H-35.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/h_35.jpg"
+    },
+    {
+      "code": "H-612",
+      "nameJa": "ラグーン",
+      "name": "ラグーン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/H-612.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/h_612.jpg"
+    },
+    {
+      "code": "H-615",
+      "nameJa": "UVグリーン",
+      "name": "UV Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/H-615.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/h_615.jpg"
+    },
+    {
+      "code": "H-616",
+      "nameJa": "スケールフルシルバー",
+      "name": "スケールFull Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/H-616.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/h_616.jpg"
+    },
+    {
+      "code": "H-727",
+      "nameJa": "フォググロピン",
+      "name": "フォググロピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/H-727.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/h_727.jpg"
+    },
+    {
+      "code": "MG-10",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/MG-10.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/mg_10.jpg"
+    },
+    {
+      "code": "MG-616",
+      "nameJa": "マグマフルシルバー",
+      "name": "マグマFull Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/MG-616.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/mg_616.jpg"
+    },
+    {
+      "code": "RZ-728",
+      "nameJa": "グローヘッドシルバー",
+      "name": "Glow ヘッドSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/RZ-728.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/rz_728.jpg"
+    },
+    {
+      "code": "SH-528",
+      "nameJa": "ピンクバックグローベリー",
+      "name": "Pink バックGlow ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/SH-528.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/sh_528.jpg"
+    },
+    {
+      "code": "TDA-616",
+      "nameJa": "DNAフルシルバー",
+      "name": "DNA Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/TDA-616.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/tda_616.jpg"
+    },
+    {
+      "code": "TDA-782",
+      "nameJa": "DNAチタン",
+      "name": "DNAチタン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/TDA-782.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/tda_782.jpg"
+    },
+    {
+      "code": "TDA-783",
+      "nameJa": "DNAマジョーラ",
+      "name": "DNAマジョーラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-super-slide/TDA-783.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-superslide/color/tda_783.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/jigaro-super-slide/G-04.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "8dpaFErUcVo",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "d-EPP5hmjv0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=jigaro-superslide",
     "additional": [],
@@ -23,11 +356,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-15c736ced7bd"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=jigaro-superslide",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "非対称ボディ",
+      "pt": ""
+    },
+    {
+      "ja": "Zライトメタル",
+      "pt": ""
+    },
+    {
+      "ja": "SPEC",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ショアジギングにおいて、アングラーの意のままにスライドさせることを可能にするジガロファミリーの第4弾。ジガロスーパースライドは、その名が表すとおりシリーズ最高峰のスライドを実現するために製作されたモデルです。Zライトメタルによる低シンクレートを武器に、左右比対称ボディのバランスをブラッシュアップしていくことで得られる、圧倒的スライドが、いままで口を使わなかった狡猾な青物のバイトを誘発します。 さらに大きく誘った後のスローなフォールは「魅せて、そして喰わせる」メリハリのあるタクティクスを実現します。ノーマルジガロに肉薄する飛距離もショアジギングにおける優位性としてアングラーをサポート。ショアジギングのさらなる可能性を拓くジガロスーパースライド。満を持しての登場です。",
+    "pt": ""
   }
 }

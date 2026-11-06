@@ -3,15 +3,161 @@
   "slug": "old-long-slider",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "-OLD- Long Slider",
-  "nameJa": null,
+  "nameJa": "ロングスライダー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 85,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 115,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 145,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 175,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 210,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ブルーバック",
+      "name": "Blue Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        85,
+        115,
+        145,
+        175,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/old-long-slider/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/long_slider_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ピンクバック",
+      "name": "Pink Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        85,
+        115,
+        145,
+        175,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/old-long-slider/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/long_slider_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "アカキン",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        85,
+        115,
+        145,
+        175,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/old-long-slider/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/long_slider_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        85,
+        115,
+        145,
+        175,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/old-long-slider/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/long_slider_6.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "ケイムラ ウェーブ シルバー",
+      "name": "Neon Wave Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        85,
+        115,
+        145,
+        175,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/old-long-slider/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/long_slider_4_2.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "ケイムラ プレーン シルバー",
+      "name": "Neon Plane Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        85,
+        115,
+        145,
+        175,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/old-long-slider/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/long_slider_5_2.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/old-long-slider/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +169,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-4ded55c13f05"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2019/03/27/long-slider/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ボディ表面とリアサイドのダブルドレイン構造により脅威のスライド幅と引き抵抗軽減を実現。",
+    "pt": ""
   }
 }

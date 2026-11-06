@@ -3,21 +3,422 @@
   "slug": "the-dax",
   "manufacturer": "palms",
   "name": "The Dax",
-  "nameJa": null,
+  "nameJa": "ザ・ダックス",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": 50,
+      "widthMm": null,
+      "priceJpy": 750
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 55,
+      "widthMm": null,
+      "priceJpy": 850
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 60,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": 1050
+    }
+  ],
   "variants": [
     "Standard",
     "West Japan — rear single hook"
   ],
-  "colors": [],
+  "colors": [
+    {
+      "code": "G-04",
+      "nameJa": "グローピンク",
+      "name": "Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/G-04.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/g-04.jpg"
+    },
+    {
+      "code": "H-10",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/H-10.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/h-10.jpg"
+    },
+    {
+      "code": "H-116",
+      "nameJa": "マスキングブラック",
+      "name": "マスキングBlack",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/H-116.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/h-116.jpg"
+    },
+    {
+      "code": "H-156",
+      "nameJa": "ライブカタクチ",
+      "name": "Live Anchovy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/H-156.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/h-156.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "UVゼブラ",
+      "name": "UV Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/005.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/h-473.jpg"
+    },
+    {
+      "code": "H-510",
+      "nameJa": "ゴールドグリーン",
+      "name": "Gold Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/H-510.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/h-510.jpg"
+    },
+    {
+      "code": "H-528",
+      "nameJa": "ピンクバックグロー",
+      "name": "Pink バックGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/H-528.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/h-528.jpg"
+    },
+    {
+      "code": "H-530",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/H-530.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/h-530.jpg"
+    },
+    {
+      "code": "H-753",
+      "nameJa": "灼熱イワシ",
+      "name": "灼熱Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/H-753.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/h-753.jpg"
+    },
+    {
+      "code": "H-98",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/H-98.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/h-98.jpg"
+    },
+    {
+      "code": "MG-09",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/MG-09.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/mg-09.jpg"
+    },
+    {
+      "code": "MG-44",
+      "nameJa": "シラス",
+      "name": "Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/MG-44.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/mg-44.jpg"
+    },
+    {
+      "code": "RA-160",
+      "nameJa": "UVキビナゴ",
+      "name": "UV Silver-Stripe Herring",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/RA-160.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/ra-160.jpg"
+    },
+    {
+      "code": "RZ-205",
+      "nameJa": "ピンクイワシ",
+      "name": "Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/RZ-205.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/rz-205.jpg"
+    },
+    {
+      "code": "RZ-474",
+      "nameJa": "Wピンクゼブラグロー",
+      "name": "WPink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/RZ-474.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/rz-474.jpg"
+    },
+    {
+      "code": "RZ-475",
+      "nameJa": "ゴールドUVゼブラ",
+      "name": "Gold UVZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/RZ-475.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/rz-475.jpg"
+    },
+    {
+      "code": "RZ-754",
+      "nameJa": "クリスタルシェイド",
+      "name": "クリスタルシェイド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/RZ-754.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/rz-754.jpg"
+    },
+    {
+      "code": "18",
+      "nameJa": "イワシDNA",
+      "name": "Sardine DNA",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/018.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/tda-10.jpg"
+    },
+    {
+      "code": "TDA-779",
+      "nameJa": "コズミックゴールドDNA",
+      "name": "コズミックGold DNA",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/TDA-779.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/tda-779.jpg"
+    },
+    {
+      "code": "TDA-780",
+      "nameJa": "UVキビナゴDNA",
+      "name": "UV Silver-Stripe HerringDNA",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-dax/TDA-780.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-dax/color/tda-780.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/the-dax/G-04.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "w5vjH79QBpo",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "1UUWHjFf11g",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=the-dax",
     "additional": [],
@@ -26,11 +427,42 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-fe98f074c9f1"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=the-dax",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "UVアピール・アイ",
+      "pt": ""
+    },
+    {
+      "ja": "コンパクトファットボディ",
+      "pt": ""
+    },
+    {
+      "ja": "ハイスペックな強度と防錆性能",
+      "pt": ""
+    },
+    {
+      "ja": "SPEC",
+      "pt": ""
+    },
+    {
+      "ja": "新パッケージ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "数々の実績とともに、多くのアングラーに支持されてきたスメルトダックスが2018年、ザ・ダックスとして生まれ変わります。高飛距離を生み出すコンパクトボディながら、ロッドワークに追従する高レスポンスを発揮。タダ巻きで発揮される大きなスイムアクションとともに、多彩なターゲットに対してバイトを誘発します。フェイス、テール、サイドエッジのすべてをシャープにデザインすることで、アクション発生時のフラッシングはもとより、安定の飛行姿勢にまで磨きを掛けました。高シンクレートがもたらす潮流攻略性能といった、ライトショアジギングにおける使いやすさを徹底的に追究したモデルです。",
+    "pt": ""
   }
 }

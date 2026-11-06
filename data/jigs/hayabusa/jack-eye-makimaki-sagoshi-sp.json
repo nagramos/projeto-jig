@@ -6,15 +6,151 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1111
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1155
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ケイムラブルーイワシ",
+      "name": "Keimura (UV) Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4993722990413",
+        "4993722990451"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki-sagoshi-sp/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS438_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ブルピン青夜光ゼブラ",
+      "name": "Blue-Pink 青Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4993722990420",
+        "4993722990468"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki-sagoshi-sp/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS438_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "アカキン緑夜光ゼブラ",
+      "name": "Red-Gold 緑Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4993722990437",
+        "4993722990475"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki-sagoshi-sp/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS438_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラピンクキャンディ",
+      "name": "Keimura (UV) Pink Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4993722990444",
+        "4993722990482"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki-sagoshi-sp/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS438_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "マット桃チャート",
+      "name": "Matte 桃Chartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4993722333630",
+        "4993722333654"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki-sagoshi-sp/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS438_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "マットファイヤー緑夜光ゼブラ",
+      "name": "Matte ファイヤー緑Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [
+        "4993722333647",
+        "4993722333968"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-makimaki-sagoshi-sp/006.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS438_6.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-makimaki-sagoshi-sp/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "Gtf22ZsQTlY",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.hayabusa.co.jp/hayabusa/products/FS438/",
     "additional": [],
@@ -23,11 +159,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-8779056bc3c6"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS438/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "抜群の強度を誇るワイヤー仕様のフロントアシスト",
+      "pt": ""
+    },
+    {
+      "ja": "サゴシ・サワラに合わせた特別なカラーラインナップ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "フロントアシストをワイヤー仕様とし、カラーを厳選。サゴシ・サワラや太刀魚など、歯の鋭い魚でも安心して狙うことができる、特別仕様のマキマキが登場です。 強度の高いワイヤーを使用しているため、サゴシ・サワラ以外にも大型青物が掛かった際にも安心です。",
+    "pt": ""
   }
 }

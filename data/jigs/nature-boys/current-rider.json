@@ -6,12 +6,230 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2700
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3000
+    },
+    {
+      "weightG": 220,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3500
+    },
+    {
+      "weightG": 260,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3800
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3900
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "CR-01K",
+      "nameJa": "CR-01K",
+      "name": "CR-01K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/current-rider/CR-01K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/CR-01K.jpg"
+    },
+    {
+      "code": "CR-04K",
+      "nameJa": "CR-04K",
+      "name": "CR-04K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/current-rider/CR-04K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/CR-04K.jpg"
+    },
+    {
+      "code": "CR-05K",
+      "nameJa": "CR-05K",
+      "name": "CR-05K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/current-rider/CR-05K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/CR-05K.jpg"
+    },
+    {
+      "code": "CR-06K",
+      "nameJa": "CR-06K",
+      "name": "CR-06K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/current-rider/CR-06K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/CR-06K.jpg"
+    },
+    {
+      "code": "CR-07K",
+      "nameJa": "CR-07K",
+      "name": "CR-07K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/current-rider/CR-07K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/CR-07K.jpg"
+    },
+    {
+      "code": "CR-08K",
+      "nameJa": "CR-08K",
+      "name": "CR-08K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/current-rider/CR-08K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/CR-08K.jpg"
+    },
+    {
+      "code": "CR-09K",
+      "nameJa": "CR-09K",
+      "name": "CR-09K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/current-rider/CR-09K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/CR-09K.jpg"
+    },
+    {
+      "code": "CR-10K",
+      "nameJa": "CR-10K",
+      "name": "CR-10K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/current-rider/CR-10K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/CR-10K.jpg"
+    },
+    {
+      "code": "CR-11K",
+      "nameJa": "CR-11K",
+      "name": "CR-11K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/current-rider/CR-11K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/CR-11K.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/nature-boys/current-rider/CR-01K.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +241,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-nature-boys-e598cc0e603f"
-    ]
+    ],
+    "reader": "nature-boys",
+    "url": "https://www.e-natureboys.com/lure/current-rider",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "強烈スライド、フラッシングフォールでアピール",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "潮を切り裂くようなアクションは発生する波動が小さく、ブレッシャーを嫌うターゲットにアピール。鉄ジグ特有のスライド性能はさらに昇華され、フォールでのアピールと相まって理想的なアクションを実現します。非常に軽快な操作性も魅力のジグです。",
+    "pt": ""
   }
 }

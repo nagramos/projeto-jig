@@ -6,12 +6,410 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 140,
+      "lengthMm": 193,
+      "widthMm": null,
+      "priceJpy": 1700
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 214,
+      "widthMm": null,
+      "priceJpy": 1900
+    },
+    {
+      "weightG": 210,
+      "lengthMm": 224,
+      "widthMm": null,
+      "priceJpy": 2100
+    },
+    {
+      "weightG": 260,
+      "lengthMm": 240,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 320,
+      "lengthMm": 257,
+      "widthMm": null,
+      "priceJpy": 2600
+    },
+    {
+      "weightG": 420,
+      "lengthMm": 282,
+      "widthMm": null,
+      "priceJpy": 3000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "= グロー(蓄光カラー)",
+      "name": "= Glow (蓄光カラー)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/001.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/img/products/color_flg_circle_lg.gif"
+    },
+    {
+      "code": "02",
+      "nameJa": "ゴールドグリーン",
+      "name": "Gold Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/002.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771004/15771004_03.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "サーベルシルバー",
+      "name": "サーベルSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/003.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771005/15771005_03.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/004.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771008/15771008_03.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "ブルーグローベイトボール",
+      "name": "Blue Glow Bait ボール",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/005.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771211/15771211_03.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "ホログラムシルバー",
+      "name": "Holo グラムSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/006.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771012/15771012_03.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/007.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771013/15771013_03.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "バックサイドゼブラGL",
+      "name": "バックサイドZebra GL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/008.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771214/15771214_03.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "グリーンピンク",
+      "name": "Green Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/009.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771019/15771019_03.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "ベイトボール",
+      "name": "Bait ボール",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/010.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771025/15771025_03.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "シルバー/オレンジゼブラ",
+      "name": "Silver /Orange Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/011.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771028/15771028_03.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "シルバー/ピンクゼブラ",
+      "name": "Silver /Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/012.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771029/15771029_03.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "ゴールドグリーン/グロー",
+      "name": "Gold Green /Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/013.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771030/15771030_03.jpg"
+    },
+    {
+      "code": "14",
+      "nameJa": "アカキン/グロー",
+      "name": "Red-Gold /Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/014.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771031/15771031_03.jpg"
+    },
+    {
+      "code": "15",
+      "nameJa": "シルバー/チャートゼブラ",
+      "name": "Silver /Chartreuse Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/015.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15771032/15771032_03.jpg"
+    },
+    {
+      "code": "16",
+      "nameJa": "バックサイドゼブラグロー",
+      "name": "バックサイドZebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/016.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15772214/15772214_03.jpg"
+    },
+    {
+      "code": "17",
+      "nameJa": "マットパンダグロー",
+      "name": "Matte パンダGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/017.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15775213/15775213_03.jpg"
+    },
+    {
+      "code": "18",
+      "nameJa": "シルバー/ピンクエッジパール",
+      "name": "Silver /Pink Edge Pearl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        140,
+        180,
+        210,
+        260,
+        320,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/satou-jig/018.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15775033/15775033_03.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/evergreen/satou-jig/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +421,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-evergreen-25056f93f533"
-    ]
+    ],
+    "reader": "evergreen",
+    "url": "https://www.evergreen-fishing.com/goods_list/SatouJig.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "近代ジギングの大家でありスローピッチジャークの生みの親である伝説のジギンガ―・佐藤統洋完全監修。「フォールが速く、小さい力のジャークで動かせる、扁平なロングジグが欲しい」。そんな佐藤の欲求をトコトン追求したのが、このサトウジグだ。 二枚潮などの潮が悪い状況でもスピーディに底取りができ、そして狙った動きを演出して誘うことができる圧倒的な操作性にこだわり、「上げ(ジャーク)」「下げ(フォール)」双方向に水抜けの良いノーズ&テール形状、かつ魚影が薄い状況でも視覚効果による高い集魚力で広範囲から魚を引き寄せてくれる扁平ロングシルエットを条件にデザイン。つまり「潮が悪い」「魚影が薄い」......そんな渋い状況でも釣果を絞り出せる切り札、それがサトウジグのコンセプトなのだ。 細部の形状の詰めは船上で行い、佐藤自ら手削りで性能を理想レベルまで磨き上げた原型を製品に。「自分の中では最高の出来。」と佐藤。浅海・中深海の様々な魚種の攻略において、更なる釣果を叩き出すポテンシャルを持つ、凄いジグが完成した。",
+    "pt": ""
   }
 }

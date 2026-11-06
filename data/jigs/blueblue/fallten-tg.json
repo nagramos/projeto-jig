@@ -6,15 +6,123 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーブルー",
+      "name": "Blue Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-tg/001.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg01_w500px_h129px.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "ケイムラマイワシ",
+      "name": "Keimura (UV) Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-tg/003.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg03uv_2_w500px_h129px.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-tg/005.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg05_w500px_h129px.png"
+    },
+    {
+      "code": "8",
+      "nameJa": "オールシルバー",
+      "name": "オールSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-tg/008.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg08_w500px_h129px.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "ピンクシルバーグロー",
+      "name": "Pink Silver Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-tg/010.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg10gl_w500px_h129px.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "パッションオレンジ",
+      "name": "パッションOrange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-tg/014.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg14_w500px_h133px.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/blueblue/fallten-tg/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "qjhnlcgPaUk",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "lFZvvANX-7I",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "oaiIhcRLH5g",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "N4xGfWbwmKc",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.bluebluefishing.com/item/detail/004384/",
     "additional": [],
@@ -23,11 +131,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-blueblue-1467eb7f4bfa"
-    ]
+    ],
+    "reader": "blueblue",
+    "url": "https://www.bluebluefishing.com/item/detail/004384/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

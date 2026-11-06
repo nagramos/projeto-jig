@@ -3,15 +3,213 @@
   "slug": "slow-squid",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Slow Squid",
-  "nameJa": null,
+  "nameJa": "スロースクイッド",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 90,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ピンク / ブラック グローストライプ",
+      "name": "Pink / Black Glowing Stripe",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        120,
+        150,
+        180,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slow-squid/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slow_squid_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "茶 / ピンク グローストライプ",
+      "name": "Brown / Pink Glowing Stripe",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        120,
+        150,
+        180,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slow-squid/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slow_squid_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "グローリアルスクイッド",
+      "name": "Glowing Real Squid",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        120,
+        150,
+        180,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slow-squid/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slow_squid_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ホワイトクリアー / オレンジストライプ",
+      "name": "White Clear / Orange Stripe",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        120,
+        150,
+        180,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slow-squid/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slow_squid_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "クリアー / ピンクグローストライプ",
+      "name": "Clear / Pink Glowing Stripe",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        120,
+        150,
+        180,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slow-squid/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slow_squid_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "リアル茶 / グロー リアルスクイッド",
+      "name": "Real Brown / Pink Real Squid",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        120,
+        150,
+        180,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slow-squid/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slow_squid_6.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "リアルクリア / グロー 赤イカ",
+      "name": "Real Clear / Glowing Neon Flying Squid",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        120,
+        150,
+        180,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slow-squid/007.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slow_squid_7.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "リアル ラメ / ブルーピンク",
+      "name": "Real Lamé",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        90,
+        120,
+        150,
+        180,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/slow-squid/008.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/slow_squid_8.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/slow-squid/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +221,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-f6bead1f020c"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2019/03/27/slow-squid/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "状来のメタルジグには実現不可能なライブリーアクションを備え、ソフトベイトでは攻略できないディープゾーンを攻略可能。小イカを捕食している場合に有効です。",
+    "pt": ""
   }
 }

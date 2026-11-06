@@ -6,15 +6,186 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "140",
+      "nameJa": "KSH",
+      "name": "KSH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/ebiran-bg/140.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/02/140-KSH.jpg"
+    },
+    {
+      "code": "223",
+      "nameJa": "KNM",
+      "name": "KNM",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/ebiran-bg/223.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/02/223-KNM.jpg"
+    },
+    {
+      "code": "224",
+      "nameJa": "CHBPIW",
+      "name": "CHBPIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/ebiran-bg/224.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/02/224.CHBPIW.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "GGD",
+      "name": "GGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/ebiran-bg/011.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/02/11.GGD_.jpg"
+    },
+    {
+      "code": "134",
+      "nameJa": "RGDL",
+      "name": "RGDL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/ebiran-bg/134.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/02/134.RGDL_.jpg"
+    },
+    {
+      "code": "88",
+      "nameJa": "ALZL",
+      "name": "ALZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/ebiran-bg/088.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/02/88.AlZL_.jpg"
+    },
+    {
+      "code": "206",
+      "nameJa": "PPWFL",
+      "name": "PPWFL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/ebiran-bg/206.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/02/206.PPWFL_.jpg"
+    },
+    {
+      "code": "291",
+      "nameJa": "PHCC",
+      "name": "PHCC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        50,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/ebiran-bg/291.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/02/291.PHCC_.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/ebiran-bg/140.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "udrY4DeMy3A",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "yQcyCpOA5nw",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/ebiran-bg/",
     "additional": [],
@@ -23,11 +194,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-e55abf22bb38"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/ebiran-bg/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "この状態になってしまうとせっかくキャストしても思い通りのアクションが発生しないばかりかサワラなどの鋭い歯を持つ魚がミスバイトしてしまいロストする可能性がある。エビランは名の通りエビ状態のメカニズムを徹底的に研究し、状況に関わらずテーリングを自動的に解除する『エビランシステム』をボディに搭載。 エビランブレードでは攻めきれなかった深いエリアや潮の早いエリアの攻略はもちろん、より安静性を増したボディが高速巻きでのさらなる安定性を実現。\n\nさらには沖磯や沖堤防などのエリアでも遠投性を生かした攻略範囲が飛躍的に拡大。小型ベイトの偏食パターンにも効果を発揮。",
+    "pt": ""
   }
 }

@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -96,8 +96,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/spy/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/spy/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -108,11 +110,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-8c52d88484e2"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/spy.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ロングスライド",
+      "pt": ""
+    },
+    {
+      "ja": "ロングスパイラルダート",
+      "pt": ""
+    },
+    {
+      "ja": "バイブレーション",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ハイピッチ系ジグの味付けをしつつもスローピッチにおける釣果でも多くの実績を残しているジグ。ジャーク後のアクションは垂直落下を防ぎ魚の警戒心を和らげるとともにフォールアクションにより常に魚にアピールし続けます。ハイピッチでは飛びのアクションに加えその後のフォールバイトを誘発。スローピッチでは大型の根魚から遊泳力のある青物まで幅広く対応。迷った時のスーパーアイテムとなることでしょう。",
+    "pt": ""
   }
 }

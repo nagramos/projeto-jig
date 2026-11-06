@@ -6,43 +6,120 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 80,
-      "lengthMm": null,
+      "lengthMm": 95,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 100,
-      "lengthMm": null,
+      "lengthMm": 110,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 125,
-      "lengthMm": null,
+      "lengthMm": 115,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 150,
-      "lengthMm": null,
+      "lengthMm": 125,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 200,
-      "lengthMm": null,
+      "lengthMm": 135,
       "widthMm": null,
       "priceJpy": null
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ZGR",
+      "name": "ZGR",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka-special-zebra-w-o-hook/001.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698046570i7fsBEZwmb9UXMFP.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ZLDP",
+      "name": "ZLDP",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka-special-zebra-w-o-hook/002.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698046574ayVNQCFXvpK91qrU.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ZLP",
+      "name": "ZLP",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka-special-zebra-w-o-hook/003.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload16980465778Uehj5Y3v1tEuTD0.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ZLS",
+      "name": "ZLS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka-special-zebra-w-o-hook/004.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698046582sPxR3Uy4ig8QATuG.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/yo-zuri/blanka-special-zebra-w-o-hook/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -54,11 +131,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-yo-zuri-d68b5d13cebd"
-    ]
+    ],
+    "reader": "yo-zuri",
+    "url": "https://www.duel.co.jp/products/detail.php?pid=326",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

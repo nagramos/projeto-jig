@@ -12,7 +12,7 @@ const DICIONARIO = [
   ['キャンディ', 'Candy '], ['ダークナイト', 'Dark Knight'], ['エッジ', 'Edge '], ['ブラック', 'Black '], ['オレンジ', 'Orange '],
   ['ホワイト', 'White '], ['イエロー', 'Yellow '], ['オリーブ', 'Olive '], ['ブラウン', 'Brown '], ['クリア', 'Clear '],
   ['ホロ', 'Holo '], ['マット', 'Matte '], ['フラッシュ', 'Flash '], ['ベイト', 'Bait '], ['ナチュラル', 'Natural '],
-  ['レインボー', 'Rainbow '], ['ミラー', 'Mirror '], ['パール', 'Pearl '], ['フル', 'Full '], ['ダブル', 'Double '],
+  ['レインボー', 'Rainbow '], ['ミラー', 'Mirror '], ['パール', 'Pearl '], ['フル', 'Full '], ['テイル', 'Tail '], ['テール', 'Tail '], ['ヘッド', 'Head '], ['ラメ', 'Glitter '], ['スモーク', 'Smoke '], ['ベリー', 'Belly '], ['ダブル', 'Double '],
   ['金', 'Gold '], ['銀', 'Silver '], ['赤', 'Red '], ['黒', 'Black '], ['夜光', 'Glow '], ['蛍光', 'Fluorescent '],
 ];
 

@@ -3,18 +3,183 @@
   "slug": "dead-bait-metal",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Dead Bait Metal",
-  "nameJa": null,
+  "nameJa": "デッドベイト メタル",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 140,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [
     "Off-shore model",
     "Shore jigging model"
   ],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        140,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/dead-bait-metal/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/dead_bait_metal_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ピンクバック",
+      "name": "Pink Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        140,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/dead-bait-metal/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/dead_bait_metal_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルーバック",
+      "name": "Blue Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        140,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/dead-bait-metal/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/dead_bait_metal_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ブルーグリーン",
+      "name": "Blue Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        140,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/dead-bait-metal/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/dead_bait_metal_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "オール シルバー",
+      "name": "All Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        140,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/dead-bait-metal/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/dead_bait_metal_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "プレーン シルバー",
+      "name": "Plain Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        140,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/dead-bait-metal/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/dead_bait_metal_6.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "ウェーブ シルバー グローベリー",
+      "name": "Wave Silver Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        120,
+        140,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/dead-bait-metal/007.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/dead_bait_metal_7.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/dead-bait-metal/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -26,11 +191,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-7c45da49ee96"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2019/03/27/dead-bait-metal/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ドテラ流しによるジギングが主流のエリアにマッチした、完全ナナメ引き対応のメタルジグです。",
+    "pt": ""
   }
 }

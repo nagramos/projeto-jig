@@ -3,18 +3,435 @@
   "slug": "slow-blatt-l",
   "manufacturer": "palms",
   "name": "Slow Blatt L",
-  "nameJa": null,
+  "nameJa": "スローブラットL",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": 105,
+      "widthMm": null,
+      "priceJpy": 1380
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 121,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 133,
+      "widthMm": null,
+      "priceJpy": 1650
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 143,
+      "widthMm": null,
+      "priceJpy": 1780
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 156,
+      "widthMm": null,
+      "priceJpy": 2010
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 164,
+      "widthMm": null,
+      "priceJpy": 2230
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 175,
+      "widthMm": null,
+      "priceJpy": 2610
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 181,
+      "widthMm": null,
+      "priceJpy": 2770
+    },
+    {
+      "weightG": 230,
+      "lengthMm": 199,
+      "widthMm": null,
+      "priceJpy": 3230
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 207,
+      "widthMm": null,
+      "priceJpy": 3810
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "MG-530",
+      "nameJa": "ゼブラグロー (ストライプグロー)",
+      "name": "Zebra Glow (ストライプGlow )",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/MG-530.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/mg_530.jpg"
+    },
+    {
+      "code": "H-531",
+      "nameJa": "ゼブラレッド (ストライプグロー)",
+      "name": "Zebra Red (ストライプGlow )",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/H-531.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/h_531.jpg"
+    },
+    {
+      "code": "MG-10",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/MG-10.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/mg_10.jpg"
+    },
+    {
+      "code": "H-612",
+      "nameJa": "ラグーン (グローライン)",
+      "name": "ラグーン (Glow ライン)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/H-612.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/h_612.jpg"
+    },
+    {
+      "code": "H-04",
+      "nameJa": "ピンク (グローライン)",
+      "name": "Pink (Glow ライン)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/H-04.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/h_04.jpg"
+    },
+    {
+      "code": "MG-529",
+      "nameJa": "クリアマグマ",
+      "name": "Clear マグマ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/MG-529.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/mg_529.jpg"
+    },
+    {
+      "code": "MG-98",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/MG-98.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/mg_98.jpg"
+    },
+    {
+      "code": "MG-510",
+      "nameJa": "ゴールドグリーン",
+      "name": "Gold Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/MG-510.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/mg_510.jpg"
+    },
+    {
+      "code": "MG-547",
+      "nameJa": "ゼブラゴールド (ストライプグロー)",
+      "name": "Zebra Gold (ストライプGlow )",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/MG-547.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/mg_547.jpg"
+    },
+    {
+      "code": "(※注)",
+      "nameJa": "パープルスターダスト (スポットグロー)",
+      "name": "Purple スターダスト (スポットGlow )",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/(※注).webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/mg_104.jpg"
+    },
+    {
+      "code": "(※注)",
+      "nameJa": "ライムスターダスト (スポットグロー)",
+      "name": "ライムスターダスト (スポットGlow )",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/(※注).webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/mg_131.jpg"
+    },
+    {
+      "code": "(※注)",
+      "nameJa": "レッドスターダスト (スポットグロー)",
+      "name": "Red スターダスト (スポットGlow )",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/(※注).webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/mg_132.jpg"
+    },
+    {
+      "code": "G-552",
+      "nameJa": "ゼブラオレンジ (グローベース)",
+      "name": "Zebra Orange (Glow ベース)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        230,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-l/G-552.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-l/color/g_552.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/slow-blatt-l/MG-530.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "BPoQusi2SyI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "UPJbczTC_GE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "i_lidAE5EvQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "ywaSJnLjz0s",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "SV_kmxUYwyU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "408ZnD3FbXg",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=slow-blatt-l",
     "additional": [],
@@ -23,11 +440,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-d6118496fe1f"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=slow-blatt-l",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ヘッドシェイプ",
+      "pt": ""
+    },
+    {
+      "ja": "センターキール",
+      "pt": ""
+    },
+    {
+      "ja": "スケールバランス",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ロングスケールならではのコンパクトな投影面積を持つ低抵抗ボディが、入力に対する高いレスポンスを発揮。同時に追従可能なスピード域が広がることで、魅せて食わせるスロージギングにおいて、スピーディに魅せてフォールで食わせるという新たな戦略を可能にします。徹底した実戦から導かれたウエイトバランスは「静」と「動」のスムーズなつながりを可能にし、アングラ−の意図するスライドやフォールをもコントロール可能にしました。もちろんそこには1/2や1/3といった移動距離の短い巻き上げにも対応するレスポンスも備わります。元来ハイプレッシャー下のターゲットや低活性の魚に対して有効なスロージギングにあって、任意のレンジ内で見切られることなくジグを操り、安定したフォールで的確にバイトに持ち込むスペックを実現することで、新たな突破口を提案します。",
+    "pt": ""
   }
 }

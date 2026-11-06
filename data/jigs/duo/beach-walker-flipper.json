@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [
     "32.0",
@@ -17,12 +17,152 @@
     "MB22",
     "iTMB33"
   ],
-  "colors": [],
+  "colors": [
+    {
+      "code": "GPA0540",
+      "nameJa": "ヒラメゴールドPB",
+      "name": "ヒGlitter Gold PB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/beach-walker-flipper/GPA0540.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999846/FPiTMB33_GPA0540.jpg"
+    },
+    {
+      "code": "GPA0813",
+      "nameJa": "ゴールドピンクヘッドOB",
+      "name": "Gold Pink Head OB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/beach-walker-flipper/GPA0813.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999924/FPiTMB33_GPA0813.jpg"
+    },
+    {
+      "code": "PSA0803",
+      "nameJa": "ギラマズメイワシ",
+      "name": "ギラマズメSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/beach-walker-flipper/PSA0803.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999981/FPiTMB33_PSA0803.jpg"
+    },
+    {
+      "code": "GYA0730",
+      "nameJa": "UVヒラメピンク",
+      "name": "UVヒGlitter Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/beach-walker-flipper/GYA0730.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000059/FPiTMB33_GYA0730.jpg"
+    },
+    {
+      "code": "GYA0921",
+      "nameJa": "ピンクシャイニーブルーGB",
+      "name": "Pink シャイニーBlue GB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/beach-walker-flipper/GYA0921.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000135/FPiTMB33_GYA0921.jpg"
+    },
+    {
+      "code": "PCC0825",
+      "nameJa": "ブルピンゴールド",
+      "name": "Blue-Pink Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/beach-walker-flipper/PCC0825.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000215/FPiTMB33_PCC0825.jpg"
+    },
+    {
+      "code": "PCC0543",
+      "nameJa": "マットピンクグロー",
+      "name": "Matte Pink Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/beach-walker-flipper/PCC0543.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/body_images/1786003421/IMG_7419.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "雨ばかりの9月が絶好調",
+      "name": "雨ばかりの9月が絶好調",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/beach-walker-flipper/008.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/staff-reports/thumbnail_images/1790766259/IMG_3888.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "鹿島灘必需品!!️",
+      "name": "鹿島灘必需品!!️",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/beach-walker-flipper/009.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/staff-reports/thumbnail_images/1787899666/IMG_3157.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/duo/beach-walker-flipper/GPA0540.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "tqSaeTPNFN0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "o7iS9rbSpkM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "_hI6vZA7N98",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.duo-inc.co.jp/product/82",
     "additional": [
@@ -39,11 +179,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "duo-82"
-    ]
+    ],
+    "reader": "duo",
+    "url": "https://www.duo-inc.co.jp/product/82",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

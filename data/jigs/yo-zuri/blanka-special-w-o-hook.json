@@ -6,31 +6,117 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 100,
-      "lengthMm": null,
+      "lengthMm": 110,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 125,
-      "lengthMm": null,
+      "lengthMm": 115,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 150,
-      "lengthMm": null,
+      "lengthMm": 125,
       "widthMm": null,
       "priceJpy": null
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "GAR",
+      "name": "GAR",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka-special-w-o-hook/001.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1647053527NKqMETgav8SzmVDB.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "GOG",
+      "name": "GOG",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka-special-w-o-hook/002.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1647053532HuEA6KX8ZViF20ew.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "AP",
+      "name": "AP",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka-special-w-o-hook/003.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1647053537svQ3SrLm1AbVpnW0.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ADPU",
+      "name": "ADPU",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka-special-w-o-hook/004.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1647053542psG0nh8uZYPtdKS1.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "SBP",
+      "name": "SBP",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        125,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/yo-zuri/blanka-special-w-o-hook/005.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1647053547Ck6NDpxTV2H1zqZa.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/yo-zuri/blanka-special-w-o-hook/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -42,11 +128,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-yo-zuri-0364b2e64a22"
-    ]
+    ],
+    "reader": "yo-zuri",
+    "url": "https://www.duel.co.jp/products/detail.php?pid=325",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

@@ -6,15 +6,162 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーブルー",
+      "name": "Blue Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten/001.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_fallten_new2022_fallten_01_w500px_h86px.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "ケイムラマイワシ",
+      "name": "Keimura (UV) Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten/003.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_fallten_new2022_fallten_03uv_w500px_h86px.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten/005.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_fallten_new2022_fallten_05_w500px_h86px.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "ブルピンゼブラ",
+      "name": "Blue-Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten/007.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_fallten_new2022_fallten_07gl_w500px_h86px.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "グローヘッドシルバー",
+      "name": "Glow Head Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten/009.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_fallten_new2022_fallten_09gl_w500px_h86px.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "オレンジキャンディ",
+      "name": "Orange Candy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten/011.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_fallten_new2022_fallten_11_w500px_h86px.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "光沢チャート",
+      "name": "光沢Chartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten/007.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_fallten_new2022_Fallten30_KC01_w500px_h86px.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "よく飛び、素早くフォールする、 テールヘビー型 大本命メタルジグ!!",
+      "name": "よく飛び、素早くフォールする、 Tail ヘビー型 大本命メタルジグ!!",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten/008.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/fallten/fallten/new2022/fallten_pr01.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "フォルテンTG",
+      "name": "フォルテンTG",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten/009.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_falltentg_bn02_w274px_h206px.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/blueblue/fallten/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "3bRpK8VQRRg",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "lFZvvANX-7I",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "oaiIhcRLH5g",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "N4xGfWbwmKc",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.bluebluefishing.com/item/detail/003926/",
     "additional": [],
@@ -23,11 +170,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-blueblue-5a9caa218420"
-    ]
+    ],
+    "reader": "blueblue",
+    "url": "https://www.bluebluefishing.com/item/detail/003926/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

@@ -3,18 +3,299 @@
   "slug": "tobisugi-daniel-blade-30g40g",
   "manufacturer": "jackson",
   "name": "Tobisugi Daniel Blade 30g40g",
-  "nameJa": null,
+  "nameJa": "飛び過ぎダニエルブレード 30g / 40g",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": 75,
+      "widthMm": null,
+      "priceJpy": 1430
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 83,
+      "widthMm": null,
+      "priceJpy": 1485
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "CRB",
+      "nameJa": "レインボー (40gの規格のみ)",
+      "name": "Rainbow (40gの規格のみ)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/CRB.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729665198.jpg"
+    },
+    {
+      "code": "GRC",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/GRC.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729665204.jpg"
+    },
+    {
+      "code": "KPI",
+      "nameJa": "ケイムラピンクイワシ",
+      "name": "Keimura (UV) Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/KPI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729665211.jpg"
+    },
+    {
+      "code": "MBP",
+      "nameJa": "マジックブルピン",
+      "name": "マジックBlue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/MBP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729665235.jpg"
+    },
+    {
+      "code": "SBP",
+      "nameJa": "ブルピンイワシ",
+      "name": "Blue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/SBP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729665242.jpg"
+    },
+    {
+      "code": "SGR",
+      "nameJa": "ゴールドレインボー",
+      "name": "Gold Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/SGR.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729665259.jpg"
+    },
+    {
+      "code": "ZBG",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/ZBG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729665273.jpg"
+    },
+    {
+      "code": "LIW",
+      "nameJa": "ライブイワシ",
+      "name": "Live Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/LIW.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729665228.jpg"
+    },
+    {
+      "code": "WHE",
+      "nameJa": "ヒラメノエサ",
+      "name": "ヒGlitter ノエサ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/WHE.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729665266.jpg"
+    },
+    {
+      "code": "ZGP",
+      "nameJa": "ゼブラグローピンク",
+      "name": "Zebra Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/ZGP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729665280.jpg"
+    },
+    {
+      "code": "GIW",
+      "nameJa": "グローイワシ (40gの規格のみ)",
+      "name": "Glow Sardine (40gの規格のみ)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/GIW.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729656639.jpg"
+    },
+    {
+      "code": "KSV",
+      "nameJa": "ケイムラシルバー (40gの規格のみ)",
+      "name": "Keimura (UV) Silver (40gの規格のみ)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/KSV.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729656660.jpg"
+    },
+    {
+      "code": "LBT",
+      "nameJa": "ライブベイト (40gの規格のみ)",
+      "name": "Live Bait (40gの規格のみ)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/LBT.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729656677.jpg"
+    },
+    {
+      "code": "GGII",
+      "nameJa": "ゴールドグリーンII",
+      "name": "Gold Green II",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/GGII.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2020/02/tobisugi-daniel-blade_GG2.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/tobisugi-daniel-blade-30g40g/CRB.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "5drkMBuylGw",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "2DZz39zIPKo",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "LaH_YJ53wjs",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "v5BZzF8_7fk",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "zr-CPXJrhYk",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "59CDUHVZOAE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://jackson.jp/products/tobisugi-daniel-blade-30g-40g",
     "additional": [],
@@ -23,11 +304,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-43f714580a20"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/tobisugi-daniel-blade-30g-40g",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ブレードでも飛び過ぎ! テールフックからわずかにオフセットされた位置に装着されたブレードは、フックと絡まるトラブルはほぼありません。ブレードとフックを分割化したことでブレードに余計な抵抗が掛からず、立ち上がりや回転速度も速くなっています。このブレードは単にフラッシングや振動でアピール力を高めるだけではなく、回転の抵抗によってボディのワイドウォブリングアクションを適度に抑えるため、ファースト気味のリトリーブスピードにも対応します。またブレードが水に絡むので、水面を早巻きしても跳ねすぎることなくバジング的に使うことも可能。ボディを形成する鉛部の形状はブレードを装着することを前提に適正化したためブレードが原因となる飛距離低下は無く、まさに飛び過ぎるルアーに仕上がっています。また、テールのトレブルフックの他に頭の後方部にアシストフックがセッティングされているため、バラしも軽減されます。",
+    "pt": ""
   }
 }

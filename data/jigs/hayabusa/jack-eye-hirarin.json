@@ -6,15 +6,148 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 715
+    },
+    {
+      "weightG": 7,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 737
+    },
+    {
+      "weightG": 10,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 737
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ケイムラブルーイワシパール",
+      "name": "Keimura (UV) Blue Sardine Pearl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        10
+      ],
+      "jan": [
+        "4993722963240",
+        "4993722963295",
+        "4993722963349"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-hirarin/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS435_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ケイムラピンクイワシ蛍光ピンク",
+      "name": "Keimura (UV) Pink Sardine Fluorescent Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        10
+      ],
+      "jan": [
+        "4993722963257",
+        "4993722963301",
+        "4993722963356"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-hirarin/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS435_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ケイムラアカキン蛍光オレンジ",
+      "name": "Keimura (UV) Red-Gold Fluorescent Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        10
+      ],
+      "jan": [
+        "4993722963264",
+        "4993722963318",
+        "4993722963363"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-hirarin/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS435_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラミドキン蛍光イエロー",
+      "name": "Keimura (UV) ミドキンFluorescent Yellow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        10
+      ],
+      "jan": [
+        "4993722963271",
+        "4993722963325",
+        "4993722963370"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-hirarin/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS435_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "シルバー青夜光",
+      "name": "Silver 青Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        10
+      ],
+      "jan": [
+        "4993722963288",
+        "4993722963332",
+        "4993722963387"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-hirarin/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS435_5.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-hirarin/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "fMXa9CrZctA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.hayabusa.co.jp/hayabusa/products/FS435/",
     "additional": [],
@@ -23,11 +156,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-36ddfc8501da"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS435/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ターゲットに対して長時間アピールできるスローフォール。喰い渋る状況でも口を使わせます。",
+      "pt": ""
+    },
+    {
+      "ja": "瞬間的な視覚変化でバイトを誘発するリバーシブル仕様。視認性の良いカラーを採用しサイトでの操作性も向上させています。",
+      "pt": ""
+    },
+    {
+      "ja": "日中など活性が落ちたタイミングは極小ジグのスローフォールが効く!小型青物狙いのスーパーライトショアジギングにもオススメ。",
+      "pt": ""
+    },
+    {
+      "ja": "もちろん根魚狙いには抜群の実釣力を発揮。視認性の良さもあり、狙いのゾーンジャストに落とし込むことが可能です。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "アジ・メバルなどのライトターゲットから小型青物まで、幅広く狙うことができるライトスロージグです。極小ボディのスローフォールが、カサゴなどの根魚狙いや低活性の青物を喰わせたい時に力を発揮します。左右でカラーが異なり、視覚変化でバイトを誘発。また、視認性が高く、快適な操作性を実現しています。",
+    "pt": ""
   }
 }

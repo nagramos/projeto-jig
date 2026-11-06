@@ -6,13 +6,41 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": 83,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 103,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/mb1/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/mb1/g01.webp",
+      "/images/jigs/cb-one/mb1/g02.webp",
+      "/images/jigs/cb-one/mb1/g03.webp",
+      "/images/jigs/cb-one/mb1/g04.webp",
+      "/images/jigs/cb-one/mb1/g05.webp",
+      "/images/jigs/cb-one/mb1/g06.webp",
+      "/images/jigs/cb-one/mb1/g07.webp",
+      "/images/jigs/cb-one/mb1/g08.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +51,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-d3272a07b143"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/mb1/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "エムビーワンは鰯やコウナゴなどの小型のベイトが水面下で密集している場面で、水面下のベイトボールの中の誘いにおいて効果の高いメタルジグです。ジャークもフォールも同様のアクションを起こす上下左右完全対称のフォルムは、上げ下げいずれにおいても進行方向が頭となり切り込みやすく、ベイトの群れの中でネチネチと一定のスライド幅で誘うことが可能です。それぞれの見え方をする4つの面は平打ち時にチカチカと明滅アピールを連続し、長さのわりに体積があるため細くて重く、小型ベイトの攻略において有効なスモールフォルムです。広範囲を探る釣りではなく、ターゲットとの距離が近い接近戦に威力を発揮します。群れから弾かれたベイトを演出 イワシやコウナゴなどの小さなベイトの群れの中で、餌の動きにしか反応しないクレバーなターゲットを欺ける至極ナチュラルなアクション。ジャークで横向きに推進し始めるとブレーキがかかり、すぐにユラッと脱力し水平のフォール、もしくは平打ちのバックスライドで誘います。ロングスライドもロングフォールもしない、ターゲットと接近した状態に効く緻密な動きの穏やかなアピールです。\n\nベイト反応の深度でフォールアクション、またジャークではソフトな入力のワンピッチ。上げ下げ、どちらの操作にも対応します。\n\n[フックセッティングについて] スピニングタックルでのジャークアクションはリアフックが高確率でリーダーを拾うため、フロントフックのみで使用してください。ベイトタックルはフロント&リアフックでOKです。",
+    "pt": ""
   }
 }

@@ -6,12 +6,169 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/breaden/13islider/001.webp",
+      "sourceImage": "https://breaden.net/img/13islider45_01.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "ブルーイワシラメ",
+      "name": "Blue Sardine Glitter",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/breaden/13islider/003.webp",
+      "sourceImage": "https://breaden.net/img/13islider45_03.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/breaden/13islider/005.webp",
+      "sourceImage": "https://breaden.net/img/13islider45_05.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "モリマンゴー",
+      "name": "モリマンゴー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/breaden/13islider/007.webp",
+      "sourceImage": "https://breaden.net/img/13islider45_07.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "バイスライダー07",
+      "name": "バイスライダー07",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/breaden/13islider/005.webp",
+      "sourceImage": "https://breaden.net/img/13islider07_2026_2.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "サクラグロー",
+      "name": "サクラGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/breaden/13islider/009.webp",
+      "sourceImage": "https://breaden.net/img/09_sakuraglow.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "Metalmaru/メタルマル",
+      "name": "Metalmaru/メタルマル",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/breaden/13islider/007.webp",
+      "sourceImage": "https://breaden.net/img/%E3%82%B5%E3%83%A0%E3%83%8D_%E3%83%A1%E3%82%BF%E3%83%AB%E3%83%9E%E3%83%AB.jpg"
+    },
+    {
+      "code": "VIB/CathyMersey/ビーバイブ キャシーマージー",
+      "nameJa": "VIB/CathyMersey/ビーバイブ キャシーマージー",
+      "name": "VIB/CathyMersey/ビーバイブ キャシーマージー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/breaden/13islider/VIB/CathyMersey/ビーバイブ キャシーマージー.webp",
+      "sourceImage": "https://breaden.net/img/%E3%82%B5%E3%83%A0%E3%83%8D_%E3%82%AD%E3%83%A3%E3%82%B7%E3%83%BC.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "エビのさんぽ",
+      "name": "エビのさんぽ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/breaden/13islider/009.webp",
+      "sourceImage": "https://breaden.net/img/%E3%82%B5%E3%83%A0%E3%83%8D_%E3%82%A8%E3%83%93%E3%81%95%E3%82%93.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "minimaru Evology/ミニマルエボロジー",
+      "name": "minimaru Evology/ミニマルエボロジー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/breaden/13islider/010.webp",
+      "sourceImage": "https://breaden.net/img/%E3%82%B5%E3%83%A0%E3%83%8D_%E3%83%9F%E3%83%8B%E3%83%9E%E3%83%AB.jpg"
+    },
+    {
+      "code": "VIB30/ビーバイブ30",
+      "nameJa": "VIB30/ビーバイブ30",
+      "name": "VIB30/ビーバイブ30",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/breaden/13islider/VIB30/ビーバイブ30.webp",
+      "sourceImage": "https://breaden.net/img/%E3%82%B5%E3%83%A0%E3%83%8D_%E3%83%93%E3%83%BC%E3%83%8F%E3%82%A4%E3%83%96.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "WORM/ワーム",
+      "name": "WORM/ワーム",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/breaden/13islider/012.webp",
+      "sourceImage": "https://breaden.net/img/%E3%82%B5%E3%83%A0%E3%83%8D_%E3%83%AF%E3%83%BC%E3%83%A0.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/breaden/13islider/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +180,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-breaden-d632dd0ba6"
-    ]
+    ],
+    "reader": "breaden",
+    "url": "https://breaden.net/product/Lure/13iSlider.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "近距離やナイトゲーム対応設定。 港湾部のナイトメバリングではフロントヘビーセッティングでの揺らぎテンションフォールが効果的です。スローなただ巻きからそのままテンションフォールさせます。この際に重要なのは「ジグヘッド+ワーム」だと思って13isliderを操作する事です。本流のボトムを狙う時も非常に有効です。 思い切ってアップに打ち込み、ボトムをチョンチョンと小突きながら手前に寄せてきます。アジがフィッシュライクになってライズがある時などはこの13isliderの出番です。 リアヘビーセッティングで、着水後すぐシェイキングしながらのリトリーブや、中層では狭いピッチでのトゥイッチ&フリーフォールで攻めます。またボトム狙いではジャークからのフリーフォールが有効で、ワーミングを遥かに凌ぐ好釣もしばしばあります。\n\n基本は朝夕のマズメ時に、本流の中でフィーディングモードに入る瀬戸内巨メバルに対応するための設定です。 スライドアクションは10g と変わらぬスピードの滑り出しですが、スライド幅は少し小さく、追いの距離の短いメバルに絶好のアクションを産み出します。 まずはTRorTE83deep などでの抜群の飛距離を利用して本流のヨレへ撃ち込み、水面直下から上下1m 程度のゆっくりした振り幅でリフト&フォールで攻め、だんだんとレンジを落していきます。 アタリは概ねフリーフォール時に訪れますが、フォールに反応が悪い場合は逆付けで水面直下をステディにリトリーブさせます。デイタイムにボトムを攻める場合は、リアクション狙いですから比較的大きめに跳ね上げ、フォールもフリーでストンと落す事が肝要です。\n\nほぼ全てのジャンルで使用されている『メタルジグ』は近代ルアーゲームの主流でしょう。 色んなタイプのメタルジグが存在しますが、ライトゲームというジャンルにおいてもっとも普遍的に要求されるアクションは何かと考えた結果が「バックスライド」と「揺らぎフォール」の二大要素です。 したがってこのジグは前後を場面によって使い分ける事を前提として作り上げましたが、その機能が最も色濃く反映されているのが10g です。リアヘビーセッティング+リフト&フリーフォールでの素晴らしいバックスライドアクション(自走)と、フロントヘビーセッティング+リトリーブ&テンションフォールの適度なスピードと揺らぎがフィッシュライクになったマダイや巨アジやハタ類などを強く誘います。",
+    "pt": ""
   }
 }

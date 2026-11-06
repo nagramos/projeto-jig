@@ -3,15 +3,161 @@
   "slug": "real-cutlassfish",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Real Cutlassfish",
-  "nameJa": null,
+  "nameJa": "まんま太刀魚",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 230,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 280,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 330,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "01 ミラーホロ",
+      "name": "Mirror Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/real-cutlassfish/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0120MIRROR20HOLO-1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "02 ウェーブホロ",
+      "name": "Wave Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/real-cutlassfish/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0220WAVE20HOLO-1.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "03 レーザーホロ",
+      "name": "Lazer Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/real-cutlassfish/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0320LAZER20HOLO-1.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "04 レンズホロGB",
+      "name": "Lenz Holo Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/real-cutlassfish/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0420LENZ20HOLO20GLOWING20BELLY-1.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "05 クラッシュホロGB",
+      "name": "Crash Holo Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/real-cutlassfish/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0520CRASH20HOLO20GLOWING20BELLY-1.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "06 クリスタルホロGB",
+      "name": "Crystal Holo Glowing Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        230,
+        280,
+        330,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/real-cutlassfish/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0620CRYSTAL20HOLO20GLOWING20BELLY-1.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/real-cutlassfish/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +169,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-521714d32338"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2021/02/08/real-cutlassfish/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "A metal jig dedicated to swordfish baits!\n\nWith the design imitating cutlassfish and is in the strongest when the fish feed on slim and long fish. By shaping the jig into a long and thin cutlassfish shape and shifting the eye to the ventral side to create a forward center of gravity, the jig produces a vertical movement with less sliding action. This jig is specially designed for the appearance and action of natural wobbling action and is very effective for catching large bluefish and other species.\n\n“Real Cutlassfish” Jig is specifically designed to mimic the vertical movements of a cutlassfish in the ocean. Sharp, fast movements followed by a large slide attracts predators attention and the fluttering action on the jigs descent entices the bite. This is a big fish jig and perfectly mimics the slender, shiny, profile of species that these predators eat.",
+    "pt": ""
   }
 }

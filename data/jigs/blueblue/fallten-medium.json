@@ -6,15 +6,207 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーブルー",
+      "name": "Blue Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/001.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/fallten/mid/falltenm_c01.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/007.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/fallten/mid/falltenm_c07.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "ピンクバックグロー",
+      "name": "Pink バックGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/009.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/fallten/mid/falltenm_c09.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "オールピンク",
+      "name": "オールPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/011.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/fallten/mid/falltenm_c11.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "ムラピングロー",
+      "name": "ムラピンGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/013.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/fallten/mid/falltenm_c13.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "トウキョウハダカイワシ",
+      "name": "トウキョウハダカSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/015.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/fallten/mid/falltenm_c15.png"
+    },
+    {
+      "code": "17",
+      "nameJa": "ファンクションゴールド",
+      "name": "ファンクションGold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/017.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/fallten/mid/falltenm_c17.png"
+    },
+    {
+      "code": "23",
+      "nameJa": "江戸前レッドピンク",
+      "name": "江戸前Red Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/023.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_mid_fallten_23_w500px_h93px.png"
+    },
+    {
+      "code": "25",
+      "nameJa": "ベタピンシルバー",
+      "name": "ベタピンSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/025.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_mid_fallten_25_w500px_h93px.png"
+    },
+    {
+      "code": "19",
+      "nameJa": "房総サンセット",
+      "name": "房総サンセット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/019.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/fallten/mid/002.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "開発ストーリー",
+      "name": "開発ストーリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/011.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/meddium/title-M_001.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "講師 吉澤竜郎による宮城のタチウオジギング!!",
+      "name": "講師 吉澤竜郎による宮城のHairtail ジギング!!",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/012.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/fallten/choka/002.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "フォルテンTG",
+      "name": "フォルテンTG",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/fallten-medium/013.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_falltentg_bn02_w274px_h206px.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/blueblue/fallten-medium/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "TD1kwjLzNIY",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "LBlFXXkC4Ug",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "2IuTBdA2pDQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.bluebluefishing.com/item/detail/000633/",
     "additional": [],
@@ -23,11 +215,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-blueblue-c17e65e08bb3"
-    ]
+    ],
+    "reader": "blueblue",
+    "url": "https://www.bluebluefishing.com/item/detail/000633/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

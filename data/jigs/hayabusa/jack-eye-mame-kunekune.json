@@ -6,12 +6,194 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 770
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 770
+    },
+    {
+      "weightG": 7,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 792
+    },
+    {
+      "weightG": 10,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 792
+    },
+    {
+      "weightG": 15,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 825
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "リアル魚鱗ブルーイワシ網目夜光/夜光",
+      "name": "リアル魚鱗Blue Sardine 網目Glow /Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "jan": [
+        "4993722146667",
+        "4993722146728",
+        "4993722146780",
+        "4993722146841",
+        "4993722322009"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-kunekune/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS442_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "リアル魚鱗ピンクイワシ/蛍光ピンク",
+      "name": "リアル魚鱗Pink Sardine /Fluorescent Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "jan": [
+        "4993722146674",
+        "4993722146735",
+        "4993722146797",
+        "4993722146858",
+        "4993722322016"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-kunekune/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS442_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ケイムラアカキン/蛍光レッド",
+      "name": "Keimura (UV) Red-Gold /Fluorescent Red",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "jan": [
+        "4993722146681",
+        "4993722146742",
+        "4993722146803",
+        "4993722146865",
+        "4993722322023"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-kunekune/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS442_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "リアル魚鱗チャートミドキン/チャート",
+      "name": "リアル魚鱗Chartreuse ミドキン/Chartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "jan": [
+        "4993722146698",
+        "4993722146759",
+        "4993722146810",
+        "4993722146872",
+        "4993722322030"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-kunekune/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS442_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "シルバー青夜光ゼブラ/青夜光",
+      "name": "Silver 青Glow Zebra /青Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "jan": [
+        "4993722146704",
+        "4993722146766",
+        "4993722146827",
+        "4993722146889",
+        "4993722322047"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-kunekune/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS442_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "ゴールドオレンジゼブラ/蛍光オレンジ",
+      "name": "Gold Orange Zebra /Fluorescent Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "jan": [
+        "4993722146711",
+        "4993722146773",
+        "4993722146834",
+        "4993722146896",
+        "4993722322054"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-mame-kunekune/006.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS442_6.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-mame-kunekune/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +205,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-c00654edd79c"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS442/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "「裏表カラーチェンジ」でバイト誘発&視認性向上",
+      "pt": ""
+    },
+    {
+      "ja": "左から10g,7g,5g,3g",
+      "pt": ""
+    },
+    {
+      "ja": "カラーNo.1.2は鱗の隙間が光る網目グロー仕様! ※写真はNo.1リアル魚鱗ブルーイワシ網目夜光",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ジャックアイクネクネのダウンサイジングモデルが登場! 根魚に有効なネクタイを装備し、ただ巻きするだけでまるで生きているかのようなクネクネアクションを発動。 また、根魚以外にもアジやサバなど小型回遊魚のフッキングを高める「サビキアシスト」も搭載。 よりカンタンにライトゲームを楽しみたい方へ向けた、手軽に楽しめるライト五目ジグの登場です。",
+    "pt": ""
   }
 }

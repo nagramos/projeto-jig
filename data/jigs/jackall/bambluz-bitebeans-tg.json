@@ -3,18 +3,190 @@
   "slug": "bambluz-bitebeans-tg",
   "manufacturer": "jackall",
   "name": "BAMBLUZ BITEBEANS TG",
-  "nameJa": null,
+  "nameJa": "バンブルズ バイトビーンズ TG",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2332
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2497
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2838
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3443
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "MAGMA WAVE HL アカキン/マグマウェーブホロ",
+      "name": "Red & Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807234275",
+        "4525807234336",
+        "4525807234398",
+        "4525807234459"
+      ],
+      "image": "/images/jigs/jackall/bambluz-bitebeans-tg/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/59ca131cfdc6a0c73fea6dfc00ce9315.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "MAGMA WAVE HL イワシ/マグマウェーブホロ",
+      "name": "Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807234282",
+        "4525807234343",
+        "4525807234404",
+        "4525807234466"
+      ],
+      "image": "/images/jigs/jackall/bambluz-bitebeans-tg/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/e7efa3056797c471d0826d93acbbcf1c.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "SILVER GLOW STRIPE シルバーグローストライプ",
+      "name": "SILVER GLOW STRIPE Silver Glow ストライプ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807234299",
+        "4525807234350",
+        "4525807234411",
+        "4525807234473"
+      ],
+      "image": "/images/jigs/jackall/bambluz-bitebeans-tg/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a755025546cab8d433b4ae3cd0b1935a-2.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "SEXY BLUE PINK セクシーブルピン",
+      "name": "SEXY BLUE PINK セクシーBlue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807234305",
+        "4525807234367",
+        "4525807234428",
+        "4525807234480"
+      ],
+      "image": "/images/jigs/jackall/bambluz-bitebeans-tg/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/2d8d7658efd3298f871bacf1c8cf81ff.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "SLIM BORDER HL グリキン/スリムボーダーホロ",
+      "name": "Grikin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807234312",
+        "4525807234374",
+        "4525807234435",
+        "4525807234497"
+      ],
+      "image": "/images/jigs/jackall/bambluz-bitebeans-tg/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/94371facd00fe27a9bfb3555401cb8a2.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "HYPER IWASHI ハイテンションイワシ",
+      "name": "HYPER IWASHI ハイテンションSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [
+        "4525807234329",
+        "4525807234381",
+        "4525807234442",
+        "4525807234503"
+      ],
+      "image": "/images/jigs/jackall/bambluz-bitebeans-tg/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/1d83a500ee6a679488f40637eb0e2a3c.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/bambluz-bitebeans-tg/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "pnBn1GU8EPI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluz_bitebeans_tg/",
     "additional": [],
@@ -23,11 +195,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-63d7aeb9dafe"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluz_bitebeans_tg/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "SLJ×ブレードメソッド",
+      "pt": ""
+    },
+    {
+      "ja": "TG製ボディ&ひとくちサイズで マイクロベイトパターン攻略",
+      "pt": ""
+    },
+    {
+      "ja": "こだわりのブレード",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "SLJにブレードという選択。\n\nボディのアクションで誘う通常のジグに対し、バイトビーンズのボディは動くことなく、高速回転するブレードのフラッシングと波動でアピール。通常のジグとは異なるアプローチで、攻略の幅を広げます。 ボトムからの巻き上げでイサキや青物、根魚等を、ナブラへのキャスティングで青物やサワラを狙うことが可能です。\n\n縦、横ともに厚みを持たせたボディ形状がコンパクトシルエットを実現。ルアーサイズにシビアなマイクロベイトパターンに威力を発揮します。 また、タングステンを採用したことで素早い沈下、抜群の着底感度、そして早潮の中での高い操作性を発揮。 より快適なSLJをお楽しみ頂けます。\n\n形状とサイズ、曲がり具合の微調整を重ねたオリジナルブレード。 コロラド型ブレードに比べシャープな前端は、水の抵抗と空気抵抗を適度に逃がし、心地よい引き抵抗と操作感、そして抜群の飛距離を生み出します。 また、後端部はしっかりと水をかき回しつつ、チカチカとしたフラッシングでアピールします。",
+    "pt": ""
   }
 }

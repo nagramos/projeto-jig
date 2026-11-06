@@ -3,15 +3,171 @@
   "slug": "plunge-55g-70g85g",
   "manufacturer": "jackson",
   "name": "Plunge (55g/70g85g)",
-  "nameJa": null,
+  "nameJa": "プランジ 55g/70g/85g",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 55,
+      "lengthMm": 95,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 70,
+      "lengthMm": 103,
+      "widthMm": null,
+      "priceJpy": 1155
+    },
+    {
+      "weightG": 85,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": 1210
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "WIW",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        70,
+        85
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-55g-70g85g/WIW.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/02/4511729645046.pt01.jpg"
+    },
+    {
+      "code": "SPK",
+      "nameJa": "ホロピンク",
+      "name": "Holo Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        70,
+        85
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-55g-70g85g/SPK.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/02/4511729645053.pt01.jpg"
+    },
+    {
+      "code": "WPG",
+      "nameJa": "ホロピンクグロー",
+      "name": "Holo Pink Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        70,
+        85
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-55g-70g85g/WPG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/02/4511729645060.pt01.jpg"
+    },
+    {
+      "code": "GSV",
+      "nameJa": "グローシルバー",
+      "name": "Glow Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        70,
+        85
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-55g-70g85g/GSV.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/02/4511729645077.pt01.jpg"
+    },
+    {
+      "code": "MBP",
+      "nameJa": "マジックブルピン",
+      "name": "マジックBlue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        70,
+        85
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-55g-70g85g/MBP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/02/4511729645084.pt01.jpg"
+    },
+    {
+      "code": "SRI",
+      "nameJa": "アカハライワシ",
+      "name": "アカハラSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        70,
+        85
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-55g-70g85g/SRI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/02/4511729645091.pt01.jpg"
+    },
+    {
+      "code": "ZGP",
+      "nameJa": "ゼブラグローピンク",
+      "name": "Zebra Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        70,
+        85
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-55g-70g85g/ZGP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/02/4511729645107.pt01.jpg"
+    },
+    {
+      "code": "SGP",
+      "nameJa": "ゴールドピンク",
+      "name": "Gold Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        70,
+        85
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-55g-70g85g/SGP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/02/4511729645114.pt01.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/plunge-55g-70g85g/WIW.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +179,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-d05e38d16d33"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/plunge-55g-70g85g",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "フォール姿勢を徹底的にこだわり抜いた傑作 左右非対称ボディにより水噛みも良く、タダ巻きではウォブリングアクション、捕食しやすいスライド幅のジャーク、水平に近い姿勢のヒラヒラフォールとあらゆる攻め方が可能な汎用性の高いメタルジグ。",
+    "pt": ""
   }
 }

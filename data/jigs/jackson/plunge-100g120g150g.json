@@ -3,18 +3,182 @@
   "slug": "plunge-100g120g150g",
   "manufacturer": "jackson",
   "name": "Plunge 100g120g150g",
-  "nameJa": null,
+  "nameJa": "プランジ 100g/120g/150g",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": 116,
+      "widthMm": null,
+      "priceJpy": 1265
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 123,
+      "widthMm": null,
+      "priceJpy": 1320
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 133,
+      "widthMm": null,
+      "priceJpy": 1430
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "BPZ",
+      "nameJa": "ブルピンゼブラ",
+      "name": "Blue-Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-100g120g150g/BPZ.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2020/02/4511729673636.jpg"
+    },
+    {
+      "code": "IWW",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-100g120g150g/IWW.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2020/02/4511729673643.jpg"
+    },
+    {
+      "code": "LBT",
+      "nameJa": "ライブベイト",
+      "name": "Live Bait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-100g120g150g/LBT.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2020/02/4511729673650.jpg"
+    },
+    {
+      "code": "MGL",
+      "nameJa": "メッキグロー",
+      "name": "メッキGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-100g120g150g/MGL.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2020/02/4511729673667.jpg"
+    },
+    {
+      "code": "RGZ",
+      "nameJa": "アカキンゼブラ",
+      "name": "Red-Gold Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-100g120g150g/RGZ.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2020/02/4511729673674.jpg"
+    },
+    {
+      "code": "WKI",
+      "nameJa": "カタクチ",
+      "name": "Anchovy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-100g120g150g/WKI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2020/02/4511729673681.jpg"
+    },
+    {
+      "code": "ZBG",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-100g120g150g/ZBG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2020/02/4511729673698.jpg"
+    },
+    {
+      "code": "ZGP",
+      "nameJa": "ゼブラグローピンク",
+      "name": "Zebra Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/plunge-100g120g150g/ZGP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2020/02/4511729673704.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/plunge-100g120g150g/BPZ.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "71oGx_tdqTQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://jackson.jp/products/plunge-100g120g150g",
     "additional": [],
@@ -23,11 +187,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-78787abb0aa2"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/plunge-100g120g150g",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "フォール姿勢を徹底的にこだわり抜いた傑作 左右非対称ボディにより水噛みも良く、タダ巻きではウォブリングアクション、捕食しやすいスライド幅のジャーク、水平に近い姿勢のヒラヒラフォールとあらゆる攻め方が可能な汎用性の高いメタルジグ。",
+    "pt": ""
   }
 }

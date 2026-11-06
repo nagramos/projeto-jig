@@ -3,15 +3,350 @@
   "slug": "bambluz-jig-short",
   "manufacturer": "jackall",
   "name": "BamBluz JIG SHORT",
-  "nameJa": null,
+  "nameJa": "バンブルズジグ ショート",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1309
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1441
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1562
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1749
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1870
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2123
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "UVレーザーピンク",
+      "name": "Uv Laserpink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807262674",
+        "4525807262704",
+        "4525807262735",
+        "4525807262766",
+        "4525807262797",
+        "4525807262827"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-short/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/BamBluz-JIG-SHORT_2.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "イカナゴショルダーグロー",
+      "name": "Ikanago Shoulder Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807262681",
+        "4525807262711",
+        "4525807262742",
+        "4525807262773",
+        "4525807262803",
+        "4525807262834"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-short/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/BamBluz-JIG-SHORT_3.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "イワシショルダーグロー",
+      "name": "Iwashi Shoulder Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807262698",
+        "4525807262728",
+        "4525807262759",
+        "4525807262780",
+        "4525807262810",
+        "4525807262841"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-short/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/BamBluz-JIG-SHORT_1.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキンマグマウェーブ",
+      "name": "Red & Gold Magma Wave Hl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183030",
+        "4525807183115",
+        "4525807183191",
+        "4525807183276",
+        "4525807183351",
+        "4525807183436"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-short/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/BSJ_3-800x533.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "スリムボーダーシルバー",
+      "name": "Slim Border Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807182972",
+        "4525807183054",
+        "4525807183139",
+        "4525807183214",
+        "4525807183290",
+        "4525807183375"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-short/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/BSJ_1-800x533.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "グレーメタリックマグマ",
+      "name": "Gray Metallic Magma",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807182989",
+        "4525807183061",
+        "4525807183146",
+        "4525807183221",
+        "4525807183306",
+        "4525807183382"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-short/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/BSJ_2-800x533.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "グローエッジマグマウェーブホロ",
+      "name": "Glow Edge Magma Wave Hl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807182996",
+        "4525807183078",
+        "4525807183153",
+        "4525807183238",
+        "4525807183313",
+        "4525807183399"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-short/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/BSJ_4-800x533.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "セクシーブルピン",
+      "name": "Sexy Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183009",
+        "4525807183085",
+        "4525807183160",
+        "4525807183245",
+        "4525807183320",
+        "4525807183405"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-short/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/BSJ_5-800x533.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "アルミイワシ",
+      "name": "Aluminum Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183016",
+        "4525807183092",
+        "4525807183177",
+        "4525807183252",
+        "4525807183337",
+        "4525807183412"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-short/009.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2020/04/Bumbluz_short_AL_IWASHI.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "ピンクバックマグマウェーブホロ",
+      "name": "Pink Back Magma",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183023",
+        "4525807183108",
+        "4525807183184",
+        "4525807183269",
+        "4525807183344",
+        "4525807183429"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-short/010.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/BSJ_6-800x533.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "グリキンスリムボーダーホロ",
+      "name": "Grikin Slim Border Hl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807183047",
+        "4525807183122",
+        "4525807183207",
+        "4525807183283",
+        "4525807183368",
+        "4525807183443"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-short/011.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/08/BSJ_7-800x533.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/bambluz-jig-short/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +358,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-fb54fe191d9c"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluz-jig-short/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "俊敏なアクションレスポンス",
+      "pt": ""
+    },
+    {
+      "ja": "汎用性の高いルアーアクション",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "あらゆる状況で活躍するショートジグ\n\n左右非対称形状が俊敏なアクションレスポンスを実現。瞬時フォールアクションに移行します。\n\n適度なしゃくり抵抗を持たせており、潮が緩い時でもコントロールし易いのが特徴。スローピッチからワンピッチ、更にはハイピッチまで使い手の思うがままに操れるモデルです。",
+    "pt": ""
   }
 }

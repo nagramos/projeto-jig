@@ -6,12 +6,234 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3100
+    },
+    {
+      "weightG": 220,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3500
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3700
+    },
+    {
+      "weightG": 360,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4100
+    },
+    {
+      "weightG": 460,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4500
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "SN-01K",
+      "nameJa": "SN-01K",
+      "name": "SN-01K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        250,
+        360,
+        460
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/spin-rider-deep/SN-01K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SN-01K.jpg"
+    },
+    {
+      "code": "SN-02K",
+      "nameJa": "SN-02K",
+      "name": "SN-02K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        250,
+        360,
+        460
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/spin-rider-deep/SN-02K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SN-02K.jpg"
+    },
+    {
+      "code": "SN-03K",
+      "nameJa": "SN-03K",
+      "name": "SN-03K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        250,
+        360,
+        460
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/spin-rider-deep/SN-03K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SN-03K.jpg"
+    },
+    {
+      "code": "SN-04K",
+      "nameJa": "SN-04K",
+      "name": "SN-04K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        250,
+        360,
+        460
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/spin-rider-deep/SN-04K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SN-04K.jpg"
+    },
+    {
+      "code": "SN-05K",
+      "nameJa": "SN-05K",
+      "name": "SN-05K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        250,
+        360,
+        460
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/spin-rider-deep/SN-05K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SN-05K.jpg"
+    },
+    {
+      "code": "SN-06K",
+      "nameJa": "SN-06K",
+      "name": "SN-06K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        250,
+        360,
+        460
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/spin-rider-deep/SN-06K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SN-06K.jpg"
+    },
+    {
+      "code": "SN-07K",
+      "nameJa": "SN-07K",
+      "name": "SN-07K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        250,
+        360,
+        460
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/spin-rider-deep/SN-07K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SN-07K.jpg"
+    },
+    {
+      "code": "SN-08K",
+      "nameJa": "SN-08K",
+      "name": "SN-08K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        250,
+        360,
+        460
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/spin-rider-deep/SN-08K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SN-08K.jpg"
+    },
+    {
+      "code": "SN-09K",
+      "nameJa": "SN-09K",
+      "name": "SN-09K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        250,
+        360,
+        460
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/spin-rider-deep/SN-09K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SN-09K.jpg"
+    },
+    {
+      "code": "SN-10K",
+      "nameJa": "SN-10K",
+      "name": "SN-10K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        250,
+        360,
+        460
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/spin-rider-deep/SN-10K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SN-10K.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/nature-boys/spin-rider-deep/SN-01K.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +245,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-nature-boys-115cb9b90832"
-    ]
+    ],
+    "reader": "nature-boys",
+    "url": "https://www.e-natureboys.com/lure/spin-rider-deep",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "圧倒的な引きの軽さとミスアクションを徹底的に排除した安定のスライド。フォールでは鉄製ならではの浮遊感でターゲットに長くアプローチ。バイトが集中するフォールやステイ時のヒットチャンスがより増える。板厚比により投入時は鉄とは思えない沈下速度を実現。ターゲットはカンバチ、キハダマグロ、マハタ、アカムツ、そのほか底物全般。",
+    "pt": ""
   }
 }

@@ -6,12 +6,329 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": 80,
+      "widthMm": null,
+      "priceJpy": 1000
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": 1200
+    },
+    {
+      "weightG": 90,
+      "lengthMm": 122,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 140,
+      "widthMm": null,
+      "priceJpy": 1600
+    },
+    {
+      "weightG": 160,
+      "lengthMm": 158,
+      "widthMm": null,
+      "priceJpy": 1800
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "= グロー(蓄光カラー)",
+      "name": "= Glow (蓄光カラー)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/001.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/img/products/color_flg_circle_lg.gif"
+    },
+    {
+      "code": "02",
+      "nameJa": "シルバーピンク",
+      "name": "Silver Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/002.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1551001/1551001_03.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "シルバーブルー",
+      "name": "Silver Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/003.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1551002/1551002_03.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "シルバーピンク/レッドグロー",
+      "name": "Silver Pink /Red Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/004.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1551203/1551203_03.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "グローピンク",
+      "name": "Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/005.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1551204/1551204_03.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "サーベルシルバー",
+      "name": "サーベルSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/006.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1551005/1551005_03.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "アジ",
+      "name": "Horse Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/007.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1551006/1551006_03.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/008.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1551008/1551008_03.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "シルバーチャート",
+      "name": "Silver Chartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/009.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1551009/1551009_03.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/010.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1551011/1551011_03.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "ホログラムシルバー",
+      "name": "Holo グラムSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/011.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1551012/1551012_03.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/012.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1551013/1551013_03.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "ゴールドパープル",
+      "name": "Gold Purple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/013.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1551014/1551014_03.jpg"
+    },
+    {
+      "code": "14",
+      "nameJa": "シルバーゼブラグロー",
+      "name": "Silver Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/014.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1552205/1552205_03.jpg"
+    },
+    {
+      "code": "15",
+      "nameJa": "ゴールドブラックゼブラグロー",
+      "name": "Gold Black Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        60,
+        90,
+        120,
+        160
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline-jet/015.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1552206/1552206_03.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/evergreen/javeline-jet/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +340,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-evergreen-6864eb7cdda8"
-    ]
+    ],
+    "reader": "evergreen",
+    "url": "https://www.evergreen-fishing.com/goods_list/JavelineJet.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "キャスティングに適したセンターよりややリアバランスのセッティングは、キャストしラインが斜めの状態でジグが最も安定するよう設計されています。こだわりの乱流を押さえるテールシェイプにより、ロングジャークや軽いジャークの連続でも決してバタつかないミノーライクなエスケイプアクションを実現します。また、食わせの間を取るストップモーションを入れると潮流の抵抗などでゆらゆらとナチュラルに漂う感じがビッグバイトを誘います。キャスティングはもちろん、近海ライトジギング、そして30gは岸壁ジギングにと幅広いジャンルでその威力を発揮します。",
+    "pt": ""
   }
 }

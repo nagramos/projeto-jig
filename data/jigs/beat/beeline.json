@@ -3,58 +3,143 @@
   "slug": "beeline",
   "manufacturer": "beat",
   "name": "BeeLine",
-  "nameJa": null,
+  "nameJa": "ビーライン",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1750
     },
     {
       "weightG": 130,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 160,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2200
     },
     {
       "weightG": 180,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2350
     },
     {
       "weightG": 210,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2575
     },
     {
       "weightG": 240,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2725
     },
     {
       "weightG": 270,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2800
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "カラー01",
+      "name": "Color 01",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        210,
+        240,
+        270
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/beeline/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/beeline-01.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "カラー02",
+      "name": "Color 02",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        210,
+        240,
+        270
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/beeline/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/beeline-02.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "カラー03",
+      "name": "Color 03",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        210,
+        240,
+        270
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/beeline/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/beeline-03.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "カラー04",
+      "name": "Color 04",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        210,
+        240,
+        270
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/beeline/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/beeline-04.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/beeline/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -66,11 +151,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-7d6968a8dd"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/189",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "もっとも捕食されやすいベイトフィッシュの動きを演出\n\n&beatが長年の経験から導き出した、魚を捕食へと誘うための一つの答え。それは、ダメージを負ったベイトフィッシュ。 短いピッチでも確実に横に向き、整流と乱流をコントロールし余分な動きを排除することにより、ホバリングするかのような静止状態を演出。 この動きが必然的にジグの滞空時間を長くし的確なバイトを誘発。ミスバイトを激減させるという相乗効果も生んで、フックアップ率が格段にアップ! ほかに類を見ない新しいスタイルのスロージギング用メタルジグここに誕生しました。",
+    "pt": ""
   }
 }

@@ -3,18 +3,216 @@
   "slug": "flag-trap-leaf",
   "manufacturer": "jackall",
   "name": "FLAG TRAP LEAF",
-  "nameJa": null,
+  "nameJa": "フラッグトラップ リーフ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1210
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1265
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1320
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "明滅オレンジグロー",
+      "name": "明滅Orange Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackall/flag-trap-leaf/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/fd830c185d477ce8a0616fa80c6e5cbd-1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "明滅レッドシャドー",
+      "name": "明滅Red シャドー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackall/flag-trap-leaf/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/e1f711b8c3c2729c4ad2e0f5a2f83fa7.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "アカキン/マグマウェーブホロ",
+      "name": "Red-Gold /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackall/flag-trap-leaf/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a5c3b29d8257de2d50fa0624392c69d0-1.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "イワシ/マグマウェーブホロ",
+      "name": "Sardine /マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackall/flag-trap-leaf/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/ddf6155e7c3baf675f9ead33406d996d-1.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "ブルピン/ボーダーホロ",
+      "name": "Blue-Pink /ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackall/flag-trap-leaf/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/8.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "グローストライプ/ボーダーホロ",
+      "name": "Glow ストライプ/ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackall/flag-trap-leaf/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/7-1.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "グリキン/ボーダーホロ",
+      "name": "グリキン/ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackall/flag-trap-leaf/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/728c298931f68db0c6ec932e4bf577a7-1.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "トロピカルグロー",
+      "name": "トロピカルGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackall/flag-trap-leaf/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/3.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "グリキングローストライプ/マグマウェーブホロ",
+      "name": "グリキンGlow ストライプ/マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackall/flag-trap-leaf/009.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/4.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "ピンクインパクト",
+      "name": "Pink インパクト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackall/flag-trap-leaf/010.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/3c6d19f8e4238c55b96a8f35e2ddc8bf.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/flag-trap-leaf/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "FEhLRaV68y4",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.jackall.co.jp/saltwater/offshore-casting/products/flag-trap-leaf/",
     "additional": [],
@@ -23,11 +221,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-c17236cea3a6"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/flag-trap-leaf/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "木葉のように舞うフラットボディ",
+      "pt": ""
+    },
+    {
+      "ja": "基本アクション",
+      "pt": ""
+    },
+    {
+      "ja": "ネクタイ付きフック標準装備",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "はためくフラッグ、舞い散るトラップ\n\n扁平形状設計により、オリジナルモデルに比べスローなフォールを可能にしました。このスローなアクションは、速い動きの獲物を捕食するのが苦手な根魚やフラットフィッシュ、マダイなどを狙う際に非常に効果的です。\n\nスローなアクションが効果的な魚は底付近に多いため、着底後はボトムを中心にリフト&フォールで誘ってください。また、ただ巻きでもしっかり水を掴みアクションするため、操作に慣れない初心者の方にもおすすめです。\n\nネクタイをセットしたアシストフックを標準装備。水中で目立つことでバイトマーカーとなり、フックへのバイトを促し、フッキング率の向上に貢献します。",
+    "pt": ""
   }
 }

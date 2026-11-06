@@ -6,37 +6,92 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1500
     },
     {
       "weightG": 120,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1650
     },
     {
       "weightG": 150,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1800
     },
     {
       "weightG": 180,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "44",
+      "nameJa": "レインボードットグロー",
+      "name": "Rainbow ドットGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal-sakuramasu-sp/044.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2023/03/70c9a6e82952162c11a70416172da963.jpg"
+    },
+    {
+      "code": "46",
+      "nameJa": "ピンクドットグロー",
+      "name": "Pink ドットGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal-sakuramasu-sp/046.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2023/03/bb7cc1c873cb2dde5c38f6b8459ff7b1.jpg"
+    },
+    {
+      "code": "48",
+      "nameJa": "ゴールドグローゼブラ",
+      "name": "Gold Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal-sakuramasu-sp/048.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2023/03/bca1e9d91eab5092193ddfc6f719d438.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/issei/neko-metal-sakuramasu-sp/044.webp",
     "gallery": []
   },
   "videos": [],
@@ -48,11 +103,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-issei-de658f3dfd"
-    ]
+    ],
+    "reader": "issei",
+    "url": "https://issei.tv/umitaro/58779.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

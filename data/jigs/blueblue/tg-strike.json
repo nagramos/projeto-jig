@@ -6,15 +6,89 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーブルー",
+      "name": "Blue Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/tg-strike/001.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_TG%20STRAIKE_45g_TGstrike45_01sv_new_w500px_h193px.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "黄金アジ",
+      "name": "黄Gold Horse Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/tg-strike/003.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_TG%20STRAIKE_45g_TGstrike45_03gl_new_w500px_h193px.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/tg-strike/005.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_TG%20STRAIKE_45g_TGstrike45_05sv_new_w500px_h193px.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "ゴールデンゲンガー",
+      "name": "ゴールデンゲンガー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/tg-strike/007.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_TG%20STRAIKE_45g_TGstrike45_07gl_new_w500px_h193px.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/tg-strike/009.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_TG%20STRAIKE_45g_TGstrike45_09gl_new_w500px_h193px.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/blueblue/tg-strike/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "0cf6y3QF9dE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.bluebluefishing.com/item/detail/005333/",
     "additional": [],
@@ -23,11 +97,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-blueblue-92abb571ed48"
-    ]
+    ],
+    "reader": "blueblue",
+    "url": "https://www.bluebluefishing.com/item/detail/005333/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

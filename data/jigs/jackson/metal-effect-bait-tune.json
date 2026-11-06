@@ -3,18 +3,143 @@
   "slug": "metal-effect-bait-tune",
   "manufacturer": "jackson",
   "name": "Metal Effect Bait Tune",
-  "nameJa": null,
+  "nameJa": "メタルエフェクトベイトチューン",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 15,
+      "lengthMm": 40,
+      "widthMm": null,
+      "priceJpy": 891
+    },
+    {
+      "weightG": 20,
+      "lengthMm": 44,
+      "widthMm": null,
+      "priceJpy": 913
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "MBS",
+      "nameJa": "マリブサーフ",
+      "name": "マリブサーフ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-bait-tune/MBS.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2024/02/Metal-Effect-BAIT-TUNE_MBS_1200x744.jpg"
+    },
+    {
+      "code": "MKC",
+      "nameJa": "ミルキーシャイ",
+      "name": "ミルキーシャイ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-bait-tune/MKC.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2024/02/Metal-Effect-BAIT-TUNE_MKC_1200x744.jpg"
+    },
+    {
+      "code": "NNH",
+      "nameJa": "波間にハク",
+      "name": "波間にハク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-bait-tune/NNH.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2024/02/Metal-Effect-BAIT-TUNE_NNH_1200x744.jpg"
+    },
+    {
+      "code": "SRW",
+      "nameJa": "サンライズウィード",
+      "name": "サンライズウィード",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-bait-tune/SRW.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2024/02/Metal-Effect-BAIT-TUNE_SRW_1200x744.jpg"
+    },
+    {
+      "code": "TRC",
+      "nameJa": "トロピカルチャート",
+      "name": "トロピカルChartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-bait-tune/TRC.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2024/02/Metal-Effect-BAIT-TUNE_TRC_1200x744.jpg"
+    },
+    {
+      "code": "ZPP",
+      "nameJa": "ゼブラピーチパイン",
+      "name": "Zebra ピーチパイン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/metal-effect-bait-tune/ZPP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2024/02/Metal-Effect-BAIT-TUNE_ZPP_1200x744.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/metal-effect-bait-tune/MBS.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "cDqRKRMswhk",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "8qoA_on5ckc",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://jackson.jp/products/metal-effect-bait-tune",
     "additional": [],
@@ -23,11 +148,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-7a8c93818fef"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/metal-effect-bait-tune",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "小粒でも強力な集魚力。ソルトゲームの小さな巨人 堤防や港湾部・サーフで手軽に様々な魚種を狙えるブレードジグ。使用方法はシンプルでボトムまで沈めてゆっくりと巻き上げるだけ。ボトムタッチした際に着底が分かりやすい前重心ボディ形状を採用。根掛かりしにくく強度があるシングルフック仕様は、一度フッキングしたターゲットを逃しません。ブレード部分には収縮チューブを採用しキャスト時やフォール時にリーダーにフックが絡み難い、ストレスフリー設計になっています。",
+    "pt": ""
   }
 }

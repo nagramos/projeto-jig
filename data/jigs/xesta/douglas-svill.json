@@ -6,12 +6,399 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 220,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 270,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 320,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "302",
+      "nameJa": "GGDL・SO",
+      "name": "GGDL・SO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        220,
+        270
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "303",
+      "nameJa": "GGDZL・SPK",
+      "name": "GGDZL・SPK",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        220,
+        270
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "304",
+      "nameJa": "CHZLGD",
+      "name": "CHZLGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        220,
+        270
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "305",
+      "nameJa": "RBKZ",
+      "name": "RBKZ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        220,
+        270
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "306",
+      "nameJa": "PSKCC・PZ",
+      "name": "PSKCC・PZ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        220,
+        270
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "310",
+      "nameJa": "BKZGD・KZV",
+      "name": "BKZGD・KZV",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        220,
+        270
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "311",
+      "nameJa": "KZRGD・SL",
+      "name": "KZRGD・SL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        220,
+        270
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "292",
+      "nameJa": "KBSBL・ZKB",
+      "name": "KBSBL・ZKB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/292.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/292.KBSBL%E3%83%BBZKB.jpg"
+    },
+    {
+      "code": "293",
+      "nameJa": "KCHSL・ZGL",
+      "name": "KCHSL・ZGL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/293.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/293.KCHSL%E3%83%BBZGL.jpg"
+    },
+    {
+      "code": "294",
+      "nameJa": "KZBK",
+      "name": "KZBK",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/294.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/294.KZBK_.jpg"
+    },
+    {
+      "code": "296",
+      "nameJa": "CBCHZBL",
+      "name": "CBCHZBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/296.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/296.CBCHZBL.jpg"
+    },
+    {
+      "code": "297",
+      "nameJa": "LPSL・S",
+      "name": "LPSL・S",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/297.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/297.LPSL%E3%83%BBS.jpg"
+    },
+    {
+      "code": "298",
+      "nameJa": "GPY・L",
+      "name": "GPY・L",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/298.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/298.GPY%E3%83%BBL.jpg"
+    },
+    {
+      "code": "299",
+      "nameJa": "MGLCH",
+      "name": "MGLCH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/299.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/299.MGLCH_.jpg"
+    },
+    {
+      "code": "300",
+      "nameJa": "CHBKSL・L",
+      "name": "CHBKSL・L",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        180,
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/300.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/07/300.CHBKSL%E3%83%BBL.jpg"
+    },
+    {
+      "code": "275",
+      "nameJa": "ZL・GS",
+      "name": "ZL・GS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/275.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/275.-ZL%EF%BD%A5GS.png"
+    },
+    {
+      "code": "51",
+      "nameJa": "ZLO",
+      "name": "ZLO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/051.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/51.-ZLO-1.png"
+    },
+    {
+      "code": "276",
+      "nameJa": "NVZL",
+      "name": "NVZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/276.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/276.-NVZL.png"
+    },
+    {
+      "code": "233",
+      "nameJa": "KBAV・ZL",
+      "name": "KBAV・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/233.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/233.-KBAV%EF%BD%A5ZL.png"
+    },
+    {
+      "code": "277",
+      "nameJa": "MNGO",
+      "name": "MNGO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        220,
+        270,
+        320
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/douglas-svill/277.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/08/277.-MNGO.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/douglas-svill/292.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +410,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-274b36c0ecfd"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/douglas-svill/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

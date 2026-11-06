@@ -3,15 +3,256 @@
   "slug": "lance-heavy-model",
   "manufacturer": "shout",
   "name": "LANCE HEAVY Model",
-  "nameJa": null,
+  "nameJa": "ランス ヘビーモデル",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 350,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3100
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3300
+    },
+    {
+      "weightG": 500,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3650
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "24",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/024.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_24.jpg"
+    },
+    {
+      "code": "38",
+      "nameJa": "アルミタチウオ",
+      "name": "アルミHairtail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/038.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_38.jpg"
+    },
+    {
+      "code": "41",
+      "nameJa": "タテホロ",
+      "name": "タテHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/041.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_41.jpg"
+    },
+    {
+      "code": "42",
+      "nameJa": "ボーダーホロ",
+      "name": "ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/042.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_42.jpg"
+    },
+    {
+      "code": "61",
+      "nameJa": "シルバーホロ",
+      "name": "Silver Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/061.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_61.jpg"
+    },
+    {
+      "code": "137",
+      "nameJa": "レンズホロドットグローケイムラ",
+      "name": "レンズHolo ドットGlow Keimura (UV)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/137.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_137.jpg"
+    },
+    {
+      "code": "138",
+      "nameJa": "レッドドットグロー",
+      "name": "Red ドットGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/138.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_138.jpg"
+    },
+    {
+      "code": "139",
+      "nameJa": "オレンジゼブラグロー",
+      "name": "Orange Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/139.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_139.jpg"
+    },
+    {
+      "code": "140",
+      "nameJa": "スモークレッドゼブラ",
+      "name": "Smoke Red Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/140.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_140.jpg"
+    },
+    {
+      "code": "152",
+      "nameJa": "マグマホロ",
+      "name": "マグマHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/152.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_152.jpg"
+    },
+    {
+      "code": "165",
+      "nameJa": "ゼブラパープルグロー",
+      "name": "Zebra Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/165.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_165.jpg"
+    },
+    {
+      "code": "166",
+      "nameJa": "エッジパープルグロー",
+      "name": "Edge Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/166.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_166.jpg"
+    },
+    {
+      "code": "167",
+      "nameJa": "ドットパープルグロー",
+      "name": "ドットPurple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance-heavy-model/167.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/168LC_167.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/lance-heavy-model/024.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +264,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-b176c7f4ea8e"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/4198/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

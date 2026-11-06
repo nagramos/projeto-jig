@@ -6,15 +6,592 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 220,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 270,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 320,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 360,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 420,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "13",
+      "nameJa": "S",
+      "name": "S",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/013.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/chaff_13.jpg"
+    },
+    {
+      "code": "8",
+      "nameJa": "BPS",
+      "name": "BPS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/008.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/chaff_08bps.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "GGD",
+      "name": "GGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/011.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/chaff_11ggd.jpg"
+    },
+    {
+      "code": "127",
+      "nameJa": "RGDMSY",
+      "name": "RGDMSY",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/127.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/chaff_127rgdmsy.jpg"
+    },
+    {
+      "code": "128",
+      "nameJa": "KALET",
+      "name": "KALET",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/128.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/chaff_128kalet.jpg"
+    },
+    {
+      "code": "88",
+      "nameJa": "ALZL",
+      "name": "ALZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/088.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/chaff_88alzl.jpg"
+    },
+    {
+      "code": "129",
+      "nameJa": "BBKSL",
+      "name": "BBKSL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/129.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/chaff_129bbksl.jpg"
+    },
+    {
+      "code": "130",
+      "nameJa": "FRSBL",
+      "name": "FRSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/130.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/chaff_130frsbl.jpg"
+    },
+    {
+      "code": "131",
+      "nameJa": "BPArSL",
+      "name": "BP ArSL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/131.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/chaff_131bparsl.jpg"
+    },
+    {
+      "code": "132",
+      "nameJa": "ALSBL",
+      "name": "ALSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/132.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/chaff_132alsbl.jpg"
+    },
+    {
+      "code": "101",
+      "nameJa": "PWSBL",
+      "name": "PWSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/101.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/chaff_101pwsbl.jpg"
+    },
+    {
+      "code": "133",
+      "nameJa": "FOSBL",
+      "name": "FOSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/133.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/chaff_133fosbl.jpg"
+    },
+    {
+      "code": "159",
+      "nameJa": "GGD・ZL",
+      "name": "GGD・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/159.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/159.GDD%E3%83%BBZL.jpg"
+    },
+    {
+      "code": "233",
+      "nameJa": "KBAV・ZL",
+      "name": "KBAV・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/233.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/233.KBAV%E3%83%BBZL.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "ZLO",
+      "name": "ZLO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/051.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/51.ZLO_-1.jpg"
+    },
+    {
+      "code": "161",
+      "nameJa": "KPZL・S",
+      "name": "KPZL・S",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/161.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/161.KPZL%E3%83%BBS.jpg"
+    },
+    {
+      "code": "234",
+      "nameJa": "PSL・PL",
+      "name": "PSL・PL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/234.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/234.PSL%E3%83%BBPL.jpg"
+    },
+    {
+      "code": "580",
+      "nameJa": "CHSFG・GD",
+      "name": "CHSFG・GD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/580.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/580.CHSFG%E3%83%BBGD.jpg"
+    },
+    {
+      "code": "235",
+      "nameJa": "CHSK・ZL",
+      "name": "CHSK・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/235.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/235.CHSK%E3%83%BBZL.jpg"
+    },
+    {
+      "code": "236",
+      "nameJa": "VGSL",
+      "name": "VGSL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/236.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/236.VGSL_.jpg"
+    },
+    {
+      "code": "214",
+      "nameJa": "GGDKZRGD",
+      "name": "GGDKZRGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/214.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/07/214.GGDKZRGDHP%E7%94%A8.jpg"
+    },
+    {
+      "code": "215",
+      "nameJa": "RHGDZOGD",
+      "name": "RHGDZOGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        120,
+        150,
+        180,
+        220,
+        270,
+        320,
+        360,
+        420
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-chaff/215.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/07/215.RHGDZOGDHP%E7%94%A8.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/slow-emotion-chaff/013.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "xGrBfKhF6D4",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "8l0ahkPZgu0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/slowemotion-chaff-2024/",
     "additional": [],
@@ -23,11 +600,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-3794d9d41597"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/slowemotion-chaff-2024/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "日々進化するテクニックに対応するためキレとレスポンスを徹底的に追求した平型ジグ。ボディの左右はエッジを立たせることでクイックかつ素直にロッドワークに応答する。ジャーク後の自走もしっかりと確保し狙いのレンジでジグの存在感をアピールするため緩やかにスライドフォールするといった二面性を持つ。青物から底物まで幅広いターゲットに有効な万能ジグである。",
+    "pt": ""
   }
 }

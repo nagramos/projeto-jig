@@ -6,15 +6,201 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 979
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1023
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1067
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1133
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ケイムラブルーイワシ",
+      "name": "Keimura (UV) Blue Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722962755",
+        "4993722962816",
+        "4993722962878",
+        "4993722962939"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-kunekune/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/fs419-1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ケイムラピンクイワシ",
+      "name": "Keimura (UV) Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722962762",
+        "4993722962823",
+        "4993722962885",
+        "4993722962946"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-kunekune/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/fs419-2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ケイムラアカキン",
+      "name": "Keimura (UV) Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722962779",
+        "4993722962830",
+        "4993722962892",
+        "4993722962953"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-kunekune/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/fs419-3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ケイムラミドキン",
+      "name": "Keimura (UV) ミドキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722962786",
+        "4993722962847",
+        "4993722962908",
+        "4993722962960"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-kunekune/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/fs419-4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "シルバー青夜光ゼブラ",
+      "name": "Silver 青Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722962793",
+        "4993722962854",
+        "4993722962915",
+        "4993722962977"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-kunekune/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/fs419-5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "ゴールドオレンジゼブ",
+      "name": "Gold Orange ゼブ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4993722962809",
+        "4993722962861",
+        "4993722962922",
+        "4993722962984"
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-kunekune/006.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/fs419-6.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/hayabusa/jack-eye-kunekune/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "aAZW1EotVR8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "JEIo-vuhGqY",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "1kXbdXOsS-g",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.hayabusa.co.jp/hayabusa/products/FS419/",
     "additional": [],
@@ -23,11 +209,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-hayabusa-df403bd0c378"
-    ]
+    ],
+    "reader": "hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS419/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ネクタイから発生する波動が魚を寄せる!",
+      "pt": ""
+    },
+    {
+      "ja": "タコベイト等に比べ、飛距離ロスの少ないネクタイを採用。",
+      "pt": ""
+    },
+    {
+      "ja": "サビに強いタフティンコートフック採用",
+      "pt": ""
+    },
+    {
+      "ja": "左右で異なるフラッシングを演出し、瞬間的な視覚変化により、リアクション的にターゲットのスイッチをいれます。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ただ巻きするだけで、まるで生きているかのような艶めかしいアクションを演出することができます。 揺れ動くネクタイが、青物はもちろん、根魚、真鯛、フラットフィッシュなど、様々なターゲットの喰い気を誘います。テール部分のフックセッティングは、トリプルフックに比べ根掛かりしにくく、磯やサーフ、堤防など、活躍する場所は多岐にわたります。ショア・オフショア(スーパーライトジギング)兼用。",
+    "pt": ""
   }
 }

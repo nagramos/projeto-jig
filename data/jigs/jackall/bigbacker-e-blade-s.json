@@ -3,18 +3,214 @@
   "slug": "bigbacker-e-blade-s",
   "manufacturer": "jackall",
   "name": "BIGBACKER E-BLADE S",
-  "nameJa": null,
+  "nameJa": "BIGBACKER E-BLADE S",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1089
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1133
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1199
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807317725",
+        "4525807317800",
+        "4525807317886"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-e-blade-s/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/344182a9f71634cf5b77a3fba9c70d95-16.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "グローストライプ",
+      "name": "Glow ストライプ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807317732",
+        "4525807317817",
+        "4525807317893"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-e-blade-s/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a755025546cab8d433b4ae3cd0b1935a-8.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807317749",
+        "4525807317824",
+        "4525807317909"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-e-blade-s/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/d20b7b6ac6a82ec3c08b3e8280973423-7.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "超サゴシスパーク",
+      "name": "超サゴシスパーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807317756",
+        "4525807317831",
+        "4525807317916"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-e-blade-s/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/142bb6c81e17b9819aa685910dce080d-6.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "ピンクバックキャンディー",
+      "name": "Pink バックCandy ー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807317763",
+        "4525807317848",
+        "4525807317923"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-e-blade-s/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/7b7437f0258c177a9c95ce5da57ec3bd-2.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "超サゴシピンクスパーク",
+      "name": "超サゴシPink スパーク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807317770",
+        "4525807317855",
+        "4525807317930"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-e-blade-s/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/0be01a3b280eaba7d3ae96c3fdf92f1b-3.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "トロピカルグロー",
+      "name": "トロピカルGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807317787",
+        "4525807317862",
+        "4525807317947"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-e-blade-s/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/2636be40827e79a189f8368d59969307-11.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "UVイワシ",
+      "name": "UV Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807317794",
+        "4525807317879",
+        "4525807317954"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-e-blade-s/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/60c90b00f373dde75677f908f13e5982-2.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/bigbacker-e-blade-s/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "f5EfomJ6BJc",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/blue-fish/bigbacker-e-blade-s/",
     "additional": [],
@@ -23,11 +219,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-c327d1d00bd0"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/blue-fish/bigbacker-e-blade-s/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "メタルジグらしからぬナチュラルアクション",
+      "pt": ""
+    },
+    {
+      "ja": "見切らせないナチュラルアクション&シルエット",
+      "pt": ""
+    },
+    {
+      "ja": "表層や遠浅なフィールドにマッチ。",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ただ巻きOKプラグのようなナチュラルアクションブレードジグ\n\nただ巻きするだけでボディがプラグのように艶かしくアクションし、ブレードのフラッシングと相まって、通常のメタルジグのバタバタアクションでは強すぎて反応させられなかった魚にバイトさせられるブレードジグです。\n\n鉄板と鉛ウエイトからなるミノーのようにスリムロングなボディ形状が艶かしいアクションと食わせやすいシルエットを演出します。 引き抵抗も軽く、必要以上にプレッシャーを与えないアクションはジグにスレた魚に効果的です。\n\n浮き上がりのよさを活かし、シンキングペンシルを使用する感覚でサーフや表層の上ずった魚を攻略することが得意。 サーフでのフラットフィッシュはもちろん、青物やシーバスなどセレクティブなターゲットを魅了します。",
+    "pt": ""
   }
 }

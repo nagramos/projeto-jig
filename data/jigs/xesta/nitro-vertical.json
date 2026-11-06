@@ -6,15 +6,467 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 155,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 185,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 220,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 260,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 320,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 380,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 500,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "278",
+      "nameJa": "BGDGL・ZL",
+      "name": "BGDGL・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "279",
+      "nameJa": "KVGD・Z",
+      "name": "KVGD・Z",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "280",
+      "nameJa": "OGT・ZL",
+      "name": "OGT・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "54",
+      "nameJa": "KZRGD",
+      "name": "KZRGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "281",
+      "nameJa": "PGDOGD・ZL",
+      "name": "PGDOGD・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "179",
+      "nameJa": "LHS",
+      "name": "LHS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/179.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/1_179.LHS_.jpg"
+    },
+    {
+      "code": "55",
+      "nameJa": "KSSL",
+      "name": "KSSL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/055.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/2_55.KSSL_.jpg"
+    },
+    {
+      "code": "245",
+      "nameJa": "PSL",
+      "name": "PSL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/245.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/3_245.PSL_B.jpg"
+    },
+    {
+      "code": "246",
+      "nameJa": "BIWL",
+      "name": "BIWL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/246.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/4_246.BIWL_.jpg"
+    },
+    {
+      "code": "247",
+      "nameJa": "BP・BPZL",
+      "name": "BP・BPZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/247.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/5_247.BPBPZL_.jpg"
+    },
+    {
+      "code": "231",
+      "nameJa": "PL・PS",
+      "name": "PL・PS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/231.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/6_231.PLPS_.jpg"
+    },
+    {
+      "code": "45",
+      "nameJa": "RHBK・ZL",
+      "name": "RHBK・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/045.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/7_45.RHBKZL_.jpg"
+    },
+    {
+      "code": "248",
+      "nameJa": "SEL・KZ",
+      "name": "SEL・KZ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/248.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/8_248.SELKZ_.jpg"
+    },
+    {
+      "code": "147",
+      "nameJa": "REKSAB",
+      "name": "REKSAB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/147.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/9_147.REKSAB_.jpg"
+    },
+    {
+      "code": "249",
+      "nameJa": "LHBKAV",
+      "name": "LHBKAV",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/249.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/10_249.LHBKAV_.jpg"
+    },
+    {
+      "code": "250",
+      "nameJa": "CHSL",
+      "name": "CHSL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/250.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/11_250.CHSL_.jpg"
+    },
+    {
+      "code": "251",
+      "nameJa": "BCDL",
+      "name": "BCDL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/251.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/12_251.BCDL_.jpg"
+    },
+    {
+      "code": "252",
+      "nameJa": "RGDSQ",
+      "name": "RGDSQ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/252.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/13_252.RGDSQ_.jpg"
+    },
+    {
+      "code": "253",
+      "nameJa": "GGDSQ",
+      "name": "GGDSQ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/253.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/14_253.GGDSQ_F.jpg"
+    },
+    {
+      "code": "254",
+      "nameJa": "CLMR",
+      "name": "CLMR",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        185,
+        220,
+        260,
+        320,
+        380,
+        500
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/nitro-vertical/254.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2025/02/15_254.CLMR_.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/nitro-vertical/179.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "B3nQ47-piQM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/nitro-vertical/",
     "additional": [],
@@ -23,11 +475,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-09de1d0744c8"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/nitro-vertical/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "左右非対称センターバランス設計のニトロシリーズにハイピッチでもスローでも意のままに操作できる「ニトロバーチカル」が登場。\n\nボディエッジをややラウンド形状にする事で程よく潮をかみ、上げ下げを思いのままにコントロールして、そのベイトライクなシルエットで生命感を演出する事でターゲットのレンジを幅広く攻略できる。 ジャーク時はベイトが方向転換したかのようなイレギュラーな動きを起こしながらスライドモーションに移行する。フォール時は水流によって水平フォールや小刻みなウォブリングフォールをしながら瀕死状態のベイトを演出する。 リアフックを装着することでスローピッチにも対応しボトム付近や中層での「じゃれつく」魚もしっかり掛けることができる。 青物ジギングでのハイピッチジャーク。マグロ類の緩めのワンピッチジャーク。 スローピッチでの根魚やフラットフィッシュやマダイジギングにと攻略できる魚種は幅広い。",
+    "pt": ""
   }
 }

@@ -6,15 +6,89 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーブルー",
+      "name": "Blue Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-long/001.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/searaid/long/srl180_01.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "オールシルバー",
+      "name": "オールSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-long/003.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/searaid/long/srl180_03.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "チャートグリーンゴールド",
+      "name": "Chartreuse Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-long/005.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/searaid/long/srl180_05.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "ダブルチャートシルバー",
+      "name": "Double Chartreuse Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-long/007.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/searaid/long/srl180_07.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "グローヘッドシルバー",
+      "name": "Glow Head Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/searide-long/009.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/searaid/long/srl180_09.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/blueblue/searide-long/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "NrjOH69Xiio",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.bluebluefishing.com/item/detail/000399/",
     "additional": [],
@@ -23,11 +97,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-blueblue-82d56be59eba"
-    ]
+    ],
+    "reader": "blueblue",
+    "url": "https://www.bluebluefishing.com/item/detail/000399/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

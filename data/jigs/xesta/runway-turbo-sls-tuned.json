@@ -6,8 +6,27 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 15,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
@@ -23,11 +42,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-e5428977695a"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/runway-turbo-sls-tuned-2/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スーパーライトショアジギング専用としてチューニングされたターボ。高速リーリングで追尾して捕食する中・小型回遊魚を確実に掛けるためテールフックをトリプルフックに変更。ライトタックルでもしっかりと魚を掛けることが可能となった。SLSの新たな一手として活躍するはずだ。\n\n15g : ¥860 (税込¥946) 20g : ¥890 (税込¥979) 30g : ¥930 (税込¥1,023)\n\n39.KBPS ケイムラブルピン 58.SHL シラスグローベリー 59.SAB コサバ 70.SE セグロ 118.KBNG キビナゴ\n\n123.RGDCCIW ド派手アカキン 124.BPGCCIW ド派手イワシ 125.CHIW チャートイワシ 126.KHDPT コハダブルピン",
+    "pt": ""
   }
 }

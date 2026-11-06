@@ -3,15 +3,199 @@
   "slug": "rear-light",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Rear Light",
-  "nameJa": null,
+  "nameJa": "リアライト",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 140,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 190,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 220,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/rear-light/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/real_light_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ピンクバック",
+      "name": "Pink Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/rear-light/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/real_light_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルーバック",
+      "name": "Blue Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/rear-light/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/real_light_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキン",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/rear-light/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/real_light_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "プレーン シルバー",
+      "name": "Plain Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/rear-light/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/real_light_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "ウェーブ シルバー",
+      "name": "Wave Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/rear-light/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/real_light_6.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "外房イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/rear-light/007.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/real_light_7.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "外房パープル",
+      "name": "Purple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        140,
+        160,
+        190,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/rear-light/008.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/real_light_8.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/rear-light/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +207,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-aa3cb6e1d566"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2019/03/27/real-light/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ハイブリット(鉛 + スズ)メタルジグ。ボディの後方1/3を比重の軽いスズにする事により、わずかな力で横方向へのダートが簡単に演出でき、引き重りも軽減します。",
+    "pt": ""
   }
 }

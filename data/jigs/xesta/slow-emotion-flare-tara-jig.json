@@ -6,12 +6,134 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 500,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 600,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 700,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "17",
+      "nameJa": "RGD",
+      "name": "RGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-tara-jig/017.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/tarajig_17rgd.jpg"
+    },
+    {
+      "code": "40",
+      "nameJa": "P",
+      "name": "P",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-tara-jig/040.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/tarajig_40p.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "ZLO",
+      "name": "ZLO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-tara-jig/051.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/tarajig_51zlo.jpg"
+    },
+    {
+      "code": "101",
+      "nameJa": "PWSBL",
+      "name": "PWSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-tara-jig/101.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/tarajig_101pwsbl.jpg"
+    },
+    {
+      "code": "107",
+      "nameJa": "MBKSBL",
+      "name": "MBKSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-tara-jig/107.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/tarajig_107mbksbl.jpg"
+    },
+    {
+      "code": "138",
+      "nameJa": "MFGSBL",
+      "name": "MFGSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        500,
+        600,
+        700
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-tara-jig/138.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/tarajig_138mfgsbl.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/slow-emotion-flare-tara-jig/017.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +145,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-bcf4d57b5cb3"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/slow-emotion-flare-tara-jig/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "フレアの上下を反転させることで素早いフォールスピードでボトムまで到達するためジグとタラの遭遇率を向上させ、ジグの引き抵抗が極力軽減されることで深場でのジグの操作性を抜群に向上させたフレアのスペシャルモデル。さらにボディ下部にアシストアイを設けており、アシストフックをセットすることで根掛かりを回避させジグのボディ中心部分にアタックした場合のフッキング率を向上させる。専用設計による精細なジギングを楽しむためのモデルに仕上がっている。",
+    "pt": ""
   }
 }

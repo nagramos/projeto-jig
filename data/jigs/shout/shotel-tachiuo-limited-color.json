@@ -3,15 +3,95 @@
   "slug": "shotel-tachiuo-limited-color",
   "manufacturer": "shout",
   "name": "Shotel Tachiuo Limited Color",
-  "nameJa": null,
+  "nameJa": "ショーテル 太刀魚限定カラー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1600
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "196",
+      "nameJa": "ゼブラオレンジゴールド",
+      "name": "Zebra Orange Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel-tachiuo-limited-color/196.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/db60706b1ff5b8888614ade84131270f.jpg"
+    },
+    {
+      "code": "197",
+      "nameJa": "ゼブラパープルグローレインボー",
+      "name": "Zebra Purple Glow Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel-tachiuo-limited-color/197.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/76fb4eb5c374b268e535c9fe5eec5147.jpg"
+    },
+    {
+      "code": "198",
+      "nameJa": "ゼブラエッジブラック",
+      "name": "Zebra Edge Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel-tachiuo-limited-color/198.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/f3c1d5fcf16653679ecc30d44b6c5f25.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/shotel-tachiuo-limited-color/196.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +103,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-1e93aa82dfbc"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/7881/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "「ショーテル」は太身の「ランス」と言えるジグ。前後にフックをセットした時のクレイドルフォールアクションがバイトを誘発する。\n\n「ランス」の弱点とは何だろうか。浅場で警戒心を煽るロングシルエット・・・。深場でのクレイドルフォールの持続性・・・。\n\n「ショーテル」はクレイドルフォールを武器として、浅場では短いスモールシルエットでナーバスなターゲットをバイトさせる。\n\n深場では極太ボディーがリーダーやメインラインの影響を抑えクレイドルフォールが持続しやすい。",
+    "pt": ""
   }
 }

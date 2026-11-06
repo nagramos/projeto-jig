@@ -6,13 +6,64 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": 133,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 110,
+      "lengthMm": 158,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 168,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 177,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 183,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 210,
+      "lengthMm": 196,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 210,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/g2/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/g2/g01.webp",
+      "/images/jigs/cb-one/g2/g02.webp",
+      "/images/jigs/cb-one/g2/g03.webp",
+      "/images/jigs/cb-one/g2/g04.webp",
+      "/images/jigs/cb-one/g2/g05.webp",
+      "/images/jigs/cb-one/g2/g06.webp",
+      "/images/jigs/cb-one/g2/g07.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +74,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-6c5639ed3bb9"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/g2/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "入力、荷重方向を問わず、バーチカルからシャローのキャスト&ジャークまで、さまざまな動作環境に対応するハイパフォーマンスメタルジグ。その独特のフォルムは優れた起動性を実現し、アングラーの意とする戦略に機敏に応答します。スピニングタックルを使用したスイミング系の連続操作から基本のワンピッチまで、難しい操作も必要のないオートマチックアクションです。動作間に生まれる間の姿勢は保持時間が極めて長く、次アクションへの立ち上がりに優れアクションの繋がりがスムーズです。まるで重力に抗うように浮動する、卓越したバランスの設計です。\n\n前後に大きく分散されたウエイトの設計はルアー自らが動こうとする強い推進力を生みだし、自発的な違和感の少ない演出を可能とします。 角の取れたフォルムが丸みを帯びた動きと波動で誘いターゲットの捕食本能を強く刺激。基本のワンピッチで速度や入力量に変化を持たせて、軽快な動きの挙動を手に感じ取りながらコントロールする楽しみを存分に味わってください。ジャーク、トゥイッチ、リトリーブ、その動作は自由自在です。\n\n◇全長は金属部分を除く長さです。 ◇特色(グローやケイムラ)はASKアップとなります。",
+    "pt": ""
   }
 }

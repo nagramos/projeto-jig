@@ -6,13 +6,36 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 300,
+      "lengthMm": 235,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 350,
+      "lengthMm": 247,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": 258,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/octagon/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/octagon/g01.webp",
+      "/images/jigs/cb-one/octagon/g02.webp",
+      "/images/jigs/cb-one/octagon/g03.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +46,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-fb387e90c4ba"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/octagon/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "オクタゴンはビンチョウやキハダ、クロマグロなどを、眩いフラッシングと直線的なフォールのアクションで誘うメタルジグです。エッジを効かせたボディが水切りを高め、ランダムに強くフラッシングする八面体のデザイン。巻き、フォール、ラインスラッグが得られず前後方向のアクションが出しにくい強風や潮の速いドテラ流しにおいても、回転方向のアピールで常に誘い続けることが可能です。フォールはマグロ類が捕食しやすいよう直線的にスライドし、軌道が変わりにくいため反応したマグロがジグを捉えやすくミスバイトを軽減します。操作が軽く狙いの層まで速攻到達する棒状のフォルムは、従来よりも軽いウエイトの選択ができるため操作抵抗を和らげます。\n\n◇全長は金属部分を除く長さです。 ◇特色(グローやケイムラ)はASKアップとなります。",
+    "pt": ""
   }
 }

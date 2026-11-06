@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -162,8 +162,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/spy-v/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/spy-v/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -174,11 +176,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-f977c8433ff4"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/spy-v.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ストップ&ゴーフォール",
+      "pt": ""
+    },
+    {
+      "ja": "スラローム",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "きっかけは玄界灘のヒラマサでした。10m以上の誘い上げを続けた後にフォールで喰わせるというパターンに合わせるためチューニングしたSPY。テストを続けるにしたがい予想外なことに、スローピッチジャークやロングフォールジャークで、青物だけでなく底物にも効果がある事が判明、商品化に至りました。なかでも浅場で使う250gや、深場での600g前後などはビッグサイズ、モンスタークラスへのアプローチに心強いアイテムです。SPYとSPY-Vは似て非なるものであり、その性格の違いはスローピッチジャークへの理解が深い方ほど感じていただけると思います。でももちろん「誰でも楽に釣れる」というコンセプトだけはSPY-Vも変わりません。",
+    "pt": ""
   }
 }

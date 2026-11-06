@@ -6,12 +6,170 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 70,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1900
+    },
+    {
+      "weightG": 90,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "SU-01K",
+      "nameJa": "SU-01K",
+      "name": "SU-01K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/sus-rider/SU-01K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SU-01K.jpg"
+    },
+    {
+      "code": "SU-02K",
+      "nameJa": "SU-02K",
+      "name": "SU-02K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/sus-rider/SU-02K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SU-02K.jpg"
+    },
+    {
+      "code": "SU-03K",
+      "nameJa": "SU-03K",
+      "name": "SU-03K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/sus-rider/SU-03K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SU-03K.jpg"
+    },
+    {
+      "code": "SU-04K",
+      "nameJa": "SU-04K",
+      "name": "SU-04K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/sus-rider/SU-04K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SU-04K.jpg"
+    },
+    {
+      "code": "SU-05K",
+      "nameJa": "SU-05K",
+      "name": "SU-05K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/sus-rider/SU-05K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SU-05K.jpg"
+    },
+    {
+      "code": "SU-06K",
+      "nameJa": "SU-06K",
+      "name": "SU-06K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/sus-rider/SU-06K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SU-06K.jpg"
+    },
+    {
+      "code": "SU-07K",
+      "nameJa": "SU-07K",
+      "name": "SU-07K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/sus-rider/SU-07K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SU-07K.jpg"
+    },
+    {
+      "code": "SU-08K",
+      "nameJa": "SU-08K",
+      "name": "SU-08K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/sus-rider/SU-08K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SU-08K.jpg"
+    },
+    {
+      "code": "SU-09K",
+      "nameJa": "SU-09K",
+      "name": "SU-09K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        70,
+        90
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/sus-rider/SU-09K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/09/SU-09K.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/nature-boys/sus-rider/SU-01K.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +181,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-nature-boys-202978169eb5"
-    ]
+    ],
+    "reader": "nature-boys",
+    "url": "https://www.e-natureboys.com/lure/susrider",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "頑強かつ軽快!キャスト&ジギング対応ステンレス製ジグ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ステンレスSUS304ワンピース構造により、耐衝撃強度と腐食耐性を備えたキャスティングジグ。比重の軽さを活かしたダート&スライドに加えて、ヒラヒラと漂うようにフォール。カタクチイワシなどのベイトが小さな状況で捕食レンジを幅広くスイミング。シャローでのヒラマサ、マダイ、根魚を攻略。水面直下のレンジをトレースし、カツオ・マグロ類を狙い撃つシューティングジグ。",
+    "pt": ""
   }
 }

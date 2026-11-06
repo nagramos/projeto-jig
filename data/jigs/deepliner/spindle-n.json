@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -204,8 +204,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/spindle-n/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/spindle-n/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -216,11 +218,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-47f146f851e3"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/spindle-n.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ショートスパイラル",
+      "pt": ""
+    },
+    {
+      "ja": "パラレルフォール",
+      "pt": ""
+    },
+    {
+      "ja": "ウォブリング",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "パワーを使わずソフトジャークとフロントフォールで「魅せて喰わせる」新コンセプト。 「スピンドル」の基本コンセプトを継承しつつ、パワージャークなしに軽快なパラレルポジションをキープ。高速なワインドジャークにも対応し、フォール時は落下のコントロールが容易なパラレルフォールで攻めるモデル。「スピンドル」に比べ、速い潮流や遊泳力のあるターゲットに対して特に効果的。",
+    "pt": ""
   }
 }

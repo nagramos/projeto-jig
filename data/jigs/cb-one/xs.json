@@ -6,13 +6,94 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": 58,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 66,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 50,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 76,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 83,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 92,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 95,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 101,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 107,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 210,
+      "lengthMm": 112,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 119,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 124,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/xs/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/xs/g01.webp",
+      "/images/jigs/cb-one/xs/g02.webp",
+      "/images/jigs/cb-one/xs/g03.webp",
+      "/images/jigs/cb-one/xs/g04.webp",
+      "/images/jigs/cb-one/xs/g05.webp",
+      "/images/jigs/cb-one/xs/g06.webp",
+      "/images/jigs/cb-one/xs/g07.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +104,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-161c7353b928"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/xs/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "エックスエスは豆鯵やコウナゴ、小イカなど、根回りの小さなベイトを捕食するターゲットに効くスモールシルエットのメタルジグです。小さなフォルムでも機敏なアクションを発生するよう、左右へ重心をずらした非対称の設計。長さ、高さを抑えてボディの厚みでウエイトを稼ぎ、視覚的に限りなく小さく見えるようにデザインを行いました。特に沿岸部のスーパーライトゲームなど、小さなベイトが多いフィールドではマッチザベイトの絶大な効果が期待できます。\n\nベイトタックルを使ったショートピッチの暴れすぎない微入力での操作で、ベリーを豪快に跳ね上げながら連続の平打ちアクションで誘います。フォール時は水平姿勢を存分に保ちながら、不動のノーアクションで瀕死のベイトを演出します。\n\n◇全長は金属部分を除く長さです。 ◇特色(グローやケイムラ)はASKアップとなります。",
+    "pt": ""
   }
 }

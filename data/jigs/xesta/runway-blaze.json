@@ -6,15 +6,271 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 65,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 85,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 105,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "116",
+      "nameJa": "KS",
+      "name": "KS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        85,
+        105,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/runway-blaze/116.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/116ks.jpg"
+    },
+    {
+      "code": "34",
+      "nameJa": "PIW",
+      "name": "PIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        85,
+        105,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/runway-blaze/034.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/34piw.jpg"
+    },
+    {
+      "code": "35",
+      "nameJa": "BPIW",
+      "name": "BPIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        85,
+        105,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/runway-blaze/035.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/35bpiw.jpg"
+    },
+    {
+      "code": "205",
+      "nameJa": "RHSL",
+      "name": "RHSL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        85,
+        105,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/runway-blaze/205.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/205rhs.jpg"
+    },
+    {
+      "code": "206",
+      "nameJa": "PPWFL",
+      "name": "PPWFL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        85,
+        105,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/runway-blaze/206.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/206ppwfl.jpg"
+    },
+    {
+      "code": "207",
+      "nameJa": "OHL・OHS",
+      "name": "OHL・OHS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        85,
+        105,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/runway-blaze/207.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/207.ohs_ohl.jpg"
+    },
+    {
+      "code": "188",
+      "nameJa": "CHCC",
+      "name": "CHCC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        85,
+        105,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/runway-blaze/188.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/188chcc.jpg"
+    },
+    {
+      "code": "208",
+      "nameJa": "BKCC",
+      "name": "BKCC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        85,
+        105,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/runway-blaze/208.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2023/03/208.jpg"
+    },
+    {
+      "code": "44",
+      "nameJa": "ZL",
+      "name": "ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        85,
+        105,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/runway-blaze/044.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/44.ZL-%E3%82%BC%E3%83%96%E3%83%A9%E3%82%B0%E3%83%AD%E3%83%BC-1.jpg"
+    },
+    {
+      "code": "222",
+      "nameJa": "CHBIW",
+      "name": "CHBIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        85,
+        105,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/runway-blaze/222.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/222.CHBIW-%E3%83%81%E3%83%A3%E3%83%BC%E3%83%88%E3%83%98%E3%83%83%E3%83%89%E3%82%A4%E3%83%AF%E3%82%B7.jpg"
+    },
+    {
+      "code": "147",
+      "nameJa": "REKSAB",
+      "name": "REKSAB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        45,
+        65,
+        85,
+        105,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/runway-blaze/147.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/147.REKSAB-%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%B1%E3%82%A4%E3%83%A0%E3%83%A9%E3%82%B3%E3%82%B5%E3%83%90.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/runway-blaze/116.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "EXNM5kcxxag",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "utZEJLX0mnY",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/runway-blaze-2/",
     "additional": [],
@@ -23,11 +279,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-22fae83d30a1"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/runway-blaze-2/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ハードな使用に耐え、よく飛び、引き抵抗軽減という基本性能を徹底追及することをコンセプトに「ブレイズ」の開発はスタートした。\n\n飛距離を確保するためややリアバランスのボディにノーズ部分を極力細く仕上げジャーク時の抵抗を少しでも軽くするように設計。そして左右非対称の形状によりジャーク後のスライド幅を広げより広角にアピールすることを可能としている。フォールはイレギュラーなローリングフォールを行い、弱って落下するベイトフィッシュのようなアクションを演出する。\n\nメタルジグの内部構造を根本から見直し、強力貫通ワイヤーを強力ステン素材のパイプの中に通す独自構造の「フォースコアシステム」を採用(実用新案登録出願中)。これによりボディが非常に強固になり磯や堤防に当てたり、大型魚の強烈な吸い込みバイトがあっても曲がりづらい構造となり、ロングジグの宿命であったボディ曲がりを極限まで回避することに成功。へビーに扱うからこその拘りをボディ内部に埋め込んだ。\n\nさらに飛距離と着底感のアップはロックショアジギングにおいて必要不可欠な要素である。この2点を増幅させるべく、メタルジグの常識的構造であったリアのアイを排除。これにより余計な空気抵抗が無くなり安定した飛行姿勢を保つことに成功し、気象条件に関係なく飛距離を確保することに成功した。さらにテール部分はわずかにワイヤー部分が露出することで着底の感覚をいち早くアングラーの手元に伝え起伏の激しいロックショアというフィールドにおいて素早くジャークが行えることで根掛かりを回避できるだけでなくフォール中に追尾した魚を着底後の瞬間的なジャークでバイトさせる可能性を高めることができる。",
+    "pt": ""
   }
 }

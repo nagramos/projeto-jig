@@ -3,18 +3,130 @@
   "slug": "bambluz-jig-semilongtuna-special",
   "manufacturer": "jackall",
   "name": "BAMBLUZ JIG SEMILONGTUNA Special",
-  "nameJa": null,
+  "nameJa": "バンブルズジグセミロング トンボジギングSpecial",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 320,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2970
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3630
+    },
+    {
+      "weightG": 480,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3960
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "MAGMA WAVE HL / アカキン/マグマウェーブホロ",
+      "name": "Red & Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        320,
+        400,
+        480
+      ],
+      "jan": [
+        "4525807242126",
+        "4525807242164",
+        "4525807242201"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilongtuna-special/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/1348a9a6e554e0648108d9646eff4652-800x533.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ミラーシルバー",
+      "name": "Mirror Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        320,
+        400,
+        480
+      ],
+      "jan": [
+        "4525807242133",
+        "4525807242171",
+        "4525807242218"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilongtuna-special/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/dca4f1aabdb51b87ec0b52b02b3f88b2-800x533.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "UVレンズベイト",
+      "name": "Uv Lens Bait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        320,
+        400,
+        480
+      ],
+      "jan": [
+        "4525807242140",
+        "4525807242188",
+        "4525807242225"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilongtuna-special/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/74e57871cb4f3989d009840bf36b32d1-800x533.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "BORDER SILVER / ダブルエンドグロー/ボーダーシルバー",
+      "name": "W End Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        320,
+        400,
+        480
+      ],
+      "jan": [
+        "4525807242157",
+        "4525807242195",
+        "4525807242232"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-semilongtuna-special/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/87fe7ad83a0d63f5c6034817426282c5-800x533.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/bambluz-jig-semilongtuna-special/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "DmEWyXpf2HY",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluz_semilong_tunasp/",
     "additional": [],
@@ -23,11 +135,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-a307536f63a9"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluz_semilong_tunasp/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "トンボジギング専用仕様",
+      "pt": ""
+    },
+    {
+      "ja": "軽快にシャクり、フォールで喰わす",
+      "pt": ""
+    },
+    {
+      "ja": "ハイアピールアクション",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "近海のモンスター“トンボ”に挑む\n\nトンボ(ビンナガ/ビンチョウマグロ)をターゲットとしたトンボジギング、通称トンジギ。激流をドテラで流し、タナは水深150mを超えることもしばしば。いつ群れが巡ってくるともわからないうえに、反応があって投入しても間に合わないため、指示ダナで常にジグをしゃくり続ける必要があります。そんな過酷なトンボジギングに対応するのがトンジギSpecialです。\n\n水抜けの良いシャープなヘッドとボディ形状、そして片側にウェイトを集めた左右非対称設計により、ドテラ流しで100m以上ラインを出した状態でも、軽い力でしゃくり続けることができるうえ、簡単にフォール姿勢を作ることが可能。フォールでのバイトが多発するトンボジギングに最適です。\n\nジャーク時の鋭いスライドから、ローリングとスライドを伴ったフォールへとスムーズに移行。ジャーク/フォール共に、フラッシングと波動で強烈なアピールが出来るため、大海原の中からでもトンボを引きずり出すことが可能です。",
+    "pt": ""
   }
 }

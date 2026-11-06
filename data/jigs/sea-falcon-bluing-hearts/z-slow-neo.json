@@ -3,15 +3,185 @@
   "slug": "z-slow-neo",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Z Slow Neo",
-  "nameJa": null,
+  "nameJa": "Zスロー ネオ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 220,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-neo/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_neo_1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ピンクバック",
+      "name": "Pink Back",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-neo/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_neo_2.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "イナズマ グロー ブルーピンク",
+      "name": "Lightning Glowing Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-neo/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_neo_3.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "イナズマ グロー シルバー",
+      "name": "Lightning Glowing Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-neo/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_neo_4.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "オールグローイナズマピンク",
+      "name": "Lightning Glowing Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-neo/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_neo_5.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "イナズマ アカキン フチグロー",
+      "name": "Lightning Red Gold Glowing Edge",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-neo/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_neo_6.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "イナズマ グリーンゴールド フチグロー",
+      "name": "Lightning Rainbow Glowing Edge",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-neo/007.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_neo_7.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "イナズマ グロー レインボー",
+      "name": "Lightning Glowing Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/z-slow-neo/008.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2019/03/z_slow_neo_8.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/z-slow-neo/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +193,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-f71cc6b4ac26"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2019/03/27/z-slow-neo/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "Zスローより肉厚なボディにより沈下スピードのUP。ボディ側面に入れた溝により逃げ惑うベイトを簡単に演出できます。",
+    "pt": ""
   }
 }

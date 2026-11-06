@@ -6,55 +6,134 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 60,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1250
     },
     {
       "weightG": 80,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1450
     },
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1500
     },
     {
       "weightG": 120,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1650
     },
     {
       "weightG": 150,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1800
     },
     {
       "weightG": 180,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 210,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2200
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "31",
+      "nameJa": "パワーピンクゼブラ",
+      "name": "パワーPink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal-tachiuo-sp/031.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2023/07/d48831c6442f1e7dbf9a56c7275d92db-1.jpg"
+    },
+    {
+      "code": "30",
+      "nameJa": "サーベルパープルグロー",
+      "name": "サーベルPurple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal-tachiuo-sp/030.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2023/07/b0bb69558635cddce051587f3f2a8788.jpg"
+    },
+    {
+      "code": "49",
+      "nameJa": "パワーグローシラス",
+      "name": "パワーGlow Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal-tachiuo-sp/049.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2023/07/07df0f93bb34dbe80547c2f794ec7eac.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "シルバーレインボーゼブラ",
+      "name": "Silver Rainbow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120,
+        150,
+        180,
+        210
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/neko-metal-tachiuo-sp/051.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2023/07/a9f0bab65956c0520683886df1f92a7a.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/issei/neko-metal-tachiuo-sp/031.webp",
     "gallery": []
   },
   "videos": [],
@@ -66,11 +145,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-issei-6336519bc6"
-    ]
+    ],
+    "reader": "issei",
+    "url": "https://issei.tv/umitaro/60794.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

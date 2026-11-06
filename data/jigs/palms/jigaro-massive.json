@@ -3,18 +3,351 @@
   "slug": "jigaro-massive",
   "manufacturer": "palms",
   "name": "JIGARO MASSIVE",
-  "nameJa": null,
+  "nameJa": "ジガロ マッシブ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": 105,
+      "widthMm": null,
+      "priceJpy": 1250
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 115,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 125,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 115,
+      "lengthMm": 130,
+      "widthMm": null,
+      "priceJpy": 1650
+    },
+    {
+      "weightG": 135,
+      "lengthMm": 135,
+      "widthMm": null,
+      "priceJpy": 1750
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 142,
+      "widthMm": null,
+      "priceJpy": 1850
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "G-04",
+      "nameJa": "グローピンク",
+      "name": "Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/G-04.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/g_04.jpg"
+    },
+    {
+      "code": "H-116",
+      "nameJa": "マスキングブラック",
+      "name": "マスキングBlack",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/H-116.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/h_116.jpg"
+    },
+    {
+      "code": "H-35",
+      "nameJa": "オレンジゴールド",
+      "name": "Orange Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/H-35.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/h_35.jpg"
+    },
+    {
+      "code": "H-612",
+      "nameJa": "ラグーン",
+      "name": "ラグーン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/H-612.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/h_612.jpg"
+    },
+    {
+      "code": "H-615",
+      "nameJa": "UVグリーン",
+      "name": "UV Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/H-615.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/h_615.jpg"
+    },
+    {
+      "code": "H-616",
+      "nameJa": "スケールフルシルバー",
+      "name": "スケールFull Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/H-616.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/h_616.jpg"
+    },
+    {
+      "code": "H-727",
+      "nameJa": "フォググロピン",
+      "name": "フォググロピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/H-727.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/h_727.jpg"
+    },
+    {
+      "code": "MG-10",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/MG-10.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/mg_10.jpg"
+    },
+    {
+      "code": "MG-616",
+      "nameJa": "マグマフルシルバー",
+      "name": "マグマFull Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/MG-616.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/mg_616.jpg"
+    },
+    {
+      "code": "RZ-728",
+      "nameJa": "グローヘッドシルバー",
+      "name": "Glow ヘッドSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/RZ-728.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/rz_728.jpg"
+    },
+    {
+      "code": "SH-528",
+      "nameJa": "ピンクバックグローベリー",
+      "name": "Pink バックGlow ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/SH-528.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/sh_528.jpg"
+    },
+    {
+      "code": "TDA-616",
+      "nameJa": "DNAフルシルバー",
+      "name": "DNA Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/TDA-616.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/tda_616.jpg"
+    },
+    {
+      "code": "TDA-782",
+      "nameJa": "DNAチタン",
+      "name": "DNAチタン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/TDA-782.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/tda_782.jpg"
+    },
+    {
+      "code": "TDA-783",
+      "nameJa": "DNAマジョーラ",
+      "name": "DNAマジョーラ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        115,
+        135,
+        150
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/jigaro-massive/TDA-783.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/jigaro-massive/color/tda_783.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/jigaro-massive/G-04.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "K7YkvrorIoI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "bVI01UsF5Ic",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=jigaro-massive",
     "additional": [],
@@ -23,11 +356,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-f0a10e9f6fc3"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=jigaro-massive",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "コンパクトボディ",
+      "pt": ""
+    },
+    {
+      "ja": "SPEC",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ジガロとの全長比で約22%のダウンサイジングしたコンパクトボディを持つジガロマッシブ。ロッドワークに対する優れたレスポンスや、それによって生み出されるスライドアクションはジガロファミリーならではの高次元。逆風下でも安定した飛距離を実現し、潮流をタイトにコントロールできることで、いままで攻めあぐねていたフィールドの攻略に向けた新たなタクティクスを可能にします。同時にイワシに代表される小型ベイトを専食する狡猾なターゲットに対しても、小さなシルエットが切り札になります。",
+    "pt": ""
   }
 }

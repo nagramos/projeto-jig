@@ -3,18 +3,541 @@
   "slug": "bigbacker-jig",
   "manufacturer": "jackall",
   "name": "BIGBACKER JIG",
-  "nameJa": null,
+  "nameJa": "BIGBACKER JIG",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 10,
+      "lengthMm": 42,
+      "widthMm": null,
+      "priceJpy": 660
+    },
+    {
+      "weightG": 15,
+      "lengthMm": 47,
+      "widthMm": null,
+      "priceJpy": 726
+    },
+    {
+      "weightG": 20,
+      "lengthMm": 54,
+      "widthMm": null,
+      "priceJpy": 935
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 62,
+      "widthMm": null,
+      "priceJpy": 979
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 68,
+      "widthMm": null,
+      "priceJpy": 1023
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 78,
+      "widthMm": null,
+      "priceJpy": 1089
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "金井ルビーUV",
+      "name": "Gold 井ルビーUV",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807286151",
+        "4525807286199",
+        "4525807286236",
+        "4525807286274"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/b792bf9832d5ad78f256c392efec84c4.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "金井ハーフグロー",
+      "name": "Gold 井ハーフGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807286168",
+        "4525807286205",
+        "4525807286243",
+        "4525807286281"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/971543f8123858ccab33259dd41ca993.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "しょごたんキビナゴ",
+      "name": "しょごたんSilver-Stripe Herring",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807286175",
+        "4525807286212",
+        "4525807286250",
+        "4525807286298"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/c797807e110216b157e7ae264278b8bc.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "しょごたんオレキン",
+      "name": "しょごたんオレキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807286182",
+        "4525807286229",
+        "4525807286267",
+        "4525807286304"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/3875190d1eac85fc1599f7adfe9545e6.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "伊賀GBキス",
+      "name": "伊賀GBキス",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [
+        "4525807284287",
+        "4525807284300",
+        "4525807284324"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/84145bcc7be27e6e2c816b6f712f2c84.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "伊賀ピン",
+      "name": "伊賀ピン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [
+        "4525807284294",
+        "4525807284317",
+        "4525807284331"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/4d32a1100dfc4f047e6d4a88e2780eb2.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "ヒラメロン",
+      "name": "ヒラメロン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807234190",
+        "4525807234213",
+        "4525807234237",
+        "4525807234251"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a8f727fea9b186acb720071b49bd7499.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "超ヒラメストライプ",
+      "name": "超ヒラメストライプ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807234206",
+        "4525807234220",
+        "4525807234244",
+        "4525807234268"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/0d419d9b8d2f47261b8dce54309c7b92.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "ピンクバック / ボーダーホロ",
+      "name": "Pink バック / ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807155136",
+        "4525807155211",
+        "4525807155297",
+        "4525807155372",
+        "4525807155457",
+        "4525807155532"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/009.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/03708d2b9babf1eaa4a9ce174f663c21.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "アカキン / マグマウェーブホロ",
+      "name": "Red-Gold / マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807155143",
+        "4525807155228",
+        "4525807155303",
+        "4525807155389",
+        "4525807155464",
+        "4525807155549"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/010.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/cc4d48294cbf310933c1d4c2607a92cf-2.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "イワシ / マグマウェーブホロ",
+      "name": "Sardine / マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807155112",
+        "4525807155198",
+        "4525807155273",
+        "4525807155358",
+        "4525807155433",
+        "4525807155518"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/011.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/2c835d5b661694f11f700e3eb5374151-1.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "ブルピン / ボーダーホロ",
+      "name": "Blue-Pink / ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807155129",
+        "4525807155204",
+        "4525807155280",
+        "4525807155365",
+        "4525807155440",
+        "4525807155525"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/012.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/bdebcec558759d6e5499d26a9633ac34-1.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "シラスシルバー / マグマウェーブホロ",
+      "name": "Whitebait Silver / マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807155150",
+        "4525807155235",
+        "4525807155310",
+        "4525807155396",
+        "4525807155471",
+        "4525807155556"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/013.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/bab9cdefa14b18e2c6c7a6e4c6d17ab2.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "グローストライプ / ボーダーホロ",
+      "name": "Glow ストライプ / ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807155167",
+        "4525807155242",
+        "4525807155327",
+        "4525807155402",
+        "4525807155488",
+        "4525807155563"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/014.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/0d8a488bcd681173dad5b5bbb1278213.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "グローピンク&パープル / レンズホロ",
+      "name": "Glow Pink &Purple / レンズHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807155174",
+        "4525807155259",
+        "4525807155334",
+        "4525807155419",
+        "4525807155495",
+        "4525807155570"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/015.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/2025653d05d89c2837dd3711e1c65923.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "イワシグローベリー / ボーダーホロ",
+      "name": "Sardine Glow ベリー / ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807155181",
+        "4525807155266",
+        "4525807155341",
+        "4525807155426",
+        "4525807155501",
+        "4525807155587"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/016.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a8dc24932b12af52d002c3af8c71fd2e.png"
+    },
+    {
+      "code": "17",
+      "nameJa": "ブルピン / グロードット",
+      "name": "Blue-Pink / Glow ドット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807182798",
+        "4525807182828",
+        "4525807182859",
+        "4525807182880",
+        "4525807182910",
+        "4525807182941"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/017.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/2738bf680d41b9be72291d7addccfd2c.png"
+    },
+    {
+      "code": "18",
+      "nameJa": "ピンクキャンディ / グロードット",
+      "name": "Pink Candy / Glow ドット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807182804",
+        "4525807182835",
+        "4525807182866",
+        "4525807182897",
+        "4525807182927",
+        "4525807182958"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/018.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/4b8f010557cf21d2f5207c02d9e4d20d.png"
+    },
+    {
+      "code": "19",
+      "nameJa": "グリキン / グロードット",
+      "name": "グリキン / Glow ドット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [
+        "4525807182811",
+        "4525807182842",
+        "4525807182873",
+        "4525807182903",
+        "4525807182934",
+        "4525807182965"
+      ],
+      "image": "/images/jigs/jackall/bigbacker-jig/019.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/aa797cf4660e1b0af33e3ed29b519388.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/bigbacker-jig/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "7BDJvvAtGrE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/blue-fish/bigbackerjig/",
     "additional": [],
@@ -23,11 +546,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-ede5317ce637"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/blue-fish/bigbackerjig/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "向かい風でも余裕の飛行性能",
+      "pt": ""
+    },
+    {
+      "ja": "あらゆるターゲットに有効",
+      "pt": ""
+    },
+    {
+      "ja": "フィールドを選ばないスタンダードジグ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "その飛距離、圧倒的\n\n後方重心に設計されたボディにより、圧倒的な飛距離を獲得。遠方のナブラや、届きそうで届かなかった、潮/地形の変化も射程圏内に。\n\n遠投してのただ巻きやワンピッチジャーク、リフト&フォールなどの簡単なアクションで、青物からフラットフィッシュ、根魚、さらには真鯛やタチウオまで、様々な魚種を狙うことが出来ます。\n\n10g~60gの幅広いラインナップで、堤防やサーフ、河口など日本全国あらゆるフィールドに対応。使い方も簡単な上に適度な引き抵抗があるため、ショアジギングのビギナーから中上級者まで安心してご使用いただけます。",
+    "pt": ""
   }
 }

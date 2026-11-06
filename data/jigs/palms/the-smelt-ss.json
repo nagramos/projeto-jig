@@ -3,18 +3,213 @@
   "slug": "the-smelt-ss",
   "manufacturer": "palms",
   "name": "The Smelt SS",
-  "nameJa": null,
+  "nameJa": "ザ・スメルトSS",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 75,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 90,
+      "lengthMm": 117,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 110,
+      "lengthMm": 126,
+      "widthMm": null,
+      "priceJpy": 1600
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "AL947",
+      "nameJa": "背黒カクレゼブラ",
+      "name": "背Black カクレZebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-smelt-ss/AL947.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-smelt-ss/color/al947.jpg"
+    },
+    {
+      "code": "DH293",
+      "nameJa": "UVカタクチ",
+      "name": "UV Anchovy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-smelt-ss/DH293.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-smelt-ss/color/dh293.jpg"
+    },
+    {
+      "code": "DNA954",
+      "nameJa": "サイドマリン",
+      "name": "サイドマリン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-smelt-ss/DNA954.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-smelt-ss/color/dna954.jpg"
+    },
+    {
+      "code": "G948",
+      "nameJa": "グローバナナ",
+      "name": "Glow バナナ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-smelt-ss/G948.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-smelt-ss/color/g948.jpg"
+    },
+    {
+      "code": "MG949",
+      "nameJa": "ハーフピンクバック",
+      "name": "ハーフPink バック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-smelt-ss/MG949.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-smelt-ss/color/mg949.jpg"
+    },
+    {
+      "code": "RM950",
+      "nameJa": "はぐれグローラメ",
+      "name": "はぐれGlow ラメ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-smelt-ss/RM950.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-smelt-ss/color/ra950.jpg"
+    },
+    {
+      "code": "SH951",
+      "nameJa": "スポットグローブルーピンク",
+      "name": "スポットGlow Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-smelt-ss/SH951.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-smelt-ss/color/sh951.jpg"
+    },
+    {
+      "code": "SH952",
+      "nameJa": "モルスクアカキン",
+      "name": "モルスクRed-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-smelt-ss/SH952.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-smelt-ss/color/sh952.jpg"
+    },
+    {
+      "code": "TDA953",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        90,
+        110
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/the-smelt-ss/TDA953.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/the-smelt-ss/color/tda953.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/the-smelt-ss/AL947.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "KZIkwF4Jyb0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "R6GT9kNtHdw",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "RIm1Qps2Cl8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=the-smelt-ss",
     "additional": [],
@@ -23,11 +218,42 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-9210b9a7d96d"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=the-smelt-ss",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "スリム&セミロングシルエット",
+      "pt": ""
+    },
+    {
+      "ja": "使い分けによる「2つの性格」Strong side",
+      "pt": ""
+    },
+    {
+      "ja": "使い分けによる「2つの性格」Soft side",
+      "pt": ""
+    },
+    {
+      "ja": "頭側アイ接続アクション(Strong side)",
+      "pt": ""
+    },
+    {
+      "ja": "尾側アイ接続アクション(Soft side)",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "海の状況に応じて、アングラーは様々な操作の“強弱”でジグの動きをコントロールし、答えを探していきます。その中で、イメージするアクションをより多く引き出せるかどうかは、重要な要素だと考えます。スメルトSSは、ライト化するジギングシーンに向け、スリムシルエットならではの性能を追求したジグです。 ベイトライクなアウトラインを持つ「ザ・スメルト」をベースに、より細身のシルエットを強調したオリジナル形状を採用。 重心はセンターよりわずかに前方(頭側)に設定し、頭部と尾部で異なる水受け面積を持つことで、接続するアイの位置を付け変えるだけで“2つの性格”を引き出す事が可能です。強さや速さを演出しやすい正付け頭側アイの[Strong side]、弱さや遅さを演出しやすい逆付け尾側アイの[Soft side]。 引き抵抗の強弱も選択できることで、潮流や風の変化によってジグが動かしにくく、釣りづらいと感じる状況下でも、より最適なアクションを引き出すことが可能です。 スリムシルエットがもたらすレスポンスの良さと多彩な表現力が、シビアな状況を攻略する強力な武器になります。",
+    "pt": ""
   }
 }

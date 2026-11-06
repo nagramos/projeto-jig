@@ -98,6 +98,13 @@ const descricao = `${jig.name} (${fab.name}): ${textoPesos(lista) || 'pesos a ca
       </section>
     )}
 
+    {jig.images?.gallery?.length > 0 && (
+      <section style="padding-top:10px">
+        <div class="sec-head"><div><div class="kicker">Do fabricante <span class="jp">カラー</span></div><h2>Fotos das cores</h2></div></div>
+        <div class="galeria">{jig.images.gallery.map(src => <a href={src} target="_blank" rel="noopener"><img src={src} alt={jig.name} loading="lazy" decoding="async"></a>)}</div>
+      </section>
+    )}
+
     {jig.features?.length > 0 && (
       <section style="padding-top:0">
         <div class="sec-head"><div><div class="kicker">Do fabricante <span class="jp">特徴</span></div><h2>Características</h2></div></div>

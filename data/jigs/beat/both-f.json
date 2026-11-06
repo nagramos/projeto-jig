@@ -3,61 +3,196 @@
   "slug": "both-f",
   "manufacturer": "beat",
   "name": "Both-F",
-  "nameJa": null,
+  "nameJa": "ブースエフ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1750
     },
     {
       "weightG": 130,
-      "lengthMm": null,
+      "lengthMm": 145,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 160,
-      "lengthMm": null,
+      "lengthMm": 155.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2200
     },
     {
       "weightG": 180,
-      "lengthMm": null,
+      "lengthMm": 161.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2350
     },
     {
       "weightG": 200,
-      "lengthMm": null,
+      "lengthMm": 167.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2500
     },
     {
       "weightG": 220,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2650
     },
     {
       "weightG": 250,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2750
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "#044 シルバー",
+      "name": "#044 Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/both-f/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/both-f-06_2501.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "#045 UVマイワシ",
+      "name": "#045 UVSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/both-f/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/both-f-01.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "#046 ゼブラグロー",
+      "name": "#046 Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/both-f/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/both-f-05_2501.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "#047 大橋レインボー",
+      "name": "#047 大橋Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/both-f/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/both-f-03.webp"
+    },
+    {
+      "code": "05",
+      "nameJa": "#048 さあや完熟バナナ",
+      "name": "#048 さあや完熟バナナ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/both-f/005.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/both-f-04.webp"
+    },
+    {
+      "code": "06",
+      "nameJa": "#049 村上シャッドイワシゴールド",
+      "name": "#049 村上シャッドSardine Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180,
+        200,
+        220,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/both-f/006.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/both-f-02.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/both-f/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "z0StMYQ7Sz0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://beat-jig.com/product-item/183",
     "additional": [],
@@ -66,11 +201,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-3aeb2d4f2e"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/183",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スライド幅の調整が容易なマルチプレイヤー\n\n細身にシェイプされたボディと両側面に備えられたドレンは水を切ってリフト時の水流を受け流して軽い引き抵抗とキレあるスライドアクションを実現。疲れ知らずでテンポのいい誘い上げを可能とします。 引き抵抗の軽さは操作性のよさでもあり、ベイト、スピニングとタックルを選ばず、幅広いレンジを縦方向、斜め方向、アングラーの思いのままに操ることができます。 ハイスピードでジャークするとスライド幅がさらに大きくなり、逃げ惑うパニック状態のベイトフィッシュを演出。これはヒラマサやブリなどの青物にとても強い効果を発揮します。 逆にスローにジャークすると滑らかなスライドアクション。これはなかなか口を使わない食い気の低い青物に効果的です。滑らかスライドアクションのちのフォールでバイトを誘発させましょう。 この細身のボディはブレの少ない軌道を描くのでターゲットがイカナゴを補食している、いわゆるイカナゴパターンにも効果的。アングラーの意のままに多様なベイトフィッシュを演じることができるまさにマルチプレイヤージグです。",
+    "pt": ""
   }
 }

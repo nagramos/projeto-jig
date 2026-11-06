@@ -3,15 +3,149 @@
   "slug": "sharp-shooter",
   "manufacturer": "sea-falcon-bluing-hearts",
   "name": "Sharp Shooter",
-  "nameJa": null,
+  "nameJa": "特攻野郎",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "01 マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/sharp-shooter/001.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0120SARDINE-1.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "02 ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/sharp-shooter/002.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0420PINK.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "03 ブルピン",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/sharp-shooter/003.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0220BLUE20PINK.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "04 シルバーゼブラ",
+      "name": "Silver Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/sharp-shooter/004.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/1620SILVER20ZEBRA.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "05 ミドキン",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/sharp-shooter/005.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/0620GREEN20GOLD.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "06 アカキン",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/sea-falcon-bluing-hearts/sharp-shooter/006.webp",
+      "sourceImage": "https://bluing-hearts.com/wp/wp-content/uploads/2021/02/DSC_023620E291A4E382A2E382ABE382ADE383B3.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/sea-falcon-bluing-hearts/sharp-shooter/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +157,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-sea-falcon-25fa74eda78d"
-    ]
+    ],
+    "reader": "sea-falcon-bluing-hearts",
+    "url": "https://bluing-hearts.com/2021/02/08/sharp-shooter/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "Optimum center-balanced jig, “Sharp Shooter” can be used for both shore and super light jigging.\n\nThe compact size of this all-purpose jig makes it be able to handle both slow and high pitch action. Thicker design gives the jig outstanding castability and makes it a versatile weapon for all levels of anglers.",
+    "pt": ""
   }
 }

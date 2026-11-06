@@ -6,13 +6,58 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 95,
+      "lengthMm": 142,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 115,
+      "lengthMm": 154,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 145,
+      "lengthMm": 170,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 175,
+      "lengthMm": 187,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 205,
+      "lengthMm": 202,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 235,
+      "lengthMm": 215,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/d3-semilong/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/d3-semilong/g01.webp",
+      "/images/jigs/cb-one/d3-semilong/g02.webp",
+      "/images/jigs/cb-one/d3-semilong/g03.webp",
+      "/images/jigs/cb-one/d3-semilong/g04.webp",
+      "/images/jigs/cb-one/d3-semilong/g05.webp",
+      "/images/jigs/cb-one/d3-semilong/g06.webp",
+      "/images/jigs/cb-one/d3-semilong/g07.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +68,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-1438bfb374ab"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/d3-semilong/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ディースリーは千葉県外房沖の勝浦から大原にかけて広がる、15-30mの広大な浅根を回遊するヒラマサ攻略を目的に生まれた水平機動のメタルジグです。キャスト&ジャークでの横、斜め軌道での誘いは、ボトム付近でミノーのようにレスポンスする機動性の高いジグが理想であると考えました。入力と重力のバランスを横の動作へ専用設計し、従来のバーチカルジグでは成しえないハイスピードアクションへの高い追従性を実現しました。手首を返すほどの軽いロッドワークにも応答する優れた立ち上がりと連続動作に追従する回頭性能はショート、ワンピッチ、トゥイッチ、ストップなど誘いの変化を織り交ぜた高速コンビネーションを可能にします。テンポの速いロッドワークで操ることで、ディースリーの性能は最大に発揮されます。\n\nスピニングタックルを使用した速い誘いで、タダ巻きのウォブリングやトゥイッチで切れのあるショートダートをミックスさせ誘います。アクション間にはタグリ棒をイミテートしたノーアクションのフォーリングで、誘いと喰わせの高速コンビネーションが展開できます。横方向への誘いに長けているため、キャスト&ジャークやドテラ流しでの攻めに効果的です。\n\n◇全長は金属部分を除く長さです。 ◇特色(グローやケイムラ)はASKアップとなります。",
+    "pt": ""
   }
 }

@@ -47,8 +47,9 @@ for (const arq of arquivos) {
   const url = jig.links?.manufacturer;
   if (!url) { console.log('— sem link do fabricante:', jig.name); continue; }
   try {
-    const d = lerPagina(await pagina(jig.slug, url));
-    if (!d.colors.length && !d.sizes.length) throw new Error('nada encontrado na página');
+    const d = lerPagina(await pagina(jig.slug, url), url, jig);
+    for (const c of d.colors) if (c.sourceImage) c.sourceImage = new URL(c.sourceImage.replace(/&amp;/g, '&'), url).href.replace(/^http:/, 'https:');
+    if (!d.colors.length && !d.sizes.length && !d.galeria?.length) throw new Error('nada encontrado na página');
 
     const pastaImg = path.join(PUBLIC, 'images/jigs', FAB, jig.slug);
     let baixadas = 0;
@@ -60,6 +61,17 @@ for (const arq of arquivos) {
         c.image = `/images/jigs/${FAB}/${jig.slug}/${nome}`;
         baixadas++;
       } catch (e) { console.log(`   ! foto da cor ${c.code}: ${e.message}`); }
+      await pausa(150);
+    }
+
+    // galeria: imagens do fabricante que mostram várias cores juntas (g01.webp, g02.webp...)
+    const galeria = [];
+    for (const [i, src] of (d.galeria || []).entries()) {
+      const nome = `g${String(i + 1).padStart(2, '0')}.webp`;
+      try {
+        await salvarImagem(new URL(src.replace(/&amp;/g, '&'), url).href, path.join(pastaImg, nome));
+        galeria.push(`/images/jigs/${FAB}/${jig.slug}/${nome}`);
+      } catch (e) { console.log(`   ! foto ${nome}: ${e.message}`); }
       await pausa(150);
     }
 
@@ -79,7 +91,7 @@ for (const arq of arquivos) {
       colors,
       features: d.features,
       description: { ja: d.description, pt: jig.description?.pt || '' },
-      images: { main: colors.find(c => c.image)?.image || jig.images?.main || null, gallery: jig.images?.gallery || [] },
+      images: { main: colors.find(c => c.image)?.image || galeria[0] || jig.images?.main || null, gallery: galeria.length ? galeria : jig.images?.gallery || [] },
       videos: jig.videos?.length ? jig.videos : d.videos,
       links: { ...jig.links, ...(d.janPdf ? { janPdf: d.janPdf } : {}) },
       addedAt: jig.status === 'basic' ? hoje() : jig.addedAt,

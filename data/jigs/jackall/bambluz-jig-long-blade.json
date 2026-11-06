@@ -3,18 +3,130 @@
   "slug": "bambluz-jig-long-blade",
   "manufacturer": "jackall",
   "name": "Bambluz Jig LONG BLADE",
-  "nameJa": null,
+  "nameJa": "バンブルズジグロングブレード",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2090
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2310
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2530
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "タチゴシルバー",
+      "name": "Tachigo Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4525807190533",
+        "4525807190571",
+        "4525807190618"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-long-blade/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/10/4-800x533.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "ボーダーシルバー",
+      "name": "Border Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4525807190540",
+        "4525807190588",
+        "4525807190625"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-long-blade/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/10/2-800x533.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "マグマウェーブシルバー",
+      "name": "Magma Wave Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4525807190557",
+        "4525807190595",
+        "4525807190632"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-long-blade/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/10/1-800x533.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "グローエッジマグマウェーブホロ",
+      "name": "Glow Edge Magma Wave Hl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        200,
+        250,
+        300
+      ],
+      "jan": [
+        "4525807190564",
+        "4525807190601",
+        "4525807190649"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-long-blade/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/10/3-800x533.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/bambluz-jig-long-blade/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "qA8urp6D4F0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluz_longblade/",
     "additional": [],
@@ -23,11 +135,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-e380c4ae10c0"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluz_longblade/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

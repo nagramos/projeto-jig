@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [
     "SSBLADE",
@@ -23,12 +23,284 @@
     "Slow",
     "SSZ"
   ],
-  "colors": [],
+  "colors": [
+    {
+      "code": "PGH0564",
+      "nameJa": "リアル金ナゴGB",
+      "name": "リアルGold ナゴGB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/PGH0564.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_PGH0564.jpg"
+    },
+    {
+      "code": "PMA0486",
+      "nameJa": "リアルイワシ",
+      "name": "リアルSardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/PMA0486.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PMA0486-1.jpg"
+    },
+    {
+      "code": "PNA0489",
+      "nameJa": "リアルサバ",
+      "name": "リアルMackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/PNA0489.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PNA0489-1.jpg"
+    },
+    {
+      "code": "PJA0002",
+      "nameJa": "レインボー",
+      "name": "Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/PJA0002.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PDA0002.jpg"
+    },
+    {
+      "code": "PJA0270",
+      "nameJa": "ピンクキャンディー",
+      "name": "Pink Candy ー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/PJA0270.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/DRAG_30_PDA0270.jpg"
+    },
+    {
+      "code": "PHA0009",
+      "nameJa": "ピンクバック",
+      "name": "Pink バック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/PHA0009.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0009.jpg"
+    },
+    {
+      "code": "PHA0020",
+      "nameJa": "ブルーバック",
+      "name": "Blue バック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/PHA0020.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0020.jpg"
+    },
+    {
+      "code": "PHA0187",
+      "nameJa": "ブルピンイワシ",
+      "name": "Blue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/PHA0187.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PHA0187.jpg"
+    },
+    {
+      "code": "PMA0490",
+      "nameJa": "リアルコノシロ",
+      "name": "リアルコノシロ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/PMA0490.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/drag_metal_PMA0490-1.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "遠州灘沖 カツオキャスティング",
+      "name": "遠州灘沖 カツオキャスティング",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/010.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/staff-reports/thumbnail_images/1747741100/IMG_4044.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "北茨城サーフはドラッグメタル絶好調!!️釣果ログ",
+      "name": "北茨城サーフはドラッグメタル絶好調!!️釣果ログ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/011.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2023/07/IMG_3329.jpeg"
+    },
+    {
+      "code": "12",
+      "nameJa": "「DragMetal ショアジギ入門」",
+      "name": "「DragMetal ショHorse Mackerelギ入門」",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/012.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/download_contents/thumbnail_image_pcs/1706521299/DM_2021_FP-1.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "Drag Metal SSB SINGLE HOOK",
+      "name": "Drag Metal SSB SINGLE HOOK",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/013.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2023/03/HOOK_MAIN_2-1.jpg"
+    },
+    {
+      "code": "14",
+      "nameJa": "DUO ORIGINAL BLADE TREBLE HOOK",
+      "name": "DUO ORIGINAL BLADE TREBLE HOOK",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/014.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2023/03/HOOK_MAIN_1.jpg"
+    },
+    {
+      "code": "15",
+      "nameJa": "Drag Metal Cast Assist Hook",
+      "name": "Drag Metal Cast Assist Hook",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/015.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/05/drag_metal_hooks.jpg"
+    },
+    {
+      "code": "16",
+      "nameJa": "Drag Metal Cast Blade Hook Treble",
+      "name": "Drag Metal Cast Blade Hook Treble",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/duo/drag-metal-cast/016.webp",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/10/HOOK_MAIN.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/duo/drag-metal-cast/PGH0564.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "q1MghQLlisM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "-bgt5pf1F3A",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "2nU9Yefq0Yg",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.duo-inc.co.jp/product/46",
     "additional": [
@@ -51,11 +323,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "duo-46"
-    ]
+    ],
+    "reader": "duo",
+    "url": "https://www.duo-inc.co.jp/product/46",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "[15g] ¥825 税込 [20g] ¥880 税込 [30g] ¥935 税込 [40g] ¥990 税込",
+    "pt": ""
   }
 }

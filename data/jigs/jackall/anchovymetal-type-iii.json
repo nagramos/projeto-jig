@@ -3,15 +3,500 @@
   "slug": "anchovymetal-type-iii",
   "manufacturer": "jackall",
   "name": "ANCHOVYMETAL TYPE-Ⅲ",
-  "nameJa": null,
+  "nameJa": "アンチョビメタル TYPE-3",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 935
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 990
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1265
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1430
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1595
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "有明シルエットマットブラック",
+      "name": "有明シルエットMatte Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4525807322330",
+        "4525807322361",
+        "4525807322392",
+        "4525807322422"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/c9faa64c38e50f68ca71fe9c5eccd448.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "有明ハイアピールグローキャンディー",
+      "name": "有明ハイアピールGlow Candy ー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4525807322347",
+        "4525807322378",
+        "4525807322408",
+        "4525807322439"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/12417ddaf139ead9a633b118f01930b4.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "有明ハイアピールUVキャンディ",
+      "name": "有明ハイアピールUVCandy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [
+        "4525807322354",
+        "4525807322385",
+        "4525807322415",
+        "4525807322446"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/0f970911ff0761f7efb9b493e2d8c720.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキン/ボーダーホロ",
+      "name": "Red-Gold /ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807287226",
+        "4525807287264",
+        "4525807287301",
+        "4525807287349",
+        "4525807287387",
+        "4525807287424"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/25801cdc184b96102f757d6fa63b308b.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "グリキン/マグマウェーブホロ",
+      "name": "グリキン/マグマウェーブHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807287233",
+        "4525807287271",
+        "4525807287318",
+        "4525807287356",
+        "4525807287394",
+        "4525807287431"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/499bbde0b51b3bb2c7ab0d64d6e06682.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "ブルピン/レンズホロ",
+      "name": "Blue-Pink /レンズHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807287240",
+        "4525807287288",
+        "4525807287325",
+        "4525807287363",
+        "4525807287400",
+        "4525807287448"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/274955bffc556b09dc3bc2ea3c69e5bc.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "チャートグローストライプ(GLOW)",
+      "name": "Chartreuse Glow ストライプ(GLOW)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807287257",
+        "4525807287295",
+        "4525807287332",
+        "4525807287370",
+        "4525807287417",
+        "4525807287455"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/b4b74ffc715afce6c4bd4afeb871f519.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "HLレッド/グローストライプ(GLOW)",
+      "name": "HL Red /Glow ストライプ(GLOW)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807139662",
+        "4525807139761",
+        "4525807139860",
+        "4525807139969",
+        "4525807140064",
+        "4525807140163"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/b6458e13410ca9163dfc8a040f1d0d8b.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "グローストライプ(GLOW)",
+      "name": "Glow ストライプ(GLOW)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807139679",
+        "4525807139778",
+        "4525807139877",
+        "4525807139976",
+        "4525807140071",
+        "4525807140170"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/009.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a755025546cab8d433b4ae3cd0b1935a-5.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "パープル/グローストライプ(GLOW)",
+      "name": "Purple /Glow ストライプ(GLOW)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807139686",
+        "4525807139785",
+        "4525807139884",
+        "4525807139983",
+        "4525807140088",
+        "4525807140187"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/010.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/f7a7f536e7507c30bc565ec1c79f160a.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "ピンク/グローストライプ(GLOW)",
+      "name": "Pink /Glow ストライプ(GLOW)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807139693",
+        "4525807139792",
+        "4525807139891",
+        "4525807139990",
+        "4525807140095",
+        "4525807140194"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/011.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/7b229a0c30124e77718422fbb37e1d38.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "レッドゴールドストライプ",
+      "name": "Red Gold ストライプ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807139709",
+        "4525807139808",
+        "4525807139907",
+        "4525807140002",
+        "4525807140101",
+        "4525807140200"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/012.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/cf2752eb51e3abf918e282cb6b4a2f14.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "タチウオパープル",
+      "name": "Hairtail Purple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807139716",
+        "4525807139815",
+        "4525807139914",
+        "4525807140019",
+        "4525807140118",
+        "4525807140217"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/013.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/68e1f4d63a612641cb68ee2e66805d49.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "サーベルピンク",
+      "name": "サーベルPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807139723",
+        "4525807139822",
+        "4525807139921",
+        "4525807140026",
+        "4525807140125",
+        "4525807140224"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/014.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/c846d3c05577e002e550554522e8d0b7.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "ドラゴンチャート(GLOW)",
+      "name": "ドラゴンChartreuse (GLOW)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807139730",
+        "4525807139839",
+        "4525807139938",
+        "4525807140033",
+        "4525807140132",
+        "4525807140231"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/015.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/5cd65798281f35558bb8175b670b6b87.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "オレオレオレキン",
+      "name": "オレオレオレキン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807139747",
+        "4525807139846",
+        "4525807139945",
+        "4525807140040",
+        "4525807140149",
+        "4525807140248"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/016.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/33f603849e5d6c5d906c7443456b0def.png"
+    },
+    {
+      "code": "17",
+      "nameJa": "グローゴールドストライプ(GLOW)",
+      "name": "Glow Gold ストライプ(GLOW)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250
+      ],
+      "jan": [
+        "4525807139754",
+        "4525807139853",
+        "4525807139952",
+        "4525807140057",
+        "4525807140156",
+        "4525807140255"
+      ],
+      "image": "/images/jigs/jackall/anchovymetal-type-iii/017.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/d097fa8cec07ec8ac36cb1cebdfc2132.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/anchovymetal-type-iii/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +508,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-8109e60ac345"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/anchovymetal-type-3/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "喰わせのノーアクション",
+      "pt": ""
+    },
+    {
+      "ja": "タフコンディションの切り札",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "喰い渋りを攻略するフィネスタイプ\n\nスリムシェイプボディ設計に由来するノーアクションの誘い上げは、シリーズ中最も弱い波動で繊細な誘いが可能。一方、静かな誘い上げとは対照的に、フリーフォールやラインスラックを入れたフォールでは、トリッキーなスライドフォールを発生させ、意図的にリアクションバイトを誘うことができます\n\n「静」の誘い上げと「動」のフォールを併せ持つTYPE-3は、喰い渋りやスレに非常に効果的で、何をしても喰わないようなタフコンディションにおいても、切り札的存在としての活躍。タックルボックスに必ず入れておきたい1本です。",
+    "pt": ""
   }
 }

@@ -6,12 +6,362 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "116",
+      "nameJa": "116 KS",
+      "name": "116 KS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/116.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/sb_slj_116_ks.jpg"
+    },
+    {
+      "code": "35",
+      "nameJa": "35 BPIW",
+      "name": "35 BPIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/035.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/sb_slj_35_bpiw.jpg"
+    },
+    {
+      "code": "117",
+      "nameJa": "117 KZL",
+      "name": "117 KZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/117.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/sb_slj_117_kzl.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "11 GGD",
+      "name": "11 GGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/011.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/sb_slj_11_ggd.jpg"
+    },
+    {
+      "code": "31",
+      "nameJa": "31 PGD",
+      "name": "31 PGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/031.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/sb_slj_31_pgd.jpg"
+    },
+    {
+      "code": "17",
+      "nameJa": "17 RGD",
+      "name": "17 RGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/017.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/sb_slj_17_rgd.jpg"
+    },
+    {
+      "code": "119",
+      "nameJa": "119 BKHPSGD",
+      "name": "119 BKHPSGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/119.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/sb_slj_119_bkhpsgd.jpg"
+    },
+    {
+      "code": "120",
+      "nameJa": "120 MOHGD",
+      "name": "120 MOHGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/120.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/sb_slj_120_mohgd.jpg"
+    },
+    {
+      "code": "121",
+      "nameJa": "121 PWRRSK",
+      "name": "121 PWRRSK",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/121.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/sb_slj_121_pwrrsk.jpg"
+    },
+    {
+      "code": "122",
+      "nameJa": "122 CHPWGD",
+      "name": "122 CHPWGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/122.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/11/sb_slj_122_chpwgd.jpg"
+    },
+    {
+      "code": "460",
+      "nameJa": "460 3I8A0460",
+      "name": "460 3I8A0460",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/460.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2019/06/3I8A0460-683x1024.jpg"
+    },
+    {
+      "code": "419",
+      "nameJa": "419 3I8A0419",
+      "name": "419 3I8A0419",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/419.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2019/06/3I8A0419-683x1024.jpg"
+    },
+    {
+      "code": "357",
+      "nameJa": "357 3I8A0357",
+      "name": "357 3I8A0357",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/357.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2019/06/3I8A0357-1024x683.jpg"
+    },
+    {
+      "code": "336",
+      "nameJa": "336 3I8A0336",
+      "name": "336 3I8A0336",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/336.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2019/06/3I8A0336-1024x683.jpg"
+    },
+    {
+      "code": "518",
+      "nameJa": "518 3I8A0518",
+      "name": "518 3I8A0518",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/518.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2019/06/3I8A0518-1024x683.jpg"
+    },
+    {
+      "code": "406",
+      "nameJa": "406 3I8A0406",
+      "name": "406 3I8A0406",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/406.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2019/06/3I8A0406-1024x723.jpg"
+    },
+    {
+      "code": "319",
+      "nameJa": "319 3I8A0319",
+      "name": "319 3I8A0319",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/319.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2019/06/3I8A0319-1024x683.jpg"
+    },
+    {
+      "code": "292",
+      "nameJa": "292 3I8A0292",
+      "name": "292 3I8A0292",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-bee-slj/292.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2019/06/3I8A0292-1024x683.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/slow-bee-slj/116.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +373,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-04db9b416a15"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/metal-jig-slow-bee-slj/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ショアスロー専用として発売されているSLOW BEEのフッキング率をアップさせオフショアのスーパーライトジギング(SLJ)にも対応できるようにチューニングしたモデル。80gを新設計し上下Wフックで魚が触れた瞬間に掛ける。まさに鬼掛かりのシステムとなっている。\n\n116.KS ケイムシルバー 35.BPIW ブルピンイワシ 117.KZL ケイムラゼブラグロー 11.GGD グリーンゴールド 31.PGD ピンクゴールド 17.RGD アカキン 119.BKHPS・GD ドピンクスポット 120.MOH・GD オレンジホーネット 121.PWRR・SK パールホワイト赤ラメ 122.CHPW・GD チャートパール",
+    "pt": ""
   }
 }

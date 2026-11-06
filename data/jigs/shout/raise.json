@@ -3,15 +3,213 @@
   "slug": "raise",
   "manufacturer": "shout",
   "name": "RAISE",
-  "nameJa": null,
+  "nameJa": "レイズ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 630
+    },
+    {
+      "weightG": 10,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 660
+    },
+    {
+      "weightG": 15,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 680
+    },
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 700
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 750
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 800
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "18",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/raise/018.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/150RA_18.jpg"
+    },
+    {
+      "code": "22",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/raise/022.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/150RA_22.jpg"
+    },
+    {
+      "code": "24",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/raise/024.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/150RA_24.jpg"
+    },
+    {
+      "code": "32",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/raise/032.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/150RA_32.jpg"
+    },
+    {
+      "code": "33",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/raise/033.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/150RA_33.jpg"
+    },
+    {
+      "code": "44",
+      "nameJa": "カタクチ",
+      "name": "Anchovy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/raise/044.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/150RA_44.jpg"
+    },
+    {
+      "code": "166",
+      "nameJa": "エッジパープルグロー",
+      "name": "Edge Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/raise/166.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/150RA_166.jpg"
+    },
+    {
+      "code": "187",
+      "nameJa": "グリーンゴールドゼブラグロー",
+      "name": "Green Gold Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        15,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/raise/187.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/150RA_187.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/raise/018.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +221,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-97eeb07b6917"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/2508/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "タダ巻き・ジャカジャカ巻き・ワンピッチ等、基本となる誘い全てに対応する、究極のバーサタイル・ショアジグ【レイズ】。\n\nあらゆる状況で、魚の捕食スイッチを入れるアクション、フォール姿勢、カラー...シャウト!が本気で追求し、削り込み、新たな形にしたのが【レイズ】。",
+    "pt": ""
   }
 }

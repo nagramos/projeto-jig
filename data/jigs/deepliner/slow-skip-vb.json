@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -198,8 +198,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/slow-skip-vb/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/slow-skip-vb/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -210,11 +212,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-e8507c007989"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/slowskip_vb.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "クイックダート",
+      "pt": ""
+    },
+    {
+      "ja": "ストップ&ゴーフォール",
+      "pt": ""
+    },
+    {
+      "ja": "バイブレーション",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "スロースタイルの非対称ジグとなっており、リーリング1/1から1/8までのスロージャークに対応し、少ないストロークでのジグの水平姿勢を簡単に演出できます。 また、ジャーク後の垂直落下を防ぎ、魚に与える警戒心を取り除きフォールアクションはまるで魚が気絶するかのように演出しバイトを誘発します。「スロースキップ」シリーズの中でも特にストップアクションを強調したモデルです。",
+    "pt": ""
   }
 }

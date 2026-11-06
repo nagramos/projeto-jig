@@ -6,15 +6,220 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 155,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 175,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "165",
+      "nameJa": "VSBL",
+      "name": "VSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        175
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim-sodane/165.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flare_slim_sodane_165.jpg"
+    },
+    {
+      "code": "166",
+      "nameJa": "CG・GD",
+      "name": "CG・GD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        175
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim-sodane/166.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flare_slim_sodane_166.jpg"
+    },
+    {
+      "code": "30",
+      "nameJa": "KBIW",
+      "name": "KBIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        175
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim-sodane/030.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flare_slim_sodane_30kbiw.jpg"
+    },
+    {
+      "code": "72",
+      "nameJa": "RZL",
+      "name": "RZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        175
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim-sodane/072.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flare_slim_sodane_72.jpg"
+    },
+    {
+      "code": "167",
+      "nameJa": "PZBL・GD",
+      "name": "PZBL・GD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        175
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim-sodane/167.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flare_slim_sodane_167.jpg"
+    },
+    {
+      "code": "168",
+      "nameJa": "PYSN",
+      "name": "PYSN",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        175
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim-sodane/168.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flare_slim_sodane_168.jpg"
+    },
+    {
+      "code": "174",
+      "nameJa": "ALSPML",
+      "name": "ALSPML",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        175
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim-sodane/174.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flare_slim_sodane_174.jpg"
+    },
+    {
+      "code": "175",
+      "nameJa": "LHBPSPM",
+      "name": "LHBPSPM",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        175
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim-sodane/175.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flare_slim_sodane_175.jpg"
+    },
+    {
+      "code": "176",
+      "nameJa": "GGDPM",
+      "name": "GGDPM",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        175
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim-sodane/176.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flare_slim_sodane_176.jpg"
+    },
+    {
+      "code": "177",
+      "nameJa": "LHFRPM・GD",
+      "name": "LHFRPM・GD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        175
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim-sodane/177.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flare_slim_sodane_177.jpg"
+    },
+    {
+      "code": "178",
+      "nameJa": "PLPYSON",
+      "name": "PLPYSON",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        155,
+        175
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flare-slim-sodane/178.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2021/12/flare_slim_sodane_178.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/slow-emotion-flare-slim-sodane/165.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "6DjF3cCp964",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "-7rdLJqP6AQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/slow-emotion-flare-slim-sodane/",
     "additional": [],
@@ -23,11 +228,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-58f96a0866d5"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/slow-emotion-flare-slim-sodane/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スリムでロングシルエットの形状のSODANE は引き抵抗が軽く、ジャークからフォールに入る瞬間のバックスライドフォールが特徴のフォール特化型メタルジグです。独特のレギュラーバックスライドフォールは、一定層を狙うサクラマスやマグロ類、ボトムを集中的に攻めるソイ・ハタ類に長時間アピールし効果絶大。上下を逆にして( 平な面を上にして)使用するとスライド系のジグとしても使用可能。対象魚種の習性やその日の潮の速さに合わせて使い分けが可能な2Wayジグです。",
+    "pt": ""
   }
 }

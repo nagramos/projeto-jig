@@ -3,18 +3,245 @@
   "slug": "bitarts-miniature-dax",
   "manufacturer": "palms",
   "name": "BitArts Miniature Dax",
-  "nameJa": null,
+  "nameJa": "ビットアーツ ミニチュアダックス",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 0.9,
+      "lengthMm": 18,
+      "widthMm": null,
+      "priceJpy": 580
+    },
+    {
+      "weightG": 1.5,
+      "lengthMm": 23,
+      "widthMm": null,
+      "priceJpy": 600
+    },
+    {
+      "weightG": 3,
+      "lengthMm": 28,
+      "widthMm": null,
+      "priceJpy": 630
+    },
+    {
+      "weightG": 5,
+      "lengthMm": 34,
+      "widthMm": null,
+      "priceJpy": 660
+    },
+    {
+      "weightG": 7,
+      "lengthMm": 37,
+      "widthMm": null,
+      "priceJpy": 690
+    },
+    {
+      "weightG": 10,
+      "lengthMm": 42,
+      "widthMm": null,
+      "priceJpy": 720
+    },
+    {
+      "weightG": 14,
+      "lengthMm": 47,
+      "widthMm": null,
+      "priceJpy": 770
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "H-10",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.9,
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/bitarts-miniature-dax/H-10.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/bitarts-miniature-dax/color/h_10.jpg"
+    },
+    {
+      "code": "H-164",
+      "nameJa": "UVピンク",
+      "name": "UV Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.9,
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/bitarts-miniature-dax/H-164.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/bitarts-miniature-dax/color/h_164.jpg"
+    },
+    {
+      "code": "H-98",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.9,
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/bitarts-miniature-dax/H-98.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/bitarts-miniature-dax/color/h_98.jpg"
+    },
+    {
+      "code": "MG-09",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.9,
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/bitarts-miniature-dax/MG-09.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/bitarts-miniature-dax/color/mg_09.jpg"
+    },
+    {
+      "code": "MG-165",
+      "nameJa": "UVシラス",
+      "name": "UV Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.9,
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/bitarts-miniature-dax/MG-165.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/bitarts-miniature-dax/color/mg_165.jpg"
+    },
+    {
+      "code": "MG-530",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.9,
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/bitarts-miniature-dax/MG-530.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/bitarts-miniature-dax/color/mg_530.jpg"
+    },
+    {
+      "code": "MG-166",
+      "nameJa": "ピンククラウンチャートG",
+      "name": "Pink クラウンChartreuse G",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.9,
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/bitarts-miniature-dax/MG-166.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/bitarts-miniature-dax/color/mg_166.jpg"
+    },
+    {
+      "code": "G-04",
+      "nameJa": "グローピンク",
+      "name": "Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        0.9,
+        1.5,
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/bitarts-miniature-dax/G-04.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/bitarts-miniature-dax/color/g_04.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/bitarts-miniature-dax/H-10.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "GMw6F2hWV-8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "T9_TWvNbYf8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=bitarts-miniature-dax",
     "additional": [],
@@ -23,11 +250,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-2cff1296fb70"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=bitarts-miniature-dax",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "7サイズバリエーション",
+      "pt": ""
+    },
+    {
+      "ja": "ライトアシストフック",
+      "pt": ""
+    },
+    {
+      "ja": "パッケージ",
+      "pt": ""
+    },
+    {
+      "ja": "深度攻略早見表",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ライトジギングにおいて実績を築いてきたダックスシリーズのフィネスバージョンです。ライトウエイト化にあたり、シルエットとウエイトバランスを再デザインすることで、ロッドワークへのレスポンスと、フォール姿勢の安定の両立を高い次元で実現しました。10g以下のライトウエイトジグは、ともすれば操作感を失いがちですが、ミニチュアダックスは程よい抵抗感を伴うことで、常にジグの挙動を把握することが可能です。巻いてヨシ!誘ってヨシ!落としてヨシ!三拍子そろったパフォーマンスをソルトフィネスで実感ください。",
+    "pt": ""
   }
 }

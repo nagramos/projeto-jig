@@ -3,73 +3,220 @@
   "slug": "potbelly",
   "manufacturer": "beat",
   "name": "POTBELLY",
-  "nameJa": null,
+  "nameJa": "ポットベリー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 55,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1300
     },
     {
       "weightG": 65,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1400
     },
     {
       "weightG": 75,
-      "lengthMm": null,
+      "lengthMm": 65,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1500
     },
     {
       "weightG": 100,
-      "lengthMm": null,
+      "lengthMm": 75,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1750
     },
     {
       "weightG": 130,
-      "lengthMm": null,
+      "lengthMm": 86,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 160,
-      "lengthMm": null,
+      "lengthMm": 91,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2200
     },
     {
       "weightG": 180,
-      "lengthMm": null,
+      "lengthMm": 98.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2350
     },
     {
       "weightG": 200,
-      "lengthMm": null,
+      "lengthMm": 100.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2500
     },
     {
       "weightG": 250,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2750
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "#021 UVゴカイ",
+      "name": "#021 UVゴカイ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        65,
+        75,
+        100,
+        130,
+        160,
+        180,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/potbelly/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/potbelly-04_2501.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "#022 UVワタリガニ",
+      "name": "#022 UVワタリガニ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        65,
+        75,
+        100,
+        130,
+        160,
+        180,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/potbelly/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/potbelly-03_2501.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "#023 イセエビグロー",
+      "name": "#023 イセエビGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        65,
+        75,
+        100,
+        130,
+        160,
+        180,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/potbelly/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/potbelly-02_2501.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "#024 大橋レインボー",
+      "name": "#024 大橋Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        65,
+        75,
+        100,
+        130,
+        160,
+        180,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/potbelly/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/potbelly-06_2501.webp"
+    },
+    {
+      "code": "05",
+      "nameJa": "#025 さあや完熟バナナ",
+      "name": "#025 さあや完熟バナナ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        65,
+        75,
+        100,
+        130,
+        160,
+        180,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/potbelly/005.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/potbelly-07_2501.webp"
+    },
+    {
+      "code": "06",
+      "nameJa": "#026 イワガニ",
+      "name": "#026 イワガニ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        55,
+        65,
+        75,
+        100,
+        130,
+        160,
+        180,
+        200,
+        250
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/potbelly/006.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/potbelly-05_2501.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/potbelly/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "Lwq-ZRjRi3A",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://beat-jig.com/product-item/143",
     "additional": [],
@@ -78,11 +225,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-1b56c15317"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/143",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "甲殻類食いの魚に無類の強さを発揮\n\n特徴はファットなボディにしてスモールなシルエット。 ごくわずかなアクションでも横向き姿勢に移行してくれます。このサイズ感とアクションが食い気のない魚にもスイッチを入れて口を使わせ、魚探に反応がないときもバイトを引き出してくれる不思議な誘引力を持っています。 青物はもちろんですが、特に効果的なのはボトムで甲殻類を捕食している根魚、マダイ、アマダイです。ポットベリーでこれらの魚を狙うと、ほかのジグでは比肩するものがない好釣果を生み出してくれます。特にアマダイ狙いには特効薬ともいってもいい実績を誇ります。 必釣メソッドはボトムからゆっくり20cm前後の幅でリフトアップ。5、6回誘ってステイまたはフォール。どんなジグでもアクションでも食わないとき、はポットベリー&このメソッドをぜひお試しください。",
+    "pt": ""
   }
 }

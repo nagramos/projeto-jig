@@ -3,15 +3,103 @@
   "slug": "sn-lance",
   "manufacturer": "shout",
   "name": "Sn LANCE",
-  "nameJa": null,
+  "nameJa": "Snランス",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 110,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 140,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 170,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "24",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/sn-lance/024.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/165SN_24.jpg"
+    },
+    {
+      "code": "42",
+      "nameJa": "ボーダーホロ",
+      "name": "ボーダーHolo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/sn-lance/042.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/165SN_42.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "レッドゴールドピンクゼブラ",
+      "name": "Red Gold Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/sn-lance/051.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/165SN_51.jpg"
+    },
+    {
+      "code": "55",
+      "nameJa": "イワシスクイッド",
+      "name": "Sardine スクイッド",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        110,
+        140,
+        170
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/sn-lance/055.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/165SN_55.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/sn-lance/024.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +111,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-3966e913e157"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/2127/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "錫素材、軽比重。 ランスのスローフォールチューンモデル。 浅場のターゲットを魅了する軽比重ジグ。\n\n潮流が早い場合や深場であれば着底に時間がかかり、コントロールが難しくなる比重だ。これを逆手にとって浅場で使う。",
+    "pt": ""
   }
 }

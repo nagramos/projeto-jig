@@ -3,15 +3,214 @@
   "slug": "cutbacker-north-special",
   "manufacturer": "jackall",
   "name": "CUTBACKER NORTH Special",
-  "nameJa": null,
+  "nameJa": "CUTBACKER NORTH Special",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 18,
+      "lengthMm": 68,
+      "widthMm": null,
+      "priceJpy": 990
+    },
+    {
+      "weightG": 28,
+      "lengthMm": 77,
+      "widthMm": null,
+      "priceJpy": 1045
+    },
+    {
+      "weightG": 38,
+      "lengthMm": 85,
+      "widthMm": null,
+      "priceJpy": 1089
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "サケ稚魚",
+      "name": "サケ稚魚",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18
+      ],
+      "jan": [
+        "4525807298710"
+      ],
+      "image": "/images/jigs/jackall/cutbacker-north-special/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/7be55fb6a91d5692d20aa44427ef38ca.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "グランブルーチャート",
+      "name": "グランBlue Chartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        38
+      ],
+      "jan": [
+        "4525807298727",
+        "4525807298642",
+        "4525807298666"
+      ],
+      "image": "/images/jigs/jackall/cutbacker-north-special/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/e261610e768f02ecb6dd798d2398df28.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "幻惑ピンク",
+      "name": "幻惑Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        38
+      ],
+      "jan": [
+        "4525807298734",
+        "4525807298659",
+        "4525807298673"
+      ],
+      "image": "/images/jigs/jackall/cutbacker-north-special/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/efbece54e848378d95a9e545b8782d2a.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "ブルピン/グローベリー",
+      "name": "Blue-Pink /Glow ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        38
+      ],
+      "jan": [
+        "4525807298697",
+        "4525807268782",
+        "4525807268843"
+      ],
+      "image": "/images/jigs/jackall/cutbacker-north-special/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/c9c1a162c12ece6ecc7543c897aebe15.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "幻惑ブラック",
+      "name": "幻惑Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        38
+      ],
+      "jan": [
+        "4525807298703",
+        "4525807268799",
+        "4525807268850"
+      ],
+      "image": "/images/jigs/jackall/cutbacker-north-special/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/0f406e33cf1fe3338e885104900f2ef0-1.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "カタクチ",
+      "name": "Anchovy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [
+        "4525807268744",
+        "4525807268805"
+      ],
+      "image": "/images/jigs/jackall/cutbacker-north-special/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/93655b9721c9723916099207862b6d1e-1.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "ピンクバックパール",
+      "name": "Pink バックPearl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [
+        "4525807268751",
+        "4525807268812"
+      ],
+      "image": "/images/jigs/jackall/cutbacker-north-special/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/00bbb7287c2f6d198bb17e418d176af5-1.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "グリキン/オレンジベリー",
+      "name": "グリキン/Orange ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28,
+        38
+      ],
+      "jan": [
+        "4525807268768",
+        "4525807268829"
+      ],
+      "image": "/images/jigs/jackall/cutbacker-north-special/008.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/4b0f02bb9097c4e5c75b509089656991.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "ダブルアカキン",
+      "name": "Double Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        18,
+        28,
+        38
+      ],
+      "jan": [
+        "4525807298680",
+        "4525807268775",
+        "4525807268836"
+      ],
+      "image": "/images/jigs/jackall/cutbacker-north-special/009.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/7b3f36d587affecd90dd03dcd60e46ff-1.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/cutbacker-north-special/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +222,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-c1d3b2bcdcef"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/blue-fish/2023-10-12-29750/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "北海道のサーフゲームを幅広くカバー",
+      "pt": ""
+    },
+    {
+      "ja": "対象魚に合わせたフックセッティング",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "北海道サーフのスタンダードジグスプーン\n\n浮き上がりが良く、ただ巻きでアクションするスプーン形状に加え、ボディ素材に低比重金属を採用することでスローな誘いを可能とし、北海道サーフ特有の遠浅地形に対応。また、後方重心設計で、風の吹く日でも安定した飛行姿勢を実現します。海サクラ・海アメ・ヒラメ・青物狙いに最適です。\n\nテールだけでなく、ベリーにもフックアイを装備。後方からのバイトが多いトラウト系には、テールアシストフック仕様、腹側から突き上げるバイトが多いヒラメにはトレブル×2フック仕様がオススメです。",
+    "pt": ""
   }
 }

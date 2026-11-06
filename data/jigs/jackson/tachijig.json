@@ -3,18 +3,203 @@
   "slug": "tachijig",
   "manufacturer": "jackson",
   "name": "Tachijig",
-  "nameJa": null,
+  "nameJa": "タチジグ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": 69,
+      "widthMm": null,
+      "priceJpy": 990
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 79,
+      "widthMm": null,
+      "priceJpy": 1045
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 87,
+      "widthMm": null,
+      "priceJpy": 1100
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "BPZ",
+      "nameJa": "ブルピンゼブラ",
+      "name": "Blue-Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tachijig/BPZ.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729670062.pt01.jpg"
+    },
+    {
+      "code": "DPU",
+      "nameJa": "ダークパープル",
+      "name": "ダークPurple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tachijig/DPU.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729670079.pt01.jpg"
+    },
+    {
+      "code": "GPP",
+      "nameJa": "グローパープル",
+      "name": "Glow Purple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tachijig/GPP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729670086.pt01.jpg"
+    },
+    {
+      "code": "KSV",
+      "nameJa": "ケイムラシルバー",
+      "name": "Keimura (UV) Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tachijig/KSV.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729670093.pt01.jpg"
+    },
+    {
+      "code": "PKZ",
+      "nameJa": "ピンクゼブラグロー",
+      "name": "Pink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tachijig/PKZ.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729670109.pt01.jpg"
+    },
+    {
+      "code": "PUZ",
+      "nameJa": "パープルゼブラグロー",
+      "name": "Purple Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tachijig/PUZ.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729670116.pt01.jpg"
+    },
+    {
+      "code": "RGZ",
+      "nameJa": "アカキンゼブラ",
+      "name": "Red-Gold Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tachijig/RGZ.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729670123.pt01.jpg"
+    },
+    {
+      "code": "SKP",
+      "nameJa": "ショッキングピンク",
+      "name": "ショッキングPink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tachijig/SKP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2021/03/4511729670130.pt01-scaled.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/tachijig/BPZ.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "oxYsdybevJM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "Bd3vcjrOAAA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "ZqvFc-rXn1c",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "Q8cNmyBDTxs",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://jackson.jp/products/tachijig",
     "additional": [],
@@ -23,11 +208,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-a36d918d58a2"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/tachijig",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "牙を制するメタルジグ 落ちてくるベイトに機敏に反応する太刀魚。その習性を最大限に利用する釣り方として、メタルジグはとても有効的です。しかし、鉛ではその特性上フォールが速く、ゆっくりとフォールさせる形状に作ったとしても太刀魚のレンジをあっという間に通過してしまいます。そこで太刀ジグでは、比重の軽い亜鉛を採用しました。水を基準にして鉛の比重は11、亜鉛は7と軽い素材になります。この軽さをいかして、太刀魚のいるレンジをゆったりとフォールすることでアピール度が増し、バイト率を高めることができます。太刀魚は発光する物に対して敏感なため、グロー系を中心に、フルグローや明滅効果の高いゼブラ系を取り入れたカラーラインナップとなっています。牙系に付き物なラインブレイクを防ぐため、ワイヤーアシストを標準装備。太刀魚を攻めることに死角の無い太刀ジグが完成しました。",
+    "pt": ""
   }
 }

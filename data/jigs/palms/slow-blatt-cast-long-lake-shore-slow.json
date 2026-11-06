@@ -3,18 +3,449 @@
   "slug": "slow-blatt-cast-long-lake-shore-slow",
   "manufacturer": "palms",
   "name": "Slow Blatt Cast LONG Lake Shore Slow",
-  "nameJa": null,
+  "nameJa": "スローブラットキャストロング・レイクショアスロー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 10,
+      "lengthMm": 73,
+      "widthMm": null,
+      "priceJpy": 900
+    },
+    {
+      "weightG": 15,
+      "lengthMm": 83,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 20,
+      "lengthMm": 92,
+      "widthMm": null,
+      "priceJpy": 990
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "AL-600",
+      "nameJa": "デイタイムブレイク",
+      "name": "デイタイムブレイク",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/AL-600.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/al-600.jpg"
+    },
+    {
+      "code": "AL-797",
+      "nameJa": "ベイビートラウト",
+      "name": "ベイビートラウト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/AL-797.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/al-797.jpg"
+    },
+    {
+      "code": "C-323",
+      "nameJa": "アバロンシルエット",
+      "name": "アバロンシルエット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/C-323.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/c-323.jpg"
+    },
+    {
+      "code": "G-49",
+      "nameJa": "グローコットンキャンディ",
+      "name": "Glow コットンCandy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/G-49.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/g-49.jpg"
+    },
+    {
+      "code": "G-726",
+      "nameJa": "UV桜グロー",
+      "name": "UV桜Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/G-726.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/g-726.jpg"
+    },
+    {
+      "code": "H-324",
+      "nameJa": "UVパープルワカサギ",
+      "name": "UV Purple ワカサギ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/H-324.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/h-324.jpg"
+    },
+    {
+      "code": "MG-325",
+      "nameJa": "フランジチャート",
+      "name": "フランジChartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/MG-325.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/mg-325.jpg"
+    },
+    {
+      "code": "MG-510",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/MG-510.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/mg-510.jpg"
+    },
+    {
+      "code": "MG-530",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/MG-530.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/mg-530.jpg"
+    },
+    {
+      "code": "MG-57",
+      "nameJa": "ワカサギ",
+      "name": "ワカサギ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/MG-57.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/mg-57.jpg"
+    },
+    {
+      "code": "MG-98",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/MG-98.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/mg-98.jpg"
+    },
+    {
+      "code": "MG-985",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/MG-985.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/mg-985.jpg"
+    },
+    {
+      "code": "MG-986",
+      "nameJa": "チェリートラウト",
+      "name": "チェリートラウト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/MG-986.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/mg-986.jpg"
+    },
+    {
+      "code": "MSL-261",
+      "nameJa": "UVマットピンクスポッテッドグロー",
+      "name": "UV Matte Pink スポッテッドGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/MSL-261.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/msl-261.jpg"
+    },
+    {
+      "code": "MSL-262",
+      "nameJa": "UVマットオレンジスポッテッドグロー",
+      "name": "UV Matte Orange スポッテッドGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/MSL-262.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/msl-262.jpg"
+    },
+    {
+      "code": "MSL-263",
+      "nameJa": "UVマットライムチャートスポッテッドグロー",
+      "name": "UV Matte ライムChartreuse スポッテッドGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/MSL-263.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/msl-263.jpg"
+    },
+    {
+      "code": "MSL-776",
+      "nameJa": "ブラック赤ラメ",
+      "name": "Black Red ラメ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/MSL-776.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/msl-776.jpg"
+    },
+    {
+      "code": "MSL-777",
+      "nameJa": "オリーブ金ラメ",
+      "name": "Olive Gold ラメ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/MSL-777.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/msl-777.jpg"
+    },
+    {
+      "code": "SL-326",
+      "nameJa": "トラウトチャート",
+      "name": "トラウトChartreuse",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/SL-326.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/sl-326.jpg"
+    },
+    {
+      "code": "WP-61",
+      "nameJa": "ブラックバックオレンジベリー",
+      "name": "Black バックOrange ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/WP-61.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/sbc-long-lake-shore-slow/color/wp-61.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/slow-blatt-cast-long-lake-shore-slow/AL-600.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "dahKFKkoQ5I",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "UZGjJZ6PUd8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "INiEH4iBnYA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "MQQdyfp8_ys",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "mKHw8puf1TQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "nbY9s4bEfh8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "ocODmPSNyuQ",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "_X6vTuYhcVo",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "GUZxrmlA-Xc",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "1Bmo2R8O76Q",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=sbc-long-lake-shore-slow",
     "additional": [],
@@ -23,11 +454,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-a332112bb8f6"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=sbc-long-lake-shore-slow",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "Zライトメタル",
+      "pt": ""
+    },
+    {
+      "ja": "センターバランス",
+      "pt": ""
+    },
+    {
+      "ja": "専用フックを標準装備",
+      "pt": ""
+    },
+    {
+      "ja": "専用フックを標準装備",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ソルトウォーターゲームシーンで数々の実績を積み上げてきたショアスロー&reg;️。ターゲットの垣根を超えて、多彩な魚種を狙うことができるゲームスタイルが、いよいよフレッシュウォーターシーンでも、その実力を発揮します。湖をメーンフィールドに、ターゲットは大型トラウトからバスまで、ソルトゲーム同様、様々なターゲットを照準におさめます。シーズンを通してテストすることで見えてくる可能性は深く、そして意外性を秘めています。”見せて、そして喰わせる” ショアスローならではの魅力を是非新たなるフィールドで実感してください。\n\nレイクショアスロー専用色で登場 スリムシルエットで、ロッドワークに対して大きなレスポンスを発揮するスローブラットキャストロング・レイクショアスローモデル。湖でのメーンベイトとなるワカサギを始め、トラウトやバスに効果的なカラーを厳選しました。多くのアングラーに攻められているフィールドで効果的な非反射カラーを始め、大型トラウトに実績のグロー系も含まれます。シーズン初期のシャローレンジ対応ウエイトから、高水温期にレンジを下げたターゲットを直撃できる20gまでのラインアップで幅広いシーンをカバーします。",
+    "pt": ""
   }
 }

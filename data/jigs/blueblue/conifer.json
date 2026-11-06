@@ -6,15 +6,141 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルーブルー",
+      "name": "Blue Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/conifer/001.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_conifer_conifer_conifer130_001_w500px_h85px.png"
+    },
+    {
+      "code": "3",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/conifer/003.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_conifer_conifer_conifer130_003_w500px_h85px.png"
+    },
+    {
+      "code": "5",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/conifer/005.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_conifer_conifer_conifer130_005g_w500px_h85px.png"
+    },
+    {
+      "code": "7",
+      "nameJa": "オールピンクゼブラグロー",
+      "name": "オールPink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/conifer/007.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_conifer_conifer_conifer130_007g_w500px_h85px.png"
+    },
+    {
+      "code": "9",
+      "nameJa": "オールシルバー",
+      "name": "オールSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/conifer/009.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_conifer_conifer_conifer130_009_w500px_h85px.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "ダブルチャートシルバー",
+      "name": "Double Chartreuse Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/conifer/011.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_conifer_conifer_conifer130_011_w500px_h85px.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "オールグロー",
+      "name": "オールGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/conifer/013.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_conifer_conifer_conifer130_013g_w500px_h85px.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "マットブラックゼブラグロー",
+      "name": "Matte Black Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/conifer/015.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_conifer_conifer_conifer130_015g_w500px_h85px.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "イメージ画像",
+      "name": "イメージ画像",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": "/images/jigs/blueblue/conifer/009.webp",
+      "sourceImage": "https://www.bluebluefishing.com/files/item/tester/tester11.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/blueblue/conifer/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "XprlHr5UIy0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.bluebluefishing.com/item/detail/000214/",
     "additional": [],
@@ -23,11 +149,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-blueblue-5f01bca67d0a"
-    ]
+    ],
+    "reader": "blueblue",
+    "url": "https://www.bluebluefishing.com/item/detail/000214/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

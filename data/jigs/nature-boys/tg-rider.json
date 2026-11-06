@@ -6,12 +6,154 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2600
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3100
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "TG-01K",
+      "nameJa": "TG-01K",
+      "name": "TG-01K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tg-rider/TG-01K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/TG-01K.jpg"
+    },
+    {
+      "code": "TG-02K",
+      "nameJa": "TG-02K",
+      "name": "TG-02K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tg-rider/TG-02K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/TG-02K.jpg"
+    },
+    {
+      "code": "TG-03K",
+      "nameJa": "TG-03K",
+      "name": "TG-03K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tg-rider/TG-03K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/TG-03K.jpg"
+    },
+    {
+      "code": "TG-04K",
+      "nameJa": "TG-04K",
+      "name": "TG-04K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tg-rider/TG-04K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/TG-04K.jpg"
+    },
+    {
+      "code": "TG-05K",
+      "nameJa": "TG-05K",
+      "name": "TG-05K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tg-rider/TG-05K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/TG-05K.jpg"
+    },
+    {
+      "code": "TG-06K",
+      "nameJa": "TG-06K",
+      "name": "TG-06K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tg-rider/TG-06K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/TG-06K.jpg"
+    },
+    {
+      "code": "TG-08K",
+      "nameJa": "TG-08K",
+      "name": "TG-08K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tg-rider/TG-08K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/TG-08K.jpg"
+    },
+    {
+      "code": "TG-07K",
+      "nameJa": "TG-07K",
+      "name": "TG-07K",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "jan": [],
+      "image": "/images/jigs/nature-boys/tg-rider/TG-07K.webp",
+      "sourceImage": "https://www.e-natureboys.com/wp-content/uploads/2026/08/TG-07K.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/nature-boys/tg-rider/TG-01K.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +165,26 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-nature-boys-80bb753a0e13"
-    ]
+    ],
+    "reader": "nature-boys",
+    "url": "https://www.e-natureboys.com/lure/tgrider",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ただ巻きでしっかり泳ぐ、高比重タングステン製スイミングジグ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "鉛の1.7倍の比重を持つタングステン合金製スモールシルエットジグ。基本的な使用方法はただ巻きで、ジグがしっかり泳ぎます。中間的な波動の程よいウォブリングアクションを発生。潮流に向かって泳ぐダウンリトリーブや速巻きの場合でも、過度に動きすぎることなく、潮を適度に受け流しながらナチュラルに泳ぎます。引き抵抗も程良く、誰もが使い易いタングステン製スイミングジグに仕上げました。",
+    "pt": ""
   }
 }

@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -240,8 +240,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/slow-skip-freq/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/slow-skip-freq/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -252,11 +254,30 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-bba029c14b2e"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/slowskip_freq.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ストップ&ゴーフォール",
+      "pt": ""
+    },
+    {
+      "ja": "スパイラルフォール",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ロングフォールジャークに最適なジグとして開発されたのが「スロースキップFreq」。フォールで喰わせるのを強く意識したモデル。同じ重さのジグに比べて、より小さなシルエットが特徴であり、遅いフォールスピードと独自の揺れがスレた魚に効果的。従来の上への巻きの釣りとは真逆の下へと攻める落としの釣りのFreqに、始めは違和感を覚えるアングラーも、次第にその魅力の虜となるでしょう。",
+    "pt": ""
   }
 }

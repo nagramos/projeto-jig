@@ -6,15 +6,271 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": 159,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 140,
+      "lengthMm": 178,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 170,
+      "lengthMm": 189,
+      "widthMm": null,
+      "priceJpy": 1700
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 200,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 240,
+      "lengthMm": 213,
+      "widthMm": null,
+      "priceJpy": 2000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "= グロー(蓄光カラー)",
+      "name": "= Glow (蓄光カラー)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        170,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/true-spin-jig/001.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/img/products/color_flg_circle_lg.gif"
+    },
+    {
+      "code": "02",
+      "nameJa": "シルバーピンク",
+      "name": "Silver Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        170,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/true-spin-jig/002.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15150001/15150001_03.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "ゴールドグリーン",
+      "name": "Gold Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        170,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/true-spin-jig/003.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15150004/15150004_03.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        170,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/true-spin-jig/004.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15150005/15150005_03.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        170,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/true-spin-jig/005.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15150008/15150008_03.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "シルバー/グロー",
+      "name": "Silver /Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        170,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/true-spin-jig/006.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15150209/15150209_03.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "ドリルグロー",
+      "name": "ドリルGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        170,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/true-spin-jig/007.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15150210/15150210_03.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "ホログラムシルバー",
+      "name": "Holo グラムSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        170,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/true-spin-jig/008.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15150012/15150012_03.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "マグマシルバー",
+      "name": "マグマSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        170,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/true-spin-jig/009.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15150020/15150020_03.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "ベイトボール",
+      "name": "Bait ボール",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        170,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/true-spin-jig/010.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15150025/15150025_03.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "シルバー/ゴールド",
+      "name": "Silver /Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        170,
+        200,
+        240
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/true-spin-jig/011.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15150027/15150027_03.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/evergreen/true-spin-jig/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "yBCDBC778bU",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "rF36PgT5Oek",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.evergreen-fishing.com/goods_list/TrueSpinJig.html",
     "additional": [],
@@ -23,11 +279,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-evergreen-475a9664bd9c"
-    ]
+    ],
+    "reader": "evergreen",
+    "url": "https://www.evergreen-fishing.com/goods_list/TrueSpinJig.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "津留崎義孝デザイン。ヒラマサやブリ等の青物に効果絶大な薄型ジグに「回転」という強力な個性をプラスしたトゥルースピンジグ。 見る角度によってフォルムが大きく変化するため見切られにくい、極めて薄いボディ。 ジャーク時にはハタメクようなアクションを伴う水押の強いダートで広範囲にアピールし、フォール時にはイレギュラーなスライドアクションを引きおこしバイトを誘発。 さらに、ボディ両面を凹面にデザインすることで、フォール時やステイ時に凹面に対し正面方向から水流を受けると、ボディを高速回転させるアクションを発生。 薄型ジグとしての優れた基本性能に加え、回転することによる立体的なフラッシングと波動で激しくバイトを誘発するという強力な個性を備えたジグです。 ▶ 津留崎義孝・トゥルースピンジグ水中アクション&実釣シーン ▶ 久保浩一・トゥルースピンジグ ルアルアチャンネル実釣解説 津留崎的使用法 基本的には普通のジグと同様の使い方で問題なく、私の場合はワンピッチでのハイピッチジャークがメインとなっている。 この場合、ジグの動きとしてはジャークの合間にラインスラックが出たタイミングに一瞬回転している程度だろうが、その一瞬の波動やフラッシングが他のジグにはないアピールになることは間違いない。 また、船上からジグを水中に入れてラインを張った状態で止めると延々と回転し続けるため、まだメソッドとして確立されてはいないものの狙いのレンジでじっくり止めてみるのも面白いかと思う。 ▶ 対青物標準フックセッティング ・ボールベアリングスイベル#3~5+ツインアシストフック#2/0~4/0 ・フロントアイにスイベルを装着し、さらにスイベルのリーダー側のアイにアシストフックを装着することで、ジグの回転を最大限活かすことが可能。 ※ボールベアリングスイベルとアシストフックは製品に含まれておりません。",
+    "pt": ""
   }
 }

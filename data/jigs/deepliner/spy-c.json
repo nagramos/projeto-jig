@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -156,8 +156,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/spy-c/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/spy-c/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -168,11 +170,38 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-b79e46638920"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/spy-c.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "ロングスライド",
+      "pt": ""
+    },
+    {
+      "ja": "バイブレーション",
+      "pt": ""
+    },
+    {
+      "ja": "ストップ&ゴーフォール",
+      "pt": ""
+    },
+    {
+      "ja": "スラローム",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "アピール力を高める長めのシルエットと、ロングスライドアクションを柔らかいロッドワークで実現する独特のボディ形状が、潮が重いコンディションやスパンカーが使えない場面など、標準的なスローピッチジャークのアプローチをしづらい場面で活躍。",
+    "pt": ""
   }
 }

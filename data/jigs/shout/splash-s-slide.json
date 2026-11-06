@@ -3,15 +3,222 @@
   "slug": "splash-s-slide",
   "manufacturer": "shout",
   "name": "SPLASH S — SLIDE",
-  "nameJa": null,
+  "nameJa": "スプラッシュS (スライド)",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1600
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1700
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1900
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "214",
+      "nameJa": "メッシュグローピンクゼブラ",
+      "name": "メッシュGlow Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": true,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/splash-s-slide/214.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/03/214.jpg"
+    },
+    {
+      "code": "215",
+      "nameJa": "オオナゴ",
+      "name": "オオナゴ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": true,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/splash-s-slide/215.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/03/215.jpg"
+    },
+    {
+      "code": "216",
+      "nameJa": "エッジグローディープブルー",
+      "name": "Edge Glow Deep Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": true,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/splash-s-slide/216.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/03/216.jpg"
+    },
+    {
+      "code": "50",
+      "nameJa": "ブルーピンクゼブラグロー",
+      "name": "Blue Pink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/splash-s-slide/050.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/11/50.jpg"
+    },
+    {
+      "code": "187",
+      "nameJa": "グリーンゴールドゼブラグロー",
+      "name": "Green Gold Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/splash-s-slide/187.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/11/187.jpg"
+    },
+    {
+      "code": "201",
+      "nameJa": "グリーンピンクゼブラ",
+      "name": "Green Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/splash-s-slide/201.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/12/201.jpg"
+    },
+    {
+      "code": "202",
+      "nameJa": "ブルーピンクパープルグロー",
+      "name": "Blue Pink Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/splash-s-slide/202.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/11/202.jpg"
+    },
+    {
+      "code": "203",
+      "nameJa": "エッジグローブラック",
+      "name": "Edge Glow Black",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/splash-s-slide/203.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/11/203.jpg"
+    },
+    {
+      "code": "204",
+      "nameJa": "チャートゴールドゼブラ",
+      "name": "Chartreuse Gold Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/splash-s-slide/204.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/11/204.jpg"
+    },
+    {
+      "code": "205",
+      "nameJa": "テールグローオレンジ",
+      "name": "Tail Glow Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/splash-s-slide/205.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/11/205.jpg"
+    },
+    {
+      "code": "206",
+      "nameJa": "パープルグローテール",
+      "name": "Purple Glow Tail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        130,
+        150,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/splash-s-slide/206.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/11/206.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/splash-s-slide/214.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +230,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-3cd59143a159"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/14505/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "スプラッシュS 2026限定 2026年11月発売予定 受注期間:2026年3月11日(水)~6月30日(火)\n\n#214 メッシュグローピンクゼブラ #215 オオナゴ #216 エッジグローディープブルー\n\nこのジグは、ジャークを入れることでショートスライドを繰り返し、一瞬止まった時にウォブリング。 ジャーク後は、フラッシングフォール+スライドフォール。フォールアクションが、バイトチャンスとなる。 素早いフォールはターゲットの視界から逃げるような動きとなり、そのタイミングでリアクションバイトを誘発す る。 流れが素直な潮で釣りやすい時に威力を発揮するジグです。",
+    "pt": ""
   }
 }

@@ -3,15 +3,395 @@
   "slug": "lance",
   "manufacturer": "shout",
   "name": "LANCE",
-  "nameJa": null,
+  "nameJa": "ランス",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1450
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1550
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1700
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1900
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2150
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2600
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "18",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/018.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_18.jpg"
+    },
+    {
+      "code": "22",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/022.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_22.jpg"
+    },
+    {
+      "code": "24",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/024.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_24.jpg"
+    },
+    {
+      "code": "32",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/032.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_32.jpg"
+    },
+    {
+      "code": "35",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/035.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_35.jpg"
+    },
+    {
+      "code": "45",
+      "nameJa": "チャートシルバーゴールド",
+      "name": "Chartreuse Silver Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/045.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_45.jpg"
+    },
+    {
+      "code": "50",
+      "nameJa": "ブルーピンクゼブラグロー",
+      "name": "Blue Pink Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/050.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_50.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "レッドゴールドピンクゼブラ",
+      "name": "Red Gold Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/051.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_51.jpg"
+    },
+    {
+      "code": "61",
+      "nameJa": "シルバーホロ",
+      "name": "Silver Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/061.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_61.jpg"
+    },
+    {
+      "code": "165",
+      "nameJa": "ゼブラパープルグロー",
+      "name": "Zebra Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/165.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_165.jpg"
+    },
+    {
+      "code": "166",
+      "nameJa": "エッジパープルグロー",
+      "name": "Edge Purple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/166.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_166.jpg"
+    },
+    {
+      "code": "167",
+      "nameJa": "ドットパープルグロー",
+      "name": "ドットPurple Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/167.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_167.jpg"
+    },
+    {
+      "code": "189",
+      "nameJa": "グリーンバック",
+      "name": "Green バック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/189.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_189.jpg"
+    },
+    {
+      "code": "190",
+      "nameJa": "ケイムラアルミタチウオ",
+      "name": "Keimura (UV) アルミHairtail",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/190.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_190.jpg"
+    },
+    {
+      "code": "191",
+      "nameJa": "ピンクゴールドタイガー",
+      "name": "Pink Gold タイガー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/191.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_191.jpg"
+    },
+    {
+      "code": "192",
+      "nameJa": "ブラックバックレッドベリー",
+      "name": "Black バックRed Belly",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        130,
+        160,
+        200,
+        250,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/lance/192.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/101LC_192.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/lance/018.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +403,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-63f4566c3e9c"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/234/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "「ランス」は、槍=Lanceのごとくまっすぐ突き進むアクションが特徴のロングジグ。\n\nスライドアクターのようなキレのある横方向へのロングダートではなく、あえて縦方向への突き上げとストールを狙った。\n\nこれは遊泳力の低いイカ ナゴ(オオナゴ)や太刀魚の幼魚が逃げ惑うアクションと一致する。\n\n時にはロールアクションを伴わない静止しているかのようなフォール姿勢でターゲットをバイトさせる。",
+    "pt": ""
   }
 }

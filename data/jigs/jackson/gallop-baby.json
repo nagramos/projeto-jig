@@ -3,18 +3,201 @@
   "slug": "gallop-baby",
   "manufacturer": "jackson",
   "name": "Gallop Baby",
-  "nameJa": null,
+  "nameJa": "ギャロップベイビー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 3,
+      "lengthMm": 31,
+      "widthMm": null,
+      "priceJpy": 605
+    },
+    {
+      "weightG": 5,
+      "lengthMm": 36,
+      "widthMm": null,
+      "priceJpy": 660
+    },
+    {
+      "weightG": 7,
+      "lengthMm": 41,
+      "widthMm": null,
+      "priceJpy": 660
+    },
+    {
+      "weightG": 10,
+      "lengthMm": 46,
+      "widthMm": null,
+      "priceJpy": 770
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "CIW",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-baby/CIW.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729652280.jpg"
+    },
+    {
+      "code": "PKI",
+      "nameJa": "ピンクイワシ",
+      "name": "Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-baby/PKI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729652297.jpg"
+    },
+    {
+      "code": "SBP",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-baby/SBP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729652303.jpg"
+    },
+    {
+      "code": "CLS",
+      "nameJa": "シラス",
+      "name": "Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-baby/CLS.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729652310.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "WRDダブルアカキン",
+      "name": "WRD Double Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-baby/005.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729652327.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "ZGPゼブラグローピンク",
+      "name": "ZGP Zebra Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-baby/006.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729652334.jpg"
+    },
+    {
+      "code": "ZBG",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-baby/ZBG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729652341.jpg"
+    },
+    {
+      "code": "LBT",
+      "nameJa": "ライブベイト",
+      "name": "Live Bait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/gallop-baby/LBT.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729652358.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/gallop-baby/CIW.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "FuVfQqs2qj0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "g4ibaxJWRt0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://jackson.jp/products/gallop-baby",
     "additional": [],
@@ -23,11 +206,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-c669de56ae71"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/gallop-baby",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ショアジギングの定番メタルジグ『ギャロップアシストフォールエディション』をダウンサイジング アジやメバル、メッキやカマスなど、ライトソルト全般に対応。その時のコンディションによって泳層が大きく変わってくるライトソルトのターゲットに対し、ギャロップベイビーのヒラヒラとしたフォールアクションは、小さなボディでありながら大きなアピール力を発揮します。",
+    "pt": ""
   }
 }

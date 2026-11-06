@@ -6,13 +6,64 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": 76,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 45,
+      "lengthMm": 90,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 100,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 113,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 120,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 130,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 139,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/f1/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/f1/g01.webp",
+      "/images/jigs/cb-one/f1/g02.webp",
+      "/images/jigs/cb-one/f1/g03.webp",
+      "/images/jigs/cb-one/f1/g04.webp",
+      "/images/jigs/cb-one/f1/g05.webp",
+      "/images/jigs/cb-one/f1/g06.webp",
+      "/images/jigs/cb-one/f1/g07.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +74,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-a20b2aa4857e"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/f1/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "キャスティングジグに最も重要である高速アクションへの追従性能。ボトムを狙うバーチカルジグとは重力、引っ張り方向が全く違う横方向への動きに対し特化設計したことにより、高速運動時にも飛び出しにくく安定したアクションで誘います。ボディバランスはアクションのきっかけを作りやすいよう僅かな左右非対称に設計しており、リトリーブではミノーのようなウォブリング、トゥイッチ&トゥイッチで左右へのダートコンビネーションを展開します。アクション間に起きるフリーフォール時には水平姿勢を保ち、誘いと喰わせの高速連続演出を可能にします。表層にベイトを追うナブラゲームやショアからの青物など、横方向の攻めに効くスイミングジグです。\n\nスピニングタックルでのキャスト&リトリーブにトゥイッチを織り交ぜた速い釣りが効果的です。ナブラでは表層、または狙いの深度まで落として横、斜め方向でコントロールしてください。\n\n◇全長は金属部分を除く長さです。 ◇特色(グローやケイムラ)はASKアップとなります。",
+    "pt": ""
   }
 }

@@ -3,18 +3,248 @@
   "slug": "giopick-qr",
   "manufacturer": "palms",
   "name": "GIOPICK QR",
-  "nameJa": null,
+  "nameJa": "ジオピックQR",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 34,
+      "lengthMm": 95,
+      "widthMm": null,
+      "priceJpy": 1430
+    },
+    {
+      "weightG": 42,
+      "lengthMm": 102,
+      "widthMm": null,
+      "priceJpy": 1480
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "AL-958",
+      "nameJa": "グリーンバック グローベリー",
+      "name": "Green バック Glow ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/AL-958.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/al-958.jpg"
+    },
+    {
+      "code": "AL-965",
+      "nameJa": "黒銀",
+      "name": "Black Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/AL-965.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/al-965.jpg"
+    },
+    {
+      "code": "AL-966",
+      "nameJa": "桃銀",
+      "name": "桃Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/AL-966.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/al-966.jpg"
+    },
+    {
+      "code": "AR-967",
+      "nameJa": "スノーピンクバック グローベリー",
+      "name": "スノーPink バック Glow ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/AR-967.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/ar967.jpg"
+    },
+    {
+      "code": "C-506",
+      "nameJa": "オイルブラック",
+      "name": "オイルBlack",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/C-506.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/c-506.jpg"
+    },
+    {
+      "code": "CL-968",
+      "nameJa": "セグロプリズム",
+      "name": "セグロプリズム",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/CL-968.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/cl-968.jpg"
+    },
+    {
+      "code": "MG-10",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/MG-10.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/mg-10.jpg"
+    },
+    {
+      "code": "MG-69",
+      "nameJa": "シースメルト",
+      "name": "シースメルト",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/MG-69.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/mg-69.jpg"
+    },
+    {
+      "code": "MG-960",
+      "nameJa": "マスキンググリーン",
+      "name": "マスキングGreen",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/MG-960.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/mg-960.jpg"
+    },
+    {
+      "code": "MG-961",
+      "nameJa": "ゴールドパー",
+      "name": "Gold パー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/MG-961.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/mg-961.jpg"
+    },
+    {
+      "code": "MG-98",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/MG-98.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/mg98.jpg"
+    },
+    {
+      "code": "MG-969",
+      "nameJa": "フルピンク",
+      "name": "Full Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/MG-969.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/mg-969.jpg"
+    },
+    {
+      "code": "MG-970",
+      "nameJa": "鮭稚魚ブラックバック",
+      "name": "鮭稚魚Black バック",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        34,
+        42
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/giopick-qr/MG-970.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/giopick-qr/color/mg-970.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/giopick-qr/AL-958.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "YNMFfaoovkg",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=giopick-qr",
     "additional": [],
@@ -23,11 +253,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-3c48e2289292"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=giopick-qr",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "新素材Zライトメタル採用",
+      "pt": ""
+    },
+    {
+      "ja": "ボディフォルム",
+      "pt": ""
+    },
+    {
+      "ja": "サイドエッジ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "海サクラゲームにおいて、そのアクション、飛距離、潮の流れに左右されない安定したハンドリングにより、多くの実績を積み上げてきたジオピックのスペックを受け継いだZライトメタル製海サクラ専用モデル、それがジオピックQRです。クイックレスポンス=QRの名が現すその性能は、スローリトリーブにおいて発揮する華麗なテールスイングに凝縮されています。浅いレンジのフィールド攻略においても、確実に海サクラの目線にジグをアピールし、ボトムコンタクトの心配なく攻めることができるその性能は、メタルジグを使った海サクラゲームをさらに深く追求することを可能にします。加えてワイドシルエットとなったことで、強い水押しと、ワンランク上のフラッシングを発揮。プレッシャーを受けた海サクラのバイトを誘発します。",
+    "pt": ""
   }
 }

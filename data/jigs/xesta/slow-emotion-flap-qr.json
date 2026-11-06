@@ -6,15 +6,521 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 220,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 260,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "116",
+      "nameJa": "KS",
+      "name": "KS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/116.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_116ks.jpg"
+    },
+    {
+      "code": "39",
+      "nameJa": "KBPS",
+      "name": "KBPS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "159",
+      "nameJa": "GGD・ZL",
+      "name": "GGD・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/159.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_159ggd_zl.jpg"
+    },
+    {
+      "code": "160",
+      "nameJa": "RGD・ZL",
+      "name": "RGD・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/160.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_160rgd_zl.jpg"
+    },
+    {
+      "code": "31",
+      "nameJa": "PGD",
+      "name": "PGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/031.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_31._pgd.jpg"
+    },
+    {
+      "code": "57",
+      "nameJa": "PL・RS",
+      "name": "PL・RS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/057.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_57plrs.jpg"
+    },
+    {
+      "code": "128",
+      "nameJa": "KALET",
+      "name": "KALET",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/128.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_128kalet.jpg"
+    },
+    {
+      "code": "45",
+      "nameJa": "RHBK・ZL",
+      "name": "RHBK・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/045.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_45.jpg"
+    },
+    {
+      "code": "88",
+      "nameJa": "ALZL",
+      "name": "ALZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/088.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_88alzl.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "ZLO",
+      "name": "ZLO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/051.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_51zlo.jpg"
+    },
+    {
+      "code": "161",
+      "nameJa": "KPZL・S",
+      "name": "KPZL・S",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/161.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_161kpzls.jpg"
+    },
+    {
+      "code": "56",
+      "nameJa": "SKSL",
+      "name": "SKSL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/056.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_56sksl.jpg"
+    },
+    {
+      "code": "101",
+      "nameJa": "PWSBL",
+      "name": "PWSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/101.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_101pwsbl.jpg"
+    },
+    {
+      "code": "133",
+      "nameJa": "FOSBL",
+      "name": "FOSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/133.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_133fosbl.jpg"
+    },
+    {
+      "code": "130",
+      "nameJa": "FRSBL",
+      "name": "FRSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/130.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_130frsbljpg.jpg"
+    },
+    {
+      "code": "132",
+      "nameJa": "ALSBL",
+      "name": "ALSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr/132.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/02/qr_132alsbl.jpg"
+    },
+    {
+      "code": "210",
+      "nameJa": "WBSBK・KS",
+      "name": "WBSBK・KS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "211",
+      "nameJa": "CHSBK・GD",
+      "name": "CHSBK・GD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "212",
+      "nameJa": "CBSL",
+      "name": "CBSL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "213",
+      "nameJa": "PSL・ZL",
+      "name": "PSL・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "214",
+      "nameJa": "GGD・KZRGD",
+      "name": "GGD・KZRGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "215",
+      "nameJa": "RHGD・ZOGD",
+      "name": "RHGD・ZOGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "216",
+      "nameJa": "BKGD・KZGD",
+      "name": "BKGD・KZGD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        120,
+        150,
+        180,
+        220,
+        260,
+        300
+      ],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/slow-emotion-flap-qr/116.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "ewv0xU4n-ig",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/flapqr-2024/",
     "additional": [],
@@ -23,11 +529,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-bf601d057e43"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/flapqr-2024/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ベース形状は維持しつつ、これまで以上にロッドの応答性を上げるためノーズ部分をシャープに削り込みロッドアクションの応答性を飛躍的に向上させた。これにより今まで以上に引き抵抗が軽減されアングラーの意のままにジャークすることができる。さらにジグのエッジを全体的に鋭く削り込んでいるためアクションのキレが生まれ滞空時間の確保とその間のポージングアクションとのメリハリをつけることができる。テストでは根魚だけでなく青物でも多くの実績を残しており、フラップのさらなる可能性を秘めたメタルジグがここに完成した。",
+    "pt": ""
   }
 }

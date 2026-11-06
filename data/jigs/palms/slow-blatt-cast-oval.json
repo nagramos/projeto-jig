@@ -3,18 +3,384 @@
   "slug": "slow-blatt-cast-oval",
   "manufacturer": "palms",
   "name": "Slow Blatt Cast OVAL",
-  "nameJa": null,
+  "nameJa": "スローブラットキャスト オーバル",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 10,
+      "lengthMm": 47,
+      "widthMm": null,
+      "priceJpy": 880
+    },
+    {
+      "weightG": 15,
+      "lengthMm": 55,
+      "widthMm": null,
+      "priceJpy": 920
+    },
+    {
+      "weightG": 20,
+      "lengthMm": 60,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 71,
+      "widthMm": null,
+      "priceJpy": 1000
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 73,
+      "widthMm": null,
+      "priceJpy": 1050
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 84,
+      "widthMm": null,
+      "priceJpy": 1100
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "RA-160",
+      "nameJa": "キビナゴ",
+      "name": "Silver-Stripe Herring",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/RA-160.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/ra_160.jpg"
+    },
+    {
+      "code": "MG-158",
+      "nameJa": "ロッキークラブ",
+      "name": "ロッキークラブ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/MG-158.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/mg_158.jpg"
+    },
+    {
+      "code": "MG-530",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/MG-530.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/mg_530.jpg"
+    },
+    {
+      "code": "H-531",
+      "nameJa": "ゼブラレッド",
+      "name": "Zebra Red",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/H-531.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/h_531.jpg"
+    },
+    {
+      "code": "H-10",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/H-10.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/h_10.jpg"
+    },
+    {
+      "code": "H-528",
+      "nameJa": "ピンクバックグロー",
+      "name": "Pink バックGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/H-528.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/h_528.jpg"
+    },
+    {
+      "code": "H-49",
+      "nameJa": "コットンキャンディ",
+      "name": "コットンCandy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/H-49.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/h_49.jpg"
+    },
+    {
+      "code": "H-29",
+      "nameJa": "コガネアジ",
+      "name": "コガネHorse Mackerel",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/H-29.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/h_29.jpg"
+    },
+    {
+      "code": "MG-529",
+      "nameJa": "クリアマグマ",
+      "name": "Clear マグマ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/MG-529.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/mg_529.jpg"
+    },
+    {
+      "code": "MG-09",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/MG-09.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/mg_09.jpg"
+    },
+    {
+      "code": "MG-154",
+      "nameJa": "スーパーシルエット",
+      "name": "スーパーシルエット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/MG-154.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/mg_154.jpg"
+    },
+    {
+      "code": "MG-98",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/MG-98.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/mg_98.jpg"
+    },
+    {
+      "code": "MG-510",
+      "nameJa": "ゴールドグリーン",
+      "name": "Gold Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/MG-510.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/mg_510.jpg"
+    },
+    {
+      "code": "MG-547",
+      "nameJa": "ゼブラゴールド",
+      "name": "Zebra Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/MG-547.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/mg_547.jpg"
+    },
+    {
+      "code": "MG-556",
+      "nameJa": "ゼブラRG",
+      "name": "Zebra RG",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/MG-556.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/mg_556.jpg"
+    },
+    {
+      "code": "G-552",
+      "nameJa": "ゼブラオレンジ",
+      "name": "Zebra Orange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/slow-blatt-cast-oval/G-552.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/slow-blatt-cast-oval/color/g_552.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/slow-blatt-cast-oval/RA-160.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "dnZIjA8x4Lo",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=slow-blatt-cast-oval",
     "additional": [],
@@ -23,11 +389,42 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-e7b42487bf5d"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=slow-blatt-cast-oval",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "Zライトメタル",
+      "pt": ""
+    },
+    {
+      "ja": "上面Vシェイプ",
+      "pt": ""
+    },
+    {
+      "ja": "幅広扁平のボディ",
+      "pt": ""
+    },
+    {
+      "ja": "ディンプル形状",
+      "pt": ""
+    },
+    {
+      "ja": "専用フックを標準装備",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "オーバルが追求したのは圧倒的なスローフォールを実現すること。比重の小さい新素材Zライトメタルの採用とともに、ディンプル構造とVシェイプの融合が、安定したスローフォールと、ロッドワークに対するレスポンスを実現しました。喰わせのキーとなるフォールでは、フリーフォールからテンションフォールでフラッシングをコントロールすることが可能です。水深が比較的浅いサーフを始め、急深なロックショアや堤防でも、その立ち上がりの早さと、スローなフォールがダイレクトにターゲットを攻め抜きます。レベルフォールの「Slim」、イレギュラーフォールの「Wide」とともに、ショアスローの新たな戦略を構築する柱となるモデルです。",
+    "pt": ""
   }
 }

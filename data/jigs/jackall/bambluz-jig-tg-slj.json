@@ -3,18 +3,253 @@
   "slug": "bambluz-jig-tg-slj",
   "manufacturer": "jackall",
   "name": "BamBluz JIG TG SLJ",
-  "nameJa": null,
+  "nameJa": "バンブルズジグTG SLJ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2145
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2420
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2750
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3520
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3872
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4477
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アカキン/マグマウェーブホロ",
+      "name": "Red & Gold Magma Wave Hl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807204124",
+        "4525807204193",
+        "4525807204261",
+        "4525807204339",
+        "4525807248005",
+        "4525807248074"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-tg-slj/001.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2020/07/BBLZ_SLJ_RDGL.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "セクシーブルピン",
+      "name": "Sexy Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807204131",
+        "4525807204209",
+        "4525807204278",
+        "4525807204346",
+        "4525807248012",
+        "4525807248081"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-tg-slj/002.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2020/07/BBLZ_SLJ_SX_BLPK.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "ピンクバック/マグマウェーブホロ",
+      "name": "Pink Back Magma",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807204148",
+        "4525807204216",
+        "4525807204285",
+        "4525807204353",
+        "4525807248029",
+        "4525807248098"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-tg-slj/003.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2020/07/BBLZ_SLJ_PK_MAGMA.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "SLIM BORDER HL / グリキン/スリムボーダーホロ",
+      "name": "Grikin",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807204155",
+        "4525807204223",
+        "4525807204292",
+        "4525807204360",
+        "4525807248036",
+        "4525807248104"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-tg-slj/004.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2020/07/BBLZ_SLJ_GRGL.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "LENS HL / イワシ/レンズホロ",
+      "name": "Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807204162",
+        "4525807204230",
+        "4525807204308",
+        "4525807204377",
+        "4525807248043",
+        "4525807248111"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-tg-slj/005.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2020/07/BBLZ_SLJ_IWASHI.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "フラッシングシラス",
+      "name": "Flashing Shirasu",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807204179",
+        "4525807204247",
+        "4525807204315",
+        "4525807204384",
+        "4525807248050",
+        "4525807248128"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-tg-slj/006.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2020/07/BBLZ_SLJ_SHIRASU.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "カスタムプレーン *",
+      "name": "Custom Plain",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "jan": [
+        "4525807204186",
+        "4525807204254",
+        "4525807204322",
+        "4525807204391",
+        "4525807248067",
+        "4525807248135"
+      ],
+      "image": "/images/jigs/jackall/bambluz-jig-tg-slj/007.webp",
+      "sourceImage": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2020/07/BBLZ_SLJ_CPLANE.png"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackall/bambluz-jig-tg-slj/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "vAFsU2pvkC0",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluz_tg_slj/",
     "additional": [],
@@ -23,11 +258,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackall-c9abb4faa92e"
-    ]
+    ],
+    "reader": "jackall",
+    "url": "https://www.jackall.co.jp/saltwater/offshore-casting/products/bambluz_tg_slj/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

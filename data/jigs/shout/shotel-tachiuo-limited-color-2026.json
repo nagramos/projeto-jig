@@ -3,15 +3,113 @@
   "slug": "shotel-tachiuo-limited-color-2026",
   "manufacturer": "shout",
   "name": "Shotel Tachiuo Limited Color 2026",
-  "nameJa": null,
+  "nameJa": "ショーテル 2026年限定の太刀魚カラー",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1600
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2000
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "210",
+      "nameJa": "グローメッシュイエロー",
+      "name": "Glow メッシュYellow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel-tachiuo-limited-color-2026/210.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/210.jpg"
+    },
+    {
+      "code": "211",
+      "nameJa": "ゴールデンアワー",
+      "name": "ゴールデンアワー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel-tachiuo-limited-color-2026/211.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/211.jpg"
+    },
+    {
+      "code": "212",
+      "nameJa": "バイオレット",
+      "name": "バイオレット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel-tachiuo-limited-color-2026/212.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/212.jpg"
+    },
+    {
+      "code": "213",
+      "nameJa": "グローメッシュブラック",
+      "name": "Glow メッシュBlack",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/shotel-tachiuo-limited-color-2026/213.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2026/02/213.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/shotel-tachiuo-limited-color-2026/210.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +121,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-d4ccc22a177a"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/14665/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "「ショーテル」は太身の「ランス」と言えるジグ。前後にフックをセットした時のクレイドルフォールアクションがバイトを誘発する。 「ランス」の弱点とはなんだろうか。浅場で警戒心を煽るロングシルエット...。深場でのクレイドルフォールの持続性...。 「ショーテル」はクレイドルフォールを武器として、浅場では短いスモールシルエットでナーバスなターゲットをバイトさせる。深場では極太ボディーがリーダーやメインラインの影響を抑えクレイドルフォールが持続しやすいジグです。",
+    "pt": ""
   }
 }

@@ -6,12 +6,372 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": 175,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 140,
+      "lengthMm": 195,
+      "widthMm": null,
+      "priceJpy": 2200
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 215,
+      "widthMm": null,
+      "priceJpy": 2400
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "= グロー(蓄光カラー)",
+      "name": "= Glow (蓄光カラー)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/001.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/img/products/color_flg_circle_lg.gif"
+    },
+    {
+      "code": "02",
+      "nameJa": "シルバーピンク",
+      "name": "Silver Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/002.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1521001/1521001_03.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "シルバーピンクグロー",
+      "name": "Silver Pink Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/003.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1521201/1521201_03.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "シルバーブルー",
+      "name": "Silver Blue",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/004.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1521002/1521002_03.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "シルバーブルーグロー",
+      "name": "Silver Blue Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/005.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1521202/1521202_03.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "ゴールゴオレンジ",
+      "name": "ゴールゴOrange",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/006.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1521003/1521003_03.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "シルバーピンク/レッドグロー",
+      "name": "Silver Pink /Red Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/007.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1521203/1521203_03.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "ゴールドグリーン",
+      "name": "Gold Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/008.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1521004/1521004_03.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "グローピンク",
+      "name": "Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/009.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1521204/1521204_03.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "サーベルシルバー",
+      "name": "サーベルSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/010.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1521005/1521005_03.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "ホログラムシルバー",
+      "name": "Holo グラムSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/011.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1521012/1521012_03.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/012.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1521013/1521013_03.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "ゴールドパープル",
+      "name": "Gold Purple",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/013.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1521014/1521014_03.jpg"
+    },
+    {
+      "code": "14",
+      "nameJa": "シルバーゼブラグロー",
+      "name": "Silver Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/014.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1522205/1522205_03.jpg"
+    },
+    {
+      "code": "15",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/015.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1522011/1522011_03.jpg"
+    },
+    {
+      "code": "16",
+      "nameJa": "ゴールドグリーン/グロー",
+      "name": "Gold Green /Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/016.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1522030/1522030_03.jpg"
+    },
+    {
+      "code": "17",
+      "nameJa": "アカキン/グロー",
+      "name": "Red-Gold /Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/017.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1522031/1522031_03.jpg"
+    },
+    {
+      "code": "18",
+      "nameJa": "マグマシルバー",
+      "name": "マグマSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/018.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1523020/1523020_03.jpg"
+    },
+    {
+      "code": "19",
+      "nameJa": "イナズマシルバー",
+      "name": "イナズマSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/019.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1523021/1523021_03.jpg"
+    },
+    {
+      "code": "20",
+      "nameJa": "スクエアシルバーグロードット",
+      "name": "スクエアSilver Glow ドット",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        140,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/javeline/020.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/1523022/1523022_03.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/evergreen/javeline/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +383,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-evergreen-e40b3c5bd2cd"
-    ]
+    ],
+    "reader": "evergreen",
+    "url": "https://www.evergreen-fishing.com/goods_list/Javeline.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "釣れるロングジグ「オーシャンフリート・ジャベリン」。クラッシュダイブ(急速潜行)性能は言うに及ばず、鋭いジャークの立ち上りからジグが横に向き、大きく滑走するのが最大の魅力です。 津留崎の「長さと抵抗」理論をもとに設計の中で最もこだわったのがテールの形状です。 ジャーキングのパワーをジグに載せ大きく滑走・自走させる為には後方の乱流を抑える必要があります。ロングシェイプ、センターバランス、そしてこのテールこそが鍵を握るのです。 ティップの負けないスピニングロッドで軽くキャストし、ハイインパクトなジャーキングで一定層を広範囲にスライディングさせたり、ハリのある操作性の良いベイトロッドを使ってスロー~ミドルテンポのワンピッチジャークで、あたかもペンシルベイトのように水中でドッグウォークさせたりするのがヒラマサはもとよりカンパチやブリその他全ての青物にアピールします。 オーシャンフリート・ジャベリン。フィールドや魚種の壁を打ち破ったロングジグ。ロングスライディングを新しいスタイルに。",
+    "pt": ""
   }
 }

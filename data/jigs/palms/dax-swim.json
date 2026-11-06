@@ -3,18 +3,347 @@
   "slug": "dax-swim",
   "manufacturer": "palms",
   "name": "Dax Swim",
-  "nameJa": null,
+  "nameJa": "ダックススイム",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 35,
+      "lengthMm": 63,
+      "widthMm": null,
+      "priceJpy": 1000
+    },
+    {
+      "weightG": 55,
+      "lengthMm": 67,
+      "widthMm": null,
+      "priceJpy": 1260
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 76,
+      "widthMm": null,
+      "priceJpy": 1350
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 81,
+      "widthMm": null,
+      "priceJpy": 1450
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "DH-293",
+      "nameJa": "UVカタクチ",
+      "name": "UV Anchovy",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/DH-293.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/dh_293.jpg"
+    },
+    {
+      "code": "MG-288",
+      "nameJa": "ネオンゼブラグロー",
+      "name": "ネオンZebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/MG-288.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/mg_288.jpg"
+    },
+    {
+      "code": "MG-289",
+      "nameJa": "UVグリーンゴールド",
+      "name": "UV Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/MG-289.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/mg_289.jpg"
+    },
+    {
+      "code": "MG-290",
+      "nameJa": "レッドゴールドシェル",
+      "name": "Red Gold シェル",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/MG-290.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/mg_290.jpg"
+    },
+    {
+      "code": "MG-739",
+      "nameJa": "コスモス",
+      "name": "コスモス",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/MG-739.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/mg_739.jpg"
+    },
+    {
+      "code": "PL-740",
+      "nameJa": "ミント",
+      "name": "ミント",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/PL-740.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/pl_740.jpg"
+    },
+    {
+      "code": "PL-741",
+      "nameJa": "ラベンダー",
+      "name": "ラベンダー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/PL-741.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/pl_741.jpg"
+    },
+    {
+      "code": "RZ-292",
+      "nameJa": "スポットグローブルーピンク",
+      "name": "スポットGlow Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/RZ-292.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/rz_292.jpg"
+    },
+    {
+      "code": "WP-277",
+      "nameJa": "UVスノーアイス",
+      "name": "UVスノーアイス",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/WP-277.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/wp_277.jpg"
+    },
+    {
+      "code": "WP-616",
+      "nameJa": "フルシルバー",
+      "name": "Full Silver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/WP-616.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/wp_616.jpg"
+    },
+    {
+      "code": "G-993",
+      "nameJa": "グローラメレインボー",
+      "name": "Glow ラメRainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/G-993.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/g_993.jpg"
+    },
+    {
+      "code": "P-994",
+      "nameJa": "マットパールキビナゴ",
+      "name": "Matte Pearl Silver-Stripe Herring",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/P-994.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/p_994.jpg"
+    },
+    {
+      "code": "TDA-995",
+      "nameJa": "金銀グローベリー",
+      "name": "Gold Silver Glow ベリー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/TDA-995.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/tda_995.jpg"
+    },
+    {
+      "code": "RZ-291",
+      "nameJa": "UVピンクバックGB",
+      "name": "UV Pink バックGB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/RZ-291.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/rz_291.jpg"
+    },
+    {
+      "code": "SL-784",
+      "nameJa": "カクレクマノミ",
+      "name": "カクレクマノミ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/SL-784.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/sl_784.jpg"
+    },
+    {
+      "code": "SL-785",
+      "nameJa": "UVデザート",
+      "name": "UVデザート",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        35,
+        55,
+        80,
+        100
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/dax-swim/SL-785.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/dax-swim/color/sl_785.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/dax-swim/DH-293.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "RzDtCjGquGs",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "pJLwsdbT_1o",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=dax-swim",
     "additional": [],
@@ -23,11 +352,42 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-a0ea62ea9e95"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=dax-swim",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "コンパクト&ファットボディ",
+      "pt": ""
+    },
+    {
+      "ja": "アシストフック",
+      "pt": ""
+    },
+    {
+      "ja": "多面体ボディ",
+      "pt": ""
+    },
+    {
+      "ja": "テールキール",
+      "pt": ""
+    },
+    {
+      "ja": "35g専用コンパクト設計",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "圧倒的コンパクトボディとただ巻きのスイムアクションが特に強みのザ・ダックス。ショアだけでなく、ボートからのスーパーライトジギングシーンにおける使いやすさと性能をさらに追求したモデル。 ジグウエイト増加によって発生する引き抵抗の軽減、繊細なティップを備えるロッドでの操作に対するレスポンス向上、潮流&深場攻略はワンランク上の性能を目指し、エッジを増やし水切り性能を向上させたニューシェイプ。サイドのフラット面が増えた事で、アクション時のフラッシングによるアピール力も向上。安定感のあるただ巻きスイムアクションを生む左右対称ボディは、水中のジグの動きや潮流の変化を的確に伝えます。コンパクトボディ、アクションレスポンス、フラッシング、ボートゲームを楽しむ上で欠かせないマニュアル的な操作感も持ち合わせ、高い実釣性能を備えます。",
+    "pt": ""
   }
 }

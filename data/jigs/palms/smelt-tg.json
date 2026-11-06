@@ -3,18 +3,217 @@
   "slug": "smelt-tg",
   "manufacturer": "palms",
   "name": "Smelt TG",
-  "nameJa": null,
+  "nameJa": "スメルトTG",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 3,
+      "lengthMm": 21,
+      "widthMm": null,
+      "priceJpy": 850
+    },
+    {
+      "weightG": 5,
+      "lengthMm": 25,
+      "widthMm": null,
+      "priceJpy": 900
+    },
+    {
+      "weightG": 7,
+      "lengthMm": 28,
+      "widthMm": null,
+      "priceJpy": 950
+    },
+    {
+      "weightG": 10,
+      "lengthMm": 31,
+      "widthMm": null,
+      "priceJpy": 1000
+    },
+    {
+      "weightG": 14,
+      "lengthMm": 35,
+      "widthMm": null,
+      "priceJpy": 1100
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "H-10",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/smelt-tg/H-10.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/smelt-tg/color/h_10.jpg"
+    },
+    {
+      "code": "H-112",
+      "nameJa": "フルレッド",
+      "name": "Full Red",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/smelt-tg/H-112.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/smelt-tg/color/h_112.jpg"
+    },
+    {
+      "code": "H-98",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/smelt-tg/H-98.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/smelt-tg/color/h_98.jpg"
+    },
+    {
+      "code": "H-510",
+      "nameJa": "ゴールドグリーン",
+      "name": "Gold Green",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/smelt-tg/H-510.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/smelt-tg/color/h_510.jpg"
+    },
+    {
+      "code": "H-09",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/smelt-tg/H-09.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/smelt-tg/color/h_09.jpg"
+    },
+    {
+      "code": "H-44",
+      "nameJa": "シラス",
+      "name": "Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/smelt-tg/H-44.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/smelt-tg/color/h_44.jpg"
+    },
+    {
+      "code": "H-528",
+      "nameJa": "ピンクバックグロー",
+      "name": "Pink バックGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/smelt-tg/H-528.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/smelt-tg/color/h_528.jpg"
+    },
+    {
+      "code": "H-530",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "jan": [],
+      "image": "/images/jigs/palms/smelt-tg/H-530.webp",
+      "sourceImage": "https://www.palmsjapan.com/lures/product/smelt-tg/color/h_530.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/palms/smelt-tg/H-10.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "eSZtEkhwQtE",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "9G_9EKOasBA",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.palmsjapan.com/lures/product/?name=smelt-tg",
     "additional": [],
@@ -23,11 +222,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-palms-02b17e712246"
-    ]
+    ],
+    "reader": "palms",
+    "url": "https://www.palmsjapan.com/lures/product/?name=smelt-tg",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "極小ボディ",
+      "pt": ""
+    },
+    {
+      "ja": "即実戦仕様",
+      "pt": ""
+    },
+    {
+      "ja": "パッケージ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "タングステンマテリアルが可能にする圧倒的な飛距離とコンパクトなサイズ。そこにコントローラブルな操作性を融合しました。ロッドワークに対するレスポンスを生みだすスクエアボディは、同時にフラッシングを発生してターゲットのバイトを誘発。巻き上げで魅せてフォールで喰わせるといったテクニカルなゲームを可能にします。アジやメバルはもちろん、極小ベイトを偏食する回遊魚も狙い撃つポテンシャルを秘めています。",
+    "pt": ""
   }
 }

@@ -3,18 +3,406 @@
   "slug": "tobisugi-daniel-14g20g30g40g",
   "manufacturer": "jackson",
   "name": "Tobisugi Daniel 14g20g30g40g",
-  "nameJa": null,
+  "nameJa": "飛び過ぎダニエル 14g / 20g / 30g / 40g",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 14,
+      "lengthMm": 61,
+      "widthMm": null,
+      "priceJpy": 1155
+    },
+    {
+      "weightG": 20,
+      "lengthMm": 67,
+      "widthMm": null,
+      "priceJpy": 1210
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 80,
+      "widthMm": null,
+      "priceJpy": 1320
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 83,
+      "widthMm": null,
+      "priceJpy": 1430
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "GGR",
+      "nameJa": "ゴールドグリーン (20gの規格のみ)",
+      "name": "Gold Green (20gの規格のみ)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/GGR.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729655687.jpg"
+    },
+    {
+      "code": "LCD",
+      "nameJa": "レモンキャンディ (14g20gの規格のみ)",
+      "name": "レモンCandy (14g20gの規格のみ)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/LCD.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729655717.jpg"
+    },
+    {
+      "code": "CTG",
+      "nameJa": "コンスタンギーコ (14g20gの規格のみ)",
+      "name": "コンスタンギーコ (14g20gの規格のみ)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/CTG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729655755.jpg"
+    },
+    {
+      "code": "SRH",
+      "nameJa": "レッドヘッド (20gの規格のみ)",
+      "name": "Red Head (20gの規格のみ)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/SRH.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/4511729655762.jpg"
+    },
+    {
+      "code": "SGR",
+      "nameJa": "ゴールドレインボー",
+      "name": "Gold Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/SGR.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-14_20_30_40g-SGR.jpg"
+    },
+    {
+      "code": "LIW",
+      "nameJa": "ライブイワシ",
+      "name": "Live Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/LIW.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-14_20_30_40g-LIW.jpg"
+    },
+    {
+      "code": "SBP",
+      "nameJa": "ブルピンイワシ",
+      "name": "Blue-Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/SBP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-14_20_30_40g-SBP.jpg"
+    },
+    {
+      "code": "SGC",
+      "nameJa": "ゴールドクラウン",
+      "name": "Gold クラウン",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/SGC.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-14_20_30_40g-SGC.jpg"
+    },
+    {
+      "code": "GRC",
+      "nameJa": "アカキン",
+      "name": "Red-Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/GRC.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-14_20_30_40g-GRC.jpg"
+    },
+    {
+      "code": "GGC",
+      "nameJa": "グリーンキャンディ (30gの規格のみ)",
+      "name": "Green Candy (30gの規格のみ)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/GGC.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-30g-GGC.jpg"
+    },
+    {
+      "code": "WHE",
+      "nameJa": "ヒラメノエサ",
+      "name": "ヒGlitter ノエサ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/WHE.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-30_40g-WHE.jpg"
+    },
+    {
+      "code": "CRI",
+      "nameJa": "キャロットイワシ (30gの規格のみ)",
+      "name": "キャロットSardine (30gの規格のみ)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/CRI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-30g-CRI.jpg"
+    },
+    {
+      "code": "ZBG",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/ZBG.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-30_40g-ZBG.jpg"
+    },
+    {
+      "code": "ZGP",
+      "nameJa": "ゼブラグローピンク",
+      "name": "Zebra Glow Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/ZGP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-30_40g-ZGP.jpg"
+    },
+    {
+      "code": "KPI",
+      "nameJa": "ケイムラピンクイワシ",
+      "name": "Keimura (UV) Pink Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/KPI.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-40g-KPI.jpg"
+    },
+    {
+      "code": "MBP",
+      "nameJa": "マジックブルピン",
+      "name": "マジックBlue-Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/MBP.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2019/03/%E9%A3%9B%E3%81%B3%E9%81%8E%E3%81%8E%EF%BE%80%EF%BE%9E%EF%BE%86%EF%BD%B4%EF%BE%99-40g-MBP.jpg"
+    },
+    {
+      "code": "GGII",
+      "nameJa": "ゴールドグリーンII",
+      "name": "Gold Green II",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        14,
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/GGII.webp",
+      "sourceImage": "https://jackson.jp/wp-content/uploads/2020/02/tobisugi-daniel_GG2.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/jackson/tobisugi-daniel-14g20g30g40g/GGR.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "KApykKZ9Tx8",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "5A1L3otj0Us",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "Y58uPb3jqnk",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "2DZz39zIPKo",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "v5BZzF8_7fk",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "oYBTkIwleAI",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "AKe-xXmuO4I",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "zr-CPXJrhYk",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://jackson.jp/products/tobisugi-daniel-14g-20g-30g-40g",
     "additional": [],
@@ -23,11 +411,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk-jackson-0eff15b2e336"
-    ]
+    ],
+    "reader": "jackson",
+    "url": "https://jackson.jp/products/tobisugi-daniel-14g-20g-30g-40g",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "まさに飛び過ぎ! サーフや港湾、河川、磯など、あらゆるフィールドをカバーできるサイズ。対象魚もヒラメやシーバス、コチ、青物など、ほぼ全ての中型フィッシュイーターが狙えます。持ち前の飛距離をいかし、より広いエリアを攻略。自重の数値から想像される飛距離のイメージ以上に飛びますので、『距離は出したいけど浅い』『距離は出したいけどベイトが小さい』など、求めている飛距離とレンジやベイトサイズが合わないような歯がゆいシチュエーションでも攻略が可能です。アクションはかなり激しいワイドウォブリングアクションなので、水中での存在感は抜群。魚影が 薄いコンディションでも魚達にその存在が気づかれやすく、広い範囲の魚にアピールできます。フリーフォールでは素早くボトムを取ることができ、カーブフォールではローリングしながらのフォールで誘います。オールレンジ対応なので、後方からのバイトはもちろん、下からの突き上げるようなバイトや横から回り込んでのバイトなど、あらゆるバイトに対して高いフッキング率を得られるよう、テールのみではなく腹部にもトレブルフックを設置しています。",
+    "pt": ""
   }
 }

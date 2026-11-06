@@ -3,58 +3,58 @@
   "slug": "both-f-sl",
   "manufacturer": "beat",
   "name": "Both-F SL",
-  "nameJa": null,
+  "nameJa": "ブースエフセミロング",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 110,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1800
     },
     {
       "weightG": 130,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 150,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2100
     },
     {
       "weightG": 180,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2350
     },
     {
       "weightG": 200,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2500
     },
     {
       "weightG": 220,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2650
     },
     {
       "weightG": 250,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2750
     },
     {
       "weightG": 300,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 3100
     }
   ],
   "variants": [],
@@ -72,11 +72,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-620349f0f9"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/186",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "浮遊時間と波動で魚達に口を使わせる\n\n軽いインパクトで発生するスライドは圧倒的な浮遊時間を生み出し渋い状況やタチパターンなどに有効的なアクションを実現。さらにロングアイにより微弱インパクトでもクイックにスライド姿勢に持ち込むことを可能にしました。 Both-Fの両翼形状を厚くし水受け面を長く取ること、異型フロントアイで入力支点をずらすこと、慣性とエッジによる安定、この3つの効果で従来のセミロングジグではできなかったスロースライドという新しいアクションを生み出します。 異型フロントアイは小さなジャークでも安定してスロースライドを発生させます。小さなジャーク=短い距離で狙ったレンジを長くさぐれるため、食い渋る魚達にアピールする時間もおのずと長くなります。異次元のスロージギングを体験してみてください。",
+    "pt": ""
   }
 }

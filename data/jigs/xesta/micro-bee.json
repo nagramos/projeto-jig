@@ -6,12 +6,202 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 7,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 12,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "36",
+      "nameJa": "36",
+      "name": "36",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        12
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/micro-bee/036.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/microbee_36.jpg"
+    },
+    {
+      "code": "29",
+      "nameJa": "29",
+      "name": "29",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        12
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/micro-bee/029.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/microbee_29.jpg"
+    },
+    {
+      "code": "30",
+      "nameJa": "30",
+      "name": "30",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        12
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/micro-bee/030.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/microbee_30.jpg"
+    },
+    {
+      "code": "52",
+      "nameJa": "52",
+      "name": "52",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        12
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/micro-bee/052.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/microbee_52.jpg"
+    },
+    {
+      "code": "42",
+      "nameJa": "42",
+      "name": "42",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        12
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/micro-bee/042.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/microbee_42.jpg"
+    },
+    {
+      "code": "43",
+      "nameJa": "43",
+      "name": "43",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        12
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/micro-bee/043.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/microbee_43.jpg"
+    },
+    {
+      "code": "44",
+      "nameJa": "44",
+      "name": "44",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        12
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/micro-bee/044.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/microbee_44.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "51",
+      "name": "51",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        12
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/micro-bee/051.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/microbee_51.jpg"
+    },
+    {
+      "code": "74",
+      "nameJa": "74",
+      "name": "74",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        12
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/micro-bee/074.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/microbee_74.jpg"
+    },
+    {
+      "code": "79",
+      "nameJa": "79",
+      "name": "79",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        5,
+        7,
+        12
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/micro-bee/079.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2022/03/microbee_79.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/micro-bee/036.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +213,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-c379320d2803"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/micro-bee/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "アジや根魚などはスローなフォールアクションやピンポイントをネチネチ攻める必要があり、このような状況をカバーするために開発された。極小シルエットはターゲットの大小に関わらず口を使いやすく細かい平打ちとピンポイントにフォールする特徴によりスレ傾向にある魚にもしつこくアピールする。スーパーライトショアジギング(SLS)のさらなる一手となるマイクロジグだ。\n\n5g : ¥700 (税込¥770) 7g : ¥720 (税込¥792) 12g : ¥770 (税込¥847)\n\n36.SH シラス 29.KPIW ケイムラピンクイワシ 30.KBIW ケイムライワシ 57.PL・RS ピンクグロー・レンズシルバー 42.ZKP ゼブラケイムラピンク 43.ZKB ゼブラケイムラブルー 44.ZL ゼブラグロー 51.ZLO ゼブラグローオレンジ 74.RGDZL アカキンゼブラグロー 79.PBZL ピンクバックセブラグロー",
+    "pt": ""
   }
 }

@@ -6,15 +6,172 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "184",
+      "nameJa": "PHBIW",
+      "name": "PHBIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turbolj/184.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/09/184.PHBIW_.jpg"
+    },
+    {
+      "code": "188",
+      "nameJa": "CHCC",
+      "name": "CHCC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turbolj/188.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/09/188.CHCC_.jpg"
+    },
+    {
+      "code": "265",
+      "nameJa": "SEXYPL",
+      "name": "SEXYPL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turbolj/265.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/09/265.SEXYPL.jpg"
+    },
+    {
+      "code": "267",
+      "nameJa": "LHSCHT",
+      "name": "LHSCHT",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turbolj/267.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/09/267.LHSCHT.jpg"
+    },
+    {
+      "code": "268",
+      "nameJa": "PSZL",
+      "name": "PSZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turbolj/268.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/09/268.PSZL_.jpg"
+    },
+    {
+      "code": "307",
+      "nameJa": "DNSE",
+      "name": "DNSE",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turbolj/307.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/09/307.DNSE_.jpg"
+    },
+    {
+      "code": "308",
+      "nameJa": "MNYW",
+      "name": "MNYW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turbolj/308.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/09/308.MNYW_.jpg"
+    },
+    {
+      "code": "309",
+      "nameJa": "NSPCL",
+      "name": "NSPCL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        120
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/scramble-turbolj/309.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2026/09/309.NSPCL_.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/scramble-turbolj/184.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "6YpvsAlbt8s",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "di_oHGpWnww",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/scramble-turbo-lj/",
     "additional": [],
@@ -23,11 +180,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-76670743ce49"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/scramble-turbo-lj/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "タイジギングやタチウオ、さらには潮流の早いエリアやディープエリアSLJでは攻めずらいエリアやターゲットに照準をわせた待望の新規格。「SCRAMBLE LJ」が新登場! SCRAMBLEturboSLJ同様に左右非対称に形状でテールバランスでありながら素早いフォールを行いつつもヒラ打ちフォールで狭いヒットレンジを効果的にアピールする。スイミングアクションでもしっかりとウォブリングを行い止めた瞬間に平打ちフォールに移行するためターゲットの捕食スイッチを入れやすい。 100g、120gの2サイズ展開でフロントに段差ダブルフック、リアにシングルフックを標準装備。",
+    "pt": ""
   }
 }

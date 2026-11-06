@@ -6,31 +6,185 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 20,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 790
     },
     {
       "weightG": 30,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 830
     },
     {
       "weightG": 40,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 870
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "グローシラス",
+      "name": "Glow Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/sakana-sakana-spin/001.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2022/03/umi_sakanax2spin_clr001.jpg"
+    },
+    {
+      "code": "4",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/sakana-sakana-spin/004.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2022/03/umi_sakanax2spin_clr004.jpg"
+    },
+    {
+      "code": "8",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/sakana-sakana-spin/008.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2022/03/umi_sakanax2spin_clr008.jpg"
+    },
+    {
+      "code": "26",
+      "nameJa": "アカキングロー",
+      "name": "Red-Gold Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/sakana-sakana-spin/026.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2022/03/umi_sakanax2spin_clr026.jpg"
+    },
+    {
+      "code": "37",
+      "nameJa": "カタクチイワシ",
+      "name": "AnchovySardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/sakana-sakana-spin/037.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2022/03/umi_sakanax2spin_clr037.jpg"
+    },
+    {
+      "code": "3",
+      "nameJa": "レインボー",
+      "name": "Rainbow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/sakana-sakana-spin/003.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2022/03/umi_sakanax2spin_clr003.jpg"
+    },
+    {
+      "code": "5",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/sakana-sakana-spin/005.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2022/03/umi_sakanax2spin_clr005.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "シルバーピンク",
+      "name": "Silver Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/sakana-sakana-spin/010.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2022/03/umi_sakanax2spin_clr010.jpg"
+    },
+    {
+      "code": "36",
+      "nameJa": "パールグロー",
+      "name": "Pearl Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "jan": [],
+      "image": "/images/jigs/issei/sakana-sakana-spin/036.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2022/03/umi_sakanax2spin_clr036.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/issei/sakana-sakana-spin/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -42,11 +196,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-issei-5eaac10a54"
-    ]
+    ],
+    "reader": "issei",
+    "url": "https://issei.tv/umitaro/54273.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
   }
 }

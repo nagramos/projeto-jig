@@ -6,15 +6,252 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 350,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 450,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 500,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 600,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "179",
+      "nameJa": "LHS",
+      "name": "LHS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        450,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr-heavy/179.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/179.LSH_.jpg"
+    },
+    {
+      "code": "227",
+      "nameJa": "KRSO",
+      "name": "KRSO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        450,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr-heavy/227.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/227.KRSO_.jpg"
+    },
+    {
+      "code": "228",
+      "nameJa": "OAK",
+      "name": "OAK",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        450,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr-heavy/228.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/228.OAK_.jpg"
+    },
+    {
+      "code": "232",
+      "nameJa": "UMIR",
+      "name": "UMIR",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        450,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr-heavy/232.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/232.UMIR_.jpg"
+    },
+    {
+      "code": "160",
+      "nameJa": "RGD・ZL",
+      "name": "RGD・ZL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        450,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr-heavy/160.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/160.RGD%E3%83%BBZL.jpg"
+    },
+    {
+      "code": "128",
+      "nameJa": "KALET",
+      "name": "KALET",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        450,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr-heavy/128.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/128.KALET_.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "ZLO",
+      "name": "ZLO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        450,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr-heavy/051.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/51.ZLO_.jpg"
+    },
+    {
+      "code": "101",
+      "nameJa": "PWSBL",
+      "name": "PWSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        450,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr-heavy/101.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/101.PWSBL_.jpg"
+    },
+    {
+      "code": "130",
+      "nameJa": "FRSBL",
+      "name": "FRSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        450,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr-heavy/130.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/130.FRSBL_.jpg"
+    },
+    {
+      "code": "229",
+      "nameJa": "FOL・L",
+      "name": "FOL・L",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        350,
+        400,
+        450,
+        500,
+        600
+      ],
+      "jan": [],
+      "image": "/images/jigs/xesta/slow-emotion-flap-qr-heavy/229.webp",
+      "sourceImage": "https://xesta.jp/wp/wp-content/uploads/2024/02/229.FOL%E3%83%BBL.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/xesta/slow-emotion-flap-qr-heavy/179.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "kZjhNfcQ0hM",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "D7sKeJPILus",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/flap-qr-heavy/",
     "additional": [],
@@ -23,11 +260,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-xesta-53f30d9964ec"
-    ]
+    ],
+    "reader": "xesta",
+    "url": "https://xesta.jp/flap-qr-heavy/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "大型青物や大型根魚、南方での中深海を攻略すべく開発された『フラップQRヘビー』。ロッドの応答性をあげるためにシャープに削り込んだノーズ部分により、ジグのウェイトを感じさせずリズミカルにジャークすることが可能。キレのあるエッジでイレギュラーフォールをオートマティックに演出して魚にアピールする。カラーも中深海に強いグローカラーや南方系の魚を模した配色を施し、複雑な潮流に負けないフォール力と大型ベイトに近いシルエットを両立させた。",
+    "pt": ""
   }
 }

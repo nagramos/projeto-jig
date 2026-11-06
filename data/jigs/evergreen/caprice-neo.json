@@ -6,12 +6,308 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 75,
+      "lengthMm": 96,
+      "widthMm": null,
+      "priceJpy": 1150
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 106,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 115,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 129,
+      "widthMm": null,
+      "priceJpy": 1700
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "= グロー(蓄光カラー)",
+      "name": "= Glow (蓄光カラー)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/001.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/img/products/color_flg_circle_lg.gif"
+    },
+    {
+      "code": "02",
+      "nameJa": "シルバーピンク",
+      "name": "Silver Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/002.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763001/15763001_03.jpg"
+    },
+    {
+      "code": "03",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/003.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763005/15763005_03.jpg"
+    },
+    {
+      "code": "04",
+      "nameJa": "シルバーゼブラグロー",
+      "name": "Silver Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/004.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763205/15763205_03.jpg"
+    },
+    {
+      "code": "05",
+      "nameJa": "ブルーグローベイトボール",
+      "name": "Blue Glow Bait ボール",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/005.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763211/15763211_03.jpg"
+    },
+    {
+      "code": "06",
+      "nameJa": "ホログラムシルバー",
+      "name": "Holo グラムSilver",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/006.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763012/15763012_03.jpg"
+    },
+    {
+      "code": "07",
+      "nameJa": "パープルゼブラグロー",
+      "name": "Purple Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/007.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763212/15763212_03.jpg"
+    },
+    {
+      "code": "08",
+      "nameJa": "マットパンダグロー",
+      "name": "Matte パンダGlow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/008.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763213/15763213_03.jpg"
+    },
+    {
+      "code": "09",
+      "nameJa": "シルバーチャートイワシ",
+      "name": "Silver Chartreuse Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/009.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763016/15763016_03.jpg"
+    },
+    {
+      "code": "10",
+      "nameJa": "ベイトボール",
+      "name": "Bait ボール",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/010.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763025/15763025_03.jpg"
+    },
+    {
+      "code": "11",
+      "nameJa": "シルバーオレンジゼブラ",
+      "name": "Silver Orange Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/011.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763028/15763028_03.jpg"
+    },
+    {
+      "code": "12",
+      "nameJa": "シルバーピンクゼブラ",
+      "name": "Silver Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/012.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763029/15763029_03.jpg"
+    },
+    {
+      "code": "13",
+      "nameJa": "ゴールドグリーン/グロー",
+      "name": "Gold Green /Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/013.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763030/15763030_03.jpg"
+    },
+    {
+      "code": "14",
+      "nameJa": "アカキン/グロー",
+      "name": "Red-Gold /Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/014.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/images_set02/goods_images/goods_detail/15763031/15763031_03.jpg"
+    },
+    {
+      "code": "15",
+      "nameJa": "※製品の価格、仕様などは、予告なく変更となる場合があります。",
+      "name": "※製品の価格、仕様などは、予告なく変更となる場合があります。",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        75,
+        100,
+        130,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/evergreen/caprice-neo/015.webp",
+      "sourceImage": "https://www.evergreen-fishing.com/news_html/img/capriceneo_package.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/evergreen/caprice-neo/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +319,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-evergreen-55e32eef8031"
-    ]
+    ],
+    "reader": "evergreen",
+    "url": "https://www.evergreen-fishing.com/goods_list/CapriceNeo.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "キレ味鋭いイレギュラーダートと、「グライド」と「ウォブル」という2種類のアクションが気まぐれに織り交ざる独特のフォールが持ち味である名作・初代カプリスをベースに、佐藤統洋による絶妙な形状調整を加えることでさらに釣れるジグへと進化を遂げた新生カプリス・「カプリスネオ」。 長年にわたるジギングの経験から得た感覚をたよりに、佐藤自身が工具を手に初代カプリスのエッジの角度やボディの厚みを微調整。そのサンプルを忠実に再現したのがカプリスネオです。\n\n形状の変化はごくわずかですが、使用時の水切れが格段に良くなり、ダートとフォールの距離がアップ。「同じ力でジャークした時にカプリスが3歩飛ぶところをカプリスネオは5歩飛ぶ。その分、ラインにたるみが大きくできて、結果フォールの距離も確実に長くなっている。」と佐藤。\n\nダートの距離がアップしたということはダート距離の調整幅が広くなるということ。つまり、ワンピッチジャークで今まで以上に長い距離をダートさせてより広範囲にアピールできるようになるだけでなく、釣り人の操作次第でダート距離を短くコントロールすることもできるため、1/4ピッチ、1/6ピッチなどの入力量が少ないジャークでコンパクトにダートさせて、狙いのレンジをネチネチと攻めることも可能に。\n\nまた、フォールの距離がアップしたことで、魚のバイトが最も集中するタイミングであるジャークとジャークの合間のフォール=喰わせの間をより長くとることが可能になり、必然的にバイトが増加。さらに使用範囲が広がり、さらに釣れるジグへと進化を遂げました。",
+    "pt": ""
   }
 }

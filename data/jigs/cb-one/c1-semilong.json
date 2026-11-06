@@ -6,13 +6,59 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 110,
+      "lengthMm": 143,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 153,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 163,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 175,
+      "lengthMm": 176,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 183,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 320,
+      "lengthMm": 205,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/cb-one/c1-semilong/g01.webp",
+    "gallery": [
+      "/images/jigs/cb-one/c1-semilong/g01.webp",
+      "/images/jigs/cb-one/c1-semilong/g02.webp",
+      "/images/jigs/cb-one/c1-semilong/g03.webp",
+      "/images/jigs/cb-one/c1-semilong/g04.webp",
+      "/images/jigs/cb-one/c1-semilong/g05.webp",
+      "/images/jigs/cb-one/c1-semilong/g06.webp",
+      "/images/jigs/cb-one/c1-semilong/g07.webp",
+      "/images/jigs/cb-one/c1-semilong/g08.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -23,11 +69,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-cb-one-6f1046cd6b17"
-    ]
+    ],
+    "reader": "cb-one",
+    "url": "https://cb-one.co.jp/products/c1-semilong/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "ヒラマサ、ブリ、カンパチなど、ジギングでターゲットとする青物全般に効果的な中間レングスのセミロングジグです。シーワンセミロングは特に潮の流れが弱い低活性時に、よりナチュラルなアクションで誘えるよう過動作を抑えた振幅の少ない首振り&平打ちアクションを得意とします。エッジを落とした多面体のデザインは遅い潮流の中でもしっかりと水に絡んで、生命感溢れるライブリーな小魚の逃走を演出します。キャスト&ジャークからのスイミング操作及び横方向への入力にも対応します。\n\n誘いと喰わせを意識した入力の強弱で、ハーフスライドでの「誘い」とナチュラルな首振りの「喰わせ」によるミックスアクションが効果的です。45:55のやや前方重心に設計されており、速い操作にも曳き抵抗をそれほど感じさせません。\n\n◇全長は金属部分を除く長さです。 ◇特色(グローやケイムラ)はASKアップとなります。",
+    "pt": ""
   }
 }

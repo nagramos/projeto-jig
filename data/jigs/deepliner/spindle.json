@@ -6,7 +6,7 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -204,8 +204,10 @@
   "variants": [],
   "colors": [],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/deepliner/spindle/g01.webp",
+    "gallery": [
+      "/images/jigs/deepliner/spindle/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -216,11 +218,34 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-deepliner-9422659c6756"
-    ]
+    ],
+    "reader": "deepliner",
+    "url": "https://www.deepliner.com/jig/spindle.html",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "スパイラル",
+      "pt": ""
+    },
+    {
+      "ja": "ジグザクフォール",
+      "pt": ""
+    },
+    {
+      "ja": "ウォブリング",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ジグのすぐそばにターゲットが近づいていることはわかっているのに、なかなかバイトに持ち込めない。そんな状況において、誘いのアクションを抑えぎみに、ソフトな動きで喰わせの間を長時間維持することが有効な場合がある。強い二枚潮や深い水深の状況で、また速いジャークの際も回転しすぎることなく、フォール中は常にバイトしやすい状態を維持するという、用心深いターゲットをバイトに持ち込むためにスピンドルはデザインされました。独特のアクション特性は、気難しい深海のアカムツなどにも高い効果を発揮します。",
+    "pt": ""
   }
 }

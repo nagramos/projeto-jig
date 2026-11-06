@@ -3,15 +3,213 @@
   "slug": "cradle",
   "manufacturer": "shout",
   "name": "Cradle",
-  "nameJa": null,
+  "nameJa": "クレイドル",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
-  "sizes": [],
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1200
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1600
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1850
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2500
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2950
+    }
+  ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "18",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/cradle/018.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/185CD_18.jpg"
+    },
+    {
+      "code": "22",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/cradle/022.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/185CD_22.jpg"
+    },
+    {
+      "code": "24",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/cradle/024.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/185CD_24.jpg"
+    },
+    {
+      "code": "32",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/cradle/032.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/185CD_32.jpg"
+    },
+    {
+      "code": "35",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/cradle/035.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/185CD_35.jpg"
+    },
+    {
+      "code": "39",
+      "nameJa": "レッドゼブラグロー",
+      "name": "Red Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/cradle/039.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/185CD_39.jpg"
+    },
+    {
+      "code": "51",
+      "nameJa": "※注1 レッドゴールドピンクゼブラ",
+      "name": "※注1 Red Gold Pink Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/cradle/051.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/185CD_51.jpg"
+    },
+    {
+      "code": "61",
+      "nameJa": "シルバーホロ",
+      "name": "Silver Holo",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        150,
+        200,
+        300,
+        400
+      ],
+      "jan": [],
+      "image": "/images/jigs/shout/cradle/061.webp",
+      "sourceImage": "https://shout-net.com/wp-content/uploads/2025/02/185CD_61.jpg"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/shout/cradle/018.webp",
     "gallery": []
   },
   "videos": [],
@@ -23,11 +221,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "bulk2-shout-9ed80f5bf021"
-    ]
+    ],
+    "reader": "shout",
+    "url": "https://shout-net.com/item/187/",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "クレイドルは強波動のギラギラフォールアクションでアピールするストロボとは対極に位置するジグ。ゆりかご(Cradle)のように前後へ往復するゆっくりとしたフォールがこのジグの特徴。\n\nターゲットに警戒心を与えず低活性の魚をも反応させることができる。ストロボ・フラッシュのハイアピールのジグに行き詰ったとき、このジグでの静かなアピールが奥の手となる。",
+    "pt": ""
   }
 }

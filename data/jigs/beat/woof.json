@@ -3,40 +3,185 @@
   "slug": "woof",
   "manufacturer": "beat",
   "name": "WOOF",
-  "nameJa": null,
+  "nameJa": "ワーフ",
   "series": null,
   "category": "metal-jig",
-  "status": "basic",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1750
     },
     {
       "weightG": 130,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 160,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2200
     },
     {
       "weightG": 180,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2350
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "カラー01",
+      "name": "Color 01",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/woof/001.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/wooh-01.webp"
+    },
+    {
+      "code": "02",
+      "nameJa": "カラー02",
+      "name": "Color 02",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/woof/002.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/wooh-02.webp"
+    },
+    {
+      "code": "03",
+      "nameJa": "カラー03",
+      "name": "Color 03",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/woof/003.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/wooh-04.webp"
+    },
+    {
+      "code": "04",
+      "nameJa": "カラー04",
+      "name": "Color 04",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/woof/004.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/wooh-05.webp"
+    },
+    {
+      "code": "05",
+      "nameJa": "カラー05",
+      "name": "Color 05",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/woof/005.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/wooh-07.webp"
+    },
+    {
+      "code": "06",
+      "nameJa": "カラー06",
+      "name": "Color 06",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/woof/006.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/wooh-06.webp"
+    },
+    {
+      "code": "07",
+      "nameJa": "カラー07",
+      "name": "Color 07",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/woof/007.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/wooh-03.webp"
+    },
+    {
+      "code": "08",
+      "nameJa": "カラー08",
+      "name": "Color 08",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        180
+      ],
+      "jan": [],
+      "image": "/images/jigs/beat/woof/008.webp",
+      "sourceImage": "https://beat-jig.com/wp/wp-content/uploads/2024/01/wooh-08.webp"
+    }
+  ],
   "images": {
-    "main": null,
+    "main": "/images/jigs/beat/woof/001.webp",
     "gallery": []
   },
   "videos": [],
@@ -48,11 +193,21 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
+  "addedAt": "2026-11-06",
   "source": {
     "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
     "importIds": [
       "import-20261102-beat-1063e223da"
-    ]
+    ],
+    "reader": "beat",
+    "url": "https://beat-jig.com/product-item/206",
+    "fetchedAt": "2026-11-06",
+    "reviewedAt": null
+  },
+  "discontinued": false,
+  "features": [],
+  "description": {
+    "ja": "捕食本能刺激型スロージグ\n\nわずかな力でもスムーズに横方向へスライドする水切れのよさを実現。力強くジャークすればそのぶんスライド幅が広くすることができ、フォールへ移行するまでの滞空時間を長くすることができます。スライドアクションに自由自在に強弱と大小の差を生み出すことが可能です フォールアクションもこのジグならではで、スライド失速時からバックスライドしながらフォールします。同時にベイトフィッシュが身悶えするかのような生命感溢れるウォブリングを生み出すので、低活性時のフィッシュイーターからも確実なバイトを引き出します。 青物・根魚などすべてのフィッシュイーターをターゲットにしたスローピッチ専用ジグ。",
+    "pt": ""
   }
 }

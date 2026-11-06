@@ -4,9 +4,37 @@ const arquivosFab = import.meta.glob('../../data/manufacturers/*.json', { eager:
 const arquivosJig = import.meta.glob('../../data/jigs/*/*.json', { eager: true, import: 'default' });
 const arquivosHome = import.meta.glob('../../data/home.json', { eager: true, import: 'default' });
 
+const arquivosCores = import.meta.glob('../../data/traducoes/cores-en.json', { eager: true, import: 'default' });
+const arquivosTextos = import.meta.glob('../../data/traducoes/textos-pt/*.json', { eager: true, import: 'default' });
+
 const porNome = (a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
 
-export const jigs = Object.values(arquivosJig).sort(porNome);
+// Traduções ficam em data/traducoes/ (separadas dos dados lidos dos sites, para não se
+// perderem quando um leitor roda de novo):
+//   cores-en.json            { "nome da cor em japonês": "nome em inglês" }
+//   textos-pt/<fab>.json     { "<modelo>": { description, features: [...], versions: { <id>: description } } }
+const CORES_EN = Object.values(arquivosCores)[0] || {};
+const TEXTOS_PT = Object.fromEntries(Object.entries(arquivosTextos).map(([k, v]) => [k.split('/').pop().replace('.json', ''), v]));
+
+const traduzirCores = lista => (lista || []).map(c =>
+  c.nameReviewed || !CORES_EN[c.nameJa] ? c : { ...c, name: CORES_EN[c.nameJa] });
+
+function traduzir(j) {
+  const t = TEXTOS_PT[j.manufacturer]?.[j.slug] || {};
+  return {
+    ...j,
+    colors: traduzirCores(j.colors),
+    features: (j.features || []).map((f, i) => (f.pt ? f : { ...f, pt: t.features?.[i] || '' })),
+    description: { ...(j.description || {}), pt: j.description?.pt || t.description || '' },
+    versions: j.versions?.map(v => ({
+      ...v,
+      colors: traduzirCores(v.colors),
+      description: v.description ? { ...v.description, pt: v.description.pt || t.versions?.[v.id] || '' } : v.description,
+    })),
+  };
+}
+
+export const jigs = Object.values(arquivosJig).map(traduzir).sort(porNome);
 export const fabricantes = Object.values(arquivosFab).sort(porNome).map(f => ({
   ...f,
   jigs: jigs.filter(j => j.manufacturer === f.id),

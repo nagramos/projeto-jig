@@ -137,11 +137,11 @@ const descricao = `${jig.name} (${fab.name}): ${textoPesos(lista) || 'pesos a ca
       </section>
     )}
 
-    {jig.features?.length > 0 && (
+    {(jig.features?.length > 0 || jig.description?.pt) && (
       <section style="padding-top:0">
         <div class="sec-head"><div><div class="kicker">Do fabricante <span class="jp">特徴</span></div><h2>Características</h2></div></div>
-        <ul class="feats">{jig.features.map(f => <li>{f.pt || <span class="jp">{f.ja}</span>}</li>)}</ul>
-        {jig.description?.pt && <p>{jig.description.pt}</p>}
+        {jig.description?.pt && <p class="desc-jig">{jig.description.pt}</p>}
+        {jig.features?.length > 0 && <ul class="feats">{jig.features.map(f => <li>{f.pt || <span class="jp">{f.ja}</span>}</li>)}</ul>}
       </section>
     )}
 

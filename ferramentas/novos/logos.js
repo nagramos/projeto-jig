@@ -3,8 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, PUBLIC, lerJson, gravarJson, baixar } from '../lib/comum.js';
 const LOGOS = {
-  adusta: ['https://static.wixstatic.com/media/dedf3a_311b6bd8930249a5836b80cf2570f68f~mv2.png', 'light'],
-  alphatackle: ['https://www.alphatackle.com/wp/wp-content/uploads/2022/10/logo.svg', 'light'],
+  adusta: ['https://static.wixstatic.com/media/dedf3a_311b6bd8930249a5836b80cf2570f68f~mv2.png', 'dark'],
+  alphatackle: ['https://www.alphatackle.com/wp/wp-content/uploads/2022/10/logo.svg', 'dark'],
   aquawave: ['https://vivanet.co.jp/wordpress/wp-content/themes/vivanet/common/img/logo_aquawave.png', 'light'],
   'basic-japan': ['https://basicjapan.jp/img/common/logo.png', 'light'],
   bassday: ['https://www.bassday.co.jp/wp-content/uploads/2026/08/bassday_logo-scaled.png', 'light'],

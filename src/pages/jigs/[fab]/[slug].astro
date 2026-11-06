@@ -47,7 +47,7 @@ const descricao = `${jig.name} (${fab.name}): ${textoPesos(lista) || 'pesos a ca
             <div class="label">Versões <span class="muted" style="font-weight:400;letter-spacing:0;text-transform:none">({versoes.length}) · escolha uma para ver pesos, medidas e cores</span></div>
             <div class="versoes" id="versoes" role="tablist">
               {versoes.map((v, k) => (
-                <button type="button" role="tab" class:list={['versao', { on: k === 0 }]} data-v={v.id} data-img={v.image} aria-selected={k === 0 ? 'true' : 'false'}>
+                <button type="button" role="tab" class:list={['versao', { on: k === 0 }]} data-v={v.id} data-img={v.image} data-nome={`${jig.name} ${v.name}`} aria-selected={k === 0 ? 'true' : 'false'}>
                   {v.image && <img src={v.image} alt="" loading="lazy" decoding="async">}
                   <span>{v.name}{v.isNew && <i class="novo">NOVA</i>}</span>
                 </button>
@@ -187,7 +187,7 @@ const descricao = `${jig.name} (${fab.name}): ${textoPesos(lista) || 'pesos a ca
     if (!aba) return;
     abas.forEach(a => { const on = a === aba; a.classList.toggle('on', on); a.setAttribute('aria-selected', on ? 'true' : 'false'); });
     paineis.forEach(p => { p.hidden = p.dataset.v !== id; });
-    if (foto && aba.dataset.img) { foto.src = aba.dataset.img; legenda.textContent = aba.textContent.trim(); }
+    if (foto && aba.dataset.img) { foto.src = aba.dataset.img; legenda.textContent = aba.dataset.nome; }
     if (rolar) history.replaceState(null, '', '#' + id);
   }
   abas.forEach(a => a.addEventListener('click', () => mostrarVersao(a.dataset.v, true)));

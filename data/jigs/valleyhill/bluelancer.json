@@ -13,6 +13,12 @@
       "lengthMm": null,
       "widthMm": null,
       "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
     }
   ],
   "variants": [],
@@ -20,7 +26,7 @@
     {
       "code": "1",
       "nameJa": "シルバー/RSブルーグローゼブラ",
-      "name": "Silver /RSBlue Glow Zebra",
+      "name": "Silver / RS Blue Glow Zebra",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
@@ -36,7 +42,7 @@
     {
       "code": "2",
       "nameJa": "シルバー/UVゼブラ",
-      "name": "Silver /UVZebra",
+      "name": "Silver / UV Zebra",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
@@ -52,7 +58,7 @@
     {
       "code": "3",
       "nameJa": "シルバー/Wグロー",
-      "name": "Silver /WGlow",
+      "name": "Silver / Double Glow",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
@@ -68,7 +74,7 @@
     {
       "code": "4",
       "nameJa": "シャンパンゴールド/グローテール",
-      "name": "シャンパンGold /Glow Tail",
+      "name": "Champagne Gold / Glow Tail",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
@@ -83,14 +89,15 @@
     },
     {
       "code": "5",
-      "nameJa": "レッドゴールド/グローMTP <div id=\"",
-      "name": "Red Gold /Glow MTP <div id=\"",
+      "nameJa": "レッドゴールド/グローMTP",
+      "name": "Red Gold / Glow MTP",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
       "weightsG": [
-        300
+        300,
+        400
       ],
       "jan": [],
       "image": "/images/jigs/valleyhill/bluelancer/005.webp",

@@ -48,32 +48,47 @@
   "variants": [],
   "colors": [
     {
-      "code": "1",
-      "nameJa": "イワシ #2 ピンク",
-      "name": "Sardine #2 Pink",
+      "code": "01",
+      "nameJa": "イワシ",
+      "name": "イワシ",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
         100,
         125,
         150,
-        180,
-        210
+        180
       ],
-      "jan": [],
       "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/001.webp",
-      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/03.jpg"
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/01.jpg",
+      "jan": []
     },
     {
-      "code": "3",
-      "nameJa": "ブルピン #4 アカキン",
-      "name": "Blue-Pink #4 Red-Gold",
+      "code": "02",
+      "nameJa": "ピンク",
+      "name": "ピンク",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        180
+      ],
+      "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/002.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/02.jpg",
+      "jan": []
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルピン",
+      "name": "ブルピン",
+      "nameReviewed": false,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -83,17 +98,16 @@
         180,
         210
       ],
-      "jan": [],
       "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/003.webp",
-      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/05.jpg"
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/03.jpg",
+      "jan": []
     },
     {
-      "code": "5",
-      "nameJa": "オールシルバー #6 ミドキン",
-      "name": "オールSilver #6 ミドキン",
+      "code": "04",
+      "nameJa": "アカキン",
+      "name": "アカキン",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -103,17 +117,35 @@
         180,
         210
       ],
-      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/004.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/04.jpg",
+      "jan": []
+    },
+    {
+      "code": "05",
+      "nameJa": "オールシルバー",
+      "name": "オールシルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        180,
+        210
+      ],
       "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/005.webp",
-      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/07.jpg"
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/05.jpg",
+      "jan": []
     },
     {
-      "code": "7",
-      "nameJa": "アカキングローヘッド #8 ミドキングローヘッド",
-      "name": "Red-Gold Glow Head #8 ミドキンGlow Head",
+      "code": "06",
+      "nameJa": "ミドキン",
+      "name": "ミドキン",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -123,17 +155,35 @@
         180,
         210
       ],
-      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/006.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/06.jpg",
+      "jan": []
+    },
+    {
+      "code": "07",
+      "nameJa": "アカキングローヘッド",
+      "name": "アカキングローヘッド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        180,
+        210
+      ],
       "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/007.webp",
-      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/09.jpg"
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/07.jpg",
+      "jan": []
     },
     {
-      "code": "9",
-      "nameJa": "グローヘッド #10 パープルグローヘッド",
-      "name": "Glow Head #10 Purple Glow Head",
+      "code": "08",
+      "nameJa": "ミドキングローヘッド",
+      "name": "ミドキングローヘッド",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -143,9 +193,62 @@
         180,
         210
       ],
-      "jan": [],
+      "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/008.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/08.jpg",
+      "jan": []
+    },
+    {
+      "code": "09",
+      "nameJa": "グローヘッド",
+      "name": "グローヘッド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        180,
+        210
+      ],
       "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/009.webp",
-      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/11.jpg"
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/09.jpg",
+      "jan": []
+    },
+    {
+      "code": "10",
+      "nameJa": "パープルグローヘッド",
+      "name": "パープルグローヘッド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        80,
+        100,
+        125,
+        150,
+        180
+      ],
+      "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/010.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/10.jpg",
+      "jan": []
+    },
+    {
+      "code": "11",
+      "nameJa": "ゼブラ",
+      "name": "ゼブラ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        180,
+        210
+      ],
+      "image": "/images/jigs/crazy-ocean/ocean-flash-semi-long/011.webp",
+      "sourceImage": "https://crazy-ocean.com/wp-content/themes/co/images/item/oceanflashsemilong/11.jpg",
+      "jan": []
     }
   ],
   "images": {

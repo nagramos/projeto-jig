@@ -13,6 +13,18 @@
       "lengthMm": null,
       "widthMm": null,
       "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
     }
   ],
   "variants": [],
@@ -20,7 +32,7 @@
     {
       "code": "2",
       "nameJa": "イワシ/ボーダーホロ",
-      "name": "Sardine /ボーダーHolo",
+      "name": "Sardine / Border Holo",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
@@ -32,12 +44,12 @@
       ],
       "jan": [],
       "image": "/images/jigs/valleyhill/blue-beak-tg/002.webp",
-      "sourceImage": "https://valleyhill1.jp/img/product/lure/lure-color.png"
+      "sourceImage": "https://valleyhill1.jp/vah/wp-content/uploads/2021/03/bluepeak_0050B-1.png"
     },
     {
       "code": "3",
       "nameJa": "ブルピン/ウェーブホロ",
-      "name": "Blue-Pink /ウェーブHolo",
+      "name": "Blue Pink / Wave Holo",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
@@ -54,7 +66,7 @@
     {
       "code": "4",
       "nameJa": "オレンジゴールド/ウェーブホロ",
-      "name": "Orange Gold /ウェーブHolo",
+      "name": "Orange Gold / Wave Holo",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
@@ -71,7 +83,7 @@
     {
       "code": "6",
       "nameJa": "グローヘッド/ウェーブホロ",
-      "name": "Glow Head /ウェーブHolo",
+      "name": "Glow Head / Wave Holo",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
@@ -88,7 +100,7 @@
     {
       "code": "10",
       "nameJa": "ピンクGグローテール/ボーダーホロ",
-      "name": "Pink GGlow Tail /ボーダーHolo",
+      "name": "Pink Gold Glow Tail / Border Holo",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
@@ -105,7 +117,7 @@
     {
       "code": "11",
       "nameJa": "ケイムラハマイワシ",
-      "name": "Keimura (UV) ハSardine",
+      "name": "Keimura (UV) Round Herring",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
@@ -122,7 +134,7 @@
     {
       "code": "12",
       "nameJa": "ミラクルレインボー",
-      "name": "ミラクルRainbow",
+      "name": "Miracle Rainbow",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
@@ -138,14 +150,16 @@
     },
     {
       "code": "13",
-      "nameJa": "グローヘッドグリーンG/ウェーブホロ <div id=\"",
-      "name": "Glow Head Green G/ウェーブHolo <div id=\"",
+      "nameJa": "グローヘッドグリーンG/ウェーブホロ",
+      "name": "Glow Head Green Gold / Wave Holo",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
       "weightsG": [
-        30
+        30,
+        40,
+        60
       ],
       "jan": [],
       "image": "/images/jigs/valleyhill/blue-beak-tg/013.webp",

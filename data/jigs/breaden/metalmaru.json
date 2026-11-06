@@ -7,164 +7,227 @@
   "series": null,
   "category": "metal-jig",
   "status": "reviewed",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 13,
+      "lengthMm": 55,
+      "widthMm": null,
+      "priceJpy": 1100,
+      "hooks": {
+        "ja": "ダブルフック SD-33TN #8相当 / トリプルフック ST-46TN #12相当",
+        "pt": "Duplo SD-33TN #8 ou garateia ST-46TN #12 (equivalentes)"
+      }
+    },
+    {
+      "weightG": 19,
+      "lengthMm": 55,
+      "widthMm": null,
+      "priceJpy": 1100,
+      "hooks": {
+        "ja": "ダブルフック SD-33TN #8相当 / トリプルフック ST-46TN #12相当",
+        "pt": "Duplo SD-33TN #8 ou garateia ST-46TN #12 (equivalentes)"
+      }
+    },
+    {
+      "weightG": 28,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": 1200,
+      "hooks": {
+        "ja": "ダブルフック SD-33TN #5相当 / トリプルフック ST-41TN #6相当",
+        "pt": "Duplo SD-33TN #5 ou garateia ST-41TN #6 (equivalentes)"
+      }
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 73,
+      "widthMm": null,
+      "priceJpy": 1200,
+      "hooks": {
+        "ja": "ダブルフック SD-33TN #5相当 / トリプルフック ST-41TN #6相当",
+        "pt": "Duplo SD-33TN #5 ou garateia ST-41TN #6 (equivalentes)"
+      }
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 75,
+      "widthMm": null,
+      "priceJpy": 1300,
+      "hooks": {
+        "ja": "SINGLE HOOK SH01 Lサイズ",
+        "pt": "Anzol simples SH01, tamanho L"
+      }
+    }
+  ],
   "variants": [
-    "Standard",
+    "13 g",
+    "19 g",
+    "28 g",
+    "40 g",
+    "60 g",
     "Single Hook"
   ],
   "colors": [
     {
       "code": "01",
-      "nameJa": "Metalmaru28",
-      "name": "Metalmaru28",
-      "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
-      "isNew": false,
-      "weightsG": [],
-      "jan": [],
-      "image": "/images/jigs/breaden/metalmaru/001.webp",
-      "sourceImage": "https://breaden.net/img/28_01.png"
-    },
-    {
-      "code": "02",
-      "nameJa": "Metalmaru40",
-      "name": "Metalmaru40",
-      "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
-      "isNew": false,
-      "weightsG": [],
-      "jan": [],
-      "image": "/images/jigs/breaden/metalmaru/002.webp",
-      "sourceImage": "https://breaden.net/img/18%20%E3%83%96%E3%83%AB%E3%83%94%E3%83%B3%E3%82%A4%E3%83%AF%E3%82%B7_.png"
-    },
-    {
-      "code": "03",
-      "nameJa": "Metalmaru60",
-      "name": "Metalmaru60",
-      "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
-      "isNew": false,
-      "weightsG": [],
-      "jan": [],
-      "image": "/images/jigs/breaden/metalmaru/003.webp",
-      "sourceImage": "https://breaden.net/img/60_18.png"
-    },
-    {
-      "code": "1",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
-      "nameReviewed": false,
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19,
+        28,
+        40,
+        60
+      ],
       "jan": [],
-      "image": "/images/jigs/breaden/metalmaru/001.webp",
+      "image": "https://breaden.net/img/19_01.png",
       "sourceImage": "https://breaden.net/img/19_01.png"
     },
     {
-      "code": "2",
+      "code": "02",
       "nameJa": "シルバーイワシ",
       "name": "Silver Sardine",
-      "nameReviewed": false,
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19,
+        28,
+        40,
+        60
+      ],
       "jan": [],
-      "image": "/images/jigs/breaden/metalmaru/002.webp",
+      "image": "https://breaden.net/img/19_02.png",
       "sourceImage": "https://breaden.net/img/19_02.png"
     },
     {
-      "code": "3",
+      "code": "03",
       "nameJa": "ブルーイワシ",
       "name": "Blue Sardine",
-      "nameReviewed": false,
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19,
+        28,
+        40,
+        60
+      ],
       "jan": [],
-      "image": "/images/jigs/breaden/metalmaru/003.webp",
+      "image": "https://breaden.net/img/19_03.png",
       "sourceImage": "https://breaden.net/img/19_03.png"
     },
     {
-      "code": "4",
+      "code": "04",
       "nameJa": "グリーンゴールド",
       "name": "Green Gold",
-      "nameReviewed": false,
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/004.webp",
       "sourceImage": "https://breaden.net/img/19_04.png"
     },
     {
-      "code": "5",
+      "code": "05",
       "nameJa": "オールパープル",
-      "name": "オールPurple",
-      "nameReviewed": false,
+      "name": "All Purple",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/005.webp",
       "sourceImage": "https://breaden.net/img/19_05.png"
     },
     {
-      "code": "6",
+      "code": "06",
       "nameJa": "ピンクグロー",
       "name": "Pink Glow",
-      "nameReviewed": false,
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/006.webp",
       "sourceImage": "https://breaden.net/img/19_06.png"
     },
     {
-      "code": "7",
+      "code": "07",
       "nameJa": "ステルスグリーン",
-      "name": "ステルスGreen",
-      "nameReviewed": false,
+      "name": "Stealth Green",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/007.webp",
       "sourceImage": "https://breaden.net/img/19_07.png"
     },
     {
-      "code": "8",
+      "code": "08",
       "nameJa": "レッドフレーム",
-      "name": "Red フレーム",
-      "nameReviewed": false,
+      "name": "Red Flame",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/008.webp",
       "sourceImage": "https://breaden.net/img/19_08.png"
     },
     {
-      "code": "9",
+      "code": "09",
       "nameJa": "ミクスチャーパール",
-      "name": "ミクスチャーPearl",
-      "nameReviewed": false,
+      "name": "Mixture Pearl",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/009.webp",
       "sourceImage": "https://breaden.net/img/19_09.png"
@@ -172,12 +235,19 @@
     {
       "code": "10",
       "nameJa": "コットンキャンディ",
-      "name": "コットンCandy",
-      "nameReviewed": false,
+      "name": "Cotton Candy",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19,
+        28,
+        40,
+        60
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/010.webp",
       "sourceImage": "https://breaden.net/img/19_10.png"
@@ -185,12 +255,19 @@
     {
       "code": "11",
       "nameJa": "プラチナキャンディ",
-      "name": "プラチナCandy",
-      "nameReviewed": false,
+      "name": "Platinum Candy",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19,
+        28,
+        40,
+        60
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/011.webp",
       "sourceImage": "https://breaden.net/img/19_11.png"
@@ -198,12 +275,16 @@
     {
       "code": "12",
       "nameJa": "プラチナ紫陽花",
-      "name": "プラチナ紫陽花",
-      "nameReviewed": false,
+      "name": "Platinum Hydrangea",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/012.webp",
       "sourceImage": "https://breaden.net/img/19_12.png"
@@ -211,12 +292,16 @@
     {
       "code": "13",
       "nameJa": "プラチナブルー",
-      "name": "プラチナBlue",
-      "nameReviewed": false,
+      "name": "Platinum Blue",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/013.webp",
       "sourceImage": "https://breaden.net/img/19_13.png"
@@ -225,11 +310,18 @@
       "code": "14",
       "nameJa": "ピンクイワシ",
       "name": "Pink Sardine",
-      "nameReviewed": false,
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19,
+        28,
+        40,
+        60
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/014.webp",
       "sourceImage": "https://breaden.net/img/19_14.png"
@@ -237,12 +329,16 @@
     {
       "code": "15",
       "nameJa": "グリーンフレーム",
-      "name": "Green フレーム",
-      "nameReviewed": false,
+      "name": "Green Flame",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/015.webp",
       "sourceImage": "https://breaden.net/img/19_15.png"
@@ -251,11 +347,20 @@
       "code": "16",
       "nameJa": "グローゼブラ",
       "name": "Glow Zebra",
-      "nameReviewed": false,
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19,
+        28,
+        40,
+        60
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/016.webp",
       "sourceImage": "https://breaden.net/img/19_16_2.png"
@@ -264,11 +369,18 @@
       "code": "17",
       "nameJa": "チャートゴールド",
       "name": "Chartreuse Gold",
-      "nameReviewed": false,
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19,
+        28,
+        40,
+        60
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/017.webp",
       "sourceImage": "https://breaden.net/img/19_17_2.png"
@@ -277,11 +389,18 @@
       "code": "18",
       "nameJa": "ブルピンイワシ",
       "name": "Blue-Pink Sardine",
-      "nameReviewed": false,
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19,
+        28,
+        40,
+        60
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/018.webp",
       "sourceImage": "https://breaden.net/img/19_18_2.png"
@@ -290,31 +409,25 @@
       "code": "19",
       "nameJa": "ブラックシルバー",
       "name": "Black Silver",
-      "nameReviewed": false,
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        13,
+        19,
+        28,
+        40,
+        60
+      ],
       "jan": [],
       "image": "/images/jigs/breaden/metalmaru/019.webp",
       "sourceImage": "https://breaden.net/img/19_19_2.png"
-    },
-    {
-      "code": "33",
-      "nameJa": "BLADE/HOOK/LIGHT RIG",
-      "name": "BLADE/HOOK/LIGHT RIG",
-      "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
-      "isNew": false,
-      "weightsG": [],
-      "jan": [],
-      "image": "/images/jigs/breaden/metalmaru/033.webp",
-      "sourceImage": "https://breaden.net/img/20230223_081222453_ios.jpg"
     }
   ],
   "images": {
-    "main": "/images/jigs/breaden/metalmaru/001.webp",
+    "main": "/images/jigs/breaden/metalmaru/014.webp",
     "gallery": []
   },
   "videos": [],
@@ -342,5 +455,1628 @@
   "description": {
     "ja": "まずは驚愕の遠投性能。 『TR/PEスペシャル』×PE0.4号のセッティングで無風平地100m越えの超遠投を計測。 抜群のボディーバランスに食わせのノウハウを凝縮! 丸アジやサバだけでなくライト青物ゲームを幅広く強力にサポートし、隣のアイツに大きく差をつける。またハマチなどの本格青物ゲームにおいても、リング及びフック交換だけで「シラス付き」などの厄介な場面などで活躍する。 完成まで長期間のテストに次ぐテスト...開発中にはプロトタイプの\n\n練り込みを幾重にも重ねた。リアにはブレード(コロラド)と抱合せでダブルフックを装着すことでスピンテールジグの弱点である乗りの悪さやバラシを大幅に克服。「ブレードバイト」を掛けまくる。 BREADENが提案するメタルマルは “魚種限定解除” Metalmaruの実績を紹介するとこうなる↓ マルアジ、マアジ、シーバス、チヌ、キビレ、ヒラメ(ソゲクラス)マゴチ、サバ、ハマチ、メバル...このあたりは当然の客人達。あらゆるフィッシュイーターを狂わせる。 驚くのはここから...マハゼ、アイナメと来て、クサフグ、ササノハベラ、アイゴ、ウミタナゴと非フィッシュイーターまでもが釣れてしまった。スピンテールジグにあるまじき釣果だ。「ブレードスピン」「スピンテールジグ」いろんな言い方があるが、ジャンルや呼び名なんかどうだっていい。 今日では後を追う安価なブレードジグも多数乱立しているが、それらの軽薄なルアー達と同じではない。広く探る...誘う...釣る...掛ける為のバランスを知り尽くしたメタルマル。 その存在感はミニマルと同じく唯一無二だ。",
     "pt": ""
-  }
+  },
+  "versions": [
+    {
+      "id": "13g",
+      "name": "13 g",
+      "nameJa": "Metalmaru13",
+      "isNew": false,
+      "image": "/images/jigs/breaden/metalmaru/014.webp",
+      "sourceImage": "https://breaden.net/img/19_14.png",
+      "url": "https://breaden.net/product/Lure/metalmaru.html",
+      "sizes": [
+        {
+          "weightG": 13,
+          "lengthMm": 55,
+          "widthMm": null,
+          "priceJpy": 1100,
+          "hooks": {
+            "ja": "ダブルフック SD-33TN #8相当 / トリプルフック ST-46TN #12相当",
+            "pt": "Duplo SD-33TN #8 ou garateia ST-46TN #12 (equivalentes)"
+          }
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "O mais leve, com o mesmo comprimento do 19 g (55 mm) e todas as 19 cores. Para maruaji, aji, cavalinha, mebaru e pesca leve em geral."
+      },
+      "colors": [
+        {
+          "code": "01",
+          "nameJa": "レッドゴールド",
+          "name": "Red Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_01.png",
+          "sourceImage": "https://breaden.net/img/19_01.png"
+        },
+        {
+          "code": "02",
+          "nameJa": "シルバーイワシ",
+          "name": "Silver Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_02.png",
+          "sourceImage": "https://breaden.net/img/19_02.png"
+        },
+        {
+          "code": "03",
+          "nameJa": "ブルーイワシ",
+          "name": "Blue Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_03.png",
+          "sourceImage": "https://breaden.net/img/19_03.png"
+        },
+        {
+          "code": "04",
+          "nameJa": "グリーンゴールド",
+          "name": "Green Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/004.webp",
+          "sourceImage": "https://breaden.net/img/19_04.png"
+        },
+        {
+          "code": "05",
+          "nameJa": "オールパープル",
+          "name": "All Purple",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/005.webp",
+          "sourceImage": "https://breaden.net/img/19_05.png"
+        },
+        {
+          "code": "06",
+          "nameJa": "ピンクグロー",
+          "name": "Pink Glow",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/006.webp",
+          "sourceImage": "https://breaden.net/img/19_06.png"
+        },
+        {
+          "code": "07",
+          "nameJa": "ステルスグリーン",
+          "name": "Stealth Green",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/007.webp",
+          "sourceImage": "https://breaden.net/img/19_07.png"
+        },
+        {
+          "code": "08",
+          "nameJa": "レッドフレーム",
+          "name": "Red Flame",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/008.webp",
+          "sourceImage": "https://breaden.net/img/19_08.png"
+        },
+        {
+          "code": "09",
+          "nameJa": "ミクスチャーパール",
+          "name": "Mixture Pearl",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/009.webp",
+          "sourceImage": "https://breaden.net/img/19_09.png"
+        },
+        {
+          "code": "10",
+          "nameJa": "コットンキャンディ",
+          "name": "Cotton Candy",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/010.webp",
+          "sourceImage": "https://breaden.net/img/19_10.png"
+        },
+        {
+          "code": "11",
+          "nameJa": "プラチナキャンディ",
+          "name": "Platinum Candy",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/011.webp",
+          "sourceImage": "https://breaden.net/img/19_11.png"
+        },
+        {
+          "code": "12",
+          "nameJa": "プラチナ紫陽花",
+          "name": "Platinum Hydrangea",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/012.webp",
+          "sourceImage": "https://breaden.net/img/19_12.png"
+        },
+        {
+          "code": "13",
+          "nameJa": "プラチナブルー",
+          "name": "Platinum Blue",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/013.webp",
+          "sourceImage": "https://breaden.net/img/19_13.png"
+        },
+        {
+          "code": "14",
+          "nameJa": "ピンクイワシ",
+          "name": "Pink Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/014.webp",
+          "sourceImage": "https://breaden.net/img/19_14.png"
+        },
+        {
+          "code": "15",
+          "nameJa": "グリーンフレーム",
+          "name": "Green Flame",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/015.webp",
+          "sourceImage": "https://breaden.net/img/19_15.png"
+        },
+        {
+          "code": "16",
+          "nameJa": "グローゼブラ",
+          "name": "Glow Zebra",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/016.webp",
+          "sourceImage": "https://breaden.net/img/19_16_2.png"
+        },
+        {
+          "code": "17",
+          "nameJa": "チャートゴールド",
+          "name": "Chartreuse Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/017.webp",
+          "sourceImage": "https://breaden.net/img/19_17_2.png"
+        },
+        {
+          "code": "18",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/018.webp",
+          "sourceImage": "https://breaden.net/img/19_18_2.png"
+        },
+        {
+          "code": "19",
+          "nameJa": "ブラックシルバー",
+          "name": "Black Silver",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/019.webp",
+          "sourceImage": "https://breaden.net/img/19_19_2.png"
+        }
+      ]
+    },
+    {
+      "id": "19g",
+      "name": "19 g",
+      "nameJa": "Metalmaru19",
+      "isNew": false,
+      "image": "/images/jigs/breaden/metalmaru/014.webp",
+      "sourceImage": "https://breaden.net/img/19_14.png",
+      "url": "https://breaden.net/product/Lure/metalmaru.html",
+      "sizes": [
+        {
+          "weightG": 19,
+          "lengthMm": 55,
+          "widthMm": null,
+          "priceJpy": 1100,
+          "hooks": {
+            "ja": "ダブルフック SD-33TN #8相当 / トリプルフック ST-46TN #12相当",
+            "pt": "Duplo SD-33TN #8 ou garateia ST-46TN #12 (equivalentes)"
+          }
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Mesmo corpo de 55 mm do 13 g, mais pesado para ir mais longe e mais fundo. Todas as 19 cores."
+      },
+      "colors": [
+        {
+          "code": "01",
+          "nameJa": "レッドゴールド",
+          "name": "Red Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_01.png",
+          "sourceImage": "https://breaden.net/img/19_01.png"
+        },
+        {
+          "code": "02",
+          "nameJa": "シルバーイワシ",
+          "name": "Silver Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_02.png",
+          "sourceImage": "https://breaden.net/img/19_02.png"
+        },
+        {
+          "code": "03",
+          "nameJa": "ブルーイワシ",
+          "name": "Blue Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_03.png",
+          "sourceImage": "https://breaden.net/img/19_03.png"
+        },
+        {
+          "code": "04",
+          "nameJa": "グリーンゴールド",
+          "name": "Green Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/004.webp",
+          "sourceImage": "https://breaden.net/img/19_04.png"
+        },
+        {
+          "code": "05",
+          "nameJa": "オールパープル",
+          "name": "All Purple",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/005.webp",
+          "sourceImage": "https://breaden.net/img/19_05.png"
+        },
+        {
+          "code": "06",
+          "nameJa": "ピンクグロー",
+          "name": "Pink Glow",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/006.webp",
+          "sourceImage": "https://breaden.net/img/19_06.png"
+        },
+        {
+          "code": "07",
+          "nameJa": "ステルスグリーン",
+          "name": "Stealth Green",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/007.webp",
+          "sourceImage": "https://breaden.net/img/19_07.png"
+        },
+        {
+          "code": "08",
+          "nameJa": "レッドフレーム",
+          "name": "Red Flame",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/008.webp",
+          "sourceImage": "https://breaden.net/img/19_08.png"
+        },
+        {
+          "code": "09",
+          "nameJa": "ミクスチャーパール",
+          "name": "Mixture Pearl",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/009.webp",
+          "sourceImage": "https://breaden.net/img/19_09.png"
+        },
+        {
+          "code": "10",
+          "nameJa": "コットンキャンディ",
+          "name": "Cotton Candy",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/010.webp",
+          "sourceImage": "https://breaden.net/img/19_10.png"
+        },
+        {
+          "code": "11",
+          "nameJa": "プラチナキャンディ",
+          "name": "Platinum Candy",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/011.webp",
+          "sourceImage": "https://breaden.net/img/19_11.png"
+        },
+        {
+          "code": "12",
+          "nameJa": "プラチナ紫陽花",
+          "name": "Platinum Hydrangea",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/012.webp",
+          "sourceImage": "https://breaden.net/img/19_12.png"
+        },
+        {
+          "code": "13",
+          "nameJa": "プラチナブルー",
+          "name": "Platinum Blue",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/013.webp",
+          "sourceImage": "https://breaden.net/img/19_13.png"
+        },
+        {
+          "code": "14",
+          "nameJa": "ピンクイワシ",
+          "name": "Pink Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/014.webp",
+          "sourceImage": "https://breaden.net/img/19_14.png"
+        },
+        {
+          "code": "15",
+          "nameJa": "グリーンフレーム",
+          "name": "Green Flame",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/015.webp",
+          "sourceImage": "https://breaden.net/img/19_15.png"
+        },
+        {
+          "code": "16",
+          "nameJa": "グローゼブラ",
+          "name": "Glow Zebra",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/016.webp",
+          "sourceImage": "https://breaden.net/img/19_16_2.png"
+        },
+        {
+          "code": "17",
+          "nameJa": "チャートゴールド",
+          "name": "Chartreuse Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/017.webp",
+          "sourceImage": "https://breaden.net/img/19_17_2.png"
+        },
+        {
+          "code": "18",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/018.webp",
+          "sourceImage": "https://breaden.net/img/19_18_2.png"
+        },
+        {
+          "code": "19",
+          "nameJa": "ブラックシルバー",
+          "name": "Black Silver",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/019.webp",
+          "sourceImage": "https://breaden.net/img/19_19_2.png"
+        }
+      ]
+    },
+    {
+      "id": "28g",
+      "name": "28 g",
+      "nameJa": "Metalmaru28",
+      "isNew": false,
+      "image": "/images/jigs/breaden/metalmaru/versao-28.webp",
+      "sourceImage": "https://breaden.net/img/28_01.png",
+      "url": "https://breaden.net/product/Lure/metalmaru.html",
+      "sizes": [
+        {
+          "weightG": 28,
+          "lengthMm": 70,
+          "widthMm": null,
+          "priceJpy": 1200,
+          "hooks": {
+            "ja": "ダブルフック SD-33TN #5相当 / トリプルフック ST-41TN #6相当",
+            "pt": "Duplo SD-33TN #5 ou garateia ST-41TN #6 (equivalentes)"
+          }
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Corpo maior (70 mm) para pelágicos leves e hamachi. A partir deste peso são 10 cores."
+      },
+      "colors": [
+        {
+          "code": "01",
+          "nameJa": "レッドゴールド",
+          "name": "Red Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_01.png",
+          "sourceImage": "https://breaden.net/img/19_01.png"
+        },
+        {
+          "code": "02",
+          "nameJa": "シルバーイワシ",
+          "name": "Silver Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_02.png",
+          "sourceImage": "https://breaden.net/img/19_02.png"
+        },
+        {
+          "code": "03",
+          "nameJa": "ブルーイワシ",
+          "name": "Blue Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_03.png",
+          "sourceImage": "https://breaden.net/img/19_03.png"
+        },
+        {
+          "code": "10",
+          "nameJa": "コットンキャンディ",
+          "name": "Cotton Candy",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/010.webp",
+          "sourceImage": "https://breaden.net/img/19_10.png"
+        },
+        {
+          "code": "11",
+          "nameJa": "プラチナキャンディ",
+          "name": "Platinum Candy",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/011.webp",
+          "sourceImage": "https://breaden.net/img/19_11.png"
+        },
+        {
+          "code": "14",
+          "nameJa": "ピンクイワシ",
+          "name": "Pink Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/014.webp",
+          "sourceImage": "https://breaden.net/img/19_14.png"
+        },
+        {
+          "code": "16",
+          "nameJa": "グローゼブラ",
+          "name": "Glow Zebra",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/016.webp",
+          "sourceImage": "https://breaden.net/img/19_16_2.png"
+        },
+        {
+          "code": "17",
+          "nameJa": "チャートゴールド",
+          "name": "Chartreuse Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/017.webp",
+          "sourceImage": "https://breaden.net/img/19_17_2.png"
+        },
+        {
+          "code": "18",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/018.webp",
+          "sourceImage": "https://breaden.net/img/19_18_2.png"
+        },
+        {
+          "code": "19",
+          "nameJa": "ブラックシルバー",
+          "name": "Black Silver",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/019.webp",
+          "sourceImage": "https://breaden.net/img/19_19_2.png"
+        }
+      ]
+    },
+    {
+      "id": "40g",
+      "name": "40 g",
+      "nameJa": "Metalmaru40",
+      "isNew": false,
+      "image": "/images/jigs/breaden/metalmaru/versao-40.webp",
+      "sourceImage": "https://breaden.net/img/18%20%E3%83%96%E3%83%AB%E3%83%94%E3%83%B3%E3%82%A4%E3%83%AF%E3%82%B7_.png",
+      "url": "https://breaden.net/product/Lure/metalmaru.html",
+      "sizes": [
+        {
+          "weightG": 40,
+          "lengthMm": 73,
+          "widthMm": null,
+          "priceJpy": 1200,
+          "hooks": {
+            "ja": "ダブルフック SD-33TN #5相当 / トリプルフック ST-41TN #6相当",
+            "pt": "Duplo SD-33TN #5 ou garateia ST-41TN #6 (equivalentes)"
+          }
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Corpo de 73 mm, para mais alcance e profundidade. 10 cores."
+      },
+      "colors": [
+        {
+          "code": "01",
+          "nameJa": "レッドゴールド",
+          "name": "Red Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_01.png",
+          "sourceImage": "https://breaden.net/img/19_01.png"
+        },
+        {
+          "code": "02",
+          "nameJa": "シルバーイワシ",
+          "name": "Silver Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_02.png",
+          "sourceImage": "https://breaden.net/img/19_02.png"
+        },
+        {
+          "code": "03",
+          "nameJa": "ブルーイワシ",
+          "name": "Blue Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_03.png",
+          "sourceImage": "https://breaden.net/img/19_03.png"
+        },
+        {
+          "code": "10",
+          "nameJa": "コットンキャンディ",
+          "name": "Cotton Candy",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/010.webp",
+          "sourceImage": "https://breaden.net/img/19_10.png"
+        },
+        {
+          "code": "11",
+          "nameJa": "プラチナキャンディ",
+          "name": "Platinum Candy",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/011.webp",
+          "sourceImage": "https://breaden.net/img/19_11.png"
+        },
+        {
+          "code": "14",
+          "nameJa": "ピンクイワシ",
+          "name": "Pink Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/014.webp",
+          "sourceImage": "https://breaden.net/img/19_14.png"
+        },
+        {
+          "code": "16",
+          "nameJa": "グローゼブラ",
+          "name": "Glow Zebra",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/016.webp",
+          "sourceImage": "https://breaden.net/img/19_16_2.png"
+        },
+        {
+          "code": "17",
+          "nameJa": "チャートゴールド",
+          "name": "Chartreuse Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/017.webp",
+          "sourceImage": "https://breaden.net/img/19_17_2.png"
+        },
+        {
+          "code": "18",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/018.webp",
+          "sourceImage": "https://breaden.net/img/19_18_2.png"
+        },
+        {
+          "code": "19",
+          "nameJa": "ブラックシルバー",
+          "name": "Black Silver",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/019.webp",
+          "sourceImage": "https://breaden.net/img/19_19_2.png"
+        }
+      ]
+    },
+    {
+      "id": "60g",
+      "name": "60 g",
+      "nameJa": "Metalmaru60",
+      "isNew": false,
+      "image": "/images/jigs/breaden/metalmaru/versao-60.webp",
+      "sourceImage": "https://breaden.net/img/60_18.png",
+      "url": "https://breaden.net/product/Lure/metalmaru.html",
+      "sizes": [
+        {
+          "weightG": 60,
+          "lengthMm": 75,
+          "widthMm": null,
+          "priceJpy": 1300,
+          "hooks": {
+            "ja": "SINGLE HOOK SH01 Lサイズ",
+            "pt": "Anzol simples SH01, tamanho L"
+          }
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "O mais pesado, com 75 mm e anzol simples SH01. 10 cores."
+      },
+      "colors": [
+        {
+          "code": "01",
+          "nameJa": "レッドゴールド",
+          "name": "Red Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_01.png",
+          "sourceImage": "https://breaden.net/img/19_01.png"
+        },
+        {
+          "code": "02",
+          "nameJa": "シルバーイワシ",
+          "name": "Silver Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_02.png",
+          "sourceImage": "https://breaden.net/img/19_02.png"
+        },
+        {
+          "code": "03",
+          "nameJa": "ブルーイワシ",
+          "name": "Blue Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_03.png",
+          "sourceImage": "https://breaden.net/img/19_03.png"
+        },
+        {
+          "code": "10",
+          "nameJa": "コットンキャンディ",
+          "name": "Cotton Candy",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/010.webp",
+          "sourceImage": "https://breaden.net/img/19_10.png"
+        },
+        {
+          "code": "11",
+          "nameJa": "プラチナキャンディ",
+          "name": "Platinum Candy",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/011.webp",
+          "sourceImage": "https://breaden.net/img/19_11.png"
+        },
+        {
+          "code": "14",
+          "nameJa": "ピンクイワシ",
+          "name": "Pink Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/014.webp",
+          "sourceImage": "https://breaden.net/img/19_14.png"
+        },
+        {
+          "code": "16",
+          "nameJa": "グローゼブラ",
+          "name": "Glow Zebra",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/016.webp",
+          "sourceImage": "https://breaden.net/img/19_16_2.png"
+        },
+        {
+          "code": "17",
+          "nameJa": "チャートゴールド",
+          "name": "Chartreuse Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/017.webp",
+          "sourceImage": "https://breaden.net/img/19_17_2.png"
+        },
+        {
+          "code": "18",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/018.webp",
+          "sourceImage": "https://breaden.net/img/19_18_2.png"
+        },
+        {
+          "code": "19",
+          "nameJa": "ブラックシルバー",
+          "name": "Black Silver",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/019.webp",
+          "sourceImage": "https://breaden.net/img/19_19_2.png"
+        }
+      ]
+    },
+    {
+      "id": "single-hook",
+      "name": "Single Hook",
+      "nameJa": "Metalmaruシングルフックモデル",
+      "isNew": false,
+      "image": "https://breaden.net/img/19s_08.png",
+      "sourceImage": "https://breaden.net/img/19s_08.png",
+      "url": "https://breaden.net/product/Lure/metalmaru.html",
+      "sizes": [
+        {
+          "weightG": 13,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": 1100,
+          "hooks": {
+            "ja": "シングルフック",
+            "pt": "Anzol simples"
+          }
+        },
+        {
+          "weightG": 19,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": 1100,
+          "hooks": {
+            "ja": "シングルフック",
+            "pt": "Anzol simples"
+          }
+        },
+        {
+          "weightG": 28,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": 1200,
+          "hooks": {
+            "ja": "シングルフック",
+            "pt": "Anzol simples"
+          }
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Versão de fábrica com anzol simples em 13, 19 e 28 g, com as mesmas cores do modelo normal. A Breaden também vende o anzol SH01 para converter o modelo normal."
+      },
+      "colors": [
+        {
+          "code": "01",
+          "nameJa": "レッドゴールド",
+          "name": "Red Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19,
+            28
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_01.png",
+          "sourceImage": "https://breaden.net/img/19_01.png"
+        },
+        {
+          "code": "02",
+          "nameJa": "シルバーイワシ",
+          "name": "Silver Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19,
+            28
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_02.png",
+          "sourceImage": "https://breaden.net/img/19_02.png"
+        },
+        {
+          "code": "03",
+          "nameJa": "ブルーイワシ",
+          "name": "Blue Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19,
+            28
+          ],
+          "jan": [],
+          "image": "https://breaden.net/img/19_03.png",
+          "sourceImage": "https://breaden.net/img/19_03.png"
+        },
+        {
+          "code": "04",
+          "nameJa": "グリーンゴールド",
+          "name": "Green Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/004.webp",
+          "sourceImage": "https://breaden.net/img/19_04.png"
+        },
+        {
+          "code": "05",
+          "nameJa": "オールパープル",
+          "name": "All Purple",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/005.webp",
+          "sourceImage": "https://breaden.net/img/19_05.png"
+        },
+        {
+          "code": "06",
+          "nameJa": "ピンクグロー",
+          "name": "Pink Glow",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/006.webp",
+          "sourceImage": "https://breaden.net/img/19_06.png"
+        },
+        {
+          "code": "07",
+          "nameJa": "ステルスグリーン",
+          "name": "Stealth Green",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/007.webp",
+          "sourceImage": "https://breaden.net/img/19_07.png"
+        },
+        {
+          "code": "08",
+          "nameJa": "レッドフレーム",
+          "name": "Red Flame",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/008.webp",
+          "sourceImage": "https://breaden.net/img/19_08.png"
+        },
+        {
+          "code": "09",
+          "nameJa": "ミクスチャーパール",
+          "name": "Mixture Pearl",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/009.webp",
+          "sourceImage": "https://breaden.net/img/19_09.png"
+        },
+        {
+          "code": "10",
+          "nameJa": "コットンキャンディ",
+          "name": "Cotton Candy",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19,
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/010.webp",
+          "sourceImage": "https://breaden.net/img/19_10.png"
+        },
+        {
+          "code": "11",
+          "nameJa": "プラチナキャンディ",
+          "name": "Platinum Candy",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19,
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/011.webp",
+          "sourceImage": "https://breaden.net/img/19_11.png"
+        },
+        {
+          "code": "12",
+          "nameJa": "プラチナ紫陽花",
+          "name": "Platinum Hydrangea",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/012.webp",
+          "sourceImage": "https://breaden.net/img/19_12.png"
+        },
+        {
+          "code": "13",
+          "nameJa": "プラチナブルー",
+          "name": "Platinum Blue",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/013.webp",
+          "sourceImage": "https://breaden.net/img/19_13.png"
+        },
+        {
+          "code": "14",
+          "nameJa": "ピンクイワシ",
+          "name": "Pink Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19,
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/014.webp",
+          "sourceImage": "https://breaden.net/img/19_14.png"
+        },
+        {
+          "code": "15",
+          "nameJa": "グリーンフレーム",
+          "name": "Green Flame",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/015.webp",
+          "sourceImage": "https://breaden.net/img/19_15.png"
+        },
+        {
+          "code": "16",
+          "nameJa": "グローゼブラ",
+          "name": "Glow Zebra",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19,
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/016.webp",
+          "sourceImage": "https://breaden.net/img/19_16_2.png"
+        },
+        {
+          "code": "17",
+          "nameJa": "チャートゴールド",
+          "name": "Chartreuse Gold",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19,
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/017.webp",
+          "sourceImage": "https://breaden.net/img/19_17_2.png"
+        },
+        {
+          "code": "18",
+          "nameJa": "ブルピンイワシ",
+          "name": "Blue-Pink Sardine",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19,
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/018.webp",
+          "sourceImage": "https://breaden.net/img/19_18_2.png"
+        },
+        {
+          "code": "19",
+          "nameJa": "ブラックシルバー",
+          "name": "Black Silver",
+          "nameReviewed": true,
+          "family": null,
+          "familyJa": null,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            13,
+            19,
+            28
+          ],
+          "jan": [],
+          "image": "/images/jigs/breaden/metalmaru/019.webp",
+          "sourceImage": "https://breaden.net/img/19_19_2.png"
+        }
+      ]
+    }
+  ]
 }

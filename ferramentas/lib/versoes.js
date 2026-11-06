@@ -17,14 +17,17 @@ const ANZOL = [
   ['ブレードフックシングル', 'anzol simples com blade'], ['ブレードフック', 'anzol com blade'],
   ['アシストフック＆ティンセル', 'assist com tinsel'], ['アシストフック&ティンセル', 'assist com tinsel'],
   ['シングルアシスト', 'assist simples'], ['アシストフック', 'assist'], ['トレブルフック', 'garateia'],
+  ['※フックは付属しておりません', 'vendido sem anzóis'], ['段差ブレード', ' · assist duplo com blade'],
+  ['ブレード', 'blade'], ['・', ' · '],
   ['フロント', 'Frente'], ['リア', 'Traseira'], ['なし', 'sem anzol'], ['＃', '#'], ['：', ': '], ['/', ': '],
 ];
 export const traduzirAnzol = s => {
   let t = ANZOL.reduce((x, [a, b]) => x.split(a).join(b), s.normalize('NFKC'))
     .replace(/:(\S)/g, ': $1').replace(/,\s*Traseira/g, ' · Traseira').replace(/\s+Traseira/g, ' · Traseira')
-    .replace(/·\s*·/g, '·').replace(/([a-z])#/g, '$1 #').replace(/\s+/g, ' ').trim();
+    .replace(/·\s*·/g, '·').replace(/([a-z])#/g, '$1 #').replace(/^\s*·\s*/, '').replace(/\s+/g, ' ').trim();
   // algumas páginas omitem "フロント" no começo: "assist com tinsel #11 · Traseira: ..."
   if (/Traseira/.test(t) && !/^Frente/.test(t)) t = 'Frente: ' + t;
+  t = t.replace(/(Frente|Traseira)\s*(?!:)/g, '$1: ').replace(/·\s*·/g, '·').replace(/\s+/g, ' ');
   return t;
 };
 
@@ -44,18 +47,30 @@ function precos(txt = '') {
 function especificacoes(txt = '') {
   const t = txt.normalize('NFKC');
   const comp = new Map([...t.matchAll(/[\[【](?:TG)?(\d+(?:\.\d+)?)g[\]】]\s*(\d+(?:\.\d+)?)\s*mm/g)].map(x => [n(x[1]), n(x[2])]));
-  const pesosTxt = (t.match(/Weight\s+([\d.,g\s]+?)(?=\s+[A-Z][a-z]|$)/) || [])[1] || '';
+  const pesosTxt = (t.match(/Weight\s+([\d.,g\s/]+?)(?=\s+[A-Z][a-z]|$)/) || [])[1] || '';
   const pesos = [...pesosTxt.matchAll(/(\d+(?:\.\d+)?)\s*g/g)].map(x => n(x[1]));
   const anz = new Map();
   let geral = null;
-  const bloco = (t.match(/(?:Hook|Type)\s+(.*)$/) || [])[1];
-  if (bloco) {
+  // o bloco de anzóis vai até o próximo campo da ficha (Ring, Range...) ou até o fim
+  const FIM = /(?=\s+(?:Ring|Range|Material|Line|Color|Pieces|Type)\b|$)/.source;
+  const bloco = (t.match(new RegExp('Hook\\s+(.*?)' + FIM)) || t.match(new RegExp('Type\\s+(.*?)' + FIM.replace('|Type', ''))) || [])[1];
+  if (bloco && /#\s*\d+\s*\([^)]*\d\s*g/.test(bloco)) {
+    // "#12(10g), #8(15g, 20g), #7(26g)": o anzol vem antes dos pesos
+    for (const x of bloco.matchAll(/(#\s*\d+)\s*\(([^)]*)\)/g))
+      for (const w of x[2].matchAll(/(\d+(?:\.\d+)?)/g)) anz.set(n(w[1]), x[1].replace(/\s/g, ''));
+  } else if (bloco) {
     const partes = bloco.split(/[\[【]((?:TG)?[\d.,g\s]+)[\]】]/);
     if (partes.length === 1) geral = bloco.trim();
     for (let k = 1; k < partes.length; k += 2) {
       const txtAnz = partes[k + 1].replace(/^[,\s]+|[,\s]+$/g, '');
       for (const w of partes[k].matchAll(/(\d+(?:\.\d+)?)/g)) anz.set(n(w[1]), txtAnz);
     }
+  }
+  // medidas sem [peso]: "Length 59mm Weight 33g" ou "Length 50mm, 55mm, 65mm Weight 10g, 15g, 20g" (na mesma ordem)
+  if (!comp.size && pesos.length) {
+    const txtLen = (t.match(/Length\s+(.*?)(?=\s+Weight\b|$)/) || [])[1] || '';
+    const mm = [...txtLen.matchAll(/(\d+(?:\.\d+)?)\s*mm/g)].map(x => n(x[1]));
+    if (mm.length === pesos.length) pesos.forEach((w, k) => comp.set(w, mm[k]));
   }
   return { comp, pesos, anz, geral };
 }
@@ -76,6 +91,11 @@ export function montarVersoes(brutos, { url = null, fotosLocais = {} } = {}) {
   return brutos.map(b => {
     const pr = precos(b.p);
     const es = especificacoes(b.i);
+    // preço único sem peso ("¥1,045税込"): vale para todos os pesos da versão
+    if (!pr.size) {
+      const x = [...(b.p || '').normalize('NFKC').matchAll(/¥\s*([\d,]+)\s*(\(?税込)?/g)];
+      if (x.length === 1) for (const w of new Set([...es.pesos, ...es.comp.keys()])) pr.set(w, x[0][2] ? Math.round(n(x[0][1]) / 1.1) : n(x[0][1]));
+    }
     const pesos = [...new Set([...es.pesos, ...pr.keys(), ...es.comp.keys()])].sort((a, c) => a - c);
     const sizes = pesos.map(w => {
       const ja = es.anz.get(w) || es.geral;
@@ -86,7 +106,8 @@ export function montarVersoes(brutos, { url = null, fotosLocais = {} } = {}) {
     });
     const vistos = new Set();
     const colors = [];
-    for (const [txt, foto, marcas] of b.c) {
+    for (const [txt, foto0, marcas, novaCor] of b.c) {
+      const foto = /\.svg($|\?)/.test(foto0 || '') ? null : foto0; // selo, não foto
       const c = cor(txt);
       if (vistos.has(c.code || c.nameJa)) continue;
       vistos.add(c.code || c.nameJa);
@@ -97,7 +118,7 @@ export function montarVersoes(brutos, { url = null, fotosLocais = {} } = {}) {
         name: traduzirCor(c.nameJa),
         nameReviewed: false,
         tags,
-        isNew: false,
+        isNew: !!novaCor,
         weightsG: (c.weightsG.length ? c.weightsG : pesos).slice().sort((a, d) => a - d),
         image: fotosLocais[foto] || foto || null,
         sourceImage: foto || null,

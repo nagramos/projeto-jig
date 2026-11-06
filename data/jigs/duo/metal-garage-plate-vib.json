@@ -7,7 +7,44 @@
   "series": null,
   "category": "metal-jig",
   "status": "extracted",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 10,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 15,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 26,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [
     "PLATE-VIB",
     "Tachiuo Limited",
@@ -19,208 +56,365 @@
       "nameJa": "レッドヘッドホロ",
       "name": "Red Head Holo",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26,
+        50,
+        60
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0001.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0001.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0001.jpg",
+      "jan": []
     },
     {
       "code": "PHA0011",
       "nameJa": "マイワシ",
       "name": "Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0011.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0011.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0011.jpg",
+      "jan": []
     },
     {
       "code": "PHA0034",
       "nameJa": "サヨリ",
       "name": "サヨリ",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0034.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0034.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0034.jpg",
+      "jan": []
     },
     {
       "code": "PHA0087",
       "nameJa": "マズメイワシ",
       "name": "マズメSardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26,
+        50,
+        60
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0087.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0087.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0087.jpg",
+      "jan": []
     },
     {
       "code": "PHA0094",
       "nameJa": "チゴモリイワシ",
       "name": "チゴモリSardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0094.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0094.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0094.jpg",
+      "jan": []
     },
     {
       "code": "PHA0119",
       "nameJa": "ピンクイワシ",
       "name": "Pink Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26,
+        50,
+        60
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0119.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0119.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0119.jpg",
+      "jan": []
     },
     {
       "code": "PHA0278",
       "nameJa": "ブルーバックキャンディー",
-      "name": "Blue バックCandy ー",
+      "name": "Blue Back Candy ー",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0278.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0278.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0278.jpg",
+      "jan": []
     },
     {
       "code": "PHA0279",
       "nameJa": "ツレギスGB",
       "name": "ツレギスGB",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0279.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0279.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0279.jpg",
+      "jan": []
     },
     {
       "code": "PMA0027",
       "nameJa": "コノシロ",
       "name": "コノシロ",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PMA0027.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PMA0027.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PMA0027.jpg",
+      "jan": []
     },
     {
       "code": "PPA0026",
       "nameJa": "アカキン",
       "name": "Red-Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PPA0026.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PPA0026.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PPA0026.jpg",
+      "jan": []
     },
     {
       "code": "PPA0063",
       "nameJa": "ヒラメゴールド",
       "name": "ヒGlitter Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PPA0063.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PPA0063.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PPA0063.jpg",
+      "jan": []
     },
     {
       "code": "PPA0289",
       "nameJa": "チャートバックキャンディー",
-      "name": "Chartreuse バックCandy ー",
+      "name": "Chartreuse Back Candy ー",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PPA0289.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PPA0289.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PPA0289.jpg",
+      "jan": []
     },
     {
       "code": "PXA0471",
       "nameJa": "ピンクキャンディー",
       "name": "Pink Candy ー",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PXA0471.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PXA0471.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PXA0471.jpg",
+      "jan": []
     },
     {
       "code": "PXA0478",
       "nameJa": "グリーンゴールドキャンディー",
       "name": "Green Gold Candy ー",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/PXA0478.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PXA0478.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PXA0478.jpg",
+      "jan": []
     },
     {
       "code": "ACC0016",
       "nameJa": "マットピンク",
       "name": "Matte Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/ACC0016.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_ACC0016.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_ACC0016.jpg",
+      "jan": []
     },
     {
       "code": "ACC0028",
       "nameJa": "マットチャート",
       "name": "Matte Chartreuse",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        10,
+        15,
+        20,
+        26
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-vib/ACC0028.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_ACC0028.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_ACC0028.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0436",
+      "nameJa": "ムラサキピンクゼブラグロー",
+      "name": "ムラサキPink Zebra Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        26
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0436.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0436.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0594",
+      "nameJa": "スーパーグローピンクゼブラ",
+      "name": "スーパーGlow Pink Zebra",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        26
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0594.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0594.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0595",
+      "nameJa": "UVパープルグローテール",
+      "name": "UV Purple Glow Tail",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        26
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0595.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0595.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0596",
+      "nameJa": "UVパープルイワシグローテール",
+      "name": "UV Purple Sardine Glow Tail",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        20,
+        26
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0596.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0596.jpg",
+      "jan": []
+    },
+    {
+      "code": "PHA0055",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715138013/MG_VIBHEAVY_PHA0055.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715138013/MG_VIBHEAVY_PHA0055.jpg",
+      "jan": []
     }
   ],
   "images": {
@@ -282,7 +476,7 @@
     "importIds": [
       "duo-56"
     ],
-    "reader": "duo",
+    "reader": "versoes",
     "url": "https://www.duo-inc.co.jp/product/56",
     "fetchedAt": "2026-11-06",
     "reviewedAt": null
@@ -292,5 +486,518 @@
   "description": {
     "ja": "",
     "pt": ""
-  }
+  },
+  "versions": [
+    {
+      "id": "plate-vib",
+      "name": "PLATE-VIB",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_plate-vib.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_plate-vib.jpg",
+      "url": "https://www.duo-inc.co.jp/product/56",
+      "sizes": [
+        {
+          "weightG": 10,
+          "lengthMm": 50,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "#12",
+            "pt": "#12"
+          }
+        },
+        {
+          "weightG": 15,
+          "lengthMm": 55,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "#8",
+            "pt": "#8"
+          }
+        },
+        {
+          "weightG": 20,
+          "lengthMm": 65,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "#8",
+            "pt": "#8"
+          }
+        },
+        {
+          "weightG": 26,
+          "lengthMm": 72,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "#7",
+            "pt": "#7"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PHA0001",
+          "nameJa": "レッドヘッドホロ",
+          "name": "Red Head Holo",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0001.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0001.jpg"
+        },
+        {
+          "code": "PHA0011",
+          "nameJa": "マイワシ",
+          "name": "Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0011.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0011.jpg"
+        },
+        {
+          "code": "PHA0034",
+          "nameJa": "サヨリ",
+          "name": "サヨリ",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0034.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0034.jpg"
+        },
+        {
+          "code": "PHA0087",
+          "nameJa": "マズメイワシ",
+          "name": "マズメSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0087.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0087.jpg"
+        },
+        {
+          "code": "PHA0094",
+          "nameJa": "チゴモリイワシ",
+          "name": "チゴモリSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0094.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0094.jpg"
+        },
+        {
+          "code": "PHA0119",
+          "nameJa": "ピンクイワシ",
+          "name": "Pink Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0119.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0119.jpg"
+        },
+        {
+          "code": "PHA0278",
+          "nameJa": "ブルーバックキャンディー",
+          "name": "Blue Back Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0278.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0278.jpg"
+        },
+        {
+          "code": "PHA0279",
+          "nameJa": "ツレギスGB",
+          "name": "ツレギスGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PHA0279.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PHA0279.jpg"
+        },
+        {
+          "code": "PMA0027",
+          "nameJa": "コノシロ",
+          "name": "コノシロ",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PMA0027.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PMA0027.jpg"
+        },
+        {
+          "code": "PPA0026",
+          "nameJa": "アカキン",
+          "name": "Red-Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PPA0026.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PPA0026.jpg"
+        },
+        {
+          "code": "PPA0063",
+          "nameJa": "ヒラメゴールド",
+          "name": "ヒGlitter Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PPA0063.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PPA0063.jpg"
+        },
+        {
+          "code": "PPA0289",
+          "nameJa": "チャートバックキャンディー",
+          "name": "Chartreuse Back Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PPA0289.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PPA0289.jpg"
+        },
+        {
+          "code": "PXA0471",
+          "nameJa": "ピンクキャンディー",
+          "name": "Pink Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PXA0471.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PXA0471.jpg"
+        },
+        {
+          "code": "PXA0478",
+          "nameJa": "グリーンゴールドキャンディー",
+          "name": "Green Gold Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/PXA0478.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_PXA0478.jpg"
+        },
+        {
+          "code": "ACC0016",
+          "nameJa": "マットピンク",
+          "name": "Matte Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/ACC0016.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_ACC0016.jpg"
+        },
+        {
+          "code": "ACC0028",
+          "nameJa": "マットチャート",
+          "name": "Matte Chartreuse",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            10,
+            15,
+            20,
+            26
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-vib/ACC0028.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/03/MG_VIB_ACC0028.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Metal vib em placa, de 10 a 26 g, para vibração forte no recolhimento."
+      }
+    },
+    {
+      "id": "tachiuo-limited",
+      "name": "Tachiuo Limited",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/main_hook.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/main_hook.jpg",
+      "url": "https://www.duo-inc.co.jp/product/56",
+      "sizes": [
+        {
+          "weightG": 20,
+          "lengthMm": 65,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "#8",
+            "pt": "#8"
+          }
+        },
+        {
+          "weightG": 26,
+          "lengthMm": 72,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "#7",
+            "pt": "#7"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PPA0436",
+          "nameJa": "ムラサキピンクゼブラグロー",
+          "name": "ムラサキPink Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            26
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0436.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0436.jpg"
+        },
+        {
+          "code": "PPA0594",
+          "nameJa": "スーパーグローピンクゼブラ",
+          "name": "スーパーGlow Pink Zebra",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            26
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0594.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0594.jpg"
+        },
+        {
+          "code": "PPA0595",
+          "nameJa": "UVパープルグローテール",
+          "name": "UV Purple Glow Tail",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            26
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0595.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0595.jpg"
+        },
+        {
+          "code": "PPA0596",
+          "nameJa": "UVパープルイワシグローテール",
+          "name": "UV Purple Sardine Glow Tail",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            26
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0596.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/03/MG_PLATEVIB_tachi_PPA0596.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Cores especiais para peixe-espada (tachiuo) na Plate-Vib."
+      }
+    },
+    {
+      "id": "plate-vib-heavy",
+      "name": "PLATE-VIB HEAVY",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1715138117/MG_plate-vib_HEAVY_main.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1715138117/MG_plate-vib_HEAVY_main.jpg",
+      "url": "https://www.duo-inc.co.jp/product/56",
+      "sizes": [
+        {
+          "weightG": 50,
+          "lengthMm": 99,
+          "widthMm": null,
+          "priceJpy": 1000,
+          "hooks": {
+            "ja": "なし",
+            "pt": "sem anzol"
+          }
+        },
+        {
+          "weightG": 60,
+          "lengthMm": 103,
+          "widthMm": null,
+          "priceJpy": 1000,
+          "hooks": {
+            "ja": "なし",
+            "pt": "sem anzol"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PHA0001",
+          "nameJa": "レッドヘッドホロ",
+          "name": "Red Head Holo",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715137922/MG_VIBHEAVY_PHA0001.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715137922/MG_VIBHEAVY_PHA0001.jpg"
+        },
+        {
+          "code": "PHA0119",
+          "nameJa": "ピンクイワシ",
+          "name": "Pink Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715137938/MG_VIBHEAVY_PHA0119.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715137938/MG_VIBHEAVY_PHA0119.jpg"
+        },
+        {
+          "code": "PHA0087",
+          "nameJa": "マズメイワシ",
+          "name": "マズメSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715137946/MG_VIBHEAVY_PHA0087.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715137946/MG_VIBHEAVY_PHA0087.jpg"
+        },
+        {
+          "code": "PHA0055",
+          "nameJa": "グリーンゴールド",
+          "name": "Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715138013/MG_VIBHEAVY_PHA0055.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1715138013/MG_VIBHEAVY_PHA0055.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Versão pesada de 50 e 60 g, que afunda rápido. Vem sem anzóis."
+      }
+    }
+  ]
 }

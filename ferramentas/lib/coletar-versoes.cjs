@@ -10,7 +10,7 @@ const SITES = {
     versoes: '.u-valu .p-product-main-title-lineup__card-list a', // botões das versões
     nomeVersao: 'p',
     fotoVersao: '.c-grid-card__img > img',                        // foto da versão (não o selo NEW)
-    selo: '.c-badge__new',                                         // selo "NEW VARIATION"
+    selo: '.c-badge__new img[alt*="VARIATION" i]',                  // selo "NEW VARIATION" (não "NEW COLOR")
     cores: '.u-color .p-product-main-title-lineup__card-list a',   // cartões das cores
     preco: '.c-txt__price',
     tabela: '.c-table',
@@ -55,8 +55,9 @@ async function coletarVersoes(s) {
       novo: /NEW/i.test(nomeCard) || !!b?.querySelector(s.selo),
       c: [...document.querySelectorAll(s.cores)].map(a => [
         txt(a),
-        a.querySelector('img')?.src || null,
+        a.querySelector(s.fotoVersao)?.src || null, // a foto da cor (não o selo "NEW COLOR")
         [...a.querySelectorAll('.c-icon-color li')].map(l => (l.className.match(/c-icon-color__(\w+)/) || [])[1]).filter(Boolean).join(','),
+        !!a.querySelector('.c-badge li'),            // cor nova (selo NEW)
       ]),
     });
   }

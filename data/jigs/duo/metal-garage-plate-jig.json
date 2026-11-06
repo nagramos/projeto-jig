@@ -7,7 +7,38 @@
   "series": null,
   "category": "metal-jig",
   "status": "extracted",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 15,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 35,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [
     "PLATE-JIG",
     "CB"
@@ -18,208 +49,289 @@
       "nameJa": "レッドヘッドホロ",
       "name": "Red Head Holo",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0001.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0001.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0001.jpg",
+      "jan": []
     },
     {
       "code": "PHA0011",
       "nameJa": "マイワシ",
       "name": "Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0011.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0011.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0011.jpg",
+      "jan": []
     },
     {
       "code": "PHA0034",
       "nameJa": "サヨリ",
       "name": "サヨリ",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0034.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0034.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0034.jpg",
+      "jan": []
     },
     {
       "code": "PHA0087",
       "nameJa": "マズメイワシ",
       "name": "マズメSardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0087.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0087.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0087.jpg",
+      "jan": []
     },
     {
       "code": "PHA0094",
       "nameJa": "チゴモリイワシ",
       "name": "チゴモリSardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0094.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0094.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0094.jpg",
+      "jan": []
     },
     {
       "code": "PHA0119",
       "nameJa": "ピンクイワシ",
       "name": "Pink Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0119.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0119.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0119.jpg",
+      "jan": []
     },
     {
       "code": "PHA0278",
       "nameJa": "ブルーバックキャンディー",
-      "name": "Blue バックCandy ー",
+      "name": "Blue Back Candy ー",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0278.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0278.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0278.jpg",
+      "jan": []
     },
     {
       "code": "PHA0279",
       "nameJa": "ツレギスGB",
       "name": "ツレギスGB",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0279.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0279.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0279.jpg",
+      "jan": []
     },
     {
       "code": "PMA0027",
       "nameJa": "コノシロ",
       "name": "コノシロ",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PMA0027.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PMA0027.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PMA0027.jpg",
+      "jan": []
     },
     {
       "code": "PPA0026",
       "nameJa": "アカキン",
       "name": "Red-Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PPA0026.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PPA0026.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PPA0026.jpg",
+      "jan": []
     },
     {
       "code": "PPA0063",
       "nameJa": "ヒラメゴールド",
       "name": "ヒGlitter Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PPA0063.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PPA0063.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PPA0063.jpg",
+      "jan": []
     },
     {
       "code": "PPA0289",
       "nameJa": "チャートバックキャンディー",
-      "name": "Chartreuse バックCandy ー",
+      "name": "Chartreuse Back Candy ー",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PPA0289.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PPA0289.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PPA0289.jpg",
+      "jan": []
     },
     {
       "code": "PXA0471",
       "nameJa": "ピンクキャンディー",
       "name": "Pink Candy ー",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PXA0471.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PXA0471.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PXA0471.jpg",
+      "jan": []
     },
     {
       "code": "PXA0478",
       "nameJa": "グリーンゴールドキャンディー",
       "name": "Green Gold Candy ー",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/PXA0478.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PXA0478.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PXA0478.jpg",
+      "jan": []
     },
     {
       "code": "ACC0016",
       "nameJa": "マットピンク",
       "name": "Matte Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/ACC0016.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_ACC0016.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_ACC0016.jpg",
+      "jan": []
     },
     {
       "code": "ACC0028",
       "nameJa": "マットチャート",
       "name": "Matte Chartreuse",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        15,
+        20,
+        30,
+        35,
+        40
+      ],
       "image": "/images/jigs/duo/metal-garage-plate-jig/ACC0028.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_ACC0028.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_ACC0028.jpg",
+      "jan": []
     }
   ],
   "images": {
@@ -259,7 +371,7 @@
     "importIds": [
       "duo-58"
     ],
-    "reader": "duo",
+    "reader": "versoes",
     "url": "https://www.duo-inc.co.jp/product/58",
     "fetchedAt": "2026-11-06",
     "reviewedAt": null
@@ -269,5 +381,596 @@
   "description": {
     "ja": "[15g] ¥1,100 税込 [20g] ¥1,155 税込 [30g] ¥1,265 税込 [40g] ¥1,375 税込",
     "pt": ""
-  }
+  },
+  "versions": [
+    {
+      "id": "plate-jig",
+      "name": "PLATE-JIG",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/MG_plate-jig-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/MG_plate-jig-1.jpg",
+      "url": "https://www.duo-inc.co.jp/product/58",
+      "sizes": [
+        {
+          "weightG": 15,
+          "lengthMm": 60,
+          "widthMm": null,
+          "priceJpy": 1000,
+          "hooks": {
+            "ja": "#12",
+            "pt": "#12"
+          }
+        },
+        {
+          "weightG": 20,
+          "lengthMm": 65,
+          "widthMm": null,
+          "priceJpy": 1050,
+          "hooks": {
+            "ja": "#10",
+            "pt": "#10"
+          }
+        },
+        {
+          "weightG": 30,
+          "lengthMm": 70,
+          "widthMm": null,
+          "priceJpy": 1150,
+          "hooks": {
+            "ja": "#8",
+            "pt": "#8"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 80,
+          "widthMm": null,
+          "priceJpy": 1250,
+          "hooks": {
+            "ja": "#7",
+            "pt": "#7"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PHA0001",
+          "nameJa": "レッドヘッドホロ",
+          "name": "Red Head Holo",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0001.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0001.jpg"
+        },
+        {
+          "code": "PHA0011",
+          "nameJa": "マイワシ",
+          "name": "Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0011.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0011.jpg"
+        },
+        {
+          "code": "PHA0034",
+          "nameJa": "サヨリ",
+          "name": "サヨリ",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0034.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0034.jpg"
+        },
+        {
+          "code": "PHA0087",
+          "nameJa": "マズメイワシ",
+          "name": "マズメSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0087.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0087.jpg"
+        },
+        {
+          "code": "PHA0094",
+          "nameJa": "チゴモリイワシ",
+          "name": "チゴモリSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0094.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0094.jpg"
+        },
+        {
+          "code": "PHA0119",
+          "nameJa": "ピンクイワシ",
+          "name": "Pink Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0119.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0119.jpg"
+        },
+        {
+          "code": "PHA0278",
+          "nameJa": "ブルーバックキャンディー",
+          "name": "Blue Back Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0278.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0278.jpg"
+        },
+        {
+          "code": "PHA0279",
+          "nameJa": "ツレギスGB",
+          "name": "ツレギスGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PHA0279.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PHA0279.jpg"
+        },
+        {
+          "code": "PMA0027",
+          "nameJa": "コノシロ",
+          "name": "コノシロ",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PMA0027.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PMA0027.jpg"
+        },
+        {
+          "code": "PPA0026",
+          "nameJa": "アカキン",
+          "name": "Red-Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PPA0026.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PPA0026.jpg"
+        },
+        {
+          "code": "PPA0063",
+          "nameJa": "ヒラメゴールド",
+          "name": "ヒGlitter Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PPA0063.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PPA0063.jpg"
+        },
+        {
+          "code": "PPA0289",
+          "nameJa": "チャートバックキャンディー",
+          "name": "Chartreuse Back Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PPA0289.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PPA0289.jpg"
+        },
+        {
+          "code": "PXA0471",
+          "nameJa": "ピンクキャンディー",
+          "name": "Pink Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PXA0471.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PXA0471.jpg"
+        },
+        {
+          "code": "PXA0478",
+          "nameJa": "グリーンゴールドキャンディー",
+          "name": "Green Gold Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/PXA0478.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_PXA0478.jpg"
+        },
+        {
+          "code": "ACC0016",
+          "nameJa": "マットピンク",
+          "name": "Matte Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/ACC0016.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_ACC0016.jpg"
+        },
+        {
+          "code": "ACC0028",
+          "nameJa": "マットチャート",
+          "name": "Matte Chartreuse",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            15,
+            20,
+            30,
+            40
+          ],
+          "image": "/images/jigs/duo/metal-garage-plate-jig/ACC0028.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/METAL_GARAGE_JIG_ACC0028.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Jig em placa de 15 a 40 g, com um anzol traseiro."
+      }
+    },
+    {
+      "id": "cb",
+      "name": "CB",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/08/mg_CB_hook_gold.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/08/mg_CB_hook_gold.jpg",
+      "url": "https://www.duo-inc.co.jp/product/58",
+      "sizes": [
+        {
+          "weightG": 20,
+          "lengthMm": 80,
+          "widthMm": null,
+          "priceJpy": 1100,
+          "hooks": {
+            "ja": "フロント#11・リア#12",
+            "pt": "Frente: #11 · Traseira: #12"
+          }
+        },
+        {
+          "weightG": 30,
+          "lengthMm": 90,
+          "widthMm": null,
+          "priceJpy": 1200,
+          "hooks": {
+            "ja": "フロント#12・リア#13",
+            "pt": "Frente: #12 · Traseira: #13"
+          }
+        },
+        {
+          "weightG": 35,
+          "lengthMm": 95,
+          "widthMm": null,
+          "priceJpy": 1300,
+          "hooks": {
+            "ja": "フロント#13・リア#14",
+            "pt": "Frente: #13 · Traseira: #14"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PHA0001",
+          "nameJa": "レッドヘッドホロ",
+          "name": "Red Head Holo",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0001.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0001.jpg"
+        },
+        {
+          "code": "PHA0011",
+          "nameJa": "マイワシ",
+          "name": "Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0011.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0011.jpg"
+        },
+        {
+          "code": "PHA0034",
+          "nameJa": "サヨリ",
+          "name": "サヨリ",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0034-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0034-1.jpg"
+        },
+        {
+          "code": "PHA0087",
+          "nameJa": "マズメイワシ",
+          "name": "マズメSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0087-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0087-1.jpg"
+        },
+        {
+          "code": "PHA0119",
+          "nameJa": "ピンクイワシ",
+          "name": "Pink Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0119-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0119-1.jpg"
+        },
+        {
+          "code": "PHA0278",
+          "nameJa": "ブルーバックキャンディ",
+          "name": "Blue Back Candy",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0278-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0278-1.jpg"
+        },
+        {
+          "code": "PHA0279",
+          "nameJa": "ツレギス",
+          "name": "ツレギス",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0279-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PHA0279-1.jpg"
+        },
+        {
+          "code": "PMA0027",
+          "nameJa": "コノシロ",
+          "name": "コノシロ",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PMA0027-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PMA0027-1.jpg"
+        },
+        {
+          "code": "PPA0026",
+          "nameJa": "アカキン",
+          "name": "Red-Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PPA0026-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PPA0026-1.jpg"
+        },
+        {
+          "code": "PPA0063",
+          "nameJa": "ヒラメゴールド",
+          "name": "ヒGlitter Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PPA0063-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PPA0063-1.jpg"
+        },
+        {
+          "code": "PPA0289",
+          "nameJa": "チャートバックキャンディ",
+          "name": "Chartreuse Back Candy",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PPA0289.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PPA0289.jpg"
+        },
+        {
+          "code": "PXA0471",
+          "nameJa": "ピンクキャンディ",
+          "name": "Pink Candy",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PXA0471.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PXA0471.jpg"
+        },
+        {
+          "code": "PXA0478",
+          "nameJa": "グリーンゴールドキャンディ",
+          "name": "Green Gold Candy",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PXA0478.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_PXA0478.jpg"
+        },
+        {
+          "code": "ACC0016",
+          "nameJa": "マットピンク",
+          "name": "Matte Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_ACC0016.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_ACC0016.jpg"
+        },
+        {
+          "code": "ACC0028",
+          "nameJa": "マットチャート",
+          "name": "Matte Chartreuse",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            20,
+            30,
+            35
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_ACC0028.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2021/07/metalGarage_CB_ACC0028.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Versão CB, mais longa (80 a 95 mm), com anzol na frente e atrás."
+      }
+    }
+  ]
 }

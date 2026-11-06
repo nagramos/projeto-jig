@@ -7,62 +7,241 @@
   "series": null,
   "category": "metal-jig",
   "status": "extracted",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [
     "Slim TG MADAI",
     "TG MADAI"
   ],
   "colors": [
     {
-      "code": "PBA0520",
-      "nameJa": "ブルピン",
-      "name": "Blue-Pink",
+      "code": "PBA0512",
+      "nameJa": "UVグリーンゴールド",
+      "name": "UV Green Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         40,
         50,
         60
       ],
-      "jan": [],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0512-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0512-1.jpg",
+      "jan": []
+    },
+    {
+      "code": "PBA0516",
+      "nameJa": "UVレッドゴールド",
+      "name": "UV Red Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0516-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0516-1.jpg",
+      "jan": []
+    },
+    {
+      "code": "PBA0520",
+      "nameJa": "ブルピン",
+      "name": "Blue-Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
       "image": "/images/jigs/duo/drag-metal-tg-madai/PBA0520.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0520-1.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0520-1.jpg",
+      "jan": []
     },
     {
       "code": "PPA0510",
       "nameJa": "子イカグロー",
       "name": "子イカGlow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
       "weightsG": [
         40,
         50,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/duo/drag-metal-tg-madai/PPA0510.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0510-1.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0510-1.jpg",
+      "jan": []
     },
     {
       "code": "PPA0518",
       "nameJa": "シルバーグロー",
       "name": "Silver Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
       "weightsG": [
         40,
         50,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/duo/drag-metal-tg-madai/PPA0518.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0518-1.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0518-1.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0523",
+      "nameJa": "ピンクヘッドシルバー",
+      "name": "Pink Head Silver",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0523-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0523-1.jpg",
+      "jan": []
+    },
+    {
+      "code": "PCC0509",
+      "nameJa": "ピンクヘッドグロー",
+      "name": "Pink Head Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PCC0509-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PCC0509-1.jpg",
+      "jan": []
+    },
+    {
+      "code": "PCC0396",
+      "nameJa": "マットピンクグロー",
+      "name": "Matte Pink Glow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0396.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0396.jpg",
+      "jan": []
+    },
+    {
+      "code": "PCC0397",
+      "nameJa": "マットオレンジゴールド",
+      "name": "Matte Orange Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0397.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0397.jpg",
+      "jan": []
+    },
+    {
+      "code": "PCC0398",
+      "nameJa": "マットレッドゴールド",
+      "name": "Matte Red Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0398.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0398.jpg",
+      "jan": []
+    },
+    {
+      "code": "PCC0400",
+      "nameJa": "マットグリーンゴールド",
+      "name": "Matte Green Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0400.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0400.jpg",
+      "jan": []
+    },
+    {
+      "code": "PCC0403",
+      "nameJa": "マットチャートグリーン",
+      "name": "Matte Chartreuse Green",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0403.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0403.jpg",
+      "jan": []
     }
   ],
   "images": {
@@ -84,7 +263,7 @@
     "importIds": [
       "duo-43"
     ],
-    "reader": "duo",
+    "reader": "versoes",
     "url": "https://www.duo-inc.co.jp/product/43",
     "fetchedAt": "2026-11-06",
     "reviewedAt": null
@@ -94,5 +273,507 @@
   "description": {
     "ja": "[30g] ¥2,090 税込 [40g] ¥2,310 税込 [50g] ¥2,420 税込 [60g] ¥2,530 税込",
     "pt": ""
-  }
+  },
+  "versions": [
+    {
+      "id": "slim-tg-madai",
+      "name": "Slim TG MADAI",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0520-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0520-1.jpg",
+      "url": "https://www.duo-inc.co.jp/product/43",
+      "sizes": [
+        {
+          "weightG": 30,
+          "lengthMm": 55,
+          "widthMm": null,
+          "priceJpy": 1900,
+          "hooks": {
+            "ja": "#11段差ブレード",
+            "pt": "#11 · assist duplo com blade"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 60,
+          "widthMm": null,
+          "priceJpy": 2100,
+          "hooks": {
+            "ja": "#13段差ブレード",
+            "pt": "#13 · assist duplo com blade"
+          }
+        },
+        {
+          "weightG": 50,
+          "lengthMm": 65,
+          "widthMm": null,
+          "priceJpy": 2200,
+          "hooks": {
+            "ja": "#13段差ブレード",
+            "pt": "#13 · assist duplo com blade"
+          }
+        },
+        {
+          "weightG": 60,
+          "lengthMm": 70,
+          "widthMm": null,
+          "priceJpy": 2300,
+          "hooks": {
+            "ja": "#13段差ブレード",
+            "pt": "#13 · assist duplo com blade"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PBA0512",
+          "nameJa": "UVグリーンゴールド",
+          "name": "UV Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0512-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0512-1.jpg"
+        },
+        {
+          "code": "PBA0516",
+          "nameJa": "UVレッドゴールド",
+          "name": "UV Red Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0516-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0516-1.jpg"
+        },
+        {
+          "code": "PBA0520",
+          "nameJa": "ブルピン",
+          "name": "Blue-Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "/images/jigs/duo/drag-metal-tg-madai/PBA0520.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0520-1.jpg"
+        },
+        {
+          "code": "PPA0510",
+          "nameJa": "子イカグロー",
+          "name": "子イカGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "/images/jigs/duo/drag-metal-tg-madai/PPA0510.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0510-1.jpg"
+        },
+        {
+          "code": "PPA0518",
+          "nameJa": "シルバーグロー",
+          "name": "Silver Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "/images/jigs/duo/drag-metal-tg-madai/PPA0518.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0518-1.jpg"
+        },
+        {
+          "code": "PPA0523",
+          "nameJa": "ピンクヘッドシルバー",
+          "name": "Pink Head Silver",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0523-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0523-1.jpg"
+        },
+        {
+          "code": "PCC0509",
+          "nameJa": "ピンクヘッドグロー",
+          "name": "Pink Head Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PCC0509-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PCC0509-1.jpg"
+        },
+        {
+          "code": "PCC0396",
+          "nameJa": "マットピンクグロー",
+          "name": "Matte Pink Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0396.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0396.jpg"
+        },
+        {
+          "code": "PCC0397",
+          "nameJa": "マットオレンジゴールド",
+          "name": "Matte Orange Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0397.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0397.jpg"
+        },
+        {
+          "code": "PCC0398",
+          "nameJa": "マットレッドゴールド",
+          "name": "Matte Red Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0398.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0398.jpg"
+        },
+        {
+          "code": "PCC0400",
+          "nameJa": "マットグリーンゴールド",
+          "name": "Matte Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0400.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0400.jpg"
+        },
+        {
+          "code": "PCC0403",
+          "nameJa": "マットチャートグリーン",
+          "name": "Matte Chartreuse Green",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0403.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0403.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Tungstênio em corpo fino com cores para pargo (madai): afunda rápido mesmo com correnteza forte e tem silhueta pequena para quando o peixe come isca miúda. Cores holográficas para águas rasas e peixe ativo; foscas para quando o brilho espanta ou o pargo está comendo crustáceos."
+      }
+    },
+    {
+      "id": "tg-madai",
+      "name": "TG MADAI",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0520-1.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0520-1.jpg",
+      "url": "https://www.duo-inc.co.jp/product/43",
+      "sizes": [
+        {
+          "weightG": 30,
+          "lengthMm": 44,
+          "widthMm": null,
+          "priceJpy": 1900,
+          "hooks": {
+            "ja": "#11段差ブレード",
+            "pt": "#11 · assist duplo com blade"
+          }
+        },
+        {
+          "weightG": 40,
+          "lengthMm": 49,
+          "widthMm": null,
+          "priceJpy": 2100,
+          "hooks": {
+            "ja": "#13段差ブレード",
+            "pt": "#13 · assist duplo com blade"
+          }
+        },
+        {
+          "weightG": 50,
+          "lengthMm": 52,
+          "widthMm": null,
+          "priceJpy": 2200,
+          "hooks": {
+            "ja": "#13段差ブレード",
+            "pt": "#13 · assist duplo com blade"
+          }
+        },
+        {
+          "weightG": 60,
+          "lengthMm": 56,
+          "widthMm": null,
+          "priceJpy": 2300,
+          "hooks": {
+            "ja": "#13段差ブレード",
+            "pt": "#13 · assist duplo com blade"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PBA0512",
+          "nameJa": "UVグリーンゴールド",
+          "name": "UV Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0512-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0512-1.jpg"
+        },
+        {
+          "code": "PBA0516",
+          "nameJa": "UVレッドゴールド",
+          "name": "UV Red Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0516-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0516-1.jpg"
+        },
+        {
+          "code": "PBA0520",
+          "nameJa": "ブルピン",
+          "name": "Blue-Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "/images/jigs/duo/drag-metal-tg-madai/PBA0520.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PBA0520-1.jpg"
+        },
+        {
+          "code": "PPA0510",
+          "nameJa": "子イカグロー",
+          "name": "子イカGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "/images/jigs/duo/drag-metal-tg-madai/PPA0510.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0510-1.jpg"
+        },
+        {
+          "code": "PPA0518",
+          "nameJa": "シルバーグロー",
+          "name": "Silver Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "/images/jigs/duo/drag-metal-tg-madai/PPA0518.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0518-1.jpg"
+        },
+        {
+          "code": "PPA0523",
+          "nameJa": "ピンクヘッドシルバー",
+          "name": "Pink Head Silver",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0523-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PPA0523-1.jpg"
+        },
+        {
+          "code": "PCC0509",
+          "nameJa": "ピンクヘッドグロー",
+          "name": "Pink Head Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PCC0509-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/drag_metal_slim_TG_madai_PCC0509-1.jpg"
+        },
+        {
+          "code": "PCC0396",
+          "nameJa": "マットピンクグロー",
+          "name": "Matte Pink Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0396.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0396.jpg"
+        },
+        {
+          "code": "PCC0397",
+          "nameJa": "マットオレンジゴールド",
+          "name": "Matte Orange Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0397.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0397.jpg"
+        },
+        {
+          "code": "PCC0398",
+          "nameJa": "マットレッドゴールド",
+          "name": "Matte Red Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0398.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0398.jpg"
+        },
+        {
+          "code": "PCC0400",
+          "nameJa": "マットグリーンゴールド",
+          "name": "Matte Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0400.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0400.jpg"
+        },
+        {
+          "code": "PCC0403",
+          "nameJa": "マットチャートグリーン",
+          "name": "Matte Chartreuse Green",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            30,
+            40,
+            50,
+            60
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0403.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/03/DMC_SLIM_TG60_PCC0403.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Corpo de tungstênio ainda mais curto (44 a 56 mm) com as mesmas cores para pargo. A DUO mostra uma única lista de cores para os dois corpos; as fotos são da versão Slim."
+      }
+    }
+  ]
 }

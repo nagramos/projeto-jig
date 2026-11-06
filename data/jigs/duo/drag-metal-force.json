@@ -7,7 +7,80 @@
   "series": null,
   "category": "metal-jig",
   "status": "extracted",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 85,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 105,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 125,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 155,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 185,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [
     "Force",
     "SEMI LONG"
@@ -18,117 +91,281 @@
       "nameJa": "トロピカルGZ",
       "name": "トロピカルGZ",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80,
+        85,
+        100,
+        105,
+        120,
+        125,
+        150,
+        155,
+        185,
+        200,
+        250
+      ],
       "image": "/images/jigs/duo/drag-metal-force/PHA0828.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1743127026/DM_Force_PHA0828.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1743127026/DM_Force_PHA0828.jpg",
+      "jan": []
     },
     {
       "code": "PKA0829",
       "nameJa": "UVシークレットベイト",
       "name": "UVシークレットBait",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "uv"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80,
+        85,
+        100,
+        105,
+        120,
+        125,
+        150,
+        155,
+        185,
+        200,
+        250
+      ],
       "image": "/images/jigs/duo/drag-metal-force/PKA0829.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1743127082/DM_Force_PKA0829.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1743127082/DM_Force_PKA0829.jpg",
+      "jan": []
     },
     {
       "code": "PBA0512",
       "nameJa": "UVグリーンゴールド",
       "name": "UV Green Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80,
+        85,
+        100,
+        105,
+        120,
+        125,
+        150,
+        155,
+        185,
+        200,
+        250
+      ],
       "image": "/images/jigs/duo/drag-metal-force/PBA0512.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PBA0512.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PBA0512.jpg",
+      "jan": []
     },
     {
       "code": "PBA0516",
       "nameJa": "UVレッドゴールド",
       "name": "UV Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80,
+        85,
+        100,
+        105,
+        120,
+        125,
+        150,
+        155,
+        185,
+        200,
+        250
+      ],
       "image": "/images/jigs/duo/drag-metal-force/PBA0516.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PBA0516.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PBA0516.jpg",
+      "jan": []
     },
     {
       "code": "PBA0520",
       "nameJa": "ブルピン",
       "name": "Blue-Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80,
+        85,
+        100,
+        105,
+        120,
+        125,
+        150,
+        155,
+        185,
+        200,
+        250
+      ],
       "image": "/images/jigs/duo/drag-metal-force/PBA0520.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PBA0520.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PBA0520.jpg",
+      "jan": []
     },
     {
       "code": "PPA0510",
       "nameJa": "子イカグロー",
       "name": "子イカGlow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80,
+        85,
+        100,
+        105,
+        120,
+        125,
+        150,
+        155,
+        185,
+        200,
+        250
+      ],
       "image": "/images/jigs/duo/drag-metal-force/PPA0510.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PPA0510.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PPA0510.jpg",
+      "jan": []
     },
     {
       "code": "PPA0518",
       "nameJa": "シルバーグロー",
       "name": "Silver Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
       "image": "/images/jigs/duo/drag-metal-force/PPA0518.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PPA0518.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PPA0518.jpg",
+      "jan": []
     },
     {
       "code": "PPA0523",
       "nameJa": "ピンクヘッドシルバー",
       "name": "Pink Head Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
       "image": "/images/jigs/duo/drag-metal-force/PPA0523.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PPA0523.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PPA0523.jpg",
+      "jan": []
     },
     {
       "code": "PCC0509",
       "nameJa": "ピンクヘッドグロー",
       "name": "Pink Head Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
       "image": "/images/jigs/duo/drag-metal-force/PCC0509.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PCC0439.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PCC0439.jpg",
+      "jan": []
+    },
+    {
+      "code": "PBA0599",
+      "nameJa": "UVシルバーGB",
+      "name": "UV Silver GB",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        85,
+        105,
+        125,
+        155,
+        185,
+        200,
+        250
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PBA0599.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PBA0599.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0598",
+      "nameJa": "シルバーグローゼブラ",
+      "name": "Silver Glow Zebra",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        85,
+        105,
+        125,
+        155,
+        185,
+        200,
+        250
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PPA0598.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PPA0598.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0600",
+      "nameJa": "WピンクシルバーGZ",
+      "name": "WPink Silver GZ",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        85,
+        105,
+        125,
+        155,
+        185,
+        200,
+        250
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PPA0600.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PPA0600.jpg",
+      "jan": []
     }
   ],
   "images": {
@@ -182,7 +419,7 @@
     "importIds": [
       "duo-44"
     ],
-    "reader": "duo",
+    "reader": "versoes",
     "url": "https://www.duo-inc.co.jp/product/44",
     "fetchedAt": "2026-11-06",
     "reviewedAt": null
@@ -192,5 +429,497 @@
   "description": {
     "ja": "[60g] ¥1,375 税込 [80g] ¥1,485 税込 [100g] ¥1,595 税込 [120g] ¥1,705 税込 [150g] ¥1,815 税込",
     "pt": ""
-  }
+  },
+  "versions": [
+    {
+      "id": "force",
+      "name": "Force",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1743132112/DM_Force_main.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1743132112/DM_Force_main.jpg",
+      "url": "https://www.duo-inc.co.jp/product/44",
+      "sizes": [
+        {
+          "weightG": 60,
+          "lengthMm": 70,
+          "widthMm": null,
+          "priceJpy": 1250,
+          "hooks": null
+        },
+        {
+          "weightG": 80,
+          "lengthMm": 80,
+          "widthMm": null,
+          "priceJpy": 1350,
+          "hooks": null
+        },
+        {
+          "weightG": 100,
+          "lengthMm": 85,
+          "widthMm": null,
+          "priceJpy": 1450,
+          "hooks": null
+        },
+        {
+          "weightG": 120,
+          "lengthMm": 90,
+          "widthMm": null,
+          "priceJpy": 1550,
+          "hooks": null
+        },
+        {
+          "weightG": 150,
+          "lengthMm": 97,
+          "widthMm": null,
+          "priceJpy": 1650,
+          "hooks": null
+        }
+      ],
+      "colors": [
+        {
+          "code": "PHA0828",
+          "nameJa": "トロピカルGZ",
+          "name": "トロピカルGZ",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80,
+            100,
+            120,
+            150
+          ],
+          "image": "/images/jigs/duo/drag-metal-force/PHA0828.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1743127026/DM_Force_PHA0828.jpg"
+        },
+        {
+          "code": "PKA0829",
+          "nameJa": "UVシークレットベイト",
+          "name": "UVシークレットBait",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80,
+            100,
+            120,
+            150
+          ],
+          "image": "/images/jigs/duo/drag-metal-force/PKA0829.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1743127082/DM_Force_PKA0829.jpg"
+        },
+        {
+          "code": "PBA0512",
+          "nameJa": "UVグリーンゴールド",
+          "name": "UV Green Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80,
+            100,
+            120,
+            150
+          ],
+          "image": "/images/jigs/duo/drag-metal-force/PBA0512.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PBA0512.jpg"
+        },
+        {
+          "code": "PBA0516",
+          "nameJa": "UVレッドゴールド",
+          "name": "UV Red Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80,
+            100,
+            120,
+            150
+          ],
+          "image": "/images/jigs/duo/drag-metal-force/PBA0516.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PBA0516.jpg"
+        },
+        {
+          "code": "PBA0520",
+          "nameJa": "ブルピン",
+          "name": "Blue-Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80,
+            100,
+            120,
+            150
+          ],
+          "image": "/images/jigs/duo/drag-metal-force/PBA0520.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PBA0520.jpg"
+        },
+        {
+          "code": "PPA0510",
+          "nameJa": "子イカグロー",
+          "name": "子イカGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80,
+            100,
+            120,
+            150
+          ],
+          "image": "/images/jigs/duo/drag-metal-force/PPA0510.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PPA0510.jpg"
+        },
+        {
+          "code": "PPA0518",
+          "nameJa": "シルバーグロー",
+          "name": "Silver Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80,
+            100,
+            120,
+            150
+          ],
+          "image": "/images/jigs/duo/drag-metal-force/PPA0518.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PPA0518.jpg"
+        },
+        {
+          "code": "PPA0523",
+          "nameJa": "ピンクヘッドシルバー",
+          "name": "Pink Head Silver",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80,
+            100,
+            120,
+            150
+          ],
+          "image": "/images/jigs/duo/drag-metal-force/PPA0523.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PPA0523.jpg"
+        },
+        {
+          "code": "PCC0509",
+          "nameJa": "ピンクヘッドグロー",
+          "name": "Pink Head Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80,
+            100,
+            120,
+            150
+          ],
+          "image": "/images/jigs/duo/drag-metal-force/PCC0509.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/04/drag_metal_force_PCC0439.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Jig de 60 a 150 g para pesca embarcada em fundo e correnteza forte."
+      }
+    },
+    {
+      "id": "semi-long",
+      "name": "SEMI LONG",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1743132135/DM_force_long_main.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1743132135/DM_force_long_main.jpg",
+      "url": "https://www.duo-inc.co.jp/product/44",
+      "sizes": [
+        {
+          "weightG": 85,
+          "lengthMm": 114,
+          "widthMm": null,
+          "priceJpy": 1350,
+          "hooks": {
+            "ja": "※フックは付属しておりません",
+            "pt": "vendido sem anzóis"
+          }
+        },
+        {
+          "weightG": 105,
+          "lengthMm": 122,
+          "widthMm": null,
+          "priceJpy": 1450,
+          "hooks": {
+            "ja": "※フックは付属しておりません",
+            "pt": "vendido sem anzóis"
+          }
+        },
+        {
+          "weightG": 125,
+          "lengthMm": 130,
+          "widthMm": null,
+          "priceJpy": 1550,
+          "hooks": {
+            "ja": "※フックは付属しておりません",
+            "pt": "vendido sem anzóis"
+          }
+        },
+        {
+          "weightG": 155,
+          "lengthMm": 140,
+          "widthMm": null,
+          "priceJpy": 1650,
+          "hooks": {
+            "ja": "※フックは付属しておりません",
+            "pt": "vendido sem anzóis"
+          }
+        },
+        {
+          "weightG": 185,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": 1850,
+          "hooks": {
+            "ja": "※フックは付属しておりません",
+            "pt": "vendido sem anzóis"
+          }
+        },
+        {
+          "weightG": 200,
+          "lengthMm": 152,
+          "widthMm": null,
+          "priceJpy": 1950,
+          "hooks": {
+            "ja": "※フックは付属しておりません",
+            "pt": "vendido sem anzóis"
+          }
+        },
+        {
+          "weightG": 250,
+          "lengthMm": 164,
+          "widthMm": null,
+          "priceJpy": 2150,
+          "hooks": {
+            "ja": "※フックは付属しておりません",
+            "pt": "vendido sem anzóis"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PHA0828",
+          "nameJa": "トロピカルGZ",
+          "name": "トロピカルGZ",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            85,
+            105,
+            125,
+            155,
+            185,
+            200,
+            250
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1743127212/DM_force_long_PHA0828.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1743127212/DM_force_long_PHA0828.jpg"
+        },
+        {
+          "code": "PKA0829",
+          "nameJa": "UVシークレットベイト",
+          "name": "UVシークレットBait",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            85,
+            105,
+            125,
+            155,
+            185,
+            200,
+            250
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1743127246/DM_force_long_PKA0829.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1743127246/DM_force_long_PKA0829.jpg"
+        },
+        {
+          "code": "PBA0512",
+          "nameJa": "UVグリーンゴールド",
+          "name": "UV Green Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            85,
+            105,
+            125,
+            155,
+            185,
+            200,
+            250
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PBA0512.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PBA0512.jpg"
+        },
+        {
+          "code": "PBA0516",
+          "nameJa": "UVレッドゴールド",
+          "name": "UV Red Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            85,
+            105,
+            125,
+            155,
+            185,
+            200,
+            250
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PBA0516.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PBA0516.jpg"
+        },
+        {
+          "code": "PBA0520",
+          "nameJa": "ブルピン",
+          "name": "Blue-Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            85,
+            105,
+            125,
+            155,
+            185,
+            200,
+            250
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PBA0520.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PBA0520.jpg"
+        },
+        {
+          "code": "PBA0599",
+          "nameJa": "UVシルバーGB",
+          "name": "UV Silver GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            85,
+            105,
+            125,
+            155,
+            185,
+            200,
+            250
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PBA0599.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PBA0599.jpg"
+        },
+        {
+          "code": "PPA0510",
+          "nameJa": "子イカグロー",
+          "name": "子イカGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            85,
+            105,
+            125,
+            155,
+            185,
+            200,
+            250
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PPA0510.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PPA0510.jpg"
+        },
+        {
+          "code": "PPA0598",
+          "nameJa": "シルバーグローゼブラ",
+          "name": "Silver Glow Zebra",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            85,
+            105,
+            125,
+            155,
+            185,
+            200,
+            250
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PPA0598.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PPA0598.jpg"
+        },
+        {
+          "code": "PPA0600",
+          "nameJa": "WピンクシルバーGZ",
+          "name": "WPink Silver GZ",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            85,
+            105,
+            125,
+            155,
+            185,
+            200,
+            250
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PPA0600.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/04/DM_force_long_PPA0600.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Corpo semilongo de 85 a 250 g. Vem sem anzóis."
+      }
+    }
+  ]
 }

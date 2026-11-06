@@ -7,15 +7,58 @@
   "series": null,
   "category": "metal-jig",
   "status": "extracted",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 22,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 24,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 32,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 33,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 36,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 38,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [
-    "32.0",
-    "40.0",
+    "iTMB33",
+    "32",
+    "40",
     "Z24",
     "Z36",
     "iT38",
-    "MB22",
-    "iTMB33"
+    "MB22"
   ],
   "colors": [
     {
@@ -23,156 +66,754 @@
       "nameJa": "ヒラメゴールドPB",
       "name": "ヒGlitter Gold PB",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        33,
+        38
+      ],
       "image": "/images/jigs/duo/beach-walker-flipper/GPA0540.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999846/FPiTMB33_GPA0540.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999846/FPiTMB33_GPA0540.jpg",
+      "jan": []
     },
     {
       "code": "GPA0698",
       "nameJa": "シャインキウイグロー",
       "name": "シャインキウイGlow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        33,
+        38
+      ],
       "image": "/images/jigs/duo/beach-walker-flipper/GPA0698.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999892/FPiTMB33_GPA0698.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999892/FPiTMB33_GPA0698.jpg",
+      "jan": []
     },
     {
       "code": "GPA0813",
       "nameJa": "ゴールドピンクヘッドOB",
       "name": "Gold Pink Head OB",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        22,
+        24,
+        32,
+        33,
+        36,
+        38,
+        40
+      ],
       "image": "/images/jigs/duo/beach-walker-flipper/GPA0813.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999924/FPiTMB33_GPA0813.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999924/FPiTMB33_GPA0813.jpg",
+      "jan": []
     },
     {
       "code": "GPA0920",
       "nameJa": "ゴールデンベイトGB",
       "name": "ゴールデンBait GB",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        22,
+        24,
+        32,
+        33,
+        36,
+        38,
+        40
+      ],
       "image": "/images/jigs/duo/beach-walker-flipper/GPA0920.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999955/FPiTMB33_GPA0920.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999955/FPiTMB33_GPA0920.jpg",
+      "jan": []
     },
     {
       "code": "PSA0803",
       "nameJa": "ギラマズメイワシ",
       "name": "ギラマズメSardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        22,
+        24,
+        32,
+        33,
+        36,
+        38,
+        40
+      ],
       "image": "/images/jigs/duo/beach-walker-flipper/PSA0803.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999981/FPiTMB33_PSA0803.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999981/FPiTMB33_PSA0803.jpg",
+      "jan": []
     },
     {
       "code": "GYA0636",
       "nameJa": "UV堀田エメラルドGB",
       "name": "UV堀田エメラルドGB",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow",
+        "uv"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        33,
+        38
+      ],
       "image": "/images/jigs/duo/beach-walker-flipper/GYA0636.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000017/FPiTMB33_GYA0636.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000017/FPiTMB33_GYA0636.jpg",
+      "jan": []
     },
     {
       "code": "GYA0730",
       "nameJa": "UVヒラメピンク",
       "name": "UVヒGlitter Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "uv"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        33,
+        38
+      ],
       "image": "/images/jigs/duo/beach-walker-flipper/GYA0730.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000059/FPiTMB33_GYA0730.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000059/FPiTMB33_GYA0730.jpg",
+      "jan": []
     },
     {
       "code": "GYA0811",
       "nameJa": "フェイクベイト",
       "name": "フェイクBait",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        22,
+        24,
+        32,
+        33,
+        36,
+        38,
+        40
+      ],
       "image": "/images/jigs/duo/beach-walker-flipper/GYA0811.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000106/FPiTMB33_GYA0811.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000106/FPiTMB33_GYA0811.jpg",
+      "jan": []
     },
     {
       "code": "GYA0921",
       "nameJa": "ピンクシャイニーブルーGB",
       "name": "Pink シャイニーBlue GB",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        22,
+        24,
+        32,
+        33,
+        36,
+        38,
+        40
+      ],
       "image": "/images/jigs/duo/beach-walker-flipper/GYA0921.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000135/FPiTMB33_GYA0921.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000135/FPiTMB33_GYA0921.jpg",
+      "jan": []
     },
     {
       "code": "PCC0543",
       "nameJa": "マットピンクグロー",
       "name": "Matte Pink Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        33,
+        38
+      ],
       "image": "/images/jigs/duo/beach-walker-flipper/PCC0543.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000172/FPiTMB33_PCC0543.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000172/FPiTMB33_PCC0543.jpg",
+      "jan": []
     },
     {
       "code": "PCC0825",
       "nameJa": "ブルピンゴールド",
       "name": "Blue-Pink Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        33,
+        38
+      ],
       "image": "/images/jigs/duo/beach-walker-flipper/PCC0825.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000215/FPiTMB33_PCC0825.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000215/FPiTMB33_PCC0825.jpg",
+      "jan": []
     },
     {
       "code": "PCC0826",
       "nameJa": "バナナOB",
       "name": "バナナOB",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        33,
+        38
+      ],
       "image": "/images/jigs/duo/beach-walker-flipper/PCC0826.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000247/FPiTMB33_PCC0826.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000247/FPiTMB33_PCC0826.jpg",
+      "jan": []
+    },
+    {
+      "code": "GPA1007",
+      "nameJa": "UVデイタイムミント",
+      "name": "UVデイタイムミント",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": true,
+      "weightsG": [
+        32,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800393/F32_GPA1007.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800393/F32_GPA1007.jpg",
+      "jan": []
+    },
+    {
+      "code": "GHA1008",
+      "nameJa": "メロメロメロン",
+      "name": "メロメロメロン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": true,
+      "weightsG": [
+        32,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800429/F32_GHA1008.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800429/F32_GHA1008.jpg",
+      "jan": []
+    },
+    {
+      "code": "GBA1009",
+      "nameJa": "UVサクラグロー",
+      "name": "UVサクラGlow",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": true,
+      "weightsG": [
+        32,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800484/F32_GBA1009.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800484/F32_GBA1009.jpg",
+      "jan": []
+    },
+    {
+      "code": "GSA0882",
+      "nameJa": "UVギラピンクイワシ",
+      "name": "UVギラPink Sardine",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        22,
+        32,
+        38
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308778/FP32_GSA0882.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308778/FP32_GSA0882.jpg",
+      "jan": []
+    },
+    {
+      "code": "GSA0883",
+      "nameJa": "UVギラオレンジイワシ",
+      "name": "UVギラOrange Sardine",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        22,
+        32,
+        38
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308810/FP32_GSA0883.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308810/FP32_GSA0883.jpg",
+      "jan": []
+    },
+    {
+      "code": "GSA0884",
+      "nameJa": "UVギラメロンイワシ",
+      "name": "UVギGlitter ロンSardine",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        22,
+        32,
+        38
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308845/FP32_GSA0884.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308845/FP32_GSA0884.jpg",
+      "jan": []
+    },
+    {
+      "code": "GSA0885",
+      "nameJa": "UVギラブルーイワシ",
+      "name": "UVギラBlue Sardine",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        22,
+        32,
+        38
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308883/FP32_GSA0885.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308883/FP32_GSA0885.jpg",
+      "jan": []
+    },
+    {
+      "code": "PCC0810",
+      "nameJa": "UVLGピンクイワシGB",
+      "name": "UVLGPink Sardine GB",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        22,
+        24,
+        32,
+        36,
+        38,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050084/FP32_PCC0810.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050084/FP32_PCC0810.jpg",
+      "jan": []
+    },
+    {
+      "code": "GPA0270",
+      "nameJa": "ヒラメピンク キャンディー",
+      "name": "ヒGlitter Pink Candy ー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        22,
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_GPA0270.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_GPA0270.jpg",
+      "jan": []
+    },
+    {
+      "code": "GPA0546",
+      "nameJa": "ピーチグロー",
+      "name": "ピーチGlow",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        22,
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/flipper_32g_40g_GPA0546.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/flipper_32g_40g_GPA0546.jpg",
+      "jan": []
+    },
+    {
+      "code": "GPA0733",
+      "nameJa": "UVエメラルドRT",
+      "name": "UVエメラルドRT",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        22,
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP32_GPA0733.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP32_GPA0733.jpg",
+      "jan": []
+    },
+    {
+      "code": "GPA0734",
+      "nameJa": "UV琥珀WグローRT",
+      "name": "UV琥珀WGlow RT",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP32_GPA0734.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP32_GPA0734.jpg",
+      "jan": []
+    },
+    {
+      "code": "GQA0063",
+      "nameJa": "ヒラメゴールド",
+      "name": "ヒGlitter Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        22,
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0063.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0063.jpg",
+      "jan": []
+    },
+    {
+      "code": "GQA0242",
+      "nameJa": "ピンクゴールドOB",
+      "name": "Pink Gold OB",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        22,
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0242.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0242.jpg",
+      "jan": []
+    },
+    {
+      "code": "GQA0280",
+      "nameJa": "ヒラメピンクII",
+      "name": "ヒGlitter Pink II",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        22,
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0280.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0280.jpg",
+      "jan": []
+    },
+    {
+      "code": "GYA0582",
+      "nameJa": "カタボシイワシ",
+      "name": "カタボシSardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        22,
+        32,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_Flipper32_GYA0582.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_Flipper32_GYA0582.jpg",
+      "jan": []
+    },
+    {
+      "code": "GYA0592",
+      "nameJa": "UVスパークルキスGR",
+      "name": "UVスパークルキスGR",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_GYA0592.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_GYA0592.jpg",
+      "jan": []
+    },
+    {
+      "code": "GYA0706",
+      "nameJa": "UVブルピンゴールド",
+      "name": "UV Blue-Pink Gold",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        22,
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_GYA0706.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_GYA0706.jpg",
+      "jan": []
+    },
+    {
+      "code": "GYA0732",
+      "nameJa": "UVサンライズGB",
+      "name": "UVサンライズGB",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        22,
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP32_GYA0732.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP32_GYA0732.jpg",
+      "jan": []
+    },
+    {
+      "code": "ACC0016",
+      "nameJa": "マットピンク",
+      "name": "Matte Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        22,
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0016.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0016.jpg",
+      "jan": []
+    },
+    {
+      "code": "ACC0028",
+      "nameJa": "マットチャート",
+      "name": "Matte Chartreuse",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        22,
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0028.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0028.jpg",
+      "jan": []
+    },
+    {
+      "code": "ACC0672",
+      "nameJa": "マットチャートピンクOB",
+      "name": "Matte Chartreuse Pink OB",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        22,
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_ACC0672.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_ACC0672.jpg",
+      "jan": []
+    },
+    {
+      "code": "ACC0673",
+      "nameJa": "マットグラデスノーGB",
+      "name": "Matte グラデスノーGB",
+      "nameReviewed": false,
+      "tags": [
+        "glow"
+      ],
+      "isNew": false,
+      "weightsG": [
+        24,
+        32,
+        36,
+        40
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_ACC0673.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_ACC0673.jpg",
+      "jan": []
+    },
+    {
+      "code": "GPA0081",
+      "nameJa": "デイフラッシャー",
+      "name": "デイフラッシャー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        24,
+        36
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIPPER_GPA0081.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIPPER_GPA0081.jpg",
+      "jan": []
+    },
+    {
+      "code": "PCC0823",
+      "nameJa": "デイフラッシャーII",
+      "name": "デイフラッシャーII",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        38
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740963059/iT38_PCC0823.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740963059/iT38_PCC0823.jpg",
+      "jan": []
+    },
+    {
+      "code": "GPA0662",
+      "nameJa": "UVスパークルキスGRII",
+      "name": "UVスパークルキスGRII",
+      "nameReviewed": false,
+      "tags": [
+        "glow",
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        38
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_GPA0662.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_GPA0662.jpg",
+      "jan": []
+    },
+    {
+      "code": "GYA0731",
+      "nameJa": "UVピンクゴールドOB",
+      "name": "UV Pink Gold OB",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        38
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1788836904/FLPIT_GYA0731.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1788836904/FLPIT_GYA0731.jpg",
+      "jan": []
+    },
+    {
+      "code": "GPAZ602",
+      "nameJa": "UV原田ネオンピンクキャンディー",
+      "name": "UV原田ネオンPink Candy ー",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        22
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769668079/MB22_GPAZ602.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769668079/MB22_GPAZ602.jpg",
+      "jan": []
+    },
+    {
+      "code": "GPAZ603",
+      "nameJa": "UV飯島マズメオレンジ",
+      "name": "UV飯島マズメOrange",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        22
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769668137/MB22_GPAZ603.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769668137/MB22_GPAZ603.jpg",
+      "jan": []
+    },
+    {
+      "code": "GOAZ604",
+      "nameJa": "UV高木キラゴールドピンク",
+      "name": "UV高木キラGold Pink",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        22
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769668186/MB22_GOAZ604.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769668186/MB22_GOAZ604.jpg",
+      "jan": []
     }
   ],
   "images": {
@@ -224,7 +865,7 @@
     "importIds": [
       "duo-82"
     ],
-    "reader": "duo",
+    "reader": "versoes",
     "url": "https://www.duo-inc.co.jp/product/82",
     "fetchedAt": "2026-11-06",
     "reviewedAt": null
@@ -234,5 +875,2343 @@
   "description": {
     "ja": "",
     "pt": ""
-  }
+  },
+  "versions": [
+    {
+      "id": "itmb33",
+      "name": "iTMB33",
+      "nameJa": null,
+      "isNew": true,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1785999758/iTMB33_main.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1785999758/iTMB33_main.jpg",
+      "url": "https://www.duo-inc.co.jp/product/82",
+      "sizes": [
+        {
+          "weightG": 33,
+          "lengthMm": 59,
+          "widthMm": null,
+          "priceJpy": 2100,
+          "hooks": {
+            "ja": "フロント#7・リア ブレード#6",
+            "pt": "Frente: #7 · Traseira: blade #6"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "GPA0540",
+          "nameJa": "ヒラメゴールドPB",
+          "name": "ヒGlitter Gold PB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            33
+          ],
+          "image": "/images/jigs/duo/beach-walker-flipper/GPA0540.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999846/FPiTMB33_GPA0540.jpg"
+        },
+        {
+          "code": "GPA0698",
+          "nameJa": "シャインキウイグロー",
+          "name": "シャインキウイGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            33
+          ],
+          "image": "/images/jigs/duo/beach-walker-flipper/GPA0698.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999892/FPiTMB33_GPA0698.jpg"
+        },
+        {
+          "code": "GPA0813",
+          "nameJa": "ゴールドピンクヘッドOB",
+          "name": "Gold Pink Head OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            33
+          ],
+          "image": "/images/jigs/duo/beach-walker-flipper/GPA0813.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999924/FPiTMB33_GPA0813.jpg"
+        },
+        {
+          "code": "GPA0920",
+          "nameJa": "ゴールデンベイトGB",
+          "name": "ゴールデンBait GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            33
+          ],
+          "image": "/images/jigs/duo/beach-walker-flipper/GPA0920.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999955/FPiTMB33_GPA0920.jpg"
+        },
+        {
+          "code": "PSA0803",
+          "nameJa": "ギラマズメイワシ",
+          "name": "ギラマズメSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            33
+          ],
+          "image": "/images/jigs/duo/beach-walker-flipper/PSA0803.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1785999981/FPiTMB33_PSA0803.jpg"
+        },
+        {
+          "code": "GYA0636",
+          "nameJa": "UV堀田エメラルドGB",
+          "name": "UV堀田エメラルドGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            33
+          ],
+          "image": "/images/jigs/duo/beach-walker-flipper/GYA0636.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000017/FPiTMB33_GYA0636.jpg"
+        },
+        {
+          "code": "GYA0730",
+          "nameJa": "UVヒラメピンク",
+          "name": "UVヒGlitter Pink",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            33
+          ],
+          "image": "/images/jigs/duo/beach-walker-flipper/GYA0730.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000059/FPiTMB33_GYA0730.jpg"
+        },
+        {
+          "code": "GYA0811",
+          "nameJa": "フェイクベイト",
+          "name": "フェイクBait",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            33
+          ],
+          "image": "/images/jigs/duo/beach-walker-flipper/GYA0811.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000106/FPiTMB33_GYA0811.jpg"
+        },
+        {
+          "code": "GYA0921",
+          "nameJa": "ピンクシャイニーブルーGB",
+          "name": "Pink シャイニーBlue GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            33
+          ],
+          "image": "/images/jigs/duo/beach-walker-flipper/GYA0921.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000135/FPiTMB33_GYA0921.jpg"
+        },
+        {
+          "code": "PCC0543",
+          "nameJa": "マットピンクグロー",
+          "name": "Matte Pink Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            33
+          ],
+          "image": "/images/jigs/duo/beach-walker-flipper/PCC0543.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000172/FPiTMB33_PCC0543.jpg"
+        },
+        {
+          "code": "PCC0825",
+          "nameJa": "ブルピンゴールド",
+          "name": "Blue-Pink Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            33
+          ],
+          "image": "/images/jigs/duo/beach-walker-flipper/PCC0825.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000215/FPiTMB33_PCC0825.jpg"
+        },
+        {
+          "code": "PCC0826",
+          "nameJa": "バナナOB",
+          "name": "バナナOB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            33
+          ],
+          "image": "/images/jigs/duo/beach-walker-flipper/PCC0826.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1786000247/FPiTMB33_PCC0826.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Lançamento: corpo compacto de 59 mm em chumbo com tungstênio embutido, que arremessa bem e sente o fundo com clareza. Blade média na traseira para mais brilho e vibração, e olhal de linha horizontal para nadar reto e manter a profundidade. Ideal quando o peixe está atrás de isca pequena."
+      }
+    },
+    {
+      "id": "32",
+      "name": "32",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1771484946/FLP32_main_2026.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1771484946/FLP32_main_2026.jpg",
+      "url": "https://www.duo-inc.co.jp/product/82",
+      "sizes": [
+        {
+          "weightG": 32,
+          "lengthMm": 70,
+          "widthMm": null,
+          "priceJpy": 1600,
+          "hooks": {
+            "ja": "フロント:#7 リア:#6",
+            "pt": "Frente: #7 · Traseira: #6"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "GPA1007",
+          "nameJa": "UVデイタイムミント",
+          "name": "UVデイタイムミント",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": true,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800393/F32_GPA1007.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800393/F32_GPA1007.jpg"
+        },
+        {
+          "code": "GHA1008",
+          "nameJa": "メロメロメロン",
+          "name": "メロメロメロン",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": true,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800429/F32_GHA1008.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800429/F32_GHA1008.jpg"
+        },
+        {
+          "code": "GBA1009",
+          "nameJa": "UVサクラグロー",
+          "name": "UVサクラGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": true,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800484/F32_GBA1009.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800484/F32_GBA1009.jpg"
+        },
+        {
+          "code": "GPA0920",
+          "nameJa": "ゴールデンベイトGB",
+          "name": "ゴールデンBait GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771484993/FLP32_GPA0920.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771484993/FLP32_GPA0920.jpg"
+        },
+        {
+          "code": "GYA0921",
+          "nameJa": "ピンクシャイニーブルーGB",
+          "name": "Pink シャイニーBlue GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485137/FLP32_GYA0921.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485137/FLP32_GYA0921.jpg"
+        },
+        {
+          "code": "GSA0882",
+          "nameJa": "UVギラピンクイワシ",
+          "name": "UVギラPink Sardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308778/FP32_GSA0882.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308778/FP32_GSA0882.jpg"
+        },
+        {
+          "code": "GSA0883",
+          "nameJa": "UVギラオレンジイワシ",
+          "name": "UVギラOrange Sardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308810/FP32_GSA0883.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308810/FP32_GSA0883.jpg"
+        },
+        {
+          "code": "GSA0884",
+          "nameJa": "UVギラメロンイワシ",
+          "name": "UVギGlitter ロンSardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308845/FP32_GSA0884.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308845/FP32_GSA0884.jpg"
+        },
+        {
+          "code": "GSA0885",
+          "nameJa": "UVギラブルーイワシ",
+          "name": "UVギラBlue Sardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308883/FP32_GSA0885.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755308883/FP32_GSA0885.jpg"
+        },
+        {
+          "code": "GPA0813",
+          "nameJa": "ゴールドピンクヘッドOB",
+          "name": "Gold Pink Head OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049917/FP32_GPA0813.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049917/FP32_GPA0813.jpg"
+        },
+        {
+          "code": "PSA0803",
+          "nameJa": "ギラマズメイワシ",
+          "name": "ギラマズメSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049979/FP32_PSA0803.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049979/FP32_PSA0803.jpg"
+        },
+        {
+          "code": "GYA0811",
+          "nameJa": "フェイクベイト",
+          "name": "フェイクBait",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050024/FP32_GYA0811.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050024/FP32_GYA0811.jpg"
+        },
+        {
+          "code": "PCC0810",
+          "nameJa": "UVLGピンクイワシGB",
+          "name": "UVLGPink Sardine GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050084/FP32_PCC0810.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050084/FP32_PCC0810.jpg"
+        },
+        {
+          "code": "GPA0270",
+          "nameJa": "ヒラメピンク キャンディー",
+          "name": "ヒGlitter Pink Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_GPA0270.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_GPA0270.jpg"
+        },
+        {
+          "code": "GPA0546",
+          "nameJa": "ピーチグロー",
+          "name": "ピーチGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/flipper_32g_40g_GPA0546.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/flipper_32g_40g_GPA0546.jpg"
+        },
+        {
+          "code": "GPA0733",
+          "nameJa": "UVエメラルドRT",
+          "name": "UVエメラルドRT",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP32_GPA0733.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP32_GPA0733.jpg"
+        },
+        {
+          "code": "GPA0734",
+          "nameJa": "UV琥珀WグローRT",
+          "name": "UV琥珀WGlow RT",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP32_GPA0734.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP32_GPA0734.jpg"
+        },
+        {
+          "code": "GQA0063",
+          "nameJa": "ヒラメゴールド",
+          "name": "ヒGlitter Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0063.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0063.jpg"
+        },
+        {
+          "code": "GQA0242",
+          "nameJa": "ピンクゴールドOB",
+          "name": "Pink Gold OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0242.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0242.jpg"
+        },
+        {
+          "code": "GQA0280",
+          "nameJa": "ヒラメピンクII",
+          "name": "ヒGlitter Pink II",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0280.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0280.jpg"
+        },
+        {
+          "code": "GYA0582",
+          "nameJa": "カタボシイワシ",
+          "name": "カタボシSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_Flipper32_GYA0582.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_Flipper32_GYA0582.jpg"
+        },
+        {
+          "code": "GYA0592",
+          "nameJa": "UVスパークルキスGR",
+          "name": "UVスパークルキスGR",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_GYA0592.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_GYA0592.jpg"
+        },
+        {
+          "code": "GYA0706",
+          "nameJa": "UVブルピンゴールド",
+          "name": "UV Blue-Pink Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_GYA0706.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_GYA0706.jpg"
+        },
+        {
+          "code": "GYA0732",
+          "nameJa": "UVサンライズGB",
+          "name": "UVサンライズGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP32_GYA0732.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP32_GYA0732.jpg"
+        },
+        {
+          "code": "ACC0016",
+          "nameJa": "マットピンク",
+          "name": "Matte Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0016.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0016.jpg"
+        },
+        {
+          "code": "ACC0028",
+          "nameJa": "マットチャート",
+          "name": "Matte Chartreuse",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0028.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0028.jpg"
+        },
+        {
+          "code": "ACC0672",
+          "nameJa": "マットチャートピンクOB",
+          "name": "Matte Chartreuse Pink OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_ACC0672.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_ACC0672.jpg"
+        },
+        {
+          "code": "ACC0673",
+          "nameJa": "マットグラデスノーGB",
+          "name": "Matte グラデスノーGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            32
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_ACC0673.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP32_ACC0673.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "O Flipper original: o primeiro metal jig da linha Beach Walker, feito para alcançar distância, profundidade e correnteza que as iscas injetadas não alcançam na pesca de linguado (hirame) na praia."
+      }
+    },
+    {
+      "id": "40",
+      "name": "40",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1771485251/FLP40_main_2026.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1771485251/FLP40_main_2026.jpg",
+      "url": "https://www.duo-inc.co.jp/product/82",
+      "sizes": [
+        {
+          "weightG": 40,
+          "lengthMm": 80,
+          "widthMm": null,
+          "priceJpy": 1600,
+          "hooks": {
+            "ja": "#6",
+            "pt": "#6"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "GPA1007",
+          "nameJa": "UVデイタイムミント",
+          "name": "UVデイタイムミント",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": true,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800568/F40_GPA1007.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800568/F40_GPA1007.jpg"
+        },
+        {
+          "code": "GHA1008",
+          "nameJa": "メロメロメロン",
+          "name": "メロメロメロン",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": true,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800606/F40_GHA1008.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800606/F40_GHA1008.jpg"
+        },
+        {
+          "code": "GBA1009",
+          "nameJa": "UVサクラグロー",
+          "name": "UVサクラGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": true,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800675/F40_GBA1009.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784800675/F40_GBA1009.jpg"
+        },
+        {
+          "code": "GPA0920",
+          "nameJa": "ゴールデンベイトGB",
+          "name": "ゴールデンBait GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485313/FLP40_GPA0920.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485313/FLP40_GPA0920.jpg"
+        },
+        {
+          "code": "GYA0921",
+          "nameJa": "ピンクシャイニーブルーGB",
+          "name": "Pink シャイニーBlue GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485276/FLP40_GYA0921.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485276/FLP40_GYA0921.jpg"
+        },
+        {
+          "code": "GPA0813",
+          "nameJa": "ゴールドピンクヘッドOB",
+          "name": "Gold Pink Head OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050439/FP32_GPA0813.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050439/FP32_GPA0813.jpg"
+        },
+        {
+          "code": "PSA0803",
+          "nameJa": "ギラマズメイワシ",
+          "name": "ギラマズメSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050490/BW_FLIPPER40_PSA0803.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050490/BW_FLIPPER40_PSA0803.jpg"
+        },
+        {
+          "code": "GYA0811",
+          "nameJa": "フェイクベイト",
+          "name": "フェイクBait",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050534/FP40_GYA0811.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050534/FP40_GYA0811.jpg"
+        },
+        {
+          "code": "PCC0810",
+          "nameJa": "UVLGピンクイワシGB",
+          "name": "UVLGPink Sardine GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050578/FP40_PCC0810.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741050578/FP40_PCC0810.jpg"
+        },
+        {
+          "code": "GPA0270",
+          "nameJa": "ヒラメピンク キャンディー",
+          "name": "ヒGlitter Pink Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_GPA0270.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_GPA0270.jpg"
+        },
+        {
+          "code": "GPA0546",
+          "nameJa": "ピーチグロー",
+          "name": "ピーチGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/flipper_32g_40g_GPA0546.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/flipper_32g_40g_GPA0546.jpg"
+        },
+        {
+          "code": "GPA0733",
+          "nameJa": "UVエメラルドRT",
+          "name": "UVエメラルドRT",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP40_GPA0733.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP40_GPA0733.jpg"
+        },
+        {
+          "code": "GPA0734",
+          "nameJa": "UV琥珀WグローRT",
+          "name": "UV琥珀WGlow RT",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP40_GPA0734.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP40_GPA0734.jpg"
+        },
+        {
+          "code": "GQA0063",
+          "nameJa": "ヒラメゴールド",
+          "name": "ヒGlitter Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0063.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0063.jpg"
+        },
+        {
+          "code": "GQA0242",
+          "nameJa": "ピンクゴールドOB",
+          "name": "Pink Gold OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0242.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0242.jpg"
+        },
+        {
+          "code": "GQA0280",
+          "nameJa": "ヒラメピンクII",
+          "name": "ヒGlitter Pink II",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0280.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_GQA0280.jpg"
+        },
+        {
+          "code": "GYA0582",
+          "nameJa": "カタボシイワシ",
+          "name": "カタボシSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP40_GYA0582.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP40_GYA0582.jpg"
+        },
+        {
+          "code": "GYA0592",
+          "nameJa": "UVスパークルキスGR",
+          "name": "UVスパークルキスGR",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP40_GYA0592.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP40_GYA0592.jpg"
+        },
+        {
+          "code": "GYA0706",
+          "nameJa": "UVブルピンゴールド",
+          "name": "UV Blue-Pink Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP40_GYA0706.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP40_GYA0706.jpg"
+        },
+        {
+          "code": "GYA0732",
+          "nameJa": "UVピンクサンライズ",
+          "name": "UV Pink サンライズ",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP40_GYA0732JPG.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/FLP40_GYA0732JPG.jpg"
+        },
+        {
+          "code": "ACC0016",
+          "nameJa": "マットピンク",
+          "name": "Matte Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0016.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0016.jpg"
+        },
+        {
+          "code": "ACC0028",
+          "nameJa": "マットチャート",
+          "name": "Matte Chartreuse",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0028.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0028.jpg"
+        },
+        {
+          "code": "ACC0672",
+          "nameJa": "マットチャートピンクOB",
+          "name": "Matte Chartreuse Pink OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP40_ACC0672.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP40_ACC0672.jpg"
+        },
+        {
+          "code": "ACC0673",
+          "nameJa": "マットグラデスノーGB",
+          "name": "Matte グラデスノーGB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP40_ACC0673.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP40_ACC0673.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Versão de 40 g para vasculhar uma área maior mais rápido e em várias profundidades, mantendo a facilidade de uso da 32 g. Boa para iniciantes e experientes."
+      }
+    },
+    {
+      "id": "z24",
+      "name": "Z24",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1771485370/FLPZ24_main_2026.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1771485370/FLPZ24_main_2026.jpg",
+      "url": "https://www.duo-inc.co.jp/product/82",
+      "sizes": [
+        {
+          "weightG": 24,
+          "lengthMm": 68,
+          "widthMm": null,
+          "priceJpy": 1500,
+          "hooks": {
+            "ja": "フロント#7・リア#6",
+            "pt": "Frente: #7 · Traseira: #6"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "GPA0920",
+          "nameJa": "ゴールデンベイトGB",
+          "name": "ゴールデンBait GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485391/FLPZ24_GPA0920.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485391/FLPZ24_GPA0920.jpg"
+        },
+        {
+          "code": "GYA0921",
+          "nameJa": "ピンクシャイニーブルーGB",
+          "name": "Pink シャイニーBlue GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485457/FLPZ24_GPA0813.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485457/FLPZ24_GPA0813.jpg"
+        },
+        {
+          "code": "GPA0813",
+          "nameJa": "ゴールドピンクヘッドOB",
+          "name": "Gold Pink Head OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049000/Z24_GPA0813.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049000/Z24_GPA0813.jpg"
+        },
+        {
+          "code": "PSA0803",
+          "nameJa": "ギラマズメイワシ",
+          "name": "ギラマズメSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049052/Z24_PSA0803.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049052/Z24_PSA0803.jpg"
+        },
+        {
+          "code": "GYA0811",
+          "nameJa": "フェイクベイト",
+          "name": "フェイクBait",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049098/Z24_GYA0811.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049098/Z24_GYA0811.jpg"
+        },
+        {
+          "code": "PCC0810",
+          "nameJa": "UVLGピンクイワシGB",
+          "name": "UVLGPink Sardine GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049158/Z24_PCC0810.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049158/Z24_PCC0810.jpg"
+        },
+        {
+          "code": "GPA0081",
+          "nameJa": "デイフラッシャー",
+          "name": "デイフラッシャー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIPPER_GPA0081.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIPPER_GPA0081.jpg"
+        },
+        {
+          "code": "GPA0270",
+          "nameJa": "ヒラメピンクキャンディー",
+          "name": "ヒGlitter Pink Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIPPER_GPA0270.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIPPER_GPA0270.jpg"
+        },
+        {
+          "code": "GPA0546",
+          "nameJa": "ピーチグロー",
+          "name": "ピーチGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/flipper_z_GPA0546.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/flipper_z_GPA0546.jpg"
+        },
+        {
+          "code": "GPA0733",
+          "nameJa": "UVエメラルドRT",
+          "name": "UVエメラルドRT",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1708403920/FLPZ24_GPA0733.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1708403920/FLPZ24_GPA0733.jpg"
+        },
+        {
+          "code": "GPA0734",
+          "nameJa": "UV琥珀WグローRT",
+          "name": "UV琥珀WGlow RT",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1708403969/FLPZ24_GPA0734.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1708403969/FLPZ24_GPA0734.jpg"
+        },
+        {
+          "code": "GQA0063",
+          "nameJa": "ヒラメゴールド",
+          "name": "ヒGlitter Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIPPER_Z_GQA0063.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIPPER_Z_GQA0063.jpg"
+        },
+        {
+          "code": "GQA0242",
+          "nameJa": "ピンクゴールドOB",
+          "name": "Pink Gold OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIP32_GQA0242.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIP32_GQA0242.jpg"
+        },
+        {
+          "code": "GQA0280",
+          "nameJa": "ヒラメピンクII",
+          "name": "ヒGlitter Pink II",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIP32_GQA0280.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIP32_GQA0280.jpg"
+        },
+        {
+          "code": "GYA0592",
+          "nameJa": "UVスパークルキスGR",
+          "name": "UVスパークルキスGR",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FlipperZ24_GYA0592.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FlipperZ24_GYA0592.jpg"
+        },
+        {
+          "code": "GYA0706",
+          "nameJa": "UVブルピンゴールド",
+          "name": "UV Blue-Pink Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ24_GYA0706.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ24_GYA0706.jpg"
+        },
+        {
+          "code": "GYA0732",
+          "nameJa": "UVピンクサンライズGB",
+          "name": "UV Pink サンライズGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1708404050/FLPZ24_GYA0732.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1708404050/FLPZ24_GYA0732.jpg"
+        },
+        {
+          "code": "ACC0016",
+          "nameJa": "マットピンク",
+          "name": "Matte Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIPPER_ACC0016.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIPPER_ACC0016.jpg"
+        },
+        {
+          "code": "ACC0028",
+          "nameJa": "マットチャート",
+          "name": "Matte Chartreuse",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIPPER_ACC0028.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/05/BW_FLIPPER_ACC0028.jpg"
+        },
+        {
+          "code": "ACC0672",
+          "nameJa": "マットチャートピンクOB",
+          "name": "Matte Chartreuse Pink OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ24_ACC0672.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ24_ACC0672.jpg"
+        },
+        {
+          "code": "ACC0673",
+          "nameJa": "マットグラデスノーGB",
+          "name": "Matte グラデスノーGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            24
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ24_ACC0673.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ24_ACC0673.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Mesmo formato e chamativo da 32 g, mas com corpo de zinco que reduz o peso para 24 g. Dá para usar com varas de robalo e de eging, não só de surf. Pensada para quem está começando ou usa equipamento leve."
+      }
+    },
+    {
+      "id": "z36",
+      "name": "Z36",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1771485566/FLPZ36_main_20265.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1771485566/FLPZ36_main_20265.jpg",
+      "url": "https://www.duo-inc.co.jp/product/82",
+      "sizes": [
+        {
+          "weightG": 36,
+          "lengthMm": 85,
+          "widthMm": null,
+          "priceJpy": 1600,
+          "hooks": {
+            "ja": "フロント#6 リア#6",
+            "pt": "Frente: #6 · Traseira: #6"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "GPA0920",
+          "nameJa": "ゴールデンベイトGB",
+          "name": "ゴールデンBait GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485603/FLPZ36_GPA0920.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485603/FLPZ36_GPA0920.jpg"
+        },
+        {
+          "code": "GYA0921",
+          "nameJa": "ピンクシャイニーブルーGB",
+          "name": "Pink シャイニーBlue GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485641/FLPZ36_GYA0921.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1771485641/FLPZ36_GYA0921.jpg"
+        },
+        {
+          "code": "GPA0813",
+          "nameJa": "ゴールドピンクヘッドOB",
+          "name": "Gold Pink Head OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049451/Z36_GPA0813.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049451/Z36_GPA0813.jpg"
+        },
+        {
+          "code": "PSA0803",
+          "nameJa": "ギラマズメイワシ",
+          "name": "ギラマズメSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049495/Z36_PSA0803.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049495/Z36_PSA0803.jpg"
+        },
+        {
+          "code": "GYA0811",
+          "nameJa": "フェイクベイト",
+          "name": "フェイクBait",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049528/Z36_GYA0811.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049528/Z36_GYA0811.jpg"
+        },
+        {
+          "code": "PCC0810",
+          "nameJa": "UVLGピンクイワシGB",
+          "name": "UVLGPink Sardine GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049585/Z36_PCC0810.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1741049585/Z36_PCC0810.jpg"
+        },
+        {
+          "code": "GPA0081",
+          "nameJa": "デイフラッシャー",
+          "name": "デイフラッシャー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_GPA0081-1.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_GPA0081-1.jpg"
+        },
+        {
+          "code": "GPA0270",
+          "nameJa": "ヒラメピンクキャンディー",
+          "name": "ヒGlitter Pink Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP36_GPA0270.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLP36_GPA0270.jpg"
+        },
+        {
+          "code": "GPA0546",
+          "nameJa": "ピーチグロー",
+          "name": "ピーチGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/flipper_z36_GPA0546.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/flipper_z36_GPA0546.jpg"
+        },
+        {
+          "code": "GPA0733",
+          "nameJa": "UVエメラルドRT",
+          "name": "UVエメラルドRT",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1708480140/FLPZ36_GPA0733.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1708480140/FLPZ36_GPA0733.jpg"
+        },
+        {
+          "code": "GPA0734",
+          "nameJa": "UV琥珀グローRT",
+          "name": "UV琥珀Glow RT",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1708480184/FLPZ36_GPA0734.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1708480184/FLPZ36_GPA0734.jpg"
+        },
+        {
+          "code": "GQA0063",
+          "nameJa": "ヒラメゴールド",
+          "name": "ヒGlitter Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_Z36_GQA0063.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_Z36_GQA0063.jpg"
+        },
+        {
+          "code": "GQA0242",
+          "nameJa": "ピンクゴールドOB",
+          "name": "Pink Gold OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_Z36_GQA0242.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_Z36_GQA0242.jpg"
+        },
+        {
+          "code": "GQA0280",
+          "nameJa": "ヒラメピンクII",
+          "name": "ヒGlitter Pink II",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_Z36_GQA0280.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/00_BW_FLIPPER_Z36_GQA0280.jpg"
+        },
+        {
+          "code": "GYA0592",
+          "nameJa": "UVスパークルキスGR",
+          "name": "UVスパークルキスGR",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FlipperZ36_GYA0592.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FlipperZ36_GYA0592.jpg"
+        },
+        {
+          "code": "GYA0706",
+          "nameJa": "UVブルピンゴールド",
+          "name": "UV Blue-Pink Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ24_GYA0706.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ24_GYA0706.jpg"
+        },
+        {
+          "code": "GYA0732",
+          "nameJa": "UVピンクサンライズGB",
+          "name": "UV Pink サンライズGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1708480215/FLPZ36_GYA0732.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1708480215/FLPZ36_GYA0732.jpg"
+        },
+        {
+          "code": "ACC0016",
+          "nameJa": "マットピンク",
+          "name": "Matte Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0016.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLIPPER_ACC0016.jpg"
+        },
+        {
+          "code": "ACC0028",
+          "nameJa": "マットチャート",
+          "name": "Matte Chartreuse",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ36_ACC0028.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ36_ACC0028.jpg"
+        },
+        {
+          "code": "ACC0672",
+          "nameJa": "マットチャートピンクOB",
+          "name": "Matte Chartreuse Pink OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ24_ACC0672.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ24_ACC0672.jpg"
+        },
+        {
+          "code": "ACC0673",
+          "nameJa": "マットグラデスノーGB",
+          "name": "Matte グラデスノーGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            36
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ24_ACC0673.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/BW_FLPZ24_ACC0673.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Corpo de zinco maior que o da 40 g: mais superfície e mais ação, chamando atenção como um plug. Por ser mais leve no volume, afunda menos e aceita recolhimento bem lento, com desempenho próximo de uma sinking pencil. 36 g que ainda arremessam longe."
+      }
+    },
+    {
+      "id": "it38",
+      "name": "iT38",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1770704765/BW_FLP_iT38_main_2026.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1770704765/BW_FLP_iT38_main_2026.jpg",
+      "url": "https://www.duo-inc.co.jp/product/82",
+      "sizes": [
+        {
+          "weightG": 38,
+          "lengthMm": 68,
+          "widthMm": null,
+          "priceJpy": 2100,
+          "hooks": {
+            "ja": "フロント#7・リア#6",
+            "pt": "Frente: #7 · Traseira: #6"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "GPA0920",
+          "nameJa": "ゴールデンベイトGB",
+          "name": "ゴールデンBait GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770704812/iT38_GPA0920.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770704812/iT38_GPA0920.jpg"
+        },
+        {
+          "code": "GYA0921",
+          "nameJa": "ピンクシャイニーブルーGB",
+          "name": "Pink シャイニーBlue GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770704860/iT38_GYA0921.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1770704860/iT38_GYA0921.jpg"
+        },
+        {
+          "code": "GSA0882",
+          "nameJa": "UVギラピンクイワシ",
+          "name": "UVギラPink Sardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755307724/iT38_GSA0882.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755307724/iT38_GSA0882.jpg"
+        },
+        {
+          "code": "GSA0883",
+          "nameJa": "UVギラオレンジイワシ",
+          "name": "UVギラOrange Sardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755307766/iT38_GSA0883.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755307766/iT38_GSA0883.jpg"
+        },
+        {
+          "code": "GSA0884",
+          "nameJa": "UVギラメロンイワシ",
+          "name": "UVギGlitter ロンSardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755307815/iT38_GSA0884.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755307815/iT38_GSA0884.jpg"
+        },
+        {
+          "code": "GSA0885",
+          "nameJa": "UVギラブルーイワシ",
+          "name": "UVギラBlue Sardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755307861/iT38_GSA0885.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755307861/iT38_GSA0885.jpg"
+        },
+        {
+          "code": "GPA0813",
+          "nameJa": "ゴールドピンクヘッドOB",
+          "name": "Gold Pink Head OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740962848/iT38_GPA0813.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740962848/iT38_GPA0813.jpg"
+        },
+        {
+          "code": "PSA0803",
+          "nameJa": "ギラマズメイワシ",
+          "name": "ギラマズメSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740962881/iT38_PSA0803.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740962881/iT38_PSA0803.jpg"
+        },
+        {
+          "code": "GYA0811",
+          "nameJa": "フェイクベイト",
+          "name": "フェイクBait",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740962915/iT38_GYA0811.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740962915/iT38_GYA0811.jpg"
+        },
+        {
+          "code": "PCC0810",
+          "nameJa": "UVLGピンクイワシGB",
+          "name": "UVLGPink Sardine GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740962965/iT38_PCC0810.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740962965/iT38_PCC0810.jpg"
+        },
+        {
+          "code": "PCC0823",
+          "nameJa": "デイフラッシャーII",
+          "name": "デイフラッシャーII",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740963059/iT38_PCC0823.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740963059/iT38_PCC0823.jpg"
+        },
+        {
+          "code": "PCC0825",
+          "nameJa": "ブルピンゴールド",
+          "name": "Blue-Pink Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740963312/iT38_PCC0825.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740963312/iT38_PCC0825.jpg"
+        },
+        {
+          "code": "PCC0826",
+          "nameJa": "バナナOB",
+          "name": "バナナOB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740971859/iT38_PCC0826.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1740971859/iT38_PCC0826.jpg"
+        },
+        {
+          "code": "GPA0540",
+          "nameJa": "ヒラメゴールドPB",
+          "name": "ヒGlitter Gold PB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_GPA0540.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_GPA0540.jpg"
+        },
+        {
+          "code": "GPA0662",
+          "nameJa": "UVスパークルキスGRII",
+          "name": "UVスパークルキスGRII",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_GPA0662.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_GPA0662.jpg"
+        },
+        {
+          "code": "GPA0698",
+          "nameJa": "シャインキウイグロー",
+          "name": "シャインキウイGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_GPA0698.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_GPA0698.jpg"
+        },
+        {
+          "code": "GYA0636",
+          "nameJa": "UV堀田エメラルドGB",
+          "name": "UV堀田エメラルドGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_GYA0636.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_GYA0636.jpg"
+        },
+        {
+          "code": "GYA0730",
+          "nameJa": "UVヒラメピンク",
+          "name": "UVヒGlitter Pink",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_GYA0730.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_GYA0730.jpg"
+        },
+        {
+          "code": "GYA0731",
+          "nameJa": "UVピンクゴールドOB",
+          "name": "UV Pink Gold OB",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1788836904/FLPIT_GYA0731.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1788836904/FLPIT_GYA0731.jpg"
+        },
+        {
+          "code": "PCC0543",
+          "nameJa": "マットピンクグロー",
+          "name": "Matte Pink Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            38
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_PCC0543.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2024/02/FLPIT_PCC0543.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Corpo do tamanho da Z24 em chumbo com tungstênio fixo por dentro, chegando a 38 g: voa longe, afunda rápido e não sobe com onda, vento ou corrente. Olhal dianteiro para nadar quase na horizontal e manter a profundidade. Dois anzóis, que fisgam melhor que um jig comum."
+      }
+    },
+    {
+      "id": "mb22",
+      "name": "MB22",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1769665492/FPMB22_main_2026.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_variants/main_images/1769665492/FPMB22_main_2026.jpg",
+      "url": "https://www.duo-inc.co.jp/product/82",
+      "sizes": [
+        {
+          "weightG": 22,
+          "lengthMm": 49,
+          "widthMm": null,
+          "priceJpy": 1500,
+          "hooks": {
+            "ja": "#8・リア ブレード#8",
+            "pt": "Frente: #8 · Traseira: blade #8"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "GPA0920",
+          "nameJa": "ゴールデンベイトGB",
+          "name": "ゴールデンBait GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769665552/MB22_GPA0920.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769665552/MB22_GPA0920.jpg"
+        },
+        {
+          "code": "GYA0921",
+          "nameJa": "ピンクシャイニーブルーGB",
+          "name": "Pink シャイニーBlue GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769665657/MB22_GYA0921.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769665657/MB22_GYA0921.jpg"
+        },
+        {
+          "code": "GPAZ602",
+          "nameJa": "UV原田ネオンピンクキャンディー",
+          "name": "UV原田ネオンPink Candy ー",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769668079/MB22_GPAZ602.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769668079/MB22_GPAZ602.jpg"
+        },
+        {
+          "code": "GPAZ603",
+          "nameJa": "UV飯島マズメオレンジ",
+          "name": "UV飯島マズメOrange",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769668137/MB22_GPAZ603.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769668137/MB22_GPAZ603.jpg"
+        },
+        {
+          "code": "GOAZ604",
+          "nameJa": "UV高木キラゴールドピンク",
+          "name": "UV高木キラGold Pink",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769668186/MB22_GOAZ604.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1769668186/MB22_GOAZ604.jpg"
+        },
+        {
+          "code": "GPA0270",
+          "nameJa": "ヒラメピンク キャンディー",
+          "name": "ヒGlitter Pink Candy ー",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745475941/FPMB22_GPA0270.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745475941/FPMB22_GPA0270.jpg"
+        },
+        {
+          "code": "GPA0546",
+          "nameJa": "ピーチグロー",
+          "name": "ピーチGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745475979/FPMB22_GPA0546.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745475979/FPMB22_GPA0546.jpg"
+        },
+        {
+          "code": "GPA0733",
+          "nameJa": "UVエメラルドRT",
+          "name": "UVエメラルドRT",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745476039/FPMB22_GPA0733.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745476039/FPMB22_GPA0733.jpg"
+        },
+        {
+          "code": "GPA0813",
+          "nameJa": "ゴールドピンクヘッドOB",
+          "name": "Gold Pink Head OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745476178/FPMB22_GPA0813.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745476178/FPMB22_GPA0813.jpg"
+        },
+        {
+          "code": "GQA0063",
+          "nameJa": "ヒラメゴールド",
+          "name": "ヒGlitter Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745476735/FPMB22_GQA0063.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745476735/FPMB22_GQA0063.jpg"
+        },
+        {
+          "code": "GQA0242",
+          "nameJa": "ピンクゴールドOB",
+          "name": "Pink Gold OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745476855/FPMB22_GQA0242.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745476855/FPMB22_GQA0242.jpg"
+        },
+        {
+          "code": "GQA0280",
+          "nameJa": "ヒラメピンクII",
+          "name": "ヒGlitter Pink II",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477001/FPMB22_GQA0280.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477001/FPMB22_GQA0280.jpg"
+        },
+        {
+          "code": "PSA0803",
+          "nameJa": "ギラマズメイワシ",
+          "name": "ギラマズメSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477030/FPMB22_PSA0803.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477030/FPMB22_PSA0803.jpg"
+        },
+        {
+          "code": "GYA0582",
+          "nameJa": "カタボシイワシ",
+          "name": "カタボシSardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477059/FPMB22_GYA0582.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477059/FPMB22_GYA0582.jpg"
+        },
+        {
+          "code": "GYA0706",
+          "nameJa": "UVブルピンゴールド",
+          "name": "UV Blue-Pink Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477097/FPMB22_GYA0706.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477097/FPMB22_GYA0706.jpg"
+        },
+        {
+          "code": "GYA0732",
+          "nameJa": "UVサンライズGB",
+          "name": "UVサンライズGB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477124/FPMB22_GYA0732.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477124/FPMB22_GYA0732.jpg"
+        },
+        {
+          "code": "GYA0811",
+          "nameJa": "フェイクベイト",
+          "name": "フェイクBait",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477148/FPMB22_GYA0811.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477148/FPMB22_GYA0811.jpg"
+        },
+        {
+          "code": "ACC0016",
+          "nameJa": "マットピンク",
+          "name": "Matte Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477169/FPMB22_ACC0016.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477169/FPMB22_ACC0016.jpg"
+        },
+        {
+          "code": "ACC0028",
+          "nameJa": "マットチャート",
+          "name": "Matte Chartreuse",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477196/FPMB22_ACC0028.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477196/FPMB22_ACC0028.jpg"
+        },
+        {
+          "code": "ACC0672",
+          "nameJa": "マットチャートピンクOB",
+          "name": "Matte Chartreuse Pink OB",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477221/FPMB22_ACC0672.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477221/FPMB22_ACC0672.jpg"
+        },
+        {
+          "code": "PCC0810",
+          "nameJa": "UVLGピンクイワシGB",
+          "name": "UVLGPink Sardine GB",
+          "nameReviewed": false,
+          "tags": [
+            "glow",
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477254/FPMB22_PCC0810.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1745477254/FPMB22_PCC0810.jpg"
+        },
+        {
+          "code": "GSA0882",
+          "nameJa": "UVギラピンクイワシ",
+          "name": "UVギラPink Sardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755309043/FPMB22_GSA0882.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755309043/FPMB22_GSA0882.jpg"
+        },
+        {
+          "code": "GSA0883",
+          "nameJa": "UVギラオレンジイワシ",
+          "name": "UVギラOrange Sardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755309075/FPMB22_GSA0883.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755309075/FPMB22_GSA0883.jpg"
+        },
+        {
+          "code": "GSA0884",
+          "nameJa": "UVギラメロンイワシ",
+          "name": "UVギGlitter ロンSardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755309105/FPMB22_GSA0884.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755309105/FPMB22_GSA0884.jpg"
+        },
+        {
+          "code": "GSA0885",
+          "nameJa": "UVギラブルーイワシ",
+          "name": "UVギラBlue Sardine",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            22
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755309140/FPMB22_GSA0885.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1755309140/FPMB22_GSA0885.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Flipper de blade em tamanho mínimo: só 49 mm e 22 g de chumbo, com blade traseira (prata ou dourada) que brilha muito. O corpo também trabalha forte, então chama atenção mesmo pequeno e ainda arremessa bem."
+      }
+    }
+  ]
 }

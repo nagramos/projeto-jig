@@ -7,7 +7,20 @@
   "series": null,
   "category": "metal-jig",
   "status": "extracted",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
   "variants": [
     "SLJ",
     "Slim SLJ"
@@ -18,104 +31,149 @@
       "nameJa": "ピンクゴールドゼブラグロー",
       "name": "Pink Gold Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
-      "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "tags": [
+        "glow"
+      ],
+      "isNew": true,
+      "weightsG": [
+        60,
+        80
+      ],
       "image": "/images/jigs/duo/drag-metal-slj/PJA0045.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780538155/DM60_SJL_PJA0045.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780538155/DM60_SJL_PJA0045.jpg",
+      "jan": []
     },
     {
       "code": "PJA0101",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
-      "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "tags": [
+        "glow"
+      ],
+      "isNew": true,
+      "weightsG": [
+        60,
+        80
+      ],
       "image": "/images/jigs/duo/drag-metal-slj/PJA0101.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780538199/DM60_SJL_PJA0101.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780538199/DM60_SJL_PJA0101.jpg",
+      "jan": []
     },
     {
       "code": "PBA0512",
       "nameJa": "UVグリーンゴールド",
       "name": "UV Green Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "uv"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80
+      ],
       "image": "/images/jigs/duo/drag-metal-slj/PBA0512.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PBA0512.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PBA0512.jpg",
+      "jan": []
     },
     {
       "code": "PBA0516",
       "nameJa": "UVレッドゴールド",
       "name": "UV Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "uv"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80
+      ],
       "image": "/images/jigs/duo/drag-metal-slj/PBA0516.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PBA0516.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PBA0516.jpg",
+      "jan": []
     },
     {
       "code": "PBA0520",
       "nameJa": "ブルピン",
       "name": "Blue-Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80
+      ],
       "image": "/images/jigs/duo/drag-metal-slj/PBA0520.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PBA0520.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PBA0520.jpg",
+      "jan": []
     },
     {
       "code": "PPA0510",
       "nameJa": "子イカグロー",
       "name": "子イカGlow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80
+      ],
       "image": "/images/jigs/duo/drag-metal-slj/PPA0510.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PPA0510.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PPA0510.jpg",
+      "jan": []
     },
     {
       "code": "PPA0518",
       "nameJa": "シルバーグロー",
       "name": "Silver Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80
+      ],
       "image": "/images/jigs/duo/drag-metal-slj/PPA0518.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PPA0518.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PPA0518.jpg",
+      "jan": []
     },
     {
       "code": "PPA0523",
       "nameJa": "ピンクヘッドシルバー",
       "name": "Pink Head Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
-      "weightsG": [],
-      "jan": [],
+      "weightsG": [
+        60,
+        80
+      ],
       "image": "/images/jigs/duo/drag-metal-slj/PPA0523.webp",
-      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PPA0523.jpg"
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PPA0523.jpg",
+      "jan": []
+    },
+    {
+      "code": "PPA0512",
+      "nameJa": "UVグリーンゴールド",
+      "name": "UV Green Gold",
+      "nameReviewed": false,
+      "tags": [
+        "uv"
+      ],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80
+      ],
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMS80_SLJ_PPA0512.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMS80_SLJ_PPA0512.jpg",
+      "jan": []
     }
   ],
   "images": {
@@ -137,7 +195,7 @@
     "importIds": [
       "duo-42"
     ],
-    "reader": "duo",
+    "reader": "versoes",
     "url": "https://www.duo-inc.co.jp/product/42",
     "fetchedAt": "2026-11-06",
     "reviewedAt": null
@@ -147,5 +205,329 @@
   "description": {
     "ja": "SLJ [60g] ¥990 税込 [80g] ¥1,045 税込 slim SLJ [60g] ¥990 税込 [80g] ¥1,045 税込",
     "pt": ""
-  }
+  },
+  "versions": [
+    {
+      "id": "slj",
+      "name": "SLJ",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PBA0520.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PBA0520.jpg",
+      "url": "https://www.duo-inc.co.jp/product/42",
+      "sizes": [
+        {
+          "weightG": 60,
+          "lengthMm": 70,
+          "widthMm": null,
+          "priceJpy": 900,
+          "hooks": {
+            "ja": "フロント: アシストフック&ティンセル#14 リア:アシストフック#14",
+            "pt": "Frente: assist com tinsel #14 · Traseira: assist #14"
+          }
+        },
+        {
+          "weightG": 80,
+          "lengthMm": 75,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "フロント: アシストフック&ティンセル#14 リア:アシストフック#14",
+            "pt": "Frente: assist com tinsel #14 · Traseira: assist #14"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PJA0045",
+          "nameJa": "ピンクゴールドゼブラグロー",
+          "name": "Pink Gold Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": true,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "/images/jigs/duo/drag-metal-slj/PJA0045.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780538155/DM60_SJL_PJA0045.jpg"
+        },
+        {
+          "code": "PJA0101",
+          "nameJa": "ゼブラグロー",
+          "name": "Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": true,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "/images/jigs/duo/drag-metal-slj/PJA0101.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780538199/DM60_SJL_PJA0101.jpg"
+        },
+        {
+          "code": "PBA0512",
+          "nameJa": "UVグリーンゴールド",
+          "name": "UV Green Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "/images/jigs/duo/drag-metal-slj/PBA0512.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PBA0512.jpg"
+        },
+        {
+          "code": "PBA0516",
+          "nameJa": "UVレッドゴールド",
+          "name": "UV Red Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "/images/jigs/duo/drag-metal-slj/PBA0516.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PBA0516.jpg"
+        },
+        {
+          "code": "PBA0520",
+          "nameJa": "ブルピン",
+          "name": "Blue-Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "/images/jigs/duo/drag-metal-slj/PBA0520.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PBA0520.jpg"
+        },
+        {
+          "code": "PPA0510",
+          "nameJa": "子イカグロー",
+          "name": "子イカGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "/images/jigs/duo/drag-metal-slj/PPA0510.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PPA0510.jpg"
+        },
+        {
+          "code": "PPA0518",
+          "nameJa": "シルバーグロー",
+          "name": "Silver Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "/images/jigs/duo/drag-metal-slj/PPA0518.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PPA0518.jpg"
+        },
+        {
+          "code": "PPA0523",
+          "nameJa": "ピンクヘッドシルバー",
+          "name": "Pink Head Silver",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "/images/jigs/duo/drag-metal-slj/PPA0523.webp",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DM60_SLJ_PPA0523.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Para super light jigging: corpo curto de 70 e 75 mm, com assist com tinsel na frente e assist atrás."
+      }
+    },
+    {
+      "id": "slim-slj",
+      "name": "Slim SLJ",
+      "nameJa": null,
+      "isNew": false,
+      "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMl_slim_SLJ_PBA0520.jpg",
+      "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMl_slim_SLJ_PBA0520.jpg",
+      "url": "https://www.duo-inc.co.jp/product/42",
+      "sizes": [
+        {
+          "weightG": 60,
+          "lengthMm": 84,
+          "widthMm": null,
+          "priceJpy": 900,
+          "hooks": {
+            "ja": "フロント: アシストフック&ティンセル#14 リア:アシストフック#14",
+            "pt": "Frente: assist com tinsel #14 · Traseira: assist #14"
+          }
+        },
+        {
+          "weightG": 80,
+          "lengthMm": 90,
+          "widthMm": null,
+          "priceJpy": 950,
+          "hooks": {
+            "ja": "フロント: アシストフック&ティンセル#14 リア:アシストフック#14",
+            "pt": "Frente: assist com tinsel #14 · Traseira: assist #14"
+          }
+        }
+      ],
+      "colors": [
+        {
+          "code": "PJA0045",
+          "nameJa": "ピンクゴールドゼブラグロー",
+          "name": "Pink Gold Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": true,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780538249/DMS60_SJL_PJA0045.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780538249/DMS60_SJL_PJA0045.jpg"
+        },
+        {
+          "code": "PJA0101",
+          "nameJa": "ゼブラグロー",
+          "name": "Zebra Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": true,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780538279/DMS60_SJL_PJA0101.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1780538279/DMS60_SJL_PJA0101.jpg"
+        },
+        {
+          "code": "PPA0512",
+          "nameJa": "UVグリーンゴールド",
+          "name": "UV Green Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMS80_SLJ_PPA0512.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMS80_SLJ_PPA0512.jpg"
+        },
+        {
+          "code": "PBA0516",
+          "nameJa": "UVレッドゴールド",
+          "name": "UV Red Gold",
+          "nameReviewed": false,
+          "tags": [
+            "uv"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMS80_SLJ_PBA0516.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMS80_SLJ_PBA0516.jpg"
+        },
+        {
+          "code": "PBA0520",
+          "nameJa": "ブルピン",
+          "name": "Blue-Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMl_slim_SLJ_PBA0520.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMl_slim_SLJ_PBA0520.jpg"
+        },
+        {
+          "code": "PPA0510",
+          "nameJa": "子イカグロー",
+          "name": "子イカGlow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMS80_SLJ_PPA0510.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMS80_SLJ_PPA0510.jpg"
+        },
+        {
+          "code": "PPA0518",
+          "nameJa": "シルバーグロー",
+          "name": "Silver Glow",
+          "nameReviewed": false,
+          "tags": [
+            "glow"
+          ],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMS80_SLJ_PPA0518.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMS80_SLJ_PPA0518.jpg"
+        },
+        {
+          "code": "PPA0523",
+          "nameJa": "ピンクヘッドシルバー",
+          "name": "Pink Head Silver",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60,
+            80
+          ],
+          "image": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMl_slim_SLJ_PPA0523.jpg",
+          "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/DMl_slim_SLJ_PPA0523.jpg"
+        }
+      ],
+      "description": {
+        "ja": "",
+        "pt": "Mesmos pesos da SLJ com corpo mais fino e longo (84 e 90 mm), para imitar iscas alongadas."
+      }
+    }
+  ]
 }

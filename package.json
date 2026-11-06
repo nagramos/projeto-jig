@@ -10,7 +10,8 @@
     "preview": "astro preview",
     "importar": "node ferramentas/importar-planilha.js",
     "ler": "node ferramentas/ler.js",
-    "ler:majorcraft": "node ferramentas/ler.js major-craft"
+    "ler:majorcraft": "node ferramentas/ler.js major-craft",
+    "importar:fotos": "node ferramentas/importar-fotos.js"
   },
   "dependencies": {
     "astro": "7.4.1"

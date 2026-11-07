@@ -58,6 +58,13 @@ export function textoPesos(lista) {
   return `${num(lista[0])}–${num(lista.at(-1))} g`;
 }
 
+/** Só o menor e o maior peso: "6–60 g" (ou "40 g" se houver um só) */
+export function faixaPesos(lista) {
+  if (!lista.length) return '';
+  if (lista.length === 1 || lista[0] === lista.at(-1)) return `${num(lista[0])} g`;
+  return `${num(lista[0])}–${num(lista.at(-1))} g`;
+}
+
 /** Faixas de peso usadas nos filtros (sem sobreposição) */
 export const FAIXAS = [
   { id: 'ate-6', label: 'Até 6 g', min: 0, max: 6 },

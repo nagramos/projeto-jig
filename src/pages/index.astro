@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import BrandTile from '../components/BrandTile.astro';
-import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, textoPesos, FAIXAS, series, faixaTotal, ultimos } from '../lib/dados.js';
+import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, series, faixaTotal, ultimos } from '../lib/dados.js';
 
 const total = jigs.length;
 const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
@@ -28,9 +28,9 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
 <Base ativo="">
   <div class="hero" slot="head">
     <div>
-      <span class="eyebrow"><span class="jp" style="letter-spacing:0">ジグ百科</span><span class="bar"></span>A enciclopédia dos jigs</span>
-      <h1>Todos os jigs,<br>de todos os <em>fabricantes</em>.</h1>
-      <p>Cores, pesos, medidas e vídeos de cada modelo, organizados num só lugar. Começando pelo Japão.</p>
+      <p class="sub">Seja bem-vindo à</p>
+      <h1>Jigpedia</h1>
+      <p class="tag">Jigs para curiosos</p>
       <div class="stats">
         <div><b>{fabricantes.length}</b><span>fabricantes</span></div>
         <div class="slash">/</div>
@@ -55,13 +55,13 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
         {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => <button type="button" data-l={l} disabled={!letras.has(l)}>{l}</button>)}
       </div>
       <div class="brands" id="brands">
-        <a class="brand all" href="/jigs/"><div class="tile"><div class="wm">TODOS</div></div><div class="cap"><span>Todos</span><span>{total}</span></div></a>
+        <a class="brand all" href="/jigs/"><div class="tile"><div class="wm">TODOS<small>ver todos os jigs</small></div></div><div class="cap"><span>Todos</span><span>{total}</span></div></a>
         {fabricantes.map(f => <BrandTile fab={f} />)}
       </div>
       <form class="weight" action="/jigs/" method="get">
-        <label for="peso">Faixa de peso</label>
+        <label for="peso">Escolha pelo peso</label>
         <select id="peso" name="peso">
-          <option value="">Todos</option>
+          <option value="">Escolha pelo peso</option>
           {FAIXAS.map(f => <option value={f.id}>{f.label}</option>)}
         </select>
         <button class="btn indigo" type="submit">Ver jigs →</button>
@@ -113,7 +113,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
                   <div>
                     <h4>{j.name}</h4>
                     {j.nameJa && <div class="ja jp">{j.nameJa}</div>}
-                    <div class="w">{textoPesos(pesos(j))}{j.colors?.length ? ` · ${j.colors.length} cores` : ''}</div>
+                    <div class="w"><span class="p">{faixaPesos(pesos(j))}</span>{j.colors?.length ? <span class="c"><i aria-hidden="true"></i>{j.colors.length} cores</span> : null}</div>
                   </div>
                 </a>
               ))}

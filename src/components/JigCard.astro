@@ -1,5 +1,5 @@
 ---
-import { urlJig, pesos, textoPesos, faixasDoJig, fabricante } from '../lib/dados.js';
+import { urlJig, pesos, faixaPesos, faixasDoJig, fabricante } from '../lib/dados.js';
 const { jig, comFabricante = true, etiqueta = false } = Astro.props;
 const fab = fabricante(jig.manufacturer);
 const lista = pesos(jig);
@@ -15,8 +15,8 @@ const busca = [jig.name, jig.nameJa, fab?.name, jig.series].filter(Boolean).join
     {comFabricante && <div class="mk">{fab?.name}</div>}
     <h3><span class="nm">{jig.name}</span>{jig.discontinued && <span class="fora">Fora de linha</span>}</h3>
     <div class="w">
-      {lista.length > 0 && <span>{textoPesos(lista)}</span>}
-      {cores > 0 && <span>{cores} cores</span>}
+      <span class="p">{faixaPesos(lista)}</span>
+      {cores > 0 && <span class="c"><i aria-hidden="true"></i>{cores} {cores === 1 ? 'cor' : 'cores'}</span>}
     </div>
   </div>
 </a>

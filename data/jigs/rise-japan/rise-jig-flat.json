@@ -1,0 +1,453 @@
+{
+  "id": "rise-japan/rise-jig-flat",
+  "slug": "rise-jig-flat",
+  "manufacturer": "rise-japan",
+  "name": "RISE JIG FLAT",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1200
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1300
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1400
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 125,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1650
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1750
+    },
+    {
+      "weightG": 175,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1900
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2200
+    },
+    {
+      "weightG": 225,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2400
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "RJ01",
+      "nameJa": "シルバー",
+      "name": "シルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        125,
+        150,
+        175,
+        200,
+        225,
+        250
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ01.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/RJ01-SILVER.jpg",
+      "jan": []
+    },
+    {
+      "code": "RJ02",
+      "nameJa": "ブルピン",
+      "name": "ブルピン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ02.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/RJ02-BURUPIN.jpg",
+      "jan": []
+    },
+    {
+      "code": "RJ03",
+      "nameJa": "赤金",
+      "name": "赤金",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ03.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/RJ03-AKAKIN.jpg",
+      "jan": []
+    },
+    {
+      "code": "RJ04",
+      "nameJa": "グリーンゴールド",
+      "name": "グリーンゴールド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ04.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/RJ04-GREEN-GOLD.jpg",
+      "jan": []
+    },
+    {
+      "code": "RJ06",
+      "nameJa": "サイドピンク",
+      "name": "サイドピンク",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ06.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/RJ06-SIDE-PINK.jpg",
+      "jan": []
+    },
+    {
+      "code": "RJ07",
+      "nameJa": "ゼブラグロー",
+      "name": "ゼブラグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ07.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/RJ07-ZEBRA-GLOW.jpg",
+      "jan": []
+    },
+    {
+      "code": "RJ08",
+      "nameJa": "UVアカキンゼブラグロー",
+      "name": "UVアカキンゼブラグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        175,
+        200,
+        225,
+        250
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ08.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/RJ08-UVアカキンゼブラグロー-scaled.jpg",
+      "jan": []
+    },
+    {
+      "code": "RJ10",
+      "nameJa": "イカグロードット",
+      "name": "イカグロードット",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        175,
+        200,
+        225,
+        250
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ10.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/RJ010-イカグロードット-scaled.jpg",
+      "jan": []
+    },
+    {
+      "code": "RJ12",
+      "nameJa": "サイドレッドゼブラグロー",
+      "name": "サイドレッドゼブラグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ12.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/RJ12-SIDERED-ZEBRA-GLOW.jpg",
+      "jan": []
+    },
+    {
+      "code": "RJ13",
+      "nameJa": "グリーンゴールドゼブラグロー",
+      "name": "グリーンゴールドゼブラグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        125,
+        150,
+        175,
+        200,
+        225,
+        250
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ13.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/RJ13-グリーンゴールドゼブラグロー-scaled.jpg",
+      "jan": []
+    },
+    {
+      "code": "RJ15",
+      "nameJa": "リアグロー",
+      "name": "リアグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        175,
+        200,
+        225,
+        250
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ15.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/RJ15-リアグロー-scaled.jpg",
+      "jan": []
+    },
+    {
+      "code": "RJ16",
+      "nameJa": "片面グロー",
+      "name": "片面グロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        175,
+        200,
+        225,
+        250
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ16.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/RJ16-カタメングロー-scaled.jpg",
+      "jan": []
+    },
+    {
+      "code": "RJ26",
+      "nameJa": "ON/OFF SWITCH",
+      "name": "ON/OFF SWITCH",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "RJ27",
+      "nameJa": "ムラオレ",
+      "name": "ムラオレ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        45,
+        60,
+        80,
+        100,
+        125,
+        150
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "RJ33",
+      "nameJa": "紅葉おろし",
+      "name": "紅葉おろし",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        175,
+        200,
+        225,
+        250
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ33.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/【2026】RJ33-紅葉おろし.png",
+      "jan": []
+    },
+    {
+      "code": "RJ34",
+      "nameJa": "カタクチ",
+      "name": "カタクチ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        175,
+        200,
+        225,
+        250
+      ],
+      "image": "/images/jigs/rise-japan/rise-jig-flat/RJ34.webp",
+      "sourceImage": "https://rise-japan.jp/wp/wp-content/uploads/2022/03/【2026】RJ34-カタクチ.png",
+      "jan": []
+    }
+  ],
+  "features": [
+    {
+      "ja": "45g フロントフック：ロング-L／リアフック：ショート-L",
+      "pt": ""
+    },
+    {
+      "ja": "60g フロントフック：ロング-L／リアフック：ショート-L",
+      "pt": ""
+    },
+    {
+      "ja": "80g フロントフック：ロング-L／リアフック：ショート-L",
+      "pt": ""
+    },
+    {
+      "ja": "100g フロントフック：ロング-LL／リアフック：ショート-LL",
+      "pt": ""
+    },
+    {
+      "ja": "125g フロントフック：ロング-LL／リアフック：ショート-LL",
+      "pt": ""
+    },
+    {
+      "ja": "150g フロントフック：ロング-LL／リアフック：ショート-LL",
+      "pt": ""
+    },
+    {
+      "ja": "175g フロントフック：※ロング-M／リアフック：※ショート-M",
+      "pt": ""
+    },
+    {
+      "ja": "200g フロントフック：※ロング-M／リアフック：※ショート-M",
+      "pt": ""
+    },
+    {
+      "ja": "225g フロントフック：※ロング-L／リアフック：※ショート-L",
+      "pt": ""
+    },
+    {
+      "ja": "250g フロントフック：※ロング-L／リアフック：※ショート-L",
+      "pt": ""
+    },
+    {
+      "ja": "価格は税抜（税込は表記のとおり）",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "・フラット面とアール面の左右(表裏)非対称デザイン\n・ただ巻きでウォブリング、STOP&GOでクイックアクション\n・フリーフォールではヒラヒラと大きくスライドしスローに水平フォール\n・ウェイト毎に最適なバランスを追求したボディ設計\n・そのまま使える魚皮ティンセル仕様の専用HOOK搭載\n細部詳細1\n左右(表裏)非対称デザイン\n細部詳細2\nフラット面のカレントバンパーによってメリハリのあるクイックアクションを発生\n細部詳細3\nフラット面とアール面が受ける水圧差によってただ巻きでもしっかりと泳ぐ\n細部詳細4\nアール面テールに設けたスリットによって水切れが増しキレのあるアクションを実現",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/rise-japan/rise-jig-flat/RJ01.webp",
+    "gallery": [
+      "/images/jigs/rise-japan/rise-jig-flat/g01.webp",
+      "/images/jigs/rise-japan/rise-jig-flat/g02.webp",
+      "/images/jigs/rise-japan/rise-jig-flat/g03.webp",
+      "/images/jigs/rise-japan/rise-jig-flat/g04.webp",
+      "/images/jigs/rise-japan/rise-jig-flat/g05.webp",
+      "/images/jigs/rise-japan/rise-jig-flat/g06.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://rise-japan.jp/rise-jig-flat/",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-07",
+  "source": {
+    "reader": "novos/rise-japan",
+    "url": "https://rise-japan.jp/rise-jig-flat/",
+    "fetchedAt": "2026-11-07",
+    "reviewedAt": null
+  }
+}

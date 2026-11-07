@@ -1,0 +1,373 @@
+{
+  "id": "fisherman/andaman",
+  "slug": "andaman",
+  "manufacturer": "fisherman",
+  "name": "Andaman",
+  "nameJa": "アンダマン",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 150,
+      "lengthMm": 145,
+      "widthMm": null,
+      "priceJpy": 3200
+    },
+    {
+      "weightG": 185,
+      "lengthMm": 175,
+      "widthMm": null,
+      "priceJpy": 3400
+    },
+    {
+      "weightG": 210,
+      "lengthMm": 185,
+      "widthMm": null,
+      "priceJpy": 3900
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 190,
+      "widthMm": null,
+      "priceJpy": 4500
+    },
+    {
+      "weightG": 310,
+      "lengthMm": 200,
+      "widthMm": null,
+      "priceJpy": 5200
+    },
+    {
+      "weightG": 400,
+      "lengthMm": 205,
+      "widthMm": null,
+      "priceJpy": 5800
+    },
+    {
+      "weightG": 600,
+      "lengthMm": 215,
+      "widthMm": null,
+      "priceJpy": 6200
+    },
+    {
+      "weightG": 720,
+      "lengthMm": 220,
+      "widthMm": null,
+      "priceJpy": 7000
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "N1",
+      "nameJa": "ノーマルうろこ ピンク",
+      "name": "Normal scale Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0N1.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c1.png",
+      "jan": []
+    },
+    {
+      "code": "N2",
+      "nameJa": "ノーマルうろこ クリアレッド＆ゴールド",
+      "name": "Normal scale Clear Red & Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0N2.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c2.png",
+      "jan": []
+    },
+    {
+      "code": "N3",
+      "nameJa": "ノーマルうろこ ブルー",
+      "name": "Normal scale Blue",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0N3.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c3.png",
+      "jan": []
+    },
+    {
+      "code": "N4",
+      "nameJa": "ノーマルうろこ ピンク＆グリーン",
+      "name": "Normal scale Pink & Green",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0N4.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c4.png",
+      "jan": []
+    },
+    {
+      "code": "N5",
+      "nameJa": "ノーマルうろこ オレンジ＆ゴールド",
+      "name": "Normal scale Orange & Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0N5.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c5.png",
+      "jan": []
+    },
+    {
+      "code": "N6",
+      "nameJa": "ノーマルうろこ ベーシック",
+      "name": "Normal scale Basic",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0N6.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c6.png",
+      "jan": []
+    },
+    {
+      "code": "W1",
+      "nameJa": "波うろこ ピンク",
+      "name": "Wave scale Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0W1.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c7.png",
+      "jan": []
+    },
+    {
+      "code": "W2",
+      "nameJa": "波うろこ クリアレッド＆ゴールド",
+      "name": "Wave scale Clear Red & Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0W2.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c8.png",
+      "jan": []
+    },
+    {
+      "code": "W3",
+      "nameJa": "波うろこ ブルー",
+      "name": "Wave scale Blue",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0W3.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c9.png",
+      "jan": []
+    },
+    {
+      "code": "W4",
+      "nameJa": "波うろこ ピンク＆グリーン",
+      "name": "Wave scale Pink & Green",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0W4.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c10.png",
+      "jan": []
+    },
+    {
+      "code": "W5",
+      "nameJa": "波うろこ オレンジ＆ゴールド",
+      "name": "Wave scale Orange & Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0W5.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c11.png",
+      "jan": []
+    },
+    {
+      "code": "W6",
+      "nameJa": "波うろこ ベーシック",
+      "name": "Wave scale Basic",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0W6.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c12.png",
+      "jan": []
+    },
+    {
+      "code": "G1",
+      "nameJa": "蓄光 ピンク",
+      "name": "Glow Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        150,
+        185,
+        210,
+        250,
+        310,
+        400,
+        600,
+        720
+      ],
+      "image": "/images/jigs/fisherman/andaman/0G1.webp",
+      "sourceImage": "/tmp/claude-0/-home-user-projeto-jig/7027cf2c-8b9e-5da1-9cc2-0f2fd80381a1/scratchpad/raw/fa-recortes/c13.png",
+      "jan": []
+    }
+  ],
+  "features": [
+    {
+      "ja": "価格は税抜",
+      "pt": ""
+    },
+    {
+      "ja": "上記のカラー以外にスペシャルカラーもあり（要問い合わせ）",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "海水抵抗が小さい大物用ジグ\nアンダマンジグの名称は、インド洋アンダマン諸島でテストしたことに由来しています。大物用として開発されたアンダマンジグの特徴は、海水の抵抗を極小した魚形状のシンプルなデザインです。アンダマンジグはワンピッチジギングで大きな威力を発揮します。アングラーのだれしもが使いこなせるワンピッチジギングは、ハイピッチからスローまで巻く速度をコントロールすることで大魚を誘えます。数々の実績に裏付けられているアンダマンジグです。アンダマン150g〜250gは、超扁平ボディーを採用し、サイドスライド系ジグとしても力を発揮します。\nアンダマン250g〜720gはカンパチ・イソマグロなど大物系ジグとして開発されました。水深200ｍを越えるスーパーディープゾーンへ素早く到達し、負担の少ない軽いリーディングとシャープな動きがカンパなどを魅了します。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/fisherman/andaman/0N1.webp",
+    "gallery": [
+      "/images/jigs/fisherman/andaman/g01.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.fisherman.ne.jp/lure/andaman",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-07",
+  "source": {
+    "reader": "novos/fisherman",
+    "url": "https://www.fisherman.ne.jp/lure/andaman",
+    "fetchedAt": "2026-11-07",
+    "reviewedAt": null
+  }
+}

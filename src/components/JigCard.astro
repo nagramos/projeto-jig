@@ -13,7 +13,7 @@ const busca = [jig.name, jig.nameJa, fab?.name, jig.series].filter(Boolean).join
     : <div class="img vazio" aria-hidden="true"></div>}
   <div class="body">
     {comFabricante && <div class="mk">{fab?.name}</div>}
-    <h3>{jig.name}{jig.discontinued && <span class="fora">Fora de linha</span>}</h3>
+    <h3><span class="nm">{jig.name}</span>{jig.discontinued && <span class="fora">Fora de linha</span>}</h3>
     <div class="w">
       {lista.length > 0 && <span>{textoPesos(lista)}</span>}
       {cores > 0 && <span>{cores} cores</span>}

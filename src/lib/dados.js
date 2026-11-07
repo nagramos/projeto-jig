@@ -103,3 +103,27 @@ export function ultimos(n = 8) {
     .sort((a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || porNome(a, b))
     .slice(0, n);
 }
+
+// ---------- vídeos (Jigs em ação) ----------
+/** Todos os vídeos cadastrados nos jigs, sem repetir o mesmo vídeo. Cada item: { id, jig, fab } */
+export function videosEmAcao() {
+  const vistos = new Set(); const lista = [];
+  for (const j of jigs) for (const v of j.videos || []) {
+    if (!v.youtubeId || vistos.has(v.youtubeId)) continue;
+    vistos.add(v.youtubeId); lista.push({ id: v.youtubeId, jig: j, fab: fabricante(j.manufacturer) });
+  }
+  return lista;
+}
+/** Vídeos da home: os da semana em home.json (campo videos: [{youtubeId, jig}]) ou, se vazio,
+ *  um por fabricante, sorteados de forma estável pela semana. */
+export function videosDaHome(n = 4) {
+  const todos = videosEmAcao();
+  const fixos = (home.videos || []).map(v => todos.find(t => t.id === v.youtubeId)).filter(Boolean);
+  if (fixos.length >= n) return fixos.slice(0, n);
+  const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const sem = home.week || '';
+  const porFab = new Map();
+  for (const t of todos) if (!porFab.has(t.jig.manufacturer)) porFab.set(t.jig.manufacturer, t);
+  const extra = [...porFab.values()].filter(t => !fixos.includes(t)).sort((a, b) => hash(sem + a.id) - hash(sem + b.id));
+  return [...fixos, ...extra].slice(0, n);
+}

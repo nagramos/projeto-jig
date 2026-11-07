@@ -1,27 +1,54 @@
 ---
 import Base from '../layouts/Base.astro';
-import { home, jigs, fabricante, urlJig } from '../lib/dados.js';
-// vídeos da home + vídeos cadastrados nos jigs
-const daHome = (home.videos || []).map(v => ({ ...v, jig: jigs.find(j => j.id === v.jig) }));
-const dosJigs = jigs.flatMap(j => (j.videos || []).filter(v => v.youtubeId).map(v => ({ ...v, jig: j })));
-const videos = [...daHome, ...dosJigs.filter(v => !daHome.some(h => h.youtubeId === v.youtubeId))];
+import { videosEmAcao, urlJig } from '../lib/dados.js';
+const videos = videosEmAcao();
+const fabs = [...new Map(videos.map(v => [v.fab.id, v.fab])).values()].sort((a, b) => a.name.localeCompare(b.name));
+const conta = id => videos.filter(v => v.fab.id === id).length;
 ---
 <Base title="Jigs em ação" ativo="acao">
   <div class="page-head" slot="head">
     <div class="crumbs"><a href="/">Início</a> › Jigs em ação</div>
     <h1>Jigs em ação</h1>
-    <p>Vídeos de pesca e demonstrações dos fabricantes, organizados por modelo.</p>
+    <p>{videos.length} vídeos de pesca e demonstrações, de {fabs.length} fabricantes.</p>
   </div>
   <main class="wrap">
-    <section>
-      {videos.length
-        ? <div class="videos">{videos.map(v => (
-            <div>
-              <div class="video"><iframe src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}`} title={v.title || 'Vídeo'} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-              {v.jig && <p style="margin:8px 0 0;font-size:14px"><a href={urlJig(v.jig)} style="color:var(--ai);font-weight:600">{v.jig.name}</a> <span class="muted">· {fabricante(v.jig.manufacturer)?.name}</span></p>}
-            </div>
-          ))}</div>
-        : <div class="vazio-box">Os primeiros vídeos serão adicionados em breve.</div>}
-    </section>
+    <div class="chips" id="filtro">
+      <button class="chip on" data-f="">Todos<span>{videos.length}</span></button>
+      {fabs.map(f => <button class="chip" data-f={f.id}>{f.name}<span>{conta(f.id)}</span></button>)}
+    </div>
+    <div class="vgrid" id="vgrid">
+      {videos.map(v => (
+        <div class="vcard" data-f={v.fab.id} hidden>
+          <div class="video"><button class="facade" type="button" data-id={v.id} aria-label={`Assistir ${v.jig.name}`}>
+            <img src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" loading="lazy" onerror="this.remove()"><span class="play"></span></button></div>
+          <p><a href={urlJig(v.jig)}>{v.jig.name}</a><span>{v.fab.name}</span></p>
+        </div>
+      ))}
+    </div>
+    <button class="vmais" id="vmais" type="button">Mostrar mais vídeos</button>
   </main>
 </Base>
+
+<script>
+  const POR_PAGINA = 24;
+  let filtro = '', mostrados = POR_PAGINA;
+  const cards = [...document.querySelectorAll('.vcard')];
+  const mais = document.getElementById('vmais');
+  function atualizar() {
+    const alvo = cards.filter(c => !filtro || c.dataset.f === filtro);
+    cards.forEach(c => (c.hidden = true));
+    alvo.slice(0, mostrados).forEach(c => (c.hidden = false));
+    mais.hidden = alvo.length <= mostrados;
+  }
+  document.getElementById('filtro').addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    document.querySelectorAll('#filtro .chip').forEach(x => x.classList.toggle('on', x === b));
+    filtro = b.dataset.f; mostrados = POR_PAGINA; atualizar();
+  });
+  mais.addEventListener('click', () => { mostrados += POR_PAGINA; atualizar(); });
+  document.getElementById('vgrid').addEventListener('click', e => {
+    const f = e.target.closest('.facade'); if (!f) return;
+    f.parentElement.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.dataset.id}?autoplay=1&rel=0" title="Vídeo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  });
+  atualizar();
+</script>

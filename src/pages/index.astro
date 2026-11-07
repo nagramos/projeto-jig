@@ -55,7 +55,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
         {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => <button type="button" data-l={l} disabled={!letras.has(l)}>{l}</button>)}
       </div>
       <div class="brands" id="brands">
-        <a class="brand all" href="/jigs/"><div class="tile"><div class="wm">TODOS<small>ver todos os jigs</small></div></div><div class="cap"><span>Todos</span><span>{total}</span></div></a>
+        <a class="brand all" href="/fabricantes/"><div class="tile"><div class="wm"><small>Ver</small><b>TODOS</b><small>os Jigs</small></div></div><div class="cap"><span>Todos</span><span>{fabricantes.length}</span></div></a>
         {fabricantes.map(f => <BrandTile fab={f} />)}
       </div>
       <form class="weight" action="/jigs/" method="get">

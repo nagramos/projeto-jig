@@ -3,7 +3,8 @@ import fs from 'node:fs';
 import { gravarModelo, gravarFabricante } from './montar.js';
 import { texto } from './texto.js';
 gravarFabricante({ id: 'buddy-works', name: 'Buddy Works', nameJa: 'バディーワークス', website: 'https://www.buddyworks.jp/' });
-const MODELOS = { hilackhirame: 'flat', offbait: 'flat', offcon: 'flat', offspin: 'flat', onbait: 'flat', sandalon: 'flat', shallowstar: 'flat', slimpeas: 'flat', sunamaru: 'flat', henchman: 'bluerunner', right8: 'bluerunner' };
+// hilackhirame (HILACK) é uma sinking pencil, não um jig: fica de fora.
+const MODELOS = { offbait: 'flat', offcon: 'flat', offspin: 'flat', onbait: 'flat', sandalon: 'flat', shallowstar: 'flat', slimpeas: 'flat', sunamaru: 'flat', henchman: 'bluerunner', right8: 'bluerunner' };
 for (const [slug, cat] of Object.entries(MODELOS)) {
   const url = `https://www.buddyworks.jp/product/${cat}/${slug}.html`;
   const h = fs.readFileSync(`${process.env.NOVOS_RAW}/buddy--${slug}`, 'utf8');

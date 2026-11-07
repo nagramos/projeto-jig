@@ -1,0 +1,341 @@
+{
+  "id": "damiki-japan/suplex",
+  "slug": "suplex",
+  "manufacturer": "damiki-japan",
+  "name": "Suplex",
+  "nameJa": "スープレックス",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 130,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1250
+    },
+    {
+      "weightG": 160,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1500
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1800
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2000
+    },
+    {
+      "weightG": 300,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2300
+    },
+    {
+      "weightG": 350,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2500
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2700
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ストロボピンク",
+      "name": "ストロボピンク",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "image": "/images/jigs/damiki-japan/suplex/001.webp",
+      "sourceImage": "https://www.damiki-japan.com/01_damiki/02_toukon/img/suplex/chart_01.png",
+      "jan": []
+    },
+    {
+      "code": "02",
+      "nameJa": "ストロボブラック ケイムラコート",
+      "name": "ストロボブラック ケイムラコート",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "image": "/images/jigs/damiki-japan/suplex/002.webp",
+      "sourceImage": "https://www.damiki-japan.com/01_damiki/02_toukon/img/suplex/chart_02.png",
+      "jan": []
+    },
+    {
+      "code": "03",
+      "nameJa": "オールシルバー/グロー グロー",
+      "name": "オールシルバー/グロー グロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "image": "/images/jigs/damiki-japan/suplex/003.webp",
+      "sourceImage": "https://www.damiki-japan.com/01_damiki/02_toukon/img/suplex/chart_03.png",
+      "jan": []
+    },
+    {
+      "code": "04",
+      "nameJa": "オールシルバー/ケイムラ ケイムラコート",
+      "name": "オールシルバー/ケイムラ ケイムラコート",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "image": "/images/jigs/damiki-japan/suplex/004.webp",
+      "sourceImage": "https://www.damiki-japan.com/01_damiki/02_toukon/img/suplex/chart_04.png",
+      "jan": []
+    },
+    {
+      "code": "05",
+      "nameJa": "リアルイワシ",
+      "name": "リアルイワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "image": "/images/jigs/damiki-japan/suplex/005.webp",
+      "sourceImage": "https://www.damiki-japan.com/01_damiki/02_toukon/img/suplex/chart_05.png",
+      "jan": []
+    },
+    {
+      "code": "06",
+      "nameJa": "ブルピンイワシ",
+      "name": "ブルピンイワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "image": "/images/jigs/damiki-japan/suplex/006.webp",
+      "sourceImage": "https://www.damiki-japan.com/01_damiki/02_toukon/img/suplex/chart_06.png",
+      "jan": []
+    },
+    {
+      "code": "07",
+      "nameJa": "ムラアカキン",
+      "name": "ムラアカキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "image": "/images/jigs/damiki-japan/suplex/007.webp",
+      "sourceImage": "https://www.damiki-japan.com/01_damiki/02_toukon/img/suplex/chart_07.png",
+      "jan": []
+    },
+    {
+      "code": "66",
+      "nameJa": "ギラギラシルバーキャンディ",
+      "name": "ギラギラシルバーキャンディ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "image": "/images/jigs/damiki-japan/suplex/066.webp",
+      "sourceImage": "https://www.damiki-japan.com/01_damiki/02_toukon/img/suplex/66.png",
+      "jan": []
+    },
+    {
+      "code": "67",
+      "nameJa": "ギラギラゴールドキャンディ",
+      "name": "ギラギラゴールドキャンディ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "image": "/images/jigs/damiki-japan/suplex/067.webp",
+      "sourceImage": "https://www.damiki-japan.com/01_damiki/02_toukon/img/suplex/67.png",
+      "jan": []
+    },
+    {
+      "code": "08",
+      "nameJa": "グロースポット/シルバー",
+      "name": "グロースポット/シルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "image": "/images/jigs/damiki-japan/suplex/008.webp",
+      "sourceImage": "https://www.damiki-japan.com/01_damiki/02_toukon/img/suplex/suplex200g_08.png",
+      "jan": []
+    },
+    {
+      "code": "09",
+      "nameJa": "グロースポット/レッド",
+      "name": "グロースポット/レッド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "image": "/images/jigs/damiki-japan/suplex/009.webp",
+      "sourceImage": "https://www.damiki-japan.com/01_damiki/02_toukon/img/suplex/suplex200g_09.png",
+      "jan": []
+    },
+    {
+      "code": "10",
+      "nameJa": "グロースポット/ブラック",
+      "name": "グロースポット/ブラック",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        100,
+        130,
+        160,
+        200,
+        250,
+        300,
+        350,
+        400
+      ],
+      "image": "/images/jigs/damiki-japan/suplex/010.webp",
+      "sourceImage": "https://www.damiki-japan.com/01_damiki/02_toukon/img/suplex/suplex200g_10.png",
+      "jan": []
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "グロースポット\nギラギラカラー\n※300〜400gは少量生産品となります。\n※デザイン、仕様など予告なく変更する場合があります。\nウェイトバランス\n姿勢変化を敏感に行い、漂うかのような水平姿勢を生むセンターバランス\n形状\n操作性と潮抜けの良さを追求したコンパクトなボディ形状\nダブルキール\n特徴であるダブルキールが、投入から着底までのスムーズなフォールと、喰わせのためのショートレンジでの姿勢変化を高次元で両立させる。\n喰わせのフォールをジグ自体がオートマティックに演じることが可能。\nストロボブラック\nケイムラコート\nグロー\nケイムラコート\nギラギラカラー\nグロースポット",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/damiki-japan/suplex/001.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.damiki-japan.com/01_damiki/02_toukon/suplex.html",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-07",
+  "source": {
+    "reader": "novos/damiki-japan",
+    "url": "https://www.damiki-japan.com/01_damiki/02_toukon/suplex.html",
+    "fetchedAt": "2026-11-07",
+    "reviewedAt": null
+  }
+}

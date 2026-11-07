@@ -75,10 +75,11 @@ nav.main .search button{background:none;border:0;color:#cfd5e4;padding:6px 8px}
 .brand .cap{display:flex;justify-content:space-between;gap:6px;font-size:12px;margin-top:8px;padding:0 4px;color:#3c3b44}
 .brand .cap span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brand .cap span:last-child{color:var(--muted)}
-.brand.all .tile{background:var(--indigo-2);border:2px solid var(--sea)}
+.brand.all .tile{background:var(--shu);border:2px solid var(--shu)}
+.brand.all:hover .tile{background:#b9371f;border-color:#b9371f}
 .brand.all .tile .wm{color:#fff;font-size:17px;font-weight:700;letter-spacing:.08em;text-align:center}
-.brand.all .tile .wm small{display:block;font-weight:400;font-size:12px;letter-spacing:.04em;color:#b7d9df;margin-top:2px}
-.brand.all .cap{color:var(--indigo);font-weight:700}
+.brand.all .tile .wm small{display:block;font-weight:400;font-size:12px;letter-spacing:.04em;color:#fbe3dc;margin-top:2px}
+.brand.all .cap{color:var(--shu);font-weight:700}
 .letters{display:flex;flex-wrap:wrap;gap:4px;padding-bottom:18px}
 .letters button{border:0;background:none;padding:2px 7px;border-radius:6px;font-size:13px;color:var(--muted);font-weight:600}
 .letters button:hover{background:var(--paper-2);color:var(--indigo)}
@@ -264,8 +265,9 @@ table.medidas td.anzol{font-size:13px;color:#3c3b44}
 .ig svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .ig:hover{background:#fff;color:var(--indigo)}
 nav.main .ig+.search{margin-left:0}
-.ondas-rodape{background:var(--paper);margin-top:-1px}
-.ondas-rodape div{height:clamp(110px,22vw,260px);background:url(/images/ondas-rodape.webp) center bottom/cover no-repeat}
+.ondas-rodape{position:relative;overflow:hidden;background:var(--paper);margin-top:-1px;height:clamp(80px,11vw,140px)}
+.ondas-rodape div{position:absolute;inset:0;background:url(/images/ondas-rodape.webp) right bottom/auto 100% no-repeat}
+.ondas-rodape div+div{transform:scaleX(-1)}
 footer.site{background:#0f1f3d;color:#a9b4cf;font-size:14px;padding:6px 0 34px;margin-top:-2px}
 footer.site .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
 footer.site .logo{color:#fff;font-size:18px}

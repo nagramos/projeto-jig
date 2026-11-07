@@ -1,0 +1,527 @@
+{
+  "id": "cross-two/phoenix",
+  "slug": "phoenix",
+  "manufacturer": "cross-two",
+  "name": "Phoenix",
+  "nameJa": "フェニックス",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 890
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 980
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1080
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "コットンキャンディー",
+      "name": "Cotton Candy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "2",
+      "nameJa": "レッドキャンディー",
+      "name": "Red Candy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "3",
+      "nameJa": "ブラックキャンディー",
+      "name": "Black Candy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "4",
+      "nameJa": "アカキン",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "5",
+      "nameJa": "レッドピンク",
+      "name": "Red Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "6",
+      "nameJa": "レッドヘッド",
+      "name": "Red Head",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "7",
+      "nameJa": "ライムチャート",
+      "name": "Lime Chart",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "8",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "9",
+      "nameJa": "オーシャンブルー",
+      "name": "Ocean Blue",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "10",
+      "nameJa": "アジ",
+      "name": "Horse Mackerel",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "11",
+      "nameJa": "レッドブラック",
+      "name": "Red Black",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "12",
+      "nameJa": "ゴールドブラック",
+      "name": "Gold Black",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "13",
+      "nameJa": "グロー",
+      "name": "Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "14",
+      "nameJa": "チャートグロー",
+      "name": "Chart Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "15",
+      "nameJa": "ピンクグロー",
+      "name": "Pink Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "16",
+      "nameJa": "マッドブラック",
+      "name": "Matte Black",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "17",
+      "nameJa": "マッドグリーン",
+      "name": "Matte Green",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "18",
+      "nameJa": "マッドピンク",
+      "name": "Matte Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "EX1",
+      "nameJa": "ゴールドピンク",
+      "name": "Gold Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "EX2",
+      "nameJa": "クラウン",
+      "name": "Crown",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "EX3",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "EX4",
+      "nameJa": "セグロ",
+      "name": "Black Back",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "EX5",
+      "nameJa": "ブラックピンク",
+      "name": "Black Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "EX6",
+      "nameJa": "ブラックベリーレッド",
+      "name": "Black Belly Red",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "EX7",
+      "nameJa": "チャートブルー",
+      "name": "Chart Blue",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "EX8",
+      "nameJa": "グローオレンジ",
+      "name": "Glow Orange",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "EX9",
+      "nameJa": "マッドピンクブラック",
+      "name": "Matte Pink Black",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "EX10",
+      "nameJa": "マッドレッドブラック",
+      "name": "Matte Red Black",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    }
+  ],
+  "features": [
+    {
+      "ja": "圧倒的な飛距離を叩き出すヘッド形状",
+      "pt": ""
+    },
+    {
+      "ja": "OWNER社製のフック ST46#6使用",
+      "pt": ""
+    },
+    {
+      "ja": "計算し尽くしたボディバランスにて超リアルスイムを実現",
+      "pt": ""
+    },
+    {
+      "ja": "つや消しマットを含む豊富なカラーラインアップ",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "CROSS TWO METAL VIBRATION。圧倒的な飛距離、微波動リアルスイム！ XII CROSS TWO VIBRATION始動！\nCROSS TWOバイブ 飛ばせば火を吹くぜ！届かなかったエリアその先まで、リアルバイブレーションスイムで完全攻略!!\nプレミアムカラー（#EX1〜#EX10）は限定生産モデル。FOOK/OWNER ST46RD#6を使用（ノーマルモデルはシルバー、プレミアムモデルはレッド針仕様）。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/cross-two/phoenix/g01.webp",
+    "gallery": [
+      "/images/jigs/cross-two/phoenix/g01.webp",
+      "/images/jigs/cross-two/phoenix/g02.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://x2jp.co.jp/user_data/phoenix.php",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-07",
+  "source": {
+    "reader": "novos/cross-two",
+    "url": "https://x2jp.co.jp/user_data/phoenix.php",
+    "fetchedAt": "2026-11-07",
+    "reviewedAt": null
+  }
+}

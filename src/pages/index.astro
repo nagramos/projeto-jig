@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import BrandTile from '../components/BrandTile.astro';
-import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, series, faixaTotal, ultimos } from '../lib/dados.js';
+import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, series, faixaTotal, ultimos, videosDaHome } from '../lib/dados.js';
 
 const total = jigs.length;
 const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
@@ -17,8 +17,7 @@ while (modelosDestaque.length < 4 && destaque.jigs.length > modelosDestaque.leng
   modelosDestaque.push(prox);
 }
 const seriesDestaque = series(destaque);
-const videos = home.videos || [];
-const vPrincipal = videos[0];
+const videos = videosDaHome(4);
 
 // imagens do topo: 3 cores da Jigpara Short (se existirem)
 const short = jigs.find(j => j.id === 'major-craft/jigpara-short');
@@ -140,16 +139,19 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
         <a class="more" href="/jigs-em-acao/">Ver todos os vídeos →</a>
       </div>
       <div class="player">
-        <div class="video">
-          {vPrincipal
-            ? <iframe src={`https://www.youtube-nocookie.com/embed/${vPrincipal.youtubeId}`} title={vPrincipal.title || 'Vídeo'} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            : <><div class="play"></div><div class="cap"><b>Em breve</b>Os vídeos escolhidos da semana aparecem aqui.</div></>}
+        <div class="video" id="vmain">
+          {videos[0] && <button class="facade" type="button" data-id={videos[0].id} aria-label={`Assistir ${videos[0].jig.name}`}>
+            <img src={`https://i.ytimg.com/vi/${videos[0].id}/hqdefault.jpg`} alt="" onerror="this.remove()">
+            <span class="play"></span>
+            <span class="cap"><b>{videos[0].jig.name}</b>{videos[0].fab?.name}</span>
+          </button>}
         </div>
         <div class="playlist">
-          {(videos.length > 1 ? videos.slice(1, 4) : [1, 2, 3]).map(v => (
-            typeof v === 'object'
-              ? <a class="pl" href={`https://www.youtube.com/watch?v=${v.youtubeId}`} target="_blank" rel="noopener"><img class="th" src={`https://i.ytimg.com/vi/${v.youtubeId}/mqdefault.jpg`} alt="" loading="lazy"><div><b>{v.title}</b><span>YouTube</span></div></a>
-              : <div class="pl"><div class="th"></div><div><b>Vídeo em breve</b><span>Fabricante · modelo</span></div></div>
+          {videos.slice(1).map(v => (
+            <button class="pl" type="button" data-id={v.id} data-nome={v.jig.name} data-fab={v.fab?.name}>
+              <img class="th" src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" loading="lazy" onerror="this.remove()">
+              <div><b>{v.jig.name}</b><span>{v.fab?.name}</span></div>
+            </button>
           ))}
         </div>
       </div>
@@ -166,4 +168,10 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
     const el = box.querySelector(`.brand:not(.all)[data-l="${b.dataset.l}"]`);
     if (el) box.scrollTo({ left: el.offsetLeft - box.offsetLeft, behavior: 'smooth' });
   }));
+
+  // player: clique no vídeo carrega o YouTube; clique na lista troca o vídeo principal
+  const vmain = document.getElementById('vmain');
+  const tocar = id => { vmain.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Vídeo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; };
+  vmain?.addEventListener('click', e => { const f = e.target.closest('.facade'); if (f) tocar(f.dataset.id); });
+  document.querySelectorAll('.playlist .pl').forEach(b => b.addEventListener('click', () => tocar(b.dataset.id)));
 </script>

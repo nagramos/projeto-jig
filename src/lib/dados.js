@@ -41,6 +41,12 @@ export const fabricantes = Object.values(arquivosFab).sort(porNome).map(f => ({
 }));
 export const home = Object.values(arquivosHome)[0] || {};
 
+/** País de ORIGEM DA MARCA (ISO 3166-1 alfa-2). Não é o país de fabricação. */
+export const PAISES = { JP: 'Japão', AU: 'Austrália', KR: 'Coreia do Sul', US: 'Estados Unidos', SE: 'Suécia', FI: 'Finlândia', CN: 'China', TW: 'Taiwan', NZ: 'Nova Zelândia', ZA: 'África do Sul', BR: 'Brasil' };
+export const nomePais = codigo => (codigo ? PAISES[codigo] || codigo : '');
+/** "Austrália · AU" */
+export const rotuloPais = codigo => (codigo ? `${nomePais(codigo)} · ${codigo}` : '');
+
 export const fabricante = id => fabricantes.find(f => f.id === id);
 export const urlJig = j => `/jigs/${j.manufacturer}/${j.slug}/`;
 export const urlFab = f => `/fabricantes/${typeof f === 'string' ? f : f.id}/`;

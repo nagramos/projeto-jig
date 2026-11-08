@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import JigCard from '../../components/JigCard.astro';
-import { fabricantes, FAIXAS, series, faixaTotal, totalCores, faixasDoJig } from '../../lib/dados.js';
+import { fabricantes, FAIXAS, series, faixaTotal, totalCores, faixasDoJig, rotuloPais } from '../../lib/dados.js';
 
 export function getStaticPaths() {
   return fabricantes.map(fab => ({ params: { id: fab.id }, props: { fab } }));
@@ -30,11 +30,11 @@ const links = [['site', 'website', 'Site oficial'], ['instagram', 'instagram', '
       <div class="crumbs"><a href="/">Início</a> › <a href="/fabricantes/">Fabricantes</a> › {fab.name}</div>
       <h1>{fab.name}</h1>
       {fab.nameJa && <div class="jp" style="opacity:.6">{fab.nameJa}</div>}
+      {fab.country && <div class="origem" title="País de origem da marca (não é o país de fabricação)">{rotuloPais(fab.country)}</div>}
       <div class="facts">
         <div><b>{fab.jigs.length}</b><span>modelos</span></div>
         <div><b>{faixaTotal(fab.jigs) || '—'}</b><span>pesos</span></div>
         <div><b>{cores || '—'}</b><span>cores cadastradas</span></div>
-        <div><b>{fab.country || '—'}</b><span>origem</span></div>
       </div>
     </div>
     {links.length > 0 && (

@@ -15,6 +15,15 @@ const modelosDestaque = escolhidos.length
   ? escolhidos
   : [...destaque.jigs].filter(j => j.images?.main).sort((a, b) => comFoto(b) - comFoto(a)).slice(0, 6);
 
+// faixa "Coleção Maria" (abaixo dos vídeos): leva à página histórica do fabricante Maria
+const maria = fabricante('maria');
+const mariaJigs = [
+  { src: '/images/home/maria-1.webp', cls: 'm1' },
+  { src: '/images/home/maria-2.webp', cls: 'm2' },
+  { src: '/images/home/maria-3.webp', cls: 'm3' },
+  { src: '/images/home/maria-4.webp', cls: 'm4' },
+];
+
 const vAcao = videoDestaque('acao');
 const vMestres = videoDestaque('mestres');
 const blocosVideo = [
@@ -113,6 +122,24 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
       </div>
     </div>
   </section>
+
+  {maria && (
+    <section class="colecao" aria-labelledby="colecao-titulo">
+      <div class="wrap">
+        <a class="col-faixa" href={urlFab(maria)}>
+          <div class="col-txt">
+            {maria.logo && <img class="col-logo" src={maria.logo} alt="Maria Japan" loading="lazy">}
+            <h2 id="colecao-titulo">Coleção <em>Maria</em></h2>
+            <p>Os jigs que fizeram história</p>
+            <span class="btn">Explorar <i aria-hidden="true">→</i></span>
+          </div>
+          <div class="col-art" aria-hidden="true">
+            {mariaJigs.map(m => <img class={m.cls} src={m.src} alt="" loading="lazy">)}
+          </div>
+        </a>
+      </div>
+    </section>
+  )}
 </Base>
 
 <script>

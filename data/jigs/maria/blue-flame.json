@@ -1,0 +1,208 @@
+{
+  "id": "maria/blue-flame",
+  "slug": "blue-flame",
+  "manufacturer": "maria",
+  "name": "Blue Flame",
+  "nameJa": "",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 210,
+      "lengthMm": 215,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 320,
+      "lengthMm": 235,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [
+    {
+      "weightG": 210,
+      "lengthMm": 215,
+      "colorCode": "GGRH",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 210,
+      "lengthMm": 215,
+      "colorCode": "GP",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 320,
+      "lengthMm": 235,
+      "colorCode": "BPH",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 320,
+      "lengthMm": 235,
+      "colorCode": "GGRH",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 320,
+      "lengthMm": 235,
+      "colorCode": "GP",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    }
+  ],
+  "colors": [
+    {
+      "code": "GGRH",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        320
+      ],
+      "image": "/images/maria/blue-flame/cores/ggrh.webp",
+      "sourceImage": null,
+      "sourceNote": "blue_flame__GGRH__ES21_p02__01__xref179.png"
+    },
+    {
+      "code": "GP",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        210,
+        320
+      ],
+      "image": "/images/maria/blue-flame/cores/gp.webp",
+      "sourceImage": null,
+      "sourceNote": "blue_flame__GP__ES21_p02__01__xref180.png"
+    },
+    {
+      "code": "BPH",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        320
+      ],
+      "image": "/images/maria/blue-flame/cores/bph.webp",
+      "sourceImage": null,
+      "sourceNote": "blue_flame__BPH__ES21_p02__01__xref178.png"
+    }
+  ],
+  "images": {
+    "main": "/images/maria/blue-flame/principal.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": null,
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "addedAt": "2026-11-08",
+  "source": {
+    "sheet": null,
+    "importIds": [],
+    "reader": "maria-acervo-v3",
+    "url": null,
+    "fetchedAt": "2026-11-08",
+    "reviewedAt": null,
+    "note": "Catálogos Maria 2017–2018 e espanhol 2021 (PDF) + pacote MARIA_ATLAS_CLAUDE_V3"
+  },
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "discontinued": false,
+  "historicalImages": [
+    {
+      "id": "maria-blue-flame-h01",
+      "modelId": "maria/blue-flame",
+      "group": "produto",
+      "type": "Fotografia do produto",
+      "caption": "Catálogo espanhol 2021, p. 246",
+      "detail": "1772 × 244 px",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 246,
+      "pdfPage": 2,
+      "colorCode": "pendente",
+      "weightG": "pendente",
+      "thumb": "/images/maria/blue-flame/historico/maria-blue-flame-h01.webp",
+      "original": "/images/maria/acervo/blue_flame/blue_flame__ES21_p02_xref177.png",
+      "widthPx": 1772,
+      "heightPx": 244,
+      "sha256": "76296d1b5eaac77ec5c969ec3fb1e16c16a24534391c078aeccb06ae4e067069",
+      "masterFile": "01_BASE_V1_PDFS/01_MODELOS/blue_flame/imagens_hero/blue_flame__ES21_p02_xref177.png",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-blue-flame-h02",
+      "modelId": "maria/blue-flame",
+      "group": "pagina",
+      "type": "Página de catálogo",
+      "caption": "Catálogo espanhol 2021, p. 246",
+      "detail": "1191 × 1684 px · página compartilhada com outros modelos",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 246,
+      "pdfPage": 2,
+      "colorCode": "n/a",
+      "weightG": "n/a",
+      "thumb": "/images/maria/blue-flame/historico/maria-blue-flame-h02.webp",
+      "original": "/images/maria/acervo/paginas/ES21_pagina_02.png",
+      "widthPx": 1191,
+      "heightPx": 1684,
+      "sha256": "5ff7b899fa0df40bb360b978ed9e1dea439d8a86ad8d54dfd71a175db30b1802",
+      "masterFile": "01_BASE_V1_PDFS/03_PAGINAS_FONTES/ES21_pagina_02.png",
+      "status": "verificada"
+    }
+  ]
+}

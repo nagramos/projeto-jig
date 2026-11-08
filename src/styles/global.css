@@ -417,3 +417,19 @@ html.menu-aberto{overflow:hidden}
   nav.main .search{display:flex;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:0 6px 0 16px;min-width:230px}
 }
 .grid-jigs>*,.grid-jigs .item{min-width:0}
+
+/* ---------- Imagens históricas (fichas que têm `historicalImages`: Maria) ---------- */
+.hist-nota{margin:-6px 0 4px;color:var(--muted);font-size:14px;max-width:760px}
+.hist-grupo{margin:22px 0 12px;font:700 12px/1.4 var(--fb);letter-spacing:.14em;text-transform:uppercase}
+.galeria.hist{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.galeria.hist.paginas{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.galeria.hist figure{margin:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.galeria.hist a{display:block;padding:8px}
+.galeria.hist img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border:0;border-radius:0}
+.galeria.hist.paginas img{aspect-ratio:3/4}
+.galeria.hist figcaption{margin-top:auto;padding:8px 12px 12px;border-top:1px solid var(--line);font-size:12px;line-height:1.45;color:var(--muted)}
+.galeria.hist figcaption b{display:block;font-size:13px;font-weight:600;color:var(--ink)}
+.galeria.hist figcaption span{display:block}
+@media (max-width:560px){
+  .galeria.hist{grid-template-columns:repeat(2,1fr);gap:10px}
+}

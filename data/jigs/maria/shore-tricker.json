@@ -1,0 +1,767 @@
+{
+  "id": "maria/shore-tricker",
+  "slug": "shore-tricker",
+  "manufacturer": "maria",
+  "name": "Shore Tricker",
+  "nameJa": "",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 25,
+      "lengthMm": 60,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 35,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 45,
+      "lengthMm": 85,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [
+    {
+      "weightG": 25,
+      "lengthMm": null,
+      "colorCode": "01H",
+      "productCode": "538-076",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 35,
+      "lengthMm": null,
+      "colorCode": "01H",
+      "productCode": "538-144",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "colorCode": "01H",
+      "productCode": "538-212",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 25,
+      "lengthMm": null,
+      "colorCode": "02H",
+      "productCode": "538-083",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 35,
+      "lengthMm": null,
+      "colorCode": "02H",
+      "productCode": "538-151",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "colorCode": "02H",
+      "productCode": "538-229",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 25,
+      "lengthMm": null,
+      "colorCode": "03H",
+      "productCode": "538-090",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 35,
+      "lengthMm": null,
+      "colorCode": "03H",
+      "productCode": "538-168",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "colorCode": "03H",
+      "productCode": "538-236",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 25,
+      "lengthMm": null,
+      "colorCode": "04H",
+      "productCode": "538-106",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 35,
+      "lengthMm": null,
+      "colorCode": "04H",
+      "productCode": "538-175",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "colorCode": "04H",
+      "productCode": "538-243",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 25,
+      "lengthMm": null,
+      "colorCode": "05H",
+      "productCode": "538-113",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 35,
+      "lengthMm": null,
+      "colorCode": "05H",
+      "productCode": "538-182",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "colorCode": "05H",
+      "productCode": "538-250",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 25,
+      "lengthMm": null,
+      "colorCode": "06H",
+      "productCode": "538-120",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 35,
+      "lengthMm": null,
+      "colorCode": "06H",
+      "productCode": "538-199",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "colorCode": "06H",
+      "productCode": "538-267",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 25,
+      "lengthMm": null,
+      "colorCode": "07P",
+      "productCode": "538-137",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 35,
+      "lengthMm": null,
+      "colorCode": "07P",
+      "productCode": "538-205",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 45,
+      "lengthMm": null,
+      "colorCode": "07P",
+      "productCode": "538-274",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 10,
+        "printedPage": 67,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 25,
+      "lengthMm": 60,
+      "colorCode": "01H",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 1,
+        "printedPage": 245,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 25,
+      "lengthMm": 60,
+      "colorCode": "02H",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 1,
+        "printedPage": 245,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 25,
+      "lengthMm": 60,
+      "colorCode": "03H",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 1,
+        "printedPage": 245,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 25,
+      "lengthMm": 60,
+      "colorCode": "04H",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 1,
+        "printedPage": 245,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 25,
+      "lengthMm": 60,
+      "colorCode": "06H",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 1,
+        "printedPage": 245,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 25,
+      "lengthMm": 60,
+      "colorCode": "07P",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 1,
+        "printedPage": 245,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 35,
+      "lengthMm": 70,
+      "colorCode": "01H",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 1,
+        "printedPage": 245,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 35,
+      "lengthMm": 70,
+      "colorCode": "03H",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 1,
+        "printedPage": 245,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 35,
+      "lengthMm": 70,
+      "colorCode": "07P",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 1,
+        "printedPage": 245,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 45,
+      "lengthMm": 85,
+      "colorCode": "07P",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 1,
+        "printedPage": 245,
+        "edition": "2021 ES"
+      }
+    }
+  ],
+  "colors": [
+    {
+      "code": "01H",
+      "nameJa": "イワシ",
+      "name": "Iwashi (Sardine)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "image": "/images/maria/shore-tricker/cores/01h.webp",
+      "sourceImage": null,
+      "sourceNote": "shore_tricker__01H__C17_p10__01__xref1181.jpeg"
+    },
+    {
+      "code": "02H",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "image": "/images/maria/shore-tricker/cores/02h.webp",
+      "sourceImage": null,
+      "sourceNote": "shore_tricker__02H__C17_p10__01__xref1199.jpeg"
+    },
+    {
+      "code": "03H",
+      "nameJa": "ピンクイワシ",
+      "name": "Pink Iwashi",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "image": "/images/maria/shore-tricker/cores/03h.webp",
+      "sourceImage": null,
+      "sourceNote": "shore_tricker__03H__C17_p10__01__xref1184.jpeg"
+    },
+    {
+      "code": "04H",
+      "nameJa": "ラインゴールドピンク",
+      "name": "Line Gold Pink",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "image": "/images/maria/shore-tricker/cores/04h.webp",
+      "sourceImage": null,
+      "sourceNote": "shore_tricker__04H__C17_p10__01__xref1190.jpeg"
+    },
+    {
+      "code": "05H",
+      "nameJa": "カマス",
+      "name": "Kamasu (Barracuda)",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "image": "/images/maria/shore-tricker/cores/05h.webp",
+      "sourceImage": null,
+      "sourceNote": "shore_tricker__05H__C17_p10__01__xref1187.jpeg"
+    },
+    {
+      "code": "06H",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "image": "/images/maria/shore-tricker/cores/06h.webp",
+      "sourceImage": null,
+      "sourceNote": "shore_tricker__06H__C17_p10__01__xref1193.jpeg"
+    },
+    {
+      "code": "07P",
+      "nameJa": "ラインピンクパール",
+      "name": "Line Pink Pearl",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        25,
+        35,
+        45
+      ],
+      "image": "/images/maria/shore-tricker/cores/07p.webp",
+      "sourceImage": null,
+      "sourceNote": "shore_tricker__07P__C17_p10__01__xref1196.jpeg"
+    }
+  ],
+  "images": {
+    "main": "/images/maria/shore-tricker/principal.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.yamaria.co.jp/cms/special/maria/shoretricker/index.html",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "addedAt": "2026-11-08",
+  "source": {
+    "sheet": null,
+    "importIds": [],
+    "reader": "maria-acervo-v3",
+    "url": "https://www.yamaria.co.jp/cms/special/maria/shoretricker/index.html",
+    "fetchedAt": "2026-11-08",
+    "reviewedAt": null,
+    "note": "Catálogos Maria 2017–2018 e espanhol 2021 (PDF) + pacote MARIA_ATLAS_CLAUDE_V3"
+  },
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "discontinued": false,
+  "historicalImages": [
+    {
+      "id": "maria-shore-tricker-h01",
+      "modelId": "maria/shore-tricker",
+      "group": "produto",
+      "type": "Fotografia do produto",
+      "caption": "Catálogo Maria 2017–2018, p. 67",
+      "detail": "820 × 464 px",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 67,
+      "pdfPage": 10,
+      "colorCode": "pendente",
+      "weightG": "pendente",
+      "thumb": "/images/maria/shore-tricker/historico/maria-shore-tricker-h01.webp",
+      "original": "/images/maria/acervo/shore_tricker/shore_tricker__C17_p10_xref1159.jpeg",
+      "widthPx": 820,
+      "heightPx": 464,
+      "sha256": "a827bb90b85ba3b977c8516b1d6e378f4e1ea459670bee29372d6e3b5cdae965",
+      "masterFile": "01_BASE_V1_PDFS/01_MODELOS/shore_tricker/imagens_hero/shore_tricker__C17_p10_xref1159.jpeg",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-shore-tricker-h02",
+      "modelId": "maria/shore-tricker",
+      "group": "produto",
+      "type": "Fotografia do produto",
+      "caption": "Catálogo espanhol 2021, p. 245",
+      "detail": "635 × 514 px",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 245,
+      "pdfPage": 1,
+      "colorCode": "pendente",
+      "weightG": "pendente",
+      "thumb": "/images/maria/shore-tricker/historico/maria-shore-tricker-h02.webp",
+      "original": "/images/maria/acervo/shore_tricker/shore_tricker__ES21_p01_xref66.png",
+      "widthPx": 635,
+      "heightPx": 514,
+      "sha256": "c2cfa482cb0145dbc234f9d185c4799b8509bd125e32be0b8a96613c1b49cce9",
+      "masterFile": "01_BASE_V1_PDFS/01_MODELOS/shore_tricker/imagens_hero/shore_tricker__ES21_p01_xref66.png",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-shore-tricker-h03",
+      "modelId": "maria/shore-tricker",
+      "group": "produto",
+      "type": "Foto de cor 01H",
+      "caption": "Catálogo espanhol 2021, p. 245",
+      "detail": "184 × 53 px · baixa resolução nativa",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 245,
+      "pdfPage": 1,
+      "colorCode": "01H",
+      "weightG": "pendente",
+      "thumb": "/images/maria/shore-tricker/historico/maria-shore-tricker-h03.webp",
+      "original": "/images/maria/acervo/shore_tricker/shore_tricker__01H__ES21_p01__01__xref67.png",
+      "widthPx": 184,
+      "heightPx": 53,
+      "sha256": "d358baec4a9bd058bf233f0f718b79f6ad91f0f7697b92a6fc67ee75d7caec8c",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/shore_tricker/shore_tricker__01H__ES21_p01__01__xref67.png",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-shore-tricker-h04",
+      "modelId": "maria/shore-tricker",
+      "group": "produto",
+      "type": "Foto de cor 02H",
+      "caption": "Catálogo espanhol 2021, p. 245",
+      "detail": "176 × 43 px · baixa resolução nativa",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 245,
+      "pdfPage": 1,
+      "colorCode": "02H",
+      "weightG": "pendente",
+      "thumb": "/images/maria/shore-tricker/historico/maria-shore-tricker-h04.webp",
+      "original": "/images/maria/acervo/shore_tricker/shore_tricker__02H__ES21_p01__01__xref68.png",
+      "widthPx": 176,
+      "heightPx": 43,
+      "sha256": "a6e76cb73f354db58ea114f27bd247ca766e0e13d32dedba18633967055f238f",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/shore_tricker/shore_tricker__02H__ES21_p01__01__xref68.png",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-shore-tricker-h05",
+      "modelId": "maria/shore-tricker",
+      "group": "produto",
+      "type": "Foto de cor 03H",
+      "caption": "Catálogo espanhol 2021, p. 245",
+      "detail": "177 × 55 px · baixa resolução nativa",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 245,
+      "pdfPage": 1,
+      "colorCode": "03H",
+      "weightG": "pendente",
+      "thumb": "/images/maria/shore-tricker/historico/maria-shore-tricker-h05.webp",
+      "original": "/images/maria/acervo/shore_tricker/shore_tricker__03H__ES21_p01__01__xref71.png",
+      "widthPx": 177,
+      "heightPx": 55,
+      "sha256": "af88dd73b4dd6882881d78f121f06600b30e3b7d7cac22653fddc87c966432fe",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/shore_tricker/shore_tricker__03H__ES21_p01__01__xref71.png",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-shore-tricker-h06",
+      "modelId": "maria/shore-tricker",
+      "group": "produto",
+      "type": "Foto de cor 04H",
+      "caption": "Catálogo espanhol 2021, p. 245",
+      "detail": "177 × 49 px · baixa resolução nativa",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 245,
+      "pdfPage": 1,
+      "colorCode": "04H",
+      "weightG": "pendente",
+      "thumb": "/images/maria/shore-tricker/historico/maria-shore-tricker-h06.webp",
+      "original": "/images/maria/acervo/shore_tricker/shore_tricker__04H__ES21_p01__01__xref69.png",
+      "widthPx": 177,
+      "heightPx": 49,
+      "sha256": "de169b1322f3d54a9b02d613b9948c1d63836cd6b5701212740a49c7d69f7d52",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/shore_tricker/shore_tricker__04H__ES21_p01__01__xref69.png",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-shore-tricker-h07",
+      "modelId": "maria/shore-tricker",
+      "group": "produto",
+      "type": "Foto de cor 06H",
+      "caption": "Catálogo espanhol 2021, p. 245",
+      "detail": "183 × 53 px · baixa resolução nativa",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 245,
+      "pdfPage": 1,
+      "colorCode": "06H",
+      "weightG": "pendente",
+      "thumb": "/images/maria/shore-tricker/historico/maria-shore-tricker-h07.webp",
+      "original": "/images/maria/acervo/shore_tricker/shore_tricker__06H__ES21_p01__01__xref70.png",
+      "widthPx": 183,
+      "heightPx": 53,
+      "sha256": "224c977531989a8ead24a154e789ac6aee3c1837921f5e2153443979a452a3ed",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/shore_tricker/shore_tricker__06H__ES21_p01__01__xref70.png",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-shore-tricker-h08",
+      "modelId": "maria/shore-tricker",
+      "group": "produto",
+      "type": "Foto de cor 07P",
+      "caption": "Catálogo espanhol 2021, p. 245",
+      "detail": "176 × 52 px · baixa resolução nativa",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 245,
+      "pdfPage": 1,
+      "colorCode": "07P",
+      "weightG": "pendente",
+      "thumb": "/images/maria/shore-tricker/historico/maria-shore-tricker-h08.webp",
+      "original": "/images/maria/acervo/shore_tricker/shore_tricker__07P__ES21_p01__01__xref72.png",
+      "widthPx": 176,
+      "heightPx": 52,
+      "sha256": "dc108cddd910b5954909f034b92972bc3c02d5c2f9a563b380d094b49f17b542",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/shore_tricker/shore_tricker__07P__ES21_p01__01__xref72.png",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-shore-tricker-h09",
+      "modelId": "maria/shore-tricker",
+      "group": "pagina",
+      "type": "Página de catálogo",
+      "caption": "Catálogo Maria 2017–2018, p. 67",
+      "detail": "1191 × 1684 px · página compartilhada com outros modelos",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 67,
+      "pdfPage": 10,
+      "colorCode": "n/a",
+      "weightG": "n/a",
+      "thumb": "/images/maria/shore-tricker/historico/maria-shore-tricker-h09.webp",
+      "original": "/images/maria/acervo/paginas/C17_pagina_10.png",
+      "widthPx": 1191,
+      "heightPx": 1684,
+      "sha256": "b1e92a59e4ef1cbb0619a07bc8cb480bdad8ef5b3e74f9610ed99d784273be5b",
+      "masterFile": "01_BASE_V1_PDFS/03_PAGINAS_FONTES/C17_pagina_10.png",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-shore-tricker-h10",
+      "modelId": "maria/shore-tricker",
+      "group": "pagina",
+      "type": "Página de catálogo",
+      "caption": "Catálogo espanhol 2021, p. 245",
+      "detail": "1191 × 1684 px · página compartilhada com outros modelos",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 245,
+      "pdfPage": 1,
+      "colorCode": "n/a",
+      "weightG": "n/a",
+      "thumb": "/images/maria/shore-tricker/historico/maria-shore-tricker-h10.webp",
+      "original": "/images/maria/acervo/paginas/ES21_pagina_01.png",
+      "widthPx": 1191,
+      "heightPx": 1684,
+      "sha256": "b5af263fd5043bfa44472784ff42d163470769b9ccd7f02fd88dcdaeb8e12c67",
+      "masterFile": "01_BASE_V1_PDFS/03_PAGINAS_FONTES/ES21_pagina_01.png",
+      "status": "verificada"
+    }
+  ],
+  "notes": "Comprimentos (60/70/85 mm) vêm do catálogo 2017–2018; o catálogo 2021 não traz comprimento. Nomes das cores: site oficial Yamaria (V2), conferidos com os códigos do V1."
+}

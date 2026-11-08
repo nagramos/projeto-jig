@@ -1,0 +1,578 @@
+{
+  "id": "gan-craft/coso-jig",
+  "slug": "coso-jig",
+  "manufacturer": "gan-craft",
+  "name": "COSO JIG",
+  "nameJa": "コソジグ",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1210
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1430
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1540
+    },
+    {
+      "weightG": 120,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1650
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 1870
+    },
+    {
+      "weightG": 180,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2090
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 2200
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "イワシ",
+      "name": "イワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/001.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/1.jpg",
+      "jan": []
+    },
+    {
+      "code": "02",
+      "nameJa": "セグロ",
+      "name": "セグロ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/002.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/2.jpg",
+      "jan": []
+    },
+    {
+      "code": "03",
+      "nameJa": "シルバーミラー",
+      "name": "シルバーミラー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/003.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/3.jpg",
+      "jan": []
+    },
+    {
+      "code": "04",
+      "nameJa": "シルバーピンク",
+      "name": "シルバーピンク",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/004.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/4.jpg",
+      "jan": []
+    },
+    {
+      "code": "05",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/005.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/5.jpg",
+      "jan": []
+    },
+    {
+      "code": "06",
+      "nameJa": "ミドキン",
+      "name": "ミドキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/006.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/6.jpg",
+      "jan": []
+    },
+    {
+      "code": "07",
+      "nameJa": "スイッチグロー",
+      "name": "スイッチグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/007.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/7.jpg",
+      "jan": []
+    },
+    {
+      "code": "08",
+      "nameJa": "ブルビンゴールドMT",
+      "name": "ブルビンゴールドMT",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/008.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/8.jpg",
+      "jan": []
+    },
+    {
+      "code": "09",
+      "nameJa": "パープルタイガーMT",
+      "name": "パープルタイガーMT",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/009.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/9.jpg",
+      "jan": []
+    },
+    {
+      "code": "10",
+      "nameJa": "甲殻レッドMT",
+      "name": "甲殻レッドMT",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/010.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/10.jpg",
+      "jan": []
+    },
+    {
+      "code": "11",
+      "nameJa": "オールグロー",
+      "name": "オールグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/011.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/11-coso.png",
+      "jan": []
+    },
+    {
+      "code": "12",
+      "nameJa": "キビナゴリアル",
+      "name": "キビナゴリアル",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/012.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/12-coso.png",
+      "jan": []
+    },
+    {
+      "code": "13",
+      "nameJa": "イカナゴ(メロウド)",
+      "name": "イカナゴ(メロウド)",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/013.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/13-coso.png",
+      "jan": []
+    },
+    {
+      "code": "14",
+      "nameJa": "グロークマノミ",
+      "name": "グロークマノミ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/014.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/14-coso.png",
+      "jan": []
+    },
+    {
+      "code": "15",
+      "nameJa": "ゴールドスイッチグロー",
+      "name": "ゴールドスイッチグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/015.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/15.jpg",
+      "jan": []
+    },
+    {
+      "code": "16",
+      "nameJa": "サッパ",
+      "name": "サッパ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/016.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/16.jpg",
+      "jan": []
+    },
+    {
+      "code": "17",
+      "nameJa": "ブルピン",
+      "name": "ブルピン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/017.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/17.jpg",
+      "jan": []
+    },
+    {
+      "code": "19",
+      "nameJa": "ウルメブルー",
+      "name": "ウルメブルー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/019.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/19.jpg",
+      "jan": []
+    },
+    {
+      "code": "20",
+      "nameJa": "カタクチパープル",
+      "name": "カタクチパープル",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/020.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/20.jpg",
+      "jan": []
+    },
+    {
+      "code": "21",
+      "nameJa": "ムログリーン",
+      "name": "ムログリーン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/021.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/21.jpg",
+      "jan": []
+    },
+    {
+      "code": "S-01",
+      "nameJa": "クラッシュピンク",
+      "name": "クラッシュピンク",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/S-01.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/s-01.jpg",
+      "jan": []
+    },
+    {
+      "code": "S-02",
+      "nameJa": "クラッシュパープル",
+      "name": "クラッシュパープル",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/S-02.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/s-02.jpg",
+      "jan": []
+    },
+    {
+      "code": "S-03",
+      "nameJa": "ブラックギャラクシー",
+      "name": "ブラックギャラクシー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/S-03.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/s-03.jpg",
+      "jan": []
+    },
+    {
+      "code": "S-04",
+      "nameJa": "ゴールドパロット",
+      "name": "ゴールドパロット",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        180,
+        200
+      ],
+      "image": "/images/jigs/gan-craft/coso-jig/S-04.webp",
+      "sourceImage": "https://gancraft.com/offshore/img/cosojig/s-04.jpg",
+      "jan": []
+    }
+  ],
+  "features": [
+    {
+      "ja": "左右対称センターバランス（Produced by YUYA NAKAHIRA）",
+      "pt": ""
+    },
+    {
+      "ja": "鉛製",
+      "pt": ""
+    },
+    {
+      "ja": "価格は税込（60g ¥1,331〜200g ¥2,420）を税抜に換算",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "「コンパクト＆イレギュラーなオールラウンダー」。左右対称・センターバランスのボディ。鉛素材ながら厚みを持たせ、小さくコンパクトなボディ形状で高ウェイト化。ジャーク時やフォール時にトルネードのように回転し、フラッシング効果と水の撹拌で遠くの魚にもアピール。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/gan-craft/coso-jig/001.webp",
+    "gallery": [
+      "/images/jigs/gan-craft/coso-jig/g01.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://gancraft.com/offshore/ocean-cosojig.html",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-08",
+  "source": {
+    "reader": "novos/gan-craft",
+    "url": "https://gancraft.com/offshore/ocean-cosojig.html",
+    "fetchedAt": "2026-11-08",
+    "reviewedAt": null
+  }
+}

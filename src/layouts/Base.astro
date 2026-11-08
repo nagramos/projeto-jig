@@ -3,7 +3,7 @@ import '../styles/global.css';
 const { title, description = 'Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.', ativo = '' } = Astro.props;
 const tituloCompleto = title ? `${title} · Jigpedia` : 'Jigpedia — a enciclopédia dos jigs';
 import { MENU } from '../lib/menu.js';
-const grupoAtivo = MENU.find(g => g.itens.some(i => i.id === ativo))?.id;
+const grupoAtivo = MENU.find(g => g.id === ativo || g.itens?.some(i => i.id === ativo))?.id;
 const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#d4432a"/><g stroke-linecap="round"><path d="M9 30 L24 12" stroke="#fff" stroke-width="5"/><path d="M13 35 L30 16" stroke="#6fb3bf" stroke-width="5"/><path d="M19 38 L35 21" stroke="#0f1f3d" stroke-width="5"/></g><g fill="#d4432a"><circle cx="24" cy="12" r="1.4"/><circle cx="30" cy="16" r="1.4"/><circle cx="35" cy="21" r="1.4"/></g></svg>';
 ---
 <!doctype html>
@@ -25,13 +25,13 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
         <a class="logo" href="/" aria-label="Jigpedia — ir para a página inicial"><Fragment set:html={marca} />Jigpedia</a>
         <ul class="grupos">
           {MENU.map(g => (
-            <li class:list={['grupo', { ativo: g.id === grupoAtivo }]}>
-              <button type="button" class="g-btn" aria-haspopup="true">{g.nome}</button>
-              <div class="sub">
+            <li class:list={['grupo', { ativo: g.id === grupoAtivo, direto: !!g.href }]}>
+              {g.href ? <a class="g-btn" href={g.href} aria-current={g.id === ativo ? 'page' : undefined}>{g.nome}</a> : <button type="button" class="g-btn" aria-haspopup="true">{g.nome}</button>}
+              {!g.href && <div class="sub">
                 {g.itens.map(i => i.href
                   ? <a href={i.href} target={i.externo ? '_blank' : undefined} rel={i.externo ? 'noopener' : undefined} aria-current={i.id === ativo ? 'page' : undefined}>{i.nome}</a>
                   : <span class="em-breve">{i.nome} <small>em breve</small></span>)}
-              </div>
+              </div>}
             </li>
           ))}
         </ul>
@@ -55,7 +55,9 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
       <button type="submit" aria-label="Buscar">⌕</button>
     </form>
     <div class="sanfona">
-      {MENU.map(g => (
+      {MENU.map(g => g.href ? (
+        <a class="sf-direto" href={g.href} aria-current={g.id === ativo ? 'page' : undefined}>{g.nome}</a>
+      ) : (
         <div class:list={['sf-grupo', { aberto: g.id === grupoAtivo }]}>
           <button type="button" class="sf-btn" aria-expanded={g.id === grupoAtivo ? 'true' : 'false'}><span>{g.nome}</span><i aria-hidden="true"></i></button>
           <div class="sf-itens">

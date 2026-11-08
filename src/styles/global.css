@@ -462,3 +462,72 @@ html.menu-aberto{overflow:hidden}
   .col-txt p{margin:4px 0 20px 14px;font-size:15px}
   .col-art{gap:18px 34px;padding:26px 40px 26px 10px}
 }
+
+/* ---------- menu: grupos que são link direto (Jigs em ação, Aprenda) ---------- */
+.sf-direto{display:flex;align-items:center;min-height:56px;padding:0 4px;border-bottom:1px solid rgba(111,179,191,.25);color:#f3eee3;font-size:20px;font-weight:700}
+.sf-direto[aria-current]{color:var(--sea)}
+@media (min-width:861px){
+  .grupo.direto .g-btn{display:flex;align-items:center}
+  .grupo.direto .g-btn::after{display:none}
+}
+
+/* =====================================================================
+   Página Aprenda (/aprenda/) — mobile primeiro
+   Regra do site: título de vídeo SEMPRE em uma linha (corta com "…").
+   ===================================================================== */
+.subnav{display:flex;gap:8px;padding:2px 0 14px}
+.subnav a{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(255,255,255,.08);color:#f3eee3;font-size:14px;font-weight:600;white-space:nowrap}
+.subnav a b{color:var(--sea)}
+.subnav a:hover{background:rgba(255,255,255,.18)}
+.page-head .subnav{margin-top:10px}
+.aprenda section{padding:30px 0}
+.a-intro{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;padding-top:26px}
+.aprenda h1{margin:0 0 8px;font-size:30px;line-height:1.15;letter-spacing:0}
+.a-texto p{margin:0 0 14px;color:var(--muted);max-width:560px}
+.av{display:flex;flex-direction:column;gap:12px;min-width:0}
+.av[hidden],.a-sec[hidden]{display:none}
+.av .video{border-radius:12px}
+.av .video .play{width:54px;height:54px;box-shadow:0 0 0 7px rgba(212,67,42,.25)}
+.av .video .play::after{border-left-width:16px;border-top-width:10px;border-bottom-width:10px;margin-left:5px}
+.av .facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.selo{position:absolute;left:10px;top:10px;z-index:2;padding:3px 9px;border-radius:999px;background:var(--shu);color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.av-tit{margin:0;font-size:15px;line-height:1.35;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.av-meta{margin:2px 0 0;font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.av-desc{margin:8px 0 0;font-size:14px;color:#3c3b44}
+.av-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+.av-tags li{padding:3px 10px;border-radius:999px;background:var(--paper-2);font-size:12px;color:var(--indigo)}
+.av-yt{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:6px;color:var(--ai);font-weight:700;font-size:14px}
+.av-yt:hover{text-decoration:underline}
+.av-destaque .av-tit{font-size:18px}
+.a-faixa{gap:14px}
+.a-faixa>.av{flex:0 0 82%;scroll-snap-align:start}
+.a-busca{padding-top:10px}
+.a-busca input{display:block;width:100%;max-width:560px;margin:8px 0 14px;min-height:48px;padding:0 16px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:16px}
+.a-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.a-card{display:flex;flex-direction:column;gap:2px;min-width:0;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.a-card:hover{border-color:var(--indigo)}
+.a-ind{font-size:12px;font-weight:700;color:var(--shu);letter-spacing:.1em}
+.a-card b{font-size:15px}
+.a-card-tit{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.a-card small{color:var(--ai);font-weight:600}
+.a-sec{border-top:1px solid var(--line)}
+.a-sec h2{margin:4px 0 8px;font-size:24px;line-height:1.2;letter-spacing:0}
+.a-intro-txt{margin:0 0 12px;max-width:760px}
+.a-dica{margin:0 0 22px;padding:12px 14px;border-left:3px solid var(--sea);background:#fff;border-radius:0 10px 10px 0;font-size:14px;max-width:760px}
+.a-dica b{color:var(--ai);margin-right:6px}
+.a-lista{display:grid;grid-template-columns:1fr;gap:22px}
+.a-creditos{padding:6px 0 30px;font-size:13px;color:var(--muted)}
+.video .facade:focus-visible,.vcard .facade:focus-visible,:where(.facade,.av-yt,.subnav a,.a-card,.btn):focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+@media (min-width:600px){.a-lista{grid-template-columns:repeat(2,1fr)}.a-cards{grid-template-columns:repeat(3,1fr)}.a-faixa>.av{flex-basis:46%}}
+@media (min-width:861px){
+  .aprenda h1{font-size:40px}
+  .a-intro{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:36px;align-items:center}
+  .a-lista{grid-template-columns:repeat(3,1fr)}
+  .a-faixa{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}
+  .a-faixa>.av{flex:none}
+  .a-cards{grid-template-columns:repeat(6,1fr)}
+  .a-sec h2{font-size:28px}
+}
+/* mesma regra nas outras listas de vídeo do site */
+.vcard p a{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vcard p span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

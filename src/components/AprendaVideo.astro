@@ -1,0 +1,23 @@
+---
+// Cartão de vídeo da página Aprenda: capa com play (carrega o YouTube só ao tocar), título em uma linha,
+// autor · ano · duração, descrição, tags e link "Assistir no YouTube".
+const { v, destaque = false } = Astro.props;
+const meta = [v.canal, v.ano, v.duracao].filter(Boolean).join(' · ');
+const busca = [v.titulo, v.original, v.canal, v.descricao, ...(v.tags || [])].join(' ');
+---
+<article class:list={['av', { 'av-destaque': destaque }]} data-busca={busca}>
+  <div class="video">
+    <button class="facade" type="button" data-id={v.youtubeId} data-inicio={v.inicio || 0} aria-label={`Assistir: ${v.titulo}`}>
+      <img src={`https://i.ytimg.com/vi/${v.youtubeId}/${destaque ? 'hqdefault' : 'mqdefault'}.jpg`} alt="" loading="lazy" onerror="this.remove()">
+      <span class="play" aria-hidden="true"></span>
+      {v.curto && <span class="selo">Short</span>}
+    </button>
+  </div>
+  <div class="av-info">
+    <h3 class="av-tit" title={v.titulo}>{v.titulo}</h3>
+    <p class="av-meta">{meta}</p>
+    {v.descricao && <p class="av-desc">{v.descricao}</p>}
+    {v.tags?.length > 0 && <ul class="av-tags">{v.tags.map(t => <li>{t}</li>)}</ul>}
+    <a class="av-yt" href={v.youtube} target="_blank" rel="noopener">Assistir no YouTube <span aria-hidden="true">↗</span></a>
+  </div>
+</article>

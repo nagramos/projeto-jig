@@ -1,0 +1,251 @@
+{
+  "id": "zerodragon/denjig-mimic",
+  "slug": "denjig-mimic",
+  "manufacturer": "zerodragon",
+  "name": "Denjig Mimic",
+  "nameJa": "DENJIG MIMIC",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 185,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 3950
+    },
+    {
+      "weightG": 230,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4000
+    },
+    {
+      "weightG": 280,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 4500
+    },
+    {
+      "weightG": 330,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 5850
+    },
+    {
+      "weightG": 450,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": 6900
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "CW",
+      "nameJa": "クリアシルバー",
+      "name": "Clear Silver",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        185,
+        230,
+        280
+      ],
+      "image": "/images/jigs/zerodragon/denjig-mimic/0CW.webp",
+      "sourceImage": "https://zerodragon.jp/metaljig/mimic/image/denjig_mimic_cw.jpg",
+      "jan": []
+    },
+    {
+      "code": "GW",
+      "nameJa": "クリアゴールド",
+      "name": "Clear Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        185,
+        230,
+        280
+      ],
+      "image": "/images/jigs/zerodragon/denjig-mimic/0GW.webp",
+      "sourceImage": "https://zerodragon.jp/metaljig/mimic/image/denjig_mimic_gw.jpg",
+      "jan": []
+    },
+    {
+      "code": "BP",
+      "nameJa": "ブルピン",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        185,
+        230,
+        280
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "CPL",
+      "nameJa": "センターピンクライン",
+      "name": "Center Pink Line",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        185,
+        230,
+        280
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "SGCW",
+      "nameJa": "シルバー背腹グロー",
+      "name": "Silver Back-Belly Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        185,
+        230,
+        280
+      ],
+      "image": "/images/jigs/zerodragon/denjig-mimic/SGCW.webp",
+      "sourceImage": "https://zerodragon.jp/metaljig/mimic/image/denjig_mimic_sgcw.jpg",
+      "jan": []
+    },
+    {
+      "code": "SGGW",
+      "nameJa": "ゴールド背腹グロー",
+      "name": "Gold Back-Belly Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        185,
+        230,
+        280
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "CPSG",
+      "nameJa": "センターピンク背腹グロー",
+      "name": "Center Pink Back-Belly Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        185,
+        230,
+        280
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "PRO",
+      "nameJa": "鏡面プロ仕様",
+      "name": "Mirror Pro",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        185,
+        230,
+        280
+      ],
+      "image": "/images/jigs/zerodragon/denjig-mimic/PRO.webp",
+      "sourceImage": "https://zerodragon.jp/metaljig/mimic/image/denjig_mimic_pro.jpg",
+      "jan": []
+    },
+    {
+      "code": "SZ",
+      "nameJa": "シルバーゼブラ",
+      "name": "Silver Zebra",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        330,
+        450
+      ],
+      "image": "/images/jigs/zerodragon/denjig-mimic/0SZ.webp",
+      "sourceImage": "https://zerodragon.jp/metaljig/mimic/image/denjig_mimic330_silver_zebra.jpg",
+      "jan": []
+    },
+    {
+      "code": "OZ",
+      "nameJa": "オレンジゼブラ",
+      "name": "Orange Zebra",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        330,
+        450
+      ],
+      "image": "/images/jigs/zerodragon/denjig-mimic/0OZ.webp",
+      "sourceImage": "https://zerodragon.jp/metaljig/mimic/image/denjig_mimic330_orange_zebra.jpg",
+      "jan": []
+    },
+    {
+      "code": "SGD",
+      "nameJa": "シルバーグロードット",
+      "name": "Silver Glow Dot",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        330,
+        450
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "電動ジギングの革命児ここに見参。オールステンレス製ヒラマサキラーJIG。185g～450g。\nELECTRIC JIGGING専用に設計されたステンレス製のジグMIMIC (ミミック)。4つの面から成り立つMIMICはフォール時ナチュラルにそしてわざとバランスを崩しヒラをうつことでフォール中の集魚を行います。\nDENJIG MIMIC PRO仕様は塗装など一切ない鏡面仕上げのスペシャルJIGです。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/zerodragon/denjig-mimic/0CW.webp",
+    "gallery": [
+      "/images/jigs/zerodragon/denjig-mimic/g01.webp",
+      "/images/jigs/zerodragon/denjig-mimic/g02.webp",
+      "/images/jigs/zerodragon/denjig-mimic/g03.webp",
+      "/images/jigs/zerodragon/denjig-mimic/g04.webp",
+      "/images/jigs/zerodragon/denjig-mimic/g05.webp",
+      "/images/jigs/zerodragon/denjig-mimic/g06.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://zerodragon.jp/metaljig/mimic/",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-08",
+  "source": {
+    "reader": "novos/zerodragon",
+    "url": "https://zerodragon.jp/metaljig/mimic/",
+    "fetchedAt": "2026-11-08",
+    "reviewedAt": null
+  }
+}

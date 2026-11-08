@@ -2,13 +2,14 @@
 // Os dados de cada modelo foram lidos das páginas oficiais e estão em fabricantes-60g.json
 // (pesos, medidas, preços, cores, JAN, fotos). Imagens "RAW/..." são recortes feitos à mão
 // (painéis da Gear-Lab, fotos da Marushin sem o fundo preto) e ficam na pasta NOVOS_RAW.
-// Uso: NOVOS_RAW=<pasta> node ferramentas/novos/fabricantes-60g.js
+// Uso: NOVOS_RAW=<pasta> node ferramentas/novos/fabricantes-60g.js [arquivo.json]
+//      (sem arquivo: fabricantes-60g.json; lote 2: fabricantes-lote2.json)
 import fs from 'node:fs';
 import path from 'node:path';
 import { gravarModelo, gravarFabricante } from './montar.js';
 import { DATA, lerJson, gravarJson } from '../lib/comum.js';
 const RAW = process.env.NOVOS_RAW || '';
-const dados = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'fabricantes-60g.json'), 'utf8'));
+const dados = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, process.argv[2] || 'fabricantes-60g.json'), 'utf8'));
 const img = u => (u && u.startsWith('RAW/') ? path.join(RAW, u.slice(4)) : u);
 
 for (const f of dados.fabricantes) gravarFabricante(f);

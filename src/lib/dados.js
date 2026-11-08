@@ -116,11 +116,22 @@ export function videosEmAcao() {
 }
 // ---------- vídeos cadastrados (data/videos/*.json) ----------
 // Campos: titulo, youtube (link), youtubeId, canal, fabricante (opcional), jig (opcional), tema (opcional),
-// colecao ("acao" = Jigs em ação | "mestres" = Aprenda com os mestres) e destaqueHome (true/false).
+// colecao ("acao" = Jigs em ação | "aprenda" = página Aprenda) e destaqueHome (true/false).
+// Vídeos da Aprenda têm ainda: original, ano, duracao, descricao, tags, inicio (segundos), curto (Short).
 const arquivosVideos = import.meta.glob('../../data/videos/*.json', { eager: true, import: 'default' });
 export const videosCadastrados = Object.values(arquivosVideos);
 /** Vídeo em destaque de uma coleção na home: o marcado com destaqueHome (escolha manual, sem rodízio) */
 export function videoDestaque(colecao) {
   const v = videosCadastrados.find(x => x.colecao === colecao && x.destaqueHome);
   return v ? { ...v, fab: v.fabricante ? fabricante(v.fabricante) : null, jigObj: v.jig ? jigs.find(j => j.id === v.jig) : null } : null;
+}
+
+// ---------- página Aprenda (data/aprenda.json + vídeos com colecao "aprenda") ----------
+const arquivosAprenda = import.meta.glob('../../data/aprenda.json', { eager: true, import: 'default' });
+const APRENDA = Object.values(arquivosAprenda)[0] || { secoes: [], selecao: [] };
+const videoPorId = id => videosCadastrados.find(v => v.youtubeId === id);
+/** Dados prontos para a página: destaque, faixa de seleção e seções com os vídeos já resolvidos (na ordem do arquivo) */
+export function aprendaPagina() {
+  const r = ids => ids.map(id => videoPorId(id) || (() => { throw new Error(`Aprenda: vídeo sem registro: ${id}`); })());
+  return { ...APRENDA, destaqueVideo: r([APRENDA.destaque])[0], selecaoVideos: r(APRENDA.selecao || []), secoes: APRENDA.secoes.map(s => ({ ...s, lista: r(s.videos) })) };
 }

@@ -3,6 +3,7 @@
 //   id       identifica a página ativa (o mesmo valor que as páginas passam em <Base ativo="...">)
 //   href     endereço; sem href (ou emBreve: true) o item aparece apagado, marcado "em breve"
 //   externo  abre em outra aba
+// Um grupo pode ser link direto: { id, nome, href } (sem "itens"); o id do grupo é o valor de <Base ativo="...">.
 export const MAX_GRUPOS = 5;
 export const MENU = [
   { id: 'catalogo', nome: 'Catálogo', itens: [
@@ -10,13 +11,9 @@ export const MENU = [
     { id: 'fabricantes', nome: 'Fabricantes', href: '/fabricantes/' },
     { id: 'peso', nome: 'Por peso', href: '/#peso' },
   ] },
-  { id: 'videos', nome: 'Vídeos', itens: [
-    { id: 'acao', nome: 'Jigs em ação', href: '/jigs-em-acao/' },
-    { id: 'mestres', nome: 'Aprenda com os mestres', href: '/aprenda-com-os-mestres/' },
-  ] },
-  { id: 'aprender', nome: 'Aprender', itens: [
-    { id: 'pescar', nome: 'Como pescar', href: '/como-pescar/' },
-  ] },
+  // grupo com "href" e sem "itens" = link direto, sem submenu
+  { id: 'acao', nome: 'Jigs em ação', href: '/jigs-em-acao/' },
+  { id: 'aprenda', nome: 'Aprenda', href: '/aprenda/' },
   { id: 'sobre', nome: 'Sobre', itens: [
     { id: 'projeto', nome: 'O projeto', emBreve: true },
     { id: 'instagram', nome: 'Instagram', href: 'https://www.instagram.com/macrojig/', externo: true },

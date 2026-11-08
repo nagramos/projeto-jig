@@ -1,0 +1,869 @@
+{
+  "id": "daiso/metal-jig",
+  "slug": "metal-jig",
+  "manufacturer": "daiso",
+  "name": "Metal Jig",
+  "nameJa": "メタルジグ",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 18,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 28,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [
+    {
+      "weightG": 18,
+      "color": "Iwashi blue (2020)",
+      "jan": "4549131903782",
+      "group": "Metal Jig — original",
+      "version": "Original",
+      "confirmation": "Oficial DAISO",
+      "note": "Código JAN da versão inicial 2020.",
+      "source": "https://jp.daisonet.com/products/4549131903782"
+    },
+    {
+      "weightG": 28,
+      "color": "Iwashi blue (2020)",
+      "jan": "4549131903768",
+      "group": "Metal Jig — original",
+      "version": "Original",
+      "confirmation": "Catálogo de terceiros",
+      "note": "JAN extraído de catálogo especializado; não foi conferido link oficial individual.",
+      "source": "https://tsurimono.com/introduce/359-82/"
+    },
+    {
+      "weightG": 40,
+      "color": "Iwashi blue (2020)",
+      "jan": "4549131903775",
+      "group": "Metal Jig — original",
+      "version": "Original",
+      "confirmation": "Catálogo de terceiros",
+      "note": "JAN extraído de catálogo especializado; não foi conferido link oficial individual.",
+      "source": "https://tsurimono.com/introduce/359-82/"
+    },
+    {
+      "weightG": 28,
+      "color": "Iwashi (reedição)",
+      "jan": "4550480258898",
+      "group": "Metal Jig — original",
+      "version": "Original",
+      "confirmation": "Oficial DAISO",
+      "note": null,
+      "source": "https://jp.daisonet.com/products/4550480258898"
+    },
+    {
+      "weightG": 28,
+      "color": "Blue / Pink",
+      "jan": "4550480258805",
+      "group": "Metal Jig — original",
+      "version": "Original",
+      "confirmation": "Oficial DAISO",
+      "note": null,
+      "source": "https://jp.daisonet.com/products/4550480258805"
+    },
+    {
+      "weightG": 40,
+      "color": "Blue / Pink",
+      "jan": "4550480258799",
+      "group": "Metal Jig — original",
+      "version": "Original",
+      "confirmation": "Oficial DAISO",
+      "note": null,
+      "source": "https://jp.daisonet.com/products/4550480258799"
+    },
+    {
+      "weightG": 18,
+      "color": "Purple zebra glow",
+      "jan": "4550480025247",
+      "group": "Metal Jig — original",
+      "version": "Original",
+      "confirmation": "Oficial DAISO",
+      "note": null,
+      "source": "https://jp.daisonet.com/products/4550480025247"
+    },
+    {
+      "weightG": 28,
+      "color": "Purple zebra glow",
+      "jan": "4550480025230",
+      "group": "Metal Jig — original",
+      "version": "Original",
+      "confirmation": "Oficial DAISO",
+      "note": null,
+      "source": "https://jp.daisonet.com/products/4550480025230"
+    },
+    {
+      "weightG": 40,
+      "color": "Purple zebra glow",
+      "jan": "4550480025223",
+      "group": "Metal Jig — original",
+      "version": "Original",
+      "confirmation": "Oficial DAISO",
+      "note": null,
+      "source": "https://jp.daisonet.com/products/4550480025223"
+    },
+    {
+      "weightG": 28,
+      "color": "Full glow",
+      "jan": "4550480258836",
+      "group": "Metal Jig — original",
+      "version": "Original",
+      "confirmation": "Oficial DAISO",
+      "note": null,
+      "source": "https://jp.daisonet.com/products/4550480258836"
+    },
+    {
+      "weightG": 40,
+      "color": "Full glow",
+      "jan": "4550480258829",
+      "group": "Metal Jig — original",
+      "version": "Original",
+      "confirmation": "Oficial DAISO",
+      "note": null,
+      "source": "https://jp.daisonet.com/products/4550480258829"
+    },
+    {
+      "weightG": 18,
+      "color": "Cotton Candy / Blue Pink / Silver Zebra",
+      "jan": "4550480835327",
+      "group": "Metal Jig Slim — 2026",
+      "version": "Slim 2026",
+      "confirmation": "Oficial DAISO",
+      "note": "Mesmo formato essencial da 3ª geração; lançamento em cores e nome renovados.",
+      "source": "https://jp.daisonet.com/products/4550480835327"
+    },
+    {
+      "weightG": 28,
+      "color": "Cotton Candy / Blue Pink / Silver Zebra",
+      "jan": "4550480835334",
+      "group": "Metal Jig Slim — 2026",
+      "version": "Slim 2026",
+      "confirmation": "Oficial DAISO",
+      "note": "Mesmo formato essencial da 3ª geração; lançamento em cores e nome renovados.",
+      "source": "https://jpbulk.daisonet.com/products/4550480835334"
+    },
+    {
+      "weightG": 40,
+      "color": "Cotton Candy / Blue Pink / Silver Zebra",
+      "jan": "4550480835310",
+      "group": "Metal Jig Slim — 2026",
+      "version": "Slim 2026",
+      "confirmation": "Oficial DAISO",
+      "note": "Mesmo formato essencial da 3ª geração; lançamento em cores e nome renovados.",
+      "source": "https://jp.daisonet.com/products/4550480835310"
+    },
+    {
+      "weightG": 18,
+      "color": "Impressão realista",
+      "jan": "4550480383828",
+      "group": "Metal Jig Real Print",
+      "version": "Real Print",
+      "confirmation": "Oficial DAISO",
+      "note": "Acabamento do jig padrão; variante visual, não necessariamente novo molde.",
+      "source": "https://jp.daisonet.com/products/4550480383828"
+    },
+    {
+      "weightG": 28,
+      "color": "Impressão realista",
+      "jan": "4550480383835",
+      "group": "Metal Jig Real Print",
+      "version": "Real Print",
+      "confirmation": "Oficial DAISO",
+      "note": "Acabamento do jig padrão; variante visual, não necessariamente novo molde.",
+      "source": "https://jp.daisonet.com/products/4550480383835"
+    }
+  ],
+  "colors": [
+    {
+      "code": "4549131903782",
+      "nameJa": null,
+      "name": "Iwashi blue (2020)",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        18
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4549131903782.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/files/53046930a1bee1cc12d2e5812f760634.jpg?v=1767675872",
+      "jan": [
+        "4549131903782"
+      ],
+      "sourceNote": "メタルジグ（イワシ）"
+    },
+    {
+      "code": "4549131903768",
+      "nameJa": null,
+      "name": "Iwashi blue (2020)",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "image": null,
+      "sourceImage": "https://tsurimono.com/introduce/359-82/",
+      "jan": [
+        "4549131903768"
+      ],
+      "sourceNote": null
+    },
+    {
+      "code": "4549131903775",
+      "nameJa": null,
+      "name": "Iwashi blue (2020)",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "image": null,
+      "sourceImage": "https://tsurimono.com/introduce/359-82/",
+      "jan": [
+        "4549131903775"
+      ],
+      "sourceNote": null
+    },
+    {
+      "code": "4550480258898",
+      "nameJa": null,
+      "name": "Iwashi (reedição)",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480258898.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/files/af5314fa2b71153c950e97a5a947f1ab.jpg?v=1755517419",
+      "jan": [
+        "4550480258898"
+      ],
+      "sourceNote": "メタルジグ（イワシ）"
+    },
+    {
+      "code": "4550480258805",
+      "nameJa": null,
+      "name": "Blue / Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480258805.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/products/8f4c13224d63a2ab3de5ce0c753689d9.jpg?v=1755583195",
+      "jan": [
+        "4550480258805"
+      ],
+      "sourceNote": "メタルジグ（ブルピン）"
+    },
+    {
+      "code": "4550480258799",
+      "nameJa": null,
+      "name": "Blue / Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480258799.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/products/2d4615035792860f7beb7dc1c9788e13.jpg?v=1755588964",
+      "jan": [
+        "4550480258799"
+      ],
+      "sourceNote": "メタルジグ（ブルピン）"
+    },
+    {
+      "code": "4550480025247",
+      "nameJa": null,
+      "name": "Purple zebra glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        18
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480025247.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/products/1Ktobcxhyc2CPT5GaTmvV9KeRwqgXxU6f.jpg?v=1755657542",
+      "jan": [
+        "4550480025247"
+      ],
+      "sourceNote": "メタルジグ（パープルゼブラグロー）"
+    },
+    {
+      "code": "4550480025230",
+      "nameJa": null,
+      "name": "Purple zebra glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480025230.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/products/1p_z6YJ8sJyyU-D6rfXCCwnreCVe0siAe.jpg?v=1755657540",
+      "jan": [
+        "4550480025230"
+      ],
+      "sourceNote": "メタルジグ（パープルゼブラグロー）"
+    },
+    {
+      "code": "4550480025223",
+      "nameJa": null,
+      "name": "Purple zebra glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480025223.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/products/1hp9DpWoh4nuumW7g5QPBx8FFjGsoTSNw.jpg?v=1755657538",
+      "jan": [
+        "4550480025223"
+      ],
+      "sourceNote": "メタルジグ（パープルゼブラグロー）"
+    },
+    {
+      "code": "4550480258836",
+      "nameJa": null,
+      "name": "Full glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480258836.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/products/9b24197a7aa5951b8292816747d9cf2a.jpg?v=1755586927",
+      "jan": [
+        "4550480258836"
+      ],
+      "sourceNote": "メタルジグ（フルグロー）"
+    },
+    {
+      "code": "4550480258829",
+      "nameJa": null,
+      "name": "Full glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480258829.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/products/fbbeb79dc36192c6b80bb28ee570c21c.jpg?v=1755583194",
+      "jan": [
+        "4550480258829"
+      ],
+      "sourceNote": "メタルジグ（フルグロー）"
+    },
+    {
+      "code": "4550480835327",
+      "nameJa": null,
+      "name": "Cotton Candy / Blue Pink / Silver Zebra",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        18
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480835327.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/files/96f5458040ead09446ec888693cae286.jpg?v=1785821258",
+      "jan": [
+        "4550480835327"
+      ],
+      "sourceNote": "メタルジグ（スリム）"
+    },
+    {
+      "code": "4550480835334",
+      "nameJa": null,
+      "name": "Cotton Candy / Blue Pink / Silver Zebra",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480835334.webp",
+      "sourceImage": "https://jpbulk.daisonet.com/cdn/shop/files/4550480835334_10.jpg?v=1785879850",
+      "jan": [
+        "4550480835334"
+      ],
+      "sourceNote": "メタルジグ（スリム）２８ｇ"
+    },
+    {
+      "code": "4550480835310",
+      "nameJa": null,
+      "name": "Cotton Candy / Blue Pink / Silver Zebra",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480835310.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/files/5829230c66ce43f622e700dcc9cc58a1.jpg?v=1785821350",
+      "jan": [
+        "4550480835310"
+      ],
+      "sourceNote": "メタルジグ（スリム）"
+    },
+    {
+      "code": "4550480383828",
+      "nameJa": null,
+      "name": "Impressão realista",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        18
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480383828.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/files/c5fe3f516a5496459d7c45024a04b015.jpg?v=1755574146",
+      "jan": [
+        "4550480383828"
+      ],
+      "sourceNote": "メタルジグ（リアルプリント）"
+    },
+    {
+      "code": "4550480383835",
+      "nameJa": null,
+      "name": "Impressão realista",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "image": "/images/jigs/daiso/metal-jig/4550480383835.webp",
+      "sourceImage": "https://jp.daisonet.com/cdn/shop/files/fd72c89b014e907558d88305cf0541cf.jpg?v=1785476581",
+      "jan": [
+        "4550480383835"
+      ],
+      "sourceNote": "メタルジグ（リアルプリント）"
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": "Metal Jig (メタルジグ) da DAISO. Pesos: 18, 28, 40 g. Origem dos dados: página oficial DAISO; catálogo de terceiros (não conferido na página oficial). Cada cor é o conteúdo do código JAN indicado; em kits (assort), a cor listada não garante um item individual."
+  },
+  "images": {
+    "main": "/images/jigs/daiso/metal-jig/4549131903782.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://jp.daisonet.com/collections/fishing0101",
+    "additional": [
+      "https://jp.daisonet.com/products/4549131903782",
+      "https://tsurimono.com/introduce/359-82/",
+      "https://jp.daisonet.com/products/4550480258898",
+      "https://jp.daisonet.com/products/4550480258805",
+      "https://jp.daisonet.com/products/4550480258799",
+      "https://jp.daisonet.com/products/4550480025247",
+      "https://jp.daisonet.com/products/4550480025230",
+      "https://jp.daisonet.com/products/4550480025223",
+      "https://jp.daisonet.com/products/4550480258836",
+      "https://jp.daisonet.com/products/4550480258829",
+      "https://jp.daisonet.com/products/4550480835327",
+      "https://jpbulk.daisonet.com/products/4550480835334",
+      "https://jp.daisonet.com/products/4550480835310",
+      "https://jp.daisonet.com/products/4550480383828",
+      "https://jp.daisonet.com/products/4550480383835"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-08",
+  "source": {
+    "reader": "novos/daiso",
+    "url": "https://jp.daisonet.com/collections/fishing0101",
+    "fetchedAt": "2026-11-08",
+    "reviewedAt": null
+  },
+  "versions": [
+    {
+      "id": "original",
+      "name": "Original",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/daiso/metal-jig/4549131903782.webp",
+      "sourceImage": null,
+      "url": null,
+      "sizes": [
+        {
+          "weightG": 18,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        },
+        {
+          "weightG": 28,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        },
+        {
+          "weightG": 40,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": [
+        {
+          "code": "4549131903782",
+          "nameJa": null,
+          "name": "Iwashi blue (2020)",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            18
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4549131903782.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/files/53046930a1bee1cc12d2e5812f760634.jpg?v=1767675872",
+          "jan": [
+            "4549131903782"
+          ],
+          "sourceNote": "メタルジグ（イワシ）"
+        },
+        {
+          "code": "4549131903768",
+          "nameJa": null,
+          "name": "Iwashi blue (2020)",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "image": null,
+          "sourceImage": "https://tsurimono.com/introduce/359-82/",
+          "jan": [
+            "4549131903768"
+          ],
+          "sourceNote": null
+        },
+        {
+          "code": "4549131903775",
+          "nameJa": null,
+          "name": "Iwashi blue (2020)",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": null,
+          "sourceImage": "https://tsurimono.com/introduce/359-82/",
+          "jan": [
+            "4549131903775"
+          ],
+          "sourceNote": null
+        },
+        {
+          "code": "4550480258898",
+          "nameJa": null,
+          "name": "Iwashi (reedição)",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480258898.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/files/af5314fa2b71153c950e97a5a947f1ab.jpg?v=1755517419",
+          "jan": [
+            "4550480258898"
+          ],
+          "sourceNote": "メタルジグ（イワシ）"
+        },
+        {
+          "code": "4550480258805",
+          "nameJa": null,
+          "name": "Blue / Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480258805.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/products/8f4c13224d63a2ab3de5ce0c753689d9.jpg?v=1755583195",
+          "jan": [
+            "4550480258805"
+          ],
+          "sourceNote": "メタルジグ（ブルピン）"
+        },
+        {
+          "code": "4550480258799",
+          "nameJa": null,
+          "name": "Blue / Pink",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480258799.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/products/2d4615035792860f7beb7dc1c9788e13.jpg?v=1755588964",
+          "jan": [
+            "4550480258799"
+          ],
+          "sourceNote": "メタルジグ（ブルピン）"
+        },
+        {
+          "code": "4550480025247",
+          "nameJa": null,
+          "name": "Purple zebra glow",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            18
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480025247.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/products/1Ktobcxhyc2CPT5GaTmvV9KeRwqgXxU6f.jpg?v=1755657542",
+          "jan": [
+            "4550480025247"
+          ],
+          "sourceNote": "メタルジグ（パープルゼブラグロー）"
+        },
+        {
+          "code": "4550480025230",
+          "nameJa": null,
+          "name": "Purple zebra glow",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480025230.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/products/1p_z6YJ8sJyyU-D6rfXCCwnreCVe0siAe.jpg?v=1755657540",
+          "jan": [
+            "4550480025230"
+          ],
+          "sourceNote": "メタルジグ（パープルゼブラグロー）"
+        },
+        {
+          "code": "4550480025223",
+          "nameJa": null,
+          "name": "Purple zebra glow",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480025223.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/products/1hp9DpWoh4nuumW7g5QPBx8FFjGsoTSNw.jpg?v=1755657538",
+          "jan": [
+            "4550480025223"
+          ],
+          "sourceNote": "メタルジグ（パープルゼブラグロー）"
+        },
+        {
+          "code": "4550480258836",
+          "nameJa": null,
+          "name": "Full glow",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480258836.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/products/9b24197a7aa5951b8292816747d9cf2a.jpg?v=1755586927",
+          "jan": [
+            "4550480258836"
+          ],
+          "sourceNote": "メタルジグ（フルグロー）"
+        },
+        {
+          "code": "4550480258829",
+          "nameJa": null,
+          "name": "Full glow",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480258829.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/products/fbbeb79dc36192c6b80bb28ee570c21c.jpg?v=1755583194",
+          "jan": [
+            "4550480258829"
+          ],
+          "sourceNote": "メタルジグ（フルグロー）"
+        }
+      ]
+    },
+    {
+      "id": "slim-2026",
+      "name": "Slim 2026",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/daiso/metal-jig/4550480835327.webp",
+      "sourceImage": null,
+      "url": null,
+      "sizes": [
+        {
+          "weightG": 18,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        },
+        {
+          "weightG": 28,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        },
+        {
+          "weightG": 40,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": [
+        {
+          "code": "4550480835327",
+          "nameJa": null,
+          "name": "Cotton Candy / Blue Pink / Silver Zebra",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            18
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480835327.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/files/96f5458040ead09446ec888693cae286.jpg?v=1785821258",
+          "jan": [
+            "4550480835327"
+          ],
+          "sourceNote": "メタルジグ（スリム）"
+        },
+        {
+          "code": "4550480835334",
+          "nameJa": null,
+          "name": "Cotton Candy / Blue Pink / Silver Zebra",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480835334.webp",
+          "sourceImage": "https://jpbulk.daisonet.com/cdn/shop/files/4550480835334_10.jpg?v=1785879850",
+          "jan": [
+            "4550480835334"
+          ],
+          "sourceNote": "メタルジグ（スリム）２８ｇ"
+        },
+        {
+          "code": "4550480835310",
+          "nameJa": null,
+          "name": "Cotton Candy / Blue Pink / Silver Zebra",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480835310.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/files/5829230c66ce43f622e700dcc9cc58a1.jpg?v=1785821350",
+          "jan": [
+            "4550480835310"
+          ],
+          "sourceNote": "メタルジグ（スリム）"
+        }
+      ]
+    },
+    {
+      "id": "real-print",
+      "name": "Real Print",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/daiso/metal-jig/4550480383828.webp",
+      "sourceImage": null,
+      "url": null,
+      "sizes": [
+        {
+          "weightG": 18,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        },
+        {
+          "weightG": 28,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": [
+        {
+          "code": "4550480383828",
+          "nameJa": null,
+          "name": "Impressão realista",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            18
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480383828.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/files/c5fe3f516a5496459d7c45024a04b015.jpg?v=1755574146",
+          "jan": [
+            "4550480383828"
+          ],
+          "sourceNote": "メタルジグ（リアルプリント）"
+        },
+        {
+          "code": "4550480383835",
+          "nameJa": null,
+          "name": "Impressão realista",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            28
+          ],
+          "image": "/images/jigs/daiso/metal-jig/4550480383835.webp",
+          "sourceImage": "https://jp.daisonet.com/cdn/shop/files/fd72c89b014e907558d88305cf0541cf.jpg?v=1785476581",
+          "jan": [
+            "4550480383835"
+          ],
+          "sourceNote": "メタルジグ（リアルプリント）"
+        }
+      ]
+    }
+  ]
+}

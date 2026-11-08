@@ -18,8 +18,8 @@ const modelosDestaque = escolhidos.length
 const vAcao = videoDestaque('acao');
 const vMestres = videoDestaque('mestres');
 const blocosVideo = [
-  { titulo: 'Jigs em ação', v: vAcao, mais: '/jigs-em-acao/' },
-  { titulo: 'Aprenda com os mestres', v: vMestres, mais: null },
+  { titulo: 'Jigs em ação', v: vAcao, mais: '/jigs-em-acao/', rotulo: 'Ver todos' },
+  { titulo: 'Aprenda', v: vMestres, mais: '/aprenda-com-os-mestres/', rotulo: 'Ver mais' },
 ];
 
 // ilustração do topo: 3 cores da Jigpara Short
@@ -78,7 +78,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
       <div class="dest-row rolavel">
         <a class="dest-brand" href={urlFab(destaque)}>
           <div class="lb">{destaque.logo ? <img src={destaque.logo} alt={destaque.name} loading="lazy"> : <b style="color:var(--indigo)">{destaque.name}</b>}</div>
-          <div><b>{destaque.name}</b><span>{destaque.jigs.length} modelos</span></div>
+          <span>{destaque.jigs.length} modelos</span>
         </a>
         {modelosDestaque.map(j => (
           <a class="mini" href={urlJig(j)}>
@@ -97,9 +97,9 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
   <section class="action" id="videos">
     <div class="wrap">
       <div class="vrow rolavel">
-        {blocosVideo.map(({ titulo, v, mais }) => (
+        {blocosVideo.map(({ titulo, v, mais, rotulo }) => (
           <div class="vbloco">
-            <div class="vh"><h2>{titulo}</h2>{mais && <a class="more" href={mais}>Ver todos →</a>}</div>
+            <div class="vh"><h2>{titulo}</h2>{mais && <a class="more" href={mais}>{rotulo} →</a>}</div>
             {v
               ? <>
                   <div class="video"><button class="facade" type="button" data-id={v.youtubeId} aria-label={`Assistir: ${v.titulo}`}>

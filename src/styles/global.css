@@ -275,7 +275,7 @@ footer.site .ig:hover{color:var(--indigo)}
 .stats b{font-size:24px;line-height:1;letter-spacing:0}
 .stats span{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#aab3c9;margin-top:4px}
 .stats .slash{font-size:24px;color:var(--shu);font-weight:300}
-.art{position:absolute;right:-24vw;top:50%;width:60vw;max-width:340px;aspect-ratio:1;transform:translateY(-48%)}
+.art{position:absolute;right:-24vw;top:44%;width:60vw;max-width:340px;aspect-ratio:1;transform:translateY(-52%)}
 .art .sun{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 40% 35%,#e0563c,var(--shu) 60%,#b8381f)}
 .art img{position:absolute;width:72%;filter:drop-shadow(0 12px 12px rgba(0,0,0,.35))}
 .art .j3{left:-19%;top:0}
@@ -298,6 +298,9 @@ footer.site .ig:hover{color:var(--indigo)}
 #brands{position:relative;padding:2px 0 4px;gap:10px}
 #brands .brand{flex:0 0 calc((100% - 20px)/2.5);min-width:0;max-width:calc((100% - 20px)/2.5)}
 #brands .tile{height:auto;aspect-ratio:1;position:relative;overflow:hidden}
+#brands .brand.all .tile{padding:10px 12px}
+#brands .brand.all .wm b{font-size:19px;letter-spacing:.02em}
+#brands .brand.all .wm small{font-size:12px}
 #brands .tile img{position:absolute;inset:0;margin:auto;max-width:88%;max-height:50%;width:auto;height:auto}
 
 /* 3. escolha pelo peso */
@@ -316,8 +319,7 @@ footer.site .ig:hover{color:var(--indigo)}
 .dest-brand{display:flex;flex-direction:column;justify-content:space-between;gap:12px;border-radius:14px;padding:14px;color:#f1ece1;background-color:var(--indigo);background-image:linear-gradient(rgba(10,20,48,.7),rgba(10,20,48,.7)),url(/images/ondas-cabecalho.webp);background-size:cover;background-position:left center}
 .dest-brand .lb{background:#fff;border-radius:10px;display:grid;place-items:center;aspect-ratio:3/2;padding:8px}
 .dest-brand .lb img{max-width:92%;max-height:54px;object-fit:contain}
-.dest-brand b{display:block;font-size:17px;line-height:1.2;overflow-wrap:anywhere}
-.dest-brand span{font-size:13px;color:#c9d2e6}
+.dest-brand span{font-size:14px;color:#e8ecf6}
 .mini{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:14px;padding:10px 10px 12px;background:#fff}
 .mini:hover{border-color:var(--ai)}
 .mini .im{background:#fff;border-radius:9px;aspect-ratio:1;display:grid;place-items:center}
@@ -329,9 +331,9 @@ footer.site .ig:hover{color:var(--indigo)}
 .action{background-color:#0b1530;background-image:linear-gradient(rgba(10,20,48,.82),rgba(10,20,48,.82)),url(/images/ondas-cabecalho.webp);background-size:cover;background-position:center;color:#f1ece1;padding:26px 0 30px}
 .vrow{gap:12px}
 .vbloco{flex:0 0 78%;min-width:0;scroll-snap-align:start}
-.vbloco .vh{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:10px}
-.vbloco h2{margin:0;font-size:17px;line-height:1.2;letter-spacing:0}
-.vbloco .more{font-size:13px;color:var(--sea);font-weight:600;white-space:nowrap}
+.vbloco .vh{margin-bottom:10px}
+.vbloco h2{margin:0;font-size:17px;line-height:1.25;letter-spacing:0;white-space:nowrap}
+.vbloco .more{display:block;margin-top:2px;font-size:12px;color:var(--sea);font-weight:600;white-space:nowrap}
 .vbloco .video{border-radius:12px}
 .vbloco .video .play{width:46px;height:46px;box-shadow:0 0 0 6px rgba(212,67,42,.25)}
 .vbloco .video .play::after{border-left-width:14px;border-top-width:9px;border-bottom-width:9px;margin-left:4px}
@@ -356,6 +358,9 @@ footer.site .ig:hover{color:var(--indigo)}
   #brands .brand{flex-basis:128px;max-width:128px}
   #brands .tile{height:128px;aspect-ratio:auto}
   #brands .tile img{max-height:60px;max-width:96%}
+  #brands .brand.all .tile{padding:12px 16px}
+  #brands .brand.all .wm b{font-size:24px;letter-spacing:.04em}
+  #brands .brand.all .wm small{font-size:13px}
   .dest-row>*{flex-basis:210px}
   .destaque .sec-head h2{font-size:30px}
   .action{padding:48px 0 52px}

@@ -1,0 +1,101 @@
+{
+  "id": "zerodragon/denjig-leaf",
+  "slug": "denjig-leaf",
+  "manufacturer": "zerodragon",
+  "name": "Denjig Leaf",
+  "nameJa": "DENJIG Leaf",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 270,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 400,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "オレンジゼブラ",
+      "name": "Orange Zebra",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        270,
+        400
+      ],
+      "image": "/images/jigs/zerodragon/denjig-leaf/001.webp",
+      "sourceImage": "https://zerodragon.jp/metaljig/leaf/image/leaf007.jpg",
+      "jan": []
+    },
+    {
+      "code": "02",
+      "nameJa": "シルバーゼブラ",
+      "name": "Silver Zebra",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        270,
+        400
+      ],
+      "image": "/images/jigs/zerodragon/denjig-leaf/002.webp",
+      "sourceImage": "https://zerodragon.jp/metaljig/leaf/image/leaf006.jpg",
+      "jan": []
+    },
+    {
+      "code": "03",
+      "nameJa": "グリーングロードット",
+      "name": "Green Glow Dot",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        270,
+        400
+      ],
+      "image": "/images/jigs/zerodragon/denjig-leaf/003.webp",
+      "sourceImage": "https://zerodragon.jp/metaljig/leaf/image/leaf008.jpg",
+      "jan": []
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "大型魚のみにターゲットを絞り設計。ボトム付近でアジやイワシなどの、大型のベイトフィッシュを狙っているビックワンに向けて開発したジグです。ラインテンションを抜いた瞬間、大きくフラッタリングアクションが起き、まるでベイトフィッシュが側面をギラつかせる様なアクションを演出。対象魚は大型カンパチ、鰤、クエ、マハタなど。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/zerodragon/denjig-leaf/001.webp",
+    "gallery": [
+      "/images/jigs/zerodragon/denjig-leaf/g01.webp",
+      "/images/jigs/zerodragon/denjig-leaf/g02.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://zerodragon.jp/metaljig/leaf/",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-08",
+  "source": {
+    "reader": "novos/zerodragon",
+    "url": "https://zerodragon.jp/metaljig/leaf/",
+    "fetchedAt": "2026-11-08",
+    "reviewedAt": null
+  }
+}

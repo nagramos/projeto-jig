@@ -60,7 +60,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
         <a class="brand all" href="/fabricantes/"><div class="tile"><div class="wm"><small>Ver</small><b>TODOS</b><small>os Jigs</small></div></div><div class="cap"><span>Todos</span><span>{fabricantes.length}</span></div></a>
         {fabricantes.map(f => <BrandTile fab={f} />)}
       </div>
-      <div class="peso">
+      <div class="peso" id="peso">
         <h2>Escolha pelo peso</h2>
         <div class="faixas rolavel">
           {FAIXAS.map(f => <a class="faixa" href={`/jigs/?peso=${f.id}`}>{f.label}</a>)}
@@ -73,7 +73,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
     <div class="wrap">
       <div class="sec-head">
         <div><div class="kicker">Fabricante em destaque <span class="jp">注目</span></div><h2>{destaque.name}</h2></div>
-        <a class="more" href={urlFab(destaque)}>Ver {destaque.name} →</a>
+        <a class="more" href={urlFab(destaque)}>Ver todos →</a>
       </div>
       <div class="dest-row rolavel">
         <a class="dest-brand" href={urlFab(destaque)}>

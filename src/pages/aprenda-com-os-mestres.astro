@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import { videosCadastrados, fabricante } from '../lib/dados.js';
+// Vídeos cadastrados em data/videos/*.json com colecao: "mestres". Lista simples em cards (filtros virão depois).
+const videos = videosCadastrados.filter(v => v.colecao === 'mestres').map(v => ({ ...v, fab: v.fabricante ? fabricante(v.fabricante) : null }));
+---
+<Base title="Aprenda com os mestres" ativo="mestres">
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href="/">Início</a> › Aprenda com os mestres</div>
+    <h1>Aprenda com os mestres</h1>
+    <p>Vídeos de quem entende de jigs: técnicas, comparativos e dicas de uso.</p>
+  </div>
+  <main class="wrap">
+    <section>
+      {videos.length
+        ? <div class="vgrid">{videos.map(v => (
+            <div class="vcard">
+              <div class="video"><button class="facade" type="button" data-id={v.youtubeId} aria-label={`Assistir: ${v.titulo}`}>
+                <img src={`https://i.ytimg.com/vi/${v.youtubeId}/mqdefault.jpg`} alt="" loading="lazy" onerror="this.remove()"><span class="play"></span></button></div>
+              <p><a href={v.youtube} target="_blank" rel="noopener">{v.titulo}</a><span>{v.canal}{v.fab ? ` · ${v.fab.name}` : ''}{v.tema ? ` · ${v.tema}` : ''}</span></p>
+            </div>
+          ))}</div>
+        : <div class="vazio-box">Os primeiros vídeos serão adicionados em breve.</div>}
+    </section>
+  </main>
+</Base>
+
+<script>
+  // o YouTube só carrega ao tocar
+  document.querySelector('.vgrid')?.addEventListener('click', e => {
+    const f = e.target.closest('.facade'); if (!f) return;
+    f.parentElement.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.dataset.id}?autoplay=1&rel=0" title="Vídeo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  });
+</script>

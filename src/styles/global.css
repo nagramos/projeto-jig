@@ -416,3 +416,4 @@ html.menu-aberto{overflow:hidden}
   .sub a[aria-current]{color:var(--sea);font-weight:700}
   nav.main .search{display:flex;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:0 6px 0 16px;min-width:230px}
 }
+.grid-jigs>*,.grid-jigs .item{min-width:0}

@@ -114,16 +114,13 @@ export function videosEmAcao() {
   }
   return lista;
 }
-/** Vídeos da home: os da semana em home.json (campo videos: [{youtubeId, jig}]) ou, se vazio,
- *  um por fabricante, sorteados de forma estável pela semana. */
-export function videosDaHome(n = 4) {
-  const todos = videosEmAcao();
-  const fixos = (home.videos || []).map(v => todos.find(t => t.id === v.youtubeId)).filter(Boolean);
-  if (fixos.length >= n) return fixos.slice(0, n);
-  const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
-  const sem = home.week || '';
-  const porFab = new Map();
-  for (const t of todos) if (!porFab.has(t.jig.manufacturer)) porFab.set(t.jig.manufacturer, t);
-  const extra = [...porFab.values()].filter(t => !fixos.includes(t)).sort((a, b) => hash(sem + a.id) - hash(sem + b.id));
-  return [...fixos, ...extra].slice(0, n);
+// ---------- vídeos cadastrados (data/videos/*.json) ----------
+// Campos: titulo, youtube (link), youtubeId, canal, fabricante (opcional), jig (opcional), tema (opcional),
+// colecao ("acao" = Jigs em ação | "mestres" = Aprenda com os mestres) e destaqueHome (true/false).
+const arquivosVideos = import.meta.glob('../../data/videos/*.json', { eager: true, import: 'default' });
+export const videosCadastrados = Object.values(arquivosVideos);
+/** Vídeo em destaque de uma coleção na home: o marcado com destaqueHome (escolha manual, sem rodízio) */
+export function videoDestaque(colecao) {
+  const v = videosCadastrados.find(x => x.colecao === colecao && x.destaqueHome);
+  return v ? { ...v, fab: v.fabricante ? fabricante(v.fabricante) : null, jigObj: v.jig ? jigs.find(j => j.id === v.jig) : null } : null;
 }

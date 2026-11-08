@@ -1,32 +1,35 @@
 ---
 import Base from '../layouts/Base.astro';
-import JigCard from '../components/JigCard.astro';
 import BrandTile from '../components/BrandTile.astro';
-import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, series, faixaTotal, ultimos, videosDaHome } from '../lib/dados.js';
+import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, videoDestaque } from '../lib/dados.js';
 
 const total = jigs.length;
 const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
-const novos = ultimos(12);
 
-const destaque = fabricante(home.featuredManufacturer) || fabricantes[0];
-const modelosDestaque = (home.featuredModels || [])
-  .map(s => destaque.jigs.find(j => j.slug === s))
-  .filter(Boolean);
-while (modelosDestaque.length < 4 && destaque.jigs.length > modelosDestaque.length) {
-  const prox = destaque.jigs.find(j => !modelosDestaque.includes(j) && j.images?.main) || destaque.jigs.find(j => !modelosDestaque.includes(j));
-  modelosDestaque.push(prox);
-}
-const seriesDestaque = series(destaque);
-const videos = videosDaHome(4);
+// Fabricante em destaque: escolhido à mão em data/home.json (campo "fabricante_destaque").
+// "modelos_destaque" (opcional) indica os modelos; sem ele, entram os de mais cores com foto.
+const destaque = fabricante(home.fabricante_destaque) || fabricantes[0];
+const comFoto = j => (j.colors || []).filter(c => c.image).length;
+const escolhidos = (home.modelos_destaque || []).map(s => destaque.jigs.find(j => j.slug === s)).filter(Boolean);
+const modelosDestaque = escolhidos.length
+  ? escolhidos
+  : [...destaque.jigs].filter(j => j.images?.main).sort((a, b) => comFoto(b) - comFoto(a)).slice(0, 6);
 
-// imagens do topo: 3 cores da Jigpara Short (se existirem)
+const vAcao = videoDestaque('acao');
+const vMestres = videoDestaque('mestres');
+const blocosVideo = [
+  { titulo: 'Jigs em ação', v: vAcao, mais: '/jigs-em-acao/' },
+  { titulo: 'Aprenda com os mestres', v: vMestres, mais: null },
+];
+
+// ilustração do topo: 3 cores da Jigpara Short
 const short = jigs.find(j => j.id === 'major-craft/jigpara-short');
 const corImg = code => short?.colors?.find(c => c.code === code)?.image;
 const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg('03')].filter(Boolean);
 ---
 <Base ativo="">
   <div class="hero" slot="head">
-    <div>
+    <div class="txt">
       <p class="sub">Seja bem-vindo à</p>
       <h1>Jigpedia</h1>
       <p class="tag">Jigs para curiosos</p>
@@ -51,127 +54,80 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
         <div class="arrows"><button id="prev" aria-label="Anterior">‹</button><button id="next" aria-label="Próximo">›</button></div>
       </div>
       <div class="letters" id="letters">
-        {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => <button type="button" data-l={l} disabled={!letras.has(l)}>{l}</button>)}
+        {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => <button type="button" data-l={l} disabled={!letras.has(l)} aria-label={`Fabricantes com ${l}`}>{l}</button>)}
       </div>
-      <div class="brands" id="brands">
+      <div class="brands rolavel" id="brands">
         <a class="brand all" href="/fabricantes/"><div class="tile"><div class="wm"><small>Ver</small><b>TODOS</b><small>os Jigs</small></div></div><div class="cap"><span>Todos</span><span>{fabricantes.length}</span></div></a>
         {fabricantes.map(f => <BrandTile fab={f} />)}
       </div>
-      <form class="weight" action="/jigs/" method="get">
-        <label for="peso">Escolha pelo peso</label>
-        <select id="peso" name="peso">
-          <option value="">Escolha pelo peso</option>
-          {FAIXAS.map(f => <option value={f.id}>{f.label}</option>)}
-        </select>
-        <button class="btn indigo" type="submit">Ver jigs →</button>
-      </form>
+      <div class="peso">
+        <h2>Escolha pelo peso</h2>
+        <div class="faixas rolavel">
+          {FAIXAS.map(f => <a class="faixa" href={`/jigs/?peso=${f.id}`}>{f.label}</a>)}
+        </div>
+      </div>
     </div>
   </div>
 
-  <main>
-    <section>
-      <div class="wrap">
-        <div class="sec-head">
-          <div><div class="kicker">Atualizado toda semana <span class="jp">新着</span></div><h2>Últimos jigs cadastrados</h2></div>
-          <a class="more" href="/jigs/">Ver catálogo completo →</a>
-        </div>
-        <div class="latest">
-          {novos.map(j => <JigCard jig={j} />)}
-        </div>
-      </div>
-    </section>
-
-    <section style="padding-top:0">
-      <div class="wrap">
-        <div class="sec-head">
-          <div><div class="kicker">Fabricante da semana <span class="jp">今週のメーカー</span></div><h2>Em destaque</h2></div>
-          <a class="more" href="/fabricantes/">Todos os fabricantes →</a>
-        </div>
-        <div class="feat">
-          <div class="story">
-            <div class:list={['logo-box', { dark: destaque.logoBg === 'dark' }]}>
-              {destaque.logo ? <img src={destaque.logo} alt={destaque.name}> : <b style="color:var(--indigo)">{destaque.name}</b>}
-            </div>
-            <h3>{destaque.name}</h3>
-            {destaque.nameJa && <div class="ja jp">{destaque.nameJa}</div>}
-            {destaque.summary?.pt && <p>{destaque.summary.pt}</p>}
-            {!destaque.history?.pt && <p style="opacity:.7;font-size:13px">História completa em construção.</p>}
-            <div class="facts">
-              <div><b>{destaque.jigs.length}</b><span>modelos</span></div>
-              <div><b>{destaque.country || '—'}</b><span>origem</span></div>
-              <div><b>{faixaTotal(destaque.jigs) || '—'}</b><span>pesos</span></div>
-            </div>
-            <a class="btn" href={urlFab(destaque)}>Conhecer a {destaque.name} →</a>
-          </div>
-          <div class="models">
-            <div class="kicker" style="margin-bottom:14px">Modelos em destaque</div>
-            <div class="grid">
-              {modelosDestaque.map(j => (
-                <a class="mini" href={urlJig(j)}>
-                  <div class="im">{j.images?.main ? <img src={j.images.main} alt="" loading="lazy"> : null}</div>
-                  <div>
-                    <h4>{j.name}</h4>
-                    {j.nameJa && <div class="ja jp">{j.nameJa}</div>}
-                    <div class="w"><span class="p">{faixaPesos(pesos(j))}</span>{j.colors?.length ? <span class="c"><i aria-hidden="true"></i>{j.colors.length} cores</span> : null}</div>
-                  </div>
-                </a>
-              ))}
-            </div>
-            {seriesDestaque.length > 0 && (
-              <>
-                <div class="kicker" style="margin:26px 0 12px">Séries</div>
-                <div class="chips">
-                  {seriesDestaque.map(s => <a class="chip" href={`${urlFab(destaque)}?serie=${encodeURIComponent(s.nome)}`}>{s.nome} <span>{s.quantidade}</span></a>)}
-                </div>
-              </>
-            )}
-            <div class="foot"><span>{modelosDestaque.length} de {destaque.jigs.length} modelos</span><a href={urlFab(destaque)}>Ver os {destaque.jigs.length} modelos →</a></div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <section class="action" id="jigs-em-acao">
+  <section class="destaque">
     <div class="wrap">
       <div class="sec-head">
-        <div><div class="kicker">Vídeos <span class="jp" style="color:#f1a48f">実釣</span></div><h2>Jigs em ação</h2></div>
-        <a class="more" href="/jigs-em-acao/">Ver todos os vídeos →</a>
+        <div><div class="kicker">Fabricante em destaque <span class="jp">注目</span></div><h2>{destaque.name}</h2></div>
+        <a class="more" href={urlFab(destaque)}>Ver {destaque.name} →</a>
       </div>
-      <div class="player">
-        <div class="video" id="vmain">
-          {videos[0] && <button class="facade" type="button" data-id={videos[0].id} aria-label={`Assistir ${videos[0].jig.name}`}>
-            <img src={`https://i.ytimg.com/vi/${videos[0].id}/hqdefault.jpg`} alt="" onerror="this.remove()">
-            <span class="play"></span>
-            <span class="cap"><b>{videos[0].jig.name}</b>{videos[0].fab?.name}</span>
-          </button>}
-        </div>
-        <div class="playlist">
-          {videos.slice(1).map(v => (
-            <button class="pl" type="button" data-id={v.id} data-nome={v.jig.name} data-fab={v.fab?.name}>
-              <img class="th" src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" loading="lazy" onerror="this.remove()">
-              <div><b>{v.jig.name}</b><span>{v.fab?.name}</span></div>
-            </button>
-          ))}
-        </div>
+      <div class="dest-row rolavel">
+        <a class="dest-brand" href={urlFab(destaque)}>
+          <div class="lb">{destaque.logo ? <img src={destaque.logo} alt={destaque.name} loading="lazy"> : <b style="color:var(--indigo)">{destaque.name}</b>}</div>
+          <div><b>{destaque.name}</b><span>{destaque.jigs.length} modelos</span></div>
+        </a>
+        {modelosDestaque.map(j => (
+          <a class="mini" href={urlJig(j)}>
+            <div class="im">{j.images?.main ? <img src={j.images.main} alt="" loading="lazy"> : null}</div>
+            <div>
+              <h4>{j.name}</h4>
+              {j.nameJa && j.nameJa.toLowerCase() !== j.name.toLowerCase() && <div class="ja jp">{j.nameJa}</div>}
+              <div class="w"><span class="p">{faixaPesos(pesos(j))}</span>{j.colors?.length ? <span class="c"><i aria-hidden="true"></i>{j.colors.length} cores</span> : null}</div>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="action" id="videos">
+    <div class="wrap">
+      <div class="vrow rolavel">
+        {blocosVideo.map(({ titulo, v, mais }) => (
+          <div class="vbloco">
+            <div class="vh"><h2>{titulo}</h2>{mais && <a class="more" href={mais}>Ver todos →</a>}</div>
+            {v
+              ? <>
+                  <div class="video"><button class="facade" type="button" data-id={v.youtubeId} aria-label={`Assistir: ${v.titulo}`}>
+                    <img src={`https://i.ytimg.com/vi/${v.youtubeId}/mqdefault.jpg`} alt="" loading="lazy" onerror="this.remove()"><span class="play"></span></button></div>
+                  <p class="vtitulo">{v.titulo}</p>
+                  <span class="vcanal">{v.canal}</span>
+                </>
+              : <div class="vvazio">Em breve</div>}
+          </div>
+        ))}
       </div>
     </div>
   </section>
 </Base>
 
 <script>
+  // fabricantes: setas (só no computador) e letras levam ao primeiro fabricante da letra
   const box = document.getElementById('brands');
   const passo = () => box.clientWidth * 0.8;
   document.getElementById('prev').onclick = () => box.scrollBy({ left: -passo(), behavior: 'smooth' });
   document.getElementById('next').onclick = () => box.scrollBy({ left: passo(), behavior: 'smooth' });
   document.querySelectorAll('#letters button').forEach(b => b.addEventListener('click', () => {
     const el = box.querySelector(`.brand:not(.all)[data-l="${b.dataset.l}"]`);
-    if (el) box.scrollTo({ left: el.offsetLeft - box.offsetLeft, behavior: 'smooth' });
+    if (el) box.scrollTo({ left: el.offsetLeft, behavior: 'smooth' });
   }));
-
-  // player: clique no vídeo carrega o YouTube; clique na lista troca o vídeo principal
-  const vmain = document.getElementById('vmain');
-  const tocar = id => { vmain.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Vídeo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; };
-  vmain?.addEventListener('click', e => { const f = e.target.closest('.facade'); if (f) tocar(f.dataset.id); });
-  document.querySelectorAll('.playlist .pl').forEach(b => b.addEventListener('click', () => tocar(b.dataset.id)));
+  // vídeos: o YouTube só carrega ao tocar
+  document.getElementById('videos').addEventListener('click', e => {
+    const f = e.target.closest('.facade'); if (!f) return;
+    f.parentElement.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.dataset.id}?autoplay=1&rel=0" title="Vídeo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  });
 </script>

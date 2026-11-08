@@ -263,7 +263,7 @@ table.medidas td.anzol{font-size:13px;color:#3c3b44}
 .ig svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .ig:hover{background:#fff;color:var(--indigo)}
 nav.main .ig+.search{margin-left:0}
-.ondas-rodape{position:relative;overflow:hidden;background:var(--paper);margin-top:-1px;height:clamp(80px,11vw,140px)}
+.ondas-rodape{position:relative;overflow:hidden;background:var(--paper);margin-top:-1px;height:clamp(64px,10vw,200px)}
 .ondas-rodape div{position:absolute;inset:0;background:url(/images/ondas-rodape.webp) right bottom/auto 100% no-repeat}
 footer.site{background:#0f1f3d;color:#a9b4cf;font-size:14px;padding:6px 0 34px;margin-top:-2px}
 footer.site .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}

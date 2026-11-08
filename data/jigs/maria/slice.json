@@ -1,0 +1,338 @@
+{
+  "id": "maria/slice",
+  "slug": "slice",
+  "manufacturer": "maria",
+  "name": "Slice",
+  "nameJa": "",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 10,
+      "lengthMm": 55,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 15,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [
+    {
+      "weightG": 10,
+      "lengthMm": 55,
+      "colorCode": "22D",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 10,
+      "lengthMm": 55,
+      "colorCode": "28D",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 10,
+      "lengthMm": 55,
+      "colorCode": "27D",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 10,
+      "lengthMm": 55,
+      "colorCode": "29D",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 15,
+      "lengthMm": 70,
+      "colorCode": "11H",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 15,
+      "lengthMm": 70,
+      "colorCode": "12H",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 15,
+      "lengthMm": 70,
+      "colorCode": "18D",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 15,
+      "lengthMm": 70,
+      "colorCode": "19D",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    }
+  ],
+  "colors": [
+    {
+      "code": "22D",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10
+      ],
+      "image": "/images/maria/slice/cores/22d.webp",
+      "sourceImage": null,
+      "sourceNote": "slice__22D__ES21_p02__01__xref160.png"
+    },
+    {
+      "code": "28D",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10
+      ],
+      "image": "/images/maria/slice/cores/28d.webp",
+      "sourceImage": null,
+      "sourceNote": "slice__28D__ES21_p02__01__xref162.png"
+    },
+    {
+      "code": "27D",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10
+      ],
+      "image": "/images/maria/slice/cores/27d.webp",
+      "sourceImage": null,
+      "sourceNote": "slice__27D__ES21_p02__01__xref161.png"
+    },
+    {
+      "code": "29D",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        10
+      ],
+      "image": "/images/maria/slice/cores/29d.webp",
+      "sourceImage": null,
+      "sourceNote": "slice__29D__ES21_p02__01__xref163.png"
+    },
+    {
+      "code": "11H",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "image": "/images/maria/slice/cores/11h.webp",
+      "sourceImage": null,
+      "sourceNote": "slice__11H__ES21_p02__01__xref156.png"
+    },
+    {
+      "code": "12H",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "image": "/images/maria/slice/cores/12h.webp",
+      "sourceImage": null,
+      "sourceNote": "slice__12H__ES21_p02__01__xref157.png"
+    },
+    {
+      "code": "18D",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "image": "/images/maria/slice/cores/18d.webp",
+      "sourceImage": null,
+      "sourceNote": "slice__18D__ES21_p02__01__xref158.png"
+    },
+    {
+      "code": "19D",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        15
+      ],
+      "image": "/images/maria/slice/cores/19d.webp",
+      "sourceImage": null,
+      "sourceNote": "slice__19D__ES21_p02__01__xref159.png"
+    }
+  ],
+  "images": {
+    "main": "/images/maria/slice/principal.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": null,
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "addedAt": "2026-11-08",
+  "source": {
+    "sheet": null,
+    "importIds": [],
+    "reader": "maria-acervo-v3",
+    "url": null,
+    "fetchedAt": "2026-11-08",
+    "reviewedAt": null,
+    "note": "Catálogos Maria 2017–2018 e espanhol 2021 (PDF) + pacote MARIA_ATLAS_CLAUDE_V3"
+  },
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "discontinued": false,
+  "historicalImages": [
+    {
+      "id": "maria-slice-h01",
+      "modelId": "maria/slice",
+      "group": "produto",
+      "type": "Fotografia do produto",
+      "caption": "Catálogo espanhol 2021, p. 246",
+      "detail": "858 × 456 px",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 246,
+      "pdfPage": 2,
+      "colorCode": "pendente",
+      "weightG": "pendente",
+      "thumb": "/images/maria/slice/historico/maria-slice-h01.webp",
+      "original": "/images/maria/acervo/slice/slice__ES21_p02_xref171.png",
+      "widthPx": 858,
+      "heightPx": 456,
+      "sha256": "ed5da5e16000d9d6c2197de12cb677dd745cf734ad27cc69c6757245aaea9b8b",
+      "masterFile": "01_BASE_V1_PDFS/01_MODELOS/slice/imagens_hero/slice__ES21_p02_xref171.png",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-slice-h02",
+      "modelId": "maria/slice",
+      "group": "pagina",
+      "type": "Página de catálogo",
+      "caption": "Catálogo Maria 2017–2018, p. 59",
+      "detail": "1191 × 1684 px · página compartilhada com outros modelos",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 59,
+      "pdfPage": 2,
+      "colorCode": "n/a",
+      "weightG": "n/a",
+      "thumb": "/images/maria/slice/historico/maria-slice-h02.webp",
+      "original": "/images/maria/acervo/paginas/C17_pagina_02.png",
+      "widthPx": 1191,
+      "heightPx": 1684,
+      "sha256": "c45daa58a5729a1ef320bd34861e60ae807e540329356882a48bf5b481a8f05c",
+      "masterFile": "01_BASE_V1_PDFS/03_PAGINAS_FONTES/C17_pagina_02.png",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-slice-h03",
+      "modelId": "maria/slice",
+      "group": "pagina",
+      "type": "Página de catálogo",
+      "caption": "Catálogo espanhol 2021, p. 246",
+      "detail": "1191 × 1684 px · página compartilhada com outros modelos",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 246,
+      "pdfPage": 2,
+      "colorCode": "n/a",
+      "weightG": "n/a",
+      "thumb": "/images/maria/slice/historico/maria-slice-h03.webp",
+      "original": "/images/maria/acervo/paginas/ES21_pagina_02.png",
+      "widthPx": 1191,
+      "heightPx": 1684,
+      "sha256": "5ff7b899fa0df40bb360b978ed9e1dea439d8a86ad8d54dfd71a175db30b1802",
+      "masterFile": "01_BASE_V1_PDFS/03_PAGINAS_FONTES/ES21_pagina_02.png",
+      "status": "verificada"
+    }
+  ]
+}

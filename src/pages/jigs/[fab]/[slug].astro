@@ -24,6 +24,14 @@ const versoes = jig.versions?.length
 const comVersoes = versoes.length > 1;
 const pesosDe = v => [...new Set((v.sizes || []).map(s => s.weightG))].sort((a, b) => a - b);
 const descricao = `${jig.name} (${fab.name}): ${textoPesos(lista) || 'pesos a cadastrar'}${cores.length ? `, ${cores.length} cores` : ''}.`;
+// Imagens históricas (só aparece em modelos que tenham `historicalImages` no JSON; hoje, os da Maria)
+const HIST_GRUPOS = [
+  { id: 'produto', nome: 'Fotografias do produto' },
+  { id: 'promocional', nome: 'Imagens promocionais' },
+  { id: 'embalagem', nome: 'Embalagens' },
+  { id: 'pagina', nome: 'Páginas de catálogo' },
+];
+const historicas = jig.historicalImages || [];
 ---
 <Base title={`${jig.name} — ${fab.name}`} description={descricao} ativo="jigs">
   <div class="crumbs" slot="head" style="padding:0 0 14px"><a href="/">Início</a> › <a href={urlFab(fab)}>{fab.name}</a> › {jig.name}</div>
@@ -126,6 +134,30 @@ const descricao = `${jig.name} (${fab.name}): ${textoPesos(lista) || 'pesos a ca
                 </div>
               : <div class="vazio-box">Cores desta versão ainda não cadastradas.</div>}
           </div>
+        ))}
+      </section>
+    )}
+
+    {historicas.length > 0 && (
+      <section style="padding-top:10px" id="imagens-historicas">
+        <div class="sec-head">
+          <div><div class="kicker">Acervo histórico <span class="jp">歴史</span></div><h2>Imagens históricas <span class="muted" style="font-weight:400">({historicas.length})</span></h2></div>
+        </div>
+        <p class="hist-nota">Fotografias, embalagens e páginas de catálogo originais deste modelo. A edição do catálogo mostra que o modelo já existia naquela época; não é a data de lançamento. Toque numa imagem para abrir o arquivo original.</p>
+        {HIST_GRUPOS.filter(g => historicas.some(h => h.group === g.id)).map(g => (
+          <>
+            <h3 class="hist-grupo">{g.nome}</h3>
+            <div class:list={['galeria', 'hist', { paginas: g.id === 'pagina' }]}>
+              {historicas.filter(h => h.group === g.id).map(h => (
+                <figure>
+                  <a href={h.original} target="_blank" rel="noopener" title="Abrir o arquivo original">
+                    <img src={h.thumb} alt={`${jig.name}: ${h.type}`} width={h.widthPx} height={h.heightPx} loading="lazy" decoding="async">
+                  </a>
+                  <figcaption><b>{h.caption}</b><span>{h.type}{h.detail && ` · ${h.detail}`}</span></figcaption>
+                </figure>
+              ))}
+            </div>
+          </>
         ))}
       </section>
     )}

@@ -1,0 +1,811 @@
+{
+  "id": "maria/little-bit-ah",
+  "slug": "little-bit-ah",
+  "manufacturer": "maria",
+  "name": "Little Bit AH",
+  "nameJa": "",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 8,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 12,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "colorCode": "MIH",
+      "productCode": "568-813",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "colorCode": "MIH",
+      "productCode": "568-899",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 8,
+      "lengthMm": null,
+      "colorCode": "MIH",
+      "productCode": "568-974",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 12,
+      "lengthMm": null,
+      "colorCode": "MIH",
+      "productCode": "569-056",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "colorCode": "PMIH",
+      "productCode": "568-820",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "colorCode": "PMIH",
+      "productCode": "568-905",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 8,
+      "lengthMm": null,
+      "colorCode": "PMIH",
+      "productCode": "568-981",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 12,
+      "lengthMm": null,
+      "colorCode": "PMIH",
+      "productCode": "569-063",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "colorCode": "GFRH",
+      "productCode": "568-837",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "colorCode": "GFRH",
+      "productCode": "568-912",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 8,
+      "lengthMm": null,
+      "colorCode": "GFRH",
+      "productCode": "568-998",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 12,
+      "lengthMm": null,
+      "colorCode": "GFRH",
+      "productCode": "569-070",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "colorCode": "BPH",
+      "productCode": "568-844",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "colorCode": "BPH",
+      "productCode": "568-929",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 8,
+      "lengthMm": null,
+      "colorCode": "BPH",
+      "productCode": "569-001",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 12,
+      "lengthMm": null,
+      "colorCode": "BPH",
+      "productCode": "569-087",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "colorCode": "CTOH",
+      "productCode": "568-851",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "colorCode": "CTOH",
+      "productCode": "568-936",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 8,
+      "lengthMm": null,
+      "colorCode": "CTOH",
+      "productCode": "569-018",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 12,
+      "lengthMm": null,
+      "colorCode": "CTOH",
+      "productCode": "569-094",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "colorCode": "SRH",
+      "productCode": "568-868",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "colorCode": "SRH",
+      "productCode": "568-943",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 8,
+      "lengthMm": null,
+      "colorCode": "SRH",
+      "productCode": "569-025",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 12,
+      "lengthMm": null,
+      "colorCode": "SRH",
+      "productCode": "569-100",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "colorCode": "CCH",
+      "productCode": "568-875",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "colorCode": "CCH",
+      "productCode": "568-950",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 8,
+      "lengthMm": null,
+      "colorCode": "CCH",
+      "productCode": "569-032",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 12,
+      "lengthMm": null,
+      "colorCode": "CCH",
+      "productCode": "569-117",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 3,
+      "lengthMm": null,
+      "colorCode": "APG",
+      "productCode": "568-882",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 5,
+      "lengthMm": null,
+      "colorCode": "APG",
+      "productCode": "568-967",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 8,
+      "lengthMm": null,
+      "colorCode": "APG",
+      "productCode": "569-049",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    },
+    {
+      "weightG": 12,
+      "lengthMm": null,
+      "colorCode": "APG",
+      "productCode": "569-124",
+      "source": {
+        "pdf": "Maria_2017_2018.pdf",
+        "pdfPage": 11,
+        "printedPage": 68,
+        "edition": "2017-2018"
+      }
+    }
+  ],
+  "colors": [
+    {
+      "code": "MIH",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        8,
+        12
+      ],
+      "image": "/images/maria/little-bit-ah/cores/mih.webp",
+      "sourceImage": null,
+      "sourceNote": "little_bit_ah__MIH__C17_p11__01__xref1303.jpeg"
+    },
+    {
+      "code": "PMIH",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        8,
+        12
+      ],
+      "image": "/images/maria/little-bit-ah/cores/pmih.webp",
+      "sourceImage": null,
+      "sourceNote": "little_bit_ah__PMIH__C17_p11__01__xref1306.jpeg"
+    },
+    {
+      "code": "GFRH",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        8,
+        12
+      ],
+      "image": "/images/maria/little-bit-ah/cores/gfrh.webp",
+      "sourceImage": null,
+      "sourceNote": "little_bit_ah__GFRH__C17_p11__01__xref1309.jpeg"
+    },
+    {
+      "code": "BPH",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        8,
+        12
+      ],
+      "image": "/images/maria/little-bit-ah/cores/bph.webp",
+      "sourceImage": null,
+      "sourceNote": "little_bit_ah__BPH__C17_p11__01__xref1312.jpeg"
+    },
+    {
+      "code": "CTOH",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        8,
+        12
+      ],
+      "image": "/images/maria/little-bit-ah/cores/ctoh.webp",
+      "sourceImage": null,
+      "sourceNote": "little_bit_ah__CTOH__C17_p11__01__xref1315.jpeg"
+    },
+    {
+      "code": "SRH",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        8,
+        12
+      ],
+      "image": "/images/maria/little-bit-ah/cores/srh.webp",
+      "sourceImage": null,
+      "sourceNote": "little_bit_ah__SRH__C17_p11__01__xref1318.jpeg"
+    },
+    {
+      "code": "CCH",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        8,
+        12
+      ],
+      "image": "/images/maria/little-bit-ah/cores/cch.webp",
+      "sourceImage": null,
+      "sourceNote": "little_bit_ah__CCH__C17_p11__01__xref1321.jpeg"
+    },
+    {
+      "code": "APG",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        8,
+        12
+      ],
+      "image": "/images/maria/little-bit-ah/cores/apg.webp",
+      "sourceImage": null,
+      "sourceNote": "little_bit_ah__APG__C17_p11__01__xref1276.jpeg"
+    }
+  ],
+  "images": {
+    "main": "/images/maria/little-bit-ah/principal.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": null,
+    "additional": [
+      "https://www.yamaria.co.jp/maria/staff_blog/detail/1612"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "addedAt": "2026-11-08",
+  "source": {
+    "sheet": null,
+    "importIds": [],
+    "reader": "maria-acervo-v3",
+    "url": null,
+    "fetchedAt": "2026-11-08",
+    "reviewedAt": null,
+    "note": "Catálogos Maria 2017–2018 e espanhol 2021 (PDF) + pacote MARIA_ATLAS_CLAUDE_V3"
+  },
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "discontinued": false,
+  "historicalImages": [
+    {
+      "id": "maria-little-bit-ah-h01",
+      "modelId": "maria/little-bit-ah",
+      "group": "produto",
+      "type": "Fotografia do produto",
+      "caption": "Catálogo Maria 2017–2018, p. 68",
+      "detail": "1009 × 506 px",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 68,
+      "pdfPage": 11,
+      "colorCode": "pendente",
+      "weightG": "pendente",
+      "thumb": "/images/maria/little-bit-ah/historico/maria-little-bit-ah-h01.webp",
+      "original": "/images/maria/acervo/little_bit_ah/little_bit_ah__C17_p11_xref1324.jpeg",
+      "widthPx": 1009,
+      "heightPx": 506,
+      "sha256": "d65fd4d2d7130e82b9d83cde9d1572c8686b23ec937f814167c13d85a891873c",
+      "masterFile": "01_BASE_V1_PDFS/01_MODELOS/little_bit_ah/imagens_hero/little_bit_ah__C17_p11_xref1324.jpeg",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-little-bit-ah-h02",
+      "modelId": "maria/little-bit-ah",
+      "group": "produto",
+      "type": "Foto de cor APG · segunda vista",
+      "caption": "Catálogo Maria 2017–2018, p. 68",
+      "detail": "373 × 98 px",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 68,
+      "pdfPage": 11,
+      "colorCode": "APG",
+      "weightG": "pendente",
+      "thumb": "/images/maria/little-bit-ah/historico/maria-little-bit-ah-h02.webp",
+      "original": "/images/maria/acervo/little_bit_ah/little_bit_ah__APG__C17_p11__02__xref1279.jpeg",
+      "widthPx": 373,
+      "heightPx": 98,
+      "sha256": "39a221bcd5c42072907c78eb62507f0cedee003d2857626f1246be0e4c2a38b9",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/little_bit_ah/little_bit_ah__APG__C17_p11__02__xref1279.jpeg",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-little-bit-ah-h03",
+      "modelId": "maria/little-bit-ah",
+      "group": "produto",
+      "type": "Foto de cor BPH · segunda vista",
+      "caption": "Catálogo Maria 2017–2018, p. 68",
+      "detail": "365 × 95 px",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 68,
+      "pdfPage": 11,
+      "colorCode": "BPH",
+      "weightG": "pendente",
+      "thumb": "/images/maria/little-bit-ah/historico/maria-little-bit-ah-h03.webp",
+      "original": "/images/maria/acervo/little_bit_ah/little_bit_ah__BPH__C17_p11__02__xref1291.jpeg",
+      "widthPx": 365,
+      "heightPx": 95,
+      "sha256": "ff4a35e26a04e586c422bdeda1bc293d02ffeace7585fd84279d2c446fb755c3",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/little_bit_ah/little_bit_ah__BPH__C17_p11__02__xref1291.jpeg",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-little-bit-ah-h04",
+      "modelId": "maria/little-bit-ah",
+      "group": "produto",
+      "type": "Foto de cor CCH · segunda vista",
+      "caption": "Catálogo Maria 2017–2018, p. 68",
+      "detail": "377 × 87 px",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 68,
+      "pdfPage": 11,
+      "colorCode": "CCH",
+      "weightG": "pendente",
+      "thumb": "/images/maria/little-bit-ah/historico/maria-little-bit-ah-h04.webp",
+      "original": "/images/maria/acervo/little_bit_ah/little_bit_ah__CCH__C17_p11__02__xref1300.jpeg",
+      "widthPx": 377,
+      "heightPx": 87,
+      "sha256": "cbc99422a02bf307c57ed23675409378bd9898946cd252004f18d3371676bc57",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/little_bit_ah/little_bit_ah__CCH__C17_p11__02__xref1300.jpeg",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-little-bit-ah-h05",
+      "modelId": "maria/little-bit-ah",
+      "group": "produto",
+      "type": "Foto de cor CTOH · segunda vista",
+      "caption": "Catálogo Maria 2017–2018, p. 68",
+      "detail": "369 × 89 px",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 68,
+      "pdfPage": 11,
+      "colorCode": "CTOH",
+      "weightG": "pendente",
+      "thumb": "/images/maria/little-bit-ah/historico/maria-little-bit-ah-h05.webp",
+      "original": "/images/maria/acervo/little_bit_ah/little_bit_ah__CTOH__C17_p11__02__xref1294.jpeg",
+      "widthPx": 369,
+      "heightPx": 89,
+      "sha256": "89044e44b1acb583681449b648293d129eed0367c78907ce4e50ca67e6d994cd",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/little_bit_ah/little_bit_ah__CTOH__C17_p11__02__xref1294.jpeg",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-little-bit-ah-h06",
+      "modelId": "maria/little-bit-ah",
+      "group": "produto",
+      "type": "Foto de cor GFRH · segunda vista",
+      "caption": "Catálogo Maria 2017–2018, p. 68",
+      "detail": "364 × 85 px",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 68,
+      "pdfPage": 11,
+      "colorCode": "GFRH",
+      "weightG": "pendente",
+      "thumb": "/images/maria/little-bit-ah/historico/maria-little-bit-ah-h06.webp",
+      "original": "/images/maria/acervo/little_bit_ah/little_bit_ah__GFRH__C17_p11__02__xref1288.jpeg",
+      "widthPx": 364,
+      "heightPx": 85,
+      "sha256": "5c2df256a8e26b440e8098839f7160a8f51ef734061232f080fcca5e58ccb61c",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/little_bit_ah/little_bit_ah__GFRH__C17_p11__02__xref1288.jpeg",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-little-bit-ah-h07",
+      "modelId": "maria/little-bit-ah",
+      "group": "produto",
+      "type": "Foto de cor MIH · segunda vista",
+      "caption": "Catálogo Maria 2017–2018, p. 68",
+      "detail": "361 × 81 px",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 68,
+      "pdfPage": 11,
+      "colorCode": "MIH",
+      "weightG": "pendente",
+      "thumb": "/images/maria/little-bit-ah/historico/maria-little-bit-ah-h07.webp",
+      "original": "/images/maria/acervo/little_bit_ah/little_bit_ah__MIH__C17_p11__02__xref1282.jpeg",
+      "widthPx": 361,
+      "heightPx": 81,
+      "sha256": "5d175c1e4a2a3ce896460169e8808bce03621e0298999a056770a9e9789dbf71",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/little_bit_ah/little_bit_ah__MIH__C17_p11__02__xref1282.jpeg",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-little-bit-ah-h08",
+      "modelId": "maria/little-bit-ah",
+      "group": "produto",
+      "type": "Foto de cor PMIH · segunda vista",
+      "caption": "Catálogo Maria 2017–2018, p. 68",
+      "detail": "368 × 92 px",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 68,
+      "pdfPage": 11,
+      "colorCode": "PMIH",
+      "weightG": "pendente",
+      "thumb": "/images/maria/little-bit-ah/historico/maria-little-bit-ah-h08.webp",
+      "original": "/images/maria/acervo/little_bit_ah/little_bit_ah__PMIH__C17_p11__02__xref1285.jpeg",
+      "widthPx": 368,
+      "heightPx": 92,
+      "sha256": "5a029408b412ccea3863db05e0cbcd1c8c0a65058b96798763953d2c7c29536a",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/little_bit_ah/little_bit_ah__PMIH__C17_p11__02__xref1285.jpeg",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-little-bit-ah-h09",
+      "modelId": "maria/little-bit-ah",
+      "group": "produto",
+      "type": "Foto de cor SRH · segunda vista",
+      "caption": "Catálogo Maria 2017–2018, p. 68",
+      "detail": "370 × 94 px",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 68,
+      "pdfPage": 11,
+      "colorCode": "SRH",
+      "weightG": "pendente",
+      "thumb": "/images/maria/little-bit-ah/historico/maria-little-bit-ah-h09.webp",
+      "original": "/images/maria/acervo/little_bit_ah/little_bit_ah__SRH__C17_p11__02__xref1297.jpeg",
+      "widthPx": 370,
+      "heightPx": 94,
+      "sha256": "b641c1d1a9a0d9db2951440caa1bcb1def82cc5989a645629c7735dc7058edc6",
+      "masterFile": "01_BASE_V1_PDFS/02_CORES/little_bit_ah/little_bit_ah__SRH__C17_p11__02__xref1297.jpeg",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-little-bit-ah-h10",
+      "modelId": "maria/little-bit-ah",
+      "group": "pagina",
+      "type": "Página de catálogo",
+      "caption": "Catálogo Maria 2017–2018, p. 68",
+      "detail": "1191 × 1684 px · página compartilhada com outros modelos",
+      "source": "Maria_2017_2018.pdf",
+      "edition": "2017-2018",
+      "printedPage": 68,
+      "pdfPage": 11,
+      "colorCode": "n/a",
+      "weightG": "n/a",
+      "thumb": "/images/maria/little-bit-ah/historico/maria-little-bit-ah-h10.webp",
+      "original": "/images/maria/acervo/paginas/C17_pagina_11.png",
+      "widthPx": 1191,
+      "heightPx": 1684,
+      "sha256": "dcce516da781b256d64a91e3c9182e3a9b023439692a9d122b74d6d86af7ec55",
+      "masterFile": "01_BASE_V1_PDFS/03_PAGINAS_FONTES/C17_pagina_11.png",
+      "status": "verificada"
+    }
+  ]
+}

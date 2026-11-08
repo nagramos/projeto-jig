@@ -1,0 +1,149 @@
+{
+  "id": "maria/vivace-banbina",
+  "slug": "vivace-banbina",
+  "manufacturer": "maria",
+  "name": "Vivace Banbina",
+  "nameJa": "",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 28,
+      "lengthMm": 90,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [
+    {
+      "weightG": 28,
+      "lengthMm": 90,
+      "colorCode": "CCH",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    },
+    {
+      "weightG": 28,
+      "lengthMm": 90,
+      "colorCode": "KBH",
+      "productCode": null,
+      "source": {
+        "pdf": "Maria-2021-ES.pdf",
+        "pdfPage": 2,
+        "printedPage": 246,
+        "edition": "2021 ES"
+      }
+    }
+  ],
+  "colors": [
+    {
+      "code": "CCH",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "image": "/images/maria/vivace-banbina/cores/cch.webp",
+      "sourceImage": null,
+      "sourceNote": "vivace_banbina__CCH__ES21_p02__01__xref164.png"
+    },
+    {
+      "code": "KBH",
+      "nameJa": "",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "image": "/images/maria/vivace-banbina/cores/kbh.webp",
+      "sourceImage": null,
+      "sourceNote": "vivace_banbina__KBH__ES21_p02__01__xref165.png"
+    }
+  ],
+  "images": {
+    "main": "/images/maria/vivace-banbina/principal.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": null,
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "addedAt": "2026-11-08",
+  "source": {
+    "sheet": null,
+    "importIds": [],
+    "reader": "maria-acervo-v3",
+    "url": null,
+    "fetchedAt": "2026-11-08",
+    "reviewedAt": null,
+    "note": "Catálogos Maria 2017–2018 e espanhol 2021 (PDF) + pacote MARIA_ATLAS_CLAUDE_V3"
+  },
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "discontinued": false,
+  "historicalImages": [
+    {
+      "id": "maria-vivace-banbina-h01",
+      "modelId": "maria/vivace-banbina",
+      "group": "produto",
+      "type": "Fotografia do produto",
+      "caption": "Catálogo espanhol 2021, p. 246",
+      "detail": "670 × 406 px",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 246,
+      "pdfPage": 2,
+      "colorCode": "pendente",
+      "weightG": "pendente",
+      "thumb": "/images/maria/vivace-banbina/historico/maria-vivace-banbina-h01.webp",
+      "original": "/images/maria/acervo/vivace_banbina/vivace_banbina__ES21_p02_xref168.png",
+      "widthPx": 670,
+      "heightPx": 406,
+      "sha256": "d769c163ddd1ad3e6d23a69305806eb70a09996e99145ef7de4f854ab3dc4f84",
+      "masterFile": "01_BASE_V1_PDFS/01_MODELOS/vivace_banbina/imagens_hero/vivace_banbina__ES21_p02_xref168.png",
+      "status": "verificada"
+    },
+    {
+      "id": "maria-vivace-banbina-h02",
+      "modelId": "maria/vivace-banbina",
+      "group": "pagina",
+      "type": "Página de catálogo",
+      "caption": "Catálogo espanhol 2021, p. 246",
+      "detail": "1191 × 1684 px · página compartilhada com outros modelos",
+      "source": "Maria-2021-ES.pdf",
+      "edition": "2021 ES",
+      "printedPage": 246,
+      "pdfPage": 2,
+      "colorCode": "n/a",
+      "weightG": "n/a",
+      "thumb": "/images/maria/vivace-banbina/historico/maria-vivace-banbina-h02.webp",
+      "original": "/images/maria/acervo/paginas/ES21_pagina_02.png",
+      "widthPx": 1191,
+      "heightPx": 1684,
+      "sha256": "5ff7b899fa0df40bb360b978ed9e1dea439d8a86ad8d54dfd71a175db30b1802",
+      "masterFile": "01_BASE_V1_PDFS/03_PAGINAS_FONTES/ES21_pagina_02.png",
+      "status": "verificada"
+    }
+  ]
+}

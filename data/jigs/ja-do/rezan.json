@@ -1,0 +1,442 @@
+{
+  "id": "ja-do/rezan",
+  "slug": "rezan",
+  "manufacturer": "ja-do",
+  "name": "Rezan",
+  "nameJa": "冷斬（レザン）",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 2,
+      "lengthMm": 15,
+      "widthMm": null,
+      "priceJpy": 650
+    },
+    {
+      "weightG": 5,
+      "lengthMm": 40,
+      "widthMm": null,
+      "priceJpy": 640
+    },
+    {
+      "weightG": 10,
+      "lengthMm": 50,
+      "widthMm": null,
+      "priceJpy": 690
+    },
+    {
+      "weightG": 20,
+      "lengthMm": 60,
+      "widthMm": null,
+      "priceJpy": 790
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": 790
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 78,
+      "widthMm": null,
+      "priceJpy": 790
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "iwashi",
+      "name": "iwashi",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/001.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃01　iwashi.png",
+      "jan": [
+        "4996578668765",
+        "4996578668864",
+        "4996578668130",
+        "4996578668239",
+        "4996578668338"
+      ]
+    },
+    {
+      "code": "02",
+      "nameJa": "giraiwashi",
+      "name": "giraiwashi",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/002.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃02　giraiwashi.png",
+      "jan": [
+        "4996578668772",
+        "4996578668871",
+        "4996578668147",
+        "4996578668246",
+        "4996578668345"
+      ]
+    },
+    {
+      "code": "03",
+      "nameJa": "giraiwashiG",
+      "name": "giraiwashiG",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/003.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃03　giraiwashiG.png",
+      "jan": [
+        "4996578668789",
+        "4996578668888",
+        "4996578668154",
+        "4996578668253",
+        "4996578668352"
+      ]
+    },
+    {
+      "code": "04",
+      "nameJa": "サンセット",
+      "name": "サンセット",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        2,
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/004.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃04　サンセット-removebg.png",
+      "jan": [
+        "4996578675848",
+        "4996578668796",
+        "4996578668895",
+        "4996578668161",
+        "4996578668260",
+        "4996578668369"
+      ]
+    },
+    {
+      "code": "05",
+      "nameJa": "ぴんすぽっと",
+      "name": "ぴんすぽっと",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        2,
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/005.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃05　ぴんすぽっと.png",
+      "jan": [
+        "4996578675855",
+        "4996578668802",
+        "4996578668901",
+        "4996578668178",
+        "4996578668277",
+        "4996578668376"
+      ]
+    },
+    {
+      "code": "06",
+      "nameJa": "ちゃおれ",
+      "name": "ちゃおれ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/006.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃06.　ちゃおれjpg-removebg.png",
+      "jan": [
+        "4996578668819",
+        "4996578668918",
+        "4996578668185",
+        "4996578668284",
+        "4996578668383"
+      ]
+    },
+    {
+      "code": "07",
+      "nameJa": "hanabi",
+      "name": "hanabi",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        2,
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/007.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃07　hanabi.png",
+      "jan": [
+        "4996578675862",
+        "4996578668826",
+        "4996578668925",
+        "4996578668192",
+        "4996578668291",
+        "4996578668390"
+      ]
+    },
+    {
+      "code": "08",
+      "nameJa": "エーピー",
+      "name": "エーピー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        2,
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/008.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃08　エーピー.png",
+      "jan": [
+        "4996578675879",
+        "4996578668833",
+        "4996578668932",
+        "4996578668208",
+        "4996578668307",
+        "4996578668406"
+      ]
+    },
+    {
+      "code": "09",
+      "nameJa": "白夜叉",
+      "name": "白夜叉",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/009.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃9　白夜叉.png",
+      "jan": [
+        "4996578668840",
+        "4996578668949",
+        "4996578668215",
+        "4996578668314",
+        "4996578668413"
+      ]
+    },
+    {
+      "code": "10",
+      "nameJa": "神楽",
+      "name": "神楽",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/010.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃10　神楽.png",
+      "jan": [
+        "4996578668857",
+        "4996578668956",
+        "4996578668222",
+        "4996578668321",
+        "4996578668420"
+      ]
+    },
+    {
+      "code": "11",
+      "nameJa": "日輪",
+      "name": "日輪",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        2,
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/011.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃11　日輪.png",
+      "jan": [
+        "4996578675886",
+        "4996578675640",
+        "4996578675664",
+        "4996578675589",
+        "4996578675602",
+        "4996578675626"
+      ]
+    },
+    {
+      "code": "12",
+      "nameJa": "月詠",
+      "name": "月詠",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        2,
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/012.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃12　月詠.png",
+      "jan": [
+        "4996578675893",
+        "4996578675657",
+        "4996578675671",
+        "4996578675596",
+        "4996578675619",
+        "4996578675633"
+      ]
+    },
+    {
+      "code": "13",
+      "nameJa": "ナイトウィッチ/GLOW",
+      "name": "ナイトウィッチ/GLOW",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        2,
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/013.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃13　ナイトウィッチGLOW.png",
+      "jan": [
+        "4996578675909",
+        "4996578675756",
+        "4996578675770",
+        "4996578675695",
+        "4996578675718",
+        "4996578675732"
+      ]
+    },
+    {
+      "code": "14",
+      "nameJa": "シュナウファー/GLOW",
+      "name": "シュナウファー/GLOW",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        2,
+        5,
+        10,
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/ja-do/rezan/014.webp",
+      "sourceImage": "https://ja-do.jp/wp-content/uploads/2024/11/＃14　シュナウファーGLOW.png",
+      "jan": [
+        "4996578675916",
+        "4996578675763",
+        "4996578675787",
+        "4996578675701",
+        "4996578675725",
+        "4996578675749"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "ja": "2gは左右非対称ボディ（対応スプリットリング #00／アシスト3号）",
+      "pt": ""
+    },
+    {
+      "ja": "対応トレブルフック：5g #12／10g #10／20g・30g #8／40g #6",
+      "pt": ""
+    },
+    {
+      "ja": "価格は税込（2g ¥715、5g ¥704、10g ¥759、20〜40g ¥869）を税抜に換算",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "ジグというより“メタルスイミングミノー”。スローリトリーブではタイトウォブリング、ミディアムリトリーブではワイドウォブリングでミノーライクにスイミング。リアフックを装着してもテーリングのトラブルが激減し、激しいジャーキングやフォーリングでも大胆な操作が可能。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/ja-do/rezan/001.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://ja-do.jp/products",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-08",
+  "source": {
+    "reader": "novos/ja-do",
+    "url": "https://ja-do.jp/products",
+    "fetchedAt": "2026-11-08",
+    "reviewedAt": null
+  }
+}

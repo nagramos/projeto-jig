@@ -1,0 +1,2840 @@
+{
+ "_sobre": "Fabricantes japoneses novos (lista de 08/11/2026, até 60 g). Dados lidos dos sites oficiais; ver ferramentas/novos/fabricantes-60g.js. RAW/ = fotos recortadas localmente (NOVOS_RAW).",
+ "fabricantes": [
+  {
+   "id": "inx-label",
+   "name": "INX.label",
+   "nameJa": "インクスレーベル",
+   "website": "https://www.inxlabel.com/"
+  },
+  {
+   "id": "ja-do",
+   "name": "Ja-do",
+   "nameJa": "邪道",
+   "website": "https://ja-do.jp/"
+  },
+  {
+   "id": "marushin",
+   "name": "Marushin (Dragon)",
+   "nameJa": "マルシン漁具",
+   "website": "https://www.mr-dragon.jp/"
+  },
+  {
+   "id": "tailwalk",
+   "name": "tailwalk",
+   "nameJa": "テイルウォーク",
+   "website": "https://www.tailwalk.jp/"
+  },
+  {
+   "id": "shibajig",
+   "name": "SHIBA JIG",
+   "nameJa": "シバジグ",
+   "website": "https://shibajig.com/"
+  },
+  {
+   "id": "gear-lab",
+   "name": "Gear-Lab",
+   "nameJa": "ギアラボ",
+   "website": "https://gear-lab.com/"
+  },
+  {
+   "id": "orusa",
+   "name": "ORUSA",
+   "nameJa": "オルサ",
+   "website": "https://orusas.wordpress.com/"
+  },
+  {
+   "id": "pazdesign",
+   "name": "Pazdesign",
+   "nameJa": "パズデザイン",
+   "website": "https://pazdesign.co.jp/"
+  },
+  {
+   "id": "fish-arrow",
+   "name": "Fish Arrow",
+   "nameJa": "フィッシュアロー",
+   "website": "https://fisharrow.co.jp/"
+  },
+  {
+   "id": "start",
+   "name": "START",
+   "nameJa": "スタート",
+   "website": "https://start2013.com/"
+  },
+  {
+   "id": "hots",
+   "name": "HOT'S",
+   "nameJa": "ホッツ",
+   "website": "https://hots.co.jp/"
+  },
+  {
+   "id": "clue",
+   "name": "CLUE",
+   "nameJa": "クルー",
+   "website": "https://clue-inc.co.jp/"
+  },
+  {
+   "id": "galapagos",
+   "name": "Galápagos",
+   "nameJa": "ガラパゴス",
+   "website": "https://galapagos-fishing.com/"
+  },
+  {
+   "id": "gan-craft",
+   "name": "GAN CRAFT",
+   "nameJa": "ガンクラフト",
+   "website": "https://gancraft.com/"
+  },
+  {
+   "id": "takeda",
+   "name": "TAKEDA (GeoMetal)",
+   "nameJa": "株式会社タケダ",
+   "website": "https://www.takeda-dp.com/"
+  }
+ ],
+ "modelos": [
+  {
+   "fab": "inx-label",
+   "slug": "nazzo-jig",
+   "name": "NAZZO JIG",
+   "nameJa": "ナッゾジグ",
+   "url": "https://www.inxlabel.com/portfolio-item/nazzo-jig/",
+   "sizes": [
+    {
+     "weightG": 1.8,
+     "lengthMm": 25,
+     "priceJpy": 680
+    },
+    {
+     "weightG": 3.5,
+     "lengthMm": 35,
+     "priceJpy": 680
+    },
+    {
+     "weightG": 5.5,
+     "lengthMm": 38,
+     "priceJpy": 680
+    },
+    {
+     "weightG": 8,
+     "lengthMm": 45,
+     "priceJpy": 720
+    },
+    {
+     "weightG": 12,
+     "lengthMm": 50,
+     "priceJpy": 780
+    },
+    {
+     "weightG": 16,
+     "lengthMm": 55,
+     "priceJpy": 840
+    },
+    {
+     "weightG": 25,
+     "lengthMm": 60,
+     "priceJpy": null
+    },
+    {
+     "weightG": 35,
+     "lengthMm": 70,
+     "priceJpy": null
+    },
+    {
+     "weightG": 45,
+     "lengthMm": 75,
+     "priceJpy": null
+    }
+   ],
+   "colors": [
+    {
+     "code": "01",
+     "nameJa": "シラスシルバー/シルバー",
+     "image": "https://www.inxlabel.com/wp-content/uploads/2022/01/DSC01004-1400x245-1.png"
+    },
+    {
+     "code": "02",
+     "nameJa": "アカキン/コパー",
+     "image": "https://www.inxlabel.com/wp-content/uploads/2022/01/DSC00992-1400x300-1.png"
+    },
+    {
+     "code": "03",
+     "nameJa": "ミドキン/ゴールド",
+     "image": "https://www.inxlabel.com/wp-content/uploads/2022/01/DSC01006-1-1400x270-1.png"
+    },
+    {
+     "code": "04",
+     "nameJa": "ブルピンイワシ/シルバー",
+     "image": "https://www.inxlabel.com/wp-content/uploads/2022/01/DSC00980-1400x262-1.png"
+    },
+    {
+     "code": "05",
+     "nameJa": "クロアワビ/ゴールド",
+     "image": "https://www.inxlabel.com/wp-content/uploads/2022/01/DSC00987-1400x343-1.png"
+    },
+    {
+     "code": "06",
+     "nameJa": "ホロチカ/シルバー",
+     "image": "https://www.inxlabel.com/wp-content/uploads/2022/01/DSC00995-1400x271-1.png"
+    }
+   ],
+   "description": "レオンとインクスラボ渾身の作出。飛距離やフラッシングアピールなどメタルジグの強さはそのままに、まるでジグヘッドやシンキングプラグのように扱えるJIGを模索し、４年の歳月を費やしてついに完成。\n表層リトリーブからボトムバンプまで、渓流から湖・野池・エリア・港湾部・オフショアにいたるありとあらゆるフィールドでその威力を発揮するマルチパーパスな天才ジグ。",
+   "features": [
+    "ライト（1.8〜5.5g）／ミドル（8〜16g）／ヘビー（25〜45g）の3ゾーン",
+    "独特な形状でフリーフォールでもテンションフォールでも水平姿勢を保つ",
+    "スプリットリングで接続された極小ブレード（ボディカラーに合わせてシルバー・ゴールド・コパー）",
+    "プラグ用シングルフック抱き合わせ地獄針仕様（スナッグレス）",
+    "価格は税別定価（ヘビーゾーン25〜45gは掲載なし）"
+   ],
+   "galeria": [
+    "https://www.inxlabel.com/wp-content/uploads/2022/01/DSC01479-1.jpg",
+    "https://www.inxlabel.com/wp-content/uploads/2022/01/DSC01545-1-1400x723-1.jpg"
+   ]
+  },
+  {
+   "fab": "inx-label",
+   "slug": "nazzo-jig-slim-long",
+   "name": "NAZZO JIG Slim Long Edition",
+   "nameJa": "ナッゾジグ スリムロング",
+   "url": "https://www.inxlabel.com/portfolio-item/nazzo-jig-slim-long/",
+   "sizes": [
+    {
+     "weightG": 45,
+     "lengthMm": 85,
+     "priceJpy": 1280
+    },
+    {
+     "weightG": 65,
+     "lengthMm": 100,
+     "priceJpy": 1380
+    },
+    {
+     "weightG": 85,
+     "lengthMm": 100,
+     "priceJpy": 1380
+    },
+    {
+     "weightG": 100,
+     "lengthMm": 110,
+     "priceJpy": 1380
+    }
+   ],
+   "colors": [
+    {
+     "code": "07",
+     "nameJa": "アカキンイワシ/コパー",
+     "image": "https://www.inxlabel.com/wp-content/uploads/2022/03/65-2ab_nazzo07.webp"
+    },
+    {
+     "code": "08",
+     "nameJa": "ミドキンイワシ/ゴールド",
+     "image": "https://www.inxlabel.com/wp-content/uploads/2022/03/65-3ab_nazzo08.webp"
+    },
+    {
+     "code": "09",
+     "nameJa": "イワシブルー/ゴールド",
+     "image": "https://www.inxlabel.com/wp-content/uploads/2022/03/65-1ab_nazzo09.webp"
+    },
+    {
+     "code": "11",
+     "nameJa": "アルビノイワシ/シルバー",
+     "image": "https://www.inxlabel.com/wp-content/uploads/2022/03/65-4ab_nazzo11.webp"
+    },
+    {
+     "code": "12",
+     "nameJa": "イワシグロー/コパー",
+     "image": "https://www.inxlabel.com/wp-content/uploads/2022/03/65-5ab_nazzo12.webp"
+    }
+   ],
+   "description": "より深く、より遠く、より早く。ナッゾジグ最大の特徴である「ミノーアクション」や「水平シミーフォール」を損ねないギリギリのセッティングで、水深30〜50mのディープゾーンやブリ・サワラゲームの高速巻きに対応させたモデル。",
+   "features": [
+    "45g・65gはシングルアシストフック付き、85g・100gはフック無し",
+    "逆付けセッティングで飛距離・沈降速度アップ",
+    "価格は税別定価",
+    "※スペック表では3番目の重量が80g、価格表では85gと表記"
+   ],
+   "galeria": [
+    "https://www.inxlabel.com/wp-content/uploads/2022/02/IMG_0337-1536x572-1.jpg"
+   ]
+  },
+  {
+   "fab": "ja-do",
+   "slug": "rezan",
+   "name": "Rezan",
+   "nameJa": "冷斬（レザン）",
+   "url": "https://ja-do.jp/products",
+   "sizes": [
+    {
+     "weightG": 2,
+     "lengthMm": 15,
+     "priceJpy": 650
+    },
+    {
+     "weightG": 5,
+     "lengthMm": 40,
+     "priceJpy": 640
+    },
+    {
+     "weightG": 10,
+     "lengthMm": 50,
+     "priceJpy": 690
+    },
+    {
+     "weightG": 20,
+     "lengthMm": 60,
+     "priceJpy": 790
+    },
+    {
+     "weightG": 30,
+     "lengthMm": 70,
+     "priceJpy": 790
+    },
+    {
+     "weightG": 40,
+     "lengthMm": 78,
+     "priceJpy": 790
+    }
+   ],
+   "colors": [
+    {
+     "code": "01",
+     "nameJa": "iwashi",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃01　iwashi.png",
+     "weightsG": [
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "5": "4996578668765",
+      "10": "4996578668864",
+      "20": "4996578668130",
+      "30": "4996578668239",
+      "40": "4996578668338"
+     }
+    },
+    {
+     "code": "02",
+     "nameJa": "giraiwashi",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃02　giraiwashi.png",
+     "weightsG": [
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "5": "4996578668772",
+      "10": "4996578668871",
+      "20": "4996578668147",
+      "30": "4996578668246",
+      "40": "4996578668345"
+     }
+    },
+    {
+     "code": "03",
+     "nameJa": "giraiwashiG",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃03　giraiwashiG.png",
+     "weightsG": [
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "5": "4996578668789",
+      "10": "4996578668888",
+      "20": "4996578668154",
+      "30": "4996578668253",
+      "40": "4996578668352"
+     }
+    },
+    {
+     "code": "04",
+     "nameJa": "サンセット",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃04　サンセット-removebg.png",
+     "weightsG": [
+      2,
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "2": "4996578675848",
+      "5": "4996578668796",
+      "10": "4996578668895",
+      "20": "4996578668161",
+      "30": "4996578668260",
+      "40": "4996578668369"
+     }
+    },
+    {
+     "code": "05",
+     "nameJa": "ぴんすぽっと",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃05　ぴんすぽっと.png",
+     "weightsG": [
+      2,
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "2": "4996578675855",
+      "5": "4996578668802",
+      "10": "4996578668901",
+      "20": "4996578668178",
+      "30": "4996578668277",
+      "40": "4996578668376"
+     }
+    },
+    {
+     "code": "06",
+     "nameJa": "ちゃおれ",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃06.　ちゃおれjpg-removebg.png",
+     "weightsG": [
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "5": "4996578668819",
+      "10": "4996578668918",
+      "20": "4996578668185",
+      "30": "4996578668284",
+      "40": "4996578668383"
+     }
+    },
+    {
+     "code": "07",
+     "nameJa": "hanabi",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃07　hanabi.png",
+     "weightsG": [
+      2,
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "2": "4996578675862",
+      "5": "4996578668826",
+      "10": "4996578668925",
+      "20": "4996578668192",
+      "30": "4996578668291",
+      "40": "4996578668390"
+     }
+    },
+    {
+     "code": "08",
+     "nameJa": "エーピー",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃08　エーピー.png",
+     "weightsG": [
+      2,
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "2": "4996578675879",
+      "5": "4996578668833",
+      "10": "4996578668932",
+      "20": "4996578668208",
+      "30": "4996578668307",
+      "40": "4996578668406"
+     }
+    },
+    {
+     "code": "09",
+     "nameJa": "白夜叉",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃9　白夜叉.png",
+     "weightsG": [
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "5": "4996578668840",
+      "10": "4996578668949",
+      "20": "4996578668215",
+      "30": "4996578668314",
+      "40": "4996578668413"
+     }
+    },
+    {
+     "code": "10",
+     "nameJa": "神楽",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃10　神楽.png",
+     "weightsG": [
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "5": "4996578668857",
+      "10": "4996578668956",
+      "20": "4996578668222",
+      "30": "4996578668321",
+      "40": "4996578668420"
+     }
+    },
+    {
+     "code": "11",
+     "nameJa": "日輪",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃11　日輪.png",
+     "weightsG": [
+      2,
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "2": "4996578675886",
+      "5": "4996578675640",
+      "10": "4996578675664",
+      "20": "4996578675589",
+      "30": "4996578675602",
+      "40": "4996578675626"
+     }
+    },
+    {
+     "code": "12",
+     "nameJa": "月詠",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃12　月詠.png",
+     "weightsG": [
+      2,
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "2": "4996578675893",
+      "5": "4996578675657",
+      "10": "4996578675671",
+      "20": "4996578675596",
+      "30": "4996578675619",
+      "40": "4996578675633"
+     }
+    },
+    {
+     "code": "13",
+     "nameJa": "ナイトウィッチ/GLOW",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃13　ナイトウィッチGLOW.png",
+     "weightsG": [
+      2,
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "2": "4996578675909",
+      "5": "4996578675756",
+      "10": "4996578675770",
+      "20": "4996578675695",
+      "30": "4996578675718",
+      "40": "4996578675732"
+     }
+    },
+    {
+     "code": "14",
+     "nameJa": "シュナウファー/GLOW",
+     "image": "https://ja-do.jp/wp-content/uploads/2024/11/＃14　シュナウファーGLOW.png",
+     "weightsG": [
+      2,
+      5,
+      10,
+      20,
+      30,
+      40
+     ],
+     "jan": {
+      "2": "4996578675916",
+      "5": "4996578675763",
+      "10": "4996578675787",
+      "20": "4996578675701",
+      "30": "4996578675725",
+      "40": "4996578675749"
+     }
+    }
+   ],
+   "description": "ジグというより“メタルスイミングミノー”。スローリトリーブではタイトウォブリング、ミディアムリトリーブではワイドウォブリングでミノーライクにスイミング。リアフックを装着してもテーリングのトラブルが激減し、激しいジャーキングやフォーリングでも大胆な操作が可能。",
+   "features": [
+    "2gは左右非対称ボディ（対応スプリットリング #00／アシスト3号）",
+    "対応トレブルフック：5g #12／10g #10／20g・30g #8／40g #6",
+    "価格は税込（2g ¥715、5g ¥704、10g ¥759、20〜40g ¥869）を税抜に換算"
+   ]
+  },
+  {
+   "fab": "marushin",
+   "slug": "shore-go-go",
+   "name": "Shore Go! Go!",
+   "nameJa": "ショアゴーゴー",
+   "url": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/1812/",
+   "sizes": [
+    {
+     "weightG": 3
+    },
+    {
+     "weightG": 7
+    },
+    {
+     "weightG": 12
+    },
+    {
+     "weightG": 18
+    },
+    {
+     "weightG": 21
+    },
+    {
+     "weightG": 28
+    }
+   ],
+   "colors": [
+    {
+     "code": "A",
+     "nameJa": "Aセット（ピンク・ブルー・ブルーピンク）",
+     "name": "Set A (ピンク・ブルー・ブルーピンク)",
+     "image": "https://www.mr-dragon.jp/cms/wp-content/uploads/1812/3.jpg",
+     "jan": {
+      "3": "4535090125785",
+      "7": "4535090125792",
+      "12": "4535090125808",
+      "18": "4535090127932",
+      "21": "4535090127949",
+      "28": "4535090127956"
+     }
+    },
+    {
+     "code": "B",
+     "nameJa": "Bセット（レッドゴールド・キャンディー・シルバーイワシ）",
+     "name": "Set B (レッドゴールド・キャンディー・シルバーイワシ)",
+     "image": "https://www.mr-dragon.jp/cms/wp-content/uploads/1812/4.jpg",
+     "jan": {
+      "3": "4535090125815",
+      "7": "4535090125822",
+      "12": "4535090125839",
+      "18": "4535090127963",
+      "21": "4535090127970",
+      "28": "4535090127987"
+     }
+    },
+    {
+     "code": "C",
+     "nameJa": "Cセット（ゼブラグロー・ピンクゴールド・ピンクグロー）",
+     "name": "Set C (ゼブラグロー・ピンクゴールド・ピンクグロー)",
+     "image": "https://www.mr-dragon.jp/cms/wp-content/uploads/1812/5.jpg",
+     "jan": {
+      "3": "4535090125846",
+      "7": "4535090125853",
+      "12": "4535090125860",
+      "18": "4535090127994",
+      "21": "4535090128007",
+      "28": "4535090128014"
+     }
+    }
+   ],
+   "description": "小さくても獲物は逃がさない！！トリプルフック＋アシストフック装着の本格派。3色入りのジグセットで、見た目楽しく戦略的なカラーローテーションが可能。",
+   "features": [
+    "3本セット（A／B／C）で販売",
+    "Aセット：オーソドックスなカラー",
+    "Bセット：レッドゴールド＋キャンディーカラー＋シルバーイワシ",
+    "Cセット：グロー＋ゴールドでナイトステージ対応",
+    "トリプルフック＋アシストフック装着",
+    "価格の掲載なし"
+   ],
+   "galeria": [
+    "https://www.mr-dragon.jp/cms/wp-content/uploads/1812/1.jpg",
+    "https://www.mr-dragon.jp/cms/wp-content/uploads/1812/7.jpg"
+   ]
+  },
+  {
+   "fab": "marushin",
+   "slug": "jikiden-jig-kaiha",
+   "name": "Jikiden Jig Kaiha",
+   "nameJa": "直伝ジグ 海波（カイハ）",
+   "url": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/10228/",
+   "sizes": [
+    {
+     "weightG": 20
+    },
+    {
+     "weightG": 30
+    },
+    {
+     "weightG": 40
+    }
+   ],
+   "colors": [
+    {
+     "nameJa": "ブルー",
+     "image": "RAW/mr-kaiha-ブルー.png",
+     "jan": {
+      "20": "4535090167495",
+      "30": "4535090167501",
+      "40": "4535090167518"
+     }
+    },
+    {
+     "nameJa": "ブルーピンク",
+     "image": "RAW/mr-kaiha-ブルーピンク.png",
+     "jan": {
+      "20": "4535090167525",
+      "30": "4535090167532",
+      "40": "4535090167549"
+     }
+    },
+    {
+     "nameJa": "ゼブラグロー",
+     "image": "RAW/mr-kaiha-ゼブラグロー.png",
+     "jan": {
+      "20": "4535090167556",
+      "30": "4535090167563",
+      "40": "4535090167570"
+     }
+    },
+    {
+     "nameJa": "レッドゴールド",
+     "image": "RAW/mr-kaiha-レッドゴールド.png",
+     "jan": {
+      "20": "4535090167587",
+      "30": "4535090167594",
+      "40": "4535090167600"
+     }
+    },
+    {
+     "nameJa": "キャンディー",
+     "image": "RAW/mr-kaiha-キャンディー.png",
+     "jan": {
+      "20": "4535090167617",
+      "30": "4535090167624",
+      "40": "4535090167631"
+     }
+    }
+   ],
+   "description": "フロントアシストフック＋フラッシャー、リアシングルフック＋コロラドブレード。アピールとフッキングの最高コンビネーション！ボディーに刻まれた溝が釣果アップの工夫。",
+   "features": [
+    "フロントアシストフックにフラッシャー、リアに小型コロラドブレード",
+    "ブレードカラー：ブルー・ブルーピンク・ゼブラグローはシルバー、レッドゴールド・キャンディーはレッド",
+    "ゼブラグローはゼブラ夜光仕様",
+    "価格の掲載なし"
+   ],
+   "galeria": [
+    "https://www.mr-dragon.jp/cms/wp-content/uploads/10228/04921bf5732c38867abf555d1dc29d7f.jpg",
+    "https://www.mr-dragon.jp/cms/wp-content/uploads/10228/40df690e75e22af91e835bb8abcd7ba6.jpg"
+   ]
+  },
+  {
+   "fab": "marushin",
+   "slug": "jikiden-jig-kaibu",
+   "name": "Jikiden Jig Kaibu",
+   "nameJa": "直伝ジグ 海舞（カイブ）",
+   "url": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/10229/",
+   "sizes": [
+    {
+     "weightG": 20
+    },
+    {
+     "weightG": 30
+    },
+    {
+     "weightG": 40
+    }
+   ],
+   "colors": [
+    {
+     "nameJa": "ブルー",
+     "image": "RAW/mr-kaibu-ブルー.png",
+     "jan": {
+      "20": "4535090167648",
+      "30": "4535090167655",
+      "40": "4535090167662"
+     }
+    },
+    {
+     "nameJa": "ブルーピンク",
+     "image": "RAW/mr-kaibu-ブルーピンク.png",
+     "jan": {
+      "20": "4535090167679",
+      "30": "4535090167686",
+      "40": "4535090167693"
+     }
+    },
+    {
+     "nameJa": "ゼブラグロー",
+     "image": "RAW/mr-kaibu-ゼブラグロー.png",
+     "jan": {
+      "20": "4535090167709",
+      "30": "4535090167716",
+      "40": "4535090167723"
+     }
+    },
+    {
+     "nameJa": "レッドゴールド",
+     "image": "RAW/mr-kaibu-レッドゴールド.png",
+     "jan": {
+      "20": "4535090167730",
+      "30": "4535090167747",
+      "40": "4535090167754"
+     }
+    },
+    {
+     "nameJa": "キャンディー",
+     "image": "RAW/mr-kaibu-キャンディー.png",
+     "jan": {
+      "20": "4535090167761",
+      "30": "4535090167778",
+      "40": "4535090167785"
+     }
+    }
+   ],
+   "description": "細身のボディーにウィローリーフブレードの組み合わせ。直伝ジグに多く採用されたボディーの溝形状と左右非対称ボディーで、スリムなシルエットがアピールしながらベイトライクな動きを実現。",
+   "features": [
+    "フロントアシストフックとリアシングルフック、リアにウィローリーフブレード",
+    "ブレードカラー：ブルー・ブルーピンク・ゼブラグローはシルバー、レッドゴールド・キャンディーはレッド",
+    "価格の掲載なし"
+   ],
+   "galeria": [
+    "https://www.mr-dragon.jp/cms/wp-content/uploads/10229/dfd3fdc8f8fa5318403571895fda7d80.jpg",
+    "https://www.mr-dragon.jp/cms/wp-content/uploads/10229/7c118d5ced14cbc41225685839c1ff9b.jpg"
+   ]
+  },
+  {
+   "fab": "marushin",
+   "slug": "jikiden-jig-kaicho",
+   "name": "Jikiden Jig Kaicho",
+   "nameJa": "直伝ジグ 海釣",
+   "url": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/8001/",
+   "sizes": [
+    {
+     "weightG": 28
+    },
+    {
+     "weightG": 40
+    }
+   ],
+   "colors": [
+    {
+     "nameJa": "ピンク",
+     "image": "RAW/mr-kaicho-ピンク.png",
+     "jan": {
+      "28": "4535090162131",
+      "40": "4535090162209"
+     }
+    },
+    {
+     "nameJa": "ブルー",
+     "image": "RAW/mr-kaicho-ブルー.png",
+     "jan": {
+      "28": "4535090162148",
+      "40": "4535090162216"
+     }
+    },
+    {
+     "nameJa": "ブルーピンク",
+     "image": "RAW/mr-kaicho-ブルーピンク.png",
+     "jan": {
+      "28": "4535090162155",
+      "40": "4535090162223"
+     }
+    },
+    {
+     "nameJa": "シルバー",
+     "image": "RAW/mr-kaicho-シルバー.png",
+     "jan": {
+      "28": "4535090162162",
+      "40": "4535090162230"
+     }
+    },
+    {
+     "nameJa": "レッドゴールド",
+     "image": "RAW/mr-kaicho-レッドＧ.png",
+     "jan": {
+      "28": "4535090162179",
+      "40": "4535090162247"
+     }
+    },
+    {
+     "nameJa": "グリーンゴールド",
+     "image": "RAW/mr-kaicho-グリーンＧ.png",
+     "jan": {
+      "28": "4535090162186",
+      "40": "4535090162254"
+     }
+    },
+    {
+     "nameJa": "キャンディー",
+     "image": null,
+     "jan": {
+      "28": "4535090162193",
+      "40": "4535090162261"
+     }
+    }
+   ],
+   "description": "ロングセラーの「ドラッグジグ」をベースに、波板反射構造（Polysphere Reflection Effect）をボディー表面に採用。従来のホログラム以上のフラッシング効果。フロントにダブルアシストフックを標準装備。",
+   "features": [
+    "ボディー表面の波型の凹凸でフラッシング効果アップ",
+    "フロントにダブルアシストフック標準装備",
+    "価格の掲載なし"
+   ],
+   "galeria": [
+    "https://www.mr-dragon.jp/cms/wp-content/uploads/8001/IMG_2379.jpg",
+    "https://www.mr-dragon.jp/cms/wp-content/uploads/8001/IMG_2340.jpg"
+   ]
+  },
+  {
+   "fab": "tailwalk",
+   "sizes": [
+    {
+     "weightG": 30,
+     "lengthMm": 56,
+     "priceJpy": 1700
+    },
+    {
+     "weightG": 45,
+     "lengthMm": 65,
+     "priceJpy": 2100
+    },
+    {
+     "weightG": 60,
+     "lengthMm": 68,
+     "priceJpy": 2400
+    },
+    {
+     "weightG": 80,
+     "lengthMm": 74,
+     "priceJpy": 3100
+    },
+    {
+     "weightG": 100,
+     "lengthMm": 80,
+     "priceJpy": 3600
+    }
+   ],
+   "colors": [
+    {
+     "code": "01",
+     "nameJa": "イワシ",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2021/01/13068_c.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80,
+      100
+     ]
+    },
+    {
+     "code": "02",
+     "nameJa": "ブルピンイワシ",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2021/01/13069_c.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80,
+      100
+     ]
+    },
+    {
+     "code": "03",
+     "nameJa": "WH グリーンゴールド",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2021/01/13070_c.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80,
+      100
+     ]
+    },
+    {
+     "code": "04",
+     "nameJa": "WH レッドゴールド",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2021/01/13071_c.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80,
+      100
+     ]
+    },
+    {
+     "code": "05",
+     "nameJa": "グリーンゴールドキャンディ",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2021/01/13072_c.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80,
+      100
+     ]
+    },
+    {
+     "code": "06",
+     "nameJa": "ピンクシルバー",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2021/01/13073_c.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80,
+      100
+     ]
+    },
+    {
+     "code": "07",
+     "nameJa": "FL グローゼブラ",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2021/01/13074_c.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80,
+      100
+     ]
+    },
+    {
+     "code": "08",
+     "nameJa": "FL リアクションシルバー",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2021/01/13075_c.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80,
+      100
+     ]
+    }
+   ],
+   "slug": "yummy-jig-tg",
+   "name": "YUMMY JIG TG",
+   "nameJa": "ヤミージグ TG",
+   "url": "https://www.tailwalk.jp/product/yummy-jig-tg/",
+   "description": "「YUMMYデ、無双セヨ！！」コンパクトボディの多目的ブレーデッドタングステンジグ。「誰でもカンタンに釣れるジグが欲しい！」というコンセプトのもとに開発。",
+   "features": [
+    "タングステンボディ",
+    "30・45・60gはリアフックに全長19mmの極小ウィローブレード",
+    "80・100gは全長17mmのコロラドブレード",
+    "付属リアフックは細軸の金針",
+    "価格は希望小売価格（税抜）"
+   ],
+   "galeria": [
+    "https://www.tailwalk.jp/wp-content/uploads/2021/01/13068_hook.jpg",
+    "https://www.tailwalk.jp/wp-content/uploads/2021/01/13068_tung.jpg"
+   ]
+  },
+  {
+   "fab": "tailwalk",
+   "sizes": [
+    {
+     "weightG": 30,
+     "lengthMm": 67,
+     "priceJpy": 1600
+    },
+    {
+     "weightG": 45,
+     "lengthMm": 77,
+     "priceJpy": 2000
+    },
+    {
+     "weightG": 60,
+     "lengthMm": 85,
+     "priceJpy": 2300
+    },
+    {
+     "weightG": 80,
+     "lengthMm": 94,
+     "priceJpy": 3000
+    }
+   ],
+   "colors": [
+    {
+     "code": "03",
+     "nameJa": "WH グリーンゴールド",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2025/01/01_03-WH-GREEN-GOLD.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80
+     ]
+    },
+    {
+     "code": "04",
+     "nameJa": "WH レッドゴールド",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2025/01/02_04-WH-RED-GOLD.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80
+     ]
+    },
+    {
+     "code": "07",
+     "nameJa": "FL グロウゼブラ",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2025/01/03_07-FL-GLOW-ZEBRA.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80
+     ]
+    },
+    {
+     "code": "25K",
+     "nameJa": "ケイムラブルーピンク",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2025/01/04_25K-KEIMURA-BLUE-PINK.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80
+     ]
+    },
+    {
+     "code": "26K",
+     "nameJa": "ケイムラパープルイワシ",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2025/01/05_26K-KEIMURA-PURPLE-IWASHI.jpg",
+     "weightsG": [
+      30,
+      45,
+      60,
+      80
+     ]
+    },
+    {
+     "code": "27",
+     "nameJa": "グリーンゴールドゼブラ",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2025/01/06_27-GREEN-GOLD-ZEBRA.jpg",
+     "weightsG": [
+      45,
+      60,
+      80
+     ]
+    },
+    {
+     "code": "28",
+     "nameJa": "レッドゴールドゼブラ",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2025/01/07_28-RED-GOLD-ZEBRA.jpg",
+     "weightsG": [
+      45,
+      60,
+      80
+     ]
+    },
+    {
+     "code": "29",
+     "nameJa": "マットキミドリエビ",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2025/01/08_29-MATTE-KIMIDORI-EBI.jpg",
+     "weightsG": [
+      45,
+      60,
+      80
+     ]
+    },
+    {
+     "code": "30",
+     "nameJa": "マットアカチャエビ",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2025/01/09_30-MATTE-AKACHA-EBI.jpg",
+     "weightsG": [
+      45,
+      60,
+      80
+     ]
+    }
+   ],
+   "slug": "yummy-jig-tg-slender",
+   "name": "YUMMY JIG TG SLENDER",
+   "nameJa": "ヤミージグ TG スレンダー",
+   "url": "https://www.tailwalk.jp/product/yummy-jig-tg-slender/",
+   "description": "細身の小魚を捕食しているシーンで抜群に効く極細シルエットのタングステンジグ。比重18.15の超々高比重タングステン素材による「ヤミージグTG」の派生系モデル。",
+   "features": [
+    "比重18.15のタングステンボディ",
+    "30gモデルで体高7.9mmの極細シルエット",
+    "ややフロント寄りのセンターバランス、木の葉が舞い落ちるようなシミーフォール",
+    "価格は希望小売価格（税抜）"
+   ],
+   "galeria": [
+    "https://www.tailwalk.jp/wp-content/uploads/2025/01/02_features-9.jpg",
+    "https://www.tailwalk.jp/wp-content/uploads/2025/01/04_features-4.jpg"
+   ]
+  },
+  {
+   "fab": "tailwalk",
+   "sizes": [
+    {
+     "weightG": 45,
+     "lengthMm": null,
+     "priceJpy": 2100
+    },
+    {
+     "weightG": 60,
+     "lengthMm": null,
+     "priceJpy": 2400
+    },
+    {
+     "weightG": 80,
+     "lengthMm": null,
+     "priceJpy": 3100
+    },
+    {
+     "weightG": 100,
+     "lengthMm": null,
+     "priceJpy": 3600
+    }
+   ],
+   "colors": [
+    {
+     "code": "01",
+     "nameJa": "CH グリーン ゴールド ウィズ グロー",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2022/01/color1.jpg",
+     "weightsG": [
+      45,
+      60,
+      80,
+      100
+     ]
+    },
+    {
+     "code": "02",
+     "nameJa": "CH レッド ゴールド ウィズ グロー",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2022/01/color2.jpg",
+     "weightsG": [
+      45,
+      60,
+      80,
+      100
+     ]
+    },
+    {
+     "code": "03",
+     "nameJa": "CH オレンジ ゴールド ウィズ グロー",
+     "name": null,
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2022/01/color3.jpg",
+     "weightsG": [
+      45,
+      60,
+      80,
+      100
+     ]
+    }
+   ],
+   "slug": "yummy-jig-tg-tai-game-tuned",
+   "name": "YUMMY JIG TG TAI GAME TUNED",
+   "nameJa": "ヤミージグ TG タイゲームチューンド",
+   "url": "https://www.tailwalk.jp/product/yummy-jig-tg-tai-game-tuned/",
+   "description": "ヤミージグTGの高い釣獲能力は保ちつつ、\n鯛ジギング向けにファインチューニング",
+   "features": [
+    "タングステンボディ",
+    "価格は希望小売価格（税抜）"
+   ],
+   "galeria": []
+  },
+  {
+   "fab": "tailwalk",
+   "sizes": [
+    {
+     "weightG": 60,
+     "lengthMm": 68,
+     "priceJpy": 2100
+    },
+    {
+     "weightG": 80,
+     "lengthMm": 74,
+     "priceJpy": 2800
+    },
+    {
+     "weightG": 100,
+     "lengthMm": 80,
+     "priceJpy": 3300
+    },
+    {
+     "weightG": 120,
+     "lengthMm": 83,
+     "priceJpy": 3600
+    },
+    {
+     "weightG": 150,
+     "lengthMm": 90,
+     "priceJpy": 4300
+    }
+   ],
+   "colors": [
+    {
+     "code": "12",
+     "nameJa": null,
+     "name": "SHOCKING PINK",
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2023/12/COLOR_12-SHOCKING-PINK_368x120.jpg",
+     "weightsG": [
+      60,
+      80,
+      100,
+      120,
+      150
+     ]
+    },
+    {
+     "code": "13",
+     "nameJa": null,
+     "name": "SHOCKING PINK GLOW ZEBRA",
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2023/12/COLOR_13-SHOCKING-PINK-GLOW-ZEBRA_368x120.jpg",
+     "weightsG": [
+      60,
+      80,
+      100,
+      120,
+      150
+     ]
+    },
+    {
+     "code": "14",
+     "nameJa": null,
+     "name": "WH PURPLE GLOW ZEBRA",
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2023/12/COLOR_14-WH-PURPLE-GLOW-ZEBRA_368x120.jpg",
+     "weightsG": [
+      60,
+      80,
+      100,
+      120,
+      150
+     ]
+    },
+    {
+     "code": "15",
+     "nameJa": null,
+     "name": "CH PURPLE HEAD PINK",
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2023/12/COLOR_15-CH-PURPLE-HEAD-PINK_368x120.jpg",
+     "weightsG": [
+      60,
+      80,
+      100,
+      120,
+      150
+     ]
+    },
+    {
+     "code": "16",
+     "nameJa": null,
+     "name": "WH ORANGE GOLD",
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2023/12/COLOR_16-WH-ORANGE-GOLD_368x120.jpg",
+     "weightsG": [
+      60,
+      80,
+      100
+     ]
+    },
+    {
+     "code": "17",
+     "nameJa": null,
+     "name": "CH GOLD RED STRIPE",
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2023/12/COLOR_17-CH-GOLD-RED-STRIPE_368x120.jpg",
+     "weightsG": [
+      60,
+      80,
+      100,
+      120,
+      150
+     ]
+    },
+    {
+     "code": "18",
+     "nameJa": null,
+     "name": "GUNMETAL BLACK",
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2023/12/COLOR_18-GUNMETAL-BLACK_368x120.jpg",
+     "weightsG": [
+      60,
+      80,
+      100,
+      120,
+      150
+     ]
+    },
+    {
+     "code": "31",
+     "nameJa": null,
+     "name": "BLUE MONDAY",
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2024/01/01_31-BLUE-MONDAY.jpg",
+     "weightsG": [
+      60,
+      80,
+      100
+     ]
+    },
+    {
+     "code": "32",
+     "nameJa": null,
+     "name": "POPPIN' BLUE PINK",
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2024/01/02_32-POPPIN-BLUE-PINK.jpg",
+     "weightsG": [
+      60,
+      80,
+      100,
+      120,
+      150
+     ]
+    },
+    {
+     "code": "33",
+     "nameJa": null,
+     "name": "PERFECT PINK",
+     "image": "https://www.tailwalk.jp/wp-content/uploads/2024/01/03_33-PERFECT-PINK.jpg",
+     "weightsG": [
+      60,
+      80,
+      100,
+      120,
+      150
+     ]
+    }
+   ],
+   "slug": "yummy-jig-tg-tachiuo-game-tuned",
+   "name": "YUMMY JIG TG TACHIUO GAME TUNED",
+   "nameJa": "ヤミージグ TG タチウオゲームチューンド",
+   "url": "https://www.tailwalk.jp/product/yummy-jig-tg-tachiuo-game-tuned/",
+   "description": "高比重タングステンによる極小シルエット\n＆タイトアクションがタチウオに効く‼",
+   "features": [
+    "タングステンボディ",
+    "#16・#31は60〜100gのみ",
+    "価格は希望小売価格（税抜）"
+   ],
+   "galeria": []
+  },
+  {
+   "fab": "shibajig",
+   "slug": "tg",
+   "name": "SHIBA JIG TG",
+   "nameJa": "シバジグ TG",
+   "url": "https://shibajig.com/products/tg40-black",
+   "urls": [
+    "https://shibajig.com/products/tg60-pink"
+   ],
+   "sizes": [
+    {
+     "weightG": 40,
+     "lengthMm": 65.8
+    },
+    {
+     "weightG": 60,
+     "lengthMm": 74.5
+    },
+    {
+     "weightG": 100,
+     "lengthMm": 92
+    },
+    {
+     "weightG": 120,
+     "lengthMm": 98
+    }
+   ],
+   "colors": [
+    {
+     "nameJa": "ピンク",
+     "image": "https://cdn.shopify.com/s/files/1/0808/8171/3458/files/TG40_34284ced-d33e-4792-ab7c-f6ecd7784bfa.jpg",
+     "weightsG": [
+      40,
+      60,
+      100,
+      120
+     ]
+    },
+    {
+     "nameJa": "ブルー",
+     "image": "https://cdn.shopify.com/s/files/1/0808/8171/3458/files/TG40_91939ebd-07ec-4be6-b43b-b3d1edbf910a.jpg",
+     "weightsG": [
+      40,
+      60,
+      100,
+      120
+     ]
+    },
+    {
+     "nameJa": "レッド",
+     "image": "https://cdn.shopify.com/s/files/1/0808/8171/3458/files/TG40_a5d9a59a-18c7-4934-82a5-d0c83b369332.jpg",
+     "weightsG": [
+      40,
+      60,
+      100,
+      120
+     ]
+    },
+    {
+     "nameJa": "グリーン",
+     "image": "https://cdn.shopify.com/s/files/1/0808/8171/3458/files/TG40.jpg",
+     "weightsG": [
+      40,
+      60,
+      100,
+      120
+     ]
+    },
+    {
+     "nameJa": "ブラック",
+     "image": "https://cdn.shopify.com/s/files/1/0808/8171/3458/files/TG40_771131f6-9b38-4361-9e46-7e147efc0da8.jpg",
+     "weightsG": [
+      40
+     ]
+    },
+    {
+     "nameJa": "ハラグロー・ブラック特製",
+     "image": "https://cdn.shopify.com/s/files/1/0808/8171/3458/files/2-01-01.jpg",
+     "weightsG": [
+      40
+     ]
+    },
+    {
+     "nameJa": "グロー",
+     "image": "https://cdn.shopify.com/s/files/1/0808/8171/3458/files/TG60_0cd3b6a3-e838-43f2-9338-7823bba9115c.jpg",
+     "weightsG": [
+      60,
+      100,
+      120
+     ]
+    },
+    {
+     "nameJa": "ブルピン",
+     "image": "https://cdn.shopify.com/s/files/1/0808/8171/3458/files/IMG_4551-1.jpg",
+     "weightsG": [
+      40,
+      60,
+      100,
+      120
+     ]
+    }
+   ],
+   "description": "使いやすいセンターバランスとエッジの効いたデザインのタングステン製メタルジグ。木の葉のようにヒラヒラと舞い落ちて弱った小魚を演出し、水深保持力の高い形状によって、キャスティング時の表層狙いにも最適。リア側面のカット効果で後方に細かくフラッシュ。",
+   "features": [
+    "タングステン製・全アイテムに鮑アイ",
+    "ノーマル（針なし）と針付き（シングルアシストフック）",
+    "寸法：40g 65.8×11.8×7.4mm／60g 74.5×13.0×8.6mm／100g 約92×15.5×10.5mm／120g 約98×16.4×11mm",
+    "公式ストア価格（税込・送料込、針なし）：40g ¥2,050／60g ¥2,600／100g ¥4,250／120g ¥5,100",
+    "ハラグロー・ブラック特製は腹部がグロー（蓄光）のTG40ブラック"
+   ],
+   "galeria": [
+    "https://cdn.shopify.com/s/files/1/0808/8171/3458/files/73f55e06c6e5c5423850.webp",
+    "https://cdn.shopify.com/s/files/1/0808/8171/3458/files/3f182b7f07e96751a70a_a91efc5b-3bd9-41c0-b354-8ce7014c4332.webp"
+   ]
+  },
+  {
+   "fab": "gear-lab",
+   "slug": "micro-flip-edge",
+   "name": "Micro Flip Edge",
+   "nameJa": "マイクロフリップエッジ",
+   "url": "https://gear-lab.com/shop/products/microflip_edge_40g_silver",
+   "sizes": [
+    {
+     "weightG": 40,
+     "priceJpy": 2100
+    },
+    {
+     "weightG": 60
+    }
+   ],
+   "colors": [
+    {
+     "code": "01",
+     "nameJa": "シルバー",
+     "image": "RAW/gear-01.jpg",
+     "weightsG": [
+      40,
+      60
+     ]
+    },
+    {
+     "code": "02",
+     "nameJa": "ゴールド",
+     "image": "RAW/gear-02.jpg",
+     "weightsG": [
+      60
+     ]
+    },
+    {
+     "code": "03",
+     "nameJa": "レッドゴールド",
+     "image": "RAW/gear-03.jpg",
+     "weightsG": [
+      40,
+      60
+     ]
+    },
+    {
+     "code": "04",
+     "nameJa": "グリーンゴールド",
+     "image": "RAW/gear-04.jpg",
+     "weightsG": [
+      40,
+      60
+     ]
+    },
+    {
+     "code": "05",
+     "nameJa": "オレンジゴールド",
+     "image": "RAW/gear-05.jpg",
+     "weightsG": [
+      40,
+      60
+     ]
+    },
+    {
+     "code": "06",
+     "nameJa": "ピンクゴールド",
+     "image": "RAW/gear-06.jpg",
+     "weightsG": [
+      40,
+      60
+     ]
+    }
+   ],
+   "description": "タングステン最高峰。投げて巻くだけなんでも釣れる！マイクロフリップのジャーク対応進化版。特徴的なエッジスタイルのボディーが潮に流され難くジャークの抜けが抜群。ジャークすると縦方向に鋭く跳ね、テンションを抜くと高速スライドフォール。",
+   "features": [
+    "タングステン製",
+    "スーパーライトジギング（SLJ）専用上下ツインフック付き",
+    "40gの価格 ¥2,100（税込 ¥2,310）、60gは掲載なし",
+    "#02 ゴールドは60gのみ掲載"
+   ],
+   "galeria": [
+    "https://d2w53g1q050m78.cloudfront.net/gearlabcom/uploads/microflipedge_parts02.jpg",
+    "https://d2w53g1q050m78.cloudfront.net/gearlabcom/ec_assets/16553a99b17618d7cd4cb85dbe70fb19a49cdb79-original.png",
+    "https://d2w53g1q050m78.cloudfront.net/gearlabcom/ec_assets/df2aa8878a5a174eab1ede4cecdc2fa1dae31c85-original.png"
+   ]
+  },
+  {
+   "fab": "orusa",
+   "slug": "fang-jig",
+   "name": "FANG JIG",
+   "nameJa": "ファングジグ",
+   "url": "https://orusas.wordpress.com/product/",
+   "sizes": [
+    {
+     "weightG": 40,
+     "priceJpy": 1150
+    },
+    {
+     "weightG": 60,
+     "priceJpy": 1300
+    },
+    {
+     "weightG": 80,
+     "priceJpy": 1450
+    },
+    {
+     "weightG": 100,
+     "priceJpy": 1600
+    },
+    {
+     "weightG": 120,
+     "priceJpy": 1750
+    }
+   ],
+   "colors": [
+    {
+     "nameJa": "アカキン",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2023/09/e382a2e382abe382ade383b3.png"
+    },
+    {
+     "nameJa": "グリーンゴールド",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2023/09/e382b0e383aae383bce383b3e382b4e383bce383abe38389.png"
+    },
+    {
+     "nameJa": "シルバー",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2023/09/e382b7e383abe38390e383bc.png"
+    },
+    {
+     "nameJa": "マイワシ",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2023/09/e3839ee382a4e383afe382b7.png"
+    },
+    {
+     "nameJa": "ピンクシルバー",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2023/09/e38394e383b3e382afe382b7e383abe38390e383bc.png"
+    },
+    {
+     "nameJa": "黒金",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2023/09/e9bb92e98791-2.png"
+    },
+    {
+     "nameJa": "ゼブラシルバー",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2023/09/e382bce38396e383a9.png"
+    },
+    {
+     "nameJa": "オールグロー",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2023/09/e382aae383bce383abe382b0e383ade383bc.png"
+    }
+   ],
+   "description": "凹みを入れたボディで水圧を受け回転しない安定したウォブリングを可能に。抜けのいいスリム形状はタダ巻き・ワンピッチ様々なアクションに対応。裏面にはフラッシングホロを搭載。",
+   "features": [
+    "魚皮フックをフロントとリアに標準搭載",
+    "裏面にフラッシングホロ"
+   ],
+   "galeria": [
+    "https://orusas.wordpress.com/wp-content/uploads/2022/10/img_0036.jpg"
+   ]
+  },
+  {
+   "fab": "orusa",
+   "slug": "fang-blade",
+   "name": "FANG BLADE",
+   "nameJa": "ファングブレード",
+   "url": "https://orusas.wordpress.com/fang-blade/",
+   "sizes": [
+    {
+     "weightG": 40,
+     "priceJpy": 1200
+    },
+    {
+     "weightG": 60,
+     "priceJpy": 1350
+    },
+    {
+     "weightG": 80,
+     "priceJpy": 1500
+    },
+    {
+     "weightG": 100,
+     "priceJpy": 1650
+    }
+   ],
+   "colors": [
+    {
+     "nameJa": "アカキン",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2026/04/efbc92e38182e3818be3818de38293.jpg"
+    },
+    {
+     "nameJa": "グリーンゴールド",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2026/04/efbc93e38190e3828ae382ade383b3.jpg"
+    },
+    {
+     "nameJa": "シルバー",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2026/04/efbc94e382b7e383abe38390e383bc.jpg"
+    },
+    {
+     "nameJa": "マイワシ",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2026/04/efbc96e79c9fe9b0af.jpg"
+    },
+    {
+     "nameJa": "ピンクシルバー",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2026/04/e38394e383b3e382af.jpg"
+    },
+    {
+     "nameJa": "黒金",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2026/04/efbc91e9bb92e98791.jpg"
+    },
+    {
+     "nameJa": "ゼブラシルバー",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2026/04/efbc97e382bce38396e383a9e382b7e383abe38390e383bc.jpg"
+    },
+    {
+     "nameJa": "オールグロー",
+     "image": "https://orusas.wordpress.com/wp-content/uploads/2026/04/efbc98e382aae383bce383abe382b0e383ade383bc.jpg"
+    }
+   ],
+   "description": "凹みを入れる事で水圧を受け回転しない安定感と抜けのいい形状で高速巻きもストレス無く対応。リア重心＋水流を受け流すボディはジグの動きを抑え、引き抵抗を極限まで軽減。",
+   "features": [
+    "Season製スティックスイベル搭載（大きいサイズのスプリットリングが装着可能）",
+    "フロントフック・リアフック標準搭載"
+   ],
+   "galeria": [
+    "https://orusas.wordpress.com/wp-content/uploads/2022/10/img_0037.jpg"
+   ]
+  },
+  {
+   "fab": "pazdesign",
+   "slug": "kaisey",
+   "name": "reed KAISEY",
+   "nameJa": "海晴",
+   "series": "reed",
+   "url": "https://pazdesign.co.jp/products/reed/kaisey/",
+   "sizes": [
+    {
+     "weightG": 30,
+     "lengthMm": 70,
+     "priceJpy": 700
+    },
+    {
+     "weightG": 40,
+     "lengthMm": 75,
+     "priceJpy": 760
+    }
+   ],
+   "colors": [
+    {
+     "code": "001",
+     "nameJa": "パワーイワシ",
+     "image": "https://pazdesign.co.jp/products/reed/kaisey/img/04.jpg",
+     "jan": {
+      "30": "4513944046295",
+      "40": "4513944046424"
+     }
+    },
+    {
+     "code": "014",
+     "nameJa": "ベイハルク",
+     "image": "https://pazdesign.co.jp/products/reed/kaisey/img/05.jpg",
+     "jan": {
+      "30": "4513944050391",
+      "40": "4513944050483"
+     }
+    },
+    {
+     "code": "015",
+     "nameJa": "アイアンベイト",
+     "image": "https://pazdesign.co.jp/products/reed/kaisey/img/06.jpg",
+     "jan": {
+      "30": "4513944050407",
+      "40": "4513944050490"
+     }
+    },
+    {
+     "code": "016",
+     "nameJa": "キャプテンギーゴ",
+     "image": "https://pazdesign.co.jp/products/reed/kaisey/img/07.jpg",
+     "jan": {
+      "30": "4513944050414",
+      "40": "4513944050506"
+     }
+    },
+    {
+     "code": "017",
+     "nameJa": "ラブリーギーゴ",
+     "image": "https://pazdesign.co.jp/products/reed/kaisey/img/08.jpg",
+     "jan": {
+      "30": "4513944050421",
+      "40": "4513944050513"
+     }
+    },
+    {
+     "code": "018",
+     "nameJa": "イワシキング",
+     "image": "https://pazdesign.co.jp/products/reed/kaisey/img/09.jpg",
+     "jan": {
+      "30": "4513944050438",
+      "40": "4513944050520"
+     }
+    },
+    {
+     "code": "019",
+     "nameJa": "トリックピンク",
+     "image": "https://pazdesign.co.jp/products/reed/kaisey/img/10.jpg",
+     "jan": {
+      "30": "4513944050445",
+      "40": "4513944050537"
+     }
+    },
+    {
+     "code": "020",
+     "nameJa": "パープルガーデン",
+     "image": "https://pazdesign.co.jp/products/reed/kaisey/img/11.jpg",
+     "jan": {
+      "30": "4513944050452",
+      "40": "4513944050544"
+     }
+    },
+    {
+     "code": "021",
+     "nameJa": "セレブキャンディー",
+     "image": "https://pazdesign.co.jp/products/reed/kaisey/img/12.jpg",
+     "jan": {
+      "30": "4513944050469",
+      "40": "4513944050551"
+     }
+    },
+    {
+     "code": "022",
+     "nameJa": "セレブシルバー",
+     "image": "https://pazdesign.co.jp/products/reed/kaisey/img/13.jpg",
+     "jan": {
+      "30": "4513944050476",
+      "40": "4513944050568"
+     }
+    }
+   ],
+   "description": "reedブランドが贈る珠玉のメタルジグ Fall&Retrieve Magic！投げて、落として、巻くだけ。対象魚は大型魚から青物、シーバス、カサゴまで。独自の六角形（シップキール）から起こる動きの波動はメタルジグとは思えない程ナチュラル。",
+   "features": [
+    "センターバランス",
+    "全長（アイを除く）：30g 70mm／40g 75mm",
+    "専用アシストフック別売り",
+    "価格は税抜"
+   ],
+   "galeria": [
+    "https://pazdesign.co.jp/products/reed/kaisey/img/01.jpg"
+   ]
+  },
+  {
+   "fab": "pazdesign",
+   "slug": "kaisey-northern-spark",
+   "name": "reed KAISEY Northern Spark",
+   "nameJa": "海晴ノーザンスパーク",
+   "series": "reed",
+   "url": "https://www.pazdesign.co.jp/products/reed/kaisey_northernspark/",
+   "sizes": [
+    {
+     "weightG": 30,
+     "lengthMm": 95,
+     "priceJpy": 900
+    },
+    {
+     "weightG": 40,
+     "lengthMm": 100,
+     "priceJpy": 1000
+    }
+   ],
+   "colors": [
+    {
+     "code": "001",
+     "nameJa": "旅立ち鮭稚魚GB",
+     "image": "https://www.pazdesign.co.jp/products/reed/kaisey_northernspark/img/02.jpg",
+     "jan": {
+      "30": "4513944051589",
+      "40": "4513944051688"
+     }
+    },
+    {
+     "code": "002",
+     "nameJa": "オタポッポBF",
+     "image": "https://www.pazdesign.co.jp/products/reed/kaisey_northernspark/img/03.jpg",
+     "jan": {
+      "30": "4513944051596",
+      "40": "4513944051695"
+     }
+    },
+    {
+     "code": "003",
+     "nameJa": "Gハスカップ鮭稚魚BF",
+     "image": "https://www.pazdesign.co.jp/products/reed/kaisey_northernspark/img/04.jpg",
+     "jan": {
+      "30": "4513944051602",
+      "40": "4513944051701"
+     }
+    },
+    {
+     "code": "004",
+     "nameJa": "ギャラクシーブルピンBF",
+     "image": "https://www.pazdesign.co.jp/products/reed/kaisey_northernspark/img/05.jpg",
+     "jan": {
+      "30": "4513944051619",
+      "40": "4513944051718"
+     }
+    },
+    {
+     "code": "005",
+     "nameJa": "ピンクパールGB",
+     "image": "https://www.pazdesign.co.jp/products/reed/kaisey_northernspark/img/06.jpg",
+     "jan": {
+      "30": "4513944051626",
+      "40": "4513944051725"
+     }
+    },
+    {
+     "code": "006",
+     "nameJa": "マイワシBF",
+     "image": "https://www.pazdesign.co.jp/products/reed/kaisey_northernspark/img/07.jpg",
+     "jan": {
+      "30": "4513944051633",
+      "40": "4513944051732"
+     }
+    },
+    {
+     "code": "007",
+     "nameJa": "グリーンゴールドBF",
+     "image": "https://www.pazdesign.co.jp/products/reed/kaisey_northernspark/img/08.jpg",
+     "jan": {
+      "30": "4513944051640",
+      "40": "4513944051749"
+     }
+    },
+    {
+     "code": "008",
+     "nameJa": "赤金オレンジベリー",
+     "image": "https://www.pazdesign.co.jp/products/reed/kaisey_northernspark/img/09.jpg",
+     "jan": {
+      "30": "4513944051657",
+      "40": "4513944051756"
+     }
+    },
+    {
+     "code": "009",
+     "nameJa": "クリアーピンク",
+     "image": "https://www.pazdesign.co.jp/products/reed/kaisey_northernspark/img/10.jpg",
+     "jan": {
+      "30": "4513944051664",
+      "40": "4513944051763"
+     }
+    },
+    {
+     "code": "010",
+     "nameJa": "オールBF",
+     "image": "https://www.pazdesign.co.jp/products/reed/kaisey_northernspark/img/11.jpg",
+     "jan": {
+      "30": "4513944051671",
+      "40": "4513944051770"
+     }
+    }
+   ],
+   "description": "reedブランドより海アメ・海サクラ専用ロングキャスティングジグ。小さなベイトを意識した細身の定番シルエットに、先端から後方に掛けての絶妙なシェイプとエッジで、ジグでは難しいとされていた「ウォブンロールアクション」を実現。",
+   "features": [
+    "センターバランス",
+    "ウォブンロールアクション",
+    "全長（アイを除く）：30g 95mm／40g 100mm",
+    "価格は税抜"
+   ],
+   "galeria": [
+    "https://www.pazdesign.co.jp/products/reed/kaisey_northernspark/img/01.jpg"
+   ]
+  },
+  {
+   "fab": "fish-arrow",
+   "slug": "koro-jig-blade",
+   "name": "Koro Jig Blade",
+   "nameJa": "コロジグブレード",
+   "url": "https://fisharrow.co.jp/product/%E3%82%B3%E3%83%AD%E3%82%B8%E3%82%B0%E3%83%96%E3%83%AC%E3%83%BC%E3%83%89%E3%80%8030%EF%BD%87%EF%BD%9E60%EF%BD%87/",
+   "sizes": [
+    {
+     "weightG": 30,
+     "priceJpy": 1100
+    },
+    {
+     "weightG": 40,
+     "priceJpy": 1100
+    },
+    {
+     "weightG": 50,
+     "priceJpy": 1200
+    },
+    {
+     "weightG": 60,
+     "priceJpy": 1200
+    }
+   ],
+   "colors": [
+    {
+     "code": "001",
+     "nameJa": "ウロコシルバー",
+     "image": "https://fisharrow.co.jp/wp-content/uploads/2026/01/e237459042c7f534b7a100a6ca130e4d.png",
+     "jan": {
+      "30": "4573251347867",
+      "40": "4573251347966",
+      "50": "4573251348062",
+      "60": "4573251348161"
+     }
+    },
+    {
+     "code": "002",
+     "nameJa": "ピンクシルバー",
+     "image": "https://fisharrow.co.jp/wp-content/uploads/2026/01/b6b76e59275f44442c6a51b8e0374eec.png",
+     "jan": {
+      "30": "4573251347874",
+      "40": "4573251347973",
+      "50": "4573251348079",
+      "60": "4573251348178"
+     }
+    },
+    {
+     "code": "003",
+     "nameJa": "ラスタゴールド",
+     "image": "https://fisharrow.co.jp/wp-content/uploads/2026/01/a5074815199275effa1960f19e9ff393.png",
+     "jan": {
+      "30": "4573251347881",
+      "40": "4573251347980",
+      "50": "4573251348086",
+      "60": "4573251348185"
+     }
+    },
+    {
+     "code": "004",
+     "nameJa": "アカキン",
+     "image": "https://fisharrow.co.jp/wp-content/uploads/2026/01/222c18d6a19b029eb54f2fd272043e09-1.png",
+     "jan": {
+      "30": "4573251347898",
+      "40": "4573251347997",
+      "50": "4573251348093",
+      "60": "4573251348192"
+     }
+    },
+    {
+     "code": "005",
+     "nameJa": "グリーンゴールド",
+     "image": "https://fisharrow.co.jp/wp-content/uploads/2026/01/ac6028fb12df18dd92d692b9859186cd-1.png",
+     "jan": {
+      "30": "4573251347904",
+      "40": "4573251348000",
+      "50": "4573251348109",
+      "60": "4573251348208"
+     }
+    },
+    {
+     "code": "006",
+     "nameJa": "ブルピン",
+     "image": "https://fisharrow.co.jp/wp-content/uploads/2026/01/8257f4ec91ec489b2fdbc0291520e102.png",
+     "jan": {
+      "30": "4573251347911",
+      "40": "4573251348017",
+      "50": "4573251348116",
+      "60": "4573251348215"
+     }
+    },
+    {
+     "code": "007",
+     "nameJa": "ピンクコットン",
+     "image": "https://fisharrow.co.jp/wp-content/uploads/2026/01/5855b23c8a7df43b28d2fe2a50eaba56-1.png",
+     "jan": {
+      "30": "4573251347928",
+      "40": "4573251348024",
+      "50": "4573251348123",
+      "60": "4573251348222"
+     }
+    },
+    {
+     "code": "008",
+     "nameJa": "レッドヘッドエンドグロー",
+     "image": "https://fisharrow.co.jp/wp-content/uploads/2026/01/b774924595bf5f917db0994b2cd3486c-1.png",
+     "jan": {
+      "30": "4573251347935",
+      "40": "4573251348031",
+      "50": "4573251348130",
+      "60": "4573251348239"
+     }
+    },
+    {
+     "code": "009",
+     "nameJa": "パープルゴールドグローベリー",
+     "image": "https://fisharrow.co.jp/wp-content/uploads/2026/01/773c13b0f419f936e204ed5947780f8c-1.png",
+     "jan": {
+      "30": "4573251347942",
+      "40": "4573251348048",
+      "50": "4573251348147",
+      "60": "4573251348246"
+     }
+    },
+    {
+     "code": "010",
+     "nameJa": "シルバーダブルエンドグロー",
+     "image": "https://fisharrow.co.jp/wp-content/uploads/2026/01/971fa06d597731744039347a6d6d84d9-1.png",
+     "jan": {
+      "30": "4573251347959",
+      "40": "4573251348055",
+      "50": "4573251348154",
+      "60": "4573251348253"
+     }
+    },
+    {
+     "code": "011",
+     "nameJa": "ゼブラグロー",
+     "image": "https://fisharrow.co.jp/wp-content/uploads/2026/01/337ed40708cb166e30bbac29e405f240.png",
+     "jan": {
+      "30": "4573251349083",
+      "40": "4573251349106",
+      "50": "4573251349120",
+      "60": "4573251349144"
+     }
+    },
+    {
+     "code": "012",
+     "nameJa": "アカキンゼブラグロー",
+     "image": "https://fisharrow.co.jp/wp-content/uploads/2026/01/4b1e9a2184ebe546f0ff3fe192c65aad-1.png",
+     "jan": {
+      "30": "4573251349090",
+      "40": "4573251349113",
+      "50": "4573251349137",
+      "60": "4573251349151"
+     }
+    }
+   ],
+   "description": "話題のUROCOコラボ ブレードジグ！コンパクトで浮き上がりにくい形状のシルエットは、飛距離が出るうえ、早巻きでの安定性が抜群のブレードジグ。",
+   "features": [
+    "UROCOとのコラボモデル（Fish Arrow 販売）",
+    "価格はメーカー希望小売価格（税別）"
+   ],
+   "galeria": [
+    "https://fisharrow.co.jp/wp-content/uploads/2026/01/55d9294a6261c4438f3f389017055736.png"
+   ]
+  },
+  {
+   "fab": "start",
+   "slug": "tg-runner",
+   "name": "TG RUNNER",
+   "nameJa": "TGランナー",
+   "url": "https://start2013.com/products/tgrunner",
+   "sizes": [
+    {
+     "weightG": 30,
+     "priceJpy": 1540,
+     "productCode": "BJR30"
+    },
+    {
+     "weightG": 45,
+     "priceJpy": 1660,
+     "productCode": "BJR45"
+    },
+    {
+     "weightG": 60,
+     "priceJpy": 2100,
+     "productCode": "BJR60"
+    },
+    {
+     "weightG": 80,
+     "priceJpy": 2500,
+     "productCode": "BJR80"
+    }
+   ],
+   "colors": [
+    {
+     "code": "01",
+     "nameJa": "アカキン",
+     "image": "https://start2013.com/wp-content/uploads/2022/04/TG-RUNNER45ｇ　01-アカキン.jpg",
+     "jan": {
+      "30": "4582665960012",
+      "45": "4589521309596",
+      "60": "4589521309800",
+      "80": "4589521309909"
+     }
+    },
+    {
+     "code": "02",
+     "nameJa": "ミドキン",
+     "image": "https://start2013.com/wp-content/uploads/2022/04/TG-RUNNER45ｇ　02-ミドキン.jpg",
+     "jan": {
+      "30": "4582665960029",
+      "45": "4589521309602",
+      "60": "4589521309817",
+      "80": "4589521309916"
+     }
+    },
+    {
+     "code": "03",
+     "nameJa": "ブルピン",
+     "image": "https://start2013.com/wp-content/uploads/2022/04/TG-RUNNER45ｇ　03-ブルピン-e1653066548136.jpg",
+     "jan": {
+      "30": "4582665960036",
+      "45": "4589521309619",
+      "60": "4589521309824",
+      "80": "4589521309923"
+     }
+    },
+    {
+     "code": "04",
+     "nameJa": "マイワシ",
+     "image": "https://start2013.com/wp-content/uploads/2022/04/TG-RUNNER45ｇ　04-マイワシ.jpg",
+     "jan": {
+      "30": "4582665960043",
+      "45": "4589521309626",
+      "60": "4589521309831",
+      "80": "4589521309930"
+     }
+    },
+    {
+     "code": "05",
+     "nameJa": "ゴールドレッドゼブラ",
+     "image": "https://start2013.com/wp-content/uploads/2022/04/TG-RUNNER45ｇ　05-ゴールドレッドゼブラ.jpg",
+     "jan": {
+      "30": "4582665960050",
+      "45": "4589521309633",
+      "60": "4589521309848",
+      "80": "4589521309947"
+     }
+    },
+    {
+     "code": "06",
+     "nameJa": "グローゼブラ",
+     "image": "https://start2013.com/wp-content/uploads/2022/04/TG-RUNNER45ｇ　06-グローゼブラ.jpg",
+     "jan": {
+      "30": "4582665960067",
+      "45": "4589521309640",
+      "60": "4589521309855",
+      "80": "4589521309954"
+     }
+    },
+    {
+     "code": "07",
+     "nameJa": "レッドヘッド",
+     "image": "https://start2013.com/wp-content/uploads/2022/04/TG-RUNNER45ｇ　07-レッドヘッド.jpg",
+     "jan": {
+      "30": "4582665960074",
+      "45": "4589521309671",
+      "60": "4589521309862",
+      "80": "4589521309961"
+     }
+    },
+    {
+     "code": "08",
+     "nameJa": "ブラッキー",
+     "image": "https://start2013.com/wp-content/uploads/2022/04/TG-RUNNER45ｇ　08-ブラッキー.jpg",
+     "jan": {
+      "30": "4582665960081",
+      "45": "4589521309664",
+      "60": "4589521309879",
+      "80": "4589521309978"
+     }
+    }
+   ],
+   "description": "釣果にこだわったらこの形。STARTから常識を覆すジグの提案「TG RUNNER」。サワラが好んで捕食する小型のイワシを演出するべく、ボディからブレードまでの距離を最小限にする埋込式スイベルの「ピアスシステム」を考案。",
+   "features": [
+    "タングステン製ブレードジグ",
+    "埋込式スイベル「ピアスシステム」で全長を約9%削減",
+    "脱着可能ワイヤーでブレードユニットをワンタッチ交換",
+    "オリジナル太軸フック（ゴールド／シルバー）とコロラドブレード",
+    "左右非対称ボディ",
+    "価格はメーカー希望小売価格（税抜）"
+   ],
+   "galeria": [
+    "https://start2013.com/wp-content/uploads/2022/04/DSC0837.jpg",
+    "https://start2013.com/wp-content/uploads/2022/04/TGRUNNER-1.png"
+   ]
+  },
+  {
+   "fab": "hots",
+   "slug": "chibitan",
+   "name": "CHIBITAN (Wide / Slim)",
+   "nameJa": "チビタン（ワイド／スリム）",
+   "url": "https://hots.co.jp/lure-chibitan.html",
+   "sizes": [
+    {
+     "weightG": 30,
+     "priceJpy": 850
+    },
+    {
+     "weightG": 40,
+     "priceJpy": 900
+    },
+    {
+     "weightG": 60,
+     "priceJpy": 1000
+    }
+   ],
+   "colors": [
+    {
+     "code": "01",
+     "nameJa": "Slim ウォーターホロ シルバー",
+     "name": "WH.Silver",
+     "image": "https://hots.co.jp/assets/img/lure/chibitan-1060-02.png"
+    },
+    {
+     "code": "02",
+     "nameJa": "ウォーターホロ ピンク",
+     "name": "WH.Pink",
+     "image": "https://hots.co.jp/assets/img/lure/chibitan-1060-03.png"
+    },
+    {
+     "code": "03",
+     "nameJa": "ウォーターホロ ブルーピンク",
+     "name": "WH.Blue / Pink",
+     "image": "https://hots.co.jp/assets/img/lure/chibitan-1060-04.png"
+    },
+    {
+     "code": "04",
+     "nameJa": "ウォーターホロ マイワシ",
+     "name": "WH.Sardinen",
+     "image": "https://hots.co.jp/assets/img/lure/chibitan-1060-05.png"
+    },
+    {
+     "code": "05",
+     "nameJa": "ウォーターホロ カタクチ",
+     "name": "WH.Anchoby",
+     "image": "https://hots.co.jp/assets/img/lure/chibitan-1060-06.png"
+    },
+    {
+     "code": "06",
+     "nameJa": "ウォーターホロ コウナゴ",
+     "name": "WH.Sand lance",
+     "image": "https://hots.co.jp/assets/img/lure/chibitan-1060-07.png"
+    },
+    {
+     "code": "07",
+     "nameJa": "ウォーターホロ アカキン",
+     "name": "WH.Red / Gold",
+     "image": "https://hots.co.jp/assets/img/lure/chibitan-1060-08.png"
+    },
+    {
+     "code": "08",
+     "nameJa": "アバロンシェル ピンク",
+     "name": "AS.Pink / Abalone",
+     "image": "https://hots.co.jp/assets/img/lure/chibitan-1060-010.png"
+    },
+    {
+     "code": "09",
+     "nameJa": "アバロンシェル マイワシ",
+     "name": "AS.Sardinen / Abalone",
+     "image": "https://hots.co.jp/assets/img/lure/chibitan-1060-09.png"
+    },
+    {
+     "code": "10",
+     "nameJa": "アバロンシェル ブルーピンク/パーマーク",
+     "name": "Blue Pink / Parr Mark / Avalone",
+     "image": "https://hots.co.jp/assets/img/lure/chibitan-1060-10.png"
+    },
+    {
+     "code": "11",
+     "nameJa": "アバロンシェル グリーンゴールド/ピンク/パーマーク",
+     "name": "Green Gold / Pink / Parr Mark / Avalone",
+     "image": "https://hots.co.jp/assets/img/lure/chibitan-1060-11.png"
+    },
+    {
+     "code": "12",
+     "nameJa": "アバロンシェル ブラック/ブラック",
+     "name": "Black / Black / Avalone",
+     "image": "https://hots.co.jp/assets/img/lure/chibitan-1060-12.png"
+    }
+   ],
+   "description": "オフショアのキャスティングゲームで狙う回遊魚（カツオ・メジ・ハマチ・サバ等）に。左右対称センターバランスでキレのあるアクション。チビタンスリムはイワシに近いスリムフォルムで安定したウォブリング、チビタンワイドは薄いボディーがヒラヒラとフォールでもアピール。",
+   "features": [
+    "ボディ形状は2種類：ワイド（Wide）とスリム（Slim）",
+    "アシストフック付属",
+    "価格（税抜）はホロモデル。アワビ貼り（#8〜#12）は30g ¥1,150／40g ¥1,250／60g ¥1,400"
+   ],
+   "galeria": [
+    "https://hots.co.jp/assets/img/lure/chibitan-main-wide-1060.jpg",
+    "https://hots.co.jp/assets/img/lure/chibitan-main-slim-1060.jpg"
+   ]
+  },
+  {
+   "fab": "clue",
+   "slug": "d-day",
+   "name": "D-DAY",
+   "nameJa": "ディーデイ",
+   "url": "https://clue-inc.co.jp/products/dday/",
+   "sizes": [
+    {
+     "weightG": 60,
+     "lengthMm": 81,
+     "priceJpy": 1150
+    },
+    {
+     "weightG": 100,
+     "lengthMm": 98,
+     "priceJpy": 1350
+    },
+    {
+     "weightG": 120,
+     "lengthMm": 110,
+     "priceJpy": 1450
+    }
+   ],
+   "colors": [
+    {
+     "code": "001",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday001.png"
+    },
+    {
+     "code": "002",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday002.png"
+    },
+    {
+     "code": "003",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday003.png"
+    },
+    {
+     "code": "004",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday004.png"
+    },
+    {
+     "code": "005",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday005.png"
+    },
+    {
+     "code": "006",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday006.png"
+    },
+    {
+     "code": "008",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday008.png"
+    },
+    {
+     "code": "101",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday101.png"
+    },
+    {
+     "code": "102",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday102.png"
+    },
+    {
+     "code": "105",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday105.png"
+    },
+    {
+     "code": "106",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday106.png"
+    },
+    {
+     "code": "107",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday107.png"
+    },
+    {
+     "code": "108",
+     "nameJa": null,
+     "name": null,
+     "image": "https://clue-inc.co.jp/test/wp-content/uploads/slider15/dday108.png"
+    }
+   ],
+   "description": "シビアな条件下でも任務遂行！それがニュージギングルアーD-DAY（ディーデイ）。主にタチウオを対象としたCLUEのジグで対応しきれないシビアな条件をクリアするために開発。2023年に60gデビュー。",
+   "features": [
+    "価格はメーカー希望本体価格（税抜）",
+    "公式サイトにカラー名の掲載なし（番号は画像ファイル名）"
+   ]
+  },
+  {
+   "fab": "galapagos",
+   "slug": "shore-metal-jig",
+   "name": "Shore Metal Jig",
+   "nameJa": "ショアメタルジグ",
+   "url": "https://galapagos-fishing.com/products/shore-metal-jig/",
+   "sizes": [
+    {
+     "weightG": 20,
+     "lengthMm": 65,
+     "priceJpy": 750
+    },
+    {
+     "weightG": 30,
+     "lengthMm": 73,
+     "priceJpy": 770
+    },
+    {
+     "weightG": 40,
+     "lengthMm": 80,
+     "priceJpy": 800
+    },
+    {
+     "weightG": 60,
+     "lengthMm": 90,
+     "priceJpy": 900
+    }
+   ],
+   "colors": [
+    {
+     "nameJa": "ブルーピンク",
+     "image": "https://galapagos-fishing.com/cdn/shop/files/shoremetaljig-color-2.jpg",
+     "weightsG": null
+    },
+    {
+     "nameJa": "リアル赤金イワシ",
+     "image": "https://galapagos-fishing.com/cdn/shop/files/shoremetaljig-color-3.jpg",
+     "weightsG": null
+    },
+    {
+     "nameJa": "リアルイワシ",
+     "image": "https://galapagos-fishing.com/cdn/shop/files/shoremetaljig-color-5.jpg",
+     "weightsG": null
+    },
+    {
+     "nameJa": "あやみん甲殻隊R2",
+     "image": "https://galapagos-fishing.com/cdn/shop/files/shoremetaljig-color-6.jpg",
+     "weightsG": [
+      30,
+      40
+     ]
+    },
+    {
+     "nameJa": "リアルブルーイワシ",
+     "image": "https://galapagos-fishing.com/cdn/shop/files/shoremetaljig-color-4.jpg",
+     "weightsG": null
+    },
+    {
+     "nameJa": "ブルピングロー",
+     "image": "https://galapagos-fishing.com/cdn/shop/files/10e2eaaf69b7d0f96be122ade186131c.jpg",
+     "weightsG": null
+    },
+    {
+     "nameJa": "リアルカタクチ",
+     "image": "https://galapagos-fishing.com/cdn/shop/files/932d34f0a1ab20e01408e80264c467e3.jpg",
+     "weightsG": null
+    },
+    {
+     "nameJa": "リアルキビナゴ",
+     "image": "https://galapagos-fishing.com/cdn/shop/files/d2610b474305ea9b09a3477b1952e15a.jpg",
+     "weightsG": null
+    },
+    {
+     "nameJa": "リアルシラス",
+     "image": "https://galapagos-fishing.com/cdn/shop/files/e62137d1a95d52790267dfde5068dfc7.jpg",
+     "weightsG": null
+    },
+    {
+     "nameJa": "ゼブラグロー",
+     "image": "https://galapagos-fishing.com/cdn/shop/files/shoremetaljig-color-1.jpg",
+     "weightsG": null
+    }
+   ],
+   "description": "ショアキャスティングゲームのスタンダード・ジグ。堤防や磯から青物狙いのライトショアジギングに最適。腹側フラットのセンターバランスによるフォール時の揺らぎによる煌めき効果でアピール。",
+   "features": [
+    "腹側フラットのセンターバランス",
+    "オーロラシート・ティンセル付きアシストフック（PEライン）",
+    "防錆コーティングの太軸トレブルフック（20g #8／30・40g #6／60g #4）",
+    "3層コーティング塗装",
+    "あやみん甲殻隊R2は30g・40gのみ",
+    "価格はメーカー希望小売価格（税抜）"
+   ],
+   "galeria": [
+    "https://galapagos-fishing.com/cdn/shop/files/shoremetalvibe-feature-1_650x325.jpg"
+   ]
+  },
+  {
+   "fab": "gan-craft",
+   "slug": "coso-jig",
+   "name": "COSO JIG",
+   "nameJa": "コソジグ",
+   "url": "https://gancraft.com/offshore/ocean-cosojig.html",
+   "sizes": [
+    {
+     "weightG": 60,
+     "priceJpy": 1210
+    },
+    {
+     "weightG": 80,
+     "priceJpy": 1430
+    },
+    {
+     "weightG": 100,
+     "priceJpy": 1540
+    },
+    {
+     "weightG": 120,
+     "priceJpy": 1650
+    },
+    {
+     "weightG": 150,
+     "priceJpy": 1870
+    },
+    {
+     "weightG": 180,
+     "priceJpy": 2090
+    },
+    {
+     "weightG": 200,
+     "priceJpy": 2200
+    }
+   ],
+   "colors": [
+    {
+     "code": "01",
+     "nameJa": "イワシ",
+     "image": "https://gancraft.com/offshore/img/cosojig/1.jpg"
+    },
+    {
+     "code": "02",
+     "nameJa": "セグロ",
+     "image": "https://gancraft.com/offshore/img/cosojig/2.jpg"
+    },
+    {
+     "code": "03",
+     "nameJa": "シルバーミラー",
+     "image": "https://gancraft.com/offshore/img/cosojig/3.jpg"
+    },
+    {
+     "code": "04",
+     "nameJa": "シルバーピンク",
+     "image": "https://gancraft.com/offshore/img/cosojig/4.jpg"
+    },
+    {
+     "code": "05",
+     "nameJa": "アカキン",
+     "image": "https://gancraft.com/offshore/img/cosojig/5.jpg"
+    },
+    {
+     "code": "06",
+     "nameJa": "ミドキン",
+     "image": "https://gancraft.com/offshore/img/cosojig/6.jpg"
+    },
+    {
+     "code": "07",
+     "nameJa": "スイッチグロー",
+     "image": "https://gancraft.com/offshore/img/cosojig/7.jpg"
+    },
+    {
+     "code": "08",
+     "nameJa": "ブルビンゴールドMT",
+     "image": "https://gancraft.com/offshore/img/cosojig/8.jpg"
+    },
+    {
+     "code": "09",
+     "nameJa": "パープルタイガーMT",
+     "image": "https://gancraft.com/offshore/img/cosojig/9.jpg"
+    },
+    {
+     "code": "10",
+     "nameJa": "甲殻レッドMT",
+     "image": "https://gancraft.com/offshore/img/cosojig/10.jpg"
+    },
+    {
+     "code": "11",
+     "nameJa": "オールグロー",
+     "image": "https://gancraft.com/offshore/img/cosojig/11-coso.png"
+    },
+    {
+     "code": "12",
+     "nameJa": "キビナゴリアル",
+     "image": "https://gancraft.com/offshore/img/cosojig/12-coso.png"
+    },
+    {
+     "code": "13",
+     "nameJa": "イカナゴ(メロウド)",
+     "image": "https://gancraft.com/offshore/img/cosojig/13-coso.png"
+    },
+    {
+     "code": "14",
+     "nameJa": "グロークマノミ",
+     "image": "https://gancraft.com/offshore/img/cosojig/14-coso.png"
+    },
+    {
+     "code": "15",
+     "nameJa": "ゴールドスイッチグロー",
+     "image": "https://gancraft.com/offshore/img/cosojig/15.jpg"
+    },
+    {
+     "code": "16",
+     "nameJa": "サッパ",
+     "image": "https://gancraft.com/offshore/img/cosojig/16.jpg"
+    },
+    {
+     "code": "17",
+     "nameJa": "ブルピン",
+     "image": "https://gancraft.com/offshore/img/cosojig/17.jpg"
+    },
+    {
+     "code": "19",
+     "nameJa": "ウルメブルー",
+     "image": "https://gancraft.com/offshore/img/cosojig/19.jpg"
+    },
+    {
+     "code": "20",
+     "nameJa": "カタクチパープル",
+     "image": "https://gancraft.com/offshore/img/cosojig/20.jpg"
+    },
+    {
+     "code": "21",
+     "nameJa": "ムログリーン",
+     "image": "https://gancraft.com/offshore/img/cosojig/21.jpg"
+    },
+    {
+     "code": "S-01",
+     "nameJa": "クラッシュピンク",
+     "image": "https://gancraft.com/offshore/img/cosojig/s-01.jpg"
+    },
+    {
+     "code": "S-02",
+     "nameJa": "クラッシュパープル",
+     "image": "https://gancraft.com/offshore/img/cosojig/s-02.jpg"
+    },
+    {
+     "code": "S-03",
+     "nameJa": "ブラックギャラクシー",
+     "image": "https://gancraft.com/offshore/img/cosojig/s-03.jpg"
+    },
+    {
+     "code": "S-04",
+     "nameJa": "ゴールドパロット",
+     "image": "https://gancraft.com/offshore/img/cosojig/s-04.jpg"
+    }
+   ],
+   "description": "「コンパクト＆イレギュラーなオールラウンダー」。左右対称・センターバランスのボディ。鉛素材ながら厚みを持たせ、小さくコンパクトなボディ形状で高ウェイト化。ジャーク時やフォール時にトルネードのように回転し、フラッシング効果と水の撹拌で遠くの魚にもアピール。",
+   "features": [
+    "左右対称センターバランス（Produced by YUYA NAKAHIRA）",
+    "鉛製",
+    "価格は税込（60g ¥1,331〜200g ¥2,420）を税抜に換算"
+   ],
+   "galeria": [
+    "https://gancraft.com/offshore/img/cosojig/cosojig-top.jpg"
+   ]
+  },
+  {
+   "fab": "takeda",
+   "slug": "geometal-pentagon",
+   "name": "GeoMetal Pentagon",
+   "nameJa": "ジオメタル ペンタゴン",
+   "url": "https://www.takeda-dp.com/3651",
+   "urls": [
+    "https://www.takeda-dp.com/3649"
+   ],
+   "sizes": [
+    {
+     "weightG": 20,
+     "lengthMm": 41,
+     "priceJpy": 2400
+    },
+    {
+     "weightG": 30,
+     "lengthMm": 61,
+     "priceJpy": 2500
+    }
+   ],
+   "colors": [],
+   "description": "燕三条の金属加工技術＆アップサイクルの発想から生まれた次世代ステンレスルアー。五角柱形状のアクションはロール少なめのウォブンロールで、シンキングペンシルのように使用できる。マイクロベイト攻略モデル。",
+   "features": [
+    "ステンレス削り出し（アイとボディ一体成型）",
+    "模様・ネームはレーザー彫刻（塗装なし）",
+    "生産過程の端材を再利用したアップサイクル製品",
+    "価格は本体価格（税抜）"
+   ],
+   "galeria": [
+    "https://www.takeda-dp.com/wp-content/uploads/2026/04/IMG_2592.jpg",
+    "https://www.takeda-dp.com/wp-content/uploads/2026/04/IMG_2596.jpg",
+    "https://www.takeda-dp.com/wp-content/uploads/2026/04/IMG_2588.jpg"
+   ]
+  }
+ ]
+}

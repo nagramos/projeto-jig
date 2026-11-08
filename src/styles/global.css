@@ -448,14 +448,11 @@ html.menu-aberto{overflow:hidden}
 .col-txt .btn i{font-style:normal;transition:transform .15s}
 .col-faixa:hover .btn{background:#b9371f}
 .col-faixa:hover .btn i{transform:translateX(4px)}
-.col-art{position:relative;height:210px;margin-top:4px}
-.col-art img{position:absolute;height:auto;filter:drop-shadow(0 10px 10px rgba(15,31,61,.22));transition:transform .3s}
-.col-art .m1{width:52%;left:4%;top:6%;transform:rotate(-4deg)}
-.col-art .m2{width:66%;left:24%;top:24%;transform:rotate(-5deg)}
-.col-art .m3{width:50%;left:8%;top:52%;transform:rotate(-4deg)}
-.col-art .m4{width:38%;left:58%;top:52%;transform:rotate(-3deg)}
-.col-faixa:hover .col-art .m2{transform:rotate(-5deg) translateX(6px)}
-.col-faixa:hover .col-art .m4{transform:rotate(-3deg) translateY(-4px)}
+.col-art{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:14px 18px;padding:18px 16px 70px}
+.col-art img{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 8px rgba(15,31,61,.2));transition:transform .25s}
+.col-art .m1{width:92%}
+.col-art .m4{width:84%;justify-self:center}
+.col-faixa:hover .col-art img{transform:translateY(-3px)}
 @media (min-width:861px){
   .colecao{padding:34px 0 40px}
   .col-faixa{grid-template-columns:minmax(300px,.8fr) 1.2fr;min-height:320px;background-size:auto 170px,cover;background-position:right -60px bottom -8px,center}
@@ -464,5 +461,5 @@ html.menu-aberto{overflow:hidden}
   .col-txt h2{font-size:44px;padding-left:20px}
   .col-txt h2::before{width:5px}
   .col-txt p{margin:8px 0 24px 20px;font-size:20px}
-  .col-art{height:auto;margin:0}
+  .col-art{gap:18px 34px;padding:30px 40px 92px 10px}
 }

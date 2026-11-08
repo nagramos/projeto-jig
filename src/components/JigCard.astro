@@ -7,7 +7,7 @@ const cores = jig.colors?.length || 0;
 const busca = [jig.name, jig.nameJa, fab?.name, jig.series].filter(Boolean).join(' ').toLowerCase();
 ---
 <a class:list={['card', { tag: etiqueta }]} href={urlJig(jig)}
-   data-fab={jig.manufacturer} data-faixas={faixasDoJig(jig).join(' ')} data-busca={busca}>
+   data-fab={jig.manufacturer} data-pais={fab?.country || ''} data-faixas={faixasDoJig(jig).join(' ')} data-busca={busca}>
   {jig.images?.main
     ? <div class="img"><img src={jig.images.main} alt={jig.name} loading="lazy" decoding="async"></div>
     : <div class="img vazio" aria-hidden="true"></div>}

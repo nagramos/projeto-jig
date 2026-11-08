@@ -1,0 +1,527 @@
+{
+  "id": "nomad-design/gypsea-jig",
+  "slug": "gypsea-jig",
+  "manufacturer": "nomad-design",
+  "name": "Gypsea Jig",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "40-Blue-Sardine",
+      "nameJa": null,
+      "name": "Blue Sardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        60
+      ],
+      "image": "/images/jigs/nomad-design/gypsea-jig/40-Blue-Sardine.webp",
+      "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+      "jan": []
+    },
+    {
+      "code": "40-Pink-Glow-Mackerel",
+      "nameJa": null,
+      "name": "Pink Glow Mackerel",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        60
+      ],
+      "image": "/images/jigs/nomad-design/gypsea-jig/40-Pink-Glow-Mackerel.webp",
+      "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+      "jan": []
+    },
+    {
+      "code": "40-Blue-Sunset",
+      "nameJa": null,
+      "name": "Blue Sunset",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        60
+      ],
+      "image": "/images/jigs/nomad-design/gypsea-jig/40-Blue-Sunset.webp",
+      "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+      "jan": []
+    },
+    {
+      "code": "40-Crimson-Gold",
+      "nameJa": null,
+      "name": "Crimson Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        60
+      ],
+      "image": "/images/jigs/nomad-design/gypsea-jig/40-Crimson-Gold.webp",
+      "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+      "jan": []
+    },
+    {
+      "code": "40-Yellow-Racer",
+      "nameJa": null,
+      "name": "Yellow Racer",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        60
+      ],
+      "image": "/images/jigs/nomad-design/gypsea-jig/40-Yellow-Racer.webp",
+      "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+      "jan": []
+    },
+    {
+      "code": "40-Chartreuse-Glow",
+      "nameJa": null,
+      "name": "Chartreuse Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        60
+      ],
+      "image": "/images/jigs/nomad-design/gypsea-jig/40-Chartreuse-Glow.webp",
+      "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+      "jan": []
+    },
+    {
+      "code": "40-Glow-Out",
+      "nameJa": null,
+      "name": "Glow Out",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        60
+      ],
+      "image": "/images/jigs/nomad-design/gypsea-jig/40-Glow-Out.webp",
+      "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+      "jan": []
+    },
+    {
+      "code": "40-Fusi-Glow",
+      "nameJa": null,
+      "name": "Fusi Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        60
+      ],
+      "image": "/images/jigs/nomad-design/gypsea-jig/40-Fusi-Glow.webp",
+      "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+      "jan": []
+    },
+    {
+      "code": "40-Black-Pink-Mackerel",
+      "nameJa": null,
+      "name": "Black Pink Mackerel",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        60
+      ],
+      "image": "/images/jigs/nomad-design/gypsea-jig/40-Black-Pink-Mackerel.webp",
+      "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+      "jan": []
+    },
+    {
+      "code": "40-Mint-Mackerel",
+      "nameJa": null,
+      "name": "Mint Mackerel",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        40,
+        60
+      ],
+      "image": "/images/jigs/nomad-design/gypsea-jig/40-Mint-Mackerel.webp",
+      "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+      "jan": []
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "",
+    "en": "The Controlled Back Slide Performer The Gypsea is a traditional teardrop back slide jig built for slow to medium speed work. It darts and changes angle when twitched yet remains easy to control and in the strike zone. The Gypsea range is built for working near bottom for reef species or alternatively can be worked through schools of feeding fish in the mid water column allowing for a longer strike period with its slower sink rate. Slow Pitch: Direction change + Slow to medium sink rate. • Easy to work • Great on slow pitch or longer lifts • Works shallow to deep • Ready to fish with BKK assists When jigs spin or overreact, fish lose interest. The Gypsea delivers clean, controlled erratic action.",
+    "pt": "Jig tradicional de deslize para trás (formato gota), de ação lenta a média; muda de direção quando se faz twitch. Cadastrados 40 e 60 g."
+  },
+  "images": {
+    "main": "/images/jigs/nomad-design/gypsea-jig/40-Blue-Sardine.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+    "additional": [
+      "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+      "https://www.nomadtackle.com.au/products/the-gypsea-60g"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-08",
+  "source": {
+    "reader": "novos/nomad-design",
+    "url": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+    "fetchedAt": "2026-11-08",
+    "reviewedAt": null
+  },
+  "versions": [
+    {
+      "id": "40g",
+      "name": "40 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/nomad-design/gypsea-jig/40-Blue-Sardine.webp",
+      "sourceImage": null,
+      "url": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+      "sizes": [
+        {
+          "weightG": 40,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": [
+        {
+          "code": "40-Blue-Sardine",
+          "nameJa": null,
+          "name": "Blue Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/40-Blue-Sardine.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+          "jan": []
+        },
+        {
+          "code": "40-Pink-Glow-Mackerel",
+          "nameJa": null,
+          "name": "Pink Glow Mackerel",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/40-Pink-Glow-Mackerel.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+          "jan": []
+        },
+        {
+          "code": "40-Blue-Sunset",
+          "nameJa": null,
+          "name": "Blue Sunset",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/40-Blue-Sunset.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+          "jan": []
+        },
+        {
+          "code": "40-Crimson-Gold",
+          "nameJa": null,
+          "name": "Crimson Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/40-Crimson-Gold.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+          "jan": []
+        },
+        {
+          "code": "40-Yellow-Racer",
+          "nameJa": null,
+          "name": "Yellow Racer",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/40-Yellow-Racer.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+          "jan": []
+        },
+        {
+          "code": "40-Chartreuse-Glow",
+          "nameJa": null,
+          "name": "Chartreuse Glow",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/40-Chartreuse-Glow.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+          "jan": []
+        },
+        {
+          "code": "40-Glow-Out",
+          "nameJa": null,
+          "name": "Glow Out",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/40-Glow-Out.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+          "jan": []
+        },
+        {
+          "code": "40-Fusi-Glow",
+          "nameJa": null,
+          "name": "Fusi Glow",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/40-Fusi-Glow.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+          "jan": []
+        },
+        {
+          "code": "40-Black-Pink-Mackerel",
+          "nameJa": null,
+          "name": "Black Pink Mackerel",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/40-Black-Pink-Mackerel.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+          "jan": []
+        },
+        {
+          "code": "40-Mint-Mackerel",
+          "nameJa": null,
+          "name": "Mint Mackerel",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            40
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/40-Mint-Mackerel.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-40g",
+          "jan": []
+        }
+      ]
+    },
+    {
+      "id": "60g",
+      "name": "60 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/nomad-design/gypsea-jig/60-Chartreuse-Glow.webp",
+      "sourceImage": null,
+      "url": "https://www.nomadtackle.com.au/products/the-gypsea-60g",
+      "sizes": [
+        {
+          "weightG": 60,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": [
+        {
+          "code": "60-Chartreuse-Glow",
+          "nameJa": null,
+          "name": "Chartreuse Glow",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/60-Chartreuse-Glow.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-60g",
+          "jan": []
+        },
+        {
+          "code": "60-Fusi-Glow",
+          "nameJa": null,
+          "name": "Fusi Glow",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/60-Fusi-Glow.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-60g",
+          "jan": []
+        },
+        {
+          "code": "60-Yellow-Racer",
+          "nameJa": null,
+          "name": "Yellow Racer",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/60-Yellow-Racer.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-60g",
+          "jan": []
+        },
+        {
+          "code": "60-Blue-Sunset",
+          "nameJa": null,
+          "name": "Blue Sunset",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/60-Blue-Sunset.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-60g",
+          "jan": []
+        },
+        {
+          "code": "60-Mint-Mackerel",
+          "nameJa": null,
+          "name": "Mint Mackerel",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/60-Mint-Mackerel.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-60g",
+          "jan": []
+        },
+        {
+          "code": "60-Crimson-Gold",
+          "nameJa": null,
+          "name": "Crimson Gold",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/60-Crimson-Gold.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-60g",
+          "jan": []
+        },
+        {
+          "code": "60-Glow-Out",
+          "nameJa": null,
+          "name": "Glow Out",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/60-Glow-Out.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-60g",
+          "jan": []
+        },
+        {
+          "code": "60-Black-Pink-Mackerel",
+          "nameJa": null,
+          "name": "Black Pink Mackerel",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/60-Black-Pink-Mackerel.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-60g",
+          "jan": []
+        },
+        {
+          "code": "60-Pink-Glow-Mackerel",
+          "nameJa": null,
+          "name": "Pink Glow Mackerel",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/60-Pink-Glow-Mackerel.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-60g",
+          "jan": []
+        },
+        {
+          "code": "60-Blue-Sardine",
+          "nameJa": null,
+          "name": "Blue Sardine",
+          "nameReviewed": false,
+          "tags": [],
+          "isNew": false,
+          "weightsG": [
+            60
+          ],
+          "image": "/images/jigs/nomad-design/gypsea-jig/60-Blue-Sardine.webp",
+          "sourceImage": "https://www.nomadtackle.com.au/products/the-gypsea-60g",
+          "jan": []
+        }
+      ]
+    }
+  ]
+}

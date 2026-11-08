@@ -532,3 +532,7 @@ html.menu-aberto{overflow:hidden}
 /* mesma regra nas outras listas de vídeo do site */
 .vcard p a{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .vcard p span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* País de origem da marca (discreto; não é país de fabricação) */
+.maker-hero .origem{margin-top:6px;font:600 12px var(--fb);letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.origem-marca{margin-top:6px;font:500 13px var(--fb);color:var(--muted)}

@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import JigCard from '../../../components/JigCard.astro';
-import { jigs, fabricante, urlFab, pesos, textoPesos } from '../../../lib/dados.js';
+import { nomePais, jigs, fabricante, urlFab, pesos, textoPesos } from '../../../lib/dados.js';
 
 export function getStaticPaths() {
   return jigs.map(jig => ({ params: { fab: jig.manufacturer, slug: jig.slug }, props: { jig } }));
@@ -49,6 +49,7 @@ const historicas = jig.historicalImages || [];
         </a>
         <h1>{jig.name}{jig.discontinued && <span class="fora">Fora de linha</span>}</h1>
         <div class="ja jp">{jig.nameJa || fab.name}{jig.series && ` · Série ${jig.series}`}</div>
+        {fab.country && <div class="origem-marca">Origem da marca: {nomePais(fab.country)}</div>}
 
         {comVersoes && (
           <>

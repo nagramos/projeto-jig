@@ -63,10 +63,12 @@ const pesos = s => [...String(s).normalize('NFKC').matchAll(/(\d+(?:\.\d+)?)\s*g
         for (i = i + 1; i < seq.length - 1; i++) {
           if (seq[i].img && seq[i + 1].t) {
             const nome = seq[i + 1].t.normalize('NFKC');
-            if (nome.length > 25 || !/[ァ-ヶ一-龠]/.test(nome)) break;
+            // foto + nome da cor; o cartão do próprio produto ("おすすめ商品": foto, nome, ¥preço) não é cor
+            if (/^[¥￥]/.test(seq[i + 2]?.t || '')) { i += 2; continue; }
+            if (nome.length > 25 || !/[ァ-ヶ一-龠]/.test(nome)) { if (cores.length) break; continue; }
             cores.push({ nameJa: nome, image: seq[i].img, weightsG: todos });
             i++;
-          } else if (seq[i].t) break;
+          } else if (seq[i].t && cores.length) break;
         }
       }
       const descr = (texto.split('\n').find(l => l.length > 60 && /[ぁ-んァ-ヶ一-龠]/.test(l)) || '');

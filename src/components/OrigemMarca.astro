@@ -1,0 +1,10 @@
+---
+// Selo padrão de "origem da marca" (não é o país de fabricação). Usado na ficha do jig e na página do fabricante.
+import { nomePais } from '../lib/dados.js';
+const { code, claro = false } = Astro.props;
+---
+{code && (
+  <a class:list={['origem-pill', { claro }]} href={`/jigs/?pais=${code}`} title="País de origem da marca (não é o país de fabricação). Ver todos os jigs de marcas deste país.">
+    <i aria-hidden="true"></i><span>Marca de origem: <b>{nomePais(code)}</b></span>
+  </a>
+)}

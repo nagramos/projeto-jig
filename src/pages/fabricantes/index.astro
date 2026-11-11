@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import BrandTile from '../../components/BrandTile.astro';
-import { fabricantes, jigs } from '../../lib/dados.js';
+import { fabricantes, jigs, paises } from '../../lib/dados.js';
 const grupos = Object.entries(Object.groupBy(fabricantes, f => f.name[0].toUpperCase()));
 ---
 <Base title="Fabricantes" ativo="fabricantes">
@@ -11,8 +11,15 @@ const grupos = Object.entries(Object.groupBy(fabricantes, f => f.name[0].toUpper
     <p>{fabricantes.length} fabricantes e {jigs.length} modelos, em ordem alfabética.</p>
   </div>
   <main class="wrap">
+    <form class="filtros" id="filtros" onsubmit="return false" style="padding-top:24px">
+      <select name="pais" aria-label="País da marca">
+        <option value="">Todos os países</option>
+        {paises.map(p => <option value={p.code}>{p.nome} ({p.marcas})</option>)}
+      </select>
+      <span class="contagem" id="contagem">{fabricantes.length} fabricantes</span>
+    </form>
     {grupos.map(([letra, lista]) => (
-      <section style="padding:28px 0 6px">
+      <section class="letra-grupo" style="padding:28px 0 6px">
         <div class="sec-head" style="margin-bottom:16px"><h2>{letra}</h2></div>
         <div class="fab-grid">{lista.map(f => <BrandTile fab={f} />)}</div>
       </section>
@@ -20,3 +27,20 @@ const grupos = Object.entries(Object.groupBy(fabricantes, f => f.name[0].toUpper
     <div style="height:50px"></div>
   </main>
 </Base>
+
+<script>
+  const sel = document.querySelector('select[name=pais]');
+  const marcas = [...document.querySelectorAll('.fab-grid .brand')];
+  const p0 = new URLSearchParams(location.search).get('pais'); if (p0) sel.value = p0;
+  function aplicar() {
+    let n = 0;
+    for (const m of marcas) { const ok = !sel.value || m.dataset.pais === sel.value; m.hidden = !ok; if (ok) n++; }
+    document.querySelectorAll('.letra-grupo').forEach(g => { g.hidden = ![...g.querySelectorAll('.brand')].some(m => !m.hidden); });
+    document.getElementById('contagem').textContent = `${n} ${n === 1 ? 'fabricante' : 'fabricantes'}`;
+    const u = new URL(location.href); sel.value ? u.searchParams.set('pais', sel.value) : u.searchParams.delete('pais'); history.replaceState(null, '', u);
+  }
+  sel.addEventListener('input', aplicar); aplicar();
+</script>
+<style>
+  .brand[hidden], .letra-grupo[hidden] { display: none }
+</style>

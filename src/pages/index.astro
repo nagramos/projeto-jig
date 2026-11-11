@@ -1,9 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import BrandTile from '../components/BrandTile.astro';
-import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, videoDestaque } from '../lib/dados.js';
+import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, videoDestaque, paises } from '../lib/dados.js';
 
 const total = jigs.length;
+const topPaises = paises.slice(0, 5);
+const continentes = Object.entries(Object.groupBy(paises, p => p.continente));
 const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
 
 // Fabricante em destaque: escolhido à mão em data/home.json (campo "fabricante_destaque").
@@ -68,6 +70,24 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
       <div class="brands rolavel" id="brands">
         <a class="brand all" href="/fabricantes/"><div class="tile"><div class="wm"><small>Ver</small><b>TODOS</b><small>os Jigs</small></div></div><div class="cap"><span>Todos</span><span>{fabricantes.length}</span></div></a>
         {fabricantes.map(f => <BrandTile fab={f} />)}
+      </div>
+      <div class="pais" id="pais">
+        <h2>Escolha pelo país</h2>
+        <div class="pais-linha">
+          {paises.length > topPaises.length && <button type="button" class="pais-todos" id="pais-abrir" aria-expanded="false" aria-controls="pais-painel">Todos</button>}
+          <div class="faixas rolavel" id="pais-chips">
+            {topPaises.map(p => <button type="button" class="faixa chip" data-pais={p.code} aria-pressed="false">{p.nome} <small>{p.marcas}</small></button>)}
+          </div>
+        </div>
+        <div class="pais-painel" id="pais-painel" hidden>
+          <input class="input" id="pais-busca" type="search" placeholder="Buscar país…" aria-label="Buscar país">
+          {continentes.map(([c, lista]) => (
+            <div class="pais-grupo"><h3>{c}</h3>
+              <div class="pais-lista">{lista.map(p => <button type="button" class="chip-p" data-pais={p.code} data-nome={p.nome.toLowerCase()}>{p.nome} <small>{p.marcas}</small></button>)}</div>
+            </div>
+          ))}
+        </div>
+        <p class="pais-info" id="pais-info" hidden></p>
       </div>
       <div class="peso" id="peso">
         <h2>Escolha pelo peso</h2>
@@ -149,9 +169,36 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
   document.getElementById('prev').onclick = () => box.scrollBy({ left: -passo(), behavior: 'smooth' });
   document.getElementById('next').onclick = () => box.scrollBy({ left: passo(), behavior: 'smooth' });
   document.querySelectorAll('#letters button').forEach(b => b.addEventListener('click', () => {
-    const el = box.querySelector(`.brand:not(.all)[data-l="${b.dataset.l}"]`);
+    const el = box.querySelector(`.brand:not(.all):not([hidden])[data-l="${b.dataset.l}"]`);
     if (el) box.scrollTo({ left: el.offsetLeft, behavior: 'smooth' });
   }));
+
+  // país da marca: filtra a faixa de fabricantes aqui mesmo e leva aos jigs do país
+  const nomes = Object.fromEntries([...document.querySelectorAll('.chip-p')].map(b => [b.dataset.pais, b.firstChild.textContent.trim()]));
+  const painel = document.getElementById('pais-painel'), abrir = document.getElementById('pais-abrir'), info = document.getElementById('pais-info');
+  let atual = '';
+  function escolher(code) {
+    atual = atual === code ? '' : code;
+    let n = 0;
+    box.querySelectorAll('.brand:not(.all)').forEach(el => { const ok = !atual || el.dataset.pais === atual; el.hidden = !ok; if (ok) n++; });
+    box.querySelector('.brand.all').hidden = !!atual;
+    box.scrollTo({ left: 0 });
+    document.querySelectorAll('#pais-chips [data-pais]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.pais === atual)));
+    document.querySelectorAll('.chip-p').forEach(b => b.classList.toggle('on', b.dataset.pais === atual));
+    info.hidden = !atual;
+    if (atual) info.innerHTML = `${n} ${n === 1 ? 'fabricante' : 'fabricantes'} · ${nomes[atual]} · <a href="/jigs/?pais=${atual}">Ver os jigs →</a> · <button type="button" id="pais-limpar">Limpar</button>`;
+    document.querySelectorAll('#letters button').forEach(b => { b.disabled = !box.querySelector(`.brand:not(.all):not([hidden])[data-l="${b.dataset.l}"]`); });
+  }
+  document.getElementById('pais-chips').addEventListener('click', e => { const b = e.target.closest('[data-pais]'); if (b) escolher(b.dataset.pais); });
+  painel.addEventListener('click', e => { const b = e.target.closest('.chip-p'); if (b) escolher(b.dataset.pais); });
+  info.addEventListener('click', e => { if (e.target.id === 'pais-limpar') escolher(atual); });
+  if (abrir) abrir.onclick = () => { painel.hidden = !painel.hidden; abrir.setAttribute('aria-expanded', String(!painel.hidden)); if (!painel.hidden) document.getElementById('pais-busca').focus(); };
+  document.getElementById('pais-busca')?.addEventListener('input', e => {
+    const q = e.target.value.trim().toLowerCase();
+    painel.querySelectorAll('.chip-p').forEach(b => { b.hidden = !!q && !b.dataset.nome.includes(q); });
+    painel.querySelectorAll('.pais-grupo').forEach(g => { g.hidden = ![...g.querySelectorAll('.chip-p')].some(b => !b.hidden); });
+  });
+  const pPais = new URLSearchParams(location.search).get('pais'); if (pPais && nomes[pPais]) escolher(pPais);
   // vídeos: o YouTube só carrega ao tocar
   document.getElementById('videos').addEventListener('click', e => {
     const f = e.target.closest('.facade'); if (!f) return;

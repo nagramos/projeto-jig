@@ -2,7 +2,7 @@
 import { urlFab } from '../lib/dados.js';
 const { fab } = Astro.props;
 ---
-<a class="brand" href={urlFab(fab)} data-l={fab.name[0].toUpperCase()} title={fab.name}>
+<a class="brand" href={urlFab(fab)} data-l={fab.name[0].toUpperCase()} data-pais={fab.country || ''} title={fab.name}>
   <div class:list={['tile', { dark: fab.logoBg === 'dark' }]}>
     {fab.logo ? <img src={fab.logo} alt={fab.name} loading="lazy"> : <div class="wm">{fab.name}</div>}
   </div>

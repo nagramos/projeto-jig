@@ -1,6 +1,6 @@
 // Pacote 4 do ChatGPT (Drive "Claude aqui": NO, SE, FI, DK, RU), conferido página a página.
 // Só jigs com peso <= 60 g confirmado na página. Foto = imagem principal da própria página.
-// Fora: Kuusamon de corpo em colher (Ruska, Varma, Soul, Pilkkilätkä, Lappi-Loiste; aguardam decisão sobre híbridos), Nils Master (site mostra verificação anti-bot ao importador), híbridos (Pate Sliding Jig, Nils Master Jigger), Akvirs (site não abre), PrimJig (só revendedor), Kinetic (sem peso nas fichas).
+// Híbridos/corpo em colher entram quando o fabricante chama de jig (decisão do dono). Fora: Nils Master (site mostra verificação anti-bot ao importador), híbridos (Pate Sliding Jig, Nils Master Jigger), Akvirs (site não abre), PrimJig (só revendedor), Kinetic (sem peso nas fichas).
 import path from 'node:path';
 import { gravarModelo, gravarFabricante } from './montar.js';
 import { DATA, baixar, lerJson, gravarJson, pausa } from '../lib/comum.js';
@@ -10,7 +10,7 @@ const FAB = [
   { id: 'fladen-fishing', name: 'Fladen Fishing', country: 'SE', site: 'https://fladenfishing.se/', fonte: 'declarada', summary: 'Empresa sueca de artigos de pesca (Fladen Fishing AB). O projeto e o desenvolvimento dos produtos são feitos na Suécia, segundo o próprio site.' },
   { id: 'westin', name: 'Westin', country: 'SE', site: 'https://www.westin-fishing.com/en/metal-lures', fonte: 'declarada', summary: 'Marca de pesca de origem sueca (a história oficial remonta a 1952). A empresa proprietária, Fairpoint Outdoors, fica hoje na Dinamarca.' },
   { id: 'kuusamon-uistin', name: 'Kuusamon Uistin', country: 'FI', site: 'https://kuusamonuistin.fi/en/collections/pystypilkit', fonte: 'declarada', summary: 'Fabricante finlandesa de iscas (Kuusamon Uistin), que se apresenta como produtora de iscas artesanais de qualidade finlandesa. Os jigs verticais ficam na coleção "pystypilkit".' },
-  { id: 'stinger', name: 'Stinger', country: null, site: 'https://profish.ru/', fonte: null, summary: 'Marca própria do distribuidor russo Profish (profish.ru). O país de origem da marca ainda não foi confirmado.' },
+  { id: 'stinger', name: 'Stinger', country: 'RU', site: 'https://profish.ru/', fonte: 'declarada_sem_prova', summary: 'Marca própria do distribuidor russo Profish (profish.ru). O país RU foi definido pelo dono do catálogo; não há página institucional que confirme a origem da marca.' },
 ];
 for (const f of FAB) {
   gravarFabricante({ id: f.id, name: f.name, nameJa: null, country: f.country || 'JP', website: f.site, summary: f.summary, history: '' });
@@ -34,6 +34,12 @@ const FAM = [
   ['fladen-fishing', 'norgepilken', 'Norgepilken', [FL + 'en/products/norgepilken-30-80g'], ws([30, 50])],
   ['fladen-fishing', 'haken', 'Haken', [FL + 'products/haken-100g'], ws([40, 60])],
   ['westin', 'herrix-jig', 'Herrix Jig', ['https://www.westin-fishing.com/en/metal-lures/herrix-jig'], ws([25, 40, 60])],
+  ['kuusamon-uistin', 'ruska', 'Ruska', [KU + 'ruska-55-mm-6-g', KU + 'ruska-70-mm-9-g', KU + 'ruska-90-mm-20-g'], [m(6, 55), m(9, 70), m(20, 90)], [[6], [9], [20]]],
+  ['kuusamon-uistin', 'lappi-loiste', 'Lappi-Loiste', [KU + 'lappi-loiste-70'], [m(19, 70)]],
+  ['kuusamon-uistin', 'pilkkilatka-aluminium', 'Pilkkilätkä Aluminium', [KU + 'pilkkilatka-70-6'], [m(6, 70)]],
+  ['kuusamon-uistin', 'varma', 'Varma', [KU + 'varma-45-5', KU + 'varma-55-8'], [m(5, 45), m(8, 55)], [[5], [8]]],
+  ['kuusamon-uistin', 'pate-sliding-jig', 'Pate Sliding Jig', [KU + 'pate-liukupilkki-55-9'], [m(9, 55)]],
+  ['kuusamon-uistin', 'soul', 'Soul', [KU + 'soul-70-8'], [m(8, 70)]],
   ['kuusamon-uistin', 'leija', 'Leija', [KU + 'leija-90-19'], [m(19, 90)]],
   ['kuusamon-uistin', 'serenadi', 'Serenadi', [KU + 'serenadi-70-9'], [m(9, 70)]],
   ['stinger', 'cheeky', 'Cheeky', ['https://profish.ru/letnij-katalog/primanki/primanki-dlja-morskoj-lovli/pilkery/stinger/pilker-stinger-cheeky'], ws([10, 15, 20, 30, 40, 60])],

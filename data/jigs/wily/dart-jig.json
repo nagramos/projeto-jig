@@ -1,0 +1,123 @@
+{
+  "id": "wily/dart-jig",
+  "slug": "dart-jig",
+  "manufacturer": "wily",
+  "name": "Dart Jig",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [],
+  "features": [],
+  "description": {
+    "ja": "",
+    "en": "",
+    "pt": "Dart Jig: 20, 30, 60 g. Dados e foto das páginas da Liman Balıkçılık; as cores não foram cadastradas. A página não identifica um fabricante independente."
+  },
+  "images": {
+    "main": "/images/jigs/wily/dart-jig/g01.webp",
+    "gallery": [
+      "/images/jigs/wily/dart-jig/g01.webp",
+      "/images/jigs/wily/dart-jig/g02.webp",
+      "/images/jigs/wily/dart-jig/g03.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.limanbalikcilik.com/wily-dart-jig-20-gr-9515",
+    "additional": [
+      "https://www.limanbalikcilik.com/wily-dart-jig-20-gr-9515",
+      "https://www.limanbalikcilik.com/wily-dart-jig-30-gr-9516",
+      "https://www.limanbalikcilik.com/wily-dart-jig-60-gr-9517"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-11",
+  "source": {
+    "reader": "novos/wily",
+    "url": "https://www.limanbalikcilik.com/wily-dart-jig-20-gr-9515",
+    "fetchedAt": "2026-11-11",
+    "reviewedAt": null
+  },
+  "versions": [
+    {
+      "id": "20g",
+      "name": "20 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/wily/dart-jig/g01.webp",
+      "sourceImage": "https://www.limanbalikcilik.com/wily-dart-jig-20-gr-9515-jigler-wily-17661-95-B.jpg",
+      "url": "https://www.limanbalikcilik.com/wily-dart-jig-20-gr-9515",
+      "sizes": [
+        {
+          "weightG": 20,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    },
+    {
+      "id": "30g",
+      "name": "30 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/wily/dart-jig/g02.webp",
+      "sourceImage": "https://www.limanbalikcilik.com/wily-dart-jig-30-gr-9516-jigler-wily-17662-95-B.jpg",
+      "url": "https://www.limanbalikcilik.com/wily-dart-jig-30-gr-9516",
+      "sizes": [
+        {
+          "weightG": 30,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    },
+    {
+      "id": "60g",
+      "name": "60 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/wily/dart-jig/g03.webp",
+      "sourceImage": "https://www.limanbalikcilik.com/wily-dart-jig-60-gr-9517-jigler-wily-17664-95-B.jpg",
+      "url": "https://www.limanbalikcilik.com/wily-dart-jig-60-gr-9517",
+      "sizes": [
+        {
+          "weightG": 60,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "wily/nova-jig",
+  "slug": "nova-jig",
+  "manufacturer": "wily",
+  "name": "Nova Jig",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [],
+  "features": [],
+  "description": {
+    "ja": "",
+    "en": "",
+    "pt": "Nova Jig: 30, 60 g. Dados e foto das páginas da Liman Balıkçılık; as cores não foram cadastradas. A página não identifica um fabricante independente."
+  },
+  "images": {
+    "main": "/images/jigs/wily/nova-jig/g01.webp",
+    "gallery": [
+      "/images/jigs/wily/nova-jig/g01.webp",
+      "/images/jigs/wily/nova-jig/g02.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.limanbalikcilik.com/wily-nova-jig-30-gr-9518",
+    "additional": [
+      "https://www.limanbalikcilik.com/wily-nova-jig-30-gr-9518",
+      "https://www.limanbalikcilik.com/wily-nova-jig-60-gr-9519"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-11",
+  "source": {
+    "reader": "novos/wily",
+    "url": "https://www.limanbalikcilik.com/wily-nova-jig-30-gr-9518",
+    "fetchedAt": "2026-11-11",
+    "reviewedAt": null
+  },
+  "versions": [
+    {
+      "id": "30g",
+      "name": "30 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/wily/nova-jig/g01.webp",
+      "sourceImage": "https://www.limanbalikcilik.com/wily-nova-jig-30-gr-9518-jigler-wily-17659-95-B.jpg",
+      "url": "https://www.limanbalikcilik.com/wily-nova-jig-30-gr-9518",
+      "sizes": [
+        {
+          "weightG": 30,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    },
+    {
+      "id": "60g",
+      "name": "60 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/wily/nova-jig/g02.webp",
+      "sourceImage": "https://www.limanbalikcilik.com/wily-nova-jig-60-gr-9519-jigler-wily-17354-95-B.jpg",
+      "url": "https://www.limanbalikcilik.com/wily-nova-jig-60-gr-9519",
+      "sizes": [
+        {
+          "weightG": 60,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    }
+  ]
+}

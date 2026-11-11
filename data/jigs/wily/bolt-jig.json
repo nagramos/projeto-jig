@@ -1,0 +1,123 @@
+{
+  "id": "wily/bolt-jig",
+  "slug": "bolt-jig",
+  "manufacturer": "wily",
+  "name": "Bolt Jig",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [],
+  "features": [],
+  "description": {
+    "ja": "",
+    "en": "",
+    "pt": "Bolt Jig: 30, 40, 60 g. Dados e foto das páginas da Liman Balıkçılık; as cores não foram cadastradas. A página não identifica um fabricante independente."
+  },
+  "images": {
+    "main": "/images/jigs/wily/bolt-jig/g01.webp",
+    "gallery": [
+      "/images/jigs/wily/bolt-jig/g01.webp",
+      "/images/jigs/wily/bolt-jig/g02.webp",
+      "/images/jigs/wily/bolt-jig/g03.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.limanbalikcilik.com/wily-bolt-jig-30-gr-9521",
+    "additional": [
+      "https://www.limanbalikcilik.com/wily-bolt-jig-30-gr-9521",
+      "https://www.limanbalikcilik.com/wily-bolt-jig-40-gr",
+      "https://www.limanbalikcilik.com/wily-bolt-jig-60-gr"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-11",
+  "source": {
+    "reader": "novos/wily",
+    "url": "https://www.limanbalikcilik.com/wily-bolt-jig-30-gr-9521",
+    "fetchedAt": "2026-11-11",
+    "reviewedAt": null
+  },
+  "versions": [
+    {
+      "id": "30g",
+      "name": "30 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/wily/bolt-jig/g01.webp",
+      "sourceImage": "https://www.limanbalikcilik.com/wily-bolt-jig-30-gr-9521-jigler-wily-17349-95-B.jpg",
+      "url": "https://www.limanbalikcilik.com/wily-bolt-jig-30-gr-9521",
+      "sizes": [
+        {
+          "weightG": 30,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    },
+    {
+      "id": "40g",
+      "name": "40 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/wily/bolt-jig/g02.webp",
+      "sourceImage": "https://www.limanbalikcilik.com/wily-bolt-jig-40-gr-jigler-wily-17655-95-B.jpg",
+      "url": "https://www.limanbalikcilik.com/wily-bolt-jig-40-gr",
+      "sizes": [
+        {
+          "weightG": 40,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    },
+    {
+      "id": "60g",
+      "name": "60 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/wily/bolt-jig/g03.webp",
+      "sourceImage": "https://www.limanbalikcilik.com/wily-bolt-jig-60-gr-jigler-wily-17656-95-B.jpg",
+      "url": "https://www.limanbalikcilik.com/wily-bolt-jig-60-gr",
+      "sizes": [
+        {
+          "weightG": 60,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    }
+  ]
+}

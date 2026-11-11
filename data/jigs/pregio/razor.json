@@ -9,6 +9,12 @@
   "status": "extracted",
   "sizes": [
     {
+      "weightG": 10,
+      "lengthMm": 80,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
       "weightG": 20,
       "lengthMm": 100,
       "widthMm": null,
@@ -25,6 +31,12 @@
       "lengthMm": 120,
       "widthMm": null,
       "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 150,
+      "widthMm": null,
+      "priceJpy": null
     }
   ],
   "variants": [],
@@ -37,12 +49,14 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
+        10,
         20,
         30,
-        40
+        40,
+        60
       ],
       "image": null,
-      "sourceImage": "https://www.pregio.com.gr/site/product/razor",
+      "sourceImage": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor?prdId=RAZOR10-100&extLang=LG",
       "jan": []
     },
     {
@@ -53,12 +67,14 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
+        10,
         20,
         30,
-        40
+        40,
+        60
       ],
       "image": null,
-      "sourceImage": "https://www.pregio.com.gr/site/product/razor",
+      "sourceImage": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor?prdId=RAZOR10-100&extLang=LG",
       "jan": []
     },
     {
@@ -69,12 +85,13 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
+        10,
         20,
         30,
         40
       ],
       "image": null,
-      "sourceImage": "https://www.pregio.com.gr/site/product/razor",
+      "sourceImage": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor?prdId=RAZOR10-100&extLang=LG",
       "jan": []
     },
     {
@@ -85,12 +102,13 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
+        10,
         20,
         30,
         40
       ],
       "image": null,
-      "sourceImage": "https://www.pregio.com.gr/site/product/razor",
+      "sourceImage": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor?prdId=RAZOR10-100&extLang=LG",
       "jan": []
     },
     {
@@ -101,12 +119,42 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
+        10,
         20,
         30,
-        40
+        40,
+        60
       ],
       "image": null,
-      "sourceImage": "https://www.pregio.com.gr/site/product/razor",
+      "sourceImage": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor?prdId=RAZOR10-100&extLang=LG",
+      "jan": []
+    },
+    {
+      "code": "7",
+      "nameJa": null,
+      "name": "#7",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": null,
+      "sourceImage": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor?prdId=RAZOR10-100&extLang=LG",
+      "jan": []
+    },
+    {
+      "code": "8",
+      "nameJa": null,
+      "name": "#8",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": null,
+      "sourceImage": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor?prdId=RAZOR10-100&extLang=LG",
       "jan": []
     },
     {
@@ -117,12 +165,26 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        20,
         30,
-        40
+        40,
+        60
       ],
       "image": null,
-      "sourceImage": "https://www.pregio.com.gr/site/product/razor",
+      "sourceImage": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor?prdId=RAZOR10-100&extLang=LG",
+      "jan": []
+    },
+    {
+      "code": "11",
+      "nameJa": null,
+      "name": "#11",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": null,
+      "sourceImage": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor?prdId=RAZOR10-100&extLang=LG",
       "jan": []
     },
     {
@@ -133,19 +195,19 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        20,
         30,
-        40
+        40,
+        60
       ],
       "image": null,
-      "sourceImage": "https://www.pregio.com.gr/site/product/razor",
+      "sourceImage": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor?prdId=RAZOR10-100&extLang=LG",
       "jan": []
     }
   ],
   "features": [],
   "description": {
     "ja": "",
-    "pt": "Jig metálico de 20, 30 e 40 g (100 a 120 mm). Cores por número (#1, 2, 3, 4, 6, 10 e 12); #10 e #12 podem não existir no peso de 20 g, o que a página não deixa claro."
+    "pt": "Jig metálico. A família vai de 10 a 100 g; aqui estão 10, 20, 30, 40 e 60 g (80 a 150 mm). Cores por número, cada uma só nos pesos que a página lista; a #9 existe apenas no de 100 g e ficou de fora. A versão \"Razor 20/30/40\" citada no levantamento do GPT não existe mais no site."
   },
   "images": {
     "main": null,
@@ -153,7 +215,7 @@
   },
   "videos": [],
   "links": {
-    "manufacturer": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor-20-30---40gr?extLang=LG&prdId=RAZOR-20-30",
+    "manufacturer": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor?prdId=RAZOR10-100&extLang=LG",
     "additional": [],
     "whereToBuy": []
   },
@@ -164,7 +226,7 @@
   "addedAt": "2026-11-11",
   "source": {
     "reader": "novos/pregio",
-    "url": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor-20-30---40gr?extLang=LG&prdId=RAZOR-20-30",
+    "url": "https://www.pregio.com.gr/site/product/Fishing-Jigs-Pregio-Razor?prdId=RAZOR10-100&extLang=LG",
     "fetchedAt": "2026-11-11",
     "reviewedAt": null
   }

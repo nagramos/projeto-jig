@@ -73,11 +73,10 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
       </div>
       <div class="pais" id="pais">
         <h2>Escolha pelo país</h2>
-        <div class="pais-linha">
-          {paises.length > topPaises.length && <button type="button" class="pais-todos" id="pais-abrir" aria-expanded="false" aria-controls="pais-painel">Todos</button>}
-          <div class="faixas rolavel" id="pais-chips">
-            {topPaises.map(p => <button type="button" class="faixa chip" data-pais={p.code} aria-pressed="false">{p.nome} <small>{p.marcas}</small></button>)}
-          </div>
+        <div class="faixas rolavel" id="pais-chips">
+          <button type="button" class="faixa chip todos" id="pais-todos" aria-pressed="true">Todos</button>
+          {topPaises.map(p => <button type="button" class="faixa chip" data-pais={p.code} aria-pressed="false">{p.nome} <small>{p.marcas}</small></button>)}
+          {paises.length > topPaises.length && <button type="button" class="faixa chip outros" id="pais-abrir" aria-expanded="false" aria-controls="pais-painel">Outros países <small>{paises.length - topPaises.length}</small> ▾</button>}
         </div>
         <div class="pais-painel" id="pais-painel" hidden>
           <input class="input" id="pais-busca" type="search" placeholder="Buscar país…" aria-label="Buscar país">
@@ -178,19 +177,20 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
   const painel = document.getElementById('pais-painel'), abrir = document.getElementById('pais-abrir'), info = document.getElementById('pais-info');
   let atual = '';
   function escolher(code) {
-    atual = atual === code ? '' : code;
+    atual = !code || atual === code ? '' : code;
     let n = 0;
     box.querySelectorAll('.brand:not(.all)').forEach(el => { const ok = !atual || el.dataset.pais === atual; el.hidden = !ok; if (ok) n++; });
     box.querySelector('.brand.all').hidden = !!atual;
     box.scrollTo({ left: 0 });
     document.querySelectorAll('#pais-chips [data-pais]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.pais === atual)));
+    document.getElementById('pais-todos').setAttribute('aria-pressed', String(!atual));
     document.querySelectorAll('.chip-p').forEach(b => b.classList.toggle('on', b.dataset.pais === atual));
     info.hidden = !atual;
     if (atual) info.innerHTML = `${n} ${n === 1 ? 'fabricante' : 'fabricantes'} · ${nomes[atual]} · <a href="/jigs/?pais=${atual}">Ver os jigs →</a> · <button type="button" id="pais-limpar">Limpar</button>`;
     document.querySelectorAll('#letters button').forEach(b => { b.disabled = !box.querySelector(`.brand:not(.all):not([hidden])[data-l="${b.dataset.l}"]`); });
   }
-  document.getElementById('pais-chips').addEventListener('click', e => { const b = e.target.closest('[data-pais]'); if (b) escolher(b.dataset.pais); });
-  painel.addEventListener('click', e => { const b = e.target.closest('.chip-p'); if (b) escolher(b.dataset.pais); });
+  document.getElementById('pais-chips').addEventListener('click', e => { const b = e.target.closest('[data-pais]'); if (b) escolher(b.dataset.pais); else if (e.target.closest('#pais-todos')) escolher(''); });
+  painel.addEventListener('click', e => { const b = e.target.closest('.chip-p'); if (b) { escolher(b.dataset.pais); painel.hidden = true; abrir?.setAttribute('aria-expanded', 'false'); } });
   info.addEventListener('click', e => { if (e.target.id === 'pais-limpar') escolher(atual); });
   if (abrir) abrir.onclick = () => { painel.hidden = !painel.hidden; abrir.setAttribute('aria-expanded', String(!painel.hidden)); if (!painel.hidden) document.getElementById('pais-busca').focus(); };
   document.getElementById('pais-busca')?.addEventListener('input', e => {

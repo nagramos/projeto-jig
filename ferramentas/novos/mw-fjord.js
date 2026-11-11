@@ -31,7 +31,7 @@ async function marca(m) {
 const pesos = lista => lista.map(([weightG, lengthMm]) => ({ weightG, lengthMm: lengthMm ?? null }));
 
 // ================= M&W =================
-await marca({ id: 'mw', name: 'M&W', site: 'https://www.mwjigging.com/', sede: 'Zhoushan, Zhejiang, China', logoBg: 'dark', logoUrl: 'https://www.mwjigging.com/template/default/images/logo.png',
+await marca({ id: 'mw', name: 'M&W', site: 'https://www.mwjigging.com/', sede: 'Zhoushan, Zhejiang, China', logoBg: 'light', logoUrl: 'https://www.mwjigging.com/template/default/images/logo.png',
   summary: 'M&W Fishing Tackle Co., Ltd., de Zhoushan (Zhejiang, China): fabricante de jigs, varas, carretilhas e anzóis para jigging. O catálogo de jigs vai de micro jigs de 7 g a jigs de mais de 400 g; aqui entram só os modelos com pesos de até 40 g.' });
 const MWB = 'https://www.mwjigging.com';
 const MWU = 'https://www.mwjigging.com/data/upload/image/';

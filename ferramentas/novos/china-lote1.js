@@ -6,7 +6,7 @@ import { DATA, baixar, lerJson, gravarJson, pausa } from '../lib/comum.js';
 
 const J = async u => JSON.parse(await baixar(u));
 const tx = s => (s || '').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, "'").replace(/\s+/g, ' ').trim();
-const EXCLUI = /jig head|spoon|skirt|rubber|kabura|tairaba|\bvib\b|saia/i;
+const EXCLUI = /spoon|\bvib\b/i; // spoons e VIB ficam de fora; jigs com saia, kabura, tairaba e jig head com saia entram (pedido do dono)
 const MARCAS = [
   { id: 'jigging-pro', name: 'Jigging Pro', host: 'https://jiggingpro.com', colecao: 'metal-jig', cidade: 'Weihai, Shandong', logoBg: 'light',
     summary: 'Marca chinesa de jigs metálicos (slow, casting, speed e micro), criada em Weihai (Shandong) segundo o fundador, com loja online própria. Confiança média: a sede jurídica não é explicitada no site.', prova: 'https://jiggingpro.com/pages/about-us' },
@@ -23,7 +23,7 @@ const REGRAS = [[/3D Print Real Scale/i, '3D Print Real Scale'], [/3D Printed Mi
   [/Drag Metal Cast/i, 'Drag Metal Cast'], [/Salterwater Metal Jig Slow Fall/i, 'Slow Fall Luminous'], [/Saltwater Vertical Jigging Lure Luminous/i, 'Vertical Luminous'], [/Slow Jigs Sea Fishing/i, 'Slow Jigs'],
   [/Vertical Short Metal Jig/i, 'Vertical Short'], [/Tungsten Jig 40g 60g Fast Sinking/i, 'Tungsten Fast Sinking'], [/Tungsten Jig/i, 'Tungsten Jig'], [/Jigaro/i, 'MJ050 Jigaro'], [/Momo Punch/i, 'Momo Punch'],
   [/Asymmetrical/i, 'Asymmetrical Metal Jig'], [/SFC Rector/i, 'Rector SFC'], [/Rector/i, 'Rector'], [/Theos/i, 'Theos'], [/STAY Jig/i, 'Stay Jig'], [/Idoshi/i, 'Idoshi Jig'], [/KO Zakana/i, 'KO Zakana SL'], [/GUN Jig/i, 'Gun Jig'],
-  [/Gekito/i, 'Gekito Jig'], [/BONY/i, 'Bony'], [/\bG2\b/i, 'G2'], [/KOIKA/i, 'Koika Jig'], [/FIRST Jig/i, 'First Jig'], [/Jigpara/i, 'Jigpara'], [/Javelin/i, 'Javelin Jet'], [/Needle Jig/i, 'Needle Jig'], [/Bambluz/i, 'Bambluz'], [/Cranky/i, 'Cranky'], [/Slide Stick/i, 'Slide Stick'], [/Slow Flat Fall/i, 'Slow Flat Fall']];
+  [/Gekito/i, 'Gekito Jig'], [/BONY/i, 'Bony'], [/\bG2\b/i, 'G2'], [/KOIKA/i, 'Koika Jig'], [/FIRST Jig/i, 'First Jig'], [/Jigpara/i, 'Jigpara'], [/Javelin/i, 'Javelin Jet'], [/Needle Jig/i, 'Needle Jig'], [/Bambluz/i, 'Bambluz'], [/Cranky/i, 'Cranky'], [/Gourd Slider/i, 'Gourd Slider'], [/Slide Stick/i, 'Slide Stick'], [/Slow Flat Fall/i, 'Slow Flat Fall']];
 const nomeDe = (t, id) => {
   if (id === 'proberos') { const m = t.replace(/proberos/i, '').trim().match(/^(K?LF\d+)\s+(.*?\b(?:Jigs?|Lures?|Metals?))\b/i); return m ? `${m[1].toUpperCase()} ${m[2]}` : limpaNome(t); }
   for (const [re, n] of REGRAS) if (re.test(t)) return n; return null;

@@ -107,3 +107,9 @@ o Cloudflare instala as dependências, roda `npm run build` e publica `dist/`
 (configuração em `wrangler.jsonc`; comando de deploy no painel: `npx wrangler deploy`).
 
 Imagens e marcas © de cada fabricante.
+
+
+## Checklist ao importar fabricantes novos
+1. País da marca com prova (`country` e `countrySource`).
+2. Fichas só com peso até 60 g, com foto verificada e link para a página do fabricante.
+3. **Logo do fabricante** (`logo`, `logoBg`, `logoSource`): sem logo, o cartão da home mostra só o nome. Veja `ferramentas/logos/candidatos.py`. Logos brancos usam `logoBg: "dark"`.

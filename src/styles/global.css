@@ -571,3 +571,6 @@ html.menu-aberto{overflow:hidden}
 .chip.todos[aria-pressed=true]{background:var(--shu);border-color:var(--shu);color:#fff}
 .chip.outros{border-color:var(--indigo);border-style:dashed}
 .chip.outros[aria-expanded=true]{background:var(--paper);border-style:solid}
+/* Logos claros (brancos) precisam de fundo escuro: logoBg = "dark" */
+.tile.dark,.maker-tile.dark{background:var(--indigo);border-color:var(--indigo)}
+.tile.dark .wm,.maker-tile.dark b{color:#fff}

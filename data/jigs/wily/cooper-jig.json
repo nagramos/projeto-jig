@@ -1,0 +1,97 @@
+{
+  "id": "wily/cooper-jig",
+  "slug": "cooper-jig",
+  "manufacturer": "wily",
+  "name": "Cooper Jig",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 28,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [],
+  "features": [],
+  "description": {
+    "ja": "",
+    "en": "",
+    "pt": "Cooper Jig: 28, 40 g. Dados e foto das páginas da Liman Balıkçılık; as cores não foram cadastradas. A página não identifica um fabricante independente."
+  },
+  "images": {
+    "main": "/images/jigs/wily/cooper-jig/g01.webp",
+    "gallery": [
+      "/images/jigs/wily/cooper-jig/g01.webp",
+      "/images/jigs/wily/cooper-jig/g02.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.limanbalikcilik.com/wily-cooper-jig-28-gr-70-mm",
+    "additional": [
+      "https://www.limanbalikcilik.com/wily-cooper-jig-28-gr-70-mm",
+      "https://www.limanbalikcilik.com/wily-cooper-jig-40-gr-80-mm"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-11",
+  "source": {
+    "reader": "novos/wily",
+    "url": "https://www.limanbalikcilik.com/wily-cooper-jig-28-gr-70-mm",
+    "fetchedAt": "2026-11-11",
+    "reviewedAt": null
+  },
+  "versions": [
+    {
+      "id": "28g",
+      "name": "28 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/wily/cooper-jig/g01.webp",
+      "sourceImage": "https://www.limanbalikcilik.com/wily-cooper-jig-28-gr-70-mm-jigler-wily-15745-88-B.jpg",
+      "url": "https://www.limanbalikcilik.com/wily-cooper-jig-28-gr-70-mm",
+      "sizes": [
+        {
+          "weightG": 28,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    },
+    {
+      "id": "40g",
+      "name": "40 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/wily/cooper-jig/g02.webp",
+      "sourceImage": "https://www.limanbalikcilik.com/wily-cooper-jig-40-gr-80-mm-jigler-wily-15744-88-B.jpg",
+      "url": "https://www.limanbalikcilik.com/wily-cooper-jig-40-gr-80-mm",
+      "sizes": [
+        {
+          "weightG": 40,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "wily/cadenss-jig",
+  "slug": "cadenss-jig",
+  "manufacturer": "wily",
+  "name": "Cadenss Jig",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 28,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [],
+  "features": [],
+  "description": {
+    "ja": "",
+    "en": "",
+    "pt": "Cadenss Jig: 28, 60 g. Dados e foto das páginas da Liman Balıkçılık; as cores não foram cadastradas. A página não identifica um fabricante independente."
+  },
+  "images": {
+    "main": "/images/jigs/wily/cadenss-jig/g01.webp",
+    "gallery": [
+      "/images/jigs/wily/cadenss-jig/g01.webp",
+      "/images/jigs/wily/cadenss-jig/g02.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.limanbalikcilik.com/wily-cadenss-jig-28-gr-63-mm-lure",
+    "additional": [
+      "https://www.limanbalikcilik.com/wily-cadenss-jig-28-gr-63-mm-lure",
+      "https://www.limanbalikcilik.com/wily-cadenss-jig-60-gr-82-mm-lure"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-11",
+  "source": {
+    "reader": "novos/wily",
+    "url": "https://www.limanbalikcilik.com/wily-cadenss-jig-28-gr-63-mm-lure",
+    "fetchedAt": "2026-11-11",
+    "reviewedAt": null
+  },
+  "versions": [
+    {
+      "id": "28g",
+      "name": "28 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/wily/cadenss-jig/g01.webp",
+      "sourceImage": "https://www.limanbalikcilik.com/wily-cadenss-jig-28-gr-63-mm-lure-jigler-wily-14872-85-B.jpg",
+      "url": "https://www.limanbalikcilik.com/wily-cadenss-jig-28-gr-63-mm-lure",
+      "sizes": [
+        {
+          "weightG": 28,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    },
+    {
+      "id": "60g",
+      "name": "60 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/wily/cadenss-jig/g02.webp",
+      "sourceImage": "https://www.limanbalikcilik.com/wily-cadenss-jig-60-gr-82-mm-lure-jigler-wily-14869-85-B.jpg",
+      "url": "https://www.limanbalikcilik.com/wily-cadenss-jig-60-gr-82-mm-lure",
+      "sizes": [
+        {
+          "weightG": 60,
+          "lengthMm": null,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    }
+  ]
+}

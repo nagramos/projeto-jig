@@ -42,7 +42,9 @@ export const fabricantes = Object.values(arquivosFab).sort(porNome).map(f => ({
 export const home = Object.values(arquivosHome)[0] || {};
 
 /** País de ORIGEM DA MARCA (ISO 3166-1 alfa-2). Não é o país de fabricação. */
-export const PAISES = { JP: 'Japão', AU: 'Austrália', KR: 'Coreia do Sul', US: 'Estados Unidos', SE: 'Suécia', IT: 'Itália', ES: 'Espanha', MY: 'Malásia', FI: 'Finlândia', CN: 'China', TW: 'Taiwan', NZ: 'Nova Zelândia', ZA: 'África do Sul', BR: 'Brasil' };
+export const PAISES = { JP: 'Japão', AU: 'Austrália', KR: 'Coreia do Sul', US: 'Estados Unidos', SE: 'Suécia', IT: 'Itália', ES: 'Espanha', MY: 'Malásia', FI: 'Finlândia', CN: 'China', TW: 'Taiwan', NZ: 'Nova Zelândia', ZA: 'África do Sul', BR: 'Brasil',
+  TR: 'Turquia', IR: 'Irã', NO: 'Noruega', DK: 'Dinamarca', RU: 'Rússia', FR: 'França', DE: 'Alemanha', GB: 'Reino Unido', PT: 'Portugal', GR: 'Grécia', PL: 'Polônia', CZ: 'República Tcheca', HR: 'Croácia', CA: 'Canadá', MX: 'México', AR: 'Argentina', CL: 'Chile',
+  ID: 'Indonésia', PH: 'Filipinas', TH: 'Tailândia', VN: 'Vietnã', SG: 'Singapura', IN: 'Índia', HK: 'Hong Kong', AE: 'Emirados Árabes Unidos', IL: 'Israel', EG: 'Egito', MA: 'Marrocos', NL: 'Países Baixos', BE: 'Bélgica', CH: 'Suíça', AT: 'Áustria', IE: 'Irlanda', UA: 'Ucrânia', HU: 'Hungria', RO: 'Romênia', BG: 'Bulgária', RS: 'Sérvia' };
 export const nomePais = codigo => (codigo ? PAISES[codigo] || codigo : '');
 /** "Austrália · AU" */
 export const rotuloPais = codigo => (codigo ? `${nomePais(codigo)} · ${codigo}` : '');

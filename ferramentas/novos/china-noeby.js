@@ -9,7 +9,7 @@ gravarFabricante({ id: 'noeby', name: 'NOEBY', nameJa: null, country: 'CN', webs
 { const a = path.join(DATA, 'manufacturers/noeby.json'); const d = lerJson(a);
   Object.assign(d, { country: 'CN', countrySource: 'declarada', manufacturingCountry: null, headquarters: 'Weihai, Shandong, China', logo: '/images/manufacturers/noeby/logo.png', logoBg: 'light', logoSource: 'Site oficial da marca' }); gravarJson(a, d); }
 
-const PAGINAS = [200, 206, 208, 209, 210, 215, 217, 219, 220, 221];
+const PAGINAS = [200, 206, 208, 209, 210, 214, 215, 217, 219, 220, 221];
 const lim = s => s.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const nomes = new Set();
 for (const n of PAGINAS) {

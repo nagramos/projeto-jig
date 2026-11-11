@@ -10,19 +10,19 @@
   "sizes": [
     {
       "weightG": 5,
-      "lengthMm": null,
+      "lengthMm": 24,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 7,
-      "lengthMm": null,
+      "lengthMm": 27,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 10,
-      "lengthMm": null,
+      "lengthMm": 31,
       "widthMm": null,
       "priceJpy": null
     }
@@ -48,8 +48,11 @@
     }
   ],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/sea-falcon-bluing-hearts/z-slow-tg/g01.webp",
+    "gallery": [
+      "/images/jigs/sea-falcon-bluing-hearts/z-slow-tg/g01.webp",
+      "/images/jigs/sea-falcon-bluing-hearts/z-slow-tg/g02.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -70,5 +73,8 @@
     "fetchedAt": "2026-11-06",
     "reviewedAt": "2026-11-06"
   },
-  "notes": "A loja online mostra só a cor 01; as demais cores ficam para conferir."
+  "notes": "A loja online mostra só a cor 01; as demais cores ficam para conferir.",
+  "description": {
+    "pt": "O menor jig de tungstênio da Sea Falcon. Feito de tungstênio, tem microssilhueta e distribuição de peso para alcance extremo. Responde bem ao trabalho de vara: recolhida simples, lift & fall ou ações extras. Vem com assist hook. 5 g (24 mm), 7 g (27 mm) e 10 g (31 mm). Preços da loja: ¥1.078, ¥1.133 e ¥1.188 (a página mostra \"esgotado\")."
+  }
 }

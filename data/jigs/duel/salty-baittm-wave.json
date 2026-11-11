@@ -3,7 +3,7 @@
   "slug": "salty-baittm-wave",
   "manufacturer": "duel",
   "name": "SALTY・BAIT™ WAVE",
-  "nameJa": null,
+  "nameJa": "ソルティー・ベイト™ ウェーブ",
   "series": null,
   "category": "metal-jig",
   "status": "reviewed",
@@ -12,19 +12,22 @@
       "weightG": 60,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "hook": "13号×13号(段差針)"
     },
     {
       "weightG": 80,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "hook": "13号×13号(段差針)"
     },
     {
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "hook": "13号×13号(段差針)"
     }
   ],
   "variants": [],
@@ -37,14 +40,19 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": false,
       "weightsG": [
         60,
         80,
         100
       ],
-      "jan": [],
-      "image": null,
-      "sourceImage": null
+      "jan": [
+        "4940764587729",
+        "4940764587781",
+        "4940764587842"
+      ],
+      "image": "/images/jigs/duel/salty-baittm-wave/001.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1765847311tj8mpMFYuREKxagc.png"
     },
     {
       "code": "02",
@@ -54,14 +62,19 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": false,
       "weightsG": [
         60,
         80,
         100
       ],
-      "jan": [],
-      "image": null,
-      "sourceImage": null
+      "jan": [
+        "4940764587736",
+        "4940764587798",
+        "4940764587859"
+      ],
+      "image": "/images/jigs/duel/salty-baittm-wave/002.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1765847318v17hLw3ZSkTtDVxX.png"
     },
     {
       "code": "03",
@@ -71,14 +84,19 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": false,
       "weightsG": [
         60,
         80,
         100
       ],
-      "jan": [],
-      "image": null,
-      "sourceImage": null
+      "jan": [
+        "4940764587743",
+        "4940764587804",
+        "4940764587866"
+      ],
+      "image": "/images/jigs/duel/salty-baittm-wave/003.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1765847323gE2G1tkhLXAyCe85.png"
     },
     {
       "code": "04",
@@ -88,14 +106,19 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": false,
       "weightsG": [
         60,
         80,
         100
       ],
-      "jan": [],
-      "image": null,
-      "sourceImage": null
+      "jan": [
+        "4940764587750",
+        "4940764587811",
+        "4940764587873"
+      ],
+      "image": "/images/jigs/duel/salty-baittm-wave/004.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1765847327XABbWZcex7t3naNT.png"
     },
     {
       "code": "05",
@@ -105,14 +128,19 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": false,
       "weightsG": [
         60,
         80,
         100
       ],
-      "jan": [],
-      "image": null,
-      "sourceImage": null
+      "jan": [
+        "4940764587767",
+        "4940764587828",
+        "4940764587880"
+      ],
+      "image": "/images/jigs/duel/salty-baittm-wave/005.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1765847331CvmpKtwSNQ0VDU32.png"
     },
     {
       "code": "06",
@@ -122,21 +150,37 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": true,
       "weightsG": [
         60,
         80,
         100
       ],
-      "jan": [],
-      "image": null,
-      "sourceImage": null
+      "jan": [
+        "4940764587774",
+        "4940764587835",
+        "4940764587897"
+      ],
+      "image": "/images/jigs/duel/salty-baittm-wave/006.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload17658473349CxBkjHWVAs6bZgr.png"
     }
   ],
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/duel/salty-baittm-wave/001.webp",
+    "gallery": [
+      "/images/jigs/duel/salty-baittm-wave/p00.webp"
+    ]
   },
-  "videos": [],
+  "videos": [
+    {
+      "youtubeId": "qdWUKb-OSeI",
+      "title": "SALTY・BAIT™ WAVE · vídeo do fabricante"
+    },
+    {
+      "youtubeId": "NDx9geYOiwU",
+      "title": "SALTY・BAIT™ WAVE · vídeo do fabricante"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.duel.co.jp/products/detail.php?pid=1652",
     "additional": [],
@@ -151,8 +195,67 @@
     "importIds": [
       "import-20261102-duel-1af3e5baede5"
     ],
-    "reader": "tabelas-navegador",
-    "fetchedAt": "2026-11-06",
-    "reviewedAt": "2026-11-06"
+    "reader": "duel-ficha",
+    "fetchedAt": "2026-11-11",
+    "reviewedAt": "2026-11-06",
+    "url": "https://www.duel.co.jp/products/detail.php?pid=1652"
+  },
+  "usage": [
+    {
+      "image": "/images/jigs/duel/salty-baittm-wave/u01.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1778647084g73fRHbqrAkVN26p.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/salty-baittm-wave/u02.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1766738319kcgwH3nGihEM7fQV.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/salty-baittm-wave/u03.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1766738322p0kguxMGvcD3sJ8B.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/salty-baittm-wave/u04.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1766738324Uma3xZWL45Nh1FGC.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/salty-baittm-wave/u05.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1766738327PjuHrfDxyUbQ3Fnt.jpg"
+    }
+  ],
+  "features": [
+    {
+      "ja": "ストリームスリムヘッド：多面カットによるメタルジグの様な輝きと、イカの様なリアル感を融合。ただ巻きではウォブリングアクションで泳ぎ、存在感を強烈にアピール。",
+      "pt": "o corte em várias facetas une o brilho de um metal jig ao realismo de uma lula. Na recuperação lenta, nada com ação de balanço (wobbling) e chama muita atenção.",
+      "title": "Cabeça Stream Slim",
+      "image": "/images/jigs/duel/salty-baittm-wave/f01.webp"
+    },
+    {
+      "ja": "バンパーアイ（80g/100gのみ）：状況に応じてチューニングが可能なバンパーアイを採用。",
+      "pt": "Olho bumper (só nos de 80 g e 100 g): permite ajustar a isca conforme a situação.",
+      "title": "Olho bumper",
+      "image": null
+    },
+    {
+      "ja": "リアルアイ：イカの目玉を表現しているリアルアイはUV発光し 魚にアピール（全カラーに採用）",
+      "pt": "representa o olho da lula e brilha sob luz UV, atraindo os peixes (em todas as cores).",
+      "title": "Olho realista",
+      "image": null
+    },
+    {
+      "ja": "テイルパーツ：低速でも良くなびき魚にアピール！ タイラバの様にただ巻きでも使用可能です。",
+      "pt": "ondula bem mesmo em baixa velocidade e chama os peixes. Pode ser usada só com recuperação lenta, como um tai-rabá.",
+      "title": "Peça de cauda",
+      "image": "/images/jigs/duel/salty-baittm-wave/f04.webp"
+    },
+    {
+      "ja": "アクション：ただ巻き",
+      "pt": "recuperação lenta, bumping no fundo e jerks curtos (short pitch jerk).",
+      "title": "Ação",
+      "image": null
+    }
+  ],
+  "description": {
+    "ja": "タイラバの喰わせとジグのアピールを融合！ ジョイントアクションとなびくネクタイ！ 真鯛・根魚・青物、何でも爆釣!!",
+    "pt": "Une o poder de atração do tai-rabá com o apelo do jig! Ação articulada e gravata ondulante. Pargo-vermelho (madai), peixes de fundo e peixes de nado: pega de tudo."
   }
 }

@@ -3,7 +3,7 @@
   "slug": "hpb-blanka-super-luminous",
   "manufacturer": "yo-zuri",
   "name": "HPB BLANKA（SUPER LUMINOUS）",
-  "nameJa": null,
+  "nameJa": "ハイパーブライト ブランカ™",
   "series": null,
   "category": "metal-jig",
   "status": "reviewed",
@@ -12,61 +12,76 @@
       "weightG": 18,
       "lengthMm": 50,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "hook": "#8"
     },
     {
       "weightG": 28,
       "lengthMm": 65,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "hook": "#4"
     },
     {
       "weightG": 40,
       "lengthMm": 75,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "hook": "#2"
     }
   ],
   "variants": [],
   "colors": [
     {
       "code": "01",
-      "nameJa": "H2",
+      "nameJa": "夜光ブルーバック",
       "name": "H2",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": true,
       "weightsG": [
         18,
         28,
         40
       ],
-      "jan": [],
+      "jan": [
+        "4940764112464",
+        "4940764112488",
+        "4940764112501"
+      ],
       "image": "/images/jigs/yo-zuri/hpb-blanka-super-luminous/001.webp",
       "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698051023DVwRtzSEh9fJcgjW.png"
     },
     {
       "code": "02",
-      "nameJa": "H3",
+      "nameJa": "夜光ピンクバック",
       "name": "H3",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": true,
       "weightsG": [
         18,
         28,
         40
       ],
-      "jan": [],
+      "jan": [
+        "4940764112471",
+        "4940764112495",
+        "4940764112518"
+      ],
       "image": "/images/jigs/yo-zuri/hpb-blanka-super-luminous/002.webp",
       "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698051026fuiFQS0bGjDVdrke.png"
     }
   ],
   "images": {
     "main": "/images/jigs/yo-zuri/hpb-blanka-super-luminous/001.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/yo-zuri/hpb-blanka-super-luminous/p00.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -83,15 +98,15 @@
     "importIds": [
       "import-20261102-yo-zuri-dbb44322dcfa"
     ],
-    "reader": "yo-zuri",
+    "reader": "duel-ficha",
     "url": "https://www.duel.co.jp/products/detail.php?pid=304",
-    "fetchedAt": "2026-11-06",
+    "fetchedAt": "2026-11-11",
     "reviewedAt": "2026-11-06"
   },
   "discontinued": false,
   "features": [],
   "description": {
-    "ja": "",
-    "pt": ""
+    "ja": "光が強く、長時間発光する 実績のナイトバージョン ハイスピードショートジャークによる バーチカルジギングや、潮流の早いエリアで活躍する ブランカをハイパーブライトコーティング。 暗闇でも淡く光を放つハイパーブライト仕様",
+    "pt": "Brilha forte e por muito tempo: a versão noturna consagrada do Blanka. Para jigging vertical com short jerks rápidos e áreas de corrente forte, o Blanka recebe o revestimento Hyper Bright e emite um brilho suave mesmo no escuro."
   }
 }

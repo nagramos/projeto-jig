@@ -3,7 +3,7 @@
   "slug": "blanka",
   "manufacturer": "yo-zuri",
   "name": "BLANKA",
-  "nameJa": null,
+  "nameJa": "ブランカ（ジグ）",
   "series": null,
   "category": "metal-jig",
   "status": "reviewed",
@@ -12,129 +12,146 @@
       "weightG": 18,
       "lengthMm": 50,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "hook": "#8"
     },
     {
       "weightG": 28,
       "lengthMm": 65,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "hook": "#4"
     },
     {
       "weightG": 40,
       "lengthMm": 75,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "hook": "#2"
     }
   ],
   "variants": [],
   "colors": [
     {
-      "code": "02",
-      "nameJa": "C2",
+      "code": "01",
+      "nameJa": "ブルーバック",
       "name": "C2",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": false,
       "weightsG": [
-        18,
-        28,
-        40
+        28
       ],
-      "jan": [],
-      "image": "/images/jigs/yo-zuri/blanka/002.webp",
+      "jan": [
+        "4940764081074"
+      ],
+      "image": "/images/jigs/yo-zuri/blanka/001.webp",
       "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698049065cYSeFVZkyUrTqstB.png"
     },
     {
-      "code": "03",
-      "nameJa": "C3",
+      "code": "02",
+      "nameJa": "ピンクバック",
       "name": "C3",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": false,
       "weightsG": [
-        18,
         28,
         40
       ],
-      "jan": [],
-      "image": "/images/jigs/yo-zuri/blanka/003.webp",
+      "jan": [
+        "4940764081081",
+        "4940764081142"
+      ],
+      "image": "/images/jigs/yo-zuri/blanka/002.webp",
       "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698049069fYARMGJTzcpPrvtu.png"
     },
     {
-      "code": "04",
-      "nameJa": "C5",
+      "code": "03",
+      "nameJa": "レッドヘッド",
       "name": "C5",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": false,
       "weightsG": [
         18,
-        28,
-        40
+        28
       ],
-      "jan": [],
-      "image": "/images/jigs/yo-zuri/blanka/004.webp",
+      "jan": [
+        "4940764081043",
+        "4940764081104"
+      ],
+      "image": "/images/jigs/yo-zuri/blanka/003.webp",
       "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698049073K2536ZWk8tFXnMwS.png"
     },
     {
-      "code": "05",
-      "nameJa": "CLIW",
+      "code": "04",
+      "nameJa": "チャートイワシ",
       "name": "CLIW",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": false,
       "weightsG": [
-        18,
-        28,
-        40
+        18
       ],
-      "jan": [],
-      "image": "/images/jigs/yo-zuri/blanka/005.webp",
+      "jan": [
+        "4940764209720"
+      ],
+      "image": "/images/jigs/yo-zuri/blanka/004.webp",
       "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698049077nvc6rJAjZk7QF53w.png"
     },
     {
-      "code": "06",
-      "nameJa": "GR",
+      "code": "05",
+      "nameJa": "アカキン",
       "name": "GR",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": false,
       "weightsG": [
-        18,
-        28,
-        40
+        18
       ],
-      "jan": [],
-      "image": "/images/jigs/yo-zuri/blanka/006.webp",
+      "jan": [
+        "4940764209737"
+      ],
+      "image": "/images/jigs/yo-zuri/blanka/005.webp",
       "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698049080Ky4rG7Um8gj9VPwR.png"
     },
     {
-      "code": "07",
-      "nameJa": "IW",
+      "code": "06",
+      "nameJa": "イワシ",
       "name": "IW",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": false,
       "weightsG": [
-        18,
         28,
         40
       ],
-      "jan": [],
-      "image": "/images/jigs/yo-zuri/blanka/007.webp",
+      "jan": [
+        "4940764209782",
+        "4940764209829"
+      ],
+      "image": "/images/jigs/yo-zuri/blanka/006.webp",
       "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698049083YAy0hxZmbcdDgRq8.png"
     }
   ],
   "images": {
-    "main": "/images/jigs/yo-zuri/blanka/002.webp",
-    "gallery": []
+    "main": "/images/jigs/yo-zuri/blanka/001.webp",
+    "gallery": [
+      "/images/jigs/yo-zuri/blanka/p00.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -151,15 +168,15 @@
     "importIds": [
       "import-20261102-yo-zuri-523f04ae20eb"
     ],
-    "reader": "yo-zuri",
+    "reader": "duel-ficha",
     "url": "https://www.duel.co.jp/products/detail.php?pid=327",
-    "fetchedAt": "2026-11-06",
+    "fetchedAt": "2026-11-11",
     "reviewedAt": "2026-11-06"
   },
   "discontinued": false,
   "features": [],
   "description": {
-    "ja": "",
-    "pt": ""
+    "ja": "青物狙いやタチ魚釣りにも抜群の効果 後部中心に設定されたボディを鮮やかな 反射光を生むクラッシュレーザーシートで武装し、 シャープな操作性と高い集魚力で優れた釣果を生み出す、 本格のバーチカル & スイミングジグです。 高反射ホログラムシート採用",
+    "pt": "Eficaz para peixes de nado (aonímos) e para o peixe-espada. O corpo, com o peso concentrado atrás, é revestido com folha Crash Laser de reflexo vivo, que dá ação precisa e grande poder de atração: um jig vertical e de nado completo. Folha holográfica de alta reflexão."
   }
 }

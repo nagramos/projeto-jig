@@ -574,3 +574,7 @@ html.menu-aberto{overflow:hidden}
 /* Logos claros (brancos) precisam de fundo escuro: logoBg = "dark" */
 .tile.dark,.maker-tile.dark{background:var(--indigo);border-color:var(--indigo)}
 .tile.dark .wm,.maker-tile.dark b{color:#fff}
+
+.feats li .feat-img{display:block;max-width:240px;margin:0 0 8px}
+.feats li .feat-img img{width:100%;height:auto;border-radius:8px;display:block}
+.feats li strong{color:var(--ai)}

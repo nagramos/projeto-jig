@@ -175,7 +175,14 @@ const historicas = jig.historicalImages || [];
       <section style="padding-top:0">
         <div class="sec-head"><div><div class="kicker">Do fabricante <span class="jp">特徴</span></div><h2>Características</h2></div></div>
         {jig.description?.pt && <p class="desc-jig">{jig.description.pt}</p>}
-        {jig.features?.length > 0 && <ul class="feats">{jig.features.map(f => <li>{f.pt || <span class="jp">{f.ja}</span>}</li>)}</ul>}
+        {jig.features?.length > 0 && <ul class="feats">{jig.features.map(f => <li>{f.image && <a href={f.image} target="_blank" rel="noopener" class="feat-img"><img src={f.image} alt={f.title || jig.name} loading="lazy" decoding="async"></a>}{f.title && <strong>{f.title}. </strong>}{f.pt || <span class="jp">{f.ja}</span>}</li>)}</ul>}
+      </section>
+    )}
+
+    {jig.usage?.length > 0 && (
+      <section style="padding-top:0">
+        <div class="sec-head"><div><div class="kicker">Do fabricante <span class="jp">使用イメージ</span></div><h2>Em uso</h2></div></div>
+        <div class="galeria">{jig.usage.map(u => <a href={u.image} target="_blank" rel="noopener"><img src={u.image} alt={`${jig.name} em uso`} loading="lazy" decoding="async"></a>)}</div>
       </section>
     )}
 

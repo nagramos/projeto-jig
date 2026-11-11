@@ -3,7 +3,7 @@
   "slug": "blanka-special-zebra-w-o-hook",
   "manufacturer": "yo-zuri",
   "name": "BLANKA SPECIAL ZEBRA W/O HOOK",
-  "nameJa": null,
+  "nameJa": "ブランカ タチ魚SP™ ゼブラ",
   "series": null,
   "category": "metal-jig",
   "status": "reviewed",
@@ -12,43 +12,49 @@
       "weightG": 80,
       "lengthMm": 95,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "type": "シンキング"
     },
     {
       "weightG": 100,
       "lengthMm": 110,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "type": "シンキング"
     },
     {
       "weightG": 125,
       "lengthMm": 115,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "type": "シンキング"
     },
     {
       "weightG": 150,
       "lengthMm": 125,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "type": "シンキング"
     },
     {
       "weightG": 200,
       "lengthMm": 135,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": null,
+      "type": "シンキング"
     }
   ],
   "variants": [],
   "colors": [
     {
       "code": "01",
-      "nameJa": "ZGR",
+      "nameJa": "ゼブラゴールドレッド",
       "name": "ZGR",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": false,
       "weightsG": [
         80,
         100,
@@ -56,18 +62,25 @@
         150,
         200
       ],
-      "jan": [],
+      "jan": [
+        "4940764473756",
+        "4940764473794",
+        "4940764473831",
+        "4940764473879",
+        "4940764489375"
+      ],
       "image": "/images/jigs/yo-zuri/blanka-special-zebra-w-o-hook/001.webp",
       "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698046570i7fsBEZwmb9UXMFP.png"
     },
     {
       "code": "02",
-      "nameJa": "ZLDP",
+      "nameJa": "ゼブラグローダークパープル",
       "name": "ZLDP",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": true,
       "weightsG": [
         80,
         100,
@@ -75,18 +88,25 @@
         150,
         200
       ],
-      "jan": [],
+      "jan": [
+        "4940764473763",
+        "4940764473800",
+        "4940764473848",
+        "4940764473886",
+        "4940764489382"
+      ],
       "image": "/images/jigs/yo-zuri/blanka-special-zebra-w-o-hook/002.webp",
       "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698046574ayVNQCFXvpK91qrU.png"
     },
     {
       "code": "03",
-      "nameJa": "ZLP",
+      "nameJa": "ゼブラグローピンク",
       "name": "ZLP",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": true,
       "weightsG": [
         80,
         100,
@@ -94,18 +114,25 @@
         150,
         200
       ],
-      "jan": [],
+      "jan": [
+        "4940764473770",
+        "4940764473817",
+        "4940764473855",
+        "4940764473893",
+        "4940764489399"
+      ],
       "image": "/images/jigs/yo-zuri/blanka-special-zebra-w-o-hook/003.webp",
       "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload16980465778Uehj5Y3v1tEuTD0.png"
     },
     {
       "code": "04",
-      "nameJa": "ZLS",
+      "nameJa": "ゼブラグローシルバー",
       "name": "ZLS",
       "nameReviewed": false,
       "family": null,
       "familyJa": null,
       "isNew": false,
+      "glow": true,
       "weightsG": [
         80,
         100,
@@ -113,14 +140,22 @@
         150,
         200
       ],
-      "jan": [],
+      "jan": [
+        "4940764473787",
+        "4940764473824",
+        "4940764473862",
+        "4940764473909",
+        "4940764489405"
+      ],
       "image": "/images/jigs/yo-zuri/blanka-special-zebra-w-o-hook/004.webp",
       "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1698046582sPxR3Uy4ig8QATuG.png"
     }
   ],
   "images": {
     "main": "/images/jigs/yo-zuri/blanka-special-zebra-w-o-hook/001.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/yo-zuri/blanka-special-zebra-w-o-hook/p00.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -137,15 +172,15 @@
     "importIds": [
       "import-20261102-yo-zuri-d68b5d13cebd"
     ],
-    "reader": "yo-zuri",
+    "reader": "duel-ficha",
     "url": "https://www.duel.co.jp/products/detail.php?pid=326",
-    "fetchedAt": "2026-11-06",
+    "fetchedAt": "2026-11-11",
     "reviewedAt": "2026-11-06"
   },
   "discontinued": false,
   "features": [],
   "description": {
-    "ja": "",
-    "pt": ""
+    "ja": "実績の高いカラーにゼブラ模様採用!! タチウオ専用のハイアピールジグ メリハリのあるゼブラ模様が大型タチ魚の狩猟本能を刺激 アタリカラーが刻々と変化するタチ魚釣りで実績のカラーをラインナップ ブランカのパーフェクトなアクションはそのままに、 ゼブラカラーでアピール増強 ※ フックはつきません。別売りのフックをご使用ください。",
+    "pt": "Padrão zebra nas cores de maior resultado: jig de alto apelo feito para peixe-espada. O contraste do zebra estimula o instinto de caça de peixes-espada grandes. Mantém a ação perfeita do Blanka e reforça o apelo com o zebra. Não vem com anzóis: use anzóis vendidos à parte."
   }
 }

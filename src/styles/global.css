@@ -562,3 +562,9 @@ html.menu-aberto{overflow:hidden}
 .pais-info a{color:var(--shu);font-weight:700}
 .pais-info button{border:0;background:none;color:var(--indigo);font:600 14px var(--fb);text-decoration:underline;padding:6px 2px}
 .brand[hidden]{display:none}
+.pais-linha{display:flex;align-items:center;gap:10px}
+.pais-linha .rolavel{flex:1;min-width:0}
+.pais-todos{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border:2px solid var(--shu);border-radius:999px;background:var(--shu);color:#fff;font:700 14px var(--fb);white-space:nowrap}
+.pais-todos b{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:rgba(255,255,255,.22);font-size:12px}
+.pais-todos:hover,.pais-todos[aria-expanded=true]{background:#b9371f;border-color:#b9371f}
+@media (max-width:480px){.pais-todos{padding:0 14px}}

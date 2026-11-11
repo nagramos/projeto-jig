@@ -72,10 +72,12 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
         {fabricantes.map(f => <BrandTile fab={f} />)}
       </div>
       <div class="pais" id="pais">
-        <h2>Escolha pelo país da marca</h2>
-        <div class="faixas rolavel" id="pais-chips">
-          {topPaises.map(p => <button type="button" class="faixa chip" data-pais={p.code} aria-pressed="false">{p.nome} <small>{p.marcas}</small></button>)}
-          {paises.length > topPaises.length && <button type="button" class="faixa chip mais" id="pais-abrir" aria-expanded="false" aria-controls="pais-painel">Todos os países <small>{paises.length}</small> ▾</button>}
+        <h2>Escolha por país</h2>
+        <div class="pais-linha">
+          <div class="faixas rolavel" id="pais-chips">
+            {topPaises.map(p => <button type="button" class="faixa chip" data-pais={p.code} aria-pressed="false">{p.nome} <small>{p.marcas}</small></button>)}
+          </div>
+          {paises.length > topPaises.length && <button type="button" class="pais-todos" id="pais-abrir" aria-expanded="false" aria-controls="pais-painel">Todos os países <b>{paises.length}</b></button>}
         </div>
         <div class="pais-painel" id="pais-painel" hidden>
           <input class="input" id="pais-busca" type="search" placeholder="Buscar país…" aria-label="Buscar país">

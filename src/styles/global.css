@@ -535,4 +535,30 @@ html.menu-aberto{overflow:hidden}
 
 /* País de origem da marca (discreto; não é país de fabricação) */
 .maker-hero .origem{margin-top:6px;font:600 12px var(--fb);letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.72)}
-.origem-marca{margin-top:6px;font:500 13px var(--fb);color:var(--muted)}
+
+
+/* Selo "marca de origem" (ficha do jig e página do fabricante) */
+.origem-pill{display:inline-flex;align-items:center;gap:7px;margin-top:8px;padding:5px 12px 5px 10px;border:1px solid var(--line);border-radius:999px;background:var(--white);font:500 12.5px var(--fb);color:var(--muted);text-decoration:none;width:fit-content}
+.origem-pill b{color:var(--indigo);font-weight:700}
+.origem-pill i{width:8px;height:8px;border-radius:50%;background:var(--shu)}
+.origem-pill:hover{border-color:var(--indigo)}
+.origem-pill.claro{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:rgba(255,255,255,.8)}
+.origem-pill.claro b{color:#fff}
+/* Filtro por país na home */
+.pais{padding:2px 0 8px}
+.pais h2{margin:0;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:6px 0 10px}
+.chip small{margin-left:6px;color:var(--muted);font-weight:500}
+.chip[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.chip[aria-pressed=true] small{color:rgba(255,255,255,.75)}
+.pais-painel{margin-top:10px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.pais-painel .input{width:100%;margin-bottom:10px}
+.pais-grupo h3{margin:10px 0 6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.pais-lista{display:flex;flex-wrap:wrap;gap:8px}
+.chip-p{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--white);font:600 14px var(--fb);color:var(--indigo)}
+.chip-p small{margin-left:6px;color:var(--muted);font-weight:500}
+.chip-p.on{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.chip-p.on small{color:rgba(255,255,255,.75)}
+.pais-info{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.pais-info a{color:var(--shu);font-weight:700}
+.pais-info button{border:0;background:none;color:var(--indigo);font:600 14px var(--fb);text-decoration:underline;padding:6px 2px}
+.brand[hidden]{display:none}

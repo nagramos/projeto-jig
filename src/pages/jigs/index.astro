@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import JigCard from '../../components/JigCard.astro';
-import { jigs, fabricantes, FAIXAS } from '../../lib/dados.js';
+import { jigs, fabricantes, FAIXAS, paises } from '../../lib/dados.js';
 ---
 <Base title="Catálogo de jigs" ativo="jigs">
   <div class="page-head" slot="head">
@@ -16,6 +16,10 @@ import { jigs, fabricantes, FAIXAS } from '../../lib/dados.js';
         <select name="fabricante" aria-label="Fabricante">
           <option value="">Todos os fabricantes</option>
           {fabricantes.map(f => <option value={f.id}>{f.name} ({f.jigs.length})</option>)}
+        </select>
+        <select name="pais" aria-label="País da marca">
+          <option value="">Todos os países</option>
+          {paises.map(p => <option value={p.code}>{p.nome} ({p.jigs})</option>)}
         </select>
         <select name="peso" aria-label="Faixa de peso">
           <option value="">Todos os pesos</option>
@@ -38,15 +42,17 @@ import { jigs, fabricantes, FAIXAS } from '../../lib/dados.js';
   const contagem = document.getElementById('contagem');
   const nada = document.getElementById('nada');
   const params = new URLSearchParams(location.search);
-  for (const k of ['fabricante', 'peso', 'q']) if (params.get(k)) form.elements[k].value = params.get(k);
+  for (const k of ['fabricante', 'pais', 'peso', 'q']) if (params.get(k)) form.elements[k].value = params.get(k);
 
   function aplicar() {
     const fab = form.elements.fabricante.value;
+    const pais = form.elements.pais.value;
     const peso = form.elements.peso.value;
     const q = form.elements.q.value.trim().toLowerCase();
     let n = 0;
     for (const c of cards) {
       const ok = (!fab || c.dataset.fab === fab)
+        && (!pais || c.dataset.pais === pais)
         && (!peso || c.dataset.faixas.split(' ').includes(peso))
         && (!q || c.dataset.busca.includes(q));
       c.hidden = !ok;
@@ -55,7 +61,7 @@ import { jigs, fabricantes, FAIXAS } from '../../lib/dados.js';
     contagem.textContent = `${n} ${n === 1 ? 'jig' : 'jigs'}`;
     nada.hidden = n > 0;
     const u = new URL(location.href);
-    for (const k of ['fabricante', 'peso', 'q']) form.elements[k].value ? u.searchParams.set(k, form.elements[k].value.trim()) : u.searchParams.delete(k);
+    for (const k of ['fabricante', 'pais', 'peso', 'q']) form.elements[k].value ? u.searchParams.set(k, form.elements[k].value.trim()) : u.searchParams.delete(k);
     history.replaceState(null, '', u);
   }
   form.addEventListener('input', aplicar);

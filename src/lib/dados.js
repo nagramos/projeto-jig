@@ -45,9 +45,18 @@ export const home = Object.values(arquivosHome)[0] || {};
 export const PAISES = { JP: 'Japão', AU: 'Austrália', KR: 'Coreia do Sul', US: 'Estados Unidos', SE: 'Suécia', IT: 'Itália', ES: 'Espanha', MY: 'Malásia', FI: 'Finlândia', CN: 'China', TW: 'Taiwan', NZ: 'Nova Zelândia', ZA: 'África do Sul', BR: 'Brasil',
   TR: 'Turquia', IR: 'Irã', NO: 'Noruega', DK: 'Dinamarca', RU: 'Rússia', FR: 'França', DE: 'Alemanha', GB: 'Reino Unido', PT: 'Portugal', GR: 'Grécia', PL: 'Polônia', CZ: 'República Tcheca', HR: 'Croácia', CA: 'Canadá', MX: 'México', AR: 'Argentina', CL: 'Chile',
   ID: 'Indonésia', PH: 'Filipinas', TH: 'Tailândia', VN: 'Vietnã', SG: 'Singapura', IN: 'Índia', HK: 'Hong Kong', AE: 'Emirados Árabes Unidos', IL: 'Israel', EG: 'Egito', MA: 'Marrocos', NL: 'Países Baixos', BE: 'Bélgica', CH: 'Suíça', AT: 'Áustria', IE: 'Irlanda', UA: 'Ucrânia', HU: 'Hungria', RO: 'Romênia', BG: 'Bulgária', RS: 'Sérvia' };
+/** Continente de cada país (para agrupar o seletor de países). */
+export const CONTINENTES = { JP: 'Ásia', KR: 'Ásia', CN: 'Ásia', TW: 'Ásia', MY: 'Ásia', ID: 'Ásia', PH: 'Ásia', TH: 'Ásia', VN: 'Ásia', SG: 'Ásia', IN: 'Ásia', HK: 'Ásia', TR: 'Ásia', IR: 'Ásia', IL: 'Ásia', AE: 'Ásia',
+  SE: 'Europa', IT: 'Europa', ES: 'Europa', FI: 'Europa', NO: 'Europa', DK: 'Europa', RU: 'Europa', FR: 'Europa', DE: 'Europa', GB: 'Europa', PT: 'Europa', GR: 'Europa', PL: 'Europa', CZ: 'Europa', HR: 'Europa', NL: 'Europa', BE: 'Europa', CH: 'Europa', AT: 'Europa', IE: 'Europa', UA: 'Europa', HU: 'Europa', RO: 'Europa', BG: 'Europa', RS: 'Europa',
+  US: 'Américas', CA: 'Américas', MX: 'Américas', BR: 'Américas', AR: 'Américas', CL: 'Américas', AU: 'Oceania', NZ: 'Oceania', ZA: 'África', EG: 'África', MA: 'África' };
 export const nomePais = codigo => (codigo ? PAISES[codigo] || codigo : '');
 /** "Austrália · AU" */
 export const rotuloPais = codigo => (codigo ? `${nomePais(codigo)} · ${codigo}` : '');
+
+/** Países com marcas cadastradas: [{ code, nome, continente, marcas, jigs }], os com mais marcas primeiro. */
+export const paises = Object.values(Object.groupBy(fabricantes.filter(f => f.country), f => f.country))
+  .map(l => ({ code: l[0].country, nome: nomePais(l[0].country), continente: CONTINENTES[l[0].country] || 'Outros', marcas: l.length, jigs: l.reduce((n, f) => n + f.jigs.length, 0) }))
+  .sort((a, b) => b.marcas - a.marcas || a.nome.localeCompare(b.nome, 'pt'));
 
 export const fabricante = id => fabricantes.find(f => f.id === id);
 export const urlJig = j => `/jigs/${j.manufacturer}/${j.slug}/`;

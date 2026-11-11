@@ -1,0 +1,69 @@
+// Fotos de destaque (e textos) para jigs que estavam sem imagem principal. Fontes: páginas oficiais de cada fabricante.
+// Rodar:  node ferramentas/novos/fotos-destaque.js   (baixa para public/images/jigs/<fab>/<modelo>/, WebP 800 px)
+import fs from 'node:fs';
+import path from 'node:path';
+import sharp from 'sharp';
+import { DATA, PUBLIC, baixar, lerJson, gravarJson, pausa } from '../lib/comum.js';
+
+const web = p => '/' + path.relative(PUBLIC, p).split(path.sep).join('/');
+const baixarImg = async (url, dest) => { if (fs.existsSync(dest)) return true; fs.mkdirSync(path.dirname(dest), { recursive: true });
+  await sharp(await baixar(encodeURI(decodeURI(url)), { binario: true })).resize({ width: 800, height: 800, fit: 'inside', withoutEnlargement: true }).webp({ quality: 82 }).toFile(dest); return true; };
+const GK = 'https://www.gekito.com/wp/wp-content/uploads/';
+const OW = n => [1, 2, 3, 4].map(i => `https://www.owner.co.jp/search/img-p/${n}/0${i}.jpg`);
+const XS = 'https://xesta.jp/wp/wp-content/uploads/';
+
+const FICHAS = [
+  { fab: 'beat', slug: 'both-f-sl', fotos: ['https://beat-jig.com/wp/wp-content/uploads/2024/01/both-f-sl-main.jpg', 'https://beat-jig.com/wp/wp-content/uploads/2024/01/bothfsl.jpg'],
+    pt: 'Semilong da Beat pensado para fazer o peixe atacar pelo tempo de flutuação e pela vibração. Um impacto leve já gera um slide com tempo de flutuação enorme, eficaz em dias difíceis e na pesca de peixe-espada (tachi). O olho longo coloca o jig rápido em posição de slide mesmo com impacto fraco. As asas do Both-F mais grossas e a área de contato com a água mais longa, o olho frontal de formato irregular (que desloca o ponto de entrada da força) e a estabilidade por inércia e bordas criam o "slow slide", ação nova que os semilongs tradicionais não faziam. Um jerk pequeno percorre pouca distância e o jig trabalha por mais tempo na faixa alvo, o que atrai peixes arredios.' },
+  { fab: 'jazz', slug: 'bakucho-jig-type-hirahira', fotos: ['https://www.jazz-lure.com/wp-content/uploads/2015/07/main2.jpg', 'https://www.jazz-lure.com/wp-content/uploads/2015/07/CIMG0893_s.jpg', 'https://www.jazz-lure.com/wp-content/uploads/2015/07/main3.jpg'], coresJazz: true,
+    pt: 'O tipo "Hirahira" (ondulante) faz flash e balança ao cair, chamando a atenção do peixe. Ideal para surf e águas rasas. De 10 a 50 g, em 14 cores; preço de ¥650 a ¥800 (sem imposto).' },
+  { fab: 'sammys', slug: 'charenka', fotos: [], pt: 'Jig offshore desenvolvido para quando a correnteza é forte, ou para reduzir o efeito dela; indicado também quando a isca natural é fina. Com o centro de gravidade deslocado para trás, chega rápido à profundidade desejada. Longo e fino, atende de jerks rápidos a lentos: boa opção para a temporada de marés rápidas. 230 g (códigos CH230-001 a 003).' },
+  { fab: 'sammys', slug: 'deep-stream', fotos: [], pt: 'Isca anterior ao Surf-trip 40 g, que deu origem à Sammys. Foi feita primeiro em chumbo macio como protótipo e moldada em muitos testes de pesca até chegar à curva em S ideal, como a de uma colher. Relançada em 2013, nos 10 anos da marca. Tem o maior alcance e o maior apelo da Sammys, com vento contra ou lateral; não sobe com vento de lado e mantém a profundidade, então funciona até com vento forte. 40 g, 7 cores (DS40-001 a 007); desenho registrado nº 1513695.' },
+  { fab: 'sammys', slug: 'flow', fotos: [], pt: 'Feito para o buri (olhete) e outros peixes de cardume em Hokkaido, onde o aquecimento a partir de 2000 trouxe espécies novas. Começou com balanço frontal, mas era "especial demais" e virou o balanço central atual. Cabeça achatada e corpo assimétrico, quase de balanço central, atrai em todas as direções. Tem pouca resistência na recolhida, então dá para trabalhar por muito tempo: serve para one-pitch, long jerk e qualquer ação, um jig offshore versátil. 170 e 210 g (FL170-001 a 011 e FL210-001 a 011).' },
+  { fab: 'sammys', slug: 'mosa', fotos: [], pt: 'Jig híbrido inspirado no "shakuri-bō", apetrecho tradicional de pesca de Hokkaido. A fabricante informa que a produção está parada (resta pouco estoque). Por ser híbrido, um impacto forte pode trincar a junção.' },
+  { fab: 'xesta', slug: 'runway-turbo-sls-tuned', fotos: [XS + '2020/02/runwayturblsls_img1.jpg', XS + '2020/02/runwayturblsls_img3.jpg', XS + '2020/02/runwayturblsls_img2.jpg'],
+    coresXesta: [[39, 'KBPS', 'ケイムラブルピン'], [58, 'SHL', 'シラスグローベリー'], [59, 'SAB', 'コサバ'], [70, 'SE', 'セグロ'], [118, 'KBNG', 'キビナゴ'], [123, 'RGDCCIW', 'ド派手アカキン'], [124, 'BPGCCIW', 'ド派手イワシ', 'bgdcciw'], [125, 'CHIW', 'チャートイワシ'], [126, 'KHDPT', 'コハダブルピン']],
+    pt: 'Turbo ajustado para Super Light Shore Jigging (SLS). O gancho traseiro virou triplo para fisgar com segurança peixes migratórios pequenos e médios que perseguem a isca em recolhida rápida, mesmo com equipamento leve. Nova opção para o SLS. Preços (sem imposto): 15 g ¥860, 20 g ¥890, 30 g ¥930.' },
+  { fab: 'xesta', slug: 'slow-emotion-flare-slim-long', fotos: [XS + '2023/03/slowemotionflareslimlong.jpg', XS + '2023/03/209-1.jpg'],
+    corFoto: { 116: '116-2', 51: '51-2', 189: '189', 190: '190-1', 192: '192' },
+    pt: 'Edição especial com menos resistência na recolhida que o Flare Slim comum: depois do jerk, desliza sozinho por mais tempo. Pensado para kampachi, hiramasa e águas profundas. No high pitch atrai uma área ampla e, no slow pitch, garante um bom intervalo entre o jerk e a queda para trabalhar uma faixa constante. As 6 cores de resultado cobrem várias situações.' },
+  { fab: 'owner-cultiva', slug: 'gekito-jig-laidback', fotos: OW(32220), pt: 'Conceito "Natural Move", de movimento contido: queda horizontal ondulante de baixa estimulação, boa para peixes escolados em áreas muito pescadas, e sensibilidade à pressão da maré. A cabeça recebe a maré (nariz cortado para limitar o slide, dimples leves) e o "back slide slicer" da cauda faz, a cada algumas quedas, um deslize para trás que recoloca o jig na posição horizontal. Face redonda, peso frontal que compensa a pressão da água sobre o leader e a linha, dorso sem arestas. Leva a "Tough Bone" e o olho totalmente centralizado. 50 g, 17 cores.' },
+  { fab: 'owner-cultiva', slug: 'gekito-jig-level', fotos: [GK + '2015/08/gjl_18.jpg', GK + '2015/08/gjl_act.jpg', GK + '2015/08/gjl_f.jpg', GK + '2015/08/gjl_s.jpg', GK + '2015/08/gjl_hoka1.jpg'],
+    pt: 'O Level busca a queda horizontal com pausa ("tame"), mostrando seu valor na operação lenta. Em offshore já existem jigs lentos que tiram peixes que antes não mordiam; faltava algo assim para o shore. Mas o Gekito é um jig para lançar, não para deixar cair: precisa aguentar campo duro, ser resistente, ter alcance e ser leve. Na pesca de costa tudo fica mais abafado (toque no fundo, controle, peixe se aproximando), por isso o Level é um jig de peso frontal, de queda horizontal e com pausa, que abre um mundo novo para quem quer refinar a operação. Hologramas e tons podem mudar sem aviso.' },
+  { fab: 'owner-cultiva', slug: 'gekito-jig-strike', fotos: [GK + '2018/04/gjs_31.jpg', GK + '2018/04/gjs_col1.jpg', GK + '2018/04/gjs_act.jpg', GK + '2018/04/gjs_pac.jpg', GK + '2018/04/gjs_img01.jpg'],
+    pt: 'Jig longo para interceptar grandes peixes pelágicos (aomono). 1) Chapa de aço inox "Tough Bone" interna contra deformação (não é arame). 2) Pintura resistente a impacto: amassa só onde bate na pedra. 3) Transição suave de slide para flutuação e queda horizontal: o peixe grande o "vê" menos e morde mais. 4) Bordas arredondadas, sem "slice" na queda: é a queda mais rápida da série; o de 150 g em correnteza forte cai como se tivesse 30 g a mais. 5) Alcance herdado da série Gekito, com postura de voo incomparável entre jigs longos. Hologramas e tons podem mudar sem aviso.' },
+  { fab: 'owner-cultiva', slug: 'nagejiro', fotos: OW(31993), pt: 'Da linha "Nagewaza" para light shore jigging, com o DNA do Gekito: Nagejiro 20 g. 1) Forma super compacta, eficaz quando a isca natural é pequena. 2) Ação contida no jerk: não assusta em pesqueiros cheios. 3) Queda horizontal sempre, ganhando tempo de flutuação. 4) Anzol afiadíssimo, o Nagewaza Hook #2 vai de série. Herda do Gekito o alcance, a pintura resistente a impacto e a ação curva. 60 mm, ¥880, 26 cores.' },
+  { fab: 'owner-cultiva', slug: 'nagewaza-jig', fotos: OW(31974), pt: 'Quanto mais leve o jig, mais o equilíbrio com o anzol e a pressão da água decidem a pescaria. O Nagewaza aplica o DNA do Gekito em todo o ajuste, levando quem quer dominar o shore jigging ao primeiro peixe pelo caminho mais curto, e agrada também a especialistas em light. Herda do Gekito o alcance, a pintura resistente a impacto e a ação curva. 15 g, 77 mm, ¥880, 22 cores.' },
+  { fab: 'talisman-lures', slug: 'cast', fotos: ['https://www.talismanlures.it/wp-content/uploads/2016/06/IMG_20180903_085902-scaled.jpg'] },
+  { fab: 'tanajig', slug: 'aiya-long-kuroshio-limited', fotos: ['https://tanajig.co.jp/manasys/wp-content/uploads/Photoroom_20240927_123703.jpeg', 'https://tanajig.co.jp/manasys/wp-content/uploads/Photoroom_20240927_121821.jpeg', 'https://tanajig.co.jp/manasys/wp-content/uploads/Photoroom_20240927_121655.jpeg'],
+    pt: 'Especificação definitiva para tonjigging (pesca de atum com jig): quando a corrente da Kuroshio está rápida, o vento empurra o barco ou a reação aparece sob o casco, é difícil acertar a profundidade a tempo. O Aiya Long Kuroshio Limited usa o corpo do Aiya Long de 240 g com pesos de 320 e 380 g, e o corpo do de 280 g com 450 e 550 g. Tem três faces holográficas (apelo máximo na queda), bastante keimura (UV) e glow, e fio passante de 1,6 mm de série: ótimo para carretilha elétrica e PE grosso.' },
+  { fab: 'tanajig', slug: 'tg-aiya-custom', fotos: ['https://tanajig.co.jp/manasys/wp-content/uploads/Photoroom_20240510_121755.jpeg'],
+    pt: 'Primeiro jig 100% tungstênio da Tanajig: o TG Aiya Custom é um jig com blade versátil, para SLJ, light jigging e casting. Nos testes pegou buri, sawara, pargo, isaki e peixes de pedra. Olho no ventre com duplo anzol reforçado de série. Separar blade e anzol deixa a ação da blade mais limpa e a silhueta menor. Dá para tirar a blade e usar como jig comum, ou prender a blade no olho do ventre para imitar isca enfraquecida.' },
+  { fab: 'uroco', slug: 'short-hiroto-models-10th', fotos: ['https://urocolure.com/wp-content/uploads/2026/03/SHORT-HIROTO-10TH-01.jpg'] },
+  { fab: 'sea-falcon-bluing-hearts', slug: 'z-slow-tg', fotos: ['https://makeshop-multi-images.akamaized.net/SeaFalcon/itemimages/000000000047_eOoP6VH.jpg', 'https://makeshop-multi-images.akamaized.net/SeaFalcon/shopimages/47/00/2_000000000047.jpg'], comprimentos: { 5: 24, 7: 27, 10: 31 },
+    pt: 'O menor jig de tungstênio da Sea Falcon. Feito de tungstênio, tem microssilhueta e distribuição de peso para alcance extremo. Responde bem ao trabalho de vara: recolhida simples, lift & fall ou ações extras. Vem com assist hook. 5 g (24 mm), 7 g (27 mm) e 10 g (31 mm). Preços da loja: ¥1.078, ¥1.133 e ¥1.188 (a página mostra "esgotado").' },
+  { fab: 'pregio', slug: 'razor', fotos: [1, 2, 3].map(i => `https://www.pregio.com.gr/prd_images/RAZOR10-100-${i}.jpg`) },
+  { fab: 'pregio', slug: 'real-slow', fotos: [1, 2, 3, 4].map(i => `https://www.pregio.com.gr/prd_images/REAL-SLOW-${i}.jpg`) },
+];
+
+for (const F of FICHAS) {
+  const a = path.join(DATA, 'jigs', F.fab, F.slug + '.json'); const j = lerJson(a); const pasta = path.join(PUBLIC, 'images/jigs', F.fab, F.slug);
+  const gal = [];
+  for (const [i, u] of F.fotos.entries()) { const d = path.join(pasta, `g${String(i + 1).padStart(2, '0')}.webp`); try { await baixarImg(u, d); gal.push(web(d)); } catch (e) { console.log(`   ! ${F.fab}/${F.slug} ${u}: ${e.message}`); } await pausa(150); }
+  if (gal.length) j.images = { main: gal[0], gallery: gal };
+  if (F.pt) j.description = { ...(j.description || {}), pt: F.pt };
+  if (F.comprimentos) for (const s of j.sizes) if (F.comprimentos[s.weightG]) s.lengthMm = F.comprimentos[s.weightG];
+  if (F.corFoto) for (const c of j.colors) { const n = F.corFoto[c.code]; if (!n) continue; const d = path.join(pasta, `${String(c.code).padStart(3, '0')}.webp`);
+    try { await baixarImg(`${XS}2023/03/${n}.jpg`, d); c.image = web(d); c.sourceImage = `${XS}2023/03/${n}.jpg`; } catch (e) { console.log(`   ! cor ${c.code}: ${e.message}`); } }
+  const pesos = j.sizes.map(s => s.weightG);
+  if (F.coresXesta) { j.colors = []; for (const [n, ab, ja, arq] of F.coresXesta) { const fn = `rts_${n}_${arq || ab.toLowerCase()}.jpg`; const d = path.join(pasta, `${String(n).padStart(3, '0')}.webp`); let image = null;
+    try { await baixarImg(`${XS}2021/11/${fn}`, d); image = web(d); } catch (e) { console.log(`   ! cor ${n}: ${e.message}`); }
+    j.colors.push({ code: String(n), nameJa: ja, name: ab, nameReviewed: false, tags: [], isNew: false, weightsG: pesos, image, sourceImage: `${XS}2021/11/${fn}`, jan: [] }); } }
+  if (F.coresJazz) { const h = await baixar(j.links.manufacturer); const vistos = new Set(); j.colors = [];
+    for (const m of h.matchAll(/src=["']([^"']*ひらひら[^"']*?)-109x109\.jpg["']/g)) { const base = m[1]; const nome = decodeURIComponent(base.split('/').pop()).replace(/^ひらひら[　 ]+/, ''); if (vistos.has(nome)) continue; vistos.add(nome);
+      const mm = nome.match(/^(\d+)(.+)$/); if (!mm) continue; const d = path.join(pasta, `${mm[1]}.webp`); let image = null;
+      try { await baixarImg(base + '.jpg', d); image = web(d); } catch (e) { console.log(`   ! cor ${mm[1]}: ${e.message}`); }
+      j.colors.push({ code: mm[1], nameJa: mm[2], name: mm[2], nameReviewed: false, tags: [], isNew: false, weightsG: pesos, image, sourceImage: base + '.jpg', jan: [] }); await pausa(120); } }
+  gravarJson(a, j);
+  console.log(`✓ ${F.fab}/${F.slug}: ${gal.length} fotos${F.coresJazz || F.coresXesta || F.corFoto ? `, ${j.colors.filter(c => c.image).length}/${j.colors.length} cores com foto` : ''}`);
+}

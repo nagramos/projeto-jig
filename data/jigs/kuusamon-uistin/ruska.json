@@ -1,0 +1,123 @@
+{
+  "id": "kuusamon-uistin/ruska",
+  "slug": "ruska",
+  "manufacturer": "kuusamon-uistin",
+  "name": "Ruska",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 6,
+      "lengthMm": 55,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 9,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 20,
+      "lengthMm": 90,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [],
+  "features": [],
+  "description": {
+    "ja": "",
+    "en": "",
+    "pt": "Ruska: 6, 9, 20 g. Dados e foto da Kuusamon Uistin; as cores não foram cadastradas. Comprimentos conforme o nome da página."
+  },
+  "images": {
+    "main": "/images/jigs/kuusamon-uistin/ruska/g01.webp",
+    "gallery": [
+      "/images/jigs/kuusamon-uistin/ruska/g01.webp",
+      "/images/jigs/kuusamon-uistin/ruska/g02.webp",
+      "/images/jigs/kuusamon-uistin/ruska/g03.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://kuusamonuistin.fi/en/collections/pystypilkit/products/ruska-55-mm-6-g",
+    "additional": [
+      "https://kuusamonuistin.fi/en/collections/pystypilkit/products/ruska-55-mm-6-g",
+      "https://kuusamonuistin.fi/en/collections/pystypilkit/products/ruska-70-mm-9-g",
+      "https://kuusamonuistin.fi/en/collections/pystypilkit/products/ruska-90-mm-20-g"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-11",
+  "source": {
+    "reader": "novos/kuusamon-uistin",
+    "url": "https://kuusamonuistin.fi/en/collections/pystypilkit/products/ruska-55-mm-6-g",
+    "fetchedAt": "2026-11-11",
+    "reviewedAt": null
+  },
+  "versions": [
+    {
+      "id": "6g",
+      "name": "6 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/kuusamon-uistin/ruska/g01.webp",
+      "sourceImage": "https://kuusamonuistin.fi/cdn/shop/files/120266504_6417635058612_Ruska_55_6_Puna_FR_B-HT_UV.png?v=1770892546",
+      "url": "https://kuusamonuistin.fi/en/collections/pystypilkit/products/ruska-55-mm-6-g",
+      "sizes": [
+        {
+          "weightG": 6,
+          "lengthMm": 55,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    },
+    {
+      "id": "9g",
+      "name": "9 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/kuusamon-uistin/ruska/g02.webp",
+      "sourceImage": "https://kuusamonuistin.fi/cdn/shop/files/RUSKA_70_mm_9_g_0004_120265505_6417635058148_Ruska_70_9_Sinipinkki-HT_UV_SINIPINKKI.jpg?v=1770892565",
+      "url": "https://kuusamonuistin.fi/en/collections/pystypilkit/products/ruska-70-mm-9-g",
+      "sizes": [
+        {
+          "weightG": 9,
+          "lengthMm": 70,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    },
+    {
+      "id": "20g",
+      "name": "20 g",
+      "nameJa": null,
+      "isNew": false,
+      "image": "/images/jigs/kuusamon-uistin/ruska/g03.webp",
+      "sourceImage": "https://kuusamonuistin.fi/cdn/shop/files/120264503_6417635058551_Ruska_90_20_Papukaija_GR_FYe_FR_B-HT_UV_ff61503b-17a3-401a-815b-8cb225639ba6.png?v=1770892507",
+      "url": "https://kuusamonuistin.fi/en/collections/pystypilkit/products/ruska-90-mm-20-g",
+      "sizes": [
+        {
+          "weightG": 20,
+          "lengthMm": 90,
+          "widthMm": null,
+          "priceJpy": null
+        }
+      ],
+      "colors": []
+    }
+  ]
+}

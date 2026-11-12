@@ -16,3 +16,16 @@ await gravarModelo({ fab: 'kenzi', slug: 'salsa', name: 'Salsa Metal Jig', url: 
   j.images.main = j.images.gallery[0]; j.images.gallery = [];
   j.description = { ja: '', en: 'KENZI SALSA METAL JIG. Detailed specifications can be seen in the picture. Ready stock.', pt: 'Metal jig da Kenzi com corpo prateado de escamas e barriga luminosa (G.I.D, fosforescente), que brilha no escuro. Cadastrado só em 60 g; a linha tem também 80 e 100 g, não cadastrados. 5 cores (SS1 a SS5). A página do fabricante não informa o comprimento (as especificações estão em imagem).' };
   gravarJson(a, j); }
+
+// Sardine Metal Jig: 20, 40 e 60 g (a linha tem 80, 100 e 150 g, não cadastrados). 5 cores JC1 a JC5 (nomes da loja, em indonésio: silver, hijau = verde, pink, biru = azul, merah = vermelho).
+{
+  const S = path.join(RAIZ, 'ferramentas/brutos/kenzi/sardine') + '/';
+  const NOMES = ['Silver', 'Green (hijau)', 'Pink', 'Blue (biru)', 'Red (merah)'];
+  await gravarModelo({ fab: 'kenzi', slug: 'sardine', name: 'Sardine Metal Jig', url: 'https://kenzifishing.com/products/metal-jig-kenzi-sardine-20gr-40gr-60gr-80gr-100gr-150gr-umpan-pancing', urls: [],
+    sizes: [{ weightG: 20 }, { weightG: 40 }, { weightG: 60 }], colors: NOMES.map((name, i) => ({ code: `JC${i + 1}`, name, nameJa: null, weightsG: [20, 40, 60], image: S + `jc${i + 1}.png` })),
+    galeria: [S + 'principal.png'], description: '', features: [] });
+  const a = path.join(DATA, 'jigs', 'kenzi', 'sardine.json'); const j = lerJson(a);
+  j.images.main = j.images.gallery[0]; j.images.gallery = [];
+  j.description = { ja: '', en: 'KENZI SARDINE METAL JIG. Detailed specifications can be seen in the picture. Ready stock.', pt: 'Metal jig da Kenzi com listras luminosas (G.I.D, fosforescente) que brilham no escuro e acabamento holográfico. Cadastrado em 20, 40 e 60 g; a linha tem também 80, 100 e 150 g, não cadastrados. 5 cores (JC1 a JC5). A página do fabricante não informa o comprimento (as especificações estão em imagem).' };
+  gravarJson(a, j);
+}

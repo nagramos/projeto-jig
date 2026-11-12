@@ -29,3 +29,16 @@ await gravarModelo({ fab: 'kenzi', slug: 'salsa', name: 'Salsa Metal Jig', url: 
   j.description = { ja: '', en: 'KENZI SARDINE METAL JIG. Detailed specifications can be seen in the picture. Ready stock.', pt: 'Metal jig da Kenzi com listras luminosas (G.I.D, fosforescente) que brilham no escuro e acabamento holográfico. Cadastrado em 20, 40 e 60 g; a linha tem também 80, 100 e 150 g, não cadastrados. 5 cores (JC1 a JC5). A página do fabricante não informa o comprimento (as especificações estão em imagem).' };
   gravarJson(a, j);
 }
+
+// Molly (85 mm, 20,4 g): a loja chama de "Metal Jig", mas a isca é do tipo VIB (vibração: corpo de peixe com nadadeira, olhais no dorso, na barriga e na cauda, com anzóis triplos).
+// VIB normalmente fica de fora do catálogo; entra por pedido do dono, com aviso na descrição. 5 cores MO1 a MO5 recortadas da tabela da página (sem a marca d'água de outra loja).
+{
+  const M = path.join(RAIZ, 'ferramentas/brutos/kenzi/molly') + '/';
+  await gravarModelo({ fab: 'kenzi', slug: 'molly', name: 'Molly', url: 'https://kenzifishing.com/products/kenzi-molly-85mm-20-4gr-metal-jig-umpan-pancing-lure-mancing-tiruan-ikan-air-lau', urls: [],
+    sizes: [{ weightG: 20.4, lengthMm: 85 }], colors: [1, 2, 3, 4, 5].map(k => ({ code: `MO${k}`, name: `MO${k}`, nameJa: null, weightsG: [20.4], image: M + `mo${k}.png` })),
+    galeria: [M + 'principal.png'], description: '', features: [] });
+  const a = path.join(DATA, 'jigs', 'kenzi', 'molly.json'); const j = lerJson(a);
+  j.images.main = j.images.gallery[0]; j.images.gallery = [];
+  j.description = { ja: '', en: 'KENZI MOLLY 85mm 20.4gr Metal Jig - Fishing Lure, Artificial Saltwater & Freshwater Fish Hard Bait.', pt: 'ATENÇÃO: a loja chama de "Metal Jig", mas pelo formato (corpo de peixe com nadadeira dorsal, olhais no dorso, na barriga e na cauda, e anzóis triplos) parece ser uma isca de vibração do tipo VIB. Está no Jigpedia a pedido do dono. 85 mm e 20,4 g, em 5 cores (MO1 a MO5), para água salgada e doce.' };
+  gravarJson(a, j);
+}

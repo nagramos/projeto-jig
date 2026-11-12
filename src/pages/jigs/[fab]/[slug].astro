@@ -33,6 +33,9 @@ const HIST_GRUPOS = [
   { id: 'pagina', nome: 'Páginas de catálogo' },
 ];
 const historicas = jig.historicalImages || [];
+const fonteUrl = jig.source?.url || jig.links?.manufacturer || null;
+const hostFonte = fonteUrl ? new URL(fonteUrl).hostname.replace(/^www\./, '') : '';
+const dataBR = d => (d && /^\d{4}-\d{2}-\d{2}/.test(d)) ? d.slice(0, 10).split('-').reverse().join('/') : 'Não informado';
 ---
 <Base title={`${jig.name} — ${fab.name}`} description={descricao} ativo="jigs">
   <div class="crumbs" slot="head" style="padding:0 0 14px"><a href="/">Início</a> › <a href={urlFab(fab)}>{fab.name}</a> › {jig.name}</div>
@@ -70,6 +73,7 @@ const historicas = jig.historicalImages || [];
           const pv = pesosDe(v);
           const preco = (v.sizes || []).some(s => s.priceJpy);
           const anzol = (v.sizes || []).some(s => s.hooks);
+          const comprimento = (v.sizes || []).some(s => s.lengthMm);
           return (
             <div class="painel-versao" data-v={v.id} hidden={k > 0}>
               {comVersoes && <h2 class="nome-versao">{jig.name} <b>{v.name}</b>{v.nameJa && <span class="jp"> · {v.nameJa}</span>}</h2>}
@@ -81,15 +85,15 @@ const historicas = jig.historicalImages || [];
                     {pv.map(w => <button type="button" data-p={w}>{num(w)} g</button>)}
                   </div>
 
-                  <div class="label">Pesos e medidas</div>
+                  <div class="label">{comprimento || anzol || preco ? 'Pesos e medidas' : 'Pesos'}</div>
                   <div class="tabela-rolar">
                     <table class="medidas">
-                      <thead><tr><th>Peso</th><th>Comprimento</th>{anzol && <th>Anzóis</th>}{preco && <th>Preço (sem imposto)</th>}</tr></thead>
+                      <thead><tr><th>Peso</th>{comprimento && <th>Comprimento</th>}{anzol && <th>Anzóis</th>}{preco && <th>Preço (sem imposto)</th>}</tr></thead>
                       <tbody>
                         {v.sizes.map(s => (
                           <tr>
                             <td>{num(s.weightG)} g</td>
-                            {s.lengthMm ? <td>{num(s.lengthMm)} mm</td> : <td class="nc">Não cadastrado</td>}
+                            {comprimento && (s.lengthMm ? <td>{num(s.lengthMm)} mm</td> : <td class="nc">—</td>)}
                             {anzol && (s.hooks ? <td class="anzol" title={s.hooks.ja}>{s.hooks.pt}</td> : <td class="nc">—</td>)}
                             {preco && (s.priceJpy ? <td>¥{s.priceJpy.toLocaleString('pt-BR')}</td> : <td class="nc">—</td>)}
                           </tr>
@@ -106,11 +110,9 @@ const historicas = jig.historicalImages || [];
 
         <div class="acoes">
           {jig.links?.manufacturer && <a class="btn" href={jig.links.manufacturer} target="_blank" rel="noopener">Ver no fabricante ↗</a>}
-          {comprar.length
-            ? comprar.map(l => <a class="btn ghost" href={l.url || l} target="_blank" rel="noopener">Onde comprar{l.store ? `: ${l.store}` : ''} ↗</a>)
-            : <span class="btn ghost" aria-disabled="true">Onde comprar · em breve</span>}
+          {comprar.map(l => <a class="btn ghost" href={l.url || l} target="_blank" rel="noopener">Onde comprar{l.store ? `: ${l.store}` : ''} ↗</a>)}
         </div>
-        {jig.status === 'basic' && <div class="aviso">Cadastro básico (nome, pesos e link). Cores, fotos e medidas serão adicionadas em breve.</div>}
+        {jig.status === 'basic' && <div class="aviso">Cadastro básico: nome, pesos e link do fabricante.</div>}
       </div>
     </div>
 
@@ -122,21 +124,44 @@ const historicas = jig.historicalImages || [];
               <div><div class="kicker">Lineup <span class="jp">カラー</span></div><h2>Cores{comVersoes && <> · {v.name}</>} <span class="muted n-cores" style="font-weight:400">({(v.colors || []).length})</span></h2></div>
               <span class="muted filtro-txt" style="font-size:14px">Todas as cores</span>
             </div>
-            {(v.colors || []).length
-              ? <div class="cores">
+            {(v.colors || []).length > 0 && (
+              <div class="cores">
                   {v.colors.map(c => (
-                    <div class="cor" data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={`#${c.code} ${c.name}`}>
-                      {c.image && <img src={c.image} alt={c.name} loading="lazy" decoding="async">}
+                    <div class:list={['cor', { ilustrativa: !c.image }]} data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={`#${c.code} ${c.name}`}>
+                      {(c.image || v.image || jig.images?.main) && <img src={c.image || v.image || jig.images.main} alt={c.image ? c.name : `${jig.name} (foto ilustrativa)`} loading="lazy" decoding="async">}
+                      {!c.image && (v.image || jig.images?.main) && <span class="ilus">Foto ilustrativa</span>}
                       <b>#{c.code}{c.isNew && <span class="novo">NOVA</span>}</b>
                       <div class="n">{c.name}</div>
                       <div class="ja jp">{c.nameJa}</div>
                       <div class="p">{(c.weightsG || []).map(num).join(' · ')} g</div>
                     </div>
                   ))}
-                </div>
-              : <div class="vazio-box">Cores desta versão ainda não cadastradas.</div>}
+              </div>
+            )}
           </div>
         ))}
+      </section>
+    )}
+
+    {(jig.features?.length > 0 || jig.description?.pt) && (
+      <section style="padding-top:0">
+        <div class="sec-head"><div><div class="kicker">Do fabricante <span class="jp">特徴</span></div><h2>Características</h2></div></div>
+        {jig.description?.pt && <p class="desc-jig">{jig.description.pt}</p>}
+        {jig.features?.length > 0 && <ul class="feats">{jig.features.map(f => <li>{f.image && <a href={f.image} target="_blank" rel="noopener" class="feat-img"><img src={f.image} alt={f.title || jig.name} loading="lazy" decoding="async"></a>}{f.title && <strong>{f.title}. </strong>}{f.pt || <span class="jp">{f.ja}</span>}</li>)}</ul>}
+      </section>
+    )}
+
+    {jig.images?.gallery?.length > 0 && (
+      <section style="padding-top:10px">
+        <div class="sec-head"><div><div class="kicker">Do fabricante <span class="jp">カラー</span></div><h2>Fotos das cores</h2></div></div>
+        <div class="galeria">{jig.images.gallery.map(src => <a href={src} target="_blank" rel="noopener"><img src={src} alt={jig.name} loading="lazy" decoding="async"></a>)}</div>
+      </section>
+    )}
+
+    {jig.usage?.length > 0 && (
+      <section style="padding-top:0">
+        <div class="sec-head"><div><div class="kicker">Do fabricante <span class="jp">使用イメージ</span></div><h2>Em uso</h2></div></div>
+        <div class="galeria">{jig.usage.map(u => <a href={u.image} target="_blank" rel="noopener"><img src={u.image} alt={`${jig.name} em uso`} loading="lazy" decoding="async"></a>)}</div>
       </section>
     )}
 
@@ -164,44 +189,34 @@ const historicas = jig.historicalImages || [];
       </section>
     )}
 
-    {jig.images?.gallery?.length > 0 && (
-      <section style="padding-top:10px">
-        <div class="sec-head"><div><div class="kicker">Do fabricante <span class="jp">カラー</span></div><h2>Fotos das cores</h2></div></div>
-        <div class="galeria">{jig.images.gallery.map(src => <a href={src} target="_blank" rel="noopener"><img src={src} alt={jig.name} loading="lazy" decoding="async"></a>)}</div>
-      </section>
-    )}
-
-    {(jig.features?.length > 0 || jig.description?.pt) && (
+    {jig.videos?.length > 0 && (
       <section style="padding-top:0">
-        <div class="sec-head"><div><div class="kicker">Do fabricante <span class="jp">特徴</span></div><h2>Características</h2></div></div>
-        {jig.description?.pt && <p class="desc-jig">{jig.description.pt}</p>}
-        {jig.features?.length > 0 && <ul class="feats">{jig.features.map(f => <li>{f.image && <a href={f.image} target="_blank" rel="noopener" class="feat-img"><img src={f.image} alt={f.title || jig.name} loading="lazy" decoding="async"></a>}{f.title && <strong>{f.title}. </strong>}{f.pt || <span class="jp">{f.ja}</span>}</li>)}</ul>}
+        <div class="sec-head"><div><div class="kicker">Vídeos <span class="jp">動画</span></div><h2>Jigs em ação</h2></div></div>
+        <div class="videos">{jig.videos.map(v => <div class="video"><iframe src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}`} title={v.title || jig.name} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>)}</div>
       </section>
     )}
 
-    {jig.usage?.length > 0 && (
+    {jig.howToFish?.pt && (
       <section style="padding-top:0">
-        <div class="sec-head"><div><div class="kicker">Do fabricante <span class="jp">使用イメージ</span></div><h2>Em uso</h2></div></div>
-        <div class="galeria">{jig.usage.map(u => <a href={u.image} target="_blank" rel="noopener"><img src={u.image} alt={`${jig.name} em uso`} loading="lazy" decoding="async"></a>)}</div>
-      </section>
-    )}
-
-    <section style="padding-top:0">
-      <div class="sec-head"><div><div class="kicker">Vídeos <span class="jp">動画</span></div><h2>Jigs em ação</h2></div></div>
-      {jig.videos?.length
-        ? <div class="videos">{jig.videos.map(v => <div class="video"><iframe src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}`} title={v.title || jig.name} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>)}</div>
-        : <div class="vazio-box">Nenhum vídeo cadastrado para este modelo ainda.{fab.links?.youtube && <> Veja o <a href={fab.links.youtube} target="_blank" rel="noopener" style="color:var(--ai)">canal da {fab.name}</a>.</>}</div>}
-    </section>
-
-    <section style="padding-top:0">
-      <div class="howto">
-        <div class="k">釣</div>
-        <div>
-          <h3>Como pescar com jigs</h3>
-          <p>{jig.howToFish?.pt || 'Dicas de uso deste modelo em breve. Enquanto isso, veja o guia geral.'}</p>
+        <div class="howto">
+          <div class="k">釣</div>
+          <div>
+            <h3>Como pescar com jigs</h3>
+            <p>{jig.howToFish.pt}</p>
+          </div>
+          <a href="/aprenda/">Ir para Aprenda →</a>
         </div>
-        <a href="/aprenda/">Ir para Aprenda →</a>
-      </div>
+      </section>
+    )}
+
+    <section style="padding-top:0">
+      <div class="sec-head"><div><div class="kicker">Transparência <span class="jp">出典</span></div><h2>Fonte e verificação</h2></div></div>
+      <dl class="fonte">
+        <div><dt>Situação do modelo</dt><dd>{jig.discontinued ? 'Fora de linha' : 'Atual ou não verificada'}</dd></div>
+        <div><dt>Fonte dos dados</dt><dd>{fonteUrl ? <a href={fonteUrl} target="_blank" rel="noopener">{hostFonte} ↗</a> : 'Cadastro manual'}</dd></div>
+        <div><dt>Coletado em</dt><dd>{dataBR(jig.source?.fetchedAt || jig.addedAt)}</dd></div>
+        <div><dt>Conferido por pessoa</dt><dd>{jig.source?.reviewedAt ? dataBR(jig.source.reviewedAt) : 'Ainda não'}</dd></div>
+      </dl>
     </section>
 
     {relacionados.length > 0 && (

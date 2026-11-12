@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import JigCard from '../../components/JigCard.astro';
 import OrigemMarca from '../../components/OrigemMarca.astro';
-import { fabricantes, FAIXAS, series, faixaTotal, totalCores, faixasDoJig, rotuloPais } from '../../lib/dados.js';
+import { fabricantes, FAIXAS, series, faixaTotal, totalCores, faixasDoJig, rotuloPais, nomePais } from '../../lib/dados.js';
 
 export function getStaticPaths() {
   return fabricantes.map(fab => ({ params: { id: fab.id }, props: { fab } }));
@@ -11,6 +11,13 @@ const { fab } = Astro.props;
 const lista = series(fab);
 const faixasUsadas = FAIXAS.filter(f => fab.jigs.some(j => faixasDoJig(j).includes(f.id)));
 const cores = totalCores(fab.jigs);
+const resumo = fab.summary?.pt || '';
+const historia = fab.history?.pt || '';
+const dados = [
+  ['Sede', fab.headquarters && fab.headquarters !== nomePais(fab.country) ? fab.headquarters : null],
+  ['Fundação', fab.founded],
+  ['Fabricação', fab.manufacturingCountry ? nomePais(fab.manufacturingCountry) : null],
+].filter(([, v]) => v);
 const svg = d => `<svg viewBox="0 0 24 24">${d}</svg>`;
 const ICONES = {
   site: svg('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>'),
@@ -46,6 +53,15 @@ const links = [['site', 'website', 'Site oficial'], ['instagram', 'instagram', '
   </div>
 
   <main class="wrap">
+    {(resumo || historia || dados.length > 0) && (
+      <section class="sobre-marca" style="padding-bottom:0">
+        <div class="sec-head"><div><div class="kicker">A marca <span class="jp">ブランド</span></div><h2>Sobre {fab.name}</h2></div></div>
+        {dados.length > 0 && <dl class="dados-marca">{dados.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
+        {resumo && <p>{resumo}</p>}
+        {historia && <p>{historia}</p>}
+      </section>
+    )}
+
     <section class="maker-cat">
       <div class="sec-head"><div><div class="kicker">Catálogo <span class="jp">ラインナップ</span></div><h2>Modelos</h2></div></div>
       {lista.length > 0 && (

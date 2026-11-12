@@ -71,8 +71,6 @@ const dataBR = d => (d && /^\d{4}-\d{2}-\d{2}/.test(d)) ? d.slice(0, 10).split('
 
         {versoes.map((v, k) => {
           const pv = pesosDe(v);
-          const preco = (v.sizes || []).some(s => s.priceJpy);
-          const anzol = (v.sizes || []).some(s => s.hooks);
           const comprimento = (v.sizes || []).some(s => s.lengthMm);
           return (
             <div class="painel-versao" data-v={v.id} hidden={k > 0}>
@@ -85,22 +83,9 @@ const dataBR = d => (d && /^\d{4}-\d{2}-\d{2}/.test(d)) ? d.slice(0, 10).split('
                     {pv.map(w => <button type="button" data-p={w}>{num(w)} g</button>)}
                   </div>
 
-                  <div class="label">{comprimento || anzol || preco ? 'Pesos e medidas' : 'Pesos'}</div>
-                  <div class="tabela-rolar">
-                    <table class="medidas">
-                      <thead><tr><th>Peso</th>{comprimento && <th>Comprimento</th>}{anzol && <th>Anzóis</th>}{preco && <th>Preço (sem imposto)</th>}</tr></thead>
-                      <tbody>
-                        {v.sizes.map(s => (
-                          <tr>
-                            <td>{num(s.weightG)} g</td>
-                            {comprimento && (s.lengthMm ? <td>{num(s.lengthMm)} mm</td> : <td class="nc">—</td>)}
-                            {anzol && (s.hooks ? <td class="anzol" title={s.hooks.ja}>{s.hooks.pt}</td> : <td class="nc">—</td>)}
-                            {preco && (s.priceJpy ? <td>¥{s.priceJpy.toLocaleString('pt-BR')}</td> : <td class="nc">—</td>)}
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
+                  {comprimento && (
+                    <p class="medidas-linha"><span>Comprimento</span>{v.sizes.filter(s => s.lengthMm).map(s => <span class="item-med"><b>{num(s.weightG)} g</b> {num(s.lengthMm)} mm</span>)}</p>
+                  )}
                 </>
               )}
               {v.description?.pt && <p class="desc-versao">{v.description.pt}</p>}

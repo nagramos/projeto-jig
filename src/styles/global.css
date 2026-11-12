@@ -595,3 +595,8 @@ html.menu-aberto{overflow:hidden}
 .dados-marca>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .dados-marca dt{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .dados-marca dd{margin:4px 0 0;font-size:14px}
+
+/* Comprimentos: uma linha discreta sob os botões de peso (sem tabela) */
+.medidas-linha{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:10px 0 0;font-size:13px;color:var(--muted)}
+.medidas-linha>span:first-child{font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.medidas-linha .item-med b{color:var(--ink,inherit);font-weight:600}

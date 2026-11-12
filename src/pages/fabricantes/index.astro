@@ -4,11 +4,11 @@ import BrandTile from '../../components/BrandTile.astro';
 import { fabricantes, jigs, paises } from '../../lib/dados.js';
 const grupos = Object.entries(Object.groupBy(fabricantes, f => f.name[0].toUpperCase()));
 ---
-<Base title="Fabricantes" ativo="fabricantes">
+<Base title="Marcas" ativo="fabricantes">
   <div class="page-head" slot="head">
-    <div class="crumbs"><a href="/">Início</a> › Fabricantes</div>
-    <h1>Fabricantes</h1>
-    <p>{fabricantes.length} fabricantes e {jigs.length} modelos, em ordem alfabética.</p>
+    <div class="crumbs"><a href="/">Início</a> › Marcas</div>
+    <h1>Marcas</h1>
+    <p>{fabricantes.length} marcas e {jigs.length} jigs, em ordem alfabética.</p>
   </div>
   <main class="wrap">
     <form class="filtros" id="filtros" onsubmit="return false" style="padding-top:24px">
@@ -16,7 +16,7 @@ const grupos = Object.entries(Object.groupBy(fabricantes, f => f.name[0].toUpper
         <option value="">Todos os países</option>
         {paises.map(p => <option value={p.code}>{p.nome} ({p.marcas})</option>)}
       </select>
-      <span class="contagem" id="contagem">{fabricantes.length} fabricantes</span>
+      <span class="contagem" id="contagem">{fabricantes.length} marcas</span>
     </form>
     {grupos.map(([letra, lista]) => (
       <section class="letra-grupo" style="padding:28px 0 6px">
@@ -36,7 +36,7 @@ const grupos = Object.entries(Object.groupBy(fabricantes, f => f.name[0].toUpper
     let n = 0;
     for (const m of marcas) { const ok = !sel.value || m.dataset.pais === sel.value; m.hidden = !ok; if (ok) n++; }
     document.querySelectorAll('.letra-grupo').forEach(g => { g.hidden = ![...g.querySelectorAll('.brand')].some(m => !m.hidden); });
-    document.getElementById('contagem').textContent = `${n} ${n === 1 ? 'fabricante' : 'fabricantes'}`;
+    document.getElementById('contagem').textContent = `${n} ${n === 1 ? 'marca' : 'marcas'}`;
     const u = new URL(location.href); sel.value ? u.searchParams.set('pais', sel.value) : u.searchParams.delete('pais'); history.replaceState(null, '', u);
   }
   sel.addEventListener('input', aplicar); aplicar();

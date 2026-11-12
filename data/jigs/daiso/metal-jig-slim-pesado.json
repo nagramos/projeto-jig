@@ -68,45 +68,15 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        80,
+        100
       ],
       "image": "/images/jigs/daiso/metal-jig-slim-pesado/4550480318561.webp",
       "sourceImage": "https://jp.daisonet.com/cdn/shop/files/d1e0961633c3b0b309e0d79bf08503ed.jpg?v=1785476665",
       "jan": [
-        "4550480318561"
-      ],
-      "sourceNote": "メタルジグ（スリム）"
-    },
-    {
-      "code": "4550480318578",
-      "nameJa": null,
-      "name": "Consultar link oficial",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        80
-      ],
-      "image": "/images/jigs/daiso/metal-jig-slim-pesado/4550480318578.webp",
-      "sourceImage": "https://jp.daisonet.com/cdn/shop/files/1b52efbe0eea4e96f25b21e7098cf099.jpg?v=1755582506",
-      "jan": [
-        "4550480318578"
-      ],
-      "sourceNote": "メタルジグ（スリム）"
-    },
-    {
-      "code": "4550480770192",
-      "nameJa": null,
-      "name": "Consultar link oficial",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        100
-      ],
-      "image": "/images/jigs/daiso/metal-jig-slim-pesado/4550480770192.webp",
-      "sourceImage": "https://jp.daisonet.com/cdn/shop/files/058df3bc86e2ee13d6ccc464a57738bc.jpg?v=1770696882",
-      "jan": [
+        "4550480318561",
+        "4550480318578",
         "4550480770192"
       ],
       "sourceNote": "メタルジグ（スリム）"
@@ -119,7 +89,10 @@
   },
   "images": {
     "main": "/images/jigs/daiso/metal-jig-slim-pesado/4550480318561.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/daiso/metal-jig-slim-pesado/4550480318578.webp",
+      "/images/jigs/daiso/metal-jig-slim-pesado/4550480770192.webp"
+    ]
   },
   "videos": [],
   "links": {

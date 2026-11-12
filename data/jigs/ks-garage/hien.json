@@ -55,7 +55,12 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        120
+        120,
+        210,
+        320,
+        400,
+        500,
+        750
       ],
       "image": "/images/jigs/ks-garage/hien/124.webp",
       "sourceImage": "https://www.ksgarage.shop/view/item/000000000124",
@@ -69,94 +74,11 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        120
+        120,
+        210
       ],
       "image": "/images/jigs/ks-garage/hien/123.webp",
       "sourceImage": "https://www.ksgarage.shop/view/item/000000000123",
-      "jan": []
-    },
-    {
-      "code": "126",
-      "nameJa": "シルバー",
-      "name": "Silver",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        210
-      ],
-      "image": "/images/jigs/ks-garage/hien/126.webp",
-      "sourceImage": "https://www.ksgarage.shop/view/item/000000000126",
-      "jan": []
-    },
-    {
-      "code": "125",
-      "nameJa": "グローブラック",
-      "name": "Glow Black",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        210
-      ],
-      "image": "/images/jigs/ks-garage/hien/125.webp",
-      "sourceImage": "https://www.ksgarage.shop/view/item/000000000125",
-      "jan": []
-    },
-    {
-      "code": "2326",
-      "nameJa": "シルバー",
-      "name": "Silver",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        320
-      ],
-      "image": "/images/jigs/ks-garage/hien/2326.webp",
-      "sourceImage": "https://www.ksgarage.shop/view/item/000000002326",
-      "jan": []
-    },
-    {
-      "code": "2327",
-      "nameJa": "シルバー",
-      "name": "Silver",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        400
-      ],
-      "image": "/images/jigs/ks-garage/hien/2327.webp",
-      "sourceImage": "https://www.ksgarage.shop/view/item/000000002327",
-      "jan": []
-    },
-    {
-      "code": "127",
-      "nameJa": "シルバー",
-      "name": "Silver",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        500
-      ],
-      "image": "/images/jigs/ks-garage/hien/127.webp",
-      "sourceImage": "https://www.ksgarage.shop/view/item/000000000127",
-      "jan": []
-    },
-    {
-      "code": "128",
-      "nameJa": "シルバー",
-      "name": "Silver",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        750
-      ],
-      "image": "/images/jigs/ks-garage/hien/128.webp",
-      "sourceImage": "https://www.ksgarage.shop/view/item/000000000128",
       "jan": []
     }
   ],
@@ -167,7 +89,14 @@
   },
   "images": {
     "main": "/images/jigs/ks-garage/hien/124.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/ks-garage/hien/126.webp",
+      "/images/jigs/ks-garage/hien/125.webp",
+      "/images/jigs/ks-garage/hien/2326.webp",
+      "/images/jigs/ks-garage/hien/2327.webp",
+      "/images/jigs/ks-garage/hien/127.webp",
+      "/images/jigs/ks-garage/hien/128.webp"
+    ]
   },
   "videos": [],
   "links": {

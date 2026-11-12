@@ -109,7 +109,15 @@
     "main": "/images/jigs/seafloor-control/oblique/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "ng9wC02cOcg",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://seafloor-control.com/ja/items/nav_detail/",
     "additional": [],
@@ -127,5 +135,6 @@
     "reader": "seafloor-manual",
     "fetchedAt": "2026-11-06",
     "reviewedAt": "2026-11-06"
-  }
+  },
+  "usage": []
 }

@@ -63,11 +63,11 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
   <div class="explore" id="fabricantes">
     <div class="wrap">
       <div class="explore-head">
-        <h2>Fabricantes <small>A–Z</small></h2>
+        <h2>Marcas <small>A–Z</small></h2>
         <div class="arrows"><button id="prev" aria-label="Anterior">‹</button><button id="next" aria-label="Próximo">›</button></div>
       </div>
       <div class="letters" id="letters">
-        {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => <button type="button" data-l={l} disabled={!letras.has(l)} aria-label={`Fabricantes com ${l}`}>{l}</button>)}
+        {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => <button type="button" data-l={l} disabled={!letras.has(l)} aria-label={`Marcas com ${l}`}>{l}</button>)}
       </div>
       <div class="brands rolavel" id="brands">
         <a class="brand all" href="/fabricantes/"><div class="tile"><div class="wm"><small>Ver</small><b>TODOS</b><small>os Jigs</small></div></div><div class="cap"><span>Todos</span><span>{fabricantes.length}</span></div></a>
@@ -102,7 +102,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
   <section class="destaque">
     <div class="wrap">
       <div class="sec-head">
-        <div><div class="kicker">Fabricante em destaque <span class="jp">注目</span></div><h2>{destaque.name}</h2></div>
+        <div><div class="kicker">Marca em destaque <span class="jp">注目</span></div><h2>{destaque.name}</h2></div>
         <a class="more" href={urlFab(destaque)}>Ver todos →</a>
       </div>
       <div class="dest-row rolavel">
@@ -188,7 +188,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
     document.getElementById('pais-todos').setAttribute('aria-pressed', String(!atual));
     document.querySelectorAll('.chip-p').forEach(b => b.classList.toggle('on', b.dataset.pais === atual));
     info.hidden = !atual;
-    if (atual) info.innerHTML = `${n} ${n === 1 ? 'fabricante' : 'fabricantes'} · ${nomes[atual]} · <a href="/jigs/?pais=${atual}">Ver os jigs →</a> · <button type="button" id="pais-limpar">Limpar</button>`;
+    if (atual) info.innerHTML = `${n} ${n === 1 ? 'marca' : 'marcas'} · ${nomes[atual]} · <a href="/jigs/?pais=${atual}">Ver os jigs →</a> · <button type="button" id="pais-limpar">Limpar</button>`;
     document.querySelectorAll('#letters button').forEach(b => { b.disabled = !box.querySelector(`.brand:not(.all):not([hidden])[data-l="${b.dataset.l}"]`); });
   }
   document.getElementById('pais-chips').addEventListener('click', e => { const b = e.target.closest('[data-pais]'); if (b) escolher(b.dataset.pais); else if (e.target.closest('#pais-todos')) escolher(''); });

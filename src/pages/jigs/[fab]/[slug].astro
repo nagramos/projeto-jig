@@ -113,8 +113,8 @@ const dataBR = d => (d && /^\d{4}-\d{2}-\d{2}/.test(d)) ? d.slice(0, 10).split('
               <div class="cores">
                   {v.colors.map(c => (
                     <div class:list={['cor', { ilustrativa: !c.image }]} data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={`#${c.code} ${c.name}`}>
-                      {(c.image || v.image || jig.images?.main) && <img src={c.image || v.image || jig.images.main} alt={c.image ? c.name : `${jig.name} (foto ilustrativa)`} loading="lazy" decoding="async">}
-                      {!c.image && (v.image || jig.images?.main) && <span class="ilus">Foto ilustrativa</span>}
+                      {(c.image || (!jig.semFotoIlustrativa && (v.image || jig.images?.main))) && <img src={c.image || v.image || jig.images.main} alt={c.image ? c.name : `${jig.name} (foto ilustrativa)`} loading="lazy" decoding="async">}
+                      {!c.image && !jig.semFotoIlustrativa && (v.image || jig.images?.main) && <span class="ilus">Foto ilustrativa</span>}
                       <b>#{c.code}{c.isNew && <span class="novo">NOVA</span>}</b>
                       <div class="n">{c.name}</div>
                       <div class="ja jp">{c.nameJa}</div>

@@ -1,7 +1,8 @@
 // Une cores com o mesmo nome quando cada linha é só um peso/código diferente da MESMA cor (ex.: Daiso, um código de barras por peso).
 // Regra: dentro da mesma ficha/versão, cores de mesmo nome (sem diferenciar maiúsculas) viram uma só se os pesos delas não se sobrepõem
 // ou se o código é igual. Se os pesos são os mesmos e os códigos diferem, podem ser cores distintas com o mesmo nome: não mexe (fica na auditoria).
-// A cor unida guarda a soma dos pesos e dos códigos JAN e a primeira foto disponível.
+// A cor unida guarda a soma dos pesos e dos códigos JAN e a primeira foto disponível. NENHUMA foto some: as fotos das outras linhas
+// vão para a galeria da ficha (images.gallery), sem repetir as que já estão lá.
 // Rodar:  node ferramentas/unir-cores-duplicadas.js   (pode ser repetido)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -20,6 +21,10 @@ for (const fab of fs.readdirSync(path.join(DATA, 'jigs'))) for (const f of fs.re
         alvo.weightsG = [...new Set([...(alvo.weightsG || []), ...w])].sort((x, y) => x - y);
         alvo.jan = [...new Set([...(alvo.jan || []), ...(c.jan || [])])];
         if (!alvo.image && c.image) { alvo.image = c.image; alvo.sourceImage = c.sourceImage; }
+        else if (c.image && c.image !== alvo.image) {
+          j.images ||= {}; j.images.gallery ||= [];
+          if (!j.images.gallery.includes(c.image)) j.images.gallery.push(c.image);
+        }
         mexeu = true; unidas++;
       } else { saida.push(c); if (!alvo) porNome.set(k, c); }
     }

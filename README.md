@@ -4,7 +4,7 @@ A enciclopédia dos jigs: catálogo de jigs japoneses (e de outros países) com 
 pesos, medidas e vídeos de cada modelo. Site estático feito com [Astro](https://astro.build),
 hospedado no Cloudflare (grátis).
 
-No ar: https://projeto-jig.nikollas-ramos.workers.dev
+No ar: https://jigpedia.com
 
 ## Pastas
 

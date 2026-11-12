@@ -10,13 +10,13 @@ const marca = (f, extra) => { gravarFabricante(f); const a = path.join(DATA, 'ma
 const finalizar = (fab, slug, pt, extra = {}) => { const a = path.join(DATA, 'jigs', fab, slug + '.json'); const j = lerJson(a); if (j.images.gallery.length) { j.images.main = j.images.gallery[0]; j.images.gallery = j.images.gallery.slice(1); } j.description = { ja: '', en: '', pt }; Object.assign(j, extra); gravarJson(a, j); };
 
 // ---------------- IZARI ----------------
-marca({ id: 'izari', name: 'IZARI', nameJa: '漁工房', country: 'JP', website: 'https://izarikobo.official.ec/', summary: 'Oficina artesanal de Hokkaido (漁工房, "Izari Handcraft") que faz à mão iscas de metal e jigs de chumbo duro para sakura-masu, linguado e outros peixes do mar de Hokkaido, além de colheres para salmão e montagens de pesca de arremesso. Loja oficial própria.', history: '' },
-  { country: 'JP', countrySource: 'declarada', headquarters: 'Hokkaido', logo: '/images/manufacturers/izari/logo.png', logoBg: 'light', logoSource: 'Wordmark tipográfico criado para o Jigpedia (o site usa a legenda "IZARI HANDCRAFT")', links: { website: 'https://izarikobo.official.ec/' } });
+marca({ id: 'izari', name: 'IZARI', nameJa: '漁工房', country: 'JP', website: 'https://izarikobo.official.ec/', summary: 'Oficina artesanal (漁工房, "Izari Handcraft") que faz à mão iscas de metal e jigs de chumbo duro, além de colheres para salmão e montagens de pesca de arremesso. Loja oficial própria.', history: '' },
+  { country: 'JP', countrySource: 'declarada', headquarters: null, logo: '/images/manufacturers/izari/logo.png', logoBg: 'light', logoSource: 'Wordmark tipográfico criado para o Jigpedia (o site usa a legenda "IZARI HANDCRAFT")', links: { website: 'https://izarikobo.official.ec/' } });
 const B = path.join(RAIZ, 'ferramentas/brutos/izari') + '/';
 const LOJA = 'https://izarikobo.official.ec/';
 const izari = [
   { slug: 'beyond', name: 'BEYOND', nameJa: 'ビヨンド', url: LOJA + 'items/71968567', pesos: [30, 40], fotos: ['beyond53.jpg', 'beyond53b.jpg', 'BEYOND.jpg'],
-    pt: 'Metal jig artesanal de chumbo duro, feito à mão pela Izari (Hokkaido) para sakura-masu e outros peixes costeiros. Pesos 30 g (BEYOND53) e 40 g (BEYOND60). A loja oficial mostra só o BEYOND53 (esgotado) e o diretório asutsuri traz a miniatura da linha; a loja não lista cores com foto.' },
+    pt: 'Metal jig artesanal de chumbo duro, feito à mão pela Izari para sakura-masu e outros peixes costeiros. Pesos 30 g (BEYOND53) e 40 g (BEYOND60). A loja oficial mostra só o BEYOND53 (esgotado) e o diretório asutsuri traz a miniatura da linha; a loja não lista cores com foto.' },
   { slug: 'seppari', name: 'SEPPARI', nameJa: 'セッパリ', url: LOJA, pesos: [30, 40, 50], fotos: ['SEPPARI.jpg'],
     pt: 'Linha SEPPARI da Izari: jigs artesanais de chumbo duro, longos e finos (SEPPARI83 de 30 g, SEPPARI100 de 40 e 50 g). A loja oficial lista os pesos nas categorias mas os produtos estão esgotados; a foto é a miniatura do diretório asutsuri.' },
   { slug: 'blade', name: 'BLADE', nameJa: 'ブレード', url: LOJA, pesos: [35, 45, 55], fotos: ['BLADE.jpg'],

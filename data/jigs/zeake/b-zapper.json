@@ -7,7 +7,20 @@
   "series": null,
   "category": "metal-jig",
   "status": "reviewed",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": 54
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 60
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 67
+    }
+  ],
   "variants": [],
   "colors": [
     {
@@ -18,7 +31,11 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ001.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02922-1-316x210x39x5x263x175x1664263688.jpg"
@@ -31,7 +48,11 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ005.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02913-1-315x210x26x15x263x175x1664263678.jpg"
@@ -44,7 +65,11 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ007.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02924-1-316x210x33x15x263x175x1664263691.jpg"
@@ -57,7 +82,11 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ00.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02910-1-315x210x33x18x263x175x1664263677.jpg"
@@ -70,7 +99,11 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ009.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/d65e016298c5a9d044094cd11d986555-342x228x47x29x263x175x1666249154.jpg"
@@ -83,7 +116,11 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ010.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02921-1-316x210x30x5x263x175x1664263686.jpg"
@@ -96,7 +133,11 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ011.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02923-315x210x33x15x263x175x1666314873.jpg"
@@ -109,7 +150,11 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ012.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/f9bff8c0e8ca406e1fcf7d65a7988568-316x210x33x3x263x175x1666249152.jpg"

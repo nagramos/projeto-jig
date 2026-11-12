@@ -10,16 +10,17 @@ const marca = (f, extra) => { gravarFabricante(f); const a = path.join(DATA, 'ma
   Object.assign(d, { country: f.country, countrySource: 'declarada', manufacturingCountry: null, ...extra, links: { website: f.website } }); gravarJson(a, d); };
 marca({ id: 'perry-fishing', name: 'Perry Fishing', country: 'TH', website: 'https://www.perryfishing.com/', summary: 'Marca de iscas de aço inoxidável da Perry Innovations Co., Ltd., de Bang Lamung (Chonburi, Tailândia), conhecida pela linha Sea Tiger. A fabricação na Tailândia não está comprovada.', history: '' },
   { logo: '/images/manufacturers/perry-fishing/logo.png', logoBg: 'light', logoSource: 'Site oficial da marca', headquarters: 'Bang Lamung, Chonburi, Tailândia' });
-// As fotos ficam em ferramentas/brutos/perry: o site da Perry bloqueia com verificação de bot quando as imagens são pedidas em sequência, então foram baixadas devagar (uma a cada 15 s) e guardadas.
-const B = path.join(RAIZ, 'ferramentas/brutos/perry') + '/';
+// Fotos do Sea Tiger: pacote enviado pelo dono (ferramentas/brutos/perry/sea-tiger). O site da Perry bloqueia com verificação de bot quando as imagens
+// são pedidas em sequência, por isso as fotos ficam guardadas aqui. A tabela de tamanhos (tabela-de-tamanhos.png) é a oficial.
+const B = path.join(RAIZ, 'ferramentas/brutos/perry/sea-tiger') + '/';
 const CORES = ['Purple / Light Blue', 'Light Blue / Lime', 'Blue / Orange', 'Pink / Yellow', 'Lime / Light Grey', 'Blue / White', 'Green / Orange', 'Grey / White / Silver'];
 const T = [[3, 30], [7, 40], [18, 55], [25, 70], [40, 85], [60, 100]];
 await gravarModelo({ fab: 'perry-fishing', slug: 'sea-tiger', name: 'Sea Tiger', url: 'https://www.perryfishing.com/sea-tiger.html', urls: [],
   sizes: T.map(([weightG, lengthMm]) => ({ weightG, lengthMm })),
-  colors: CORES.map((name, i) => ({ code: `ST${i + 1}`, name, nameJa: null, weightsG: T.map(t => t[0]), image: B + ({ 4: 'color4-nova.jpg', 6: 'color6-nova.jpg', 8: 'color8-nova.jpg' }[i + 1] || `color${i + 1}.jpg`) })), // ST4, ST6 e ST8: fotos maiores enviadas pelo dono
-  galeria: [B + 'main.png', B + 'sea-tiger-embalagem.jpg', B + 'stand-st.jpg'], description: '', features: [] });
+  colors: CORES.map((name, i) => ({ code: `ST${i + 1}`, name, nameJa: null, weightsG: T.map(t => t[0]), image: `${B}color${i + 1}.jpg` })),
+  galeria: [B + 'tamanhos.jpg', B + 'main.png', B + 'embalagens.jpg'], description: '', features: [] });
 { const a = path.join(DATA, 'jigs', 'perry-fishing', 'sea-tiger.json'); const j = lerJson(a);
-  j.images.main = j.images.gallery[0];
+  j.images.main = j.images.gallery[0]; j.images.gallery = j.images.gallery.slice(1); // a principal não se repete na galeria
   j.description = { ja: '', en: '', pt: 'Isca de aço inoxidável em perfil clássico de peixe-isca, para recolhimento médio a rápido com ação de passeio e zigue-zague, em praia, pedra e estuário, em água salgada e doce, para spinning, jigging e trolling. Vem com anzóis triplos VMC (há embalagem "jig pack", sem anzol). Cadastrado em 3, 7, 18, 25, 40 e 60 g (30 a 100 mm); a linha vai a 175 g. Os 8 códigos de cor (ST1 a ST8) valem para todos os pesos segundo a página, que não os separa por peso.' }; gravarJson(a, j); }
 
 // Mod-Jig: a página e o catálogo da Perry ficam atrás de verificação de bot; os dados e as fotos foram enviados pelo dono em 12/11/2026, tirados da página oficial.
@@ -33,7 +34,7 @@ await gravarModelo({ fab: 'perry-fishing', slug: 'sea-tiger', name: 'Sea Tiger',
     colors: Array.from({ length: 8 }, (_, i) => ({ code: `MJ${i + 1}`, name: `MJ${i + 1}`, nameJa: null, weightsG: pesos, image: R + `mod-jig-mj${i + 1}.jpg` })),
     galeria: [R + 'mod-jig-4.png', R + 'mod-jig-3.png', R + 'mod-jig-embalagem.jpg'], description: '', features: [] });
   const a = path.join(DATA, 'jigs', 'perry-fishing', 'mod-jig.json'); const j = lerJson(a);
-  j.images.main = j.images.gallery[0]; j.semFotoIlustrativa = true;
+  j.images.main = j.images.gallery[0]; j.images.gallery = j.images.gallery.slice(1); // a principal não se repete na galeria j.semFotoIlustrativa = true;
   j.description = { ja: '', en: 'Mod Jigs are designed for medium to high speed retrieves in many varied environments. The Mod-Jig series are a versatile metal lure made from high quality stainless steel.', pt: 'Isca de metal versátil de aço inoxidável, para recolhimento médio a rápido em ambientes variados (praia, pedra e estuário, água salgada e doce), com ação de passeio e zigue-zague que atrai peixes que perseguem iscas pequenas. O uso principal é arremesso e spinning de barco ou da costa; o peso atrás também funciona bem em jigging, com ataques na queda ondulante. Cadastrado em 17 g (60 mm), 30 g (80 mm) e 52 g (100 mm). A linha tem 75 g (120 mm) e, em breve, 7 g (40 mm) e 118 g (140 mm), não cadastrados. As fotos incluem as embalagens, inclusive a nova de 2026. As 8 cores têm código MJ1 a MJ8, com foto de cada uma.' };
   gravarJson(a, j);
 }

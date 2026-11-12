@@ -1,0 +1,524 @@
+{
+  "id": "toprange/taimetal",
+  "slug": "taimetal",
+  "manufacturer": "toprange",
+  "name": "TAIMETAL",
+  "nameJa": "タイメタル",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "オレンジゴールド／裏アワビ",
+      "name": "オレンジゴールド／裏アワビ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/001.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9475.jpg?v=1769513199",
+      "jan": []
+    },
+    {
+      "code": "02",
+      "nameJa": "グリーン／裏面ゴールド",
+      "name": "グリーン／裏面ゴールド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/002.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9483.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "03",
+      "nameJa": "グローゴールド／裏面アワビ",
+      "name": "グローゴールド／裏面アワビ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/003.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9478.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "04",
+      "nameJa": "グリーンゴールド／裏面アワビ",
+      "name": "グリーンゴールド／裏面アワビ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/004.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9476.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "05",
+      "nameJa": "グローシルバー／裏面シルバー",
+      "name": "グローシルバー／裏面シルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/005.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9494.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "06",
+      "nameJa": "アワビ風オールブラック",
+      "name": "アワビ風オールブラック",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/006.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9491.jpg?v=1771989094",
+      "jan": []
+    },
+    {
+      "code": "07",
+      "nameJa": "ピンク／裏面ゴールド",
+      "name": "ピンク／裏面ゴールド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/007.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9484.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "08",
+      "nameJa": "オールピンク／裏面グロー",
+      "name": "オールピンク／裏面グロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/008.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9488.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "09",
+      "nameJa": "ピンク／裏面シルバー",
+      "name": "ピンク／裏面シルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/009.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9485.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "10",
+      "nameJa": "グローゴールド／裏面ゴールド",
+      "name": "グローゴールド／裏面ゴールド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/010.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9481.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "11",
+      "nameJa": "ピンクゴールド／裏面アワビ",
+      "name": "ピンクゴールド／裏面アワビ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/011.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9493.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "12",
+      "nameJa": "チャートオールグロー",
+      "name": "チャートオールグロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/012.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9490.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "13",
+      "nameJa": "コイカ／裏面グロー",
+      "name": "コイカ／裏面グロー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/013.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9489.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "14",
+      "nameJa": "マジョーラ／裏面シルバー",
+      "name": "マジョーラ／裏面シルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/014.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9487.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "15",
+      "nameJa": "ブルー／裏面シルバー",
+      "name": "ブルー／裏面シルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/015.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9486.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "16",
+      "nameJa": "オレンジ／裏面ゴールド",
+      "name": "オレンジ／裏面ゴールド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/016.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9482.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "17",
+      "nameJa": "ブラック／裏面ゴールド",
+      "name": "ブラック／裏面ゴールド",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/017.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9480.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "18",
+      "nameJa": "オールピンク／裏面アワビ",
+      "name": "オールピンク／裏面アワビ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/018.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9479.jpg?v=1771989093",
+      "jan": []
+    },
+    {
+      "code": "19",
+      "nameJa": "レンズブルーピンク／裏面ナチュラルアワビ",
+      "name": "レンズブルーピンク／裏面ナチュラルアワビ",
+      "nameReviewed": false,
+      "tags": [
+        "edição limitada primavera 2026"
+      ],
+      "isNew": true,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/019.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9504.jpg?v=1771986305",
+      "jan": []
+    },
+    {
+      "code": "20",
+      "nameJa": "レンズグリーンゴールド／裏面ナチュラルアワビ",
+      "name": "レンズグリーンゴールド／裏面ナチュラルアワビ",
+      "nameReviewed": false,
+      "tags": [
+        "edição limitada primavera 2026"
+      ],
+      "isNew": true,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/020.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9502.jpg?v=1771986305",
+      "jan": []
+    },
+    {
+      "code": "21",
+      "nameJa": "ブルーマジョーラ／裏面ブラックアワビ",
+      "name": "ブルーマジョーラ／裏面ブラックアワビ",
+      "nameReviewed": false,
+      "tags": [
+        "edição limitada primavera 2026"
+      ],
+      "isNew": true,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/021.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9499.jpg?v=1771986305",
+      "jan": []
+    },
+    {
+      "code": "22",
+      "nameJa": "レンズオレンジゴールド／裏面ナチュラルアワビ",
+      "name": "レンズオレンジゴールド／裏面ナチュラルアワビ",
+      "nameReviewed": false,
+      "tags": [
+        "edição limitada primavera 2026"
+      ],
+      "isNew": true,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/022.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9503.jpg?v=1771986305",
+      "jan": []
+    },
+    {
+      "code": "23",
+      "nameJa": "ブルーパープルマジョーラ／裏面ブラックアワビ",
+      "name": "ブルーパープルマジョーラ／裏面ブラックアワビ",
+      "nameReviewed": false,
+      "tags": [
+        "edição limitada primavera 2026"
+      ],
+      "isNew": true,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/023.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9501.jpg?v=1771986305",
+      "jan": []
+    },
+    {
+      "code": "24",
+      "nameJa": "フラッシュピンクマジョーラ／裏面ブラックアワビ",
+      "name": "フラッシュピンクマジョーラ／裏面ブラックアワビ",
+      "nameReviewed": false,
+      "tags": [
+        "edição limitada primavera 2026"
+      ],
+      "isNew": true,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/024.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9500.jpg?v=1771986305",
+      "jan": []
+    },
+    {
+      "code": "25",
+      "nameJa": "ピンクマジョーラ／裏面ブラックアワビ",
+      "name": "ピンクマジョーラ／裏面ブラックアワビ",
+      "nameReviewed": false,
+      "tags": [
+        "edição limitada primavera 2026"
+      ],
+      "isNew": true,
+      "weightsG": [
+        40,
+        50,
+        60
+      ],
+      "image": "/images/jigs/toprange/taimetal/025.webp",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0730/5950/0220/files/9498_7d35e277-25cb-4530-b960-5c79aaf3bf23.jpg?v=1771986491",
+      "jan": []
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "",
+    "en": "",
+    "pt": "Metal jig feito para pargo (madai), da superfície a correntezas fortes e águas fundas: nada firme mesmo com recolhimento morto e lento, e a escolha do peso ajusta a profundidade. 20 e 30 g são um pouco mais fusiformes, caem mais rápido e servem também para mebaru e aji; de 20 a 40 g para pargo de superfície e meia-água (ukidai) e shore; 50 e 60 g são o peso-base para 40 a 60 m de água. A linha vai a 200 g (o 80 g é o padrão para o estreito de Tsugaru), mas aqui entram só os pesos até 60 g. Cada cor tem foto oficial: 18 regulares e 7 da edição limitada de primavera 2026 (que tem só 40 g ou mais). O site não informa comprimento."
+  },
+  "images": {
+    "main": "/images/jigs/toprange/taimetal/001.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://toprange-fishing.com/collections/taimetal",
+    "additional": [
+      "https://toprange-fishing.com/collections/taimetal_2026spring"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-12",
+  "source": {
+    "reader": "novos/toprange",
+    "url": "https://toprange-fishing.com/collections/taimetal",
+    "fetchedAt": "2026-11-12",
+    "reviewedAt": null
+  }
+}

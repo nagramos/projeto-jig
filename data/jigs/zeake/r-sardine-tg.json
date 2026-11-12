@@ -7,7 +7,24 @@
   "series": null,
   "category": "metal-jig",
   "status": "reviewed",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": 62
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 70
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 78
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 85
+    }
+  ],
   "variants": [],
   "colors": [
     {
@@ -18,7 +35,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/r-sardine-tg/RSTG001.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01157-525x350x126x91x263x175x1664322320.jpg"
@@ -31,7 +53,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/r-sardine-tg/RSTG005.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01159-525x350x152x88x263x175x1664322322.jpg"
@@ -44,7 +71,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/r-sardine-tg/RSTG006.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01160-525x350x142x88x263x175x1664322323.jpg"
@@ -57,7 +89,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/r-sardine-tg/RSTG008.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01161-525x350x137x84x263x175x1664322324.jpg"
@@ -70,7 +107,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/r-sardine-tg/RSTG009.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01162-525x350x142x95x263x175x1664322326.jpg"
@@ -83,7 +125,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/r-sardine-tg/RSTG010.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01156-525x350x142x81x263x175x1664322319.jpg"

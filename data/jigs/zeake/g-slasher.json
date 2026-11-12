@@ -7,7 +7,36 @@
   "series": null,
   "category": "metal-jig",
   "status": "reviewed",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 6,
+      "lengthMm": 45
+    },
+    {
+      "weightG": 10,
+      "lengthMm": 54
+    },
+    {
+      "weightG": 15,
+      "lengthMm": 62
+    },
+    {
+      "weightG": 20,
+      "lengthMm": 67
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 75
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 82
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 94
+    }
+  ],
   "variants": [],
   "colors": [
     {
@@ -18,7 +47,15 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/g-slasher/GS001.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/c2e4bd754013249316949f304e38086b-368x245x49x57x263x175x1666311909.jpg"

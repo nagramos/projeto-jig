@@ -7,7 +7,28 @@
   "series": null,
   "category": "metal-jig",
   "status": "reviewed",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 60,
+      "lengthMm": 129
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 142
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 153
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 162
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 176
+    }
+  ],
   "variants": [],
   "colors": [
     {
@@ -18,7 +39,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/rs-long/RSL001.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01172-1-341x228x43x19x263x175x1664260487.jpg"
@@ -31,7 +58,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/rs-long/RSL002.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01170-1-341x228x43x29x263x175x1664260484.jpg"
@@ -44,7 +77,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/rs-long/RSL005.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01171-1-341x228x46x29x263x175x1664260485.jpg"
@@ -57,7 +96,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/rs-long/RSL008.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01173-1-341x228x46x22x263x175x1664260488.jpg"
@@ -70,7 +115,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/rs-long/RSL016.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01174-1-370x247x65x33x263x175x1664260490.jpg"
@@ -83,7 +134,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        60,
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/zeake/rs-long/RSL017.webp",
       "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/RS-long-341x228x43x31x263x175x1666246303.jpg"

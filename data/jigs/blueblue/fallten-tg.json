@@ -7,7 +7,28 @@
   "series": null,
   "category": "metal-jig",
   "status": "reviewed",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": 55
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 62
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 67
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 65
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 75
+    }
+  ],
   "variants": [],
   "colors": [
     {
@@ -18,7 +39,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/blueblue/fallten-tg/001.webp",
       "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg01_w500px_h129px.png"
@@ -31,7 +58,11 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
       "jan": [],
       "image": "/images/jigs/blueblue/fallten-tg/002.webp",
       "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg02_2_w500px_h129px.png"
@@ -44,7 +75,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/blueblue/fallten-tg/003.webp",
       "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg03uv_2_w500px_h129px.png"
@@ -57,7 +94,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/blueblue/fallten-tg/004.webp",
       "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg04gl_w500px_h129px.png"
@@ -70,7 +113,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/blueblue/fallten-tg/005.webp",
       "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg05_w500px_h129px.png"
@@ -83,7 +132,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/blueblue/fallten-tg/007.webp",
       "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg07gl_w500px_h129px.png"
@@ -96,7 +151,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/blueblue/fallten-tg/008.webp",
       "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg08_w500px_h129px.png"
@@ -109,7 +170,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/blueblue/fallten-tg/009.webp",
       "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg09gl_w500px_h129px.png"
@@ -122,7 +189,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/blueblue/fallten-tg/010.webp",
       "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg10gl_w500px_h129px.png"
@@ -135,7 +208,13 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        30,
+        40,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/blueblue/fallten-tg/013.webp",
       "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg13_w500px_h129px.png"
@@ -148,7 +227,10 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/blueblue/fallten-tg/014.webp",
       "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg14_w500px_h133px.png"
@@ -161,7 +243,11 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        20,
+        60,
+        80
+      ],
       "jan": [],
       "image": "/images/jigs/blueblue/fallten-tg/015.webp",
       "sourceImage": "https://www.bluebluefishing.com/files_thumbnail/item_fallten_TG_tg15gl_w500px_h133px.png"

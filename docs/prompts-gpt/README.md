@@ -7,10 +7,10 @@ Ordem sugerida: primeiro as regiões (JP-01 a JP-06), depois os temas de peixe e
 
 | Prompt | Foco | Status |
 |---|---|---|
-| JP-01 | Kyushu e Okinawa | a enviar |
-| JP-02 | Kansai | a enviar |
-| JP-03 | Kanto | a enviar |
-| JP-04 | Chubu | a enviar |
+| JP-01 | Kyushu e Okinawa | importado (PUDLEE, LUMICA) |
+| JP-02 | Kansai | importado (KAIYU, MAD PIRATES) |
+| JP-03 | Kanto | enviado ao GPT; aguardando o zip |
+| JP-04 | Chubu | pronto para enviar |
 | JP-05 | Tohoku | a enviar |
 | JP-06 | Chugoku e Shikoku | a enviar |
 | JP-07 | Peixe-sabre e sawara (tachiuo) | a enviar |
@@ -26,6 +26,10 @@ Ordem sugerida: primeiro as regiões (JP-01 a JP-06), depois os temas de peixe e
 | JP-17 | Metalurgia: Tsubame-Sanjo, Takaoka e Osaka | a enviar |
 
 Atualize a coluna "Status" ao enviar cada prompt (enviado, voltou, importado).
+
+Todos os prompts JP-01 a JP-17 têm duas regras aprendidas nas rodadas: (1) trazer a URL direta de cada imagem e dizer se abre; (2) tentar decodificar páginas com texto ilegível (EUC-JP ou Shift_JIS) antes de dar a página como inacessível.
+
+Lições das rodadas importadas: o GPT erra ao dizer que não há logo ou foto (achamos no site); fotos de cor de alguns sites mostram exemplares de peso maior; lojas antigas em EUC-JP parecem quebradas mas abrem decodificando.
 
 ## Outras regiões (prompts já escritos na conversa, ainda não salvos aqui)
 - Ásia sem Japão e China; Coreia do Sul e Taiwan; Europa do Norte e Central; Sudeste e Sul da Ásia; Oriente Médio e África.

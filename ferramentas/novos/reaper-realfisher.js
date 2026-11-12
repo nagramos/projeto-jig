@@ -1,6 +1,6 @@
 // Pacote GPT de 2026-11-12 (JP + EUA): Reaper Slow Pitch (US, Shopify) e Real Fisher (JP, site estático). Só pesos ≤ 60 g.
 //   Reaper: Bomber Jigs (60 g), Micro "Bomber" Jigs (10 e 20 g), Rocker Jig (10 g), Micro Jig 15 g, Strafe Jig (60 g).
-//   Real Fisher: Ebi Jig (40 e 60 g; a linha vai a 200 g). Fora: Urume Jig (150 g+), Ajigo Slow (a loja só tem 80 g+), Ika/Ebi Raba (pesos não confirmados),
+//   Real Fisher: Ebi Jig (40 e 60 g; a linha vai a 200 g) e Ika Raba (45 e 60 g; o cartaz oficial lista 45 a 200 g). Fora: Urume Jig (150 g+), Ajigo Slow (a loja só tem 80 g+), Ebi Raba (não pedido),
 //   Flowful Works (jighead com softbait), Peace☆Craft (iscas de madeira), [FISH]rx (soft plastics e bladed jig), Reaper NSP stickbait.
 // Rodar:  node ferramentas/novos/reaper-realfisher.js   (pode ser repetido)
 import path from 'node:path';
@@ -50,3 +50,16 @@ await gravarModelo({
 const a = path.join(DATA, 'jigs', 'real-fisher', 'ebi-jig.json'); const j = lerJson(a);
 j.description = { ja: '', en: '', pt: 'Metal jig com forma realista de camarão (ebi), lançado em abril de 2026, com glow e keimura em todas as cores. Serve para jigging, SLJ e light jigging, para robalos, pargos e peixes de fundo. Cadastrado só nos pesos até 60 g (40 e 60 g); a linha vai a 200 g. Os nomes das cores são transliterados do japonês. As fotos das cores são recortes do cartaz oficial do modelo.' };
 for (const c of j.colors) c.sourceImage = 'https://real-fisher.com/lure/image53.jpg'; gravarJson(a, j);
+
+// Ika Raba (烏賊ラバ): híbrido tairaba/inchiku com saia de lula. O cartaz oficial (lure/image4.jpg) lista os pesos 45, 60, 80, 100, 120, 150 e 200 g; tamanho S (45 a 80 g) tem as 10 cores.
+const IKA = [['Full Silver', 'フルシルバー'], ['Midokin', 'ミドキン'], ['Akakin', 'アカキン'], ['Burupin', 'ブルピン'], ['Keimura Aori Glow', 'ケイムラアオリグロー'], ['Keimura Kensaki Glow', 'ケイムラケンサキグロー'],
+  ['Keimura Purple Glow', 'ケイムラパープルグロー'], ['Ghost Orange', 'ゴーストオレンジ'], ['Zebra Red', 'ゼブラレッド'], ['Zebra Orange', 'ゼブラオレンジ']];
+await gravarModelo({
+  fab: 'real-fisher', slug: 'ika-raba', name: 'Ika Raba', nameJa: '烏賊ラバ', url: 'https://real-fisher.com/lure.html', urls: [],
+  sizes: [{ weightG: 45 }, { weightG: 60 }], galeria: [],
+  colors: IKA.map(([name, nameJa], i) => ({ code: String(i + 1).padStart(2, '0'), name, nameJa, weightsG: [45, 60], image: path.join(RAIZ, 'ferramentas/brutos/real-fisher/ika-raba', String(i + 1).padStart(2, '0') + '.png') })),
+  description: '', features: [],
+});
+const b = path.join(DATA, 'jigs', 'real-fisher', 'ika-raba.json'); const k = lerJson(b);
+k.description = { ja: '', en: '', pt: 'Híbrido de tai rubber e inchiku com saia imitando lula, de rolamento e queda marcados, para pargos e peixes de fundo. Cadastrado só nos pesos até 60 g (45 e 60 g); o cartaz oficial lista de 45 a 200 g. Os nomes das cores são transliterados do japonês e as fotos são recortes do cartaz oficial do modelo.' };
+for (const c of k.colors) c.sourceImage = 'https://real-fisher.com/lure/image4.jpg'; gravarJson(b, k);

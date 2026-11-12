@@ -151,7 +151,15 @@
     "main": "/images/jigs/major-craft/tidrift-blade/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "6IhzVuMh7Tw",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/trb/",
     "additional": [],
@@ -167,5 +175,19 @@
     "url": "https://www.majorcraft.co.jp/lure/trb/",
     "fetchedAt": "2026-11-07",
     "reviewedAt": null
-  }
+  },
+  "usage": [
+    {
+      "image": "/images/jigs/major-craft/tidrift-blade/uso-1.webp",
+      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/TDB-1-1024x1024.png"
+    },
+    {
+      "image": "/images/jigs/major-craft/tidrift-blade/uso-2.webp",
+      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/TDB-3-1024x1024.png"
+    },
+    {
+      "image": "/images/jigs/major-craft/tidrift-blade/uso-3.webp",
+      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/TDB-2-1024x1024.png"
+    }
+  ]
 }

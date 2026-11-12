@@ -2,7 +2,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://projeto-jig.nikollas-ramos.workers.dev',
+  site: 'https://jigpedia.com',
   output: 'static',
   trailingSlash: 'ignore',
   build: { format: 'directory' },

@@ -10,7 +10,7 @@
 
 ## Diagnóstico editorial, funcionalidades e plano de evolução | 11 de novembro de 2026
 
-Site: https://projeto-jig.nikollas-ramos.workers.dev/
+Site: https://jigpedia.com/
 
 # Resumo executivo
 
@@ -40,7 +40,7 @@ Adicionar favoritos sem login na primeira versão, com a possibilidade posterior
 
 # 2. Ampliação da seção Aprenda
 
-Preservar os vídeos já selecionados, especialmente os da BlueBlue, do Nabu/Gogo Fishing e do Numata, e ampliar a área educacional existente em https://projeto-jig.nikollas-ramos.workers.dev/aprenda/. O foco editorial permanece em light shore jigging, slow jig de arremesso e pesca de praia ou pedras — não em jigging vertical embarcado.
+Preservar os vídeos já selecionados, especialmente os da BlueBlue, do Nabu/Gogo Fishing e do Numata, e ampliar a área educacional existente em https://jigpedia.com/aprenda/. O foco editorial permanece em light shore jigging, slow jig de arremesso e pesca de praia ou pedras — não em jigging vertical embarcado.
 
 ## 2.1. Diagramas e animações didáticas
 
@@ -77,7 +77,7 @@ A coleção histórica da Maria deve funcionar como referência para futuras pá
 - Identificar situação do modelo: atual, descontinuado ou não verificado.
 - Relacionar modelos anteriores, sucessores e variantes sem afirmar parentescos não documentados.
 
-Exemplo de ficha histórica: https://projeto-jig.nikollas-ramos.workers.dev/jigs/maria/mar-amigo-ii/
+Exemplo de ficha histórica: https://jigpedia.com/jigs/maria/mar-amigo-ii/
 
 # 5. Experiência da página inicial
 
@@ -105,7 +105,7 @@ Apresentação → descoberta por peso e país → fabricantes → explore por t
 
 Caso a confirmar: a ficha do Megabass MAKIPPA foi citada na análise como tendo conflito entre gramaturas e disponibilidade das cores. O comportamento deve ser rechecado diretamente no site e nas fontes antes de qualquer correção de base.
 
-Referência: https://projeto-jig.nikollas-ramos.workers.dev/jigs/megabass/makippa/
+Referência: https://jigpedia.com/jigs/megabass/makippa/
 
 # 7. SEO, indexação e descoberta orgânica
 
@@ -154,7 +154,7 @@ A principal vantagem competitiva do Jigpedia não é somente o tamanho do cadast
 
 # Links do projeto
 
-- Página inicial: https://projeto-jig.nikollas-ramos.workers.dev/
-- Aprenda: https://projeto-jig.nikollas-ramos.workers.dev/aprenda/
-- Maria — Mar Amigo II: https://projeto-jig.nikollas-ramos.workers.dev/jigs/maria/mar-amigo-ii/
-- Megabass — MAKIPPA: https://projeto-jig.nikollas-ramos.workers.dev/jigs/megabass/makippa/
+- Página inicial: https://jigpedia.com/
+- Aprenda: https://jigpedia.com/aprenda/
+- Maria — Mar Amigo II: https://jigpedia.com/jigs/maria/mar-amigo-ii/
+- Megabass — MAKIPPA: https://jigpedia.com/jigs/megabass/makippa/

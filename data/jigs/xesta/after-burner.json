@@ -145,7 +145,15 @@
     "main": "/images/jigs/xesta/after-burner/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "OQZBV76e7hg",
+      "title": "",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://xesta.jp/after-burner/",
     "additional": [],
@@ -164,5 +172,6 @@
     "fetchedAt": "2026-11-06",
     "reviewedAt": "2026-11-06"
   },
-  "notes": "A página oficial não informa os pesos."
+  "notes": "A página oficial não informa os pesos.",
+  "usage": []
 }

@@ -213,7 +213,15 @@
       "/images/jigs/perry-fishing/sea-tiger/g03.webp"
     ]
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "eE4n2RTa50o",
+      "title": "",
+      "scope": "model",
+      "lang": "en"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.perryfishing.com/sea-tiger.html",
     "additional": [],

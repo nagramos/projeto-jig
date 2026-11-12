@@ -8,7 +8,7 @@ export const MAX_GRUPOS = 5;
 export const MENU = [
   { id: 'catalogo', nome: 'Catálogo', itens: [
     { id: 'jigs', nome: 'Jigs', href: '/jigs/' },
-    { id: 'fabricantes', nome: 'Fabricantes', href: '/fabricantes/' },
+    { id: 'fabricantes', nome: 'Marcas', href: '/fabricantes/' },
     { id: 'peso', nome: 'Por peso', href: '/#peso' },
   ] },
   // grupo com "href" e sem "itens" = link direto, sem submenu

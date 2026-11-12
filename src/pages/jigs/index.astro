@@ -7,14 +7,14 @@ import { jigs, fabricantes, FAIXAS, paises } from '../../lib/dados.js';
   <div class="page-head" slot="head">
     <div class="crumbs"><a href="/">Início</a> › Jigs</div>
     <h1>Catálogo de jigs</h1>
-    <p>{jigs.length} modelos de {fabricantes.length} fabricantes. Filtre por marca, peso ou nome.</p>
+    <p>{jigs.length} jigs de {fabricantes.length} marcas. Filtre por marca, peso ou nome.</p>
   </div>
 
   <main class="wrap">
     <section style="padding-top:28px">
       <form class="filtros" id="filtros" onsubmit="return false">
-        <select name="fabricante" aria-label="Fabricante">
-          <option value="">Todos os fabricantes</option>
+        <select name="fabricante" aria-label="Marca">
+          <option value="">Todas as marcas</option>
           {fabricantes.map(f => <option value={f.id}>{f.name} ({f.jigs.length})</option>)}
         </select>
         <select name="pais" aria-label="País da marca">

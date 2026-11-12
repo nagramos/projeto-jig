@@ -10,7 +10,7 @@ Ordem sugerida: primeiro as regiões (JP-01 a JP-06), depois os temas de peixe e
 | JP-01 | Kyushu e Okinawa | importado (PUDLEE, LUMICA) |
 | JP-02 | Kansai | importado (KAIYU, MAD PIRATES) |
 | JP-03 | Kanto | enviado ao GPT; aguardando o zip |
-| JP-04 | Chubu | enviado ao dono (2026-11-12); aguardando ZIP |
+| JP-04 | Chubu | importado (RiseBell; demais pendentes ou fora) |
 | JP-05 | Tohoku | a enviar |
 | JP-06 | Chugoku e Shikoku | a enviar |
 | JP-07 | Peixe-sabre e sawara (tachiuo) | a enviar |

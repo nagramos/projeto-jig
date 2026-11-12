@@ -194,15 +194,12 @@ const dataBR = d => (d && /^\d{4}-\d{2}-\d{2}/.test(d)) ? d.slice(0, 10).split('
       </section>
     )}
 
-    <section style="padding-top:0">
-      <div class="sec-head"><div><div class="kicker">Transparência <span class="jp">出典</span></div><h2>Fonte e verificação</h2></div></div>
-      <dl class="fonte">
-        <div><dt>Situação do modelo</dt><dd>{jig.discontinued ? 'Fora de linha' : 'Atual ou não verificada'}</dd></div>
-        <div><dt>Fonte dos dados</dt><dd>{fonteUrl ? <a href={fonteUrl} target="_blank" rel="noopener">{hostFonte} ↗</a> : 'Cadastro manual'}</dd></div>
-        <div><dt>Coletado em</dt><dd>{dataBR(jig.source?.fetchedAt || jig.addedAt)}</dd></div>
-        <div><dt>Conferido por pessoa</dt><dd>{jig.source?.reviewedAt ? dataBR(jig.source.reviewedAt) : 'Ainda não'}</dd></div>
-      </dl>
-    </section>
+    <p class="fonte-linha">
+      <span>Fonte: {fonteUrl ? <a href={fonteUrl} target="_blank" rel="noopener">{hostFonte} ↗</a> : 'cadastro manual'}</span>
+      <span>coletado em {dataBR(jig.source?.fetchedAt || jig.addedAt)}</span>
+      <span>{jig.source?.reviewedAt ? `conferido em ${dataBR(jig.source.reviewedAt)}` : 'ainda não conferido por pessoa'}</span>
+      {jig.discontinued && <span>fora de linha</span>}
+    </p>
 
     {relacionados.length > 0 && (
       <section style="padding-top:0">

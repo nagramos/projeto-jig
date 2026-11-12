@@ -583,11 +583,9 @@ html.menu-aberto{overflow:hidden}
 .cor{position:relative}
 .cor.ilustrativa img{opacity:.55}
 .cor .ilus{position:absolute;top:8px;left:8px;font-size:10px;font-weight:600;color:var(--muted);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:4px;padding:1px 6px}
-/* Fonte e verificação */
-.fonte{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:0}
-.fonte>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-.fonte dt{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.fonte dd{margin:4px 0 0;font-size:14px;overflow-wrap:anywhere}
+/* Fonte e verificação: uma linha discreta no fim da ficha */
+.fonte-linha{display:flex;flex-wrap:wrap;gap:2px 14px;margin:8px 0 30px;font-size:12px;color:var(--muted)}
+.fonte-linha a{color:inherit;text-decoration:underline}
 /* Sobre a marca */
 .sobre-marca{max-width:760px}
 .sobre-marca p{margin:0 0 12px;line-height:1.65}

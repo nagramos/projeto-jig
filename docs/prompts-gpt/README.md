@@ -34,3 +34,9 @@ Lições das rodadas importadas: o GPT erra ao dizer que não há logo ou foto (
 ## Outras regiões (prompts já escritos na conversa, ainda não salvos aqui)
 - Ásia sem Japão e China; Coreia do Sul e Taiwan; Europa do Norte e Central; Sudeste e Sul da Ásia; Oriente Médio e África.
 - A fazer: Brasil; América do Sul e Canadá.
+
+## Mercados e leilões (descoberta)
+
+| Prompt | Foco | Status |
+|---|---|---|
+| MKT-01 | Yahoo Auctions, Yahoo Flea Market, Mercari, Rakuma, minne/Creema: marcas artesanais e pouco conhecidas | pronto para enviar (2026-11-13) |

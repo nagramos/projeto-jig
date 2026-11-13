@@ -3,6 +3,7 @@
 const arquivosFab = import.meta.glob('../../data/manufacturers/*.json', { eager: true, import: 'default' });
 const arquivosJig = import.meta.glob('../../data/jigs/*/*.json', { eager: true, import: 'default' });
 const arquivosHome = import.meta.glob('../../data/home.json', { eager: true, import: 'default' });
+const arquivosDatas = import.meta.glob('../../data/cadastro-datas.json', { eager: true, import: 'default' });
 
 const arquivosCores = import.meta.glob('../../data/traducoes/cores-en.json', { eager: true, import: 'default' });
 const arquivosTextos = import.meta.glob('../../data/traducoes/textos-pt/*.json', { eager: true, import: 'default' });
@@ -113,11 +114,15 @@ export function faixaTotal(lista) {
   return `${num(Math.min(...todos))}–${num(Math.max(...todos))} g`;
 }
 
-/** Últimos jigs cadastrados (com foto primeiro) */
+/** Data e hora do cadastro de um jig (milissegundos): addedTs do próprio jig, senão data/cadastro-datas.json (rode ferramentas/datar-cadastros.js), senão só o dia. */
+const DATAS_CADASTRO = Object.values(arquivosDatas)[0] || {};
+export const quandoCadastrado = j => Date.parse(j.addedTs || DATAS_CADASTRO[`${j.manufacturer}/${j.slug}`] || j.addedAt || '') || 0;
+
+/** Últimos jigs cadastrados (só com foto), do mais novo ao mais antigo */
 export function ultimos(n = 8) {
   return [...jigs]
     .filter(j => j.images?.main)
-    .sort((a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || porNome(a, b))
+    .sort((a, b) => quandoCadastrado(b) - quandoCadastrado(a) || porNome(a, b))
     .slice(0, n);
 }
 

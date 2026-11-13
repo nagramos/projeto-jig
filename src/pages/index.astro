@@ -1,21 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
 import BrandTile from '../components/BrandTile.astro';
+import LinhaDescobrir from '../components/LinhaDescobrir.astro';
 import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, videoDestaque, paises } from '../lib/dados.js';
 
 const total = jigs.length;
 const topPaises = paises.slice(0, 5);
 const continentes = Object.entries(Object.groupBy(paises, p => p.continente));
 const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
-
-// Fabricante em destaque: escolhido à mão em data/home.json (campo "fabricante_destaque").
-// "modelos_destaque" (opcional) indica os modelos; sem ele, entram os de mais cores com foto.
-const destaque = fabricante(home.fabricante_destaque) || fabricantes[0];
-const comFoto = j => (j.colors || []).filter(c => c.image).length;
-const escolhidos = (home.modelos_destaque || []).map(s => destaque.jigs.find(j => j.slug === s)).filter(Boolean);
-const modelosDestaque = escolhidos.length
-  ? escolhidos
-  : [...destaque.jigs].filter(j => j.images?.main).sort((a, b) => comFoto(b) - comFoto(a)).slice(0, 6);
 
 // faixa "Coleção Maria" (abaixo dos vídeos): leva à página histórica do fabricante Maria
 const maria = fabricante('maria');
@@ -41,7 +33,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
 <Base ativo="">
   <div class="hero" slot="head">
     <div class="txt">
-      <p class="sub">Seja bem-vindo à</p>
+      <p class="sub">A enciclopédia dos jigs de todo o mundo</p>
       <h1>Jigpedia</h1>
       <p class="tag">Jigs para curiosos</p>
       <div class="stats">
@@ -99,30 +91,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
     </div>
   </div>
 
-  <section class="destaque">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><div class="kicker">Marca em destaque <span class="jp">注目</span></div><h2>{destaque.name}</h2></div>
-        <a class="more" href={urlFab(destaque)}>Ver todos →</a>
-      </div>
-      <div class="dest-row rolavel">
-        <a class="dest-brand" href={urlFab(destaque)}>
-          <div class="lb">{destaque.logo ? <img src={destaque.logo} alt={destaque.name} loading="lazy"> : <b style="color:var(--indigo)">{destaque.name}</b>}</div>
-          <span>{destaque.jigs.length} modelos</span>
-        </a>
-        {modelosDestaque.map(j => (
-          <a class="mini" href={urlJig(j)}>
-            <div class="im">{j.images?.main ? <img src={j.images.main} alt="" loading="lazy"> : null}</div>
-            <div>
-              <h4>{j.name}</h4>
-              {j.nameJa && j.nameJa.toLowerCase() !== j.name.toLowerCase() && <div class="ja jp">{j.nameJa}</div>}
-              <div class="w"><span class="p">{faixaPesos(pesos(j))}</span>{j.colors?.length ? <span class="c"><i aria-hidden="true"></i>{j.colors.length} cores</span> : null}</div>
-            </div>
-          </a>
-        ))}
-      </div>
-    </div>
-  </section>
+  <LinhaDescobrir />
 
   <section class="action" id="videos">
     <div class="wrap">

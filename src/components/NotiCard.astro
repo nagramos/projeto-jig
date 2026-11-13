@@ -1,0 +1,24 @@
+---
+// Cartão de notícia: assunto, carimbo vermelho com a data, título, fonte (ponto colorido) e link para a matéria original.
+import { tr, rota } from '../lib/i18n.js';
+const { n, lang = 'pt' } = Astro.props;
+const t = tr(lang);
+const FONTES = { 'LureNewsR': { cls: 'f-ln' }, 'TSURI HACK': { cls: 'f-th' }, 'Lure Magazine Plus': { cls: 'f-lm' } };
+const TEMAS = { metal: 'Metal jig', blade: 'Blade jig', lsj: 'Light shore jig', surf: 'Surf', isca: 'Isca' };
+const f = FONTES[n.fonte] || { cls: 'f-ln' };
+const d = new Date(n.data + 'T12:00:00Z');
+const p = new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'pt-BR', { timeZone: 'UTC', day: '2-digit', month: 'short' }).formatToParts(d);
+const dia = p.find(x => x.type === 'day')?.value; const mes = (p.find(x => x.type === 'month')?.value || '').replace('.', '');
+const titulo = (lang === 'en' ? n.en : n.pt) || n.pt;
+---
+<a class={`noti-card ${f.cls}`} href={n.url} target="_blank" rel="noopener noreferrer" lang={lang === 'en' ? 'en' : 'pt-BR'}>
+  <div class="noti-cab">
+    {n.tema && TEMAS[n.tema] ? <span class="noti-tema">{t(TEMAS[n.tema])}</span> : <span></span>}
+    <span class="noti-carimbo" aria-hidden="true"><b>{dia}</b><small>{mes}</small></span>
+  </div>
+  <h3>{titulo}</h3>
+  <div class="noti-pe">
+    <span class="noti-fonte"><i aria-hidden="true"></i>{n.fonte}</span>
+    <span class="noti-ler">{t('Ler na fonte')} <i aria-hidden="true">↗</i></span>
+  </div>
+</a>

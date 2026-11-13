@@ -1,25 +1,18 @@
 ---
 // "Notícias do mundo do jig": curadoria semanal (data/noticias.json). Só título, fonte, data e link para a matéria original.
 import { noticias } from '../lib/dados.js';
-import { tr, rota, dataL } from '../lib/i18n.js';
+import { tr, rota } from '../lib/i18n.js';
+import NotiCard from './NotiCard.astro';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
 const lista = noticias.slice(0, 6);
-const tit = n => (lang === 'en' ? n.en : n.pt) || n.pt;
 ---
 {lista.length > 0 && (
   <section class="noti" aria-labelledby="noti-titulo">
     <div class="wrap">
       <div class="sec-head"><h2 class="kicker" id="noti-titulo"><span class="k jp" aria-hidden="true">報</span>{t('Notícias do mundo do jig')}</h2><a class="more" href={rota(lang, '/noticias/')}>{t('Ver todas')} →</a></div>
       <div class="noti-row rolavel">
-        {lista.map(n => (
-          <a class="noti-card" href={n.url} target="_blank" rel="noopener noreferrer" lang={lang === 'en' ? 'en' : 'pt-BR'}>
-            <div class="noti-meta"><span class="noti-fonte">{n.fonte}</span><span>{dataL(n.data, lang)}</span></div>
-            <h3>{tit(n)}</h3>
-            <p class="noti-ja jp" lang="ja">{n.ja}</p>
-            <span class="noti-ler">{t('Ler na fonte')} ↗</span>
-          </a>
-        ))}
+        {lista.map(n => <NotiCard n={n} lang={lang} />)}
       </div>
     </div>
   </section>

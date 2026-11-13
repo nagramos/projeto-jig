@@ -639,10 +639,10 @@ html.menu-aberto{overflow:hidden}
 .noti-card.f-lm{--acc:#b98a2e}
 .noti-card{padding:16px 18px 16px;gap:10px}
 .noti-cab{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px}
-.noti-carimbo{flex:0 0 auto;width:46px;height:46px;background:var(--shu);color:#fff;border-radius:4px 10px 4px 10px;display:grid;place-content:center;text-align:center;line-height:1;transform:rotate(4deg);box-shadow:0 4px 10px -6px rgba(15,31,61,.6)}
+.noti-carimbo{flex:0 0 auto;width:46px;height:46px;background:var(--paper-2);color:var(--indigo-2);border-radius:4px 10px 4px 10px;display:grid;place-content:center;text-align:center;line-height:1;transform:rotate(4deg);box-shadow:0 3px 8px -5px rgba(15,31,61,.45)}
 .noti-carimbo b{font-size:17px}
 .noti-carimbo small{display:block;margin-top:2px;font-size:9px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
-.noti-tema{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,#fff);border-radius:999px;padding:3px 10px}
+.noti-tema{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--indigo-2);background:color-mix(in srgb,var(--sea) 22%,#fff);border-radius:999px;padding:3px 10px}
 .noti-card h3{margin:0;font-size:18px;line-height:1.3}
 .noti-pe{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid var(--line);font-size:13px}
 .noti-fonte{display:flex;align-items:center;gap:7px;min-width:0;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

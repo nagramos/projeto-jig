@@ -11,7 +11,7 @@ import { lerDuel } from '../lib/duel.js';
 
 const FICHAS = [
   { pid: 1618, fab: 'duel', slug: 'hardcore-monster-shot-s', name: 'HARDCORE® MONSTER SHOT® (S)', nameJa: 'ハードコア® モンスターショット®（S）', pesoMax: 60,
-    pt: 'Sinking pencil pesado de longo alcance (mais de 100 m): junta a distância de lançamento de um jig com o apelo de um plug. Corpo de parede grossa com arame passante, para costão e offshore. Cai na horizontal, rolando, como isca fraca, e a cabeça que "pega" a água com o peso muito baixo permite recolhida lenta ou rápida, jerk de um passo e skipping. Entrou por decisão do Nik, mesmo fora do padrão do site (metal jig); aqui constam só os tamanhos de 65 a 125 mm (25 a 60 g).',
+    pt: 'Jig minnow (isca híbrida jig × plug): junta a distância de lançamento de um jig (mais de 100 m nos testes da DUEL) com o apelo de nado de um plug. Corpo de parede grossa com arame passante, para costão e offshore. Cai na horizontal, rolando, como isca fraca, e a cabeça que "pega" a água com o peso muito baixo permite recolhida lenta ou rápida, jerk de um passo e skipping. A própria DUEL e a imprensa japonesa também o chamam de heavy sinking pencil, porque a fronteira entre as duas categorias é difusa. Aqui constam os tamanhos de 65 a 125 mm (25 a 60 g); o de 140 mm/100 g fica de fora.',
     feats: ['Corpo grosso de alta resistência com arame passante, para costão e offshore.', 'Cai na horizontal, rolando e balançando, imitando uma isca fraca e quase sem vida.', 'Cabeça que pega a água e peso muito baixo: serve para recolhida rápida ou lenta, jerk de um passo e skipping.'],
     titulosPt: ['Corpo grosso com arame passante', 'Queda rolando na horizontal', 'Ação versátil'] },
 ];

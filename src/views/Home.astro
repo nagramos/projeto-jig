@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import BrandTile from '../components/BrandTile.astro';
 import LinhaDescobrir from '../components/LinhaDescobrir.astro';
+import Noticias from '../components/Noticias.astro';
 import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, videoDestaque, paises, nomePais } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 
@@ -98,6 +99,8 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
   </div>
 
   <LinhaDescobrir lang={lang} />
+
+  <Noticias lang={lang} />
 
   <section class="action" id="videos">
     <div class="wrap">

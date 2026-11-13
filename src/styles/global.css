@@ -624,6 +624,25 @@ html.menu-aberto{overflow:hidden}
 .dc-mini img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
 @media (max-width:900px){.dc-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:12px;margin-inline:-20px;padding-inline:20px;scrollbar-width:thin}.dc-row>.dc{flex:0 0 84%;scroll-snap-align:center}}
 
+/* ---------- home: Notícias do mundo do jig ---------- */
+.noti{padding:6px 0 30px}
+.noti .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px;padding-bottom:10px}
+.noti .sec-head h2{margin:0;display:flex;align-items:center;gap:10px;font-size:28px;letter-spacing:0;text-transform:none;color:var(--ink)}
+.noti .sec-head .k{display:grid;place-items:center;min-width:34px;height:28px;background:var(--shu);color:#fff;font-size:16px;font-weight:700;border-radius:4px 8px 4px 8px;transform:rotate(-2deg)}
+.noti .more{white-space:nowrap;font-weight:600;color:var(--shu)}
+.noti-row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.noti-row>.noti-card{flex:0 0 min(300px,80%);scroll-snap-align:start}
+.noti-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;padding:26px 0 30px}
+.noti-card{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:transform .15s,box-shadow .15s}
+.noti-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(15,31,61,.45)}
+.noti-meta{display:flex;justify-content:space-between;gap:8px;font-size:12px;letter-spacing:.06em;color:var(--muted)}
+.noti-fonte{font-weight:700;text-transform:uppercase;color:var(--shu)}
+.noti-card h3{margin:0;font-size:18px;line-height:1.3}
+.noti-ja{margin:0;font-size:12.5px;line-height:1.4;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.noti-ler{margin-top:auto;padding-top:6px;font-size:13px;font-weight:600;color:var(--shu)}
+
+@media (max-width:600px){.noti .sec-head{flex-wrap:wrap}.noti .sec-head h2{font-size:23px}}
+
 /* ---------- página Últimos jigs ---------- */
 .ult-topo{position:relative}
 .ult-topo .ult-selo{position:absolute;right:0;top:0;background:var(--shu);color:#fff;font-size:30px;font-weight:700;line-height:1;padding:9px 12px;border-radius:4px 10px 4px 10px;transform:rotate(3deg)}

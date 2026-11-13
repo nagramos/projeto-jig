@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import { noticias } from '../lib/dados.js';
+import { tr, rota, dataL } from '../lib/i18n.js';
+const { lang = 'pt' } = Astro.props;
+const t = tr(lang);
+const tit = n => (lang === 'en' ? n.en : n.pt) || n.pt;
+---
+<Base title={t('Notícias do mundo do jig')} description={t('Seleção semanal de notícias sobre jigs, shore jigging e pesca de surf com iscas artificiais, com link para a fonte original.')} ativo="" lang={lang} alternates={{ pt: '/noticias/', en: '/en/noticias/' }}>
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {t('Notícias do mundo do jig')}</div>
+    <h1>{t('Notícias do mundo do jig')}</h1>
+    <p>{t('Seleção feita toda segunda-feira em portais japoneses de pesca. Mostramos só o título e levamos você à matéria original.')}</p>
+  </div>
+  <main class="wrap">
+    <div class="noti-lista">
+      {noticias.map(n => (
+        <a class="noti-card" href={n.url} target="_blank" rel="noopener noreferrer" lang={lang === 'en' ? 'en' : 'pt-BR'}>
+          <div class="noti-meta"><span class="noti-fonte">{n.fonte}</span><span>{dataL(n.data, lang)}</span></div>
+          <h3>{tit(n)}</h3>
+          <p class="noti-ja jp" lang="ja">{n.ja}</p>
+          <span class="noti-ler">{t('Ler na fonte')} ↗</span>
+        </a>
+      ))}
+    </div>
+  </main>
+</Base>

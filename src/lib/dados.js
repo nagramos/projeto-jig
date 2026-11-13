@@ -180,3 +180,7 @@ export function aprendaPagina() {
   const r = ids => ids.map(id => videoPorId(id) || (() => { throw new Error(`Aprenda: vídeo sem registro: ${id}`); })());
   return { ...APRENDA, destaqueVideo: r([APRENDA.destaque])[0], selecaoVideos: r(APRENDA.selecao || []), secoes: APRENDA.secoes.map(s => ({ ...s, lista: r(s.videos) })) };
 }
+
+// Notícias do mundo do jig (curadoria semanal, data/noticias.json): do mais novo ao mais antigo
+const arquivosNoticias = import.meta.glob('../../data/noticias.json', { eager: true, import: 'default' });
+export const noticias = [...((Object.values(arquivosNoticias)[0] || {}).itens || [])].sort((a, b) => b.data.localeCompare(a.data));

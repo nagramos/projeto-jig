@@ -598,3 +598,47 @@ html.menu-aberto{overflow:hidden}
 .medidas-linha{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:10px 0 0;font-size:13px;color:var(--muted)}
 .medidas-linha>span:first-child{font-size:11px;letter-spacing:.08em;text-transform:uppercase}
 .medidas-linha .item-med b{color:var(--ink,inherit);font-weight:600}
+
+/* ---------- home: Descubra hoje (3 cartões) ---------- */
+.desc{padding:26px 0 30px}
+.desc .sec-head{margin-bottom:16px;padding-bottom:10px}
+.desc .sec-head h2{font-size:22px}
+.dc-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.dc{display:grid;grid-template-rows:auto 208px auto auto;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;padding-bottom:18px;transition:transform .15s,box-shadow .15s}
+.dc:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(15,31,61,.45)}
+.dc-rot{display:flex;align-items:center;gap:10px;padding:16px 18px 12px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.dc-rot .k{display:grid;place-items:center;min-width:34px;height:26px;background:var(--shu);color:#fff;font-size:15px;font-weight:700;border-radius:4px 8px 4px 8px;letter-spacing:0;text-transform:none;transform:rotate(-2deg)}
+.dc-vis{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:center;min-height:0;overflow:hidden;background:#fff}
+.dc-vis img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.dc-mapa img{object-fit:cover;mix-blend-mode:normal}
+.dc-txt{padding:16px 18px 0;min-height:92px}
+.dc-txt h3{margin:0;font-size:28px;line-height:1.12;overflow-wrap:anywhere}
+.dc-txt h3 small{display:inline-block;white-space:nowrap;margin-left:8px;font-size:15px;font-weight:500;color:var(--muted)}
+.dc-txt p{margin:6px 0 0;font-size:14.5px;color:var(--muted)}
+.dc-pe{display:flex;align-items:center;gap:14px;padding:14px 18px 0;min-height:56px}
+.dc:hover .btn{background:#b9371f}
+.dc-mini{display:flex;gap:6px;margin-left:auto}
+.dc-mini span{width:38px;height:38px;border:1px solid var(--line);border-radius:8px;background:#fff;display:grid;place-items:center;overflow:hidden}
+.dc-mini img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+@media (max-width:900px){.dc-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:12px;margin-inline:-20px;padding-inline:20px;scrollbar-width:thin}.dc-row>.dc{flex:0 0 84%;scroll-snap-align:center}}
+
+/* ---------- página Últimos jigs ---------- */
+.ult-topo{position:relative}
+.ult-topo .ult-selo{position:absolute;right:0;top:0;background:var(--shu);color:#fff;font-size:30px;font-weight:700;line-height:1;padding:9px 12px;border-radius:4px 10px 4px 10px;transform:rotate(3deg)}
+.ult-faixa{height:46px;background:var(--seigaiha);border-bottom:1px solid #0a1328}
+.ult-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:26px 0 8px}
+.ult-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.ult-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(15,31,61,.45)}
+.ult-card .n{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.ult-card .im{aspect-ratio:1/1;display:grid;place-items:center;margin:8px 0 10px}
+.ult-card .im img{max-width:100%;max-height:100%;object-fit:contain;mix-blend-mode:multiply}
+.ult-card h3{margin:0;font-size:17px;line-height:1.25;overflow-wrap:anywhere}
+.ult-card p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.ult-card .carimbo{z-index:2;position:absolute;top:12px;right:12px;width:42px;height:42px;background:var(--shu);color:#fff;border-radius:4px 9px 4px 9px;display:grid;place-items:center;text-align:center;font-size:15px;font-weight:700;line-height:1;transform:rotate(4deg)}
+.ult-card .carimbo small{display:block;font-size:9px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+.ult-nota{color:var(--muted);font-size:13px;padding:6px 0 30px}
+@media (max-width:900px){.ult-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* rodapé: assinatura */
+.rod-marca{display:flex;flex-direction:column;gap:2px}
+.rod-marca small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8b97b5;margin-left:40px}

@@ -69,6 +69,7 @@ export async function gravarModelo(m) {
     links: { manufacturer: m.url, additional: m.urls || [], whereToBuy: [] },
     howToFish: { pt: '' }, discontinued: !!m.discontinued,
     addedAt: velho?.addedAt || hoje(),
+    addedTs: velho?.addedTs || new Date().toISOString(), // data e hora do cadastro (ordem de "Atualizações")
     source: { reader: 'novos/' + m.fab, url: m.url, fetchedAt: hoje(), reviewedAt: velho?.source?.reviewedAt || null },
   };
   gravarJson(arq, novo);

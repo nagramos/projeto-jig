@@ -4,7 +4,7 @@
 // O servidor já entrega o cartão do dia da construção do site; um script pequeno atualiza para o dia de quem abre a página.
 import fs from 'node:fs';
 import path from 'node:path';
-import { fabricantes, jigs, paises, ultimos, urlJig, urlFab, nomePais } from '../lib/dados.js';
+import { fabricantes, jigs, paises, novidades, urlJig, urlFab, nomePais } from '../lib/dados.js';
 import { tr, rota } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
@@ -18,7 +18,7 @@ const listaMarcas = fabricantes.filter(f => marcasHeroi[f.id]).map(f => {
   const j = f.jigs.find(x => x.slug === marcasHeroi[f.id]);
   return j && { id: f.id, nome: f.name, pais: nomePais(f.country, lang), n: f.jigs.length, img: j.images.main, jig: j.name, url: urlFab(f, lang) };
 }).filter(Boolean);
-const recentes = ultimos(4);
+const recentes = novidades(4);
 
 // mesmo sorteio do script abaixo (para o HTML que sai pronto)
 const rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
@@ -46,9 +46,9 @@ const dados = JSON.stringify({ paises: listaPaises, marcas: listaMarcas, t: { ma
       </a>}
       {recentes[0] && <a class="dc" href={rota(lang, '/ultimos/')}>
         <div class="dc-rot"><span class="k jp" aria-hidden="true">新</span>{t('Novidades')}</div>
-        <div class="dc-vis dc-cheia"><img src={recentes[0].images.main} alt={recentes[0].name} width="520" height="300" loading="lazy"></div>
-        <div class="dc-txt"><h3>{t('Atualizações')}</h3><p>{recentes[0].name} · {fabricantes.find(f => f.id === recentes[0].manufacturer)?.name}</p></div>
-        <div class="dc-pe"><span class="btn">{t('Ver os últimos →')}</span><span class="dc-mini" aria-hidden="true">{recentes.slice(1).map(j => <span><img src={j.images.main} alt="" width="38" height="38" loading="lazy"></span>)}</span></div>
+        <div class="dc-vis dc-cheia"><img src={recentes[0].img} alt={recentes[0].nome} width="520" height="300" loading="lazy"></div>
+        <div class="dc-txt"><h3>{t('Atualizações')}</h3><p>{recentes[0].nome} · {recentes[0].fab?.name}</p></div>
+        <div class="dc-pe"><span class="btn">{t('Ver os últimos →')}</span><span class="dc-mini" aria-hidden="true">{recentes.slice(1).map(j => <span><img src={j.img} alt="" width="38" height="38" loading="lazy"></span>)}</span></div>
       </a>}
     </div>
   </div>

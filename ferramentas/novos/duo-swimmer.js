@@ -13,6 +13,8 @@ const MM = { 25: 45, 33: 50, 40: 55 }, ANZOL = { 25: '#6', 33: '#5', 40: '#4' };
 v.sizes = v.sizes.map(s => ({ ...s, lengthMm: MM[s.weightG] ?? s.lengthMm, hooks: { ja: `フック #${ANZOL[s.weightG].slice(1)}`, pt: `Anzol ${ANZOL[s.weightG]} (tamanho para peixes grandes)` } }));
 v.description.pt = 'Basta lançar e recolher: a ação marcante de balanço de cauda (tail swing) chama a atenção do alvo e é bem sentida na mão. Já sai de fábrica com anzóis para peixes grandes, indicados para peixes azuis e ōnibe (corvina-gigante), e os anzóis podem ser trocados conforme o local e o alvo. Item novo para quem pesca peixes de porte. 25 g com 45 mm e anzol #6, 33 g com 50 mm e #5, 40 g com 55 mm e #4. Lançamento previsto para dezembro de 2026.';
 
+// data e hora em que a versão entrou no site (conta como novidade em "Atualizações" e "Últimos jigs"); preservada se o script rodar de novo
+v.addedTs = j.versions.find(x => x.id === 'swimmer')?.addedTs || new Date().toISOString();
 // a versão entra logo depois da versão padrão (Cast), que continua sendo a primeira da ficha; sem duplicar se o script rodar de novo
 const outras = j.versions.filter(x => x.id !== 'swimmer');
 j.versions = [outras[0], v, ...outras.slice(1)];

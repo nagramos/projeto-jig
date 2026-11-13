@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
-import { nomePais, jigs, fabricante, urlFab, urlJig, pesos, textoPesos, quandoCadastrado } from '../lib/dados.js';
+import { nomePais, jigs, fabricante, urlFab, urlJig, pesos, textoPesos, atualizadoEm } from '../lib/dados.js';
 import { tr, rota, SITE, numL, dataL } from '../lib/i18n.js';
 
 const { jig, lang = 'pt' } = Astro.props;
@@ -47,7 +47,7 @@ const jsonLd = [
     { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
     { '@type': 'ListItem', position: 2, name: fab.name, item: SITE + urlFab(fab, lang) },
     { '@type': 'ListItem', position: 3, name: jig.name, item: SITE + urlJig(jig, lang) } ] },
-  { '@context': 'https://schema.org', '@type': 'WebPage', name: `${jig.name} — ${fab.name}`, description: descricao, url: SITE + urlJig(jig, lang), inLanguage: lang === 'en' ? 'en' : 'pt-BR', image: jig.images?.main ? SITE + jig.images.main : undefined, dateModified: new Date(quandoCadastrado(jig) || Date.now()).toISOString().slice(0, 10), about: { '@type': 'Product', name: jig.name, alternateName: jig.nameJa || undefined, brand: { '@type': 'Brand', name: fab.name } } },
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: `${jig.name} — ${fab.name}`, description: descricao, url: SITE + urlJig(jig, lang), inLanguage: lang === 'en' ? 'en' : 'pt-BR', image: jig.images?.main ? SITE + jig.images.main : undefined, dateModified: new Date(atualizadoEm(jig) || Date.now()).toISOString().slice(0, 10), about: { '@type': 'Product', name: jig.name, alternateName: jig.nameJa || undefined, brand: { '@type': 'Brand', name: fab.name } } },
 ];
 ---
 <Base title={`${jig.name} — ${fab.name}`} description={descricao} ativo="jigs" lang={lang} alternates={{ pt: urlJig(jig), en: urlJig(jig, 'en') }} imagem={jig.images?.main} jsonLd={jsonLd} tipo="article">

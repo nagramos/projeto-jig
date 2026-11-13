@@ -27,7 +27,7 @@ const dados = JSON.stringify({ paises: listaPaises, marcas: listaMarcas });
 ---
 <section class="desc" aria-labelledby="desc-titulo">
   <div class="wrap">
-    <div class="sec-head"><div><div class="kicker">Descubra hoje <span class="jp">今日</span></div><h2 id="desc-titulo">Um país, as novidades e uma marca</h2></div></div>
+    <div class="sec-head"><h2 class="kicker" id="desc-titulo">Descubra</h2></div>
     <div class="dc-row">
       {pais && <a class="dc" id="dc-pais" href={`/fabricantes/?pais=${pais.code}`}>
         <div class="dc-rot"><span class="k jp" aria-hidden="true">国</span>País em foco</div>
@@ -35,17 +35,17 @@ const dados = JSON.stringify({ paises: listaPaises, marcas: listaMarcas });
         <div class="dc-txt"><h3>{pais.nome}{pais.ja && <small class="jp">{pais.ja}</small>}</h3><p>{pais.marcas} {pais.marcas === 1 ? 'marca' : 'marcas'} · {pais.jigs} jigs</p></div>
         <div class="dc-pe"><span class="btn">Explorar o país →</span></div>
       </a>}
-      {recentes[0] && <a class="dc" href="/ultimos/">
-        <div class="dc-rot"><span class="k jp" aria-hidden="true">新</span>Novidades</div>
-        <div class="dc-vis"><img src={recentes[0].images.main} alt="" width="520" height="300" loading="lazy"></div>
-        <div class="dc-txt"><h3>Atualizações</h3><p>{recentes[0].name} · {fabricantes.find(f => f.id === recentes[0].manufacturer)?.name}</p></div>
-        <div class="dc-pe"><span class="btn">Ver os últimos →</span><span class="dc-mini" aria-hidden="true">{recentes.slice(1).map(j => <span><img src={j.images.main} alt="" width="38" height="38" loading="lazy"></span>)}</span></div>
-      </a>}
       {marca && <a class="dc" id="dc-marca" href={marca.url}>
         <div class="dc-rot"><span class="k jp" aria-hidden="true">注</span>Marca em foco</div>
         <div class="dc-vis"><img src={marca.img} alt="" width="520" height="300" loading="lazy"></div>
         <div class="dc-txt"><h3>{marca.nome}</h3><p>{marca.n} {marca.n === 1 ? 'jig' : 'jigs'}{marca.pais ? ` · ${marca.pais}` : ''}</p></div>
         <div class="dc-pe"><span class="btn">Conhecer a marca →</span></div>
+      </a>}
+      {recentes[0] && <a class="dc" href="/ultimos/">
+        <div class="dc-rot"><span class="k jp" aria-hidden="true">新</span>Novidades</div>
+        <div class="dc-vis dc-cheia"><img src={recentes[0].images.main} alt="" width="520" height="300" loading="lazy"></div>
+        <div class="dc-txt"><h3>Atualizações</h3><p>{recentes[0].name} · {fabricantes.find(f => f.id === recentes[0].manufacturer)?.name}</p></div>
+        <div class="dc-pe"><span class="btn">Ver os últimos →</span><span class="dc-mini" aria-hidden="true">{recentes.slice(1).map(j => <span><img src={j.images.main} alt="" width="38" height="38" loading="lazy"></span>)}</span></div>
       </a>}
     </div>
   </div>

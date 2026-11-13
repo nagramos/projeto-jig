@@ -602,7 +602,7 @@ html.menu-aberto{overflow:hidden}
 /* ---------- home: Descubra hoje (3 cartões) ---------- */
 .desc{padding:26px 0 30px}
 .desc .sec-head{margin-bottom:16px;padding-bottom:10px}
-.desc .sec-head h2{font-size:22px}
+.desc .sec-head h2{margin:0;font-size:28px;letter-spacing:0;text-transform:none;color:var(--ink)}
 .dc-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .dc{display:grid;grid-template-rows:auto 208px auto auto;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;padding-bottom:18px;transition:transform .15s,box-shadow .15s}
 .dc:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(15,31,61,.45)}
@@ -611,6 +611,7 @@ html.menu-aberto{overflow:hidden}
 .dc-vis{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:center;min-height:0;overflow:hidden;background:#fff}
 .dc-vis img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
 .dc-mapa img{object-fit:cover;mix-blend-mode:normal}
+.dc-cheia img{object-fit:cover}
 .dc-txt{padding:16px 18px 0;min-height:92px}
 .dc-txt h3{margin:0;font-size:28px;line-height:1.12;overflow-wrap:anywhere}
 .dc-txt h3 small{display:inline-block;white-space:nowrap;margin-left:8px;font-size:15px;font-weight:500;color:var(--muted)}

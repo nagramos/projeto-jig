@@ -17,3 +17,7 @@
 1. Google Search Console: adicionar `jigpedia.com` como propriedade de domínio (verificação por TXT no DNS do Cloudflare) e enviar `https://jigpedia.com/sitemap.xml`.
 2. Bing Webmaster Tools: importar do Google ou verificar o domínio; enviar o mesmo sitemap.
 3. Cloudflare: cadastrar `www.jigpedia.com` e redirecionar para `jigpedia.com` (Redirect Rule 301).
+
+## Novidades do site ("Atualizações" na home e página Últimos jigs)
+- Entram jigs recém-cadastrados **e versões novas** de jigs que já existiam. Uma versão só conta se tiver `addedTs` (data e hora em ISO) dentro de `versions[]`; o selo "NOVA" sozinho não conta.
+- Ao acrescentar uma versão nova a uma ficha, grave `addedTs: new Date().toISOString()` na versão (ver `ferramentas/novos/duo-swimmer.js`). O `sitemap.xml` usa a data mais recente entre o jig e suas versões.

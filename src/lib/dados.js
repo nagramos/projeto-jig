@@ -121,12 +121,32 @@ export function faixaTotal(lista, lang = 'pt') {
 const DATAS_CADASTRO = Object.values(arquivosDatas)[0] || {};
 export const quandoCadastrado = j => Date.parse(j.addedTs || DATAS_CADASTRO[`${j.manufacturer}/${j.slug}`] || j.addedAt || '') || 0;
 
-/** Últimos jigs cadastrados (só com foto), do mais novo ao mais antigo */
+/** Quando um jig ou uma de suas versões foi atualizado por último (ms): vale a versão mais nova com addedTs. */
+export const atualizadoEm = j => Math.max(quandoCadastrado(j), ...(j.versions || []).map(v => Date.parse(v.addedTs || '') || 0));
+
+/**
+ * Novidades do site, da mais nova para a mais antiga: jigs recém-cadastrados E versões novas de jigs que já existiam.
+ * Uma versão só conta como novidade se tiver `addedTs` (data e hora de quando entrou); o selo "NOVA" sozinho não conta.
+ * Cada item: { jig, versao|null, quando, nome, img, href(lang), pesos }
+ */
+export function novidades(n = 8) {
+  const itens = [];
+  for (const j of jigs) {
+    if (j.images?.main) itens.push({ jig: j, versao: null, quando: quandoCadastrado(j), nome: j.name, img: j.images.main, pesos: pesos(j) });
+    for (const v of j.versions || []) {
+      const quando = Date.parse(v.addedTs || '') || 0;
+      const img = v.image && v.image.startsWith('/') ? v.image : (j.images?.main || null);
+      if (quando && img) itens.push({ jig: j, versao: v, quando, nome: `${j.name} ${v.name}`, img, pesos: [...new Set((v.sizes || []).map(s => s.weightG).filter(w => w != null))].sort((a, b) => a - b) });
+    }
+  }
+  return itens
+    .sort((a, b) => b.quando - a.quando || a.nome.localeCompare(b.nome, 'en', { sensitivity: 'base' }))
+    .slice(0, n)
+    .map(it => ({ ...it, fab: fabricante(it.jig.manufacturer), href: lang => urlJig(it.jig, lang) + (it.versao ? '#' + it.versao.id : '') }));
+}
+/** Compatibilidade: só jigs (sem versões) */
 export function ultimos(n = 8) {
-  return [...jigs]
-    .filter(j => j.images?.main)
-    .sort((a, b) => quandoCadastrado(b) - quandoCadastrado(a) || porNome(a, b))
-    .slice(0, n);
+  return [...jigs].filter(j => j.images?.main).sort((a, b) => quandoCadastrado(b) - quandoCadastrado(a) || porNome(a, b)).slice(0, n);
 }
 
 // ---------- vídeos (Jigs em ação) ----------

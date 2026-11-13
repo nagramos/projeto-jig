@@ -1,0 +1,1037 @@
+{
+ "atualizadoEm": "2026-11-13",
+ "portais": [
+  {
+   "id": "lurenewsr",
+   "nome": "LureNewsR",
+   "site": "https://www.lurenewsr.com/",
+   "rss": [
+    "https://www.lurenewsr.com/category/newrelease/feed/",
+    "https://www.lurenewsr.com/category/aomono/feed/",
+    "https://www.lurenewsr.com/category/jigging/feed/",
+    "https://www.lurenewsr.com/category/lure/feed/"
+   ],
+   "obs": "Diário; 30 itens por feed; sem categoria própria de shore jigging/SLSJ (filtrar por palavra-chave). robots libera leitura.",
+   "rede": "ok"
+  },
+  {
+   "id": "luremaga-plus",
+   "nome": "Lure Magazine Plus",
+   "site": "https://plus.luremaga.jp/",
+   "rss": [
+    "https://plus.luremaga.jp/feed/",
+    "https://plus.luremaga.jp/categoly/shore-jigging/feed/"
+   ],
+   "obs": "Feed geral é diário. O feed da categoria Shore Jigging está parado (último item de out/2025); usar o geral e filtrar. robots bloqueia GPTBot/ChatGPT-User.",
+   "rede": "ok"
+  },
+  {
+   "id": "tsurihack",
+   "nome": "TSURI HACK",
+   "site": "https://tsurihack.com/",
+   "rss": [
+    "https://tsurihack.com/author/product_news/feed",
+    "https://tsurihack.com/categories/salt-shore/shore-jigging/feed"
+   ],
+   "obs": "Feeds curtos (5 itens). Tem product news e categoria Shore Jigging ativa. robots bloqueia GPTBot/CCBot.",
+   "rede": "ok"
+  },
+  {
+   "id": "anglers",
+   "nome": "ANGLERS",
+   "site": "https://anglers.jp/",
+   "rss": [],
+   "obs": "Rede social de pescarias, não traz novidades de produto. Página inicial devolve verificação (202); descartado.",
+   "rede": "descartado"
+  }
+ ],
+ "fabricantesJapao": [
+  {
+   "id": "daiwa",
+   "nome": "DAIWA",
+   "site": "https://www.daiwa.com/jp/",
+   "jigsNoCatalogo": 46,
+   "rede": "ok"
+  },
+  {
+   "id": "shimano",
+   "nome": "SHIMANO",
+   "site": "https://fish.shimano.com/ja-JP/",
+   "jigsNoCatalogo": 43,
+   "rede": "bloqueado (403)"
+  },
+  {
+   "id": "uroco",
+   "nome": "UROCO",
+   "site": "https://urocolure.com/",
+   "jigsNoCatalogo": 34,
+   "rede": "ok"
+  },
+  {
+   "id": "major-craft",
+   "nome": "Major Craft",
+   "site": "https://www.majorcraft.co.jp/",
+   "jigsNoCatalogo": 33,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "jackall",
+   "nome": "JACKALL",
+   "site": "https://www.jackall.co.jp/",
+   "jigsNoCatalogo": 32,
+   "rede": "ok"
+  },
+  {
+   "id": "palms",
+   "nome": "PALMS",
+   "site": "https://www.palmsjapan.com/",
+   "jigsNoCatalogo": 29,
+   "rede": "ok"
+  },
+  {
+   "id": "sea-falcon-bluing-hearts",
+   "nome": "SEA FALCON / BLUING HEARTS",
+   "site": "https://seafalcon.jp/",
+   "jigsNoCatalogo": 29,
+   "rede": "ok"
+  },
+  {
+   "id": "xesta",
+   "nome": "XESTA",
+   "site": "https://xesta.jp/",
+   "jigsNoCatalogo": 29,
+   "rede": "ok"
+  },
+  {
+   "id": "seafloor-control",
+   "nome": "SEAFLOOR CONTROL",
+   "site": "https://seafloor-control.com/ja/",
+   "jigsNoCatalogo": 21,
+   "rede": "ok"
+  },
+  {
+   "id": "shout",
+   "nome": "SHOUT!",
+   "site": "https://shout-net.com/",
+   "jigsNoCatalogo": 20,
+   "rede": "ok"
+  },
+  {
+   "id": "jackson",
+   "nome": "JACKSON",
+   "site": "https://www.jackson.jp/",
+   "jigsNoCatalogo": 19,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "raysus",
+   "nome": "Raysus",
+   "site": "https://www.sakaikenma.co.jp/",
+   "jigsNoCatalogo": 18,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "megabass",
+   "nome": "MEGABASS",
+   "site": "https://www.megabass.co.jp/",
+   "jigsNoCatalogo": 18,
+   "rede": "ok"
+  },
+  {
+   "id": "beat",
+   "nome": "BEAT",
+   "site": "https://beat-jig.com/",
+   "jigsNoCatalogo": 18,
+   "rede": "ok"
+  },
+  {
+   "id": "mc-works",
+   "nome": "Mc Works'",
+   "site": "https://www.mcworks.jp/",
+   "jigsNoCatalogo": 16,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "cb-one",
+   "nome": "CB ONE",
+   "site": "https://www.cbone.co.jp/",
+   "jigsNoCatalogo": 15,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "deepliner",
+   "nome": "DEEPLINER",
+   "site": "https://www.deepliner.com/",
+   "jigsNoCatalogo": 15,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "maria",
+   "nome": "Maria",
+   "site": "https://www.yamaria.co.jp/",
+   "jigsNoCatalogo": 15,
+   "rede": "ok"
+  },
+  {
+   "id": "bozles",
+   "nome": "BOZLES",
+   "site": "https://bozles.com/",
+   "jigsNoCatalogo": 14,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "madness",
+   "nome": "MADNESS",
+   "site": "https://www.madness.co.jp/",
+   "jigsNoCatalogo": 14,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "nature-boys",
+   "nome": "NATURE BOYS",
+   "site": "https://www.e-natureboys.com/",
+   "jigsNoCatalogo": 14,
+   "rede": "ok"
+  },
+  {
+   "id": "tsurugiya",
+   "nome": "Tsurugiya",
+   "site": "https://tsurugiya.info/",
+   "jigsNoCatalogo": 14,
+   "rede": "ok"
+  },
+  {
+   "id": "hayabusa",
+   "nome": "HAYABUSA",
+   "site": "https://www.hayabusa.co.jp/",
+   "jigsNoCatalogo": 13,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "smith",
+   "nome": "SMITH",
+   "site": "https://www.smith.jp/",
+   "jigsNoCatalogo": 13,
+   "rede": "ok"
+  },
+  {
+   "id": "blueblue",
+   "nome": "BLUEBLUE",
+   "site": "https://www.bluebluefishing.com/",
+   "jigsNoCatalogo": 12,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "daiso",
+   "nome": "DAISO",
+   "site": "https://jp.daisonet.com/collections/fishing0101",
+   "jigsNoCatalogo": 12,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "tanajig",
+   "nome": "Tanajig",
+   "site": "https://tanajig.co.jp/",
+   "jigsNoCatalogo": 11,
+   "rede": "ok"
+  },
+  {
+   "id": "jigginger-z",
+   "nome": "Jigginger Z",
+   "site": "https://www.advance-works.com/",
+   "jigsNoCatalogo": 11,
+   "rede": "ok"
+  },
+  {
+   "id": "duo",
+   "nome": "DUO",
+   "site": "https://www.duo-inc.co.jp/",
+   "jigsNoCatalogo": 11,
+   "rede": "ok"
+  },
+  {
+   "id": "cross-two",
+   "nome": "Cross Two (XⅡ)",
+   "site": "https://x2jp.co.jp/",
+   "jigsNoCatalogo": 11,
+   "rede": "ok"
+  },
+  {
+   "id": "zeake",
+   "nome": "ZEAKE",
+   "site": "https://zeake.jp/",
+   "jigsNoCatalogo": 11,
+   "rede": "ok"
+  },
+  {
+   "id": "buddy-works",
+   "nome": "Buddy Works",
+   "site": "https://www.buddyworks.jp/",
+   "jigsNoCatalogo": 10,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "owner-cultiva",
+   "nome": "OWNER / CULTIVA",
+   "site": "https://www.owner.co.jp/",
+   "jigsNoCatalogo": 10,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "tackle-house",
+   "nome": "Tackle House",
+   "site": "https://tacklehouse.co.jp/",
+   "jigsNoCatalogo": 10,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "coreman",
+   "nome": "Coreman",
+   "site": "https://www.coreman.jp/",
+   "jigsNoCatalogo": 9,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "evergreen",
+   "nome": "EVERGREEN",
+   "site": "https://www.evergreen-fishing.com/",
+   "jigsNoCatalogo": 9,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "issei",
+   "nome": "ISSEI",
+   "site": "https://issei.tv/",
+   "jigsNoCatalogo": 9,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "on-the-blue",
+   "nome": "ON THE BLUE",
+   "site": "https://ontheblue.jp/",
+   "jigsNoCatalogo": 9,
+   "rede": "ok"
+  },
+  {
+   "id": "jazz",
+   "nome": "JAZZ",
+   "site": "https://www.jazz-lure.com/",
+   "jigsNoCatalogo": 9,
+   "rede": "ok"
+  },
+  {
+   "id": "alphatackle",
+   "nome": "Alpha Tackle",
+   "site": "https://www.alphatackle.com/",
+   "jigsNoCatalogo": 7,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "cross-factor",
+   "nome": "Cross Factor",
+   "site": "https://www.hamadashokai.co.jp/goods/list.php?maker=001003&page_no=1",
+   "jigsNoCatalogo": 7,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "aquawave",
+   "nome": "Aquawave",
+   "site": "https://vivanet.co.jp/aquawave/",
+   "jigsNoCatalogo": 7,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "lamblebait",
+   "nome": "Lamblebait",
+   "site": "https://www.lamble110.co.jp/",
+   "jigsNoCatalogo": 7,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "rise-japan",
+   "nome": "RISE JAPAN",
+   "site": "https://rise-japan.jp/",
+   "jigsNoCatalogo": 7,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "sammys",
+   "nome": "Sammys",
+   "site": "https://www.sammys.jp/",
+   "jigsNoCatalogo": 7,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "ocean-ruler",
+   "nome": "Ocean Ruler",
+   "site": "https://www.oceanruler.jp/",
+   "jigsNoCatalogo": 7,
+   "rede": "fora do ar na hora do teste (503)"
+  },
+  {
+   "id": "bliss",
+   "nome": "Bliss",
+   "site": "https://www.blissjig.com/",
+   "jigsNoCatalogo": 6,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "apia",
+   "nome": "Apia",
+   "site": "https://www.apiajapan.com/",
+   "jigsNoCatalogo": 6,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "crazy-ocean",
+   "nome": "CRAZY OCEAN",
+   "site": "https://crazy-ocean.com/",
+   "jigsNoCatalogo": 6,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "damiki-japan",
+   "nome": "DAMIKI JAPAN",
+   "site": "https://www.damiki-japan.jp/",
+   "jigsNoCatalogo": 6,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "osp",
+   "nome": "O.S.P",
+   "site": "https://www.o-s-p.net/",
+   "jigsNoCatalogo": 6,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "predge",
+   "nome": "PREDGE",
+   "site": "https://predge-fishing.com/",
+   "jigsNoCatalogo": 6,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "jungle-gym",
+   "nome": "JUNGLEGYM",
+   "site": "https://junglegym-world.net/",
+   "jigsNoCatalogo": 5,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "boostup",
+   "nome": "Boostup",
+   "site": "https://boostup.co.jp/",
+   "jigsNoCatalogo": 5,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "fujiwara",
+   "nome": "Fujiwara",
+   "site": "https://fishing-fujiwara.com/",
+   "jigsNoCatalogo": 5,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "hamada-shokai",
+   "nome": "Hamada Shokai",
+   "site": "https://hamadashokai.co.jp/",
+   "jigsNoCatalogo": 5,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "ima",
+   "nome": "IMA",
+   "site": "https://www.ima-ams.co.jp/",
+   "jigsNoCatalogo": 5,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "mg-craft",
+   "nome": "Mg-CRAFT",
+   "site": "https://mg-craft.co.jp/",
+   "jigsNoCatalogo": 5,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "taira",
+   "nome": "Taira",
+   "site": "https://taira-metaljig.jp/",
+   "jigsNoCatalogo": 5,
+   "rede": "ok"
+  },
+  {
+   "id": "tiemco",
+   "nome": "TIEMCO",
+   "site": "https://www.tiemco.co.jp/",
+   "jigsNoCatalogo": 5,
+   "rede": "ok"
+  },
+  {
+   "id": "arms",
+   "nome": "Arms",
+   "site": "https://arms-sw.jp/",
+   "jigsNoCatalogo": 4,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "atoll",
+   "nome": "Atoll",
+   "site": "https://www.atoll.ne.jp/",
+   "jigsNoCatalogo": 4,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "basic-japan",
+   "nome": "Basic Japan",
+   "site": "https://basicjapan.jp/",
+   "jigsNoCatalogo": 4,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "bassday",
+   "nome": "Bassday",
+   "site": "https://www.bassday.co.jp/",
+   "jigsNoCatalogo": 4,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "dreem-up",
+   "nome": "DreemUp",
+   "site": "https://dreem-up.com/",
+   "jigsNoCatalogo": 4,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "izari",
+   "nome": "IZARI",
+   "site": "https://izarikobo.official.ec/",
+   "jigsNoCatalogo": 4,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "kaz-craft",
+   "nome": "KAZ Craft",
+   "site": "https://kazcraft.official.ec/",
+   "jigsNoCatalogo": 4,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "jumprize",
+   "nome": "JUMPRIZE",
+   "site": "https://www.jumprize.com/",
+   "jigsNoCatalogo": 4,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "magbite",
+   "nome": "MAGBITE",
+   "site": "https://magbite.jp/",
+   "jigsNoCatalogo": 4,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "yo-zuri",
+   "nome": "YO-ZURI",
+   "site": "https://duel.co.jp/",
+   "jigsNoCatalogo": 4,
+   "rede": "ok"
+  },
+  {
+   "id": "marushin",
+   "nome": "Marushin (Dragon)",
+   "site": "https://www.mr-dragon.jp/",
+   "jigsNoCatalogo": 4,
+   "rede": "ok"
+  },
+  {
+   "id": "tailwalk",
+   "nome": "tailwalk",
+   "site": "https://www.tailwalk.jp/",
+   "jigsNoCatalogo": 4,
+   "rede": "ok"
+  },
+  {
+   "id": "little-jack",
+   "nome": "LITTLE JACK",
+   "site": "https://www.little-jack-lure.com/",
+   "jigsNoCatalogo": 4,
+   "rede": "ok"
+  },
+  {
+   "id": "funtool",
+   "nome": "FunTool",
+   "site": "https://funtool.jp/",
+   "jigsNoCatalogo": 3,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "longin",
+   "nome": "LONGIN",
+   "site": "https://www.longin.jp/",
+   "jigsNoCatalogo": 3,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "real-fisher",
+   "nome": "REAL FISHER",
+   "site": "https://real-fisher.com/",
+   "jigsNoCatalogo": 3,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "rudies",
+   "nome": "RUDIE’S",
+   "site": "https://rudies.co.jp/",
+   "jigsNoCatalogo": 3,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "mad-pirates",
+   "nome": "MAD PIRATES",
+   "site": "https://mad-pirates.com/",
+   "jigsNoCatalogo": 3,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "shimotsuke",
+   "nome": "Shimotsuke",
+   "site": "https://www.shimotsukeor.com/",
+   "jigsNoCatalogo": 3,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "duel",
+   "nome": "DUEL",
+   "site": "https://www.duel.co.jp/",
+   "jigsNoCatalogo": 3,
+   "rede": "ok"
+  },
+  {
+   "id": "tsulino",
+   "nome": "Tsulino",
+   "site": "https://shop.ishiguro-gr.com/brand-category/tsulino/104003T/",
+   "jigsNoCatalogo": 3,
+   "rede": "ok"
+  },
+  {
+   "id": "tict",
+   "nome": "TICT",
+   "site": "https://tict-net.com/",
+   "jigsNoCatalogo": 3,
+   "rede": "ok"
+  },
+  {
+   "id": "valleyhill",
+   "nome": "VALLEYHILL",
+   "site": "https://valleyhill.taniyamashoji.co.jp/",
+   "jigsNoCatalogo": 3,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "zerodragon",
+   "nome": "Zerodragon",
+   "site": "https://zerodragon.jp/",
+   "jigsNoCatalogo": 3,
+   "rede": "ok"
+  },
+  {
+   "id": "wild-gambler",
+   "nome": "Wild Gambler",
+   "site": "https://wildgambler.jp/",
+   "jigsNoCatalogo": 3,
+   "rede": "ok"
+  },
+  {
+   "id": "arukazik",
+   "nome": "Arukazik",
+   "site": "https://arukazik.com/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "adusta",
+   "nome": "Adusta",
+   "site": "https://www.adusta.jp/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "araka",
+   "nome": "Araka",
+   "site": "https://araka-official.com/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "ecogear",
+   "nome": "ECOGEAR",
+   "site": "https://www.ecogear.jp/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "d-3-custom-lures",
+   "nome": "D-3 Custom Lures",
+   "site": "https://d-3.hokkaido.jp/d3-customlures/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "breaden",
+   "nome": "BREADEN",
+   "site": "https://breaden.net/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "d-claw",
+   "nome": "D-CLAW",
+   "site": "https://d-claw.jp/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "ezo-craft",
+   "nome": "ezo craft",
+   "site": "https://ezocraft.base.shop/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "field-hunter",
+   "nome": "FIELD HUNTER",
+   "site": "https://field-hunter.jp/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "imakatsu",
+   "nome": "Imakatsu",
+   "site": "https://www.imakatsu.co.jp/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "geecrack",
+   "nome": "GEECRACK",
+   "site": "https://www.geecrack.com/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "inx-label",
+   "nome": "INX.label",
+   "site": "https://www.inxlabel.com/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "kaiyu",
+   "nome": "KAIYU",
+   "site": "https://kai-yu.com/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "northtrouties",
+   "nome": "NorthTrouties",
+   "site": "https://northtrout.theshop.jp/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "orusa",
+   "nome": "ORUSA",
+   "site": "https://orusas.wordpress.com/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "pozidrive",
+   "nome": "Pozidrive Garage",
+   "site": "https://pdg.co.jp/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "rain-craft-works",
+   "nome": "RAIN CRAFT WORKS",
+   "site": "https://raincraft.thebase.in/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "slash",
+   "nome": "Slash",
+   "site": "https://slash-fishing.jp/",
+   "jigsNoCatalogo": 2,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "waterland",
+   "nome": "Waterland",
+   "site": "https://www.waterland1984.com/",
+   "jigsNoCatalogo": 2,
+   "rede": "ok"
+  },
+  {
+   "id": "full-house",
+   "nome": "FULL HOUSE",
+   "site": "https://fullhouse-lure.com/",
+   "jigsNoCatalogo": 2,
+   "rede": "ok"
+  },
+  {
+   "id": "pazdesign",
+   "nome": "Pazdesign",
+   "site": "https://pazdesign.co.jp/",
+   "jigsNoCatalogo": 2,
+   "rede": "ok"
+  },
+  {
+   "id": "zero-nana-hook",
+   "nome": "Zero Nana Hook",
+   "site": "https://mazume.co.jp/",
+   "jigsNoCatalogo": 2,
+   "rede": "ok"
+  },
+  {
+   "id": "ks-garage",
+   "nome": "K's Garage",
+   "site": "https://www.ksgarage.shop/",
+   "jigsNoCatalogo": 2,
+   "rede": "ok"
+  },
+  {
+   "id": "koufugou",
+   "nome": "Koufugou",
+   "site": "https://www.koufugou.com/",
+   "jigsNoCatalogo": 2,
+   "rede": "ok"
+  },
+  {
+   "id": "area-north",
+   "nome": "AREA NORTH",
+   "site": "https://areanorth.theshop.jp/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "17lures",
+   "nome": "17LURES",
+   "site": "https://17lures.base.shop/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "clue",
+   "nome": "CLUE",
+   "site": "https://clue-inc.co.jp/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "deps",
+   "nome": "deps",
+   "site": "https://www.depsweb.co.jp/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "dress",
+   "nome": "DRESS",
+   "site": "https://f-dress.jp/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "fish-arrow",
+   "nome": "Fish Arrow",
+   "site": "https://fisharrow.co.jp/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "fisherman",
+   "nome": "FISHERMAN",
+   "site": "https://www.fisherman.ne.jp/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "galapagos",
+   "nome": "Galápagos",
+   "site": "https://galapagos-fishing.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "gan-craft",
+   "nome": "GAN CRAFT",
+   "site": "https://gancraft.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "gear-lab",
+   "nome": "Gear-Lab",
+   "site": "https://gear-lab.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "hassaku-kobo",
+   "nome": "Hassaku Kōbō",
+   "site": "https://hassaku.jp/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "hots",
+   "nome": "HOT'S",
+   "site": "https://hots.co.jp/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "ing-co",
+   "nome": "ING co.",
+   "site": "https://www.ing-co-ilight.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "ja-do",
+   "nome": "Ja-do",
+   "site": "https://ja-do.jp/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "ito-lures",
+   "nome": "ITO Lures",
+   "site": "https://itolures.official.ec/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "kaiko-gyogu",
+   "nome": "BLUE YARD",
+   "site": "https://kaiko-inc.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "lumica",
+   "nome": "LUMICA",
+   "site": "https://lumica-shop.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "kojima-craft",
+   "nome": "Kojima Craft",
+   "site": "https://kojimacraft.thebase.in/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "lucky-craft",
+   "nome": "Lucky Craft",
+   "site": "https://www.luckycraft.co.jp/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "nakai-tsuriguten",
+   "nome": "Nakai Tsuriguten",
+   "site": "https://www.nakaitsurigu.shop/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "oz-design",
+   "nome": "OZ Design",
+   "site": "https://www.oz-tackle.jp/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "saurus",
+   "nome": "SAURUS",
+   "site": "https://www.saurus50.jp/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "clear-blue",
+   "nome": "Clear Blue",
+   "site": "https://clearbluejp.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "ok"
+  },
+  {
+   "id": "pudlee",
+   "nome": "PUDLEE",
+   "site": "https://pudlee.jp/fishing/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "risebell",
+   "nome": "RiseBell",
+   "site": "https://www.risebell.club/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "shibajig",
+   "nome": "SHIBA JIG",
+   "site": "https://shibajig.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "toprange",
+   "nome": "TopRange",
+   "site": "https://toprange-fishing.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "precisa liberar o host na rede do ambiente"
+  },
+  {
+   "id": "garage-nagi",
+   "nome": "GARAGE NAGI",
+   "site": "https://garagenagi.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "ok"
+  },
+  {
+   "id": "fcllabo",
+   "nome": "FCLLABO",
+   "site": "https://overseas.fcllabo.net/",
+   "jigsNoCatalogo": 1,
+   "rede": "ok"
+  },
+  {
+   "id": "mangrove-studio",
+   "nome": "Mangrove Studio",
+   "site": "https://mangrove-studio.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "ok"
+  },
+  {
+   "id": "start",
+   "nome": "START",
+   "site": "https://start2013.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "ok"
+  },
+  {
+   "id": "takeda",
+   "nome": "TAKEDA (GeoMetal)",
+   "site": "https://www.takeda-dp.com/",
+   "jigsNoCatalogo": 1,
+   "rede": "ok"
+  }
+ ]
+}

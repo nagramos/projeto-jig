@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import BrandTile from '../components/BrandTile.astro';
+import { fabricantes, jigs, paises, nomePais } from '../lib/dados.js';
+import { tr, rota } from '../lib/i18n.js';
+const { lang = 'pt' } = Astro.props;
+const t = tr(lang);
+const textosJs = { um: t('{n} marca', { n: '#' }), varios: t('{n} marcas', { n: '#' }) };
+const grupos = Object.entries(Object.groupBy(fabricantes, f => f.name[0].toUpperCase()));
+---
+<Base title={t('Marcas')} ativo="fabricantes" lang={lang} alternates={{ pt: '/fabricantes/', en: '/en/fabricantes/' }} description={t('{n} marcas e {j} jigs, em ordem alfabética.', { n: fabricantes.length, j: jigs.length })}>
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {t('Marcas')}</div>
+    <h1>{t('Marcas')}</h1>
+    <p>{t('{n} marcas e {j} jigs, em ordem alfabética.', { n: fabricantes.length, j: jigs.length })}</p>
+  </div>
+  <main class="wrap">
+    <form class="filtros" id="filtros" onsubmit="return false" style="padding-top:24px">
+      <select name="pais" aria-label={t('País da marca')}>
+        <option value="">{t('Todos os países')}</option>
+        {paises.map(p => <option value={p.code}>{nomePais(p.code, lang)} ({p.marcas})</option>)}
+      </select>
+      <span class="contagem" id="contagem">{t('{n} marcas', { n: fabricantes.length })}</span>
+    </form>
+    {grupos.map(([letra, lista]) => (
+      <section class="letra-grupo" style="padding:28px 0 6px">
+        <div class="sec-head" style="margin-bottom:16px"><h2>{letra}</h2></div>
+        <div class="fab-grid">{lista.map(f => <BrandTile fab={f} lang={lang} />)}</div>
+      </section>
+    ))}
+    <div style="height:50px"></div>
+  </main>
+</Base>
+
+<script type="application/json" id="i18n-fabs" set:html={JSON.stringify(textosJs)}></script>
+<script>
+  const T = JSON.parse(document.getElementById('i18n-fabs').textContent);
+  const sel = document.querySelector('select[name=pais]');
+  const marcas = [...document.querySelectorAll('.fab-grid .brand')];
+  const p0 = new URLSearchParams(location.search).get('pais'); if (p0) sel.value = p0;
+  function aplicar() {
+    let n = 0;
+    for (const m of marcas) { const ok = !sel.value || m.dataset.pais === sel.value; m.hidden = !ok; if (ok) n++; }
+    document.querySelectorAll('.letra-grupo').forEach(g => { g.hidden = ![...g.querySelectorAll('.brand')].some(m => !m.hidden); });
+    document.getElementById('contagem').textContent = (n === 1 ? T.um : T.varios).replace('#', String(n));
+    const u = new URL(location.href); sel.value ? u.searchParams.set('pais', sel.value) : u.searchParams.delete('pais'); history.replaceState(null, '', u);
+  }
+  sel.addEventListener('input', aplicar); aplicar();
+</script>
+<style>
+  .brand[hidden], .letra-grupo[hidden] { display: none }
+</style>

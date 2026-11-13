@@ -1,0 +1,8 @@
+---
+import V from '../../../views/Fabricante.astro';
+import { fabricantes } from '../../../lib/dados.js';
+export function getStaticPaths() {
+  return fabricantes.map(fab => ({ params: { id: fab.id }, props: { fab } }));
+}
+---
+<V fab={Astro.props.fab} lang="en" />

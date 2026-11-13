@@ -1,4 +1,5 @@
 // Carrega os dados da pasta data/ (JSON) e oferece funções de apoio para as páginas.
+import { rota, numL, paisEn } from './i18n.js';
 
 const arquivosFab = import.meta.glob('../../data/manufacturers/*.json', { eager: true, import: 'default' });
 const arquivosJig = import.meta.glob('../../data/jigs/*/*.json', { eager: true, import: 'default' });
@@ -50,9 +51,9 @@ export const PAISES = { JP: 'Japão', AU: 'Austrália', KR: 'Coreia do Sul', US:
 export const CONTINENTES = { JP: 'Ásia', KR: 'Ásia', CN: 'Ásia', TW: 'Ásia', MY: 'Ásia', ID: 'Ásia', PH: 'Ásia', TH: 'Ásia', VN: 'Ásia', SG: 'Ásia', IN: 'Ásia', HK: 'Ásia', TR: 'Ásia', IR: 'Ásia', IL: 'Ásia', AE: 'Ásia',
   SI: 'Europa', SK: 'Europa', LT: 'Europa', LV: 'Europa', EE: 'Europa', IS: 'Europa', SE: 'Europa', IT: 'Europa', ES: 'Europa', FI: 'Europa', NO: 'Europa', DK: 'Europa', RU: 'Europa', FR: 'Europa', DE: 'Europa', GB: 'Europa', PT: 'Europa', GR: 'Europa', PL: 'Europa', CZ: 'Europa', HR: 'Europa', NL: 'Europa', BE: 'Europa', CH: 'Europa', AT: 'Europa', IE: 'Europa', UA: 'Europa', HU: 'Europa', RO: 'Europa', BG: 'Europa', RS: 'Europa',
   US: 'Américas', CA: 'Américas', MX: 'Américas', CR: 'Américas', BR: 'Américas', AR: 'Américas', CL: 'Américas', AU: 'Oceania', NZ: 'Oceania', ZA: 'África', EG: 'África', MA: 'África' };
-export const nomePais = codigo => (codigo ? PAISES[codigo] || codigo : '');
+export const nomePais = (codigo, lang = 'pt') => (codigo ? (lang === 'en' ? paisEn(codigo) : PAISES[codigo] || codigo) : '');
 /** "Austrália · AU" */
-export const rotuloPais = codigo => (codigo ? `${nomePais(codigo)} · ${codigo}` : '');
+export const rotuloPais = (codigo, lang = 'pt') => (codigo ? `${nomePais(codigo, lang)} · ${codigo}` : '');
 
 /** Países com marcas cadastradas: [{ code, nome, continente, marcas, jigs }], os com mais marcas primeiro. */
 export const paises = Object.values(Object.groupBy(fabricantes.filter(f => f.country), f => f.country))
@@ -60,27 +61,29 @@ export const paises = Object.values(Object.groupBy(fabricantes.filter(f => f.cou
   .sort((a, b) => b.marcas - a.marcas || a.nome.localeCompare(b.nome, 'pt'));
 
 export const fabricante = id => fabricantes.find(f => f.id === id);
-export const urlJig = j => `/jigs/${j.manufacturer}/${j.slug}/`;
-export const urlFab = f => `/fabricantes/${typeof f === 'string' ? f : f.id}/`;
+export const urlJig = (j, lang = 'pt') => rota(lang, `/jigs/${j.manufacturer}/${j.slug}/`);
+export const urlFab = (f, lang = 'pt') => rota(lang, `/fabricantes/${typeof f === 'string' ? f : f.id}/`);
 
 /** Pesos de um jig (números, sem repetição, em ordem) */
 export const pesos = j => [...new Set((j.sizes || []).map(s => s.weightG).filter(w => w != null))].sort((a, b) => a - b);
 
-const num = n => String(n).replace('.', ',');
+const num = (n, lang = 'pt') => numL(n, lang);
 
 /** "20 / 30 / 40 g" (até 6 pesos) ou "10–120 g" */
-export function textoPesos(lista) {
+export function textoPesos(lista, lang = 'pt') {
   if (!lista.length) return '';
-  if (lista.length === 1) return `${num(lista[0])} g`;
-  if (lista.length <= 6) return `${lista.map(num).join(' / ')} g`;
-  return `${num(lista[0])}–${num(lista.at(-1))} g`;
+  const n = x => num(x, lang);
+  if (lista.length === 1) return `${n(lista[0])} g`;
+  if (lista.length <= 6) return `${lista.map(n).join(' / ')} g`;
+  return `${n(lista[0])}–${n(lista.at(-1))} g`;
 }
 
 /** Só o menor e o maior peso: "6–60 g" (ou "40 g" se houver um só) */
-export function faixaPesos(lista) {
+export function faixaPesos(lista, lang = 'pt') {
   if (!lista.length) return '';
-  if (lista.length === 1 || lista[0] === lista.at(-1)) return `${num(lista[0])} g`;
-  return `${num(lista[0])}–${num(lista.at(-1))} g`;
+  const n = x => num(x, lang);
+  if (lista.length === 1 || lista[0] === lista.at(-1)) return `${n(lista[0])} g`;
+  return `${n(lista[0])}–${n(lista.at(-1))} g`;
 }
 
 /** Faixas de peso usadas nos filtros (sem sobreposição) */
@@ -108,10 +111,10 @@ export function series(f) {
 }
 
 /** Faixa de peso total de uma lista de jigs */
-export function faixaTotal(lista) {
+export function faixaTotal(lista, lang = 'pt') {
   const todos = lista.flatMap(pesos);
   if (!todos.length) return '';
-  return `${num(Math.min(...todos))}–${num(Math.max(...todos))} g`;
+  return `${num(Math.min(...todos), lang)}–${num(Math.max(...todos), lang)} g`;
 }
 
 /** Data e hora do cadastro de um jig (milissegundos): addedTs do próprio jig, senão data/cadastro-datas.json (rode ferramentas/datar-cadastros.js), senão só o dia. */

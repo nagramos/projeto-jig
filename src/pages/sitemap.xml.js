@@ -1,0 +1,28 @@
+// Mapa do site para os buscadores: todas as páginas em português e em inglês, com os endereços alternativos (hreflang).
+import { jigs, fabricantes, urlJig, urlFab, quandoCadastrado } from '../lib/dados.js';
+import { SITE, rota } from '../lib/i18n.js';
+
+const dia = ms => new Date(ms || Date.now()).toISOString().slice(0, 10);
+const hoje = dia();
+
+export function GET() {
+  const itens = []; // { pt?, en?, lastmod }
+  const comPar = (caminho, lastmod = hoje) => itens.push({ pt: caminho, en: rota('en', caminho), lastmod });
+  comPar('/'); comPar('/fabricantes/'); comPar('/jigs/'); comPar('/jigs-em-acao/');
+  const ultimoJig = dia(Math.max(...jigs.map(quandoCadastrado)));
+  comPar('/ultimos/', ultimoJig);
+  itens.push({ pt: '/aprenda/', lastmod: hoje }); // a página Aprenda existe só em português
+  for (const f of fabricantes) itens.push({ pt: urlFab(f), en: urlFab(f, 'en'), lastmod: dia(Math.max(0, ...f.jigs.map(quandoCadastrado))) });
+  for (const j of jigs) itens.push({ pt: urlJig(j), en: urlJig(j, 'en'), lastmod: dia(quandoCadastrado(j)) });
+
+  const loc = c => SITE + c;
+  const alt = it => it.en
+    ? `<xhtml:link rel="alternate" hreflang="pt-BR" href="${loc(it.pt)}"/><xhtml:link rel="alternate" hreflang="en" href="${loc(it.en)}"/><xhtml:link rel="alternate" hreflang="x-default" href="${loc(it.en)}"/>`
+    : '';
+  const linhas = [];
+  for (const it of itens) {
+    for (const c of [it.pt, it.en].filter(Boolean)) linhas.push(`<url><loc>${loc(c)}</loc><lastmod>${it.lastmod}</lastmod>${alt(it)}</url>`);
+  }
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${linhas.join('\n')}\n</urlset>\n`;
+  return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
+}

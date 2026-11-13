@@ -3,6 +3,7 @@
 //   id       identifica a página ativa (o mesmo valor que as páginas passam em <Base ativo="...">)
 //   href     endereço; sem href (ou emBreve: true) o item aparece apagado, marcado "em breve"
 //   externo  abre em outra aba
+//   soPt     a página existe só em português (no inglês o endereço não ganha o prefixo /en)
 // Um grupo pode ser link direto: { id, nome, href } (sem "itens"); o id do grupo é o valor de <Base ativo="...">.
 export const MAX_GRUPOS = 5;
 export const MENU = [
@@ -13,7 +14,7 @@ export const MENU = [
   ] },
   // grupo com "href" e sem "itens" = link direto, sem submenu
   { id: 'acao', nome: 'Jigs em ação', href: '/jigs-em-acao/' },
-  { id: 'aprenda', nome: 'Aprenda', href: '/aprenda/' },
+  { id: 'aprenda', nome: 'Aprenda', href: '/aprenda/', soPt: true }, // a página Aprenda existe só em português
   { id: 'sobre', nome: 'Sobre', itens: [
     { id: 'projeto', nome: 'O projeto', emBreve: true },
     { id: 'instagram', nome: 'Instagram', href: 'https://www.instagram.com/macrojig/', externo: true },

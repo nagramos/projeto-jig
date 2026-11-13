@@ -1,0 +1,90 @@
+// Idiomas do site: português (padrão, na raiz) e inglês (em /en/).
+// Os textos do site são escritos em português; o inglês é um dicionário "texto em português" -> "texto em inglês".
+// Uso nas páginas:  const t = tr(lang);  t('Marcas')   t('{n} marcas', { n: 3 })
+// Texto sem tradução no dicionário aparece em português e é avisado no build ("i18n faltando: ...").
+export const SITE = 'https://jigpedia.com';
+export const LANGS = ['pt', 'en'];
+export const HTML_LANG = { pt: 'pt-BR', en: 'en' };
+export const OUTRO = { pt: 'en', en: 'pt' };
+
+/** Endereço de uma página no idioma: rota('en', '/jigs/') -> '/en/jigs/' */
+export const rota = (lang, caminho) => (lang === 'en' && caminho.startsWith('/') && !caminho.startsWith('//') ? '/en' + caminho : caminho);
+
+const EN = {
+  // menu e estrutura
+  'Catálogo': 'Catalog', 'Jigs': 'Jigs', 'Marcas': 'Brands', 'Por peso': 'By weight', 'Jigs em ação': 'Jigs in action', 'Aprenda': 'Learn (PT)', 'Sobre': 'About',
+  'O projeto': 'The project', 'Contato': 'Contact', 'em breve': 'soon', 'Em breve': 'Coming soon',
+  'Buscar jig ou fabricante…': 'Search jigs or brands…', 'Buscar': 'Search', 'Abrir menu': 'Open menu', 'Fechar menu': 'Close menu', 'Menu': 'Menu',
+  'Jigpedia — ir para a página inicial': 'Jigpedia — go to the home page',
+  'Atualizado em {d}': 'Updated on {d}', 'Imagens e marcas © de cada fabricante': 'Images and brands © their respective manufacturers',
+  'Jigpedia — a enciclopédia dos jigs': 'Jigpedia — the jig encyclopedia',
+  'Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.': 'Jigpedia — the jig encyclopedia: colors, weights, lengths and videos of every model.',
+  'Início': 'Home', 'Português': 'Português', 'Mudar para inglês': 'Switch to English', 'Mudar para português': 'Mudar para português',
+  // home
+  'A enciclopédia dos jigs de todo o mundo': 'The encyclopedia of jigs from around the world', 'Jigs para curiosos': 'Jigs for the curious',
+  'marcas': 'brands', 'jigs': 'jigs', 'Instagram': 'Instagram', 'YouTube': 'YouTube', 'países': 'countries', 'marca': 'brand', 'país': 'country', 'jig': 'jig', 'cor': 'color', 'cores': 'colors', 'modelo': 'model', 'modelos': 'models', 'Modelos': 'Models',
+  'Anterior': 'Previous', 'Próximo': 'Next', 'Marcas com {l}': 'Brands starting with {l}', 'Ver': 'View', 'TODOS': 'ALL', 'os Jigs': 'the jigs', 'Todos': 'All',
+  'Escolha pelo país': 'Browse by country', 'Outros países': 'More countries', 'Buscar país…': 'Search country…', 'Buscar país': 'Search country', 'Escolha pelo peso': 'Browse by weight',
+  'Ver os jigs →': 'See the jigs →', 'Limpar': 'Clear', 'Até 6 g': 'Up to 6 g',
+  'Ver todos': 'See all', 'Começar a aprender': 'Start learning', 'Assistir: {t}': 'Watch: {t}', 'Vídeo': 'Video',
+  'Coleção': 'Collection', 'Os jigs que fizeram história': 'The jigs that made history', 'Explorar': 'Explore',
+  // continentes
+  'Ásia': 'Asia', 'Europa': 'Europe', 'Américas': 'Americas', 'Oceania': 'Oceania', 'África': 'Africa', 'Outros': 'Other',
+  // Descubra
+  'Descubra': 'Discover', 'País em foco': 'Country in focus', 'Marca em foco': 'Brand in focus', 'Novidades': 'New',
+  'Explorar o país →': 'Explore the country →', 'Conhecer a marca →': 'See the brand →', 'Ver os últimos →': 'See the latest →', 'Atualizações': 'Latest updates',
+  '{n} marcas · {j} jigs': '{n} brands · {j} jigs', '{n} marca · {j} jigs': '{n} brand · {j} jigs', 'Últimos cadastrados': 'Latest added',
+  // fabricantes
+  '{n} marcas e {j} jigs, em ordem alfabética.': '{n} brands and {j} jigs, in alphabetical order.', 'País da marca': 'Brand country', 'Todos os países': 'All countries',
+  '{n} marcas': '{n} brands', '{n} marca': '{n} brand',
+  'Marca de origem': 'Brand origin', 'País de origem da marca (não é o país de fabricação). Ver todos os jigs de marcas deste país.': 'Country where the brand is from (not where it is manufactured). See all jigs from brands of this country.',
+  // jigs lista
+  'Catálogo de jigs': 'Jig catalog', '{j} jigs de {m} marcas. Filtre por marca, peso ou nome.': '{j} jigs from {m} brands. Filter by brand, weight or name.',
+  'Marca': 'Brand', 'Todas as marcas': 'All brands', 'Faixa de peso': 'Weight range', 'Todos os pesos': 'All weights', 'Nome do jig…': 'Jig name…', 'Buscar por nome': 'Search by name',
+  '{n} jigs': '{n} jigs', '{n} jig': '{n} jig', 'Nenhum jig encontrado com esses filtros.': 'No jigs found with these filters.', 'Fora de linha': 'Discontinued',
+  // fabricante
+  'Sede': 'Headquarters', 'Fundação': 'Founded', 'Fabricação': 'Manufacturing', 'Site oficial': 'Official website',
+  'modelos': 'models', 'pesos': 'weights', 'cores cadastradas': 'colors listed', 'A marca': 'The brand', 'Sobre {n}': 'About {n}', 'Catálogo ': 'Catalog',
+  'Todas as séries': 'All series', '{n} modelos': '{n} models', '{n} modelo': '{n} model',
+  '{n}: {j} jigs com pesos, cores e medidas.': '{n}: {j} jigs with weights, colors and lengths.',
+  // ficha
+  'Foto ainda não cadastrada': 'Photo not available yet', 'Ver todos os jigs {n}': 'See all {n} jigs', 'Série {s}': 'Series {s}', 'Versões': 'Versions',
+  '({n}) · escolha uma para ver pesos, medidas e cores': '({n}) · choose one to see weights, lengths and colors',
+  'Pesos disponíveis': 'Available weights', 'Comprimento': 'Length', 'Ver no fabricante ↗': 'See at the manufacturer ↗', 'Onde comprar': 'Where to buy',
+  'Cadastro básico: nome, pesos e link do fabricante.': 'Basic listing: name, weights and manufacturer link.', 'Cores': 'Colors', 'Todas as cores': 'All colors',
+  'Cores disponíveis em {p} g': 'Colors available in {p} g', 'Foto ilustrativa': 'Illustrative photo', '{j} (foto ilustrativa)': '{j} (illustrative photo)', 'NOVA': 'NEW',
+  'Do fabricante': 'From the manufacturer', 'Características': 'Features', 'Fotos das cores': 'Color photos', 'Mais fotos': 'More photos', '{j}, foto do fabricante': '{j}, manufacturer photo',
+  'Acervo histórico': 'Historical archive', 'Imagens históricas': 'Historical images', 'Fotografias do produto': 'Product photos', 'Imagens promocionais': 'Promotional images', 'Embalagens': 'Packaging', 'Páginas de catálogo': 'Catalog pages',
+  'Fotografias, embalagens e páginas de catálogo originais deste modelo. A edição do catálogo mostra que o modelo já existia naquela época; não é a data de lançamento. Toque numa imagem para abrir o arquivo original.': 'Original photos, packaging and catalog pages of this model. The catalog edition shows the model already existed at that time; it is not the release date. Tap an image to open the original file.',
+  'Abrir o arquivo original': 'Open the original file', 'Vídeos': 'Videos', 'Como pescar com jigs': 'How to fish with jigs', 'Ir para Aprenda →': 'Go to Learn (Portuguese) →',
+  'Fonte: ': 'Source: ', 'cadastro manual': 'manual entry', 'coletado em {d}': 'collected on {d}', 'conferido em {d}': 'checked on {d}', 'ainda não conferido por pessoa': 'not yet checked by a person', 'fora de linha': 'discontinued',
+  'Outros modelos': 'Other models', 'Todos os {n} modelos →': 'All {n} models →', 'Não informado': 'Not available', 'Lineup': 'Lineup',
+  '{j} ({f}): {p}{c}.': '{j} ({f}): {p}{c}.', 'pesos a cadastrar': 'weights to be added', ', {n} cores': ', {n} colors', ', {n} cor': ', {n} color',
+  // jigs em ação / últimos
+  'Jigs em ação — vídeos': 'Jigs in action — videos', '{v} vídeos de pesca e demonstrações, de {m} marcas.': '{v} fishing and demo videos from {m} brands.', 'Mostrar mais vídeos': 'Show more videos', 'Assistir {j}': 'Watch {j}',
+  'Últimos jigs': 'Latest jigs', 'Os 12 mais recentes do catálogo, do mais novo ao mais antigo.': 'The 12 most recent additions, from newest to oldest.',
+  'Os 12 jigs mais recentes do catálogo Jigpedia, do mais novo ao mais antigo.': 'The 12 most recent jigs in the Jigpedia catalog, from newest to oldest.',
+  'Mostramos só os 12 mais novos. Para ver tudo, use a lista de jigs ou as marcas.': 'We only show the 12 newest. To see everything, use the jig list or the brands.',
+  'Cadastrado em {d} de {m}': 'Added on {m} {d}', 'Página não encontrada': 'Page not found', 'Ir para o início': 'Go to the home page', 'Ver o catálogo': 'See the catalog',
+};
+const avisados = new Set();
+export function tr(lang) {
+  return (s, v) => {
+    let t = s;
+    if (lang === 'en') {
+      if (s in EN) t = EN[s];
+      else if (/[a-zA-ZÀ-ÿ]{3}/.test(s) && !avisados.has(s)) { avisados.add(s); console.warn(`i18n faltando: ${s}`); }
+    }
+    if (v) for (const k of Object.keys(v)) t = t.split('{' + k + '}').join(v[k]);
+    return t;
+  };
+}
+
+const nomesEn = new Intl.DisplayNames(['en'], { type: 'region' });
+/** Nome do país no idioma (o português continua vindo de PAISES em dados.js) */
+export const paisEn = code => { try { return nomesEn.of(code) || code; } catch { return code; } };
+
+/** Formata um número (decimal com vírgula em português, ponto em inglês) */
+export const numL = (n, lang) => (lang === 'en' ? String(n) : String(n).replace('.', ','));
+/** Data aaaa-mm-dd(...) para dd/mm/aaaa (pt) ou dd/mm/yyyy (en) */
+export const dataL = (d, lang) => ((d && /^\d{4}-\d{2}-\d{2}/.test(d)) ? d.slice(0, 10).split('-').reverse().join('/') : tr(lang)('Não informado'));

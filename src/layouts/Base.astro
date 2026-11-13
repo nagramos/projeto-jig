@@ -1,19 +1,45 @@
 ---
 import '../styles/global.css';
-const { title, description = 'Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.', ativo = '' } = Astro.props;
-const tituloCompleto = title ? `${title} · Jigpedia` : 'Jigpedia — a enciclopédia dos jigs';
 import { MENU } from '../lib/menu.js';
-const atualizado = new Date().toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' }); // data da construção do site
+import { SITE, HTML_LANG, OUTRO, rota, tr } from '../lib/i18n.js';
+const { title, description, ativo = '', lang = 'pt', alternates = null, imagem = null, jsonLd = [], noindex = false, tipo = 'website' } = Astro.props;
+const t = tr(lang);
+const desc = description || t('Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.');
+const tituloCompleto = title ? `${title} · Jigpedia` : t('Jigpedia — a enciclopédia dos jigs');
+const caminho = Astro.url.pathname;
+const urlAbs = p => (p.startsWith('http') ? p : SITE + p);
+const canonica = urlAbs(caminho);
+const imgSocial = urlAbs(imagem || '/images/og-padrao.png');
+const outroLang = OUTRO[lang];
+const hrefOutro = alternates?.[outroLang] || rota(outroLang, '/');
+const atualizado = new Date().toLocaleDateString(lang === 'en' ? 'en-GB' : 'pt-BR', { timeZone: 'America/Sao_Paulo' }); // data da construção do site
+const hrefItem = i => (i.soPt ? i.href : rota(lang, i.href));
 const grupoAtivo = MENU.find(g => g.id === ativo || g.itens?.some(i => i.id === ativo))?.id;
 const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#d4432a"/><g stroke-linecap="round"><path d="M9 30 L24 12" stroke="#fff" stroke-width="5"/><path d="M13 35 L30 16" stroke="#6fb3bf" stroke-width="5"/><path d="M19 38 L35 21" stroke="#0f1f3d" stroke-width="5"/></g><g fill="#d4432a"><circle cx="24" cy="12" r="1.4"/><circle cx="30" cy="16" r="1.4"/><circle cx="35" cy="21" r="1.4"/></g></svg>';
 ---
 <!doctype html>
-<html lang="pt-BR">
+<html lang={HTML_LANG[lang]}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{tituloCompleto}</title>
-  <meta name="description" content={description}>
+  <meta name="description" content={desc}>
+  <link rel="canonical" href={canonica}>
+  {alternates && Object.entries(alternates).map(([l, h]) => <link rel="alternate" hreflang={HTML_LANG[l]} href={urlAbs(h)}>)}
+  {alternates && <link rel="alternate" hreflang="x-default" href={urlAbs(alternates.en || alternates.pt)}>}
+  {noindex && <meta name="robots" content="noindex">}
+  <meta property="og:site_name" content="Jigpedia">
+  <meta property="og:type" content={tipo}>
+  <meta property="og:title" content={tituloCompleto}>
+  <meta property="og:description" content={desc}>
+  <meta property="og:url" content={canonica}>
+  <meta property="og:image" content={imgSocial}>
+  <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'pt_BR'}>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content={tituloCompleto}>
+  <meta name="twitter:description" content={desc}>
+  <meta name="twitter:image" content={imgSocial}>
+  {jsonLd.map(o => <script type="application/ld+json" set:html={JSON.stringify(o)}></script>)}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,48 +49,49 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
   <header class="top">
     <div class="wrap">
       <nav class="main">
-        <a class="logo" href="/" aria-label="Jigpedia — ir para a página inicial"><Fragment set:html={marca} />Jigpedia</a>
+        <a class="logo" href={rota(lang, '/')} aria-label={t('Jigpedia — ir para a página inicial')}><Fragment set:html={marca} />Jigpedia</a>
         <ul class="grupos">
           {MENU.map(g => (
             <li class:list={['grupo', { ativo: g.id === grupoAtivo, direto: !!g.href }]}>
-              {g.href ? <a class="g-btn" href={g.href} aria-current={g.id === ativo ? 'page' : undefined}>{g.nome}</a> : <button type="button" class="g-btn" aria-haspopup="true">{g.nome}</button>}
+              {g.href ? <a class="g-btn" href={hrefItem(g)} aria-current={g.id === ativo ? 'page' : undefined}>{t(g.nome)}</a> : <button type="button" class="g-btn" aria-haspopup="true">{t(g.nome)}</button>}
               {!g.href && <div class="sub">
                 {g.itens.map(i => i.href
-                  ? <a href={i.href} target={i.externo ? '_blank' : undefined} rel={i.externo ? 'noopener' : undefined} aria-current={i.id === ativo ? 'page' : undefined}>{i.nome}</a>
-                  : <span class="em-breve">{i.nome} <small>em breve</small></span>)}
+                  ? <a href={hrefItem(i)} target={i.externo ? '_blank' : undefined} rel={i.externo ? 'noopener' : undefined} aria-current={i.id === ativo ? 'page' : undefined}>{t(i.nome)}</a>
+                  : <span class="em-breve">{t(i.nome)} <small>{t('em breve')}</small></span>)}
               </div>}
             </li>
           ))}
         </ul>
-        <form class="search" action="/jigs/" method="get" role="search">
-          <input name="q" type="search" placeholder="Buscar jig ou fabricante…" aria-label="Buscar">
-          <button type="submit" aria-label="Buscar">⌕</button>
+        <form class="search" action={rota(lang, '/jigs/')} method="get" role="search">
+          <input name="q" type="search" placeholder={t('Buscar jig ou fabricante…')} aria-label={t('Buscar')}>
+          <button type="submit" aria-label={t('Buscar')}>⌕</button>
         </form>
-        <button type="button" class="ib lupa" id="abrir-busca" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
-        <button type="button" class="ib burger" id="abrir-menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="painel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        <a class="lang" href={hrefOutro} hreflang={HTML_LANG[outroLang]} lang={HTML_LANG[outroLang]} title={lang === 'pt' ? 'Switch to English' : 'Mudar para português'}>{outroLang === 'en' ? 'EN' : 'PT'}</a>
+        <button type="button" class="ib lupa" id="abrir-busca" aria-label={t('Buscar')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+        <button type="button" class="ib burger" id="abrir-menu" aria-label={t('Abrir menu')} aria-expanded="false" aria-controls="painel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       </nav>
       <slot name="head" />
     </div>
   </header>
   <div class="painel" id="painel" role="dialog" aria-modal="true" aria-label="Menu" hidden>
     <div class="painel-topo">
-      <a class="logo" href="/" aria-label="Jigpedia — ir para a página inicial"><Fragment set:html={marca} />Jigpedia</a>
-      <button type="button" class="ib" id="fechar-menu" aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <a class="logo" href={rota(lang, '/')} aria-label={t('Jigpedia — ir para a página inicial')}><Fragment set:html={marca} />Jigpedia</a>
+      <button type="button" class="ib" id="fechar-menu" aria-label={t('Fechar menu')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
-    <form class="painel-busca" action="/jigs/" method="get" role="search">
-      <input id="busca-painel" name="q" type="search" placeholder="Buscar jig ou fabricante…" aria-label="Buscar">
-      <button type="submit" aria-label="Buscar">⌕</button>
+    <form class="painel-busca" action={rota(lang, '/jigs/')} method="get" role="search">
+      <input id="busca-painel" name="q" type="search" placeholder={t('Buscar jig ou fabricante…')} aria-label={t('Buscar')}>
+      <button type="submit" aria-label={t('Buscar')}>⌕</button>
     </form>
     <div class="sanfona">
       {MENU.map(g => g.href ? (
-        <a class="sf-direto" href={g.href} aria-current={g.id === ativo ? 'page' : undefined}>{g.nome}</a>
+        <a class="sf-direto" href={hrefItem(g)} aria-current={g.id === ativo ? 'page' : undefined}>{t(g.nome)}</a>
       ) : (
         <div class:list={['sf-grupo', { aberto: g.id === grupoAtivo }]}>
-          <button type="button" class="sf-btn" aria-expanded={g.id === grupoAtivo ? 'true' : 'false'}><span>{g.nome}</span><i aria-hidden="true"></i></button>
+          <button type="button" class="sf-btn" aria-expanded={g.id === grupoAtivo ? 'true' : 'false'}><span>{t(g.nome)}</span><i aria-hidden="true"></i></button>
           <div class="sf-itens">
             {g.itens.map(i => i.href
-              ? <a href={i.href} target={i.externo ? '_blank' : undefined} rel={i.externo ? 'noopener' : undefined} aria-current={i.id === ativo ? 'page' : undefined}>{i.nome}</a>
-              : <span class="em-breve">{i.nome} <small>em breve</small></span>)}
+              ? <a href={hrefItem(i)} target={i.externo ? '_blank' : undefined} rel={i.externo ? 'noopener' : undefined} aria-current={i.id === ativo ? 'page' : undefined}>{t(i.nome)}</a>
+              : <span class="em-breve">{t(i.nome)} <small>{t('em breve')}</small></span>)}
           </div>
         </div>
       ))}
@@ -74,10 +101,10 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
   <div class="ondas-rodape" aria-hidden="true"><div></div></div>
   <footer class="site">
     <div class="wrap">
-      <div class="rod-marca"><a class="logo" href="/" aria-label="Jigpedia — ir para a página inicial"><svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#d4432a"/><g stroke-linecap="round"><path d="M9 30 L24 12" stroke="#fff" stroke-width="5"/><path d="M13 35 L30 16" stroke="#6fb3bf" stroke-width="5"/><path d="M19 38 L35 21" stroke="#0f1f3d" stroke-width="5"/></g><g fill="#d4432a"><circle cx="24" cy="12" r="1.4"/><circle cx="30" cy="16" r="1.4"/><circle cx="35" cy="21" r="1.4"/></g></svg>Jigpedia</a><small>Powered by Big T</small></div>
+      <div class="rod-marca"><a class="logo" href={rota(lang, '/')} aria-label={t('Jigpedia — ir para a página inicial')}><svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#d4432a"/><g stroke-linecap="round"><path d="M9 30 L24 12" stroke="#fff" stroke-width="5"/><path d="M13 35 L30 16" stroke="#6fb3bf" stroke-width="5"/><path d="M19 38 L35 21" stroke="#0f1f3d" stroke-width="5"/></g><g fill="#d4432a"><circle cx="24" cy="12" r="1.4"/><circle cx="30" cy="16" r="1.4"/><circle cx="35" cy="21" r="1.4"/></g></svg>Jigpedia</a><small>Powered by Big T</small></div>
       <a class="ig" href="https://www.instagram.com/macrojig/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6"/></svg><span>@macrojig</span></a>
-      <span>Atualizado em {atualizado}</span>
-      <span>Imagens e marcas © de cada fabricante</span>
+      <span>{t('Atualizado em {d}', { d: atualizado })}</span>
+      <span>{t('Imagens e marcas © de cada fabricante')}</span>
     </div>
   </footer>
 <script is:inline>

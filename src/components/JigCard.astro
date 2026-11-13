@@ -1,22 +1,24 @@
 ---
 import { urlJig, pesos, faixaPesos, faixasDoJig, fabricante } from '../lib/dados.js';
-const { jig, comFabricante = true, etiqueta = false } = Astro.props;
+import { tr } from '../lib/i18n.js';
+const { jig, comFabricante = true, etiqueta = false, lang = 'pt' } = Astro.props;
+const t = tr(lang);
 const fab = fabricante(jig.manufacturer);
 const lista = pesos(jig);
 const cores = jig.colors?.length || 0;
 const busca = [jig.name, jig.nameJa, fab?.name, jig.series].filter(Boolean).join(' ').toLowerCase();
 ---
-<a class:list={['card', { tag: etiqueta }]} href={urlJig(jig)}
+<a class:list={['card', { tag: etiqueta }]} href={urlJig(jig, lang)}
    data-fab={jig.manufacturer} data-pais={fab?.country || ''} data-faixas={faixasDoJig(jig).join(' ')} data-busca={busca}>
   {jig.images?.main
-    ? <div class="img"><img src={jig.images.main} alt={jig.name} loading="lazy" decoding="async"></div>
+    ? <div class="img"><img src={jig.images.main} alt={`${fab?.name ? fab.name + ' ' : ''}${jig.name}`} loading="lazy" decoding="async"></div>
     : <div class="img vazio" aria-hidden="true"></div>}
   <div class="body">
     {comFabricante && <div class="mk">{fab?.name}</div>}
-    <h3><span class="nm">{jig.name}</span>{jig.discontinued && <span class="fora">Fora de linha</span>}</h3>
+    <h3><span class="nm">{jig.name}</span>{jig.discontinued && <span class="fora">{t('Fora de linha')}</span>}</h3>
     <div class="w">
-      <span class="p">{faixaPesos(lista)}</span>
-      {cores > 0 && <span class="c"><i aria-hidden="true"></i>{cores} {cores === 1 ? 'cor' : 'cores'}</span>}
+      <span class="p">{faixaPesos(lista, lang)}</span>
+      {cores > 0 && <span class="c"><i aria-hidden="true"></i>{cores} {cores === 1 ? t('cor') : t('cores')}</span>}
     </div>
   </div>
 </a>

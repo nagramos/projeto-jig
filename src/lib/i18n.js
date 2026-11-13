@@ -32,7 +32,7 @@ const EN = {
   'Ásia': 'Asia', 'Europa': 'Europe', 'Américas': 'Americas', 'Oceania': 'Oceania', 'África': 'Africa', 'Outros': 'Other',
   // Descubra
   'Descubra': 'Discover', 'País em foco': 'Country in focus', 'Marca em foco': 'Brand in focus', 'Novidades': 'New',
-  'Explorar o país →': 'Explore the country →', 'Conhecer a marca →': 'See the brand →', 'Ver os últimos →': 'See the latest →', 'Atualizações': 'Latest updates',
+  'Explore →': 'Explore →', 'Conheça →': 'Discover →', 'Confira →': 'Check out →', 'Atualizações': 'Latest updates',
   '{n} marcas · {j} jigs': '{n} brands · {j} jigs', '{n} marca · {j} jigs': '{n} brand · {j} jigs', 'Últimos cadastrados': 'Latest added',
   // fabricantes
   '{n} marcas e {j} jigs, em ordem alfabética.': '{n} brands and {j} jigs, in alphabetical order.', 'País da marca': 'Brand country', 'Todos os países': 'All countries',

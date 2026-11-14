@@ -12,25 +12,126 @@
       "weightG": 60,
       "lengthMm": 115,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1600
     },
     {
       "weightG": 110,
       "lengthMm": 140,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2300
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": "ブルー",
+      "name": "Blue",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": "/images/jigs/guston/z2/001.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores Z2-60, recorte)",
+      "jan": []
+    },
+    {
+      "code": "2",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": "/images/jigs/guston/z2/002.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores Z2-60, recorte)",
+      "jan": []
+    },
+    {
+      "code": "3",
+      "nameJa": "カタクチ",
+      "name": "Anchovy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": "/images/jigs/guston/z2/003.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores Z2-60, recorte)",
+      "jan": []
+    },
+    {
+      "code": "4",
+      "nameJa": "マリンブルー",
+      "name": "Marine Blue",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": "/images/jigs/guston/z2/004.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores Z2-60, recorte)",
+      "jan": []
+    },
+    {
+      "code": "5",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": "/images/jigs/guston/z2/005.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores Z2-60, recorte)",
+      "jan": []
+    },
+    {
+      "code": "6",
+      "nameJa": "ピンクゴールド",
+      "name": "Pink Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": "/images/jigs/guston/z2/006.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores Z2-60, recorte)",
+      "jan": []
+    },
+    {
+      "code": "7",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": "/images/jigs/guston/z2/007.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores Z2-60, recorte)",
+      "jan": []
+    }
+  ],
   "features": [],
   "description": {
-    "ja": "",
-    "pt": "Jig de corpo de liga de zinco, pensado como alternativa aos jigs de chumbo: no mesmo tamanho pesa mais de 30% menos, então dá para usar vara mais leve e girar menos a carretilha. Corpo simétrico e com equilíbrio no centro; ações indicadas: nado, dardo e queda em pêndulo."
+    "ja": "亜鉛合金ボディのプラグ感覚ジグ。鉛メタルジグに替わる素材とアクションを追求。同サイズの鉛ジグより30%以上軽量。センターバランス、左右対称ボディ。アクション：スイミング、ダート、ペンデュラムフラットフォール。",
+    "pt": "Jig com sensação de plug graças ao corpo de liga de zinco. Criado para substituir os jigs de chumbo: no mesmo tamanho é mais de 30% mais leve, o que permite ação leve e ágil com menos esforço de vara e carretilha, e cria uma ação e um tempo novos, com \"ação de mordida contínua\" que mantém o peixe interessado. Corpo simétrico e com equilíbrio no centro. Ações: nado, dardo e queda plana em pêndulo. Preços sugeridos no Japão, sem imposto."
   },
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/guston/z2/main.webp",
+    "gallery": [
+      "/images/jigs/guston/z2/g01.webp"
+    ]
   },
   "videos": [],
   "links": {

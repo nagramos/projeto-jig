@@ -1,3 +1,4 @@
+// ATENÇÃO: depois da importação inicial, os modelos de jigs/guston foram completados à mão (fotos, cores numeradas, preços); não rodar de novo sem conferir.
 // Nov/2026: GUSTON (Japão), jigs artesanais "Handmade in Japan". Fontes: guston.jimdofree.com (Tare Jig, Z2),
 // Monster Bite (cores e modelos V3). O Tare Minnow Jig (alumínio) ficou de fora a pedido do dono: só jigs metálicos.
 // Sem fotos (downloads bloqueados). Preços não entram (ienes só em alguns, e sem confirmar imposto).

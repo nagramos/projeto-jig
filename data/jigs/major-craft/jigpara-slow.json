@@ -10,43 +10,43 @@
   "sizes": [
     {
       "weightG": 10,
-      "lengthMm": null,
+      "lengthMm": 40,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 15,
-      "lengthMm": null,
+      "lengthMm": 45,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 20,
-      "lengthMm": null,
+      "lengthMm": 50,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 30,
-      "lengthMm": null,
+      "lengthMm": 56,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 40,
-      "lengthMm": null,
+      "lengthMm": 63,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 50,
-      "lengthMm": null,
+      "lengthMm": 68,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 60,
-      "lengthMm": null,
+      "lengthMm": 72,
       "widthMm": null,
       "priceJpy": null
     }
@@ -435,7 +435,9 @@
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/jpslow/",
-    "additional": [],
+    "additional": [
+      "https://www.majorcrafteurope.com/product/jigpara-slow/"
+    ],
     "whereToBuy": [],
     "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/JPSLOW20250905.pdf"
   },
@@ -448,9 +450,9 @@
     "importIds": [
       "bulk-major-craft-0609d888c3e9"
     ],
-    "reader": "majorcraft",
+    "reader": "major-craft",
     "url": "https://www.majorcraft.co.jp/lure/jpslow/",
-    "fetchedAt": "2026-11-05",
+    "fetchedAt": "2026-11-13",
     "reviewedAt": "2026-11-06"
   },
   "features": [

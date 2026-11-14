@@ -1,0 +1,830 @@
+{
+  "id": "duel/hardcore-monster-shot-s",
+  "slug": "hardcore-monster-shot-s",
+  "manufacturer": "duel",
+  "name": "HARDCORE® MONSTER SHOT® (S)",
+  "nameJa": "ハードコア® モンスターショット®（S）",
+  "series": null,
+  "category": "metal-jig",
+  "status": "reviewed",
+  "sizes": [
+    {
+      "weightG": 25,
+      "lengthMm": 65,
+      "widthMm": null,
+      "priceJpy": null,
+      "hook": "#4",
+      "ring": "#4",
+      "type": "シンキング"
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 80,
+      "widthMm": null,
+      "priceJpy": null,
+      "hook": "#4",
+      "ring": "#4",
+      "type": "シンキング"
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 95,
+      "widthMm": null,
+      "priceJpy": null,
+      "hook": "#3",
+      "ring": "#4",
+      "type": "シンキング"
+    },
+    {
+      "weightG": 50,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": null,
+      "hook": "#2",
+      "ring": "#5",
+      "type": "シンキング"
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 125,
+      "widthMm": null,
+      "priceJpy": null,
+      "hook": "#1",
+      "ring": "#6(POWER)",
+      "type": "シンキング"
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ブルピンキャンディー",
+      "name": "HBPC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791566583",
+        "756791539396",
+        "756791531581",
+        "756791539495",
+        "756791531680"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/001.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload17156543830zAkdwt8NZurHRC5.png"
+    },
+    {
+      "code": "02",
+      "nameJa": "アカキン",
+      "name": "HGR",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791566590",
+        "756791539402",
+        "756791531598",
+        "756791539501",
+        "756791531697"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/002.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715654387mfy73VQ4h56H8L1B.png"
+    },
+    {
+      "code": "03",
+      "nameJa": "イワシ",
+      "name": "HIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791566606",
+        "756791539419",
+        "756791531604",
+        "756791539518",
+        "756791531703"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/003.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715654391qgm7ShK29Gk41dDj.png"
+    },
+    {
+      "code": "04",
+      "nameJa": "キビナゴ",
+      "name": "HKN",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791566613",
+        "756791539426",
+        "756791531611",
+        "756791539525",
+        "756791531710"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/004.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715654394LRTV9ecFCXpgi2vx.png"
+    },
+    {
+      "code": "05",
+      "nameJa": "ケイムラカタクチ",
+      "name": "HKVK",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791566620",
+        "756791566743",
+        "756791566781",
+        "756791545618",
+        "756791545656"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/005.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload17156543992w8TDWNe10xdqnEJ.png"
+    },
+    {
+      "code": "06",
+      "nameJa": "シロギスグローベリー",
+      "name": "HLKI",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": true,
+      "weightsG": [
+        25,
+        30,
+        40
+      ],
+      "jan": [
+        "756791566637",
+        "756791545779",
+        "756791545816"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/006.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715654403CdfB85P1wmtazEHr.png"
+    },
+    {
+      "code": "07",
+      "nameJa": "ピンクキャンディーグローベリー",
+      "name": "HLPC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": true,
+      "weightsG": [
+        25,
+        30,
+        40
+      ],
+      "jan": [
+        "756791566644",
+        "756791545786",
+        "756791545823"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/007.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715654407TZy4KdzstxgHuXec.png"
+    },
+    {
+      "code": "08",
+      "nameJa": "オレンジテールゴールドチャート",
+      "name": "HOGC",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40
+      ],
+      "jan": [
+        "756791566651",
+        "756791545793",
+        "756791545830"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/008.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715737069a7mrpfMuZLYDdR53.png"
+    },
+    {
+      "code": "09",
+      "nameJa": "ピンクイワシ",
+      "name": "HPI",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791566668",
+        "756791539440",
+        "756791531635",
+        "756791539549",
+        "756791531734"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/009.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload17156544144z67SumTbZjwfeRL.png"
+    },
+    {
+      "code": "10",
+      "nameJa": "シルエットブラック",
+      "name": "HSBL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791566675",
+        "756791566750",
+        "756791566798",
+        "756791545632",
+        "756791545670"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/010.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715654418gt8nLXNaiHYPR62j.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "シルバーフラッシュ",
+      "name": "HSF",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791566682",
+        "756791539457",
+        "756791531642",
+        "756791539556",
+        "756791531741"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/011.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715654421SfH83gFtympjicbr.png"
+    },
+    {
+      "code": "12",
+      "nameJa": "ストライクイワシ",
+      "name": "HSTI",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791566699",
+        "756791539471",
+        "756791531666",
+        "756791539570",
+        "756791531765"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/012.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload17156544263jSqzXsKBZJM4pvr.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "ケイオレンジゴールドラメ",
+      "name": "KOGG",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40
+      ],
+      "jan": [
+        "756791566705",
+        "756791566767",
+        "756791566804"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/013.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715654429perDaEb9LQSyuUXc.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "マットチャート",
+      "name": "MCL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40
+      ],
+      "jan": [
+        "756791566712",
+        "756791566774",
+        "756791566811"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/014.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715654433JZfGLjDCUptn9gy2.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "マットピンク",
+      "name": "MP",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791566729",
+        "756791545809",
+        "756791545847",
+        "756791582729",
+        "756791582767"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/015.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715654436bWyRtSM7zmjVQs2C.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "クリアー",
+      "name": "TM",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791566736",
+        "756791539488",
+        "756791531673",
+        "756791539587",
+        "756791531772"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/016.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload17156544390EAMq5NV2F6XfPCv.png"
+    },
+    {
+      "code": "17",
+      "nameJa": "ゴールドピンクヘッド",
+      "name": "HGPH",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40
+      ],
+      "jan": [
+        "756791582583",
+        "756791582620",
+        "756791582668"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/017.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1744329742PAyUfV1aumNT3YtD.png"
+    },
+    {
+      "code": "18",
+      "nameJa": "ケイブルーメッキ",
+      "name": "HKBM",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791582590",
+        "756791582637",
+        "756791582675",
+        "756791582712",
+        "756791582750"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/018.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1744329747ZATzM6QvwHS94cf7.png"
+    },
+    {
+      "code": "19",
+      "nameJa": "ソリッドケイムラシルバー",
+      "name": "SKVS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791582606",
+        "756791582644",
+        "756791582682",
+        "756791582736",
+        "756791582774"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/019.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1744329751C9J83UFrQEut7PmK.png"
+    },
+    {
+      "code": "20",
+      "nameJa": "ソリッドパールグローシルバー",
+      "name": "SPLS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": true,
+      "weightsG": [
+        25,
+        30,
+        40
+      ],
+      "jan": [
+        "756791582613",
+        "756791582651",
+        "756791582699"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/020.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1744329754nkRNYTuZ7K8hMamG.png"
+    },
+    {
+      "code": "21",
+      "nameJa": "コノシロ",
+      "name": "HKS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791539433",
+        "756791531628",
+        "756791539532",
+        "756791531727"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/021.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ccccajax-upload1644809900Es7SKDHQqkdF6mBW.png"
+    },
+    {
+      "code": "22",
+      "nameJa": "サンマ",
+      "name": "HSMA",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "756791539464",
+        "756791531659",
+        "756791539563",
+        "756791531758"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/022.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ccccajax-upload1644809934uBhipNK6rwvXQyVY.png"
+    },
+    {
+      "code": "23",
+      "nameJa": "グローベリーチャート",
+      "name": "HLCL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": true,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [
+        "756791545625",
+        "756791545663"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/023.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cccajax-upload16927514695UsVMJhK3mB94LiX.png"
+    },
+    {
+      "code": "24",
+      "nameJa": "ショッキングオレンジ",
+      "name": "HSO",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [
+        "756791545649",
+        "756791545687"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/024.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ccccajax-upload1644810026L5JMbp18suS9m326.png"
+    },
+    {
+      "code": "25",
+      "nameJa": "ブリーディングイワシ",
+      "name": "HBIW",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "glow": false,
+      "weightsG": [
+        50,
+        60
+      ],
+      "jan": [
+        "756791582705",
+        "756791582743"
+      ],
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/025.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1744330099ir1cC75UVgQw6f94.png"
+    }
+  ],
+  "images": {
+    "main": "/images/jigs/duel/hardcore-monster-shot-s/001.webp",
+    "gallery": [
+      "/images/jigs/duel/hardcore-monster-shot-s/p00.webp"
+    ]
+  },
+  "videos": [
+    {
+      "youtubeId": "tMO37rHA5J8",
+      "title": "HARDCORE® MONSTER SHOT® (S) · vídeo do fabricante"
+    },
+    {
+      "youtubeId": "g0R5DcTkjGQ",
+      "title": "HARDCORE® MONSTER SHOT® (S) · vídeo do fabricante"
+    },
+    {
+      "youtubeId": "2SJhnPNWu4I",
+      "title": "HARDCORE® MONSTER SHOT® (S) · vídeo do fabricante"
+    },
+    {
+      "youtubeId": "LBqyYHrqfps",
+      "title": "HARDCORE® MONSTER SHOT® (S) · vídeo do fabricante"
+    },
+    {
+      "youtubeId": "9Raa6hncyDw",
+      "title": "HARDCORE® MONSTER SHOT® (S) · vídeo do fabricante"
+    },
+    {
+      "youtubeId": "gs0SEKNOzVA",
+      "title": "HARDCORE® MONSTER SHOT® (S) · vídeo do fabricante"
+    },
+    {
+      "youtubeId": "6VLcxb2Q0oQ",
+      "title": "HARDCORE® MONSTER SHOT® (S) · vídeo do fabricante"
+    },
+    {
+      "youtubeId": "wJmv5nkh_0U",
+      "title": "HARDCORE® MONSTER SHOT® (S) · vídeo do fabricante"
+    },
+    {
+      "youtubeId": "cB3sWU593Dk",
+      "title": "HARDCORE® MONSTER SHOT® (S) · vídeo do fabricante"
+    },
+    {
+      "youtubeId": "es0AqRtEdPg",
+      "title": "HARDCORE® MONSTER SHOT® (S) · vídeo do fabricante"
+    },
+    {
+      "youtubeId": "4LuzZCM9chE",
+      "title": "HARDCORE® MONSTER SHOT® (S) · vídeo do fabricante"
+    }
+  ],
+  "links": {
+    "manufacturer": "https://www.duel.co.jp/products/detail.php?pid=1618",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "addedAt": "2026-11-13",
+  "discontinued": false,
+  "features": [
+    {
+      "ja": "高強度の肉厚ボディと貫通ワイヤー構造：高強度の肉厚ボディと貫通ワイヤー構造でロックショア、オフショア問わず大活躍。",
+      "pt": "Corpo grosso com arame passante: Corpo grosso de alta resistência com arame passante, para costão e offshore.",
+      "title": "Corpo grosso com arame passante",
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/f01.webp"
+    },
+    {
+      "ja": "水平姿勢でのローリングフォール アクション：バイトを誘発する水平姿勢でのローリングフォールアクション。 ひらひら揺らめきながら落ちていく、仮死状態の弱ったベイトフィッシュをイミテート。",
+      "pt": "Queda rolando na horizontal: Cai na horizontal, rolando e balançando, imitando uma isca fraca e quase sem vida.",
+      "title": "Queda rolando na horizontal",
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/f02.webp"
+    },
+    {
+      "ja": "多彩なアクションを演出可能：水を掴むフェイスデザイン、超低重心のウェイトバランスにより、ファストからスローのただ巻き、ワンピッチジャーク、スキッピングなどあらゆるテクニックに対応。",
+      "pt": "Ação versátil: Cabeça que pega a água e peso muito baixo: serve para recolhida rápida ou lenta, jerk de um passo e skipping.",
+      "title": "Ação versátil",
+      "image": null
+    }
+  ],
+  "description": {
+    "ja": "新色4色登場!! 最大飛距離100mオーバー!! ジグの飛距離 &times; プラグのアピール力!! 高強度の肉厚ボディと貫通ワイヤー構造でロックショア、 オフショア問わず大活躍 水平姿勢でのローリングフォールアクションで、 弱ったベイトフィッシュをイミテート 水を掴むフェイスデザイン、超低重心のウェイトバランスにより、 ファストからスローのただ巻き、ワンピッチジャーク、 スキッピングなどあらゆるテクニックに対応 各サイズに最適な4色新登場!! 65mm/80mm/95mm &thinsp;&thinsp; ゴールドピンクヘッド（HGPH） &thinsp;&thinsp; ケイブルーメッキ（HKBM） &thinsp;&thinsp; ソリッドケイムラシルバー（SKVS） &thinsp;&thinsp; ソリッドパールグローシルバー（SPLS） 110mm/125mm/140mm &thinsp;&thinsp; ブリーディングイワシ（HBIW） &thinsp;&thinsp; ケイブルーメッキ（HKBM） &thinsp;&thinsp; マットピンク（MP） &thinsp;&thinsp; ソリッドケイムラシルバー（SKVS）",
+    "pt": "Jig minnow (isca híbrida jig × plug): junta a distância de lançamento de um jig (mais de 100 m nos testes da DUEL) com o apelo de nado de um plug. Corpo de parede grossa com arame passante, para costão e offshore. Cai na horizontal, rolando, como isca fraca, e a cabeça que \"pega\" a água com o peso muito baixo permite recolhida lenta ou rápida, jerk de um passo e skipping. A própria DUEL e a imprensa japonesa também o chamam de heavy sinking pencil, porque a fronteira entre as duas categorias é difusa. Aqui constam os tamanhos de 65 a 125 mm (25 a 60 g); o de 140 mm/100 g fica de fora."
+  },
+  "usage": [
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u01.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1744273347VneLQNfPqYA1GFbv.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u02.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ccccajax-upload1652671524Ra4jzNXrL06AuyiP.png"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u03.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1744333053b2VBuFx6vDmLzsiC.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u04.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/ajax-upload1744333055w49Gp1ctYAh7LxP8.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u05.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1716167378UL3b4RWCfT7Jj8DB.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u06.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1716167381Zqk5PvbySRETCpw6.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u07.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1716167439DeNcLGUYkvnrE02a.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u08.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1716167442auJH1RkL3tvV80Pc.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u09.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload17161674443tDnBdYK2zSZMGbA.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u10.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715825052M7ZkwAxgay8micsP.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u11.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cajax-upload1715825056YQ83rnTMPvXzdF4g.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u12.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cccajax-upload1692664047tAweQ7TuLiH9przj.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u13.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cccajax-upload1692664055T3A6pPLDgwm4d2Vx.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u14.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cccajax-upload1692664058WT7QJ0xVkDyB8iSG.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u15.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cccajax-upload1692664069Pg5J4GjMbAmHhD9K.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u16.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cccajax-upload1692664073dD47RayQSXNvrpqJ.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u17.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cccajax-upload16926640761iJxKMAYRmysNcu0.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u18.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cccajax-upload1692664082rnCBp8QZPfUtk9iR.jpg"
+    },
+    {
+      "image": "/images/jigs/duel/hardcore-monster-shot-s/u19.webp",
+      "sourceImage": "https://www.duel.co.jp/storage/product/cccajax-upload1692664088iC3WUgcEewT6KzLn.jpg"
+    }
+  ],
+  "source": {
+    "reader": "duel-ficha",
+    "url": "https://www.duel.co.jp/products/detail.php?pid=1618",
+    "fetchedAt": "2026-11-13"
+  },
+  "addedTs": "2026-11-13T23:47:06.176Z"
+}

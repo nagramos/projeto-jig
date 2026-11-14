@@ -65,6 +65,7 @@ const EN = {
   'Notícias do mundo do jig': 'Jig world news', 'Ver todas': 'See all', 'Metal jig': 'Metal jig', 'Blade jig': 'Blade jig', 'Light shore jig': 'Light shore jig', 'Surf': 'Surf', 'Isca': 'Lure', 'Ler na fonte': 'Read at the source',
   'Seleção semanal de notícias sobre jigs, shore jigging e pesca de surf com iscas artificiais, com link para a fonte original.': 'A weekly selection of news about jigs, shore jigging and surf fishing with artificial lures, linking to the original source.',
   'Seleção feita toda segunda-feira em portais japoneses de pesca. Mostramos só o título e levamos você à matéria original.': 'Picked every Monday from Japanese fishing portals. We show only the headline and send you to the original article.',
+  'Marcas do grupo': 'Group brands', 'Parte do grupo': 'Part of the group',
   'Últimos jigs': 'Latest jigs', 'Os 12 mais recentes do catálogo, do mais novo ao mais antigo.': 'The 12 most recent additions, from newest to oldest.',
   'Os 12 jigs mais recentes do catálogo Jigpedia, do mais novo ao mais antigo.': 'The 12 most recent jigs in the Jigpedia catalog, from newest to oldest.',
   'Mostramos só os 12 mais novos. Para ver tudo, use a lista de jigs ou as marcas.': 'We only show the 12 newest. To see everything, use the jig list or the brands.',

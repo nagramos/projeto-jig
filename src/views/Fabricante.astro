@@ -7,13 +7,14 @@ import { tr, rota, SITE } from '../lib/i18n.js';
 
 const { fab, lang = 'pt' } = Astro.props;
 const t = tr(lang);
-const lista = series(fab);
-const faixasUsadas = FAIXAS.filter(f => fab.jigs.some(j => faixasDoJig(j).includes(f.id)));
-const cores = totalCores(fab.jigs);
+const jigsFab = fab.jigsGrupo || fab.jigs;
+const lista = series({ jigs: jigsFab });
+const faixasUsadas = FAIXAS.filter(f => jigsFab.some(j => faixasDoJig(j).includes(f.id)));
+const cores = totalCores(jigsFab);
 const paisNome = nomePais(fab.country, lang);
 // em inglês, sem texto traduzido, entra uma frase objetiva montada com os dados (evita página vazia)
 const resumo = lang === 'en'
-  ? (fab.summary?.en || `${fab.name}${fab.nameJa ? ` (${fab.nameJa})` : ''} is a jig brand${paisNome ? ` from ${paisNome}` : ''}. Jigpedia lists ${fab.jigs.length} ${fab.jigs.length === 1 ? 'model' : 'models'} with weights${totalCores(fab.jigs) ? ', colors' : ''} and lengths.`)
+  ? (fab.summary?.en || `${fab.name}${fab.nameJa ? ` (${fab.nameJa})` : ''} is a jig brand${paisNome ? ` from ${paisNome}` : ''}. Jigpedia lists ${jigsFab.length} ${jigsFab.length === 1 ? 'model' : 'models'} with weights${totalCores(jigsFab) ? ', colors' : ''} and lengths.`)
   : (fab.summary?.pt || '');
 const historia = lang === 'en' ? (fab.history?.en || '') : (fab.history?.pt || '');
 const dados = [
@@ -40,7 +41,7 @@ const jsonLd = [
     { '@type': 'ListItem', position: 3, name: fab.name, item: SITE + urlFab(fab, lang) } ] },
 ];
 ---
-<Base title={fab.name} description={`${t('{n}: {j} jigs com pesos, cores e medidas.', { n: fab.name, j: fab.jigs.length })}${paisNome ? ` ${paisNome}.` : ''}`} ativo="fabricantes" lang={lang} alternates={{ pt: urlFab(fab), en: urlFab(fab, 'en') }} imagem={fab.jigs.find(j => j.images?.main)?.images.main} jsonLd={jsonLd}>
+<Base title={fab.name} description={`${t('{n}: {j} jigs com pesos, cores e medidas.', { n: fab.name, j: jigsFab.length })}${paisNome ? ` ${paisNome}.` : ''}`} ativo="fabricantes" lang={lang} alternates={{ pt: urlFab(fab), en: urlFab(fab, 'en') }} imagem={jigsFab.find(j => j.images?.main)?.images.main} jsonLd={jsonLd}>
   <div class="maker-hero" slot="head">
     <div class:list={['tile', { dark: fab.logoBg === 'dark' }]}>
       {fab.logo ? <img src={fab.logo} alt={fab.name}> : <div class="wm">{fab.name}</div>}
@@ -51,8 +52,8 @@ const jsonLd = [
       {fab.nameJa && <div class="jp" style="opacity:.6">{fab.nameJa}</div>}
       <OrigemMarca code={fab.country} claro lang={lang} />
       <div class="facts">
-        <div><b>{fab.jigs.length}</b><span>{t('modelos')}</span></div>
-        <div><b>{faixaTotal(fab.jigs, lang) || '—'}</b><span>{t('pesos')}</span></div>
+        <div><b>{jigsFab.length}</b><span>{t('modelos')}</span></div>
+        <div><b>{faixaTotal(jigsFab, lang) || '—'}</b><span>{t('pesos')}</span></div>
         <div><b>{cores || '—'}</b><span>{t('cores cadastradas')}</span></div>
       </div>
     </div>
@@ -64,11 +65,13 @@ const jsonLd = [
   </div>
 
   <main class="wrap">
-    {(resumo || historia || dados.length > 0) && (
+    {(resumo || historia || dados.length > 0 || fab.filhas || fab.marcaMae) && (
       <section class="sobre-marca" style="padding-bottom:0">
         <div class="sec-head"><div><div class="kicker">{t('A marca')} <span class="jp">ブランド</span></div><h2>{t('Sobre {n}', { n: fab.name })}</h2></div></div>
         {dados.length > 0 && <dl class="dados-marca">{dados.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
         {resumo && <p>{resumo}</p>}
+        {fab.filhas && <p>{t('Marcas do grupo')}: {fab.filhas.map((x, i) => <>{i > 0 && ' · '}<a href={urlFab(x, lang)}>{x.name}</a></>)}</p>}
+        {fab.marcaMae && <p>{t('Parte do grupo')} <a href={urlFab(fab.marcaMae, lang)}>{fab.marcaMae.name}</a>.</p>}
         {historia && <p>{historia}</p>}
       </section>
     )}
@@ -77,7 +80,7 @@ const jsonLd = [
       <div class="sec-head"><div><div class="kicker">{t('Catálogo')} <span class="jp">ラインナップ</span></div><h2>{t('Modelos')}</h2></div></div>
       {lista.length > 0 && (
         <div class="chips" id="series" style="margin-bottom:16px">
-          <button type="button" class="chip on" data-s="">{t('Todas as séries')} <span>{fab.jigs.length}</span></button>
+          <button type="button" class="chip on" data-s="">{t('Todas as séries')} <span>{jigsFab.length}</span></button>
           {lista.map(s => <button type="button" class="chip" data-s={s.nome}>{s.nome} <span>{s.quantidade}</span></button>)}
         </div>
       )}
@@ -86,10 +89,10 @@ const jsonLd = [
           <option value="">{t('Todos os pesos')}</option>
           {faixasUsadas.map(f => <option value={f.id}>{t(f.label)}</option>)}
         </select>
-        <span class="contagem" id="contagem">{t('{n} modelos', { n: fab.jigs.length })}</span>
+        <span class="contagem" id="contagem">{t('{n} modelos', { n: jigsFab.length })}</span>
       </div>
       <div class="grid-jigs" id="lista">
-        {fab.jigs.map(j => <div class="item" data-serie={j.series || ''}><JigCard jig={j} comFabricante={false} etiqueta lang={lang} /></div>)}
+        {jigsFab.map(j => <div class="item" data-serie={j.series || ''}><JigCard jig={j} comFabricante={!!fab.jigsGrupo} etiqueta lang={lang} /></div>)}
       </div>
     </section>
   </main>

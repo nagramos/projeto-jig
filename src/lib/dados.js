@@ -41,6 +41,16 @@ export const fabricantes = Object.values(arquivosFab).sort(porNome).map(f => ({
   ...f,
   jigs: jigs.filter(j => j.manufacturer === f.id),
 }));
+// Marca-mãe: fabricantes com "parent": "<id>" (ex.: Storm e Blue Fox sob a Rapala) aparecem também na página da marca-mãe,
+// que mostra os jigs de todo o grupo (jigsGrupo). Contagens por país e por marca continuam usando só os jigs próprios.
+for (const f of fabricantes) {
+  const filhas = fabricantes.filter(x => x.parent === f.id);
+  if (filhas.length) {
+    f.filhas = filhas.map(x => ({ id: x.id, name: x.name }));
+    f.jigsGrupo = [...f.jigs, ...filhas.flatMap(x => x.jigs.map(j => ({ ...j, series: j.series || x.name })))];
+  }
+  if (f.parent) { const m = fabricantes.find(x => x.id === f.parent); if (m) f.marcaMae = { id: m.id, name: m.name }; }
+}
 export const home = Object.values(arquivosHome)[0] || {};
 
 /** País de ORIGEM DA MARCA (ISO 3166-1 alfa-2). Não é o país de fabricação. */

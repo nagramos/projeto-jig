@@ -12,54 +12,38 @@
       "weightG": 35,
       "lengthMm": 80,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 660
     },
     {
       "weightG": 45,
       "lengthMm": 98,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 700
     },
     {
       "weightG": 60,
       "lengthMm": 103,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 770
     },
     {
       "weightG": 80,
       "lengthMm": 115,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 880
     },
     {
       "weightG": 100,
       "lengthMm": 125,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 990
     }
   ],
   "variants": [],
   "colors": [
     {
-      "code": "01",
-      "nameJa": null,
-      "name": "Blue Pink Sardine",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        35,
-        45,
-        60
-      ],
-      "image": null,
-      "sourceImage": null,
-      "jan": []
-    },
-    {
-      "code": "02",
-      "nameJa": null,
+      "code": "1",
+      "nameJa": "ブルーピンク",
       "name": "Blue Pink",
       "nameReviewed": false,
       "tags": [],
@@ -67,79 +51,17 @@
       "weightsG": [
         35,
         45,
-        60
+        60,
+        80,
+        100
       ],
-      "image": null,
-      "sourceImage": null,
+      "image": "/images/jigs/guston/tare-jig/001.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores, recorte)",
       "jan": []
     },
     {
-      "code": "03",
-      "nameJa": null,
-      "name": "Orange Gold",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        35,
-        45,
-        60
-      ],
-      "image": null,
-      "sourceImage": null,
-      "jan": []
-    },
-    {
-      "code": "04",
-      "nameJa": null,
-      "name": "Pink Gold",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        35,
-        45,
-        60
-      ],
-      "image": null,
-      "sourceImage": null,
-      "jan": []
-    },
-    {
-      "code": "05",
-      "nameJa": null,
-      "name": "Pink Silver",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        35,
-        45,
-        60
-      ],
-      "image": null,
-      "sourceImage": null,
-      "jan": []
-    },
-    {
-      "code": "06",
-      "nameJa": null,
-      "name": "Purple Silver",
-      "nameReviewed": false,
-      "tags": [],
-      "isNew": false,
-      "weightsG": [
-        35,
-        45,
-        60
-      ],
-      "image": null,
-      "sourceImage": null,
-      "jan": []
-    },
-    {
-      "code": "07",
-      "nameJa": null,
+      "code": "2",
+      "nameJa": "マイワシ",
       "name": "Sardine",
       "nameReviewed": false,
       "tags": [],
@@ -147,15 +69,35 @@
       "weightsG": [
         35,
         45,
-        60
+        60,
+        80,
+        100
       ],
-      "image": null,
-      "sourceImage": null,
+      "image": "/images/jigs/guston/tare-jig/002.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores, recorte)",
       "jan": []
     },
     {
-      "code": "08",
-      "nameJa": null,
+      "code": "3",
+      "nameJa": "カタクチ",
+      "name": "Anchovy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        60,
+        80,
+        100
+      ],
+      "image": "/images/jigs/guston/tare-jig/003.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores, recorte)",
+      "jan": []
+    },
+    {
+      "code": "4",
+      "nameJa": "シルバー",
       "name": "Silver",
       "nameReviewed": false,
       "tags": [],
@@ -163,21 +105,115 @@
       "weightsG": [
         35,
         45,
-        60
+        60,
+        80,
+        100
       ],
-      "image": null,
-      "sourceImage": null,
+      "image": "/images/jigs/guston/tare-jig/004.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores, recorte)",
+      "jan": []
+    },
+    {
+      "code": "5",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        60,
+        80,
+        100
+      ],
+      "image": "/images/jigs/guston/tare-jig/005.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores, recorte)",
+      "jan": []
+    },
+    {
+      "code": "6",
+      "nameJa": "マイワシピンク",
+      "name": "Sardine Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        60,
+        80,
+        100
+      ],
+      "image": "/images/jigs/guston/tare-jig/006.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores, recorte)",
+      "jan": []
+    },
+    {
+      "code": "7",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        60,
+        80,
+        100
+      ],
+      "image": "/images/jigs/guston/tare-jig/007.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores, recorte)",
+      "jan": []
+    },
+    {
+      "code": "8",
+      "nameJa": "ブラックゴールド",
+      "name": "Black Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        60,
+        80,
+        100
+      ],
+      "image": "/images/jigs/guston/tare-jig/008.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores, recorte)",
+      "jan": []
+    },
+    {
+      "code": "9",
+      "nameJa": "ピンクゴールド",
+      "name": "Pink Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        35,
+        45,
+        60,
+        80,
+        100
+      ],
+      "image": "/images/jigs/guston/tare-jig/009.webp",
+      "sourceImage": "guston.jimdofree.com (tabela de cores, recorte)",
       "jan": []
     }
   ],
   "features": [],
   "description": {
-    "ja": "",
-    "pt": "Jig que se move naturalmente em todas as direções e mantém o peixe interessado; serve para arremesso e jigging vertical. Tem equilíbrio horizontal: recolhida lenta ou rápida dá nado, e também dá para trabalhar em deslize. Cores conferidas na loja Monster Bite para 35, 45 e 60 g."
+    "ja": "全方向への自然なアクション。獲物が好む動きで魚を誘い続け、バイトを誘発。キャストからバーチカルジギングまで対応。水平バランス。スロー〜ファストのリトリーブで泳ぎ、スライドする。",
+    "pt": "Ação natural em todas as direções: atrai o peixe continuamente com os movimentos que ele gosta e provoca o ataque. Serve do arremesso ao jigging vertical. Equilíbrio horizontal: nada e desliza em recolhida lenta ou rápida. Cores numeradas de 1 a 9 na ordem da tabela do site; nomes em japonês e inglês traduzidos dos rótulos da tabela."
   },
   "images": {
-    "main": null,
-    "gallery": []
+    "main": "/images/jigs/guston/tare-jig/main.webp",
+    "gallery": [
+      "/images/jigs/guston/tare-jig/g01.webp"
+    ]
   },
   "videos": [],
   "links": {

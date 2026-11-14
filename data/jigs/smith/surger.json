@@ -1,0 +1,378 @@
+{
+  "id": "smith/surger",
+  "slug": "surger",
+  "manufacturer": "smith",
+  "name": "SURGER",
+  "nameJa": "サージャー",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 28,
+      "lengthMm": 100,
+      "widthMm": null,
+      "priceJpy": 1650
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "3",
+      "nameJa": "SD",
+      "name": "SD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/003.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_03.png"
+    },
+    {
+      "code": "11",
+      "nameJa": "NSD",
+      "name": "NSD",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/011.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_11.png"
+    },
+    {
+      "code": "13",
+      "nameJa": "PIL",
+      "name": "PIL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/013.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_13.png"
+    },
+    {
+      "code": "14",
+      "nameJa": "SDL",
+      "name": "SDL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/014.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_14.png"
+    },
+    {
+      "code": "15",
+      "nameJa": "BKL",
+      "name": "BKL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/015.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_15.png"
+    },
+    {
+      "code": "16",
+      "nameJa": "SDS",
+      "name": "SDS",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/016.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_16.png"
+    },
+    {
+      "code": "17",
+      "nameJa": "KB",
+      "name": "KB",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/017.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_17.png"
+    },
+    {
+      "code": "18",
+      "nameJa": "IKN",
+      "name": "IKN",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/018.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_18.png"
+    },
+    {
+      "code": "19",
+      "nameJa": "ORL",
+      "name": "ORL",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/019.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_19.png"
+    },
+    {
+      "code": "24",
+      "nameJa": "クリアーシラス",
+      "name": "Clear ーWhitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/024.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_24.png"
+    },
+    {
+      "code": "25",
+      "nameJa": "ブラックシラス",
+      "name": "Black Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/025.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_25.png"
+    },
+    {
+      "code": "26",
+      "nameJa": "アバロンシラス",
+      "name": "アバロンWhitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/026.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_26.png"
+    },
+    {
+      "code": "27",
+      "nameJa": "レッドアイシラス",
+      "name": "Red アイWhitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/027.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_27.png"
+    },
+    {
+      "code": "28",
+      "nameJa": "レンズホロマイワシ",
+      "name": "レンズHolo Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/028.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_28.png"
+    },
+    {
+      "code": "29",
+      "nameJa": "レンズホロブラックイワシ",
+      "name": "レンズHolo Black Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/029.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_29.png"
+    },
+    {
+      "code": "51",
+      "nameJa": "WMシラス",
+      "name": "WM Whitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/051.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_51.png"
+    },
+    {
+      "code": "52",
+      "nameJa": "WMイワシ",
+      "name": "WM Sardine",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/052.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_52.png"
+    },
+    {
+      "code": "53",
+      "nameJa": "WMピンクレーザー",
+      "name": "WM Pink レーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/053.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_53.png"
+    },
+    {
+      "code": "54",
+      "nameJa": "WMゴマシラス",
+      "name": "WMゴマWhitebait",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/054.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_54.png"
+    },
+    {
+      "code": "55",
+      "nameJa": "WMトビウオ",
+      "name": "WMトビウオ",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/055.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_55.png"
+    },
+    {
+      "code": "56",
+      "nameJa": "WMクリアー",
+      "name": "WM Clear ー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/056.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_56.png"
+    },
+    {
+      "code": "57",
+      "nameJa": "WMクリアーレーザー",
+      "name": "WM Clear ーレーザー",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        28
+      ],
+      "jan": [],
+      "image": "/images/jigs/smith/surger/057.webp",
+      "sourceImage": "https://www.smith.jp/product/salt/surger/c_57.png"
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "水平姿勢で素早く沈下するセンターバランス設計により、小魚のユラユラと泳ぐ様子を自動的に演出するフォーリングバイブレーション。 水を口元で受け、ラインアイを中心に左右に分配させることにより発生するスイミングでのローリングアクション。ファーストリトリーブで水面上を滑空させながら生まれるイレギュラーダート等々、ミノーライクなボディーとあいまって落として良し、引いて良しのミノージグ。それがサージャーです。",
+    "pt": "Jig com corpo de minnow (a Smith o chama de \"minnow jig\"): bom para deixar cair e bom para recolher. O desenho de centro de gravidade no meio faz afundar rápido na horizontal, com vibração na queda que imita um peixe pequeno oscilando. Na recolhida, a água entra pela boca e se divide à esquerda e à direita do olhal, criando um rolamento; em recolhida rápida desliza na superfície com dardos irregulares. 100 mm e 28 g."
+  },
+  "images": {
+    "main": "/images/jigs/smith/surger/003.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.smith.jp/product/salt/surger/surger.html",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-14",
+  "addedTs": "2026-11-14T18:10:46.266Z",
+  "source": {
+    "reader": "smith",
+    "url": "https://www.smith.jp/product/salt/surger/surger.html",
+    "fetchedAt": "2026-11-14",
+    "reviewedAt": null
+  }
+}

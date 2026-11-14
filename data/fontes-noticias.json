@@ -1,0 +1,228 @@
+{
+  "_comentario": "Fontes das Notícias. O coletor (ferramentas/noticias/coletar.js) lê este arquivo toda segunda-feira. Para incluir um canal do YouTube: tipo \"youtube\" com \"handle\" (sem @) ou \"channelId\"; portal com RSS: tipo \"rss\" com \"feeds\"; site de fábrica: tipo \"site\". \"forcar\": true aceita todos os itens da fonte; false só os que falam de jig/shore jigging. \"linha\": \"auto\" classifica pelo título; ou uma linha fixa (fabricante, tecnica...).",
+  "fontes": [
+    {
+      "id": "yt-nabu",
+      "nome": "GoGoGoFishing Nabu",
+      "tipo": "youtube",
+      "channelId": "UCqE-L2W_5unpmampfWQLPfA",
+      "site": "https://www.youtube.com/@gogogofishingnabu",
+      "idioma": "ja",
+      "linha": "auto",
+      "forcar": true,
+      "obs": "Canal em japonês de light shore jigging, com testes e aulas com Numata (Palms) e outros profissionais."
+    },
+    {
+      "id": "yt-palms",
+      "nome": "PALMS Global Official",
+      "tipo": "youtube",
+      "handle": "palmsglobalofficial99",
+      "site": "https://www.youtube.com/@palmsglobalofficial99",
+      "marca": "palms",
+      "idioma": "en",
+      "linha": "fabricante",
+      "forcar": true,
+      "obs": "Canal oficial da Palms em inglês."
+    },
+    {
+      "id": "yt-cft",
+      "nome": "Coastal Fishing Tackle TV",
+      "tipo": "youtube",
+      "handle": "coastalfishingtackleTV",
+      "site": "https://www.youtube.com/@coastalfishingtackleTV",
+      "idioma": "en",
+      "linha": "auto",
+      "forcar": false,
+      "obs": "Loja de pesca JDM de Sydney; vídeos de produtos japoneses. Filtrado por assunto (jigs, shore jigging)."
+    },
+    {
+      "id": "yt-the-cast",
+      "nome": "THE CAST",
+      "tipo": "youtube",
+      "semente": "https://www.youtube.com/watch?v=f5Rsp13BzF4",
+      "idioma": "ja",
+      "linha": "tecnica",
+      "forcar": false,
+      "obs": "Canal japonês de técnica de arremesso. O endereço do canal é descoberto a partir deste vídeo."
+    },
+    {
+      "id": "lurenewsr",
+      "nome": "LureNewsR",
+      "tipo": "rss",
+      "feeds": [
+        "https://www.lurenewsr.com/category/newrelease/feed/",
+        "https://www.lurenewsr.com/category/aomono/feed/",
+        "https://www.lurenewsr.com/category/jigging/feed/",
+        "https://www.lurenewsr.com/category/lure/feed/"
+      ],
+      "site": "https://www.lurenewsr.com/",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Diário; 30 itens por feed; sem categoria própria de shore jigging/SLSJ (filtrar por palavra-chave). robots libera leitura."
+    },
+    {
+      "id": "luremaga-plus",
+      "nome": "Lure Magazine Plus",
+      "tipo": "rss",
+      "feeds": [
+        "https://plus.luremaga.jp/feed/",
+        "https://plus.luremaga.jp/categoly/shore-jigging/feed/"
+      ],
+      "site": "https://plus.luremaga.jp/",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Feed geral é diário. O feed da categoria Shore Jigging está parado (último item de out/2025); usar o geral e filtrar. robots bloqueia GPTBot/ChatGPT-User."
+    },
+    {
+      "id": "tsurihack",
+      "nome": "TSURI HACK",
+      "tipo": "rss",
+      "feeds": [
+        "https://tsurihack.com/author/product_news/feed",
+        "https://tsurihack.com/categories/salt-shore/shore-jigging/feed"
+      ],
+      "site": "https://tsurihack.com/",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Feeds curtos (5 itens). Tem product news e categoria Shore Jigging ativa. robots bloqueia GPTBot/CCBot."
+    },
+    {
+      "id": "fab-daiwa",
+      "nome": "DAIWA",
+      "tipo": "site",
+      "site": "https://www.daiwa.com/jp/",
+      "marca": "daiwa",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+    },
+    {
+      "id": "fab-shimano",
+      "nome": "SHIMANO",
+      "tipo": "site",
+      "site": "https://fish.shimano.com/ja-JP/",
+      "marca": "shimano",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+    },
+    {
+      "id": "fab-major-craft",
+      "nome": "Major Craft",
+      "tipo": "site",
+      "site": "https://www.majorcraft.co.jp/",
+      "marca": "major-craft",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+    },
+    {
+      "id": "fab-jackall",
+      "nome": "JACKALL",
+      "tipo": "site",
+      "site": "https://www.jackall.co.jp/",
+      "marca": "jackall",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+    },
+    {
+      "id": "fab-megabass",
+      "nome": "MEGABASS",
+      "tipo": "site",
+      "site": "https://www.megabass.co.jp/",
+      "marca": "megabass",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+    },
+    {
+      "id": "fab-duel",
+      "nome": "DUEL",
+      "tipo": "site",
+      "site": "https://www.duel.co.jp/",
+      "marca": "duel",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+    },
+    {
+      "id": "fab-smith",
+      "nome": "SMITH",
+      "tipo": "site",
+      "site": "https://www.smith.jp/",
+      "marca": "smith",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+    },
+    {
+      "id": "fab-tict",
+      "nome": "TICT",
+      "tipo": "site",
+      "site": "https://tict-net.com/",
+      "marca": "tict",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+    },
+    {
+      "id": "fab-little-jack",
+      "nome": "LITTLE JACK",
+      "tipo": "site",
+      "site": "https://www.little-jack-lure.com/",
+      "marca": "little-jack",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+    },
+    {
+      "id": "fab-xesta",
+      "nome": "XESTA",
+      "tipo": "site",
+      "site": "https://xesta.jp/",
+      "marca": "xesta",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+    },
+    {
+      "id": "fab-palms",
+      "nome": "PALMS",
+      "tipo": "site",
+      "site": "https://www.palmsjapan.com/",
+      "marca": "palms",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+    }
+  ]
+}

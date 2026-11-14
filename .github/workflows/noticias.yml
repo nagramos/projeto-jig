@@ -1,0 +1,27 @@
+# Coleta as Notícias toda segunda-feira às 08:00 (Brasília) e também quando você apertar "Run workflow".
+# Lê só feeds públicos; guarda título, fonte, data e link. O resultado vai para data/noticias-auto.json e o site é reconstruído.
+name: Coletar notícias
+on:
+  schedule:
+    - cron: '0 11 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: noticias
+  cancel-in-progress: false
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node ferramentas/noticias/coletar.js
+      - name: Guardar o resultado
+        run: |
+          git config user.name "Coletor de notícias"
+          git config user.email "noreply@users.noreply.github.com"
+          git add data/noticias-auto.json data/fontes-noticias-status.json
+          if git diff --cached --quiet; then echo "Nada novo."; else git commit -m "Notícias: coleta automática" && git push; fi

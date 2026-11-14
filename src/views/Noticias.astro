@@ -1,20 +1,62 @@
 ---
 import Base from '../layouts/Base.astro';
-import { noticias } from '../lib/dados.js';
+import { linhasComItens, recentes, todasNoticias } from '../lib/noticias.js';
 import { tr, rota } from '../lib/i18n.js';
 import NotiCard from '../components/NotiCard.astro';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
+const linhas = linhasComItens();
+const topo = recentes(8);
 ---
-<Base title={t('Notícias do mundo do jig')} description={t('Seleção semanal de notícias sobre jigs, shore jigging e pesca de surf com iscas artificiais, com link para a fonte original.')} ativo="" lang={lang} alternates={{ pt: '/noticias/', en: '/en/noticias/' }}>
+<Base title={t('Notícias do mundo do jig')} description={t('Novos jigs, varas e molinetes para light shore jigging, avaliações, vídeos dos fabricantes, eventos e técnica: o que há de novo no Japão, dos últimos 6 meses.')} ativo="noticias" lang={lang} alternates={{ pt: '/noticias/', en: '/en/noticias/' }}>
   <div class="page-head" slot="head">
-    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {t('Notícias do mundo do jig')}</div>
+    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {t('Notícias')}</div>
     <h1>{t('Notícias do mundo do jig')}</h1>
-    <p>{t('Seleção feita toda segunda-feira em portais japoneses de pesca. Mostramos só o título e levamos você à matéria original.')}</p>
+    <p>{t('Lançamentos, testes e vídeos do Japão dos últimos 6 meses, reunidos automaticamente toda segunda-feira. Mostramos só o título e levamos você à fonte original.')}</p>
   </div>
-  <main class="wrap">
-    <div class="noti-lista">
-      {noticias.map(n => <NotiCard n={n} lang={lang} />)}
+  <main class="wrap noti-pagina">
+    <div class="noti-filtros" role="group" aria-label={t('Filtrar')}>
+      <button type="button" class="chip on" data-f="todos">{t('Tudo')}</button>
+      <button type="button" class="chip" data-f="video">{t('Vídeos')}</button>
+      <button type="button" class="chip" data-f="artigo">{t('Artigos')}</button>
+      <button type="button" class="chip" data-f="post">{t('Posts')}</button>
     </div>
+
+    {todasNoticias.length === 0 && <p class="noti-vazio">{t('Ainda não há notícias. A primeira coleta automática roda na próxima segunda-feira.')}</p>}
+
+    {topo.length > 0 && (
+      <section class="noti-linha" data-linha="recentes">
+        <h2><span class="jp" aria-hidden="true">新</span>{t('Mais recentes')}</h2>
+        <div class="noti-row rolavel">{topo.map(n => <NotiCard n={n} lang={lang} />)}</div>
+      </section>
+    )}
+
+    {linhas.map(l => (
+      <section class="noti-linha" id={l.id} data-linha={l.id}>
+        <h2><span class="jp" aria-hidden="true">{l.kanji}</span>{t(l.nome)} <small>{l.itens.length}</small></h2>
+        <div class="noti-row rolavel">{l.itens.map(n => <NotiCard n={n} lang={lang} />)}</div>
+      </section>
+    ))}
+
+    <p class="noti-nota">{t('Faltou alguma fonte ou post de marca no Instagram? Mande o link e ele entra na próxima atualização.')}</p>
   </main>
+  <script is:inline>
+    (function () {
+      var raiz = document.querySelector('.noti-pagina'); if (!raiz) return;
+      raiz.addEventListener('click', function (e) {
+        var v = e.target.closest('.noti-video');
+        if (v) {
+          var f = document.createElement('iframe');
+          f.src = 'https://www.youtube-nocookie.com/embed/' + v.dataset.video + '?autoplay=1&rel=0';
+          f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; f.title = v.getAttribute('aria-label') || 'YouTube';
+          v.replaceWith(f); return;
+        }
+        var b = e.target.closest('.noti-filtros .chip'); if (!b) return;
+        raiz.querySelectorAll('.noti-filtros .chip').forEach(function (c) { c.classList.toggle('on', c === b); });
+        var fl = b.dataset.f;
+        raiz.querySelectorAll('.noti-card').forEach(function (c) { c.hidden = fl !== 'todos' && c.dataset.formato !== fl; });
+        raiz.querySelectorAll('.noti-linha').forEach(function (s) { s.hidden = !s.querySelector('.noti-card:not([hidden])'); });
+      });
+    })();
+  </script>
 </Base>

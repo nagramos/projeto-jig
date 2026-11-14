@@ -1,24 +1,42 @@
 ---
-// Cartão de notícia: assunto, carimbo vermelho com a data, título, fonte (ponto colorido) e link para a matéria original.
-import { tr, rota } from '../lib/i18n.js';
+// Cartão de notícia: artigo (link para a fonte), vídeo (miniatura do YouTube + player que só carrega ao clicar) ou post de rede social.
+// Só título, fonte, data e link; nenhuma foto copiada, a miniatura vem do próprio YouTube.
+import { tr } from '../lib/i18n.js';
+import { marcaDe } from '../lib/noticias.js';
 const { n, lang = 'pt' } = Astro.props;
 const t = tr(lang);
-const FONTES = { 'LureNewsR': { cls: 'f-ln' }, 'TSURI HACK': { cls: 'f-th' }, 'Lure Magazine Plus': { cls: 'f-lm' } };
-const TEMAS = { metal: 'Metal jig', blade: 'Blade jig', lsj: 'Light shore jig', surf: 'Surf', isca: 'Isca' };
-const f = FONTES[n.fonte] || { cls: 'f-ln' };
+const FONTE_COR = { 'LureNewsR': 'f-ln', 'TSURI HACK': 'f-th', 'Lure Magazine Plus': 'f-lm' };
+const cls = FONTE_COR[n.fonte] || (n.formato === 'video' ? 'f-vd' : n.formato === 'post' ? 'f-ig' : 'f-ln');
 const d = new Date(n.data + 'T12:00:00Z');
 const p = new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'pt-BR', { timeZone: 'UTC', day: '2-digit', month: 'short' }).formatToParts(d);
 const dia = p.find(x => x.type === 'day')?.value; const mes = (p.find(x => x.type === 'month')?.value || '').replace('.', '');
-const titulo = (lang === 'en' ? n.en : n.pt) || n.pt;
+const titulo = (lang === 'en' ? n.en : n.pt) || n.pt || n.en || n.titulo;
+const original = titulo !== n.titulo && n.idioma !== (lang === 'en' ? 'en' : 'pt') ? n.titulo : null;
+const marca = marcaDe(n.marca);
+const FORMATO = { video: 'Vídeo', artigo: 'Artigo', post: 'Post' };
+const IDIOMA = { ja: '日本語', en: 'EN', pt: 'PT' };
 ---
-<a class={`noti-card ${f.cls}`} href={n.url} target="_blank" rel="noopener noreferrer" lang={lang === 'en' ? 'en' : 'pt-BR'}>
-  <div class="noti-cab">
-    {n.tema && TEMAS[n.tema] ? <span class="noti-tema">{t(TEMAS[n.tema])}</span> : <span></span>}
-    <span class="noti-carimbo" aria-hidden="true"><b>{dia}</b><small>{mes}</small></span>
+<article class={`noti-card ${cls} fmt-${n.formato}`} data-formato={n.formato} data-idioma={n.idioma}>
+  {n.formato === 'video' && n.videoId && (
+    <button type="button" class="noti-video" data-video={n.videoId} aria-label={`${t('Assistir')}: ${titulo}`}>
+      <img src={`https://i.ytimg.com/vi/${n.videoId}/hqdefault.jpg`} alt="" loading="lazy" width="480" height="360" />
+      <span class="noti-play" aria-hidden="true">▶</span>
+    </button>
+  )}
+  <div class="noti-corpo">
+    <div class="noti-cab">
+      <span class="noti-tags">
+        <span class="noti-fmt">{t(FORMATO[n.formato] || 'Artigo')}</span>
+        <span class="noti-idioma">{IDIOMA[n.idioma] || ''}</span>
+      </span>
+      <span class="noti-carimbo" aria-hidden="true"><b>{dia}</b><small>{mes}</small></span>
+    </div>
+    <h3><a href={n.url} target="_blank" rel="noopener noreferrer">{titulo}</a></h3>
+    {original && <p class="noti-orig" lang={n.idioma}>{original}</p>}
+    <div class="noti-pe">
+      <span class="noti-fonte"><i aria-hidden="true"></i>{n.fonte}</span>
+      {marca && <a class="noti-marca" href={(lang === 'en' ? '/en' : '') + `/fabricantes/${marca.id}/`}>{marca.name} →</a>}
+      <a class="noti-ler" href={n.url} target="_blank" rel="noopener noreferrer">{n.formato === 'video' ? t('Abrir no YouTube') : t('Ler na fonte')} <i aria-hidden="true">↗</i></a>
+    </div>
   </div>
-  <h3>{titulo}</h3>
-  <div class="noti-pe">
-    <span class="noti-fonte"><i aria-hidden="true"></i>{n.fonte}</span>
-    <span class="noti-ler">{t('Ler na fonte')} <i aria-hidden="true">↗</i></span>
-  </div>
-</a>
+</article>

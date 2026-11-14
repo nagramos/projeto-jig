@@ -1,5 +1,5 @@
 // Nov/2026: GUSTON (Japão), jigs artesanais "Handmade in Japan". Fontes: guston.jimdofree.com (Tare Jig, Z2),
-// Monster Bite (cores e modelos V3), AC-Rise (Tare Minnow Jig de alumínio) e Head & Tail (Tare 90 35 g).
+// Monster Bite (cores e modelos V3). O Tare Minnow Jig (alumínio) ficou de fora a pedido do dono: só jigs metálicos.
 // Sem fotos (downloads bloqueados). Preços não entram (ienes só em alguns, e sem confirmar imposto).
 // Comprimento só onde a fonte informa; V3 e Tare 90 ficam sem comprimento.
 import path from 'node:path';
@@ -7,7 +7,7 @@ import { gravarModelo, gravarFabricante } from './montar.js';
 import { DATA, lerJson, gravarJson } from '../lib/comum.js';
 
 gravarFabricante({ id: 'guston', name: 'Guston', country: 'JP', website: 'https://guston.jp/',
-  summary: 'Marca japonesa de jigs e plugs feitos à mão no Japão. Linha de jigs: Tare Jig, Z2 (zinco) e a série V3 (Sardine, Anchovy, Kibinago, Urume).' });
+  summary: 'Marca japonesa de jigs e plugs feitos à mão no Japão. Jigs: Tare Jig, Z2 (zinco) e a série V3 (Sardine, Anchovy, Kibinago, Urume).' });
 { const a = path.join(DATA, 'manufacturers/guston.json'); const d = lerJson(a);
   Object.assign(d, { country: 'JP', countrySource: 'declarada', manufacturingCountry: 'JP', headquarters: null, links: { website: 'https://guston.jp/' } }); gravarJson(a, d); }
 
@@ -30,10 +30,6 @@ const modelos = [
     desc: 'Jig para cavala, atum e outros pelágicos, que imita o movimento de pequenos peixes-isca; o peso dá alcance e estabilidade no arremesso do costão e do barco.', buy: [['Monster Bite 30 g', MB + 'v3-kibinago-30g-jig/'], ['Monster Bite 40 g', MB + 'v3-kibinago-40g-jig-2/']] },
   { slug: 'v3-urume', name: 'V3 Urume', url: MB + 'v3-urume-50g-jig/', sizes: [[50, null]], colors: [],
     desc: 'Jig de arremesso de 50 g, feito à mão no Japão, para várias espécies de água salgada. A loja não traz mais detalhes.', buy: [['Monster Bite 50 g', MB + 'v3-urume-50g-jig/']] },
-  { slug: 'tare-minnow-jig', name: 'Tare Minnow Jig (alumínio)', url: 'https://ac-rise.com/?pid=4362964', sizes: [[35, null], [45, 120]],
-    colors: [cor('Sardine', [35, 45]), cor('Anchovy', [35]), cor('Anchovy Foil', [45]), cor('Pink Back Foil', [45]), cor('Blue Pink', [45])],
-    desc: 'Minnow jig de alumínio feito para distância de arremesso e nado estável, cobrindo da superfície à meia-água; útil com peixe desanimado, em pontos distantes e com vento forte. Três jeitos de trabalhar: queda planando com balanço, recolhida rápida em rolagem e a técnica "tare" (queda, puxões e pausas). A versão 35 g vem da loja Head & Tail ("Tare 90 35g"); o comprimento dela não é informado.',
-    buy: [['AC-Rise (Japão), 45 g', 'https://ac-rise.com/?pid=4362964'], ['Head & Tail (Japão), 35 g', 'https://head-tail.com/?pid=175320117']] },
 ];
 for (const m of modelos) {
   await gravarModelo({ fab: 'guston', slug: m.slug, name: m.name, nameJa: m.nameJa || null, url: m.url, urls: [],

@@ -24,7 +24,10 @@ const IDIOMA = { ja: '日本語', en: 'EN', pt: 'PT' };
       <span class="noti-play" aria-hidden="true">▶</span>
     </button>
   )}
-  {!(n.formato === 'video' && n.videoId) && (
+  {n.imagem && n.formato !== 'video' && (
+    <div class="noti-foto"><img src={n.imagem} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.noti-foto').remove()" /></div>
+  )}
+  {!(n.formato === 'video' && n.videoId) && !n.imagem && (
     <div class={`noti-capa l-${linha.id}`} aria-hidden="true">
       <span class="noti-kanji jp">{linha.kanji}</span>
       {marca?.logo && <span class:list={['noti-logo', { dark: marca.logoBg === 'dark' }]}><img src={marca.logo} alt="" loading="lazy" /></span>}

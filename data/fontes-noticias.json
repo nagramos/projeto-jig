@@ -1,5 +1,5 @@
 {
-  "_comentario": "Fontes das Notícias. O coletor (ferramentas/noticias/coletar.js) lê este arquivo toda segunda-feira. Para incluir um canal do YouTube: tipo \"youtube\" com \"handle\" (sem @) ou \"channelId\"; portal com RSS: tipo \"rss\" com \"feeds\"; site de fábrica: tipo \"site\". \"forcar\": true aceita todos os itens da fonte; false só os que falam de jig/shore jigging. \"linha\": \"auto\" classifica pelo título; ou uma linha fixa (fabricante, tecnica...).",
+  "_comentario": "Fontes das Notícias. O coletor (ferramentas/noticias/coletar.js) lê este arquivo toda segunda-feira. Para incluir um canal do YouTube: tipo \"youtube\" com \"handle\" (sem @) ou \"channelId\"; portal com RSS: tipo \"rss\" com \"feeds\"; site de fábrica: tipo \"site\". \"forcar\": true aceita todos os itens da fonte; false só os que falam de jig/shore jigging. \"linha\": \"auto\" classifica pelo título; ou uma linha fixa (fabricante, tecnica...). \"fotos\": true usa a imagem de destaque do feed (só o endereço, exibida direto da fonte). Ligado apenas nos sites de fábrica.",
   "fontes": [
     {
       "id": "yt-nabu",
@@ -102,7 +102,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório.",
+      "fotos": true
     },
     {
       "id": "fab-shimano",
@@ -114,7 +115,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório.",
+      "fotos": true
     },
     {
       "id": "fab-major-craft",
@@ -126,7 +128,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório.",
+      "fotos": true
     },
     {
       "id": "fab-jackall",
@@ -138,7 +141,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório.",
+      "fotos": true
     },
     {
       "id": "fab-megabass",
@@ -150,7 +154,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório.",
+      "fotos": true
     },
     {
       "id": "fab-duel",
@@ -162,7 +167,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório.",
+      "fotos": true
     },
     {
       "id": "fab-smith",
@@ -174,7 +180,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório.",
+      "fotos": true
     },
     {
       "id": "fab-tict",
@@ -186,7 +193,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório.",
+      "fotos": true
     },
     {
       "id": "fab-little-jack",
@@ -198,7 +206,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório.",
+      "fotos": true
     },
     {
       "id": "fab-xesta",
@@ -210,7 +219,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório.",
+      "fotos": true
     },
     {
       "id": "fab-palms",
@@ -222,7 +232,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório."
+      "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório.",
+      "fotos": true
     }
   ]
 }

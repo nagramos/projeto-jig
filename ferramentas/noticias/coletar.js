@@ -105,7 +105,7 @@ for (const f of fontes) {
         id: crypto.createHash('sha1').update(a.url).digest('hex').slice(0, 10),
         data: new Date(a.t).toISOString().slice(0, 10), fonte: f.nome, fonteId: f.id, url: a.url, titulo: a.titulo,
         idioma: f.idioma || idiomaDoTitulo(a.titulo), formato: f.tipo === 'youtube' ? 'video' : 'artigo',
-        linha: classificar(a.titulo, f.linha), marca: f.marca || acharMarca(a.titulo, fabricantes), videoId: a.videoId || null,
+        linha: classificar(a.titulo, f.linha), marca: f.marca || acharMarca(a.titulo, fabricantes), videoId: a.videoId || null, imagem: f.fotos ? a.imagem || null : null,
         pt: null, en: null,
       };
       porUrl.set(a.url, item); novos++;

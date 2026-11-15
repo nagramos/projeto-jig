@@ -17,7 +17,12 @@ export function lerFeed(xml) {
     const dataTxt = tag(b, 'pubDate') || tag(b, 'published') || tag(b, 'updated') || tag(b, 'dc:date');
     const t = Date.parse(dataTxt);
     const videoId = tag(b, 'yt:videoId') || null;
-    if (titulo && link && !Number.isNaN(t)) itens.push({ titulo, url: link, t, videoId });
+    // imagem de destaque (só o endereço; a página do site mostra direto da fonte): enclosure, media:content/thumbnail ou 1ª <img> do conteúdo
+    const bruto = b.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+    const im = (bruto.match(/<enclosure[^>]+type=["']image[^>]*url=["']([^"']+)["']/i) || bruto.match(/<enclosure[^>]+url=["']([^"']+\.(?:jpe?g|png|webp))["']/i)
+      || bruto.match(/<media:(?:content|thumbnail)[^>]+url=["']([^"']+)["']/i) || bruto.match(/<img[^>]+src=["'](https?:[^"']+)["']/i) || [])[1];
+    const imagem = !videoId && im && /^https:/.test(im) ? im : null;
+    if (titulo && link && !Number.isNaN(t)) itens.push({ titulo, url: link, t, videoId, imagem });
   }
   return itens;
 }

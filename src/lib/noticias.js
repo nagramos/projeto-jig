@@ -15,7 +15,7 @@ const norm = n => {
     id: n.id || n.url, data: n.data, fonte: n.fonte, url: n.url, titulo, pt: n.pt || null, en: n.en || null,
     idioma: n.idioma || (n.ja ? 'ja' : idiomaDoTitulo(titulo)), formato: n.formato || 'artigo',
     linha: n.linha || classificar(`${n.ja || ''} ${n.pt || ''} ${n.en || ''} ${n.titulo || ''}`), marca: n.marca || null,
-    videoId: n.videoId || null, rede: n.rede || null,
+    videoId: n.videoId || null, imagem: n.imagem || null, rede: n.rede || null,
   };
 };
 

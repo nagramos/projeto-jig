@@ -1,12 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
-import { linhasComItens, recentes, todasNoticias } from '../lib/noticias.js';
+import { linhasComItens, recentes, todasNoticias, videos } from '../lib/noticias.js';
 import { tr, rota } from '../lib/i18n.js';
 import NotiCard from '../components/NotiCard.astro';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
 const linhas = linhasComItens();
 const topo = recentes(8);
+const vids = videos();
 ---
 <Base title={t('Notícias do mundo do jig')} description={t('Novos jigs, varas e molinetes para light shore jigging, avaliações, vídeos dos fabricantes, eventos e técnica: o que há de novo no Japão, dos últimos 6 meses.')} ativo="noticias" lang={lang} alternates={{ pt: '/noticias/', en: '/en/noticias/' }}>
   <div class="page-head" slot="head">
@@ -28,6 +29,13 @@ const topo = recentes(8);
       <section class="noti-linha" data-linha="recentes">
         <h2><span class="jp" aria-hidden="true">新</span>{t('Mais recentes')}</h2>
         <div class="noti-row rolavel">{topo.map(n => <NotiCard n={n} lang={lang} />)}</div>
+      </section>
+    )}
+
+    {vids.length > 0 && (
+      <section class="noti-linha" data-linha="videos">
+        <h2><span class="jp" aria-hidden="true">動</span>{t('Vídeos')} <small>{vids.length}</small></h2>
+        <div class="noti-row rolavel">{vids.map(n => <NotiCard n={n} lang={lang} />)}</div>
       </section>
     )}
 

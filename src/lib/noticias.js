@@ -27,5 +27,6 @@ export const todasNoticias = [...manuais, ...auto, ...antigas].map(norm)
 
 export const recentes = (n = 6) => todasNoticias.slice(0, n);
 export const marcaDe = id => (id ? fabricantes.find(f => f.id === id) || null : null);
+export const videos = () => todasNoticias.filter(n => n.formato === 'video' && n.videoId);
 export const linhasComItens = () => LINHAS.map(l => ({ ...l, itens: todasNoticias.filter(n => n.linha === l.id) })).filter(l => l.itens.length > 0);
 export { LINHAS };

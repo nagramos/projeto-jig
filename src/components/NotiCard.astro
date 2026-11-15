@@ -2,7 +2,7 @@
 // Cartão de notícia: artigo (link para a fonte), vídeo (miniatura do YouTube + player que só carrega ao clicar) ou post de rede social.
 // Só título, fonte, data e link; nenhuma foto copiada, a miniatura vem do próprio YouTube.
 import { tr } from '../lib/i18n.js';
-import { marcaDe } from '../lib/noticias.js';
+import { marcaDe, LINHAS } from '../lib/noticias.js';
 const { n, lang = 'pt' } = Astro.props;
 const t = tr(lang);
 const FONTE_COR = { 'LureNewsR': 'f-ln', 'TSURI HACK': 'f-th', 'Lure Magazine Plus': 'f-lm' };
@@ -13,6 +13,7 @@ const dia = p.find(x => x.type === 'day')?.value; const mes = (p.find(x => x.typ
 const titulo = (lang === 'en' ? n.en : n.pt) || n.pt || n.en || n.titulo;
 const original = titulo !== n.titulo && n.idioma !== (lang === 'en' ? 'en' : 'pt') ? n.titulo : null;
 const marca = marcaDe(n.marca);
+const linha = LINHAS.find(l => l.id === n.linha) || LINHAS[0];
 const FORMATO = { video: 'Vídeo', artigo: 'Artigo', post: 'Post' };
 const IDIOMA = { ja: '日本語', en: 'EN', pt: 'PT' };
 ---
@@ -22,6 +23,12 @@ const IDIOMA = { ja: '日本語', en: 'EN', pt: 'PT' };
       <img src={`https://i.ytimg.com/vi/${n.videoId}/hqdefault.jpg`} alt="" loading="lazy" width="480" height="360" />
       <span class="noti-play" aria-hidden="true">▶</span>
     </button>
+  )}
+  {!(n.formato === 'video' && n.videoId) && (
+    <div class={`noti-capa l-${linha.id}`} aria-hidden="true">
+      <span class="noti-kanji jp">{linha.kanji}</span>
+      {marca?.logo && <span class:list={['noti-logo', { dark: marca.logoBg === 'dark' }]}><img src={marca.logo} alt="" loading="lazy" /></span>}
+    </div>
   )}
   <div class="noti-corpo">
     <div class="noti-cab">

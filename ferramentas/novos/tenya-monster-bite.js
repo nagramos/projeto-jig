@@ -1,3 +1,4 @@
+// (O Damiki Big Mouse saiu: a foto da loja era uma tabela de gravatas, não o jig.)
 // CSV "jigs-novos 2026-11-14", itens de tenya/inchiku com até 60 g (exceção autorizada pelo dono): dados mínimos (peso e foto) da loja europeia monster-bite.com,
 // porque não achei página oficial de cada um. Ficam de fora os que passam de 60 g e as marcas sem site confirmado (Compass, Decoy).
 import { gravarModelo } from './montar.js';
@@ -14,8 +15,6 @@ const itens = [
     pt: 'Tenya de chumbo (namari-shiki) da série Binbin, da Jackall, para pargo. Peso de 56 g. Entrou por decisão do dono (fora do padrão de metal jig); dados e foto vêm de uma loja europeia, porque a página oficial não foi encontrada.' },
   { fab: 'jlc-lures', slug: 'nautilus-1-0-tenya', name: 'Nautilus 1.0 Tenya', nameJa: null, page: 'jlc-nautilus-1-0-tenya-60g-2/', img: '2026/05/NAUTILUS-TENYA-10-ROJO.jpg', sizes: [60], cores: [['Pink'], ['Green'], ['Red Shiny']],
     pt: 'Tenya da linha Nautilus 1.0, da JLC. Peso de 60 g, em três cores. Entrou por decisão do dono (fora do padrão de metal jig); dados e foto vêm de uma loja europeia, porque a página oficial não foi encontrada.' },
-  { fab: 'damiki-japan', slug: 'big-mouse', name: 'Big Mouse', nameJa: null, page: 'damiki-big-mouse-50g-04-2/', img: '2026/04/4571261491563-damiki-big-mouse-50g-04.jpg', sizes: [50], cores: [],
-    pt: 'Jig da Damiki Japan, em 50 g (a loja lista também 80 e 120 g, que ficam acima do limite do catálogo). Dados mínimos: peso e foto de uma loja europeia, porque a página oficial não foi encontrada.' },
 ];
 for (const it of itens) {
   await gravarModelo({ fab: it.fab, slug: it.slug, name: it.name, nameJa: it.nameJa, url: MB + it.page, sizes: it.sizes.map(weightG => ({ weightG })),

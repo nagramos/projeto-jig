@@ -1,11 +1,11 @@
 ---
-// "Notícias do mundo do jig": curadoria semanal (data/noticias.json). Só título, fonte, data e link para a matéria original.
-import { noticias } from '../lib/dados.js';
+// Home: as notícias mais recentes (coleta automática + curadoria). A página completa tem uma linha por tipo de conteúdo.
+import { recentes } from '../lib/noticias.js';
 import { tr, rota } from '../lib/i18n.js';
 import NotiCard from './NotiCard.astro';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
-const lista = noticias.slice(0, 6);
+const lista = recentes(6);
 ---
 {lista.length > 0 && (
   <section class="noti" aria-labelledby="noti-titulo">

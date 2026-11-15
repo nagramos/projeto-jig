@@ -70,6 +70,13 @@ const EN = {
   'Os 12 jigs mais recentes do catálogo Jigpedia, do mais novo ao mais antigo.': 'The 12 most recent jigs in the Jigpedia catalog, from newest to oldest.',
   'Mostramos só os 12 mais novos. Para ver tudo, use a lista de jigs ou as marcas.': 'We only show the 12 newest. To see everything, use the jig list or the brands.',
   'Cadastrado em {d} de {m}': 'Added on {m} {d}', 'Página não encontrada': 'Page not found', 'Ir para o início': 'Go to the home page', 'Ver o catálogo': 'See the catalog',
+  'Abrir no YouTube': 'Open on YouTube', 'Ainda não há notícias. A primeira coleta automática roda na próxima segunda-feira.': 'No news yet. The first automatic collection runs next Monday.',
+  'Artigo': 'Article', 'Artigos': 'Articles', 'Assistir': 'Watch', 'Avaliações e testes': 'Reviews and tests', 'Eventos e lojas': 'Events and shops',
+  'Faltou alguma fonte ou post de marca no Instagram? Mande o link e ele entra na próxima atualização.': 'Missing a source or a brand Instagram post? Send us the link and it goes in the next update.',
+  'Filtrar': 'Filter', 'Mais recentes': 'Latest', 'Notícias': 'News', 'Novos jigs': 'New jigs', 'Post': 'Post', 'Posts': 'Posts', 'Tudo': 'All', 'Técnica e dicas': 'Technique and tips',
+  'Varas, molinetes e linhas': 'Rods, reels and lines', 'Vídeos dos fabricantes': 'Manufacturer videos',
+  'Lançamentos, testes e vídeos do Japão dos últimos 6 meses, reunidos automaticamente toda segunda-feira. Mostramos só o título e levamos você à fonte original.': 'Releases, tests and videos from Japan over the last 6 months, gathered automatically every Monday. We show only the title and take you to the original source.',
+  'Novos jigs, varas e molinetes para light shore jigging, avaliações, vídeos dos fabricantes, eventos e técnica: o que há de novo no Japão, dos últimos 6 meses.': 'New jigs, rods and reels for light shore jigging, reviews, manufacturer videos, events and technique: what is new in Japan over the last 6 months.',
 };
 const avisados = new Set();
 export function tr(lang) {

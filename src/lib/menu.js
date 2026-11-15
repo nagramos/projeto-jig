@@ -14,6 +14,7 @@ export const MENU = [
   ] },
   // grupo com "href" e sem "itens" = link direto, sem submenu
   { id: 'acao', nome: 'Jigs em ação', href: '/jigs-em-acao/' },
+  { id: 'noticias', nome: 'Notícias', href: '/noticias/' },
   { id: 'aprenda', nome: 'Aprenda', href: '/aprenda/', soPt: true }, // a página Aprenda existe só em português
   { id: 'sobre', nome: 'Sobre', itens: [
     { id: 'projeto', nome: 'O projeto', emBreve: true },

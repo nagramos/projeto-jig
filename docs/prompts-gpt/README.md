@@ -24,6 +24,7 @@ Ordem sugerida: primeiro as regiões (JP-01 a JP-06), depois os temas de peixe e
 | JP-15 | Lojas de pesca com marca própria | a enviar |
 | JP-16 | Financiamento coletivo e marcas novas | a enviar |
 | JP-17 | Metalurgia: Tsubame-Sanjo, Takaoka e Osaka | a enviar |
+| JP-18 | Yahoo! JAPAN (Shopping, busca e leilões): marcas e modelos que ainda não temos | a enviar |
 
 Atualize a coluna "Status" ao enviar cada prompt (enviado, voltou, importado).
 

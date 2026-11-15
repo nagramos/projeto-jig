@@ -120,6 +120,23 @@ for (const f of fontes) {
   await pausa(600);
 }
 
+// Itens sem foto no feed: procura a imagem de destaque (og:image) na própria página, no máximo 60 por execução.
+const fotosPorFonte = new Map(fontes.map(f => [f.id, !!f.fotos]));
+let buscadas = 0;
+for (const i of porUrl.values()) {
+  if (buscadas >= 60) break;
+  if (i.formato !== 'artigo' || i.imagem || i.imagemTentada || !fotosPorFonte.get(i.fonteId)) continue;
+  buscadas++; i.imagemTentada = true;
+  try {
+    if (!(await robotsPermite(i.url))) continue;
+    const html = (await baixar(i.url, 'text/html')).slice(0, 200000);
+    const m = html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i) || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i);
+    if (m) { const u = new URL(decodificar(m[1]), i.url).href; if (u.startsWith('https:')) i.imagem = u; }
+  } catch { /* sem foto: o cartão usa a capa colorida */ }
+  await pausa(500);
+}
+console.log(`Páginas consultadas para foto: ${buscadas}`);
+
 const itens = [...porUrl.values()].filter(i => Date.parse(i.data) >= GUARDAR && !ocultas.has(i.url)).sort((a, b) => b.data.localeCompare(a.data));
 fs.writeFileSync(D('noticias-auto.json'), JSON.stringify({ atualizadoEm: HOJE.toISOString().slice(0, 10), itens }, null, 1) + '\n');
 fs.writeFileSync(D('fontes-noticias-status.json'), JSON.stringify({ executadoEm: HOJE.toISOString(), fontes: relatorio }, null, 1) + '\n');

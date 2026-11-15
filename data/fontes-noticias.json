@@ -1,5 +1,5 @@
 {
-  "_comentario": "Fontes das Notícias. O coletor (ferramentas/noticias/coletar.js) lê este arquivo toda segunda-feira. Para incluir um canal do YouTube: tipo \"youtube\" com \"handle\" (sem @) ou \"channelId\"; portal com RSS: tipo \"rss\" com \"feeds\"; site de fábrica: tipo \"site\". \"forcar\": true aceita todos os itens da fonte; false só os que falam de jig/shore jigging. \"linha\": \"auto\" classifica pelo título; ou uma linha fixa (fabricante, tecnica...). \"fotos\": true usa a imagem de destaque do feed (só o endereço, exibida direto da fonte). Ligado apenas nos sites de fábrica.",
+  "_comentario": "Fontes das Notícias. O coletor (ferramentas/noticias/coletar.js) lê este arquivo toda segunda-feira. Para incluir um canal do YouTube: tipo \"youtube\" com \"handle\" (sem @) ou \"channelId\"; portal com RSS: tipo \"rss\" com \"feeds\"; site de fábrica: tipo \"site\". \"forcar\": true aceita todos os itens da fonte; false só os que falam de jig/shore jigging. \"linha\": \"auto\" classifica pelo título; ou uma linha fixa (fabricante, tecnica...). \"fotos\": true usa a imagem de destaque do feed (só o endereço, exibida direto da fonte). Ligado em portais, blogs, lojas e fábricas (autorizado pelo dono do site Jigpedia); canais de YouTube usam a miniatura do próprio YouTube.",
   "fontes": [
     {
       "id": "yt-nabu",
@@ -60,7 +60,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Diário; 30 itens por feed; sem categoria própria de shore jigging/SLSJ (filtrar por palavra-chave). robots libera leitura."
+      "obs": "Diário; 30 itens por feed; sem categoria própria de shore jigging/SLSJ (filtrar por palavra-chave). robots libera leitura.",
+      "fotos": true
     },
     {
       "id": "luremaga-plus",
@@ -75,7 +76,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Feed geral é diário. O feed da categoria Shore Jigging está parado (último item de out/2025); usar o geral e filtrar. robots bloqueia GPTBot/ChatGPT-User."
+      "obs": "Feed geral é diário. O feed da categoria Shore Jigging está parado (último item de out/2025); usar o geral e filtrar. robots bloqueia GPTBot/ChatGPT-User.",
+      "fotos": true
     },
     {
       "id": "tsurihack",
@@ -90,7 +92,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Feeds curtos (5 itens). Tem product news e categoria Shore Jigging ativa. robots bloqueia GPTBot/CCBot."
+      "obs": "Feeds curtos (5 itens). Tem product news e categoria Shore Jigging ativa. robots bloqueia GPTBot/CCBot.",
+      "fotos": true
     },
     {
       "id": "fab-daiwa",
@@ -247,7 +250,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Agregador de novos produtos; pode repetir itens de outros portais (o coletor remove repetidos pelo link, não pelo assunto)."
+      "obs": "Agregador de novos produtos; pode repetir itens de outros portais (o coletor remove repetidos pelo link, não pelo assunto).",
+      "fotos": true
     },
     {
       "id": "tsurinews",
@@ -261,7 +265,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": ""
+      "obs": "",
+      "fotos": true
     },
     {
       "id": "note-shore-jigging",
@@ -275,7 +280,8 @@
       "linha": "tecnica",
       "formato": "artigo",
       "forcar": true,
-      "obs": "Blog pessoal 100% shore jigging."
+      "obs": "Blog pessoal 100% shore jigging.",
+      "fotos": true
     },
     {
       "id": "shishimaru",
@@ -289,7 +295,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": ""
+      "obs": "",
+      "fotos": true
     },
     {
       "id": "fishing-point",
@@ -303,7 +310,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": "Entradas em estoque: mistura novidade e reposição."
+      "obs": "Entradas em estoque: mistura novidade e reposição.",
+      "fotos": true
     },
     {
       "id": "fishing-you",
@@ -318,7 +326,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": ""
+      "obs": "",
+      "fotos": true
     },
     {
       "id": "bunbun",
@@ -332,7 +341,8 @@
       "linha": "auto",
       "formato": "artigo",
       "forcar": false,
-      "obs": ""
+      "obs": "",
+      "fotos": true
     },
     {
       "id": "fab-zeake",

@@ -38,3 +38,10 @@ for (const [mid, r] of Object.entries(info)) {
   if (!j.description.pt && r.descricao_pt_br) j.description.pt = r.descricao_pt_br.replace(/;/g, ',').replace(/\s*\.?$/, '.') + (r.tecnicas ? ` Técnica: ${r.tecnicas}.` : '');
   gravarJson(dj(slug), j);
 }
+
+// ---------- 2ª rodada (dono liberou os quatro que estavam "revisar/excluir") ----------
+const pt2 = { 'jettrow-metal-buddy': 'Isca micro de placa de aço inoxidável de 0,6 mm de espessura para o sistema Jettrow (rig do Jettrow), terceira da série "Buddy". Muito fina, tem giro rápido e flashing forte pelo banho metálico, a de maior poder de atração da série para varrer área com microbait. A página oficial não publica o peso, por isso a ficha fica sem peso nominal. Entrou por decisão do dono (isca metálica fora do padrão de metal jig).',
+  'bigbacker-falltrick-sakuramasu-special': 'Isca de nado com lastro moldado no ventre (sinking), 84 mm e 25,5 g com anzóis, voltada ao sakuramasu (salmão-cereja) no surf de Hokkaido. O centro de gravidade baixo dá voo estável e muito alcance; na recolhida simples nada de forma natural e, com a linha frouxa, cai em "shimmy". Entrou por decisão do dono (isca com lastro, fora do padrão de metal jig).',
+  'sabull-swingreaper': 'Isca híbrida para surf: cabeça de metal com cauda mole e flexível (curl), 20, 30 e 40 g. Entrega a vibração fina e suave de um worm com o alcance de um jig, para o "finesse" em áreas distantes onde o worm não chega. Entrou por decisão do dono (híbrida metal + soft, fora do padrão de metal jig).',
+  'rikushiki-anchovy-missile': 'Isca de "estilo terrestre" para tachiuo de costa (shore), 120 mm e 21, 28 ou 35 g, com corpo em plástico ABS e lastro interno, não de metal. Entrou por decisão do dono, apesar de não ser um metal jig.' };
+for (const [s, t] of Object.entries(pt2)) { const j = lerJson(dj(s)); j.description.pt = t; j.status = 'extracted'; gravarJson(dj(s), j); }

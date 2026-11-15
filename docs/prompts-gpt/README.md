@@ -33,4 +33,4 @@ Lições das rodadas importadas: o GPT erra ao dizer que não há logo ou foto (
 
 ## Outras regiões (prompts já escritos na conversa, ainda não salvos aqui)
 - Ásia sem Japão e China; Coreia do Sul e Taiwan; Europa do Norte e Central; Sudeste e Sul da Ásia; Oriente Médio e África.
-- A fazer: Brasil; América do Sul e Canadá.
+- Escritos e salvos aqui: [BR-01](BR-01.md) (Brasil) e [AM-01](AM-01.md) (América do Sul e Canadá). Status de ambos: a enviar.

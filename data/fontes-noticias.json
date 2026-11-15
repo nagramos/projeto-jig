@@ -234,6 +234,199 @@
       "forcar": false,
       "obs": "Site oficial: o coletor procura o feed RSS indicado na própria página; sem feed, a fonte fica marcada como \"sem feed\" no relatório.",
       "fotos": true
+    },
+    {
+      "id": "theboat",
+      "nome": "THE BOAT",
+      "tipo": "rss",
+      "feeds": [
+        "https://theboat.jp/news/feed.xml"
+      ],
+      "site": "https://theboat.jp/news/new-products",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Agregador de novos produtos; pode repetir itens de outros portais (o coletor remove repetidos pelo link, não pelo assunto)."
+    },
+    {
+      "id": "tsurinews",
+      "nome": "TSURINEWS",
+      "tipo": "rss",
+      "feeds": [
+        "https://tsurinews.jp/feed/"
+      ],
+      "site": "https://tsurinews.jp/",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": ""
+    },
+    {
+      "id": "note-shore-jigging",
+      "nome": "ショアジギングを極める (note)",
+      "tipo": "rss",
+      "feeds": [
+        "https://note.com/shore_jigging/rss"
+      ],
+      "site": "https://note.com/shore_jigging",
+      "idioma": "ja",
+      "linha": "tecnica",
+      "formato": "artigo",
+      "forcar": true,
+      "obs": "Blog pessoal 100% shore jigging."
+    },
+    {
+      "id": "shishimaru",
+      "nome": "猪丸の釣りとグルメと",
+      "tipo": "rss",
+      "feeds": [
+        "https://shishimarufishing.blog.jp/index.rdf"
+      ],
+      "site": "https://shishimarufishing.blog.jp/",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": ""
+    },
+    {
+      "id": "fishing-point",
+      "nome": "Fishing Point (novidades de estoque)",
+      "tipo": "rss",
+      "feeds": [
+        "https://fishing-point.jp/arrival/feed/"
+      ],
+      "site": "https://fishing-point.jp/arrival/",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Entradas em estoque: mistura novidade e reposição."
+    },
+    {
+      "id": "fishing-you",
+      "nome": "Fishing Yu (eventos e blog)",
+      "tipo": "rss",
+      "feeds": [
+        "https://fishing-you.com/event/feed/",
+        "https://fishing-you.com/blog/feed/"
+      ],
+      "site": "https://fishing-you.com/event",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": ""
+    },
+    {
+      "id": "bunbun",
+      "nome": "Bunbun (blog)",
+      "tipo": "rss",
+      "feeds": [
+        "https://bunbun-fishing.com/feed/"
+      ],
+      "site": "https://bunbun-fishing.com/",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": ""
+    },
+    {
+      "id": "fab-zeake",
+      "nome": "Zeake",
+      "tipo": "rss",
+      "feeds": [
+        "https://zeake.jp/feed/"
+      ],
+      "site": "https://zeake.jp/",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "",
+      "marca": "zeake",
+      "fotos": true
+    },
+    {
+      "id": "yt-stella-planet",
+      "nome": "STELLA PLANET",
+      "tipo": "youtube",
+      "channelId": "UC-2TW-cketoL41-7PqcDO1w",
+      "site": "https://www.youtube.com/channel/UC-2TW-cketoL41-7PqcDO1w",
+      "idioma": "ja",
+      "linha": "auto",
+      "forcar": true,
+      "obs": "Reviews e comparativos de light shore jigging."
+    },
+    {
+      "id": "yt-popopapa",
+      "nome": "ポポパパ",
+      "tipo": "youtube",
+      "channelId": "UCkp9vi5eVwMoZWCBoZMgh9A",
+      "site": "https://www.youtube.com/channel/UCkp9vi5eVwMoZWCBoZMgh9A",
+      "idioma": "ja",
+      "linha": "auto",
+      "forcar": false,
+      "obs": ""
+    },
+    {
+      "id": "yt-rokujo",
+      "nome": "六畳一間の狼",
+      "tipo": "youtube",
+      "channelId": "UCt0fhx9IIpASK_7rfxcqJZQ",
+      "site": "https://www.youtube.com/channel/UCt0fhx9IIpASK_7rfxcqJZQ",
+      "idioma": "ja",
+      "linha": "auto",
+      "forcar": false,
+      "obs": ""
+    },
+    {
+      "id": "yt-jackallstation",
+      "nome": "JACKALLSTATION",
+      "tipo": "youtube",
+      "channelId": "UCHkxdUxYsY01bb8eV33o38g",
+      "site": "https://www.youtube.com/channel/UCHkxdUxYsY01bb8eV33o38g",
+      "idioma": "ja",
+      "linha": "fabricante",
+      "forcar": false,
+      "obs": "",
+      "marca": "jackall"
+    },
+    {
+      "id": "yt-tsurihack-tv",
+      "nome": "TSURIHACK TV",
+      "tipo": "youtube",
+      "channelId": "UC_00iJzrPXaPp9lbf1Ya_-A",
+      "site": "https://www.youtube.com/channel/UC_00iJzrPXaPp9lbf1Ya_-A",
+      "idioma": "ja",
+      "linha": "auto",
+      "forcar": false,
+      "obs": ""
+    },
+    {
+      "id": "yt-fukumaru",
+      "nome": "ふくまる大将釣り動画",
+      "tipo": "youtube",
+      "channelId": "UCt2qCXEe6Zi67Hvhz_2yLeA",
+      "site": "https://www.youtube.com/channel/UCt2qCXEe6Zi67Hvhz_2yLeA",
+      "idioma": "ja",
+      "linha": "auto",
+      "forcar": false,
+      "obs": ""
+    },
+    {
+      "id": "yt-fishhead",
+      "nome": "Fish Head Tackle",
+      "tipo": "youtube",
+      "channelId": "UCosM-YTKvJDBn1xKwOQZujA",
+      "site": "https://www.youtube.com/channel/UCosM-YTKvJDBn1xKwOQZujA",
+      "idioma": "en",
+      "linha": "auto",
+      "forcar": false,
+      "obs": "Atividade recente não confirmada."
     }
   ]
 }

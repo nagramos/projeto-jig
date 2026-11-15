@@ -3,7 +3,7 @@
 // Só título, fonte, data e link; nenhuma foto copiada, a miniatura vem do próprio YouTube.
 import { tr } from '../lib/i18n.js';
 import { marcaDe, LINHAS } from '../lib/noticias.js';
-const { n, lang = 'pt' } = Astro.props;
+const { n, lang = 'pt', mostrarLinha = false } = Astro.props;
 const t = tr(lang);
 const FONTE_COR = { 'LureNewsR': 'f-ln', 'TSURI HACK': 'f-th', 'Lure Magazine Plus': 'f-lm' };
 const cls = FONTE_COR[n.fonte] || (n.formato === 'video' ? 'f-vd' : n.formato === 'post' ? 'f-ig' : 'f-ln');
@@ -37,6 +37,7 @@ const IDIOMA = { ja: '日本語', en: 'EN', pt: 'PT' };
     <div class="noti-cab">
       <span class="noti-tags">
         <span class="noti-fmt">{t(FORMATO[n.formato] || 'Artigo')}</span>
+        {mostrarLinha && <span class="noti-assunto">{t(linha.nome)}</span>}
         <span class="noti-idioma">{IDIOMA[n.idioma] || ''}</span>
       </span>
       <span class="noti-carimbo" aria-hidden="true"><b>{dia}</b><small>{mes}</small></span>

@@ -3,7 +3,7 @@
   "slug": "neko-metal",
   "manufacturer": "issei",
   "name": "Neko Metal",
-  "nameJa": null,
+  "nameJa": "海太郎 ネコメタル",
   "series": null,
   "category": "metal-jig",
   "status": "reviewed",
@@ -37,6 +37,36 @@
       "lengthMm": null,
       "widthMm": null,
       "priceJpy": 790
+    },
+    {
+      "weightG": 20,
+      "lengthMm": 65,
+      "widthMm": null,
+      "priceJpy": 1100
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 76,
+      "widthMm": null,
+      "priceJpy": 1130
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 81,
+      "widthMm": null,
+      "priceJpy": 1170
+    },
+    {
+      "weightG": 50,
+      "lengthMm": 88,
+      "widthMm": null,
+      "priceJpy": 1200
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 93,
+      "widthMm": null,
+      "priceJpy": 1250
     }
   ],
   "variants": [],
@@ -54,9 +84,25 @@
         2,
         3,
         5,
-        7
+        7,
+        20,
+        30,
+        40,
+        50,
+        60
       ],
-      "jan": [],
+      "jan": [
+        "4589611480617",
+        "4589611480716",
+        "4589611480815",
+        "4589611480914",
+        "4589611483267",
+        "4589611483342",
+        "4589611481010",
+        "4589611480013",
+        "4589611480112",
+        "4589611480211"
+      ],
       "image": "/images/jigs/issei/neko-metal/001.webp",
       "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2020/05/umi_2020nekometal_clr001.jpg"
     },
@@ -73,11 +119,52 @@
         2,
         3,
         5,
-        7
+        7,
+        20,
+        30,
+        40,
+        50,
+        60
       ],
-      "jan": [],
+      "jan": [
+        "4589611480624",
+        "4589611480723",
+        "4589611480822",
+        "4589611480921",
+        "4589611483274",
+        "4589611483359",
+        "4589611481027",
+        "4589611480020",
+        "4589611480129",
+        "4589611480228"
+      ],
       "image": "/images/jigs/issei/neko-metal/003.webp",
       "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2020/05/umi_2020nekometal_clr003.jpg"
+    },
+    {
+      "code": "4",
+      "nameJa": "グリーンゴールド",
+      "name": "Green Gold",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "4589611483366",
+        "4589611481102",
+        "4589611480105",
+        "4589611480204",
+        "4589611480303"
+      ],
+      "image": "/images/jigs/issei/neko-metal/004.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2022/11/6a5d05b27d54d9c3e0f918698107ab3d-2.jpg"
     },
     {
       "code": "5",
@@ -92,9 +179,25 @@
         2,
         3,
         5,
-        7
+        7,
+        20,
+        30,
+        40,
+        50,
+        60
       ],
-      "jan": [],
+      "jan": [
+        "4589611480631",
+        "4589611480730",
+        "4589611480839",
+        "4589611480938",
+        "4589611483281",
+        "4589611483373",
+        "4589611481034",
+        "4589611480037",
+        "4589611480136",
+        "4589611480235"
+      ],
       "image": "/images/jigs/issei/neko-metal/005.webp",
       "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2020/05/umi_2020nekometal_clr005.jpg"
     },
@@ -111,9 +214,25 @@
         2,
         3,
         5,
-        7
+        7,
+        20,
+        30,
+        40,
+        50,
+        60
       ],
-      "jan": [],
+      "jan": [
+        "4589611480648",
+        "4589611480747",
+        "4589611480846",
+        "4589611480945",
+        "4589611483298",
+        "4589611483380",
+        "4589611481041",
+        "4589611480044",
+        "4589611480143",
+        "4589611480242"
+      ],
       "image": "/images/jigs/issei/neko-metal/006.webp",
       "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2020/05/umi_2020nekometal_clr006.jpg"
     },
@@ -130,9 +249,25 @@
         2,
         3,
         5,
-        7
+        7,
+        20,
+        30,
+        40,
+        50,
+        60
       ],
-      "jan": [],
+      "jan": [
+        "4589611480655",
+        "4589611480754",
+        "4589611480853",
+        "4589611480952",
+        "4589611483304",
+        "4589611483397",
+        "4589611481058",
+        "4589611480051",
+        "4589611480150",
+        "4589611480259"
+      ],
       "image": "/images/jigs/issei/neko-metal/008.webp",
       "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2020/05/umi_2020nekometal_clr008.jpg"
     },
@@ -148,9 +283,22 @@
         1.2,
         2,
         3,
-        5
+        5,
+        30,
+        40,
+        50,
+        60
       ],
-      "jan": [],
+      "jan": [
+        "4589611480662",
+        "4589611480761",
+        "4589611480860",
+        "4589611480969",
+        "4589611481065",
+        "4589611480068",
+        "4589611480167",
+        "4589611480266"
+      ],
       "image": "/images/jigs/issei/neko-metal/010.webp",
       "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2020/05/umi_2020nekometal_clr010.jpg"
     },
@@ -167,9 +315,25 @@
         2,
         3,
         5,
-        7
+        7,
+        20,
+        30,
+        40,
+        50,
+        60
       ],
-      "jan": [],
+      "jan": [
+        "4589611480679",
+        "4589611480778",
+        "4589611480877",
+        "4589611480976",
+        "4589611483311",
+        "4589611483403",
+        "4589611481072",
+        "4589611480075",
+        "4589611480174",
+        "4589611480273"
+      ],
       "image": "/images/jigs/issei/neko-metal/018.webp",
       "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2020/05/umi_2020nekometal_clr018.jpg"
     },
@@ -185,9 +349,24 @@
         1.2,
         2,
         3,
-        5
+        5,
+        20,
+        30,
+        40,
+        50,
+        60
       ],
-      "jan": [],
+      "jan": [
+        "4589611480686",
+        "4589611480785",
+        "4589611480884",
+        "4589611480983",
+        "4589611483410",
+        "4589611481089",
+        "4589611480082",
+        "4589611480181",
+        "4589611480280"
+      ],
       "image": "/images/jigs/issei/neko-metal/019.webp",
       "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2020/05/umi_2020nekometal_clr019.jpg"
     },
@@ -204,9 +383,25 @@
         2,
         3,
         5,
-        7
+        7,
+        20,
+        30,
+        40,
+        50,
+        60
       ],
-      "jan": [],
+      "jan": [
+        "4589611483182",
+        "4589611483205",
+        "4589611483229",
+        "4589611483243",
+        "4589611483328",
+        "4589611484257",
+        "4589611484288",
+        "4589611484318",
+        "4589611484349",
+        "4589611484370"
+      ],
       "image": "/images/jigs/issei/neko-metal/022.webp",
       "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2021/12/umi_2020nekometal7g_clr022.jpg"
     },
@@ -225,13 +420,65 @@
         5,
         7
       ],
-      "jan": [],
+      "jan": [
+        "4589611483199",
+        "4589611483212",
+        "4589611483236",
+        "4589611483250",
+        "4589611483335"
+      ],
       "image": "/images/jigs/issei/neko-metal/023.webp",
       "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2021/12/umi_2020nekometal7g_clr023.jpg"
+    },
+    {
+      "code": "32",
+      "nameJa": "シルバーグローゼブラ",
+      "name": "Silver Glow Zebra",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "4573629203825",
+        "4573629203849",
+        "4573629203863",
+        "4573629203894"
+      ],
+      "image": "/images/jigs/issei/neko-metal/032.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2022/11/5beafc8359e07c877dd3be36f6548b1b-1.jpg"
+    },
+    {
+      "code": "54",
+      "nameJa": "チャート/シルバーベリーグロー",
+      "name": "Chartreuse /Silver Belly Glow",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "jan": [
+        "4573629203832",
+        "4573629203856",
+        "4573629203870",
+        "4573629203900"
+      ],
+      "image": "/images/jigs/issei/neko-metal/054.webp",
+      "sourceImage": "https://issei.tv/wordpress/wp-content/uploads/2022/11/78396cbf1abf2059cebb0adf081d33ba.jpg"
     }
   ],
   "images": {
-    "main": "/images/jigs/issei/neko-metal/001.webp",
+    "main": "/images/jigs/issei/neko-metal/g01.webp",
     "gallery": []
   },
   "videos": [],
@@ -262,7 +509,7 @@
   "features": [],
   "description": {
     "ja": "",
-    "pt": ""
+    "pt": "O Neko Metal (\"gato de metal\") da Umitaro (issei) é um metal jig de corpo reversível: pode ficar mais pesado na cabeça ou no rabo, o que muda a queda e a ação. Cobre da pesca leve (SLJ, microjig de 1,2 a 7 g) ao jig de uso geral de 20 a 60 g, de molhe e barco. Aqui estão as duas páginas oficiais juntas: a micro (1,2, 2, 3, 5 e 7 g) e a padrão (20, 30, 40, 50 e 60 g). Anzol na frente e atrás."
   },
   "usage": [
     {

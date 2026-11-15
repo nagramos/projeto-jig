@@ -89,8 +89,17 @@ const ocultas = new Set(ler('noticias-ocultas.json', []));
 const guardadas = ler('noticias-auto.json', { itens: [] }).itens;
 const porUrl = new Map(guardadas.map(i => [i.url, i]));
 const relatorio = [];
+// Reaplica as regras (filtro e linha) ao que já estava guardado, para que mudanças de regra valham também para itens antigos.
+const fontePorId = new Map(fontes.map(f => [f.id, f]));
+for (const [url, i] of [...porUrl]) {
+  const f = fontePorId.get(i.fonteId);
+  if (!f) continue;
+  if (!relevante(i.titulo, f.forcar)) { porUrl.delete(url); continue; }
+  i.linha = classificar(i.titulo, f.linha);
+}
 
-for (const f of fontes) {
+const SEM_REDE = process.env.SEM_REDE === '1'; // só reclassifica o que já está guardado, sem acessar a internet
+for (const f of (SEM_REDE ? [] : fontes)) {
   const r = { id: f.id, nome: f.nome, tipo: f.tipo, em: HOJE.toISOString() };
   try {
     const { achados = [], sem } = await coletarFonte(f);
@@ -121,6 +130,7 @@ for (const f of fontes) {
 }
 
 // Itens sem foto no feed: procura a imagem de destaque (og:image) na própria página, no máximo 60 por execução.
+if (SEM_REDE) { fs.writeFileSync(D('noticias-auto.json'), JSON.stringify({ atualizadoEm: ler('noticias-auto.json', {}).atualizadoEm, itens: [...porUrl.values()].filter(i => !ocultas.has(i.url)).sort((a, b) => b.data.localeCompare(a.data)) }, null, 1) + '\n'); process.exit(0); }
 const fotosPorFonte = new Map(fontes.map(f => [f.id, !!f.fotos]));
 let buscadas = 0;
 for (const i of porUrl.values()) {

@@ -8,11 +8,12 @@ export const LINHAS = [
   { id: 'fabricante', nome: 'Vídeos dos fabricantes', kanji: '社' },
   { id: 'evento', nome: 'Eventos e lojas', kanji: '祭' },
   { id: 'tecnica', nome: 'Técnica e dicas', kanji: '技' },
+  { id: 'geral', nome: 'Mais notícias', kanji: '他' },
 ];
 
 // Palavras (japonês, inglês, português) para decidir a linha; a primeira regra que bater vence.
 const REGRAS = [
-  ['evento', /展示|即売会|フェスタ|フェス|イベント|試投会|セミナー|\b(event|festa|festival|expo|exhibition|show|meet)\b|evento|feira/i],
+  ['evento', /展示|即売会|フェスタ|フェス|イベント|試投会|試釣会|セミナー|開催|ミーティング|キャンペーン|限定\d+名|\b(event|festa|festival|expo|exhibition|show|meet)\b|evento|feira/i],
   ['avaliacao', /インプレ|レビュー|検証|比較|実釣|使ってみ|投げてみ|正直|\b(review|test(ed|ing)?|vs\.?|versus|hands[- ]on|impression)\b|avalia|teste/i],
   ['equipamento', /ロッド|リール|ライン|PEライン|リーダー|ベイトリール|スピニング|\b(rod|reel|line|braid|leader|combo)\b|vara|molinete|carretilha|linha/i],
   ['tecnica', /釣り方|コツ|基本|解説|講座|入門|ノウハウ|キャスト|しゃくり|\b(how to|tips?|technique|basics?|beginner|guide)\b|dicas?|técnica|como /i],
@@ -20,8 +21,8 @@ const REGRAS = [
 ];
 
 // O item é do nosso assunto? (para portais que falam de tudo)
-const ASSUNTO = /ジグ|ジギング|メタル|ショア|サーフ|ヒラメ|シンペン|シンキングペンシル|ブレード|バイブ|青物|ブリ|イナダ|サワラ|ルアー|スロー|\b(jig|jigs|jigging|shore|slow|lure|lures|metal|surf|blade|vib|pencil|ssj|lsj|sls)\b/i;
-const FORA = /エギング|アジング|メバリング|バス釣り|ワカサギ|渓流|フライ|\b(egi|eging|ajing|mebaru|bass|trout|fly fishing|crappie|carp)\b/i;
+const ASSUNTO = /ジグ|ジギング|メタル|ショア|サーフ|ヒラメ|シンペン|シンキングペンシル|ブレード|青物|ブリ|イナダ|サワラ|スロー|SLJ|\b(jig|jigs|jigging|shore|slow|metal|surf|blade|pencil|ssj|lsj|sls)\b/i;
+const FORA = /エギング|アジング|メバリング|バス釣り|ワカサギ|渓流|フライ|シーバス|投げ釣り|投げキス|キス釣り|サビキ|ちょい投げ|エサ釣り|ヘチ|イカメタル|タイラバ|ティップラン|チニング|\b(seabass|sea bass)\b|\b(egi|eging|ajing|mebaru|bass|trout|fly fishing|crappie|carp)\b/i;
 
 export const relevante = (titulo, forcar = false) => forcar || (ASSUNTO.test(titulo) && !FORA.test(titulo));
 
@@ -29,7 +30,7 @@ export const relevante = (titulo, forcar = false) => forcar || (ASSUNTO.test(tit
 export function classificar(titulo, padrao = null) {
   if (padrao && padrao !== 'auto') return padrao;
   for (const [linha, re] of REGRAS) if (re.test(titulo)) return linha;
-  return 'novos-jigs';
+  return 'geral';
 }
 
 /** Idioma provável do título: japonês, português ou inglês. */

@@ -6,11 +6,11 @@ import sharp from 'sharp';
 import { gravarModelo, gravarFabricante } from './montar.js';
 import { DATA, PUBLIC, RAIZ, lerJson, gravarJson } from '../lib/comum.js';
 const FB = 'https://www.facebook.com/YokozunaUK/';
-gravarFabricante({ id: 'yokozuna', name: 'Yokozuna Ryoshi', nameJa: null, country: 'ES', website: FB, summary: 'Marca de iscas de pesca distribuída pela empresa espanhola Evia. Não tem site nem loja própria de venda direta: os dados vêm do catálogo 2021 (metal lures). A origem exata da marca não foi confirmada; o país indicado é o do distribuidor.' });
+gravarFabricante({ id: 'yokozuna', name: 'Yokozuna Ryoshi', nameJa: null, country: 'ES', website: FB, summary: 'Marca espanhola de iscas de pesca, distribuída pela empresa Evia. Não tem site nem loja própria de venda direta: os dados vêm do catálogo 2021 (metal lures).' });
 { const dest = path.join(PUBLIC, 'images/manufacturers/yokozuna/logo.png'); fs.mkdirSync(path.dirname(dest), { recursive: true });
   await sharp(path.join(RAIZ, 'ferramentas/brutos/yokozuna/logo.png')).png().toFile(dest);
   const a = path.join(DATA, 'manufacturers/yokozuna.json'); const d = lerJson(a);
-  Object.assign(d, { logo: '/images/manufacturers/yokozuna/logo.png', logoBg: 'dark', logoSource: 'Logo enviado pelo dono (catálogo/marca)', countrySource: 'declarada_sem_prova', manufacturingCountry: null }); gravarJson(a, d); }
+  Object.assign(d, { logo: '/images/manufacturers/yokozuna/logo.png', logoBg: 'dark', logoSource: 'Logo enviado pelo dono (catálogo/marca)', countrySource: 'declarada', manufacturingCountry: null }); gravarJson(a, d); }
 const C = p => path.join(RAIZ, 'ferramentas/brutos/yokozuna/cores', p + '.png');
 const M = [
   { slug: 'tamen', name: 'Tamen', tam: [[5, 55], [10, 65]], cores: { '1': [5], '2': [5], '3': [5, 10], '5': [5, 10] }, pt: 'Micro jig metálico que imita um peixe pequeno em fuga; serve na vertical e no arremesso. Pesos 5 g (55 mm) e 10 g (65 mm).' },

@@ -1,0 +1,112 @@
+{
+  "id": "yokozuna/tamen",
+  "slug": "tamen",
+  "manufacturer": "yokozuna",
+  "name": "Tamen",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 5,
+      "lengthMm": 55,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 10,
+      "lengthMm": 65,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "1",
+      "nameJa": null,
+      "name": "Cor 1",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        5
+      ],
+      "image": "/images/jigs/yokozuna/tamen/001.webp",
+      "sourceImage": "/home/user/projeto-jig/ferramentas/brutos/yokozuna/cores/tamen-1.png",
+      "jan": []
+    },
+    {
+      "code": "2",
+      "nameJa": null,
+      "name": "Cor 2",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        5
+      ],
+      "image": "/images/jigs/yokozuna/tamen/002.webp",
+      "sourceImage": "/home/user/projeto-jig/ferramentas/brutos/yokozuna/cores/tamen-2.png",
+      "jan": []
+    },
+    {
+      "code": "3",
+      "nameJa": null,
+      "name": "Cor 3",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        5,
+        10
+      ],
+      "image": "/images/jigs/yokozuna/tamen/003.webp",
+      "sourceImage": "/home/user/projeto-jig/ferramentas/brutos/yokozuna/cores/tamen-3.png",
+      "jan": []
+    },
+    {
+      "code": "5",
+      "nameJa": null,
+      "name": "Cor 5",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        5,
+        10
+      ],
+      "image": "/images/jigs/yokozuna/tamen/005.webp",
+      "sourceImage": "/home/user/projeto-jig/ferramentas/brutos/yokozuna/cores/tamen-5.png",
+      "jan": []
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": "Micro jig metálico que imita um peixe pequeno em fuga; serve na vertical e no arremesso. Pesos 5 g (55 mm) e 10 g (65 mm). Dados e fotos do catálogo 2021 da Evia (a marca não tem site próprio); as cores são identificadas só pelo código do catálogo."
+  },
+  "images": {
+    "main": "/images/jigs/yokozuna/tamen/001.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.facebook.com/YokozunaUK/",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-16",
+  "addedTs": "2026-11-16T16:45:45.486Z",
+  "source": {
+    "reader": "novos/yokozuna",
+    "url": "https://www.facebook.com/YokozunaUK/",
+    "fetchedAt": "2026-11-16",
+    "reviewedAt": null
+  }
+}

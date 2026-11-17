@@ -32,6 +32,8 @@ fontes:
     url: "https://www.lurenewsr.com/?p=223339"
 ---
 
+<figure class="art-fig"><img src="/images/aprenda/esquemas/03-centro-de-gravidade.svg" alt="Três posições do centro de gravidade: frente, centro e traseiro" width="1120" height="630" loading="lazy" decoding="async"><figcaption>Esquema ilustrativo do Jigpedia, não é medição de um modelo.</figcaption></figure>
+
 ## O que é e como funciona
 
 A classificação em três posições é útil como **linguagem de projeto**, não como lei de comportamento. Um centro mais traseiro pode favorecer estabilidade no voo e entrada inicial mais direta, mas a resposta final também depende de espessura, seção transversal, desenho dos flancos, velocidade, tensão da linha e anzóis. Um centro próximo do meio pode facilitar a orientação horizontal após uma puxada; isso não prova que todo jig central sempre cairá de lado.

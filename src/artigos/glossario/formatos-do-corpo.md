@@ -27,6 +27,8 @@ fontes:
     url: "https://www.evergreen-fishing.com/goods_list/CapriceNeo.html"
 ---
 
+<figure class="art-fig"><img src="/images/aprenda/esquemas/01-perfis.svg" alt="Esquema dos perfis de corpo de metal jig" width="1120" height="630" loading="lazy" decoding="async"><figcaption>Esquema ilustrativo do Jigpedia, não é medição de um modelo.</figcaption></figure>
+
 ## O que é e como funciona
 
 O corpo achatado, também chamado em algumas fontes japonesas de flat ou slow type, tende a oferecer uma área maior à água em certas orientações. Essa geometria **pode** facilitar oscilações, giros e uma queda mais demorada, dependendo da montagem. Uma peça fina e longa pode apresentar menor resistência em certas direções e permitir deslocamentos rápidos ou slide acentuado, mas o resultado não é garantido apenas pela silhueta. Entre os extremos ficam corpos intermediários, úteis como categoria editorial de leitura, não como dado oficial de desempenho.

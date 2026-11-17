@@ -25,6 +25,8 @@ fontes:
     url: "https://www.daiwa.com/jp/product/huz2stf"
 ---
 
+<figure class="art-fig"><img src="/images/aprenda/esquemas/04-montagens.svg" alt="Esquema de montagens de assist e anzol" width="1120" height="630" loading="lazy" decoding="async"><figcaption>Esquema ilustrativo do Jigpedia, não é medição de um modelo.</figcaption></figure>
+
 ## O que é e como funciona
 
 Diferencie **olhal frontal**, **olhal traseiro**, **cordão do assist** e **anzol completo**. O comprimento do conjunto não é igual ao comprimento do cordão: a curvatura do anzol e o tamanho do olhal também contam. Em matéria especializada da Tsuribito, o representante da Owner explica como referência comum que o **conjunto completo do assist, incluindo o cordão, tenha cerca de um terço do comprimento do jig**. Trata-se de ponto de partida para certas montagens de jigging, não de regra geométrica universal ou especificação de todo fabricante.

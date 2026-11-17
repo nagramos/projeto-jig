@@ -35,6 +35,8 @@ fontes:
     url: "https://fp-org.com/slow_blatt_cast_long/"
 ---
 
+<figure class="art-fig"><img src="/images/aprenda/esquemas/02-queda.svg" alt="Esquema das trajetórias de queda de um metal jig" width="1120" height="630" loading="lazy" decoding="async"><figcaption>Esquema ilustrativo do Jigpedia, não é medição de um modelo.</figcaption></figure>
+
 ## O que é e como funciona
 
 **Horizontal** descreve a atitude do corpo: ele fica aproximadamente paralelo à superfície durante parte da descida. A Daiwa declara essa transição para o Samurai Jig R Slow Fall; a Jackall usa horizontal fall para o Anchovy Metal Type II. Isso não equivale a descer com velocidade constante ou manter a mesma orientação até o fundo. “Horizontal” se refere principalmente à postura.

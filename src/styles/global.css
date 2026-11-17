@@ -817,3 +817,9 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .art-texto h2,.art-texto h3{scroll-margin-top:84px}
 @media (min-width:700px){.art-cards{grid-template-columns:1fr 1fr}.art-chips-h{margin:0;padding-left:0;padding-right:0;flex-wrap:wrap;overflow:visible}}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Capas dos artigos (16:9 inteiro, sem corte) */
+.art-capa{margin:0 0 20px}
+.art-capa img{display:block;width:100%;height:auto;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;background:#f6fafb}
+.art-capa figcaption{margin-top:6px;font-size:13px;color:var(--muted)}
+.art-cartao-img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;border:1px solid var(--line);background:#f6fafb}

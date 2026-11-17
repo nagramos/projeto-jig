@@ -54,6 +54,10 @@ Nada de HTML. Escreva assim, cada item sozinho numa linha:
 
 No painel `/admin/` o botão de imagem faz isso sozinho.
 
+## Capa do artigo
+
+Cada artigo pode ter uma capa 16:9. Coloque `public/images/aprenda/capas/<nome-do-artigo>.webp` (1600 × 900), a versão pequena `<nome>-sm.webp` (640 × 360, usada nos cartões) e `<nome>.jpg` (1200 × 675, usada ao compartilhar em redes). O texto alternativo e a legenda ficam em `src/artigos/capas.json`. Artigo sem arquivo de capa aparece sem imagem.
+
 ## Rascunhos
 
 Textos ainda não aprovados ficam em `docs/artigos/pacote-v3/` (fora do site). Só entram em `src/artigos/` depois de revisados.

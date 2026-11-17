@@ -27,7 +27,7 @@ const ld = [
     { '@type': 'ListItem', position: 4, name: a.titulo, item: 'https://jigpedia.com' + url }] },
 ];
 ---
-<Base title={a.titulo} description={a.resumo} ativo={ehGlossario ? 'aprenda-glossario' : 'aprenda-guias'} jsonLd={ld} tipo="article">
+<Base title={a.titulo} description={a.resumo} imagem={a.capa?.og} ativo={ehGlossario ? 'aprenda-glossario' : 'aprenda-guias'} jsonLd={ld} tipo="article">
   <div class="page-head" slot="head">
     <div class="crumbs"><a href="/">Início</a> › <a href="/aprenda/">Aprenda</a> › <a href={`/aprenda/${a.tipo}/`}>{secao}</a> › {a.titulo}</div>
     <h1>{a.titulo}</h1>
@@ -36,6 +36,11 @@ const ld = [
   <main class="wrap pag-artigo">
     <article class="art-corpo">
       <p class="art-meta"><a class="art-tag" href={`/aprenda/${a.tipo}/`}>{CATEGORIAS[a.categoria]}</a></p>
+      {a.capa && (
+        <figure class="art-capa">
+          <img src={a.capa.src} alt={a.capa.alt} width="1600" height="900" fetchpriority="high" decoding="async">
+          {a.capa.legenda && <figcaption>{a.capa.legenda}</figcaption>}
+        </figure>)}
       <p class="art-lead">{a.resumo}</p>
       <details class="art-toc" id="art-toc" hidden><summary>Neste artigo</summary><ol></ol></details>
       <div class="art-texto" id="art-texto"><Corpo /></div>

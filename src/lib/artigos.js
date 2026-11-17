@@ -1,9 +1,20 @@
 // Artigos da seção Aprenda: glossário (um termo por página) e guias (artigos longos).
 // Os textos são arquivos Markdown em src/artigos/glossario/ e src/artigos/guias/. Ver src/artigos/LEIA-ME.md.
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { jigs, fabricante } from './dados.js';
+import capasInfo from '../artigos/capas.json';
 
 const arqGlossario = import.meta.glob('../artigos-gerado/glossario/*.md', { eager: true });
 const arqGuias = import.meta.glob('../artigos-gerado/guias/*.md', { eager: true });
+
+/** Capa do artigo: arquivo public/images/aprenda/capas/<slug>.webp (+ -sm.webp e .jpg). Sem arquivo, o artigo fica sem capa. */
+function capa(slug) {
+  if (!existsSync(join(process.cwd(), 'public', 'images', 'aprenda', 'capas', `${slug}.webp`))) return null;
+  const i = capasInfo[slug] || {};
+  const base = `/images/aprenda/capas/${slug}`;
+  return { src: `${base}.webp`, sm: `${base}-sm.webp`, og: `${base}.jpg`, alt: i.alt || '', legenda: i.legenda || '' };
+}
 
 const CAMPOS = ['titulo', 'resumo', 'revisado', 'categoria'];
 
@@ -25,7 +36,7 @@ function carregar(arquivos, tipo) {
       return jigs.find(j => j.manufacturer === fab && j.slug === s) || (() => { throw new Error(`Artigo ${tipo}/${slug}: jig não encontrado: ${ref}`); })();
     });
     return {
-      slug, tipo, categoria: f.categoria,
+      slug, tipo, categoria: f.categoria, capa: capa(slug),
       titulo: f.titulo, termo: f.termo || '', resumo: f.resumo, revisado: f.revisado instanceof Date ? f.revisado.toISOString().slice(0, 10) : String(f.revisado).slice(0, 10),
       ordem: f.ordem ?? 999, fontes: f.fontes || [], relacionados: f.relacionados || [],
       marcas, jigs: jigsCitados, Content: m.Content,

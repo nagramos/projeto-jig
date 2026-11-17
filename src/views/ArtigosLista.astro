@@ -39,6 +39,7 @@ const cats = Object.entries(CATEGORIAS).filter(([id]) => itens.some(a => a.categ
         {itens.map(a => (
           <li data-cat={a.categoria} data-q={[a.titulo, a.termo, a.resumo].join(' ')}>
             <a href={urlArtigo(a)}>
+              {a.capa && <img class="art-cartao-img" src={a.capa.sm} alt="" width="640" height="360" loading="lazy" decoding="async">}
               <span class="art-tag">{CATEGORIAS[a.categoria]}</span>
               <b>{a.titulo}</b>
               {a.termo && <span class="art-termo">{a.termo}</span>}

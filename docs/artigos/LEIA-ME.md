@@ -38,8 +38,11 @@ Figuras planejadas (ver detalhes e prompt quando o dono mandar):
 5. Curto, semilongo e longo, com a trajetória no jerk.
 Estilo: fundo marinho simplificado, jig, linha e setas de trajetória. Já previsto em `docs/Melhorias-do-projeto.md` (seção 2.1).
 
+## Andamento
+- **17/11/2026, 2ª passada:** `FONTES.md` atualizado com confiança e tipo de leitura. O ambiente bloqueou a abertura das páginas, então só trechos de busca foram usados. Confirmado com fonte A: 1号 = 3,75 g (Daiwa) e dados do Megabass Wavingrider (4:6 traseiro). Achado: 号 também mede espessura de linha. Achado: ヒラ打ち é escrito 平打ち, sem definição em nenhuma fonte. Correção: a classificação de formato respaldada é achatado/intermediário/fino-longo, não curto/semilongo/longo.
+
 ## Próximos passos
-1. Ler **por inteiro** as páginas de `FONTES.md` e buscar Lure News, Megabass, Jackall e o termo ヒラ打ち.
-2. Atualizar a ficha de fontes, marcando o grau de confiança.
-3. O dono revisa a lista de verbetes e as fontes.
-4. Escrever os textos; criar a seção no site; pedir as ilustrações ao GPT.
+1. O dono decide: (a) classificação de formato (usar a das fontes?); (b) 平打ち entra só como "segundo o fabricante" ou fica de fora; (c) abrir/colar as páginas do TSURI HACK, ou liberar o acesso, para leitura integral.
+2. Escrever os primeiros verbetes com base A/B já confirmada: **grama e 号**, **centro de gravidade**, **tungstênio e chumbo**, **ワンピッチジャーク**, **ただ巻き**, **stop & go**.
+3. Criar a seção no site; pedir as ilustrações ao GPT.
+4. Depois: Lure News, páginas oficiais da Jackall, EN e ES.

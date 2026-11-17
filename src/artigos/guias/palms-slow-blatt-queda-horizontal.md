@@ -32,17 +32,25 @@ fontes:
 
 Vídeo do ensaio do blog 100均ジグフィッシング (FP-ORG), no YouTube. É um relato independente, não um teste do Jigpedia.
 
+<figure class="art-fig"><img src="/images/aprenda/palms/slow-blatt-cast-long-scl30.jpg" alt="PALMS Slow Blatt Cast Long SCL-30 com anzóis montados" width="1024" height="768" loading="lazy" decoding="async"><figcaption>Foto: blog FP-ORG (100均ジグフィッシング)</figcaption></figure>
+
 ## O que o teste independente relata
 
 O blog japonês *100均ジグフィッシング* investigou iscas de diferentes marcas para encontrar uma alternativa a jigs econômicos. O autor relata ter examinado mais de vinte modelos com filmagens subaquáticas e pesca real; num conjunto de testes de queda aos seus pés, filmados a cerca de 10 metros, descreveu o **PALMS Slow Blatt Cast Long** como a única isca que conseguiu registrar caindo em postura horizontal entre as comparadas. A própria publicação ressalva que isso ocorreu **aproximadamente metade das vezes no vídeo**, não em todas as quedas. O texto também reconhece que a linha e os anzóis oferecem resistência e que a condição inicial de lançamento vertical influencia o resultado. Esses são **relatos do pesquisador independente**, não medições do Jigpedia; não assistimos ao vídeo quadro a quadro.
 
 A importância do experimento é metodológica: não se deve transcrever “horizontal fall” da embalagem como se fosse garantia observada. Um corpo pode ser projetado para deslizar ou assumir posição lateral após o jerk e mesmo assim, em uma queda vertical próxima ao pescador, ter outro comportamento. Testar um único peso também não resolve a dúvida para os demais tamanhos da família.
 
+<figure class="art-fig"><img src="/images/aprenda/palms/robalo-isca-similar.jpg" alt="Pargo capturado com um jig similar de liga de chumbo" width="1024" height="602" loading="lazy" decoding="async"><figcaption>Pargo de 75 cm capturado pelo autor com um jig similar, de liga de chumbo. Foto: blog FP-ORG (100均ジグフィッシング)</figcaption></figure>
+
+<figure class="art-fig"><img src="/images/aprenda/palms/embalagem-z-light-metal.jpg" alt="Embalagem do Slow Blatt com a marca Z Light Metal" width="1024" height="768" loading="lazy" decoding="async"><figcaption>Foto: blog FP-ORG (100均ジグフィッシング)</figcaption></figure>
+
 ## O que a PALMS declara no catálogo oficial
 
 A PALMS descreve o **Slow Blatt Cast Long** como jig de corpo alongado, com material de baixa densidade identificado comercialmente como **Z Light Metal** e equilíbrio próximo do centro. A ficha informa 20 g/92 mm, 30 g/105 mm, 40 g/115 mm e 60 g/132 mm. Segundo a marca, a combinação aumenta a resposta ao movimento da ponta da vara, gera slides extensos e permite apresentação lenta em queda. Para os pesos de 30, 40 e 60 g, a página declara assist duplo dianteiro e anzol simples traseiro. Isso é documentação oficial de geometria, especificação e proposta funcional — **não uma taxa de queda aferida**.
 
 **Material, com cuidado:** o nome comercial *Z Light Metal* não comprova por si só que a liga seja zinco puro, nem informa percentual de elementos. O blog formula a hipótese de liga de zinco, mas sem ficha metalúrgica: a composição fica **não verificada**. Também não é legítimo concluir que o 30 g PALMS tenha menor velocidade de queda que todo chumbo de 30 g; distribuição de volume, rigging e área projetada variam entre modelos.
+
+<div class="art-galeria"><div><a href="/images/aprenda/palms/embalagem-cast-long.jpg"><img src="/images/aprenda/palms/embalagem-cast-long.jpg" alt="Embalagem do Slow Blatt Cast Long" loading="lazy" decoding="async"></a><a href="/images/aprenda/palms/cast-long-diagonal.jpg"><img src="/images/aprenda/palms/cast-long-diagonal.jpg" alt="Cast Long SCL-30 em vista diagonal" loading="lazy" decoding="async"></a><a href="/images/aprenda/palms/cast-long-perfil.jpg"><img src="/images/aprenda/palms/cast-long-perfil.jpg" alt="Cast Long visto de perfil" loading="lazy" decoding="async"></a><a href="/images/aprenda/palms/cast-long-lateral.jpg"><img src="/images/aprenda/palms/cast-long-lateral.jpg" alt="Cast Long visto de lado" loading="lazy" decoding="async"></a></div></div>
 
 ## Modelos da mesma linha são diferentes
 

@@ -777,3 +777,10 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .art-video{position:relative;aspect-ratio:16/9;margin:0 0 18px;border-radius:12px;overflow:hidden;background:#0f1f3d}
 .art-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .art-texto table{display:block;overflow-x:auto}
+
+/* Galeria de miniaturas dentro dos artigos */
+.art-galeria{margin:1.2em 0}
+.art-galeria>p{margin:0 0 8px;font-size:13px;color:var(--muted)}
+.art-galeria>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.art-galeria a{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink);font-size:12px}
+.art-galeria img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#fff;border:1px solid var(--line);border-radius:10px;display:block}

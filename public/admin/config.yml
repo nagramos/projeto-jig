@@ -1,0 +1,67 @@
+# Painel de edição do Jigpedia (Sveltia CMS). Abre em /admin/
+# Grava direto no GitHub: cada "Salvar" vira um commit e o Cloudflare publica sozinho.
+backend:
+  name: github
+  repo: nagramos/projeto-jig
+  branch: main
+
+locale: pt
+site_url: https://jigpedia.com
+media_folder: public/images/aprenda/uploads
+public_folder: /images/aprenda/uploads
+
+# Campos comuns aos dois tipos de artigo
+collections:
+  - name: glossario
+    label: Glossário (um termo por página)
+    label_singular: verbete
+    folder: src/artigos/glossario
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    summary: "{{titulo}}"
+    sortable_fields: [titulo, revisado]
+    fields: &campos
+      - { name: titulo, label: Título, widget: string }
+      - { name: termo, label: Termo original (japonês, opcional), widget: string, required: false }
+      - { name: resumo, label: Resumo (2 frases; abre a página e aparece no Google), widget: text }
+      - { name: revisado, label: Data da última revisão, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, picker_utc: true, format: "YYYY-MM-DD" }
+      - { name: jigs, label: Jigs citados (fabricante/modelo, ex. jackall/bigbacker), widget: list, required: false, hint: "Um por linha. Tem de existir no catálogo." }
+      - { name: marcas, label: Marcas citadas (id da marca, ex. jackall), widget: list, required: false }
+      - { name: relacionados, label: Veja também (nome do arquivo de outro artigo, sem .md), widget: list, required: false }
+      - name: fontes
+        label: Fontes (só links)
+        widget: list
+        required: false
+        fields:
+          - { name: rotulo, label: Nome da fonte, widget: string }
+          - { name: url, label: Endereço (link), widget: string }
+      - { name: body, label: Texto, widget: markdown }
+
+  - name: guias
+    label: Guias (artigos longos)
+    label_singular: guia
+    folder: src/artigos/guias
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    summary: "{{ordem}}. {{titulo}}"
+    sortable_fields: [ordem, titulo, revisado]
+    fields:
+      - { name: titulo, label: Título, widget: string }
+      - { name: resumo, label: Resumo (2 frases; abre a página e aparece no Google), widget: text }
+      - { name: revisado, label: Data da última revisão, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, picker_utc: true, format: "YYYY-MM-DD" }
+      - { name: ordem, label: Posição na lista de guias, widget: number, value_type: int, min: 1 }
+      - { name: jigs, label: Jigs citados (fabricante/modelo), widget: list, required: false }
+      - { name: marcas, label: Marcas citadas (id da marca), widget: list, required: false }
+      - { name: relacionados, label: Veja também (nome do arquivo, sem .md), widget: list, required: false }
+      - name: fontes
+        label: Fontes (só links)
+        widget: list
+        required: false
+        fields:
+          - { name: rotulo, label: Nome da fonte, widget: string }
+          - { name: url, label: Endereço (link), widget: string }
+      - { name: body, label: Texto, widget: markdown }

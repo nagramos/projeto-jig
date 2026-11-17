@@ -735,3 +735,42 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .noti-foto img{width:100%;height:100%;object-fit:cover}
 
 .noti-assunto{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--c1);border-radius:999px;padding:3px 10px}
+
+/* Aprenda: glossário e guias */
+.art-termo-cab{margin:4px 0 0;font-size:20px;color:#d5d9e5}
+.art,.art-lista{padding:28px 20px 48px}
+.art-corpo{max-width:760px;margin:0 auto}
+.art-lead{font-size:19px;line-height:1.5;margin:0 0 22px;color:var(--ink)}
+.art-texto{font-size:17px;line-height:1.65}
+.art-texto h2{margin:30px 0 10px;font-size:24px;line-height:1.2;letter-spacing:0}
+.art-texto h3{margin:22px 0 8px;font-size:19px}
+.art-texto p{margin:0 0 14px}
+.art-texto ul,.art-texto ol{margin:0 0 16px;padding-left:22px}
+.art-texto li{margin:4px 0}
+.art-texto a{color:var(--ai);text-decoration:underline}
+.art-texto img{max-width:100%;height:auto;border-radius:10px}
+.art-texto figure{margin:20px 0}
+.art-texto figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.art-texto table{border-collapse:collapse;width:100%;margin:0 0 16px;font-size:15px}
+.art-texto th,.art-texto td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+.art-bloco{margin:34px 0 0;padding-top:20px;border-top:1px solid var(--line)}
+.art-bloco h2{margin:0 0 12px;font-size:20px;letter-spacing:0}
+.art-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.art-chips a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:600;font-size:14px}
+.art-chips a:hover{border-color:var(--ai)}
+.art-rel,.art-fontes{margin:0;padding-left:20px}
+.art-rel li,.art-fontes li{margin:6px 0}
+.art-rel a,.art-fontes a{color:var(--ai);text-decoration:underline}
+.art-fontes small{color:var(--muted);margin-left:6px}
+.art-rev{margin:30px 0 0;font-size:13px;color:var(--muted)}
+.art-az{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.art-az a{display:grid;place-items:center;min-width:40px;height:40px;border:1px solid var(--line);border-radius:10px;background:#fff;font-weight:700}
+.art-letra{margin:0 0 26px;scroll-margin-top:90px}
+.art-letra h2{margin:0 0 8px;font-size:26px;color:var(--shu)}
+.art-letra ul,.art-guias{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.art-letra li a,.art-guias li a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.art-letra li a:hover,.art-guias li a:hover{border-color:var(--ai)}
+.art-letra li b,.art-guias li b{display:block;font-size:17px}
+.art-letra .art-termo{margin-left:8px;color:var(--shu);font-size:15px}
+.art-letra li small,.art-guias li small{display:block;margin-top:4px;color:var(--muted);font-size:14px;line-height:1.4}
+@media (min-width:860px){.art,.art-lista{padding:40px 20px 64px}.art-lead{font-size:21px}.art-letra ul{grid-template-columns:1fr 1fr}}

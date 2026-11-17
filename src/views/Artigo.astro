@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import JigCard from '../components/JigCard.astro';
+import { urlArtigo, achar } from '../lib/artigos.js';
+import { urlFab } from '../lib/dados.js';
+// Página de um artigo (verbete do glossário ou guia). Texto só em português.
+const { artigo: a } = Astro.props;
+const ehGlossario = a.tipo === 'glossario';
+const secao = ehGlossario ? 'Glossário' : 'Guias';
+const url = urlArtigo(a);
+const Corpo = a.Content;
+const rel = a.relacionados.map(achar).filter(Boolean);
+const data = new Date(a.revisado + 'T12:00:00').toLocaleDateString('pt-BR');
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+const ld = [
+  ehGlossario
+    ? { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: a.titulo, description: a.resumo, url: 'https://jigpedia.com' + url,
+        inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'Glossário do metal jig', url: 'https://jigpedia.com/aprenda/glossario/' } }
+    : { '@context': 'https://schema.org', '@type': 'Article', headline: a.titulo, description: a.resumo, inLanguage: 'pt-BR', dateModified: a.revisado,
+        mainEntityOfPage: 'https://jigpedia.com' + url, publisher: { '@type': 'Organization', name: 'Jigpedia', url: 'https://jigpedia.com' } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://jigpedia.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Aprenda', item: 'https://jigpedia.com/aprenda/' },
+    { '@type': 'ListItem', position: 3, name: secao, item: `https://jigpedia.com/aprenda/${a.tipo}/` },
+    { '@type': 'ListItem', position: 4, name: a.titulo, item: 'https://jigpedia.com' + url }] },
+];
+---
+<Base title={a.titulo} description={a.resumo} ativo={ehGlossario ? 'aprenda-glossario' : 'aprenda-guias'} jsonLd={ld} tipo="article">
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href="/">Início</a> › <a href="/aprenda/">Aprenda</a> › <a href={`/aprenda/${a.tipo}/`}>{secao}</a> › {a.titulo}</div>
+    <h1>{a.titulo}</h1>
+    {a.termo && <p class="art-termo-cab">{a.termo}</p>}
+  </div>
+  <main class="wrap art">
+    <article class="art-corpo">
+      <p class="art-lead">{a.resumo}</p>
+      <div class="art-texto"><Corpo /></div>
+
+      {a.marcas.length > 0 && (
+        <section class="art-bloco" aria-labelledby="t-marcas">
+          <h2 id="t-marcas">Marcas citadas</h2>
+          <p class="art-chips">{a.marcas.map(f => <a href={urlFab(f)}>{f.name}</a>)}</p>
+        </section>)}
+
+      {a.jigs.length > 0 && (
+        <section class="art-bloco" aria-labelledby="t-jigs">
+          <h2 id="t-jigs">Jigs citados</h2>
+          <div class="grid-jigs">{a.jigs.map(j => <JigCard jig={j} />)}</div>
+        </section>)}
+
+      {rel.length > 0 && (
+        <section class="art-bloco" aria-labelledby="t-rel">
+          <h2 id="t-rel">Veja também</h2>
+          <ul class="art-rel">{rel.map(r => <li><a href={urlArtigo(r)}>{r.titulo}</a></li>)}</ul>
+        </section>)}
+
+      {a.fontes.length > 0 && (
+        <section class="art-bloco" aria-labelledby="t-fontes">
+          <h2 id="t-fontes">Fontes</h2>
+          <ul class="art-fontes">{a.fontes.map(f => <li><a href={f.url} target="_blank" rel="noopener">{f.rotulo || host(f.url)}</a> <small>{host(f.url)}</small></li>)}</ul>
+        </section>)}
+
+      <p class="art-rev">Revisado em {data}. Trajetórias e esquemas deste site são ilustrações, não medições de um modelo.</p>
+    </article>
+  </main>
+</Base>

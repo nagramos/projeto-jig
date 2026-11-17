@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import { glossario, guias, urlArtigo, inicial } from '../lib/artigos.js';
+// Lista do glossário (índice A–Z) ou dos guias. Texto só em português, como a página Aprenda.
+const { tipo } = Astro.props; // 'glossario' | 'guias'
+const ehGlossario = tipo === 'glossario';
+const itens = ehGlossario ? glossario : guias;
+const titulo = ehGlossario ? 'Glossário do metal jig' : 'Guias do metal jig';
+const desc = ehGlossario
+  ? 'Glossário de metal jig: peso, 号, centro de gravidade, tipos de queda, assist e técnicas, explicados termo a termo.'
+  : 'Guias sobre metal jig: como ler as especificações, escolher o tipo de jig e usar cada técnica.';
+const letras = ehGlossario ? [...new Set(itens.map(inicial))] : [];
+---
+<Base title={titulo} description={desc} ativo={ehGlossario ? 'aprenda-glossario' : 'aprenda-guias'}
+  jsonLd={[{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://jigpedia.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Aprenda', item: 'https://jigpedia.com/aprenda/' },
+    { '@type': 'ListItem', position: 3, name: titulo, item: `https://jigpedia.com/aprenda/${tipo}/` }] }]}>
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href="/">Início</a> › <a href="/aprenda/">Aprenda</a> › {ehGlossario ? 'Glossário' : 'Guias'}</div>
+    <h1>{titulo}</h1>
+    <p>{desc}</p>
+  </div>
+  <main class="wrap art-lista">
+    {ehGlossario && letras.length > 0 && <nav class="art-az" aria-label="Ir para a letra">{letras.map(l => <a href={`#l-${l}`}>{l}</a>)}</nav>}
+    {itens.length === 0 && <p class="muted">Em breve.</p>}
+    {ehGlossario
+      ? letras.map(l => (
+        <section class="art-letra" id={`l-${l}`}>
+          <h2>{l}</h2>
+          <ul>{itens.filter(a => inicial(a) === l).map(a => (
+            <li><a href={urlArtigo(a)}><b>{a.titulo}</b>{a.termo && <span class="art-termo">{a.termo}</span>}<small>{a.resumo}</small></a></li>
+          ))}</ul>
+        </section>))
+      : <ul class="art-guias">{itens.map(a => (
+          <li><a href={urlArtigo(a)}><b>{a.titulo}</b><small>{a.resumo}</small></a></li>
+        ))}</ul>}
+  </main>
+</Base>

@@ -11,6 +11,7 @@ relacionados:
   - jerk
   - tipos-de-queda
   - assist-e-anzol
+  - hayabusa-light-shore-jigging-parte-2
 fontes:
   - rotulo: "Jackall — Anchovy Metal Type II"
     url: "https://www.jackall.co.jp/saltwater/offshore-casting/products/anchovymetal-type-2/"
@@ -26,7 +27,7 @@ fontes:
 
 ## O que é e como funciona
 
-Lift é elevar, fall é deixar cair; a dupla pode ser curta ou ampla, perto do fundo ou na meia água. A Daiwa ensina padrões de jerk combinados e a Jackall descreve seu Anchovy Metal Type II para apresentações com levantamento e queda mais demorada. A Major Craft associa determinados modelos de slow jig ao slide seguido de postura horizontal. São instruções ou características declaradas de produtos específicos.
+Lift é elevar, fall é deixar cair; a dupla pode ser curta ou ampla, perto do fundo ou na meia água. A Daiwa ensina padrões de [jerk](/aprenda/glossario/jerk/) combinados e a Jackall descreve seu Anchovy Metal Type II para apresentações com levantamento e queda mais demorada. A Major Craft associa determinados modelos de [slow jig](/aprenda/glossario/slow-jig/) ao slide seguido de postura horizontal. São instruções ou características declaradas de produtos específicos.
 
 A subida pode ocorrer com um único levantar da ponta ou com vários jerks coordenados à manivela. Quando o pescador interrompe o impulso, o jig não começa obrigatoriamente uma queda vertical imediata: ele pode continuar deslizando, oscilar, mudar de inclinação ou manter-se sustentado pela linha. Dependendo da corrente, o conjunto ainda se move lateralmente. Esse intervalo é frequentemente chamado de tempo de ataque ou “janela” de apresentação, mas não é possível prometer ataques sem dados medidos.
 

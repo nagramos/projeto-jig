@@ -12,6 +12,8 @@ relacionados:
   - peso-maximo-da-vara
   - one-pitch-e-meio-passo
   - tada-maki
+  - micro-jigs-para-light-shore-jigging
+  - hayabusa-light-shore-jigging-parte-2
 fontes:
   - rotulo: "Honda Fishing — One pitch"
     url: "https://www.honda.co.jp/fishing/enjoy/season/season-202205/step-2/"
@@ -31,11 +33,11 @@ fontes:
 
 A expressão descreve uma modalidade costeira, não um formato único de metal jig. Pode ser praticada em molhes, praias e rochas apropriadas, respeitando condições do local e segurança. O fundamental é dimensionar vara, linha, líder e massa do jig à espécie e ao ambiente; não há um limite mundial consensual que defina a técnica por um único número de gramas.
 
-A Honda descreve uma rotina introdutória de lançar, alcançar o fundo quando viável, executar one pitch jerk e explorar também a coluna média. A Daiwa diferencia jigs longos, retos, assimétricos e de swimming para apresentações distintas. O conselho não é deixar qualquer jig bater no fundo: em costões com rochas, perder o contato visual ou tátil pode resultar em enroscos e risco durante o resgate.
+A Honda descreve uma rotina introdutória de lançar, alcançar o fundo quando viável, executar one pitch [jerk](/aprenda/glossario/jerk/) e explorar também a coluna média. A Daiwa diferencia jigs longos, retos, assimétricos e de swimming para apresentações distintas. O conselho não é deixar qualquer jig bater no fundo: em costões com rochas, perder o contato visual ou tátil pode resultar em enroscos e risco durante o resgate.
 
 Em japonês, convém separar light shore jigging de **SLJ (super light jigging)**, que em muitas páginas — inclusive Jackall e LureNewsR — refere-se à modalidade leve **embarcada**. Ambas podem empregar jigs pequenos, mas a linha trabalha sob ângulos diferentes, e as indicações de peso e vara não são intercambiáveis sem verificar o produto.
 
-A escolha de centro de gravidade e perfil deve servir à necessidade real: arremessar ao alvo, manter controle na corrente, explorar uma janela de água e apresentar ação no recolhimento ou na queda. Nenhum desses fatores garante desempenho: confirme sempre na ficha e na água.
+A escolha de [centro de gravidade](/aprenda/glossario/centro-de-gravidade/) e perfil deve servir à necessidade real: arremessar ao alvo, manter controle na corrente, explorar uma janela de água e apresentar ação no recolhimento ou na queda. Nenhum desses fatores garante desempenho: confirme sempre na ficha e na água.
 
 Segurança faz parte da técnica. Use proteção de olhos, calçado adequado, espaço livre para lançar e, em áreas expostas, colete de flutuação e avaliação das condições de ondas e maré. Nenhum jig ou técnica justifica se aproximar de ressacas, bordas instáveis ou pontos sem saída.
 
@@ -56,4 +58,4 @@ Não verificado: limite global de peso que separe light shore jigging de shore j
 
 ## Ações ensinadas pela Hayabusa HEAT
 
-A HEAT ensina sete ações: one-pitch jerk, jakajaka (recolhimento rápido irregular), slow pitch, long jerk/2-pitch, recolhimento simples, stop & go e jerk + fall. Para a nomenclatura de peso, a HEAT usa aproximadamente **20–40 g (até 60 g)** como referência de light shore no guia de 2020, mas o texto sobre SLS usa **5–20 g como núcleo**. Essas são convenções editoriais distintas, e não padrão normativo. Fontes: [heat-hayabusa.com](https://heat-hayabusa.com/2020/03/19/light-shore-jigging-2/) · [heat-hayabusa.com](https://heat-hayabusa.com/2020/03/09/light-shore-jigging/) · [heat-hayabusa.com](https://heat-hayabusa.com/2020/01/09/heat-web-director-57/) .
+A HEAT ensina sete ações: [one-pitch jerk](/aprenda/glossario/one-pitch-e-meio-passo/), jakajaka (recolhimento rápido irregular), slow pitch, long jerk/2-pitch, recolhimento simples, [stop & go](/aprenda/glossario/stop-and-go/) e jerk + fall. Para a nomenclatura de peso, a HEAT usa aproximadamente **20–40 g (até 60 g)** como referência de light shore no guia de 2020, mas o texto sobre SLS usa **5–20 g como núcleo**. Essas são convenções editoriais distintas, e não padrão normativo. Fontes: [heat-hayabusa.com](https://heat-hayabusa.com/2020/03/19/light-shore-jigging-2/) · [heat-hayabusa.com](https://heat-hayabusa.com/2020/03/09/light-shore-jigging/) · [heat-hayabusa.com](https://heat-hayabusa.com/2020/01/09/heat-web-director-57/) .

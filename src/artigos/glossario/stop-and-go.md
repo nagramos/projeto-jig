@@ -12,6 +12,7 @@ relacionados:
   - tada-maki
   - jerk-e-queda
   - tipos-de-queda
+  - hayabusa-light-shore-jigging-parte-2
 fontes:
   - rotulo: "Hayabusa — Shore game e técnicas"
     url: "https://www.hayabusa.co.jp/special/shore-game/"

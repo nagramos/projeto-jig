@@ -41,7 +41,7 @@ Não é possível afirmar que uma única técnica será sempre a melhor. A escol
 
 ![Animação: one-pitch jerk](/images/aprenda/hayabusa/light-shore/20_onepich_ph.gif "Animação: Hayabusa HEAT")
 
-Trata-se de um movimento **contínuo e regular** em que se dá **uma volta na manivela do molinete ou carretilha para cada jerk**. Depois de trabalhar o jig até a camada de água desejada, deixa-se a linha sair para que a isca volte ao fundo, repetindo-se então o mesmo processo.
+Trata-se de um movimento **contínuo e regular** em que se dá **uma volta na manivela do molinete ou carretilha para cada [jerk](/aprenda/glossario/jerk/)**. Depois de trabalhar o jig até a camada de água desejada, deixa-se a linha sair para que a isca volte ao fundo, repetindo-se então o mesmo processo.
 
 Nesse trabalho, o jig reflete a luz repetidas vezes, produzindo flashes sucessivos. Na interpretação do autor, isso dificulta que o peixe reconheça a isca como artificial e pode gerar ataques em diferentes momentos. Como permite explorar rapidamente uma faixa ampla de água, é apresentado como **um movimento básico e versátil** de jigging.
 
@@ -83,7 +83,7 @@ Consiste em **recolher o jig e interromper o movimento de tempos em tempos**, cr
 
 ![Ilustração: jerk & fall](/images/aprenda/hayabusa/light-shore/26_illust.jpg "Ilustração: Hayabusa HEAT")
 
-É apresentado como um desenvolvimento do *one-pitch jerk*. Executam-se **quatro a seis jerks consecutivos**, seguidos de uma **breve pausa** antes de iniciar a série seguinte. Os reflexos sucessivos do jig durante os jerks chamam a atenção, e a queda seguinte abre uma oportunidade para o ataque. O ponto principal é estabelecer um contraste nítido entre **movimento e quietude**.
+É apresentado como um desenvolvimento do *[one-pitch jerk](/aprenda/glossario/one-pitch-e-meio-passo/)*. Executam-se **quatro a seis jerks consecutivos**, seguidos de uma **breve pausa** antes de iniciar a série seguinte. Os reflexos sucessivos do jig durante os jerks chamam a atenção, e a queda seguinte abre uma oportunidade para o ataque. O ponto principal é estabelecer um contraste nítido entre **movimento e quietude**.
 
 ## 5. Fisgada e condução do peixe
 
@@ -95,7 +95,7 @@ Quando a ação da isca consegue atrair o peixe, chega o momento esperado do ata
 
 Ao perceber uma batida, **o artigo recomenda fisgar imediatamente**. Logo após o ataque, o peixe está com o jig na boca, de modo que, segundo o autor, uma reação rápida pode diminuir a chance de perder a oportunidade em comparação com esperar para ver o que acontece.
 
-No *light shore jigging*, a batida pode ser bem definida, em forma de puxão forte e repentino. Isso, porém, não significa que a ponta do anzol já esteja firmemente cravada. A orientação da fonte é realizar a fisgada com firmeza e rapidez, buscando assegurar a penetração do anzol.
+No *[light shore jigging](/aprenda/glossario/light-shore-jigging/)*, a batida pode ser bem definida, em forma de puxão forte e repentino. Isso, porém, não significa que a ponta do anzol já esteja firmemente cravada. A orientação da fonte é realizar a fisgada com firmeza e rapidez, buscando assegurar a penetração do anzol.
 
 ![Foto do artigo da Hayabusa HEAT](/images/aprenda/hayabusa/light-shore/28_P1011166.jpg "Foto: Hayabusa HEAT")
 

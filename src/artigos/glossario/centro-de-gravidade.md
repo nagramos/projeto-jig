@@ -18,6 +18,8 @@ relacionados:
   - formatos-do-corpo
   - tipos-de-queda
   - comprimento-mm
+  - como-ler-as-especificacoes
+  - queda-gangorra-flutter-e-slide
 fontes:
   - rotulo: "Megabass — METAL-X Wavingrider"
     url: "https://megabass.co.jp/site/products/metal-x-wavingrider/"
@@ -41,7 +43,7 @@ A classificação em três posições é útil como **linguagem de projeto**, n�
 
 Há exemplos concretos que mostram tanto a utilidade quanto o limite da regra. A Megabass informa que o METAL-X Wavingrider tem distribuição de peso **4:6 para trás**, e também descreve queda perto da horizontal. Portanto, seria incorreto afirmar que todo jig traseiro cai inevitavelmente em linha reta. A Daiwa, no Samurai Jig R Slow Fall, coloca o centro discretamente à frente para favorecer entrada em posição horizontal. O Jackall Anchovy Jig contrapõe um tipo de queda rápida com centro traseiro a outro de queda lenta, com centro do meio para a frente.
 
-A Shimano apresenta o Center Sardine como jig de centro central, projetado para jerk e queda, incluindo slide e vibração. Já a Major Craft descreve o Vertical Quell como levemente frontal, com horizontalização e rolamento na descida. São **declarações dos fabricantes sobre seus próprios produtos**, não medições comparativas homogêneas.
+A Shimano apresenta o Center Sardine como jig de centro central, projetado para [jerk](/aprenda/glossario/jerk/) e queda, incluindo slide e vibração. Já a Major Craft descreve o Vertical Quell como levemente frontal, com horizontalização e rolamento na descida. São **declarações dos fabricantes sobre seus próprios produtos**, não medições comparativas homogêneas.
 
 O dado mais confiável é a declaração oficial do fabricante, como “rear balance” ou “center balance”. Uma foto em que o corpo parece mais volumoso na cauda não prova a posição do centro de gravidade; para isso seria preciso o dado de projeto ou um balanço físico replicável.
 

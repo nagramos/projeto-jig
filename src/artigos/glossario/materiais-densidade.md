@@ -9,6 +9,8 @@ relacionados:
   - gramas-e-go
   - formatos-do-corpo
   - tipos-de-queda
+  - palms-slow-blatt-queda-horizontal
+  - como-ler-as-especificacoes
 fontes:
   - rotulo: "Governo do Canadá — densidade dos metais"
     url: "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/metal-density.html"

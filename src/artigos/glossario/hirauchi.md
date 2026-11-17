@@ -11,6 +11,7 @@ relacionados:
   - tipos-de-queda
   - jerk
   - formatos-do-corpo
+  - hayabusa-como-os-metal-jigs-se-movem
 fontes:
   - rotulo: "Point — Glossário japonês"
     url: "https://www.point-i.jp/articles/1662530"
@@ -26,7 +27,7 @@ fontes:
 
 A interpretação está fundamentada em fontes japonesas, mas exige contexto. O glossário da rede Point descreve o termo como reação irregular de isca após perder o equilíbrio, inclusive ao tocar um obstáculo, e relaciona o flash à exposição do flanco. A Daiwa, em seu guia de jigging, menciona iscas assimétricas que executam esse tipo de movimento; não exige choque contra obstáculos para o caso dos jigs.
 
-A Megabass atribui ao Wavingrider uma ação de hira-uchi sob sequências de jerk. A Major Craft descreve o Vertical Quell como capaz de rolagem/flat roll após o jerk e na transição para a queda horizontal. Portanto o núcleo do conceito é uma **mudança de atitude que vira ou mostra o lado do corpo**, e não simplesmente “cair devagar” ou “sair do eixo”. O mesmo termo pode aparecer em outros estilos de isca, como plugs, mas o resultado físico depende da geometria e da operação.
+A Megabass atribui ao Wavingrider uma ação de hira-uchi sob sequências de [jerk](/aprenda/glossario/jerk/). A Major Craft descreve o Vertical Quell como capaz de rolagem/flat roll após o jerk e na transição para a queda horizontal. Portanto o núcleo do conceito é uma **mudança de atitude que vira ou mostra o lado do corpo**, e não simplesmente “cair devagar” ou “sair do eixo”. O mesmo termo pode aparecer em outros estilos de isca, como plugs, mas o resultado físico depende da geometria e da operação.
 
 Convém diferenciar três noções: rolamento/virada do corpo é a alteração de orientação; flashing é o efeito óptico de uma superfície refletiva; slide é deslocamento translacional lateral. O pescador pode ver dois ou três fenômenos juntos, mas eles não são equivalentes. Uma fotografia não prova movimento, e uma descrição comercial de “hira-uchi” não fornece amplitude, frequência ou velocidade.
 

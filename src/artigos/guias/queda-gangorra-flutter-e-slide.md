@@ -35,7 +35,7 @@ Na página oficial do **Jackall BIGBACKER Fit Jig**, o fabricante descreve um co
 
 ## A física não cabe em uma só seta
 
-O jig sofre gravidade, empuxo e forças hidrodinâmicas. A área efetivamente apresentada ao fluxo muda quando o corpo rola; a tração da linha pode reduzir a velocidade vertical ou criar componente horizontal; a ferragem pode gerar arrasto assimétrico. Por isso, é preciso olhar duas coisas: a **postura instantânea** (ângulos e eixo do corpo) e a **trajetória** (o caminho da isca ao longo do tempo). Um mesmo contorno lateral não permite deduzir o centro de gravidade interno.
+O jig sofre gravidade, empuxo e forças hidrodinâmicas. A área efetivamente apresentada ao fluxo muda quando o corpo rola; a tração da linha pode reduzir a velocidade vertical ou criar componente horizontal; a ferragem pode gerar arrasto assimétrico. Por isso, é preciso olhar duas coisas: a **postura instantânea** (ângulos e eixo do corpo) e a **trajetória** (o caminho da isca ao longo do tempo). Um mesmo contorno lateral não permite deduzir o [centro de gravidade](/aprenda/glossario/centro-de-gravidade/) interno.
 
 A PALMS descreve a **Slow Blatt Cast Oval** com uma face em V e outra com depressão: segundo a fabricante, a combinação recebe água de modos diferentes, reduz giro excessivo e favorece queda lenta. A Shimano, na página do **Ocea Fall Shot**, descreve corpo suavizado para diminuir movimentos excessivos e favorecer descida mais rápida, com equilíbrio 51:49 informado pela marca. Esses dois relatos mostram intenções de design distintas; a mera existência de um V ou cavidade não permite transferir o desempenho entre produtos.
 

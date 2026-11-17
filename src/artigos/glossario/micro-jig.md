@@ -15,6 +15,8 @@ relacionados:
   - gramas-e-go
   - comprimento-mm
   - light-shore-jigging
+  - micro-jigs-para-light-shore-jigging
+  - como-ler-o-desenho-tecnico-de-um-micro-jig
 fontes:
   - rotulo: "Palms — BitArts Miniature Dax"
     url: "https://www.palmsjapan.com/lures/product/?name=bitarts-miniature-dax"

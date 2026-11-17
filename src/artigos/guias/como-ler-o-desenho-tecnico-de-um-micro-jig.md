@@ -35,7 +35,7 @@ fontes:
 
 ## Quatro vistas e seis informações
 
-Comece pela **vista lateral**, que deixa ver a proporção comprimento/largura e onde fica a região mais larga. Acrescente **vista superior**, para distinguir espessura de achatamento, e **seção transversal**, para revelar V, convexidade, concavidade ou quilha. Quando houver assimetria, use **vista da outra face**, porque duas faces podem receber água de maneiras diferentes. Identifique a cabeça pelo olhal dianteiro e a cauda pela extremidade oposta. Não deduza o centro de gravidade por uma simples foto: num desenho genérico, qualquer posição é hipotética; numa ficha de modelo, vale o local declarado pelo fabricante.
+Comece pela **vista lateral**, que deixa ver a proporção comprimento/largura e onde fica a região mais larga. Acrescente **vista superior**, para distinguir espessura de achatamento, e **seção transversal**, para revelar V, convexidade, concavidade ou quilha. Quando houver assimetria, use **vista da outra face**, porque duas faces podem receber água de maneiras diferentes. Identifique a cabeça pelo olhal dianteiro e a cauda pela extremidade oposta. Não deduza o [centro de gravidade](/aprenda/glossario/centro-de-gravidade/) por uma simples foto: num desenho genérico, qualquer posição é hipotética; numa ficha de modelo, vale o local declarado pelo fabricante.
 
 O **PALMS Cast Oval** é uma referência de desenho de engenharia particularmente útil: sua descrição oficial diferencia uma face em V e outra com cavidade ou *dimple*. Segundo a marca, o arranjo influencia controle da queda. O **Jackall Fit Jig** descreve uma face em concha e balanço ligeiramente frontal para o movimento de gangorra. O **Major Craft Jigpara Micro** permite comparar uma proposta *wide* a uma versão *slim* de catálogo, mas a variante slim consultada aparece oficialmente como descontinuada. Essas três referências não devem ser fundidas num único “jig verdadeiro”: cada desenho precisa manter nome, peso e fonte.
 
@@ -52,7 +52,7 @@ Separe duas referências: a de **geometria** (a página oficial e a variante exa
 - Achar que um contorno copiado de uma foto equivale ao modelo real.
 - Supor que todo jig *wide* oscila do mesmo jeito.
 - Ler um desenho como se mostrasse um “centro de gravidade real” que a marca não informou.
-- Trocar o material sem avisar: um jig de aço desenhado como tungstênio, por exemplo.
+- Trocar o material sem avisar: um jig de aço desenhado como [tungstênio](/aprenda/glossario/materiais-densidade/), por exemplo.
 
 ## Não verificado
 

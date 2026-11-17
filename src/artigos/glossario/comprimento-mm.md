@@ -13,6 +13,8 @@ relacionados:
   - gramas-e-go
   - formatos-do-corpo
   - micro-jig
+  - como-ler-as-especificacoes
+  - como-ler-o-desenho-tecnico-de-um-micro-jig
 fontes:
   - rotulo: "Daiwa — TG Bait"
     url: "https://www.daiwa.com/jp/product/huz2stf"

@@ -37,7 +37,7 @@ fontes:
 
 ## 1. Peso em gramas e a unidade japonesa 号
 
-O peso nominal de um jig metálico costuma aparecer em **gramas (g)**. Ele permite selecionar uma isca compatível com a vara e comparar opções de dimensões diferentes. O caractere japonês **号** (*gō*) exige cuidado: sua equivalência depende do equipamento descrito. A tabela da Daiwa estabelece **1号 = 3,75 g para chumbadas**; já a Honda informa **1号 = 0,165 mm como diâmetro padrão de linha monofilamento**. Esses valores pertencem a escalas distintas. Uma indicação “PE 1号”, por exemplo, não significa que a linha pese 3,75 g, nem autoriza converter diretamente sua resistência em libras.
+O peso nominal de um jig metálico costuma aparecer em **gramas (g)**. Ele permite selecionar uma isca compatível com a vara e comparar opções de dimensões diferentes. O caractere japonês **号** (*[gō](/aprenda/glossario/gramas-e-go/)*) exige cuidado: sua equivalência depende do equipamento descrito. A tabela da Daiwa estabelece **1号 = 3,75 g para chumbadas**; já a Honda informa **1号 = 0,165 mm como diâmetro padrão de linha monofilamento**. Esses valores pertencem a escalas distintas. Uma indicação “PE 1号”, por exemplo, não significa que a linha pese 3,75 g, nem autoriza converter diretamente sua resistência em libras.
 
 Anote o peso do corpo em gramas. Se um número aparecer no nome do modelo sem o fabricante dizer que é peso, trate-o como não verificado.
 
@@ -73,7 +73,7 @@ Verifique possíveis enroscos no corpo, na linha e em outro anzol. Não foi enco
 
 ## 7. Material: chumbo, zinco e tungstênio
 
-Densidades aproximadas ajudam a entender o tamanho possível para uma mesma massa: **zinco ~7,1 g/cm³**, **chumbo ~11,3 g/cm³** e **tungstênio ~19,3 g/cm³**, conforme fontes técnicas de materiais. Um corpo de tungstênio pode ser mais compacto que outro de chumbo com massa semelhante. Mas densidade não fornece, por si, uma velocidade de afundamento: forma e resistência hidrodinâmica continuam determinantes.
+Densidades aproximadas ajudam a entender o tamanho possível para uma mesma massa: **zinco ~7,1 g/cm³**, **chumbo ~11,3 g/cm³** e **[tungstênio](/aprenda/glossario/materiais-densidade/) ~19,3 g/cm³**, conforme fontes técnicas de materiais. Um corpo de tungstênio pode ser mais compacto que outro de chumbo com massa semelhante. Mas densidade não fornece, por si, uma velocidade de afundamento: forma e resistência hidrodinâmica continuam determinantes.
 
 Exija identificação oficial do material por modelo. Brilho metálico, pintura e tamanho não comprovam a composição, que deve permanecer **não verificado** se não for declarada.
 
@@ -85,6 +85,6 @@ Profundidade e corrente influenciam o tempo de descida, o ângulo de linha e o c
 
 ## 9. Ação: como ler os nomes das técnicas
 
-**ただ巻き (*tada-maki*)** é recolhimento contínuo; **stop & go** intercala recolher e interromper; **ワンピッチジャーク (*one-pitch jerk*)** coordena um ciclo de movimento da vara com uma volta de manivela; o **meio passo** utiliza aproximadamente meia volta, conforme o guia técnico consultado. **Jerk e queda (*lift & fall*)** destaca subida seguida de pausa para a descida. Em **slow jigging**, os movimentos visam explorar fases mais lentas da apresentação. **Micro jig** e **light shore jigging** são descritores de escala e modalidade, não garantias de ação idêntica.
+**ただ巻き (*[tada-maki](/aprenda/glossario/tada-maki/)*)** é recolhimento contínuo; **[stop & go](/aprenda/glossario/stop-and-go/)** intercala recolher e interromper; **ワンピッチジャーク (*[one-pitch jerk](/aprenda/glossario/one-pitch-e-meio-passo/)*)** coordena um ciclo de movimento da vara com uma volta de manivela; o **meio passo** utiliza aproximadamente meia volta, conforme o guia técnico consultado. **[Jerk](/aprenda/glossario/jerk/) e queda (*[lift & fall](/aprenda/glossario/jerk-e-queda/)*)** destaca subida seguida de pausa para a descida. Em **slow jigging**, os movimentos visam explorar fases mais lentas da apresentação. **[Micro jig](/aprenda/glossario/micro-jig/)** e **[light shore jigging](/aprenda/glossario/light-shore-jigging/)** são descritores de escala e modalidade, não garantias de ação idêntica.
 
 O mesmo jig pode reagir de modo distinto conforme profundidade, corrente, linha e velocidade. Nenhum nome de técnica substitui a comprovação de comportamento de um modelo.

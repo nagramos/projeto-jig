@@ -9,6 +9,7 @@ relacionados:
   - comprimento-mm
   - peso-maximo-da-vara
   - materiais-densidade
+  - como-ler-as-especificacoes
 fontes:
   - rotulo: "Daiwa — Tabela de conversão"
     url: "https://www.daiwa.com/jp/beginner/conversion/"

@@ -39,7 +39,7 @@ Vídeo do ensaio do blog 100均ジグフィッシング (FP-ORG), no YouTube. É
 
 O blog japonês *100均ジグフィッシング* investigou iscas de diferentes marcas para encontrar uma alternativa a jigs econômicos. O autor relata ter examinado mais de vinte modelos com filmagens subaquáticas e pesca real; num conjunto de testes de queda aos seus pés, filmados a cerca de 10 metros, descreveu o **PALMS Slow Blatt Cast Long** como a única isca que conseguiu registrar caindo em postura horizontal entre as comparadas. A própria publicação ressalva que isso ocorreu **aproximadamente metade das vezes no vídeo**, não em todas as quedas. O texto também reconhece que a linha e os anzóis oferecem resistência e que a condição inicial de lançamento vertical influencia o resultado. Esses são **relatos do pesquisador independente**, não medições do Jigpedia; não assistimos ao vídeo quadro a quadro.
 
-A importância do experimento é metodológica: não se deve transcrever “horizontal fall” da embalagem como se fosse garantia observada. Um corpo pode ser projetado para deslizar ou assumir posição lateral após o jerk e mesmo assim, em uma queda vertical próxima ao pescador, ter outro comportamento. Testar um único peso também não resolve a dúvida para os demais tamanhos da família.
+A importância do experimento é metodológica: não se deve transcrever “horizontal fall” da embalagem como se fosse garantia observada. Um corpo pode ser projetado para deslizar ou assumir posição lateral após o [jerk](/aprenda/glossario/jerk/) e mesmo assim, em uma queda vertical próxima ao pescador, ter outro comportamento. Testar um único peso também não resolve a dúvida para os demais tamanhos da família.
 
 ![Pargo capturado com um jig similar de liga de chumbo](/images/aprenda/palms/robalo-isca-similar.jpg "Pargo de 75 cm capturado pelo autor com um jig similar, de liga de chumbo. Foto: blog FP-ORG (100均ジグフィッシング)")
 
@@ -62,7 +62,7 @@ Compare três jigs de **30 g**, todos do mesmo fabricante, mas de comprimento di
 
 ## Como ler um teste de queda
 
-Antes de aceitar um resultado, confira o peso exato, os anzóis montados, o comprimento de linha fora da ponta, a tensão, a profundidade, a distância da câmera, a maré e o número de descidas. Separe a **atitude** (a orientação do corpo) da **trajetória** (o deslocamento). Se a isca inclinar durante a queda, isso não invalida a proposta de slow jig: pode apenas mostrar o limite da condição de teste.
+Antes de aceitar um resultado, confira o peso exato, os anzóis montados, o comprimento de linha fora da ponta, a tensão, a profundidade, a distância da câmera, a maré e o número de descidas. Separe a **atitude** (a orientação do corpo) da **trajetória** (o deslocamento). Se a isca inclinar durante a queda, isso não invalida a proposta de [slow jig](/aprenda/glossario/slow-jig/): pode apenas mostrar o limite da condição de teste.
 
 ## Erros comuns
 

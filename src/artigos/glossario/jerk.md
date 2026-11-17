@@ -12,6 +12,7 @@ relacionados:
   - one-pitch-e-meio-passo
   - slow-jig
   - peso-maximo-da-vara
+  - hayabusa-como-os-metal-jigs-se-movem
 fontes:
   - rotulo: "Daiwa — Guia de jigging"
     url: "https://www.daiwa.com/jp/beginner/place/kanpachi_buri_jigging"

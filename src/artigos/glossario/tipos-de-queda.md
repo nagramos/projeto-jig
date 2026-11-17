@@ -19,6 +19,9 @@ relacionados:
   - formatos-do-corpo
   - hirauchi
   - jerk-e-queda
+  - queda-gangorra-flutter-e-slide
+  - testes-subaquaticos-o-que-provam
+  - seis-tipos-de-metal-jig-coastal
 fontes:
   - rotulo: "Daiwa — Samurai Jig R Slow Fall"
     url: "https://www.daiwa.com/jp/product/62ez8tl"

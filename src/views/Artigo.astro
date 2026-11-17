@@ -10,6 +10,8 @@ const secao = ehGlossario ? 'Glossário' : 'Guias';
 const url = urlArtigo(a);
 const Corpo = a.Content;
 const rel = a.relacionados.map(achar).filter(Boolean);
+const relGuias = rel.filter(r => r.tipo === 'guias');
+const relTermos = rel.filter(r => r.tipo === 'glossario');
 const data = new Date(a.revisado + 'T12:00:00').toLocaleDateString('pt-BR');
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
 const ld = [
@@ -50,10 +52,16 @@ const ld = [
           <div class="grid-jigs">{a.jigs.map(j => <JigCard jig={j} />)}</div>
         </section>)}
 
-      {rel.length > 0 && (
-        <section class="art-bloco" aria-labelledby="t-rel">
-          <h2 id="t-rel">Veja também</h2>
-          <ul class="art-rel">{rel.map(r => <li><a href={urlArtigo(r)}>{r.titulo}</a></li>)}</ul>
+      {relGuias.length > 0 && (
+        <section class="art-bloco" aria-labelledby="t-rel-g">
+          <h2 id="t-rel-g">{ehGlossario ? 'Aprofunde nos guias' : 'Guias relacionados'}</h2>
+          <ul class="art-rel">{relGuias.map(r => <li><a href={urlArtigo(r)}>{r.titulo}</a></li>)}</ul>
+        </section>)}
+
+      {relTermos.length > 0 && (
+        <section class="art-bloco" aria-labelledby="t-rel-t">
+          <h2 id="t-rel-t">{ehGlossario ? 'Termos relacionados' : 'Termos do glossário'}</h2>
+          <ul class="art-rel">{relTermos.map(r => <li><a href={urlArtigo(r)}>{r.titulo}</a></li>)}</ul>
         </section>)}
 
       {a.fontes.length > 0 && (

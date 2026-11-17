@@ -14,6 +14,8 @@ relacionados:
   - tipos-de-queda
   - one-pitch-e-meio-passo
   - peso-maximo-da-vara
+  - palms-slow-blatt-queda-horizontal
+  - queda-gangorra-flutter-e-slide
 fontes:
   - rotulo: "Evergreen — Caprice Neo"
     url: "https://www.evergreen-fishing.com/goods_list/CapriceNeo.html"
@@ -48,4 +50,4 @@ Use o movimento de levantar e permitir queda sob controle, priorizando o contato
 
 ## Não verificado
 
-Não verificado: definição dimensional normativa internacional para slow jig ou cronograma único de jerk e pausa.
+Não verificado: definição dimensional normativa internacional para slow jig ou cronograma único de [jerk](/aprenda/glossario/jerk/) e pausa.

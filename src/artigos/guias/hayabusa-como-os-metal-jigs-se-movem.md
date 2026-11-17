@@ -42,7 +42,7 @@ Existem inúmeras técnicas de *shore jigging*, e muitos pescadores gostam desse
 
 ## Há limites para explicar movimentos apenas com palavras
 
-Há muitas maneiras de trabalhar um jig: *one-pitch jerk*, recolhimentos rápidos e *slow-pitch jerk*, entre outras. Entretanto, nem toda técnica combina com todo modelo. Ao contrário de plugs e iscas macias, os movimentos e as características de um metal jig nem sempre são evidentes ao observá-lo. Por isso, talvez muitos pescadores comprem diferentes jigs de fabricantes conhecidos e acabem variando somente a maneira de movimentá-los. O próprio autor admite, com humor, que também usa alguns jigs sem um critério tão rigoroso.
+Há muitas maneiras de trabalhar um jig: *[one-pitch jerk](/aprenda/glossario/one-pitch-e-meio-passo/)*, recolhimentos rápidos e *slow-pitch [jerk](/aprenda/glossario/jerk/)*, entre outras. Entretanto, nem toda técnica combina com todo modelo. Ao contrário de plugs e iscas macias, os movimentos e as características de um metal jig nem sempre são evidentes ao observá-lo. Por isso, talvez muitos pescadores comprem diferentes jigs de fabricantes conhecidos e acabem variando somente a maneira de movimentá-los. O próprio autor admite, com humor, que também usa alguns jigs sem um critério tão rigoroso.
 
 ![Foto do artigo da Hayabusa HEAT](/images/aprenda/hayabusa/metal-jigs/01_IMG_6767_18.jpg "Foto: Hayabusa HEAT")
 

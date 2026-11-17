@@ -15,6 +15,8 @@ relacionados:
   - centro-de-gravidade
   - tipos-de-queda
   - materiais-densidade
+  - seis-tipos-de-metal-jig-coastal
+  - como-ler-o-desenho-tecnico-de-um-micro-jig
 fontes:
   - rotulo: "Ishiguro — Formatos de metal jig"
     url: "https://www.ishiguro-gr.com/know/fishing-guide/detail.php?id=182"

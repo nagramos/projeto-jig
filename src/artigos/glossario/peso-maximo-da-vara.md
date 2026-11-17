@@ -10,6 +10,7 @@ relacionados:
   - gramas-e-go
   - slow-jig
   - light-shore-jigging
+  - como-ler-as-especificacoes
 fontes:
   - rotulo: "Shimano — Game Type Slow J"
     url: "https://fish.shimano.com/ja-JP/product/rod/offshoresalt/slowjigging/a075f00003cuis7qal.html"

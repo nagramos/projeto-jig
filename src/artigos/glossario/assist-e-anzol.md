@@ -15,6 +15,7 @@ relacionados:
   - comprimento-mm
   - jerk-e-queda
   - tipos-de-queda
+  - como-ler-as-especificacoes
 fontes:
   - rotulo: "Tsuribito — Assist hook explicado por Owner"
     url: "https://web.tsuribito.co.jp/beginner/jigging-assist-hook"

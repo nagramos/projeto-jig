@@ -39,7 +39,7 @@ Vídeo: **How to Use Every Metal Jig Type — Real Action & Underwater View**, d
 | 09:07 | Metal Vibration Lure | Como diferenciar vibração de recolhimento e queda de um jig tradicional? |
 | 10:00 | Tungsten Metal Jigs | O corpo compacto altera a forma de apresentar, mantendo o peso? |
 
-**Atenção à classificação.** O título "seis tipos" pertence ao vídeo. Do ponto de vista taxonômico, um metal vibration lure não é necessariamente um metal jig de casting convencional. Além disso, "tungstênio" descreve material, "long" descreve geometria, "slow pitch" descreve proposta de ação e "blade" descreve acessório. Os seis capítulos **não formam uma taxonomia exclusiva**: uma isca pode ser longa, de tungstênio e ter blade ao mesmo tempo.
+**Atenção à classificação.** O título "seis tipos" pertence ao vídeo. Do ponto de vista taxonômico, um metal vibration lure não é necessariamente um metal jig de casting convencional. Além disso, "[tungstênio](/aprenda/glossario/materiais-densidade/)" descreve material, "long" descreve geometria, "slow pitch" descreve proposta de ação e "blade" descreve acessório. Os seis capítulos **não formam uma taxonomia exclusiva**: uma isca pode ser longa, de tungstênio e ter blade ao mesmo tempo.
 
 ## O que observar ao assistir
 
@@ -55,7 +55,7 @@ Quem está começando pode assistir aos capítulos 00:23, 02:38 e 05:25 para com
 
 - Descrever cenas que não foram vistas.
 - Afirmar que o vídeo comprova superioridade universal de um tipo.
-- Chamar um modelo de micro jig sem ler a ficha oficial.
+- Chamar um modelo de [micro jig](/aprenda/glossario/micro-jig/) sem ler a ficha oficial.
 - Reproduzir frames ou áudio sem licença.
 
 ## Não verificado

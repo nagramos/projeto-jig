@@ -50,7 +50,7 @@ fontes:
 
 ## Micro jig não é sinônimo de Light Shore Jigging
 
-O primeiro nome descreve uma característica da isca; o segundo, uma modalidade praticada da costa. Dentro da pesca costeira, a terminologia se sobrepõe: *light shore jigging* comumente comporta jigs mais pesados do que os usados no *super light shore jigging* (SLS/SLSJ), enquanto o *micro jigging* ocupa a ponta de apresentações mais discretas. A Hayabusa HEAT, em guia introdutório de 2020, usa 20–40 g como centro do light shore jigging, com jigs até cerca de 60 g; em outro texto, coloca a modalidade superlight principalmente entre 5 e 20 g, aproximadamente 3–30 g em sentido mais abrangente. A Jackall descreve SLS como aplicação de 5–20 g. Isso ilustra **convenções editoriais distintas**, e não contradição sobre uma regra obrigatória.
+O primeiro nome descreve uma característica da isca; o segundo, uma modalidade praticada da costa. Dentro da pesca costeira, a terminologia se sobrepõe: *[light shore jigging](/aprenda/glossario/light-shore-jigging/)* comumente comporta jigs mais pesados do que os usados no *super light shore jigging* (SLS/SLSJ), enquanto o *[micro jig](/aprenda/glossario/micro-jig/)ging* ocupa a ponta de apresentações mais discretas. A Hayabusa HEAT, em guia introdutório de 2020, usa 20–40 g como centro do light shore jigging, com jigs até cerca de 60 g; em outro texto, coloca a modalidade superlight principalmente entre 5 e 20 g, aproximadamente 3–30 g em sentido mais abrangente. A Jackall descreve SLS como aplicação de 5–20 g. Isso ilustra **convenções editoriais distintas**, e não contradição sobre uma regra obrigatória.
 
 Um exemplo particularmente útil é o **PALMS BitArts Miniature Dax**: a ficha oficial lista 0,9 g/18 mm, 1,5 g/23 mm, 3 g/28 mm, 5 g/34 mm, 7 g/37 mm, 10 g/42 mm e 14 g/47 mm. A versão de 0,9 g vem, na configuração catalogada, com assist dianteiro e sem anzol traseiro; as demais variam o anzol traseiro por peso. A fabricante afirma ter redesenhado silhueta e balanço para manter a resposta de vara e controlar a postura de queda. É uma descrição de projeto, **não uma medição do Jigpedia**.
 
@@ -66,11 +66,11 @@ Essas categorias são **criadas pelo Jigpedia** para este guia, não classes ofi
 
 Em praia, costão, canal ou molhe, primeiro identifique o alcance exigido, a camada de água desejada, o vento e a força da corrente. Selecionar o peso mais baixo possível sem manter contato com a isca pode ser contraproducente: a linha pode formar barriga e esconder a queda, especialmente em arremessos longos. Compare duas iscas **de massa similar e perfis diferentes**, começando com recolhimento simples e evoluindo para pequenos lifts, pausas e descidas observadas. Se a água for rasa e a estrutura permitir, faça um teste visual perto de você, com segurança; use esse teste como impressão local, não como medida universal.
 
-A Jackall recomenda, para o **BIGBACKER Fit Jig**, *one-pitch jerk* para determinados peixes pelágicos, *lift & fall* para peixes de fundo e recolhimento para outras situações. O site descreve 5 g/39 mm, 7 g/44 mm, 10 g/50 mm, 15 g/57 mm e 20 g/63 mm. Isso é evidência técnica específica de **um modelo**, não garantia de sucesso para qualquer micro jig.
+A Jackall recomenda, para o **BIGBACKER Fit Jig**, *[one-pitch jerk](/aprenda/glossario/one-pitch-e-meio-passo/)* para determinados peixes pelágicos, *[lift & fall](/aprenda/glossario/jerk-e-queda/)* para peixes de fundo e recolhimento para outras situações. O site descreve 5 g/39 mm, 7 g/44 mm, 10 g/50 mm, 15 g/57 mm e 20 g/63 mm. Isso é evidência técnica específica de **um modelo**, não garantia de sucesso para qualquer micro jig.
 
 ## Erros comuns
 
-Tratar o peso “micro” como fronteira padronizada; equiparar peso à velocidade de queda; generalizar o desenho de um produto como comportamento de todos os slim; ignorar que o blade e o assist alteram arrasto; usar pesos fora da faixa indicada na vara; anunciar o micro jig como “melhor” para todos os peixes e mares. Também é incorreto chamar todo jig pequeno de tungstênio: a Daiwa especifica chumbo no Prisoner.
+Tratar o peso “micro” como fronteira padronizada; equiparar peso à velocidade de queda; generalizar o desenho de um produto como comportamento de todos os slim; ignorar que o blade e o assist alteram arrasto; usar pesos fora da faixa indicada na vara; anunciar o micro jig como “melhor” para todos os peixes e mares. Também é incorreto chamar todo jig pequeno de [tungstênio](/aprenda/glossario/materiais-densidade/): a Daiwa especifica chumbo no Prisoner.
 
 ## Não verificado
 

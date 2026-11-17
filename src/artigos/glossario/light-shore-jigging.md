@@ -53,6 +53,6 @@ Comece com uma faixa de massa que a vara indique explicitamente, em local seguro
 
 Não verificado: limite global de peso que separe light shore jigging de shore jigging padrão em todas as regiões.
 
-## Guia hayabusa anexado
+## Ações ensinadas pela Hayabusa HEAT
 
-O HTML fornecido em `Light_Shore_jigging.zip` foi lido integralmente. Nele, a HEAT ensina sete ações: one-pitch jerk, jakajaka (recolhimento rápido irregular), slow pitch, long jerk/2-pitch, recolhimento simples, stop & go e jerk + fall. Para a nomenclatura de peso, a HEAT usa aproximadamente **20–40 g (até 60 g)** como referência de light shore no guia de 2020, mas o texto sobre SLS usa **5–20 g como núcleo**. Essas são convenções editoriais distintas, e não padrão normativo. Fonte B: https://heat-hayabusa.com/2020/03/19/light-shore-jigging-2/ ; https://heat-hayabusa.com/2020/03/09/light-shore-jigging/ ; https://heat-hayabusa.com/2020/01/09/heat-web-director-57/ . Leia [Micro jigs para Light Shore Jigging](../artigos/micro-jigs-para-light-shore-jigging.md).
+A HEAT ensina sete ações: one-pitch jerk, jakajaka (recolhimento rápido irregular), slow pitch, long jerk/2-pitch, recolhimento simples, stop & go e jerk + fall. Para a nomenclatura de peso, a HEAT usa aproximadamente **20–40 g (até 60 g)** como referência de light shore no guia de 2020, mas o texto sobre SLS usa **5–20 g como núcleo**. Essas são convenções editoriais distintas, e não padrão normativo. Fontes: [heat-hayabusa.com](https://heat-hayabusa.com/2020/03/19/light-shore-jigging-2/) · [heat-hayabusa.com](https://heat-hayabusa.com/2020/03/09/light-shore-jigging/) · [heat-hayabusa.com](https://heat-hayabusa.com/2020/01/09/heat-web-director-57/) .

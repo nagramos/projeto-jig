@@ -48,8 +48,6 @@ Use massas pequenas onde a corrente e o vento permitam manter contato. Teste pri
 
 Não verificado: fronteira internacional consensual entre micro jig, light jig e metal jig convencional.
 
-## 17/11/2026
+## Faixas de peso por fabricante
 
-A PALMS publica uma família *Miniature Dax* de **0,9 a 14 g** com medidas explícitas de **18 a 47 mm** e variação de assist traseiro por versão; a Daiwa informa **3 a 13 g** e **29 a 50 mm** no *Gekkabijin Prisoner*. Por isso não existe um único teto de g verificável para todas as marcas. **Segundo a Major Craft**, o Jigpara Micro ocupa 1,5–15 g, e o Makijig Micro com blade 3–15 g. **Atenção:** a página do Jigpara Micro Slim consultada diz `生産終了` (descontinuado).
-
-Para uma explicação completa, leia [Micro jigs no Light Shore Jigging](../artigos/micro-jigs-para-light-shore-jigging.md). Fontes A: https://www.palmsjapan.com/lures/product/?name=bitarts-miniature-dax ; https://www.daiwa.com/jp/product/teuc0l0 ; https://www.majorcraft.co.jp/lure/jpm/ ; https://www.majorcraft.co.jp/lure/jpmsl/ . **Lacuna:** velocidade de queda das variantes — **não verificado**.
+A PALMS publica uma família *Miniature Dax* de **0,9 a 14 g** com medidas explícitas de **18 a 47 mm** e variação de assist traseiro por versão; a Daiwa informa **3 a 13 g** e **29 a 50 mm** no *Gekkabijin Prisoner*. Por isso não existe um único teto de g verificável para todas as marcas. **Segundo a Major Craft**, o Jigpara Micro ocupa 1,5–15 g, e o Makijig Micro com blade 3–15 g. **Atenção:** a página do Jigpara Micro Slim consultada diz `生産終了` (descontinuado). Fontes: [palmsjapan.com](https://www.palmsjapan.com/lures/product/?name=bitarts-miniature-dax) · [daiwa.com](https://www.daiwa.com/jp/product/teuc0l0) · [majorcraft.co.jp](https://www.majorcraft.co.jp/lure/jpm/) · [majorcraft.co.jp](https://www.majorcraft.co.jp/lure/jpmsl/) . **Lacuna:** velocidade de queda das variantes — **não verificado**.

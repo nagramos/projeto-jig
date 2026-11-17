@@ -2,8 +2,8 @@
 // Os textos são arquivos Markdown em src/artigos/glossario/ e src/artigos/guias/. Ver src/artigos/LEIA-ME.md.
 import { jigs, fabricante } from './dados.js';
 
-const arqGlossario = import.meta.glob('../artigos/glossario/*.md', { eager: true });
-const arqGuias = import.meta.glob('../artigos/guias/*.md', { eager: true });
+const arqGlossario = import.meta.glob('../artigos-gerado/glossario/*.md', { eager: true });
+const arqGuias = import.meta.glob('../artigos-gerado/guias/*.md', { eager: true });
 
 const CAMPOS = ['titulo', 'resumo', 'revisado'];
 

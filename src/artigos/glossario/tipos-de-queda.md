@@ -35,7 +35,7 @@ fontes:
     url: "https://fp-org.com/slow_blatt_cast_long/"
 ---
 
-<figure class="art-fig"><img src="/images/aprenda/esquemas/02-queda.svg" alt="Esquema das trajetórias de queda de um metal jig" width="1120" height="630" loading="lazy" decoding="async"><figcaption>Esquema ilustrativo do Jigpedia, não é medição de um modelo.</figcaption></figure>
+![Esquema das trajetórias de queda de um metal jig](/images/aprenda/esquemas/02-queda.svg "Esquema ilustrativo do Jigpedia, não é medição de um modelo.")
 
 ## O que é e como funciona
 

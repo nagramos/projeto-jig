@@ -25,7 +25,7 @@ fontes:
     url: "https://www.daiwa.com/jp/product/huz2stf"
 ---
 
-<figure class="art-fig"><img src="/images/aprenda/esquemas/04-montagens.svg" alt="Esquema de montagens de assist e anzol" width="1120" height="630" loading="lazy" decoding="async"><figcaption>Esquema ilustrativo do Jigpedia, não é medição de um modelo.</figcaption></figure>
+![Esquema de montagens de assist e anzol](/images/aprenda/esquemas/04-montagens.svg "Esquema ilustrativo do Jigpedia, não é medição de um modelo.")
 
 ## O que é e como funciona
 

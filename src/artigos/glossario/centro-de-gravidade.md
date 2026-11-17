@@ -32,7 +32,7 @@ fontes:
     url: "https://www.lurenewsr.com/?p=223339"
 ---
 
-<figure class="art-fig"><img src="/images/aprenda/esquemas/03-centro-de-gravidade.svg" alt="Três posições do centro de gravidade: frente, centro e traseiro" width="1120" height="630" loading="lazy" decoding="async"><figcaption>Esquema ilustrativo do Jigpedia, não é medição de um modelo.</figcaption></figure>
+![Três posições do centro de gravidade: frente, centro e traseiro](/images/aprenda/esquemas/03-centro-de-gravidade.svg "Esquema ilustrativo do Jigpedia, não é medição de um modelo.")
 
 ## O que é e como funciona
 

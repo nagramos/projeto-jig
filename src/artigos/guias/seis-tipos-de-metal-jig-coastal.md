@@ -23,7 +23,7 @@ fontes:
     url: "https://www.daiwa.com/jp/product/teuc0l0"
 ---
 
-<div class="art-video"><iframe src="https://www.youtube-nocookie.com/embed/lU2OC_MJzME" title="Coastal Fishing Tackle TV: How to Use Every Metal Jig Type" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
+[Coastal Fishing Tackle TV: How to Use Every Metal Jig Type](https://youtu.be/lU2OC_MJzME)
 
 Vídeo: **How to Use Every Metal Jig Type — Real Action & Underwater View**, do canal Coastal Fishing Tackle TV (publicado em 01/11/2025). [Abrir no YouTube](https://www.youtube.com/watch?v=lU2OC_MJzME).
 

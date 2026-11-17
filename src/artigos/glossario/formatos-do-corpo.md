@@ -27,7 +27,7 @@ fontes:
     url: "https://www.evergreen-fishing.com/goods_list/CapriceNeo.html"
 ---
 
-<figure class="art-fig"><img src="/images/aprenda/esquemas/01-perfis.svg" alt="Esquema dos perfis de corpo de metal jig" width="1120" height="630" loading="lazy" decoding="async"><figcaption>Esquema ilustrativo do Jigpedia, não é medição de um modelo.</figcaption></figure>
+![Esquema dos perfis de corpo de metal jig](/images/aprenda/esquemas/01-perfis.svg "Esquema ilustrativo do Jigpedia, não é medição de um modelo.")
 
 ## O que é e como funciona
 

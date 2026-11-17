@@ -42,13 +42,16 @@ Markdown comum: `## Título de seção`, listas com `-`, **negrito**, links `[te
 - Ligar a jigs e marcas só quando houver evidência técnica na fonte.
 - Fotos: sempre com link da fonte na legenda.
 
-## Vídeos do YouTube
+## Fotos e vídeos (formato simples)
 
-Dentro do texto, use o bloco abaixo (troque o código do vídeo). Ele mantém a proporção 16:9 e carrega sob demanda:
+Nada de HTML. Escreva assim, cada item sozinho numa linha:
 
-```html
-<div class="art-video"><iframe src="https://www.youtube-nocookie.com/embed/CODIGO" title="Título do vídeo" loading="lazy" allowfullscreen></iframe></div>
-```
+- **Foto com legenda:** `![descrição da foto](/images/aprenda/pasta/foto.jpg "Foto: fonte")`. O texto entre aspas vira a legenda (sempre com a fonte).
+- **Galeria de miniaturas:** duas ou mais fotos, uma por linha, sem linha em branco entre elas.
+- **Vídeo do YouTube:** `[Título do vídeo](https://youtu.be/CODIGO)`. O vídeo aparece na página, no tamanho certo.
+- **Aviso de crédito ou tradução:** linha começando com `>`.
+
+No painel `/admin/` o botão de imagem faz isso sozinho.
 
 ## Rascunhos
 

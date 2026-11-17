@@ -28,11 +28,11 @@ fontes:
     url: "https://www.palmsjapan.com/lures/product/?name=slow-blatt-cast-oval"
 ---
 
-<div class="art-video"><iframe src="https://www.youtube-nocookie.com/embed/f4hTMZcLT0g" title="Vídeo do ensaio independente: PALMS Slow Blatt Cast Long" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
+[Vídeo do ensaio independente: PALMS Slow Blatt Cast Long](https://youtu.be/f4hTMZcLT0g)
 
 Vídeo do ensaio do blog 100均ジグフィッシング (FP-ORG), no YouTube. É um relato independente, não um teste do Jigpedia.
 
-<figure class="art-fig"><img src="/images/aprenda/palms/slow-blatt-cast-long-scl30.jpg" alt="PALMS Slow Blatt Cast Long SCL-30 com anzóis montados" width="1024" height="768" loading="lazy" decoding="async"><figcaption>Foto: blog FP-ORG (100均ジグフィッシング)</figcaption></figure>
+![PALMS Slow Blatt Cast Long SCL-30 com anzóis montados](/images/aprenda/palms/slow-blatt-cast-long-scl30.jpg "Foto: blog FP-ORG (100均ジグフィッシング)")
 
 ## O que o teste independente relata
 
@@ -40,9 +40,9 @@ O blog japonês *100均ジグフィッシング* investigou iscas de diferentes 
 
 A importância do experimento é metodológica: não se deve transcrever “horizontal fall” da embalagem como se fosse garantia observada. Um corpo pode ser projetado para deslizar ou assumir posição lateral após o jerk e mesmo assim, em uma queda vertical próxima ao pescador, ter outro comportamento. Testar um único peso também não resolve a dúvida para os demais tamanhos da família.
 
-<figure class="art-fig"><img src="/images/aprenda/palms/robalo-isca-similar.jpg" alt="Pargo capturado com um jig similar de liga de chumbo" width="1024" height="602" loading="lazy" decoding="async"><figcaption>Pargo de 75 cm capturado pelo autor com um jig similar, de liga de chumbo. Foto: blog FP-ORG (100均ジグフィッシング)</figcaption></figure>
+![Pargo capturado com um jig similar de liga de chumbo](/images/aprenda/palms/robalo-isca-similar.jpg "Pargo de 75 cm capturado pelo autor com um jig similar, de liga de chumbo. Foto: blog FP-ORG (100均ジグフィッシング)")
 
-<figure class="art-fig"><img src="/images/aprenda/palms/embalagem-z-light-metal.jpg" alt="Embalagem do Slow Blatt com a marca Z Light Metal" width="1024" height="768" loading="lazy" decoding="async"><figcaption>Foto: blog FP-ORG (100均ジグフィッシング)</figcaption></figure>
+![Embalagem do Slow Blatt com a marca Z Light Metal](/images/aprenda/palms/embalagem-z-light-metal.jpg "Foto: blog FP-ORG (100均ジグフィッシング)")
 
 ## O que a PALMS declara no catálogo oficial
 
@@ -50,7 +50,10 @@ A PALMS descreve o **Slow Blatt Cast Long** como jig de corpo alongado, com mate
 
 **Material, com cuidado:** o nome comercial *Z Light Metal* não comprova por si só que a liga seja zinco puro, nem informa percentual de elementos. O blog formula a hipótese de liga de zinco, mas sem ficha metalúrgica: a composição fica **não verificada**. Também não é legítimo concluir que o 30 g PALMS tenha menor velocidade de queda que todo chumbo de 30 g; distribuição de volume, rigging e área projetada variam entre modelos.
 
-<div class="art-galeria"><div><a href="/images/aprenda/palms/embalagem-cast-long.jpg"><img src="/images/aprenda/palms/embalagem-cast-long.jpg" alt="Embalagem do Slow Blatt Cast Long" loading="lazy" decoding="async"></a><a href="/images/aprenda/palms/cast-long-diagonal.jpg"><img src="/images/aprenda/palms/cast-long-diagonal.jpg" alt="Cast Long SCL-30 em vista diagonal" loading="lazy" decoding="async"></a><a href="/images/aprenda/palms/cast-long-perfil.jpg"><img src="/images/aprenda/palms/cast-long-perfil.jpg" alt="Cast Long visto de perfil" loading="lazy" decoding="async"></a><a href="/images/aprenda/palms/cast-long-lateral.jpg"><img src="/images/aprenda/palms/cast-long-lateral.jpg" alt="Cast Long visto de lado" loading="lazy" decoding="async"></a></div></div>
+![Embalagem do Slow Blatt Cast Long](/images/aprenda/palms/embalagem-cast-long.jpg)
+![Cast Long SCL-30 em vista diagonal](/images/aprenda/palms/cast-long-diagonal.jpg)
+![Cast Long visto de perfil](/images/aprenda/palms/cast-long-perfil.jpg)
+![Cast Long visto de lado](/images/aprenda/palms/cast-long-lateral.jpg)
 
 ## Modelos da mesma linha são diferentes
 

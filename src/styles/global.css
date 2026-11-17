@@ -785,3 +785,5 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .art-galeria>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .art-galeria a{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink);font-size:12px}
 .art-galeria img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#fff;border:1px solid var(--line);border-radius:10px;display:block}
+.art-texto blockquote{margin:0 0 18px;padding:10px 14px;border-left:4px solid var(--ai);background:#f3f6fa;border-radius:0 10px 10px 0;font-size:15px;color:var(--muted)}
+.art-texto blockquote p{margin:0}

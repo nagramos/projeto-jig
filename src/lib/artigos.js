@@ -56,3 +56,6 @@ export const achar = slug => glossario.find(a => a.slug === slug) || guias.find(
 
 /** Inicial para o índice A–Z do glossário. */
 export const inicial = a => a.titulo.normalize('NFD').replace(/[̀-ͯ]/g, '').charAt(0).toUpperCase();
+
+/** Artigos (guias primeiro, depois verbetes) que citam um jig. Usado na ficha do jig. */
+export const artigosDoJig = jig => [...guias, ...glossario].filter(a => a.jigs.some(j => j.manufacturer === jig.manufacturer && j.slug === jig.slug));

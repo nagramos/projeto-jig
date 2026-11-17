@@ -34,3 +34,11 @@ Situação: resumos de busca, **ainda não lidos por inteiro**. Antes de escreve
 | https://fish.shimano.com/ja-JP/content/fishingstyle/article/2022/221025/index.html | Artigo de pescador profissional (light jigging). | A |
 | https://fish.shimano.com/en-US/news/news-listing/jig-selection-benny-ortiz.html | Escolha de jig (EN). | A |
 | https://anglers-secrets.com/close-look-on-jig-movements/ | Movimentos do jig (EN). | C |
+
+## WEBマガジン HEAT (heat-hayabusa.com), adicionado em 18/11/2026
+Revista online em japonês (provável ligação com a Hayabusa, não confirmado). Leitura para o glossário (perene, fora do feed semanal):
+| https://heat-hayabusa.com/2025/12/04/shore-jigging-howto/ | "O que é shore jigging": introdução. | B |
+| https://heat-hayabusa.com/2026/07/27/banpaku-18/ | Micro metal jig de chumbo contra liga de estanho: diferenças e uso. | B |
+| https://heat-hayabusa.com/2026/03/19/fishing-hook-basics/ | Nome das partes do anzol e noções básicas (verbete assist/anzol). | B |
+| https://heat-hayabusa.com/2026/06/02/fishfriends-53/ | Blade jigging de サワラ (Seto). | B |
+Antes de usar: ler a matéria inteira; pode haver conteúdo promocional de produto.

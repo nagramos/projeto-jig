@@ -41,3 +41,15 @@ Markdown comum: `## Título de seção`, listas com `-`, **negrito**, links `[te
 - Desenho de trajetória é esquema ilustrativo, nunca medição de um modelo.
 - Ligar a jigs e marcas só quando houver evidência técnica na fonte.
 - Fotos: sempre com link da fonte na legenda.
+
+## Vídeos do YouTube
+
+Dentro do texto, use o bloco abaixo (troque o código do vídeo). Ele mantém a proporção 16:9 e carrega sob demanda:
+
+```html
+<div class="art-video"><iframe src="https://www.youtube-nocookie.com/embed/CODIGO" title="Título do vídeo" loading="lazy" allowfullscreen></iframe></div>
+```
+
+## Rascunhos
+
+Textos ainda não aprovados ficam em `docs/artigos/pacote-v3/` (fora do site). Só entram em `src/artigos/` depois de revisados.

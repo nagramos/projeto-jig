@@ -41,6 +41,8 @@ Estilo: fundo marinho simplificado, jig, linha e setas de trajetória. Já previ
 ## Andamento
 - **17/11/2026, 2ª passada:** `FONTES.md` atualizado com confiança e tipo de leitura. O ambiente bloqueou a abertura das páginas, então só trechos de busca foram usados. Confirmado com fonte A: 1号 = 3,75 g (Daiwa) e dados do Megabass Wavingrider (4:6 traseiro). Achado: 号 também mede espessura de linha. Achado: ヒラ打ち é escrito 平打ち, sem definição em nenhuma fonte. Correção: a classificação de formato respaldada é achatado/intermediário/fino-longo, não curto/semilongo/longo.
 
+- **17/11/2026, estrutura:** branch `artigos-secao-aprenda` com glossário e guias dentro de Aprenda (`src/artigos/`, ver LEIA-ME de lá). Pacote v3 do GPT importado: 17 verbetes + 2 guias publicáveis; o resto em rascunho (`docs/artigos/pacote-v3/STATUS.md`). Build não rodado no ambiente: conferir o preview do Cloudflare.
+
 ## Próximos passos
 1. O dono decide: (a) classificação de formato (usar a das fontes?); (b) 平打ち entra só como "segundo o fabricante" ou fica de fora; (c) abrir/colar as páginas do TSURI HACK, ou liberar o acesso, para leitura integral.
 2. Escrever os primeiros verbetes com base A/B já confirmada: **grama e 号**, **centro de gravidade**, **tungstênio e chumbo**, **ワンピッチジャーク**, **ただ巻き**, **stop & go**.

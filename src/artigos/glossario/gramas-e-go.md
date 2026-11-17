@@ -1,6 +1,5 @@
 ---
 titulo: "Gramas (g) e 号 (gō)"
-termo: "号 (gō)"
 resumo: "O peso de um metal jig é normalmente informado em gramas, a unidade de massa que permite comparar modelos. O símbolo japonês 号 (gō) também aparece no material de pesca, mas seu significado muda conforme o objeto medido."
 revisado: 2026-11-17
 marcas:

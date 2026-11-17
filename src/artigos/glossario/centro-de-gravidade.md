@@ -3,18 +3,20 @@ titulo: "Centro de gravidade: frente, centro e traseiro"
 resumo: "O centro de gravidade é a região onde se concentra a resultante do peso de um jig. Sua posição à frente, ao meio ou atrás participa da resposta a arremessos, puxadas e quedas, mas não determina isoladamente a trajetória subaquática."
 revisado: 2026-11-17
 jigs:
-  - megabass/metal-x-wavingrider
+  - jackall/bigbacker
   - daiwa/samurai-jig-r-slow-fall
-  - major-craft/jigpara-vertical-quell
+  - megabass/metal-x-wavingrider
 marcas:
-  - megabass
-  - daiwa
+  - palms
   - jackall
   - shimano
   - major-craft
+  - megabass
+  - daiwa
 relacionados:
   - formatos-do-corpo
   - tipos-de-queda
+  - comprimento-mm
 fontes:
   - rotulo: "Megabass — METAL-X Wavingrider"
     url: "https://megabass.co.jp/site/products/metal-x-wavingrider/"
@@ -38,7 +40,7 @@ Há exemplos concretos que mostram tanto a utilidade quanto o limite da regra. A
 
 A Shimano apresenta o Center Sardine como jig de centro central, projetado para jerk e queda, incluindo slide e vibração. Já a Major Craft descreve o Vertical Quell como levemente frontal, com horizontalização e rolamento na descida. São **declarações dos fabricantes sobre seus próprios produtos**, não medições comparativas homogêneas.
 
-O dado mais confiável é a declaração oficial do fabricante, como "rear balance" ou "center balance". Uma foto em que o corpo parece mais volumoso na cauda não prova a posição do centro de gravidade; para isso seria preciso o dado de projeto ou um balanço físico replicável.
+O dado mais confiável é a declaração oficial do fabricante, como “rear balance” ou “center balance”. Uma foto em que o corpo parece mais volumoso na cauda não prova a posição do centro de gravidade; para isso seria preciso o dado de projeto ou um balanço físico replicável.
 
 ## Como usar
 
@@ -54,3 +56,7 @@ Escolha um jig cuja ficha oficial indique o movimento que você procura e observ
 ## Não verificado
 
 Não verificado: coordenadas percentuais do centro de gravidade para a maioria dos produtos e ensaios equivalentes entre marcas.
+
+## Um caso de gangorra e outro de centro
+
+Segundo a **Jackall**, o Fit Jig combina leve deslocamento frontal do centro com uma face côncava para gerar *seesaw fall*; a **PALMS** descreve centro próximo do meio no *Cast Long*. O teste independente do FP-ORG descreve postura horizontal em parte das quedas, mas não mede o centro de massa. **Não atribuir centro a um corpo por mera fotografia.** Fontes A: https://www.jackall.co.jp/saltwater/shore-casting/products/lure/blue-fish/bigbacker-fitjig/ ; https://www.palmsjapan.com/lures/product/?name=slow-blatt-cast-long ; fonte B: https://fp-org.com/slow_blatt_cast_long/ .

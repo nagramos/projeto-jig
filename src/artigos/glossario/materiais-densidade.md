@@ -2,6 +2,7 @@
 titulo: "Tungstênio, chumbo e zinco: densidade e silhueta"
 resumo: "A densidade é a massa por unidade de volume de um material e ajuda a explicar como jigs de massa igual podem ter dimensões distintas. Tungstênio, chumbo e zinco possuem densidades diferentes, mas isso não determina sozinho a velocidade de queda de uma isca montada."
 revisado: 2026-11-17
+categoria: material
 marcas:
   - daiwa
 relacionados:

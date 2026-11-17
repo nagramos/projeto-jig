@@ -2,6 +2,7 @@
 titulo: "Light shore jigging para iniciantes, parte 2: vara, recolhimento e fisgada (Hayabusa HEAT)"
 resumo: "Tradução da segunda parte do guia da Hayabusa HEAT: sete movimentos de vara e recolhimento, com animações, e como fisgar, conduzir e retirar o peixe da água."
 revisado: 2026-11-17
+categoria: tecnica
 ordem: 5
 marcas:
   - hayabusa

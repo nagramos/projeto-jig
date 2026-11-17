@@ -2,6 +2,7 @@
 titulo: "Peso máximo indicado na vara"
 resumo: "O peso máximo da vara é o limite de massa de jig ou de arremesso declarado para uma haste, conforme sua categoria. Ele orienta a compatibilidade do equipamento, mas não representa garantia de resistência ilimitada a movimentos, corrente ou fisgadas."
 revisado: 2026-11-17
+categoria: equipamento
 marcas:
   - shimano
   - daiwa

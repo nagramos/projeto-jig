@@ -2,6 +2,7 @@
 titulo: "Seis tipos de metal jig na água: guia para estudar o vídeo da Coastal Fishing Tackle TV"
 resumo: "Um vídeo compara seis famílias de metal jig, com ação real e visão subaquática. Este guia mostra o que observar em cada capítulo e o que o vídeo não comprova."
 revisado: 2026-11-17
+categoria: video
 ordem: 3
 marcas:
   - major-craft

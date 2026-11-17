@@ -2,6 +2,7 @@
 titulo: "Micro jig"
 resumo: "Micro jig é o metal jig de escala muito pequena, indicado por sua massa e dimensões reduzidas. O limite exato entre “micro” e “light” muda conforme fabricante, região e técnica; não existe um corte universal confirmado nas fontes consultadas."
 revisado: 2026-11-17
+categoria: micro-jig
 jigs:
   - palms/bitarts-miniature-dax
   - daiwa/gekkabijin-prisoner

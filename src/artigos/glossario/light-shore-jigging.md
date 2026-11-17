@@ -2,6 +2,7 @@
 titulo: "Light shore jigging"
 resumo: "Light shore jigging é a pesca com metal jigs relativamente leves, lançados da costa e trabalhados em diferentes camadas de água. A técnica combina arremesso, leitura de mar e ações de recolhimento, jerk e queda, com equipamento dimensionado para a faixa de massa escolhida."
 revisado: 2026-11-17
+categoria: tecnica
 marcas:
   - jackall
   - hayabusa

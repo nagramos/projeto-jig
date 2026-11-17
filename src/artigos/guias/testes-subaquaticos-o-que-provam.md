@@ -2,6 +2,7 @@
 titulo: "Vídeos subaquáticos de metal jigs: o que mostram e o que não provam"
 resumo: "Uma filmagem subaquática registra o movimento de uma isca em um conjunto de condições, mas não define sozinha o desempenho de toda uma linha de produtos. O valor da comparação cresce quando peso, técnica, montagem e contexto são documentados com transparência."
 revisado: 2026-11-17
+categoria: testes
 ordem: 9
 marcas:
   - hayabusa

@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
-import { urlArtigo, achar } from '../lib/artigos.js';
+import { urlArtigo, achar, CATEGORIAS } from '../lib/artigos.js';
 import { urlFab } from '../lib/dados.js';
 // Página de um artigo (verbete do glossário ou guia). Texto só em português.
 const { artigo: a } = Astro.props;
@@ -33,8 +33,10 @@ const ld = [
   </div>
   <main class="wrap pag-artigo">
     <article class="art-corpo">
+      <p class="art-meta"><a class="art-tag" href={`/aprenda/${a.tipo}/`}>{CATEGORIAS[a.categoria]}</a></p>
       <p class="art-lead">{a.resumo}</p>
-      <div class="art-texto"><Corpo /></div>
+      <details class="art-toc" id="art-toc" hidden><summary>Neste artigo</summary><ol></ol></details>
+      <div class="art-texto" id="art-texto"><Corpo /></div>
 
       {a.marcas.length > 0 && (
         <section class="art-bloco" aria-labelledby="t-marcas">
@@ -63,4 +65,23 @@ const ld = [
       <p class="art-rev">Revisado em {data}. Trajetórias e esquemas deste site são ilustrações, não medições de um modelo.</p>
     </article>
   </main>
+  <script is:inline>
+    (function () {
+      var toc = document.getElementById('art-toc'), box = document.getElementById('art-texto');
+      if (!toc || !box) return;
+      var hs = [].slice.call(box.querySelectorAll('h2, h3'));
+      if (hs.filter(function (h) { return h.tagName === 'H2'; }).length < 3) return;
+      var ol = toc.querySelector('ol'), sub = null, usados = {};
+      hs.forEach(function (h, i) {
+        if (!h.id) { var s = 'sec-' + (i + 1); while (usados[s]) s += '-x'; h.id = s; }
+        usados[h.id] = 1;
+        var li = document.createElement('li'), a = document.createElement('a');
+        a.href = '#' + h.id; a.textContent = h.textContent; li.appendChild(a);
+        if (h.tagName === 'H2') { ol.appendChild(li); sub = null; }
+        else { if (!sub) { sub = document.createElement('ol'); (ol.lastElementChild || ol).appendChild(sub); } sub.appendChild(li); }
+      });
+      toc.hidden = false;
+      toc.addEventListener('click', function (e) { if (e.target.tagName === 'A') toc.open = false; });
+    })();
+  </script>
 </Base>

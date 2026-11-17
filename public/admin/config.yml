@@ -27,6 +27,7 @@ collections:
       - { name: termo, label: Termo original (japonês, opcional), widget: string, required: false }
       - { name: resumo, label: Resumo (2 frases; abre a página e aparece no Google), widget: text }
       - { name: revisado, label: Data da última revisão, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, picker_utc: true, format: "YYYY-MM-DD" }
+      - { name: categoria, label: Categoria (filtro da lista), widget: select, options: [{label: Técnica, value: tecnica}, {label: Equipamento, value: equipamento}, {label: Queda, value: queda}, {label: Material, value: material}, {label: Micro jig, value: micro-jig}, {label: Testes, value: testes}, {label: Vídeo, value: video}] }
       - { name: jigs, label: Jigs citados (fabricante/modelo, ex. jackall/bigbacker), widget: list, required: false, hint: "Um por linha. Tem de existir no catálogo." }
       - { name: marcas, label: Marcas citadas (id da marca, ex. jackall), widget: list, required: false }
       - { name: relacionados, label: Veja também (nome do arquivo de outro artigo, sem .md), widget: list, required: false }
@@ -53,6 +54,7 @@ collections:
       - { name: titulo, label: Título, widget: string }
       - { name: resumo, label: Resumo (2 frases; abre a página e aparece no Google), widget: text }
       - { name: revisado, label: Data da última revisão, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, picker_utc: true, format: "YYYY-MM-DD" }
+      - { name: categoria, label: Categoria (filtro da lista), widget: select, options: [{label: Técnica, value: tecnica}, {label: Equipamento, value: equipamento}, {label: Queda, value: queda}, {label: Material, value: material}, {label: Micro jig, value: micro-jig}, {label: Testes, value: testes}, {label: Vídeo, value: video}] }
       - { name: ordem, label: Posição na lista de guias, widget: number, value_type: int, min: 1 }
       - { name: jigs, label: Jigs citados (fabricante/modelo), widget: list, required: false }
       - { name: marcas, label: Marcas citadas (id da marca), widget: list, required: false }

@@ -2,6 +2,7 @@
 titulo: "Stop & go — recolher, parar e retomar"
 resumo: "Stop & go é a alternância deliberada entre períodos de recolhimento e interrupções. A pausa muda a tensão da linha e pode iniciar queda, perda de velocidade ou nova orientação do jig, dependendo do modelo e do fluxo de água."
 revisado: 2026-11-17
+categoria: tecnica
 jigs:
   - palms/dax-swim
 marcas:

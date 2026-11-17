@@ -2,6 +2,7 @@
 titulo: "Quando um jig cai horizontal? O caso PALMS Slow Blatt Cast Long"
 resumo: "A *queda horizontal* descreve uma postura de corpo aproximadamente transversal à gravidade durante parte da descida, e não necessariamente uma trajetória reta. O jig pode alternar entre essa postura e posições inclinadas ou verticais segundo a montagem, o arrasto da linha e a condição da água."
 revisado: 2026-11-17
+categoria: testes
 ordem: 6
 jigs:
   - palms/slow-blatt-cast-long

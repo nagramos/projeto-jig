@@ -2,6 +2,7 @@
 titulo: "Como ler o desenho técnico de um micro jig: o que a aparência mostra e o que não prova"
 resumo: "Um desenho técnico de micro jig mostra contorno, distribuição visível de volume e ferragens, mas não revela a densidade interna por si só. A ilustração de uma trajetória de pesca deve ser representada separadamente da ficha geométrica e identificada como esquema ou observação aferida."
 revisado: 2026-11-17
+categoria: micro-jig
 ordem: 7
 jigs:
   - palms/slow-blatt-cast-oval

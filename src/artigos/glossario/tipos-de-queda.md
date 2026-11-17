@@ -2,6 +2,7 @@
 titulo: "Tipos de queda: horizontal, flutter, slide e gangorra"
 resumo: "A queda é a fase em que o jig desce na coluna de água após o lançamento, a pausa ou o jerk. Horizontal, oscilante/flutter, slide e gangorra são rótulos descritivos úteis, mas podem se sobrepor e não formam uma taxonomia universal medível."
 revisado: 2026-11-17
+categoria: queda
 jigs:
   - jackall/bigbacker-fit-jig
   - evergreen/caprice-neo

@@ -2,6 +2,7 @@
 titulo: "Queda em gangorra, flutter e slide: nomes, posturas e o que comprovar"
 resumo: "Expressões como *gangorra* (seesaw fall), *flutter*, *slide* e *horizontal fall* descrevem aspectos diferentes da queda de um jig. Algumas se referem à orientação do corpo, outras ao movimento lateral ou à oscilação, e podem ocorrer simultaneamente."
 revisado: 2026-11-17
+categoria: queda
 ordem: 8
 jigs:
   - jackall/bigbacker-fit-jig

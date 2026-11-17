@@ -2,6 +2,7 @@
 titulo: "Micro jigs no Light Shore Jigging: formatos, pesos e como escolher"
 resumo: "Micro jig é um metal jig de massa e silhueta reduzidas, pensado para apresentações delicadas e pequenos peixes-forrageiros. Não existe um limite de gramas universalmente adotado por todos os fabricantes para o nome *micro jig*."
 revisado: 2026-11-17
+categoria: micro-jig
 ordem: 2
 jigs:
   - palms/bitarts-miniature-dax

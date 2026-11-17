@@ -2,6 +2,7 @@
 titulo: "ワンピッチジャーク e meio passo (half pitch)"
 resumo: "ワンピッチジャーク (one-pitch jerk) é uma cadência em que cada sacudida da vara acompanha aproximadamente uma volta da manivela. Half pitch ou meio passo reduz a recuperação para cerca de meia volta por sacudida, mudando a progressão vertical da apresentação."
 revisado: 2026-11-17
+categoria: tecnica
 marcas:
   - jackall
   - daiwa

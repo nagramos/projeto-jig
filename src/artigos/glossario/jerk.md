@@ -2,6 +2,7 @@
 titulo: "Jerk — o impulso da vara"
 resumo: "Jerk é o impulso dirigido à linha e ao jig pelo movimento da vara, normalmente coordenado com o recolhimento. A palavra descreve um comando, não uma trajetória subaquática obrigatória."
 revisado: 2026-11-17
+categoria: tecnica
 jigs:
   - evergreen/caprice-neo
 marcas:

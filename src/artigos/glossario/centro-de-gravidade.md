@@ -2,6 +2,7 @@
 titulo: "Centro de gravidade: frente, centro e traseiro"
 resumo: "O centro de gravidade é a região onde se concentra a resultante do peso de um jig. Sua posição à frente, ao meio ou atrás participa da resposta a arremessos, puxadas e quedas, mas não determina isoladamente a trajetória subaquática."
 revisado: 2026-11-17
+categoria: queda
 jigs:
   - jackall/bigbacker
   - daiwa/samurai-jig-r-slow-fall

@@ -2,6 +2,7 @@
 titulo: "Assist hook e posição do anzol"
 resumo: "Assist hook é o anzol conectado ao jig por um cordão curto ou sistema flexível, geralmente no olhal da frente ou da traseira. Seu tamanho, número, posição e comprimento podem influenciar fisgada, enroscos e movimento do artificial."
 revisado: 2026-11-17
+categoria: equipamento
 jigs:
   - palms/slow-blatt-cast-long
   - daiwa/gekkabijin-prisoner

@@ -2,6 +2,7 @@
 titulo: "ただ巻き — recolhimento contínuo"
 resumo: "ただ巻き (tada-maki) significa recolher a linha sem acrescentar jerks deliberados com a vara. Não quer dizer que o jig fique imóvel: o corpo e os acessórios podem nadar, vibrar ou girar sob a tração da linha."
 revisado: 2026-11-17
+categoria: tecnica
 jigs:
   - palms/dax-swim
 marcas:

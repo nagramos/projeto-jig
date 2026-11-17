@@ -2,6 +2,7 @@
 titulo: "平打ち / ヒラ打ち — rolagem lateral e flash"
 resumo: "平打ち ou ヒラ打ち (hira-uchi) designa, no uso japonês de iscas, uma mudança lateral/rolagem que expõe a face ou flanco e produz brilho, muitas vezes de modo irregular. No jigging, o termo aparece tanto para movimentos após jerk quanto para certas oscilações durante a queda; não é sinônimo obrigatório de queda horizontal."
 revisado: 2026-11-17
+categoria: queda
 marcas:
   - major-craft
   - megabass

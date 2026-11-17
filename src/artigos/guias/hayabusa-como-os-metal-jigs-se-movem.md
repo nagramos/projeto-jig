@@ -2,6 +2,7 @@
 titulo: "Os metal jigs se movem de modos diferentes? Uma classificação simples (Hayabusa HEAT)"
 resumo: "Tradução do artigo da Hayabusa HEAT que observa, em vídeo subaquático, cinco jigs Jack Eye e os agrupa em três tipos de ação: atração agressiva, queda natural e recolhimento simples."
 revisado: 2026-11-17
+categoria: tecnica
 ordem: 4
 marcas:
   - hayabusa

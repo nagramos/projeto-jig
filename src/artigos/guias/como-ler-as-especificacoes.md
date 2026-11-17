@@ -2,6 +2,7 @@
 titulo: "Como ler as especificações de um metal jig"
 resumo: "Peso, 号, comprimento, centro de gravidade, formato, queda, assist, material e vara: como ler cada número da ficha de um metal jig sem tirar conclusões que a ficha não permite."
 revisado: 2026-11-17
+categoria: equipamento
 ordem: 1
 relacionados:
   - gramas-e-go

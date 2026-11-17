@@ -5,20 +5,27 @@ import { jigs, fabricante } from './dados.js';
 const arqGlossario = import.meta.glob('../artigos-gerado/glossario/*.md', { eager: true });
 const arqGuias = import.meta.glob('../artigos-gerado/guias/*.md', { eager: true });
 
-const CAMPOS = ['titulo', 'resumo', 'revisado'];
+const CAMPOS = ['titulo', 'resumo', 'revisado', 'categoria'];
+
+/** Categorias dos filtros (id → rótulo). Para criar uma nova, acrescente aqui e em public/admin/config.yml. */
+export const CATEGORIAS = {
+  tecnica: 'Técnica', equipamento: 'Equipamento', queda: 'Queda', material: 'Material',
+  'micro-jig': 'Micro jig', testes: 'Testes', video: 'Vídeo',
+};
 
 function carregar(arquivos, tipo) {
   const itens = Object.entries(arquivos).map(([caminho, m]) => {
     const slug = caminho.split('/').pop().replace(/\.md$/, '');
     const f = m.frontmatter || {};
     for (const c of CAMPOS) if (!f[c]) throw new Error(`Artigo ${tipo}/${slug}: falta o campo "${c}" no cabeçalho.`);
+    if (!CATEGORIAS[f.categoria]) throw new Error(`Artigo ${tipo}/${slug}: categoria inválida "${f.categoria}". Use: ${Object.keys(CATEGORIAS).join(', ')}.`);
     const marcas = (f.marcas || []).map(id => fabricante(id) || (() => { throw new Error(`Artigo ${tipo}/${slug}: marca não encontrada: ${id}`); })());
     const jigsCitados = (f.jigs || []).map(ref => {
       const [fab, s] = String(ref).split('/');
       return jigs.find(j => j.manufacturer === fab && j.slug === s) || (() => { throw new Error(`Artigo ${tipo}/${slug}: jig não encontrado: ${ref}`); })();
     });
     return {
-      slug, tipo,
+      slug, tipo, categoria: f.categoria,
       titulo: f.titulo, termo: f.termo || '', resumo: f.resumo, revisado: f.revisado instanceof Date ? f.revisado.toISOString().slice(0, 10) : String(f.revisado).slice(0, 10),
       ordem: f.ordem ?? 999, fontes: f.fontes || [], relacionados: f.relacionados || [],
       marcas, jigs: jigsCitados, Content: m.Content,

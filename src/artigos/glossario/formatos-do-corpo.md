@@ -2,6 +2,7 @@
 titulo: "Formato do corpo: achatado, intermediário e fino-longo"
 resumo: "O formato é a geometria externa do jig — largura, espessura, comprimento e assimetria. Para fins didáticos, podemos organizar os corpos em achatado, intermediário e fino-longo, sem tratar essas classes como norma industrial."
 revisado: 2026-11-17
+categoria: queda
 jigs:
   - evergreen/caprice-neo
   - daiwa/samurai-jig-r-slow-fall

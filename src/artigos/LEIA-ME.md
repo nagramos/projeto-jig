@@ -15,6 +15,7 @@ titulo: "Centro de gravidade"          # obrigatório
 termo: "号 (gō)"                        # opcional: termo original, aparece abaixo do título
 resumo: "Duas frases que definem o termo."   # obrigatório; vira a abertura e a descrição do Google
 revisado: 2026-11-17                    # obrigatório: data da última revisão
+categoria: queda                        # obrigatório: tecnica, equipamento, queda, material, micro-jig, testes ou video (filtro da lista)
 ordem: 1                                # só nos guias: posição na lista
 jigs:                                   # opcional: jigs citados (fabricante/modelo, como no endereço do site)
   - megabass/metal-x-wavingrider

@@ -2,6 +2,7 @@
 titulo: "Jerk e queda: lift & fall"
 resumo: "Lift & fall é uma sequência em que o jig é levantado por ação da vara ou recolhimento e depois recebe tempo para descer. A fase de subida é um comando do pescador; a resposta na queda depende do desenho do jig e da tensão da linha."
 revisado: 2026-11-17
+categoria: tecnica
 marcas:
   - jackall
   - major-craft

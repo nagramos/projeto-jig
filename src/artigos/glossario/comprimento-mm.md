@@ -2,6 +2,7 @@
 titulo: "Comprimento do metal jig (mm)"
 resumo: "O comprimento em milímetros informa a extensão nominal do corpo do jig e ajuda a comparar sua silhueta. Essa medida não diz, sozinha, quanto o jig pesa, como afunda ou como deve ser trabalhado."
 revisado: 2026-11-17
+categoria: equipamento
 jigs:
   - palms/dax-swim
   - daiwa/amber-jig

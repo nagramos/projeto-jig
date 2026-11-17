@@ -2,6 +2,7 @@
 titulo: "Slow jig e slow pitch jigging"
 resumo: "Slow jig é uma designação comercial e técnica associada a apresentações que exploram a subida controlada e a queda do metal jig. Slow pitch jigging é um método de animação com impulsos e intervalos que priorizam o comportamento entre movimentos, não apenas “recolher lentamente”."
 revisado: 2026-11-17
+categoria: tecnica
 jigs:
   - evergreen/caprice-neo
   - major-craft/jigpara-vertical-long-slow

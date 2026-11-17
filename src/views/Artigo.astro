@@ -1,0 +1,100 @@
+---
+import Base from '../layouts/Base.astro';
+import JigCard from '../components/JigCard.astro';
+import { urlArtigo, achar, CATEGORIAS } from '../lib/artigos.js';
+import { urlFab } from '../lib/dados.js';
+// Página de um artigo (verbete do glossário ou guia). Texto só em português.
+const { artigo: a } = Astro.props;
+const ehGlossario = a.tipo === 'glossario';
+const secao = ehGlossario ? 'Glossário' : 'Guias';
+const url = urlArtigo(a);
+const Corpo = a.Content;
+const rel = a.relacionados.map(achar).filter(Boolean);
+const relGuias = rel.filter(r => r.tipo === 'guias');
+const relTermos = rel.filter(r => r.tipo === 'glossario');
+const data = new Date(a.revisado + 'T12:00:00').toLocaleDateString('pt-BR');
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+const ld = [
+  ehGlossario
+    ? { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: a.titulo, description: a.resumo, url: 'https://jigpedia.com' + url,
+        inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'Glossário do metal jig', url: 'https://jigpedia.com/aprenda/glossario/' } }
+    : { '@context': 'https://schema.org', '@type': 'Article', headline: a.titulo, description: a.resumo, inLanguage: 'pt-BR', dateModified: a.revisado,
+        mainEntityOfPage: 'https://jigpedia.com' + url, publisher: { '@type': 'Organization', name: 'Jigpedia', url: 'https://jigpedia.com' } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://jigpedia.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Aprenda', item: 'https://jigpedia.com/aprenda/' },
+    { '@type': 'ListItem', position: 3, name: secao, item: `https://jigpedia.com/aprenda/${a.tipo}/` },
+    { '@type': 'ListItem', position: 4, name: a.titulo, item: 'https://jigpedia.com' + url }] },
+];
+---
+<Base title={a.titulo} description={a.resumo} imagem={a.capa?.og} ativo={ehGlossario ? 'aprenda-glossario' : 'aprenda-guias'} jsonLd={ld} tipo="article">
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href="/">Início</a> › <a href="/aprenda/">Aprenda</a> › <a href={`/aprenda/${a.tipo}/`}>{secao}</a> › {a.titulo}</div>
+    <h1>{a.titulo}</h1>
+    {a.termo && <p class="art-termo-cab">{a.termo}</p>}
+  </div>
+  <main class="wrap pag-artigo">
+    <article class="art-corpo">
+      <p class="art-meta"><a class="art-tag" href={`/aprenda/${a.tipo}/`}>{CATEGORIAS[a.categoria]}</a></p>
+      {a.capa && (
+        <figure class="art-capa">
+          <img src={a.capa.src} alt={a.capa.alt} width="1600" height="900" fetchpriority="high" decoding="async">
+          {a.capa.legenda && <figcaption>{a.capa.legenda}</figcaption>}
+        </figure>)}
+      <p class="art-lead">{a.resumo}</p>
+      <details class="art-toc" id="art-toc" hidden><summary>Neste artigo</summary><ol></ol></details>
+      <div class="art-texto" id="art-texto"><Corpo /></div>
+
+      {a.marcas.length > 0 && (
+        <section class="art-bloco" aria-labelledby="t-marcas">
+          <h2 id="t-marcas">Marcas citadas</h2>
+          <p class="art-chips">{a.marcas.map(f => <a href={urlFab(f)}>{f.name}</a>)}</p>
+        </section>)}
+
+      {a.jigs.length > 0 && (
+        <section class="art-bloco" aria-labelledby="t-jigs">
+          <h2 id="t-jigs">Jigs citados</h2>
+          <div class="grid-jigs">{a.jigs.map(j => <JigCard jig={j} />)}</div>
+        </section>)}
+
+      {relGuias.length > 0 && (
+        <section class="art-bloco" aria-labelledby="t-rel-g">
+          <h2 id="t-rel-g">{ehGlossario ? 'Aprofunde nos guias' : 'Guias relacionados'}</h2>
+          <ul class="art-rel">{relGuias.map(r => <li><a href={urlArtigo(r)}>{r.titulo}</a></li>)}</ul>
+        </section>)}
+
+      {relTermos.length > 0 && (
+        <section class="art-bloco" aria-labelledby="t-rel-t">
+          <h2 id="t-rel-t">{ehGlossario ? 'Termos relacionados' : 'Termos do glossário'}</h2>
+          <ul class="art-rel">{relTermos.map(r => <li><a href={urlArtigo(r)}>{r.titulo}</a></li>)}</ul>
+        </section>)}
+
+      {a.fontes.length > 0 && (
+        <section class="art-bloco" aria-labelledby="t-fontes">
+          <h2 id="t-fontes">Fontes</h2>
+          <ul class="art-fontes">{a.fontes.map(f => <li><a href={f.url} target="_blank" rel="noopener">{f.rotulo || host(f.url)}</a> <small>{host(f.url)}</small></li>)}</ul>
+        </section>)}
+
+      <p class="art-rev">Revisado em {data}. Trajetórias e esquemas deste site são ilustrações, não medições de um modelo.</p>
+    </article>
+  </main>
+  <script is:inline>
+    (function () {
+      var toc = document.getElementById('art-toc'), box = document.getElementById('art-texto');
+      if (!toc || !box) return;
+      var hs = [].slice.call(box.querySelectorAll('h2, h3'));
+      if (hs.filter(function (h) { return h.tagName === 'H2'; }).length < 3) return;
+      var ol = toc.querySelector('ol'), sub = null, usados = {};
+      hs.forEach(function (h, i) {
+        if (!h.id) { var s = 'sec-' + (i + 1); while (usados[s]) s += '-x'; h.id = s; }
+        usados[h.id] = 1;
+        var li = document.createElement('li'), a = document.createElement('a');
+        a.href = '#' + h.id; a.textContent = h.textContent; li.appendChild(a);
+        if (h.tagName === 'H2') { ol.appendChild(li); sub = null; }
+        else { if (!sub) { sub = document.createElement('ol'); (ol.lastElementChild || ol).appendChild(sub); } sub.appendChild(li); }
+      });
+      toc.hidden = false;
+      toc.addEventListener('click', function (e) { if (e.target.tagName === 'A') toc.open = false; });
+    })();
+  </script>
+</Base>

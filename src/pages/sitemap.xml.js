@@ -1,6 +1,7 @@
 // Mapa do site para os buscadores: todas as páginas em português e em inglês, com os endereços alternativos (hreflang).
 import { jigs, fabricantes, urlJig, urlFab, atualizadoEm, noticias } from '../lib/dados.js';
 import { SITE, rota } from '../lib/i18n.js';
+import { glossario, guias, urlArtigo } from '../lib/artigos.js';
 
 const dia = ms => new Date(ms || Date.now()).toISOString().slice(0, 10);
 const hoje = dia();
@@ -13,6 +14,8 @@ export function GET() {
   comPar('/ultimos/', ultimoJig);
   comPar('/noticias/', noticias[0]?.data || hoje);
   itens.push({ pt: '/aprenda/', lastmod: hoje }); // a página Aprenda existe só em português
+  itens.push({ pt: '/aprenda/glossario/', lastmod: hoje }, { pt: '/aprenda/guias/', lastmod: hoje });
+  for (const a of [...glossario, ...guias]) itens.push({ pt: urlArtigo(a), lastmod: a.revisado });
   for (const f of fabricantes) itens.push({ pt: urlFab(f), en: urlFab(f, 'en'), lastmod: dia(Math.max(0, ...f.jigs.map(atualizadoEm))) });
   for (const j of jigs) itens.push({ pt: urlJig(j), en: urlJig(j, 'en'), lastmod: dia(atualizadoEm(j)) });
 

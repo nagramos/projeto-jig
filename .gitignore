@@ -16,3 +16,6 @@ desktop.ini
 
 # Arquivos temporários do Wrangler (Cloudflare)
 .wrangler/
+
+# Cópia dos artigos já convertida (gerada por ferramentas/preparar-artigos.js)
+src/artigos-gerado/

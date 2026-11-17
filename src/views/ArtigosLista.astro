@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import { glossario, guias, urlArtigo, CATEGORIAS } from '../lib/artigos.js';
+// Lista do glossário (índice A–Z) ou dos guias. Texto só em português, como a página Aprenda.
+const { tipo } = Astro.props; // 'glossario' | 'guias'
+const ehGlossario = tipo === 'glossario';
+const itens = ehGlossario ? glossario : guias;
+const titulo = ehGlossario ? 'Glossário do metal jig' : 'Guias do metal jig';
+const desc = ehGlossario
+  ? 'Glossário de metal jig: peso, 号, centro de gravidade, tipos de queda, assist e técnicas, explicados termo a termo.'
+  : 'Guias sobre metal jig: como ler as especificações, escolher o tipo de jig e usar cada técnica.';
+const cats = Object.entries(CATEGORIAS).filter(([id]) => itens.some(a => a.categoria === id));
+---
+<Base title={titulo} description={desc} ativo={ehGlossario ? 'aprenda-glossario' : 'aprenda-guias'}
+  jsonLd={[{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://jigpedia.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Aprenda', item: 'https://jigpedia.com/aprenda/' },
+    { '@type': 'ListItem', position: 3, name: titulo, item: `https://jigpedia.com/aprenda/${tipo}/` }] }]}>
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href="/">Início</a> › <a href="/aprenda/">Aprenda</a> › {ehGlossario ? 'Glossário' : 'Guias'}</div>
+    <h1>{titulo}</h1>
+    <p>{desc}</p>
+  </div>
+  <main class="wrap art-lista">
+    {itens.length === 0 && <p class="muted">Em breve.</p>}
+    {itens.length > 0 && (
+      <div class="art-filtros">
+        <label class="art-busca">
+          <span class="sr-only">Buscar {ehGlossario ? 'no glossário' : 'nos guias'}</span>
+          <input type="search" id="art-q" placeholder={ehGlossario ? 'Buscar termo…' : 'Buscar guia…'} autocomplete="off" enterkeyhint="search">
+        </label>
+        <div class="art-chips-h" role="group" aria-label="Filtrar por categoria">
+          <button type="button" class="on" data-cat="">Todos</button>
+          {cats.map(([id, nome]) => <button type="button" data-cat={id}>{nome}</button>)}
+        </div>
+        <p class="art-cont" id="art-cont" aria-live="polite">{itens.length} {ehGlossario ? 'termos' : 'guias'}</p>
+      </div>
+      <ul class="art-cards" id="art-cards">
+        {itens.map(a => (
+          <li data-cat={a.categoria} data-q={[a.titulo, a.termo, a.resumo].join(' ')}>
+            <a href={urlArtigo(a)}>
+              {a.capa && <img class="art-cartao-img" src={a.capa.sm} alt="" width="640" height="360" loading="lazy" decoding="async">}
+              <span class="art-tag">{CATEGORIAS[a.categoria]}</span>
+              <b>{a.titulo}</b>
+              {a.termo && <span class="art-termo">{a.termo}</span>}
+              <small>{a.resumo}</small>
+            </a>
+          </li>))}
+      </ul>
+      <p class="muted" id="art-vazio" hidden>Nada encontrado. Tente outra palavra ou limpe o filtro.</p>
+    )}
+  </main>
+  <script is:inline>
+    (function () {
+      var q = document.getElementById('art-q'); if (!q) return;
+      var itens = [].slice.call(document.querySelectorAll('#art-cards li'));
+      var botoes = [].slice.call(document.querySelectorAll('.art-chips-h button'));
+      var cont = document.getElementById('art-cont'), vazio = document.getElementById('art-vazio');
+      var cat = '';
+      var norm = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+      itens.forEach(function (li) { li.dataset.n = norm(li.dataset.q); });
+      function filtra() {
+        var termos = norm(q.value).split(/\s+/).filter(Boolean), n = 0;
+        itens.forEach(function (li) {
+          var ok = (!cat || li.dataset.cat === cat) && termos.every(function (t) { return li.dataset.n.indexOf(t) > -1; });
+          li.hidden = !ok; if (ok) n++;
+        });
+        cont.textContent = n + (n === 1 ? ' resultado' : ' resultados');
+        vazio.hidden = n > 0;
+      }
+      q.addEventListener('input', filtra);
+      botoes.forEach(function (b) {
+        b.addEventListener('click', function () {
+          cat = b.dataset.cat;
+          botoes.forEach(function (x) { x.classList.toggle('on', x === b); });
+          filtra();
+        });
+      });
+    })();
+  </script>
+</Base>

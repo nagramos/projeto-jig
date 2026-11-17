@@ -8,6 +8,9 @@ marcas:
 jigs:
   - hayabusa/jack-eye-ace
   - hayabusa/jack-eye-makimaki
+  - hayabusa/jack-eye-shot
+  - hayabusa/jack-eye-finder
+  - hayabusa/jack-eye-grocky
 relacionados:
   - jerk
   - one-pitch-e-meio-passo

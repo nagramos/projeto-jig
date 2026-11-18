@@ -6,7 +6,7 @@
   --e1:4px; --e2:8px; --e3:12px; --e4:16px; --e5:24px; --e6:32px; --e7:48px;
   --secao-y:clamp(40px,5.5vw,72px);
   --r-sm:10px; --r-md:14px; --r-lg:16px;
-  --sombra-cartao:0 8px 26px rgba(15,31,61,.055);
+  --sombra-cartao:0 8px 26px rgba(15,31,61,.055); --sombra-hover:0 14px 30px -18px rgba(15,31,61,.45);
   --alvo:44px; --foco:#f6a463;
   --paper:#edf0f3; --paper-2:#dde2e9; --white:#ffffff;
   --ink:#121722; --muted:#5f6b80; --shu:#d4432a; --shu-soft:#f6e1dc; --line:#d5dbe4;
@@ -841,5 +841,24 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .action .sh{border-bottom-color:rgba(241,236,225,.22)}
 .action .sh-rot,.action .sh-mais{color:var(--sea)}
 .action .sh h2{color:#fff}
-.sh-mais:focus-visible,.sh+*:focus-visible{outline:3px solid var(--foco);outline-offset:3px}
 @media (max-width:600px){.sh{margin-bottom:var(--e4)}}
+
+/* ---------- família de cartões, botões e foco (redesenho da home, etapa 2) ----------
+   Um só molde: borda fina, raio, sombra mínima e hover que não desloca o cartão. */
+.tile,.dc,.noti-card,.col-faixa{border:1px solid var(--line);box-shadow:var(--sombra-cartao);transition:border-color .15s,box-shadow .15s}
+.dc,.noti-card,.col-faixa{border-radius:var(--r-lg)}
+.tile{border-radius:var(--r-md)}
+.brand:hover .tile,.dc:hover,.noti-card:hover,.col-faixa:hover{transform:none;border-color:var(--indigo);box-shadow:var(--sombra-hover)}
+.vbloco .video,.vbloco .dia-capa{border-radius:var(--r-md)}
+.dc-mini span{border-radius:var(--r-sm)}
+/* botões: mesma altura (alvo de toque de 44 px), mesmo hover */
+.btn{min-height:var(--alvo);padding:0 20px;justify-content:center;line-height:1;transition:background .15s,border-color .15s}
+.btn:hover{background:#b9371f}
+.btn.indigo:hover{background:var(--indigo-2)}
+.btn.ghost:hover{background:transparent;border-color:var(--indigo)}
+.chip-p{min-height:var(--alvo)}
+/* links de "ver mais": mesmo peso e tamanho em todas as seções (→ página do site, ↗ site de fora) */
+.vbloco .more{font-size:13px}
+/* foco visível: índigo sobre claro, laranja sobre azul-escuro */
+:where(a,button,input,select,summary,[tabindex]):focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
+.action :focus-visible,header.top :focus-visible,.painel :focus-visible,footer.site :focus-visible{outline-color:var(--foco)}

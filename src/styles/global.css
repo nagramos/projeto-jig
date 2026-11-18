@@ -323,7 +323,7 @@ footer.site .ig:hover{color:var(--indigo)}
 .mini .ja{font-size:12px;color:var(--muted)}
 
 /* 5. vídeos: dois blocos lado a lado (linha rolável em telas muito estreitas) */
-.action{background-color:#0b1530;background-image:linear-gradient(rgba(10,20,48,.82),rgba(10,20,48,.82)),url(/images/ondas-cabecalho.webp);background-size:cover;background-position:center;color:#f1ece1;padding:26px 0 30px}
+.action{background-color:#0b1530;background-image:linear-gradient(rgba(10,20,48,.82),rgba(10,20,48,.82)),url(/images/ondas-cabecalho.webp);background-size:cover;background-position:center;color:#f1ece1;padding:26px 0 26px}
 .vrow{gap:12px}
 .vbloco{flex:0 0 min(340px,82%);min-width:0;scroll-snap-align:start}
 .vbloco .vh{margin-bottom:10px}
@@ -357,7 +357,7 @@ footer.site .ig:hover{color:var(--indigo)}
   #brands .brand.all .wm small{font-size:13px}
   .dest-row>*{flex-basis:210px}
   .destaque .sec-head h2{font-size:30px}
-  .action{padding:48px 0 52px}
+  .action{padding:48px 0 48px}
   .vbloco{flex-basis:380px}
   .vbloco h3{font-size:22px}
   .vtitulo{font-size:15px}
@@ -824,31 +824,16 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .art-capa figcaption{margin-top:6px;font-size:13px;color:var(--muted)}
 .art-cartao-img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;border:1px solid var(--line);background:#f6fafb}
 
-/* ---------- home: faixa Aprenda (vídeos) e faixa Glossário e Guias (termo e guia do dia) ---------- */
+/* ---------- home: faixa Aprenda (vídeos, termo e guia do dia) ---------- */
 .action .sec-head{border-bottom-color:rgba(241,236,225,.22);margin-bottom:18px}
 .action .sec-head h2{margin:0;display:flex;align-items:center;gap:10px;font-size:28px;letter-spacing:0;text-transform:none;color:#fff}
 .action .sec-head .k{display:grid;place-items:center;min-width:34px;height:28px;background:var(--shu);color:#fff;font-size:16px;font-weight:700;border-radius:4px 8px 4px 8px;transform:rotate(-2deg)}
 .action .sec-head .more{color:var(--sea);white-space:nowrap}
-.action .vrow{padding-bottom:6px}
+.action .vrow{padding-bottom:0}
 /* linhas que rolam para o lado: só deixam o gesto horizontal com elas; o vertical vai sempre para a página */
 .rolavel{overflow-y:hidden;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
-/* faixa Guias e Glossário: cores num lugar só (trocar aqui muda a faixa inteira) */
-.action-dia{--dia-bg:#efe6d2;--dia-fg:var(--ink);--dia-muted:#5b5547;--dia-card:#fff;--dia-borda:#d9cfb8;--dia-link:var(--shu);background:var(--dia-bg);color:var(--dia-fg);padding:34px 0 38px}
-.action-dia .sec-head{border-bottom-color:var(--dia-borda);margin-bottom:20px;padding-bottom:12px}
-.action-dia .sec-head h2{margin:0;font-size:28px;letter-spacing:0;text-transform:none;color:var(--dia-fg)}
-.dia-row{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
-.dia-bloco{min-width:0;display:flex;flex-direction:column;gap:10px}
-.dia-cab{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
-.dia-bloco h3{margin:0;font-size:17px;line-height:1.25;letter-spacing:0;color:var(--dia-fg)}
-.dia-cartao{display:flex;border-radius:12px;overflow:hidden;background:var(--dia-card);border:1px solid var(--dia-borda);color:var(--dia-fg);text-decoration:none;min-height:132px;transition:transform .15s,box-shadow .15s}
-.dia-cartao:hover{transform:translateY(-2px);box-shadow:0 14px 28px -18px rgba(15,31,61,.5)}
-.dia-capa{flex:0 0 38%;background:linear-gradient(135deg,#1b3f73,#2b7a8a) center/cover no-repeat}
-.dia-corpo{display:flex;flex-direction:column;gap:5px;padding:12px 14px;min-width:0}
-.dia-tit{font-size:16px;line-height:1.3}
-.dia-res{font-size:13px;line-height:1.45;color:var(--dia-muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.dia-ler{margin-top:auto;font-size:13px;font-weight:600;color:var(--dia-link)}
-.dia-mais{font-weight:600;white-space:nowrap;font-size:14px;color:var(--dia-link);text-decoration:none}
-.dia-mais i{font-style:normal;display:inline-block;transition:transform .15s}
-.dia-mais:hover i{transform:translate(2px,-2px)}
-@media (min-width:760px){.dia-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.dia-cartao{min-height:160px}.dia-bloco h3{font-size:22px}}
-@media (max-width:600px){.action .sec-head h2,.action-dia .sec-head h2{font-size:23px}}
+/* linha Termo do dia / Guia do dia: mesmo molde dos vídeos (capa 16:9, título e resumo em uma linha), separada por um fio fino */
+.action .dia-row{margin-top:22px;padding-top:20px;border-top:1px solid rgba(241,236,225,.18)}
+.dia-cartao{display:block;color:inherit;text-decoration:none}
+.dia-capa{display:block;border-radius:12px;background:linear-gradient(135deg,#1b3f73,#2b7a8a) center/cover no-repeat}
+.dia-cartao:hover .dia-tit{text-decoration:underline}

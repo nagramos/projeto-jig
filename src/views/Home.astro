@@ -151,12 +151,11 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
         <div class="dia-row">
           {cartoesDia.map(({ chave, titulo, a, ler, mais, rotuloMais }) => (
             <div class="dia-bloco" data-dia={chave}>
-              <h3>{titulo}</h3>
+              <div class="dia-cab"><h3>{titulo}</h3><a class="dia-mais" href={mais}>{rotuloMais} <i aria-hidden="true">↗</i></a></div>
               <a class="dia-cartao" href={a.url}>
                 <span class="dia-capa" style={a.capa ? `background-image:url(${a.capa})` : ''} aria-hidden="true"></span>
                 <span class="dia-corpo"><b class="dia-tit">{a.titulo}</b><span class="dia-res">{a.resumo}</span><span class="dia-ler">{ler} →</span></span>
               </a>
-              <a class="dia-mais" href={mais}>{rotuloMais} <i aria-hidden="true">↗</i></a>
             </div>
           ))}
         </div>

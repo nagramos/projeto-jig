@@ -38,6 +38,20 @@ Confiança: A = fabricante/oficial, B = portal especializado, C = loja/texto de 
 | Megabass Wavingrider | Vem de fábrica com assist na frente e triplo atrás (dado do fabricante). | A | trecho |
 
 ## Como usar
+| https://tsurihack.com/2107 · https://tsurihack.com/6312 | Ações básicas: ワンピッチジャーク, recolhimento, jerk e queda, stop & go. | B |
+| https://www.honda.co.jp/fishing/enjoy/season/season-202205/step-2/ | Fluxo básico de pesca: bater no fundo, jerk e queda. | A/B |
+| https://fish.shimano.com/ja-JP/content/fishingstyle/article/2022/221025/index.html | Artigo de pescador profissional (light jigging). | A |
+| https://fish.shimano.com/en-US/news/news-listing/jig-selection-benny-ortiz.html | Escolha de jig (EN). | A |
+| https://anglers-secrets.com/close-look-on-jig-movements/ | Movimentos do jig (EN). | C |
+
+## WEBマガジン HEAT (heat-hayabusa.com), adicionado em 18/11/2026
+Revista online em japonês (provável ligação com a Hayabusa, não confirmado). Leitura para o glossário (perene, fora do feed semanal):
+| https://heat-hayabusa.com/2025/12/04/shore-jigging-howto/ | "O que é shore jigging": introdução. | B |
+| https://heat-hayabusa.com/2026/07/27/banpaku-18/ | Micro metal jig de chumbo contra liga de estanho: diferenças e uso. | B |
+| https://heat-hayabusa.com/2026/03/19/fishing-hook-basics/ | Nome das partes do anzol e noções básicas (verbete assist/anzol). | B |
+| https://heat-hayabusa.com/2026/06/02/fishfriends-53/ | Blade jigging de サワラ (Seto). | B |
+Antes de usar: ler a matéria inteira; pode haver conteúdo promocional de produto.
+
 | https://tsurihack.com/3703 · /7923 | **ワンピッチジャーク**: 1 giro de manivela por jerk; o jig desliza para os lados e sobe; a pausa entre jerks é o momento da mordida. **Meio passo**: meio giro, deslize lateral parecido, sobe metade e cai mais. | B | trecho |
 | https://tsurihack.com/10111 | **ただ巻き**: lançar, tocar o fundo e só recolher; cuidar da faixa de profundidade (surf, linguado: até ~1 m do fundo), ajustada pela velocidade ou pelo peso. **Stop & go**: parar a cada ~5–7 giros e voltar ao fundo. | B | trecho |
 | https://tsurihack.com/2107 · /6312 | Ações básicas (mesmo conjunto). | B | não aberta |

@@ -96,6 +96,22 @@
       "fotos": true
     },
     {
+      "id": "heat-hayabusa",
+      "nome": "WEBマガジン HEAT",
+      "tipo": "rss",
+      "feeds": [
+        "https://heat-hayabusa.com/story/fishing-how-to/feed/",
+        "https://heat-hayabusa.com/story/fishknowledge/feed/"
+      ],
+      "site": "https://heat-hayabusa.com/",
+      "idioma": "ja",
+      "linha": "auto",
+      "formato": "artigo",
+      "forcar": false,
+      "obs": "Revista online (provavelmente da Hayabusa, fabricante de anzóis; não confirmado). Pesca em geral, então o filtro por palavra-chave é essencial. Feeds de categoria com 10 itens cada; robots libera leitura. Matéria de produto Hayabusa é conteúdo de fabricante.",
+      "fotos": true
+    },
+    {
       "id": "fab-daiwa",
       "nome": "DAIWA",
       "tipo": "site",

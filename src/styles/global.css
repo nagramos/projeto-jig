@@ -880,3 +880,21 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
   .hero .txt>.hero-busca{position:absolute;z-index:2;left:16px;right:16px;bottom:18px;width:auto;max-width:none;margin:0}
 }
 @media (min-width:561px) and (max-width:860px){.hero .txt>.hero-busca{left:20px;right:20px}}
+
+/* ---------- faixa Aprenda no computador, rodapé no celular (redesenho da home, etapa 4) ----------
+   Computador: as duas linhas (vídeos e termo/guia do dia) ficam lado a lado, separadas por um fio vertical, sem sobrar espaço vazio. */
+@media (min-width:1000px){
+  .aprenda-grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--e6)}
+  .aprenda-grade .vrow{overflow:visible;gap:var(--e5)}
+  .aprenda-grade .vbloco{flex:1 1 0}
+  .action .aprenda-grade .dia-row{margin-top:0;padding-top:0;border-top:0;border-left:1px solid rgba(241,236,225,.18);padding-left:var(--e6)}
+}
+/* rodapé no celular: marca e Instagram na primeira linha; data e crédito embaixo, separados por um fio */
+@media (max-width:860px){
+  footer.site .wrap{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0}
+  footer.site .wrap>span{grid-column:1/-1;font-size:13px;line-height:1.5}
+  footer.site .wrap>span:first-of-type{margin-top:var(--e4);padding-top:var(--e3);border-top:1px solid rgba(255,255,255,.12)}
+  footer.site .ig{min-width:var(--alvo);min-height:var(--alvo);justify-content:center}
+}
+/* tablet (861 a 1060 px): o campo de busca do cabeçalho encolhe para o botão de idioma não passar da tela */
+@media (min-width:861px) and (max-width:1060px){nav.main .search{min-width:140px}nav.main .grupos{gap:0}}

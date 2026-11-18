@@ -134,35 +134,37 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
   <section class="action" id="videos" aria-labelledby="aprenda-titulo">
     <div class="wrap">
       <SecaoCab rotulo={t('Conhecimento')} titulo={t('Aprenda')} href="/aprenda/" link={t('Começar a aprender')} id="aprenda-titulo" />
+      <div class="aprenda-grade">
       <div class="vrow rolavel">
-        {blocosVideo.map(({ chave, titulo, v, mais, rotulo }) => (
-          <div class="vbloco" data-rodizio={chave}>
-            <div class="vh"><h3>{titulo}</h3>{mais && <a class="more" href={mais}>{rotulo} →</a>}</div>
-            {v
-              ? <>
-                  <div class="video"><button class="facade" type="button" data-id={v.youtubeId} aria-label={t('Assistir: {t}', { t: v.titulo })}>
-                    <img src={`https://i.ytimg.com/vi/${v.youtubeId}/mqdefault.jpg`} alt="" loading="lazy" onerror="this.remove()"><span class="play"></span></button></div>
-                  <p class="vtitulo">{v.titulo}</p>
-                  <span class="vcanal">{v.canal}</span>
-                </>
-              : <div class="vvazio">{t('Em breve')}</div>}
-          </div>
-        ))}
-      </div>
-      {cartoesDia.length > 0 && (
-        <div class="vrow rolavel dia-row">
-          {cartoesDia.map(({ chave, titulo, a, mais, rotuloMais }) => (
-            <div class="vbloco" data-dia={chave}>
-              <div class="vh"><h3>{titulo}</h3><a class="more" href={mais}>{rotuloMais} →</a></div>
-              <a class="dia-cartao" href={a.url}>
-                <span class="video dia-capa" style={a.capa ? `background-image:url(${a.capa})` : ''} aria-hidden="true"></span>
-                <p class="vtitulo dia-tit">{a.titulo}</p>
-                <span class="vcanal dia-res">{a.resumo}</span>
-              </a>
+          {blocosVideo.map(({ chave, titulo, v, mais, rotulo }) => (
+            <div class="vbloco" data-rodizio={chave}>
+              <div class="vh"><h3>{titulo}</h3>{mais && <a class="more" href={mais}>{rotulo} →</a>}</div>
+              {v
+                ? <>
+                    <div class="video"><button class="facade" type="button" data-id={v.youtubeId} aria-label={t('Assistir: {t}', { t: v.titulo })}>
+                      <img src={`https://i.ytimg.com/vi/${v.youtubeId}/mqdefault.jpg`} alt="" loading="lazy" onerror="this.remove()"><span class="play"></span></button></div>
+                    <p class="vtitulo">{v.titulo}</p>
+                    <span class="vcanal">{v.canal}</span>
+                  </>
+                : <div class="vvazio">{t('Em breve')}</div>}
             </div>
           ))}
         </div>
-      )}
+        {cartoesDia.length > 0 && (
+          <div class="vrow rolavel dia-row">
+            {cartoesDia.map(({ chave, titulo, a, mais, rotuloMais }) => (
+              <div class="vbloco" data-dia={chave}>
+                <div class="vh"><h3>{titulo}</h3><a class="more" href={mais}>{rotuloMais} →</a></div>
+                <a class="dia-cartao" href={a.url}>
+                  <span class="video dia-capa" style={a.capa ? `background-image:url(${a.capa})` : ''} aria-hidden="true"></span>
+                  <p class="vtitulo dia-tit">{a.titulo}</p>
+                  <span class="vcanal dia-res">{a.resumo}</span>
+                </a>
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
     </div>
   </section>
 

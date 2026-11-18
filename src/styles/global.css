@@ -918,3 +918,14 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .hub-viz{display:flex;flex-wrap:wrap;align-items:center;gap:var(--e2)}
 .hub-viz>span{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-right:var(--e2)}
 .hub-mais{margin:var(--e5) 0 0;font-size:15px}
+
+/* ---------- códigos JAN na ficha do jig ---------- */
+.jan-bloco{margin-top:var(--e5);border:1px solid var(--line);border-radius:var(--r-md);background:#fff}
+.jan-bloco summary{cursor:pointer;padding:var(--e3) var(--e4);font-weight:700;font-size:15px;min-height:var(--alvo);display:flex;align-items:center}
+.jan-tab-wrap{overflow-x:auto;padding:0 var(--e4) var(--e4)}
+.jan-tab{border-collapse:collapse;width:100%;font-size:14px}
+.jan-tab th,.jan-tab td{text-align:left;padding:var(--e2) var(--e3);border-top:1px solid var(--line);vertical-align:top}
+.jan-tab thead th{border-top:0;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.jan-tab tbody th{white-space:nowrap;font-weight:600}
+.jan-cod{display:inline-flex;flex-direction:column;margin:0 var(--e4) var(--e2) 0;font-variant-numeric:tabular-nums}
+.jan-cod small{font-size:11px;color:var(--muted)}

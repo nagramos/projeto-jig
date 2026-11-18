@@ -5,6 +5,7 @@ import OrigemMarca from '../components/OrigemMarca.astro';
 import { nomePais, jigs, fabricante, urlFab, urlJig, pesos, textoPesos, atualizadoEm } from '../lib/dados.js';
 import { artigosDoJig, urlArtigo, CATEGORIAS } from '../lib/artigos.js';
 import { tr, rota, SITE, numL, dataL } from '../lib/i18n.js';
+import { tituloJig, descricaoJig, janDaCor } from '../lib/seo.js';
 
 const { jig, lang = 'pt' } = Astro.props;
 const t = tr(lang);
@@ -44,15 +45,17 @@ const historicas = jig.historicalImages || [];
 const fonteUrl = jig.source?.url || jig.links?.manufacturer || null;
 const hostFonte = fonteUrl ? new URL(fonteUrl).hostname.replace(/^www\./, '') : '';
 const dataBR = d => dataL(d, lang);
+const tituloPag = tituloJig(jig, fab, lang);
+const descricaoPag = descricaoJig(jig, fab, lang);
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
     { '@type': 'ListItem', position: 2, name: fab.name, item: SITE + urlFab(fab, lang) },
     { '@type': 'ListItem', position: 3, name: jig.name, item: SITE + urlJig(jig, lang) } ] },
-  { '@context': 'https://schema.org', '@type': 'WebPage', name: `${jig.name} — ${fab.name}`, description: descricao, url: SITE + urlJig(jig, lang), inLanguage: lang === 'en' ? 'en' : 'pt-BR', image: jig.images?.main ? SITE + jig.images.main : undefined, dateModified: new Date(atualizadoEm(jig) || Date.now()).toISOString().slice(0, 10), about: { '@type': 'Product', name: jig.name, alternateName: jig.nameJa || undefined, brand: { '@type': 'Brand', name: fab.name } } },
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: tituloPag, description: descricaoPag, url: SITE + urlJig(jig, lang), inLanguage: lang === 'en' ? 'en' : 'pt-BR', image: jig.images?.main ? SITE + jig.images.main : undefined, dateModified: new Date(atualizadoEm(jig) || Date.now()).toISOString().slice(0, 10), about: { '@type': 'Product', name: jig.name, alternateName: jig.nameJa || undefined, brand: { '@type': 'Brand', name: fab.name } } },
 ];
 ---
-<Base title={`${jig.name} — ${fab.name}`} description={descricao} ativo="jigs" lang={lang} alternates={{ pt: urlJig(jig), en: urlJig(jig, 'en') }} imagem={jig.images?.main} jsonLd={jsonLd} tipo="article">
+<Base title={tituloPag} description={descricaoPag} ativo="jigs" lang={lang} alternates={{ pt: urlJig(jig), en: urlJig(jig, 'en') }} imagem={jig.images?.main} jsonLd={jsonLd} tipo="article">
   <div class="crumbs" slot="head" style="padding:0 0 14px"><a href={rota(lang, '/')}>{t('Início')}</a> › <a href={urlFab(fab, lang)}>{fab.name}</a> › {jig.name}</div>
 
   <main class="wrap">
@@ -128,7 +131,7 @@ const jsonLd = [
               <div class="cores">
                   {v.colors.map(c => (
                     <div class:list={['cor', { ilustrativa: !c.image }]} data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={`#${c.code} ${c.name}`}>
-                      {(c.image || (!jig.semFotoIlustrativa && (v.image || jig.images?.main))) && <img src={c.image || v.image || jig.images.main} alt={c.image ? `${jig.name} ${c.name}` : t('{j} (foto ilustrativa)', { j: jig.name })} loading="lazy" decoding="async">}
+                      {(c.image || (!jig.semFotoIlustrativa && (v.image || jig.images?.main))) && <img src={c.image || v.image || jig.images.main} alt={c.image ? `${jig.name} ${fab.name} · ${c.name}` : t('{j} (foto ilustrativa)', { j: jig.name })} loading="lazy" decoding="async">}
                       {!c.image && !jig.semFotoIlustrativa && (v.image || jig.images?.main) && <span class="ilus">{t('Foto ilustrativa')}</span>}
                       <b>#{c.code}{c.isNew && <span class="novo">{t('NOVA')}</span>}</b>
                       <div class="n">{c.name}</div>
@@ -137,6 +140,19 @@ const jsonLd = [
                     </div>
                   ))}
               </div>
+            )}
+            {(v.colors || []).some(c => c.jan?.length) && (
+              <details class="jan-bloco">
+                <summary>{t('Códigos JAN ({n} cores)', { n: v.colors.filter(c => c.jan?.length).length })}</summary>
+                <div class="jan-tab-wrap"><table class="jan-tab">
+                  <thead><tr><th>{t('Cor')}</th><th>{t('Código JAN por peso')}</th></tr></thead>
+                  <tbody>
+                    {v.colors.filter(c => c.jan?.length).map(c => (
+                      <tr><th scope="row">#{c.code} {c.name}</th><td>{janDaCor(c, lang).map(j => <span class="jan-cod">{j.peso != null && <small>{num(j.peso)} g</small>}{j.codigo}</span>)}</td></tr>
+                    ))}
+                  </tbody>
+                </table></div>
+              </details>
             )}
           </div>
         ))}

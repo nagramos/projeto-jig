@@ -1,0 +1,12 @@
+---
+// Cabeçalho único das seções da home: rótulo pequeno (sem número e sem kanji), título e, se houver, link "ver mais" à direita.
+// Uso: <SecaoCab rotulo="Catálogo" titulo="Explore os jigs" href="/fabricantes/" link="Ver todas as marcas" id="x-titulo" />
+const { rotulo, titulo, href, link, id } = Astro.props;
+---
+<div class="sh">
+  <div class="sh-tit">
+    {rotulo && <span class="sh-rot">{rotulo}</span>}
+    <h2 id={id}>{titulo}</h2>
+  </div>
+  {href && link && <a class="sh-mais" href={href}>{link} →</a>}
+</div>

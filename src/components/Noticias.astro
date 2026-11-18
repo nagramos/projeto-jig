@@ -3,6 +3,7 @@
 import { umPorLinha } from '../lib/noticias.js';
 import { tr, rota } from '../lib/i18n.js';
 import NotiCard from './NotiCard.astro';
+import SecaoCab from './SecaoCab.astro';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
 const lista = umPorLinha(6);
@@ -10,7 +11,7 @@ const lista = umPorLinha(6);
 {lista.length > 0 && (
   <section class="noti" aria-labelledby="noti-titulo">
     <div class="wrap">
-      <div class="sec-head"><h2 class="kicker" id="noti-titulo"><span class="k jp" aria-hidden="true">報</span>Jig News</h2><a class="more" href={rota(lang, '/noticias/')}>{t('Ver todas')} →</a></div>
+      <SecaoCab rotulo={t('Notícias do Japão')} titulo="Jig News" href={rota(lang, '/noticias/')} link={t('Ver todas')} id="noti-titulo" />
       <div class="noti-row rolavel">
         {lista.map(n => <NotiCard n={n} lang={lang} mostrarLinha />)}
       </div>

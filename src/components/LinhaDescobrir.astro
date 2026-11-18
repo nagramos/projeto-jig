@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fabricantes, jigs, paises, novidades, urlJig, urlFab, nomePais } from '../lib/dados.js';
 import { tr, rota } from '../lib/i18n.js';
+import SecaoCab from './SecaoCab.astro';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
 
@@ -30,7 +31,7 @@ const dados = JSON.stringify({ paises: listaPaises, marcas: listaMarcas, t: { ma
 ---
 <section class="desc" aria-labelledby="desc-titulo">
   <div class="wrap">
-    <div class="sec-head"><h2 class="kicker" id="desc-titulo">{t('Descubra')}</h2></div>
+    <SecaoCab rotulo={t('Todo dia')} titulo={t('Descubra')} id="desc-titulo" />
     <div class="dc-row">
       {recentes[0] && <a class="dc" href={rota(lang, '/ultimos/')}>
         <div class="dc-rot"><span class="k jp" aria-hidden="true">新</span>{t('Novidades')}</div>

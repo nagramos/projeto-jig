@@ -2,6 +2,12 @@
 :root{
   --indigo:#0f1f3d; --indigo-2:#1a2f57; --ai:#2b7a8a; --sea:#6fb3bf;
   --fb:'Meiryo','Meiryo UI',Verdana,'Noto Sans JP',sans-serif;
+  /* escala de espaço, raios, sombra e alvo de toque (base do redesenho da home; as etapas seguintes passam os demais componentes para estes valores) */
+  --e1:4px; --e2:8px; --e3:12px; --e4:16px; --e5:24px; --e6:32px; --e7:48px;
+  --secao-y:clamp(40px,5.5vw,72px);
+  --r-sm:10px; --r-md:14px; --r-lg:16px;
+  --sombra-cartao:0 8px 26px rgba(15,31,61,.055);
+  --alvo:44px; --foco:#f6a463;
   --paper:#edf0f3; --paper-2:#dde2e9; --white:#ffffff;
   --ink:#121722; --muted:#5f6b80; --shu:#d4432a; --shu-soft:#f6e1dc; --line:#d5dbe4;
   --seigaiha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40'%3E%3Cdefs%3E%3Cg id='w'%3E%3Ccircle r='38' fill='%230f1f3d' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.4'/%3E%3Ccircle r='28' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.4'/%3E%3Ccircle r='18' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.4'/%3E%3Ccircle r='8' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.4'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23w' x='40' y='-20'/%3E%3Cuse href='%23w' x='0' y='0'/%3E%3Cuse href='%23w' x='80' y='0'/%3E%3Cuse href='%23w' x='40' y='20'/%3E%3Cuse href='%23w' x='0' y='40'/%3E%3Cuse href='%23w' x='80' y='40'/%3E%3C/svg%3E");
@@ -278,10 +284,10 @@ footer.site .ig:hover{color:var(--indigo)}
 .art .j2{left:19%;top:40%}
 
 /* 2. fabricantes A–Z */
-.explore{background:var(--white);border-bottom:1px solid var(--line)}
-.explore-head{display:flex;align-items:center;justify-content:space-between;padding:20px 0 6px}
-.explore h2,.peso h2{margin:0;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
-.explore h2 small{color:var(--muted);font-weight:500;letter-spacing:0;margin-left:6px}
+.explore{background:var(--white);border-bottom:1px solid var(--line);padding:var(--secao-y) 0}
+.explore-head{display:flex;align-items:center;justify-content:space-between;padding:0 0 6px}
+.explore h3{margin:0;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.explore h3 small{color:var(--muted);font-weight:500;letter-spacing:0;margin-left:6px}
 .arrows{display:none;gap:8px}
 .arrows button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--white);font-size:18px;color:var(--indigo)}
 .arrows button:hover{border-color:var(--indigo)}
@@ -299,8 +305,8 @@ footer.site .ig:hover{color:var(--indigo)}
 #brands .tile img{position:absolute;inset:0;margin:auto;max-width:88%;max-height:50%;width:auto;height:auto}
 
 /* 3. escolha pelo peso */
-.peso{padding:2px 0 22px}
-.peso h2{padding:6px 0 10px}
+.peso{padding:2px 0 0}
+.peso h3{padding:6px 0 10px}
 .faixas{padding:2px 0}
 .faixa{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:700;font-size:14px;color:var(--indigo);white-space:nowrap}
 .faixa:hover,.faixa:active{border-color:var(--indigo);background:var(--paper)}
@@ -323,7 +329,7 @@ footer.site .ig:hover{color:var(--indigo)}
 .mini .ja{font-size:12px;color:var(--muted)}
 
 /* 5. vídeos: dois blocos lado a lado (linha rolável em telas muito estreitas) */
-.action{background-color:#0b1530;background-image:linear-gradient(rgba(10,20,48,.82),rgba(10,20,48,.82)),url(/images/ondas-cabecalho.webp);background-size:cover;background-position:center;color:#f1ece1;padding:26px 0 26px}
+.action{background-color:#0b1530;background-image:linear-gradient(rgba(10,20,48,.82),rgba(10,20,48,.82)),url(/images/ondas-cabecalho.webp);background-size:cover;background-position:center;color:#f1ece1;padding:var(--secao-y) 0}
 .vrow{gap:12px}
 .vbloco{flex:0 0 min(340px,82%);min-width:0;scroll-snap-align:start}
 .vbloco .vh{margin-bottom:10px}
@@ -357,7 +363,6 @@ footer.site .ig:hover{color:var(--indigo)}
   #brands .brand.all .wm small{font-size:13px}
   .dest-row>*{flex-basis:210px}
   .destaque .sec-head h2{font-size:30px}
-  .action{padding:48px 0 48px}
   .vbloco{flex-basis:380px}
   .vbloco h3{font-size:22px}
   .vtitulo{font-size:15px}
@@ -435,7 +440,7 @@ html.menu-aberto{overflow:hidden}
 }
 
 /* ---------- home: faixa "Coleção Maria" (abaixo dos vídeos, leva à página histórica da Maria) ---------- */
-.colecao{padding:26px 0 30px}
+.colecao{padding:var(--secao-y) 0}
 .col-faixa{position:relative;display:grid;grid-template-columns:1fr;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:linear-gradient(115deg,#ffffff 0%,#f4f6f9 55%,#e3ebf3 100%);transition:box-shadow .15s,border-color .15s}
 .col-faixa:hover{border-color:var(--indigo);box-shadow:0 18px 36px -22px rgba(15,31,61,.55)}
 .col-txt{position:relative;z-index:1;padding:22px 20px 0}
@@ -545,7 +550,7 @@ html.menu-aberto{overflow:hidden}
 .origem-pill.claro b{color:#fff}
 /* Filtro por país na home */
 .pais{padding:2px 0 8px}
-.pais h2{margin:0;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:6px 0 10px}
+.pais h3{margin:0;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:6px 0 10px}
 .chip small{margin-left:6px;color:var(--muted);font-weight:500}
 .chip[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo);color:#fff}
 .chip[aria-pressed=true] small{color:rgba(255,255,255,.75)}
@@ -599,9 +604,7 @@ html.menu-aberto{overflow:hidden}
 .medidas-linha .item-med b{color:var(--ink,inherit);font-weight:600}
 
 /* ---------- home: Descubra hoje (3 cartões) ---------- */
-.desc{padding:26px 0 30px}
-.desc .sec-head{margin-bottom:16px;padding-bottom:10px}
-.desc .sec-head h2{margin:0;font-size:28px;letter-spacing:0;text-transform:none;color:var(--ink)}
+.desc{padding:var(--secao-y) 0 0}
 .dc-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .dc{display:grid;grid-template-rows:auto 208px auto auto;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;padding-bottom:18px;transition:transform .15s,box-shadow .15s}
 .dc:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(15,31,61,.45)}
@@ -625,11 +628,7 @@ html.menu-aberto{overflow:hidden}
 @media (max-width:640px){.dc-row{margin-inline:-16px;padding-inline:16px}}
 
 /* ---------- home: Notícias do mundo do jig ---------- */
-.noti{padding:6px 0 30px}
-.noti .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px;padding-bottom:10px}
-.noti .sec-head h2{margin:0;display:flex;align-items:center;gap:10px;font-size:28px;letter-spacing:0;text-transform:none;color:var(--ink)}
-.noti .sec-head .k{display:grid;place-items:center;min-width:34px;height:28px;background:var(--shu);color:#fff;font-size:16px;font-weight:700;border-radius:4px 8px 4px 8px;transform:rotate(-2deg)}
-.noti .more{white-space:nowrap;font-weight:600;color:var(--shu)}
+.noti{padding:var(--secao-y) 0 0}
 .noti-row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
 .noti-row>.noti-card{flex:0 0 min(300px,80%);scroll-snap-align:start}
 .noti-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;padding:26px 0 30px}
@@ -650,8 +649,6 @@ html.menu-aberto{overflow:hidden}
 .noti-ler{flex:0 0 auto;font-weight:400;color:var(--shu);white-space:nowrap}
 .noti-ler i{font-style:normal;display:inline-block;transition:transform .15s}
 .noti-card:hover .noti-ler i{transform:translate(2px,-2px)}
-@media (max-width:600px){.noti .sec-head{flex-wrap:wrap}.noti .sec-head h2{font-size:23px}}
-
 /* ---------- página Últimos jigs ---------- */
 .ult-topo{position:relative}
 .ult-topo .ult-selo{position:absolute;right:0;top:0;background:var(--shu);color:#fff;font-size:30px;font-weight:700;line-height:1;padding:9px 12px;border-radius:4px 10px 4px 10px;transform:rotate(3deg)}
@@ -825,10 +822,6 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .art-cartao-img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;border:1px solid var(--line);background:#f6fafb}
 
 /* ---------- home: faixa Aprenda (vídeos, termo e guia do dia) ---------- */
-.action .sec-head{border-bottom-color:rgba(241,236,225,.22);margin-bottom:18px}
-.action .sec-head h2{margin:0;display:flex;align-items:center;gap:10px;font-size:28px;letter-spacing:0;text-transform:none;color:#fff}
-.action .sec-head .k{display:grid;place-items:center;min-width:34px;height:28px;background:var(--shu);color:#fff;font-size:16px;font-weight:700;border-radius:4px 8px 4px 8px;transform:rotate(-2deg)}
-.action .sec-head .more{color:var(--sea);white-space:nowrap}
 .action .vrow{padding-bottom:0}
 /* linhas que rolam para o lado: só deixam o gesto horizontal com elas; o vertical vai sempre para a página */
 .rolavel{overflow-y:hidden;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
@@ -837,3 +830,16 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .dia-cartao{display:block;color:inherit;text-decoration:none}
 .dia-capa{display:block;border-radius:12px;background:linear-gradient(135deg,#1b3f73,#2b7a8a) center/cover no-repeat}
 .dia-cartao:hover .dia-tit{text-decoration:underline}
+
+/* ---------- cabeçalho único de seção (home): rótulo, título e link "ver mais" ---------- */
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--e4);margin-bottom:var(--e5);padding-bottom:var(--e3);border-bottom:1px solid var(--line)}
+.sh-tit{min-width:0}
+.sh-rot{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--shu)}
+.sh h2{margin:var(--e1) 0 0;font-size:clamp(25px,3vw,31px);line-height:1.1;letter-spacing:0;text-transform:none;color:var(--ink)}
+.sh-mais{flex:0 0 auto;display:inline-flex;align-items:center;min-height:var(--alvo);font-size:14px;font-weight:600;color:var(--shu);white-space:nowrap}
+.sh-mais:hover{text-decoration:underline}
+.action .sh{border-bottom-color:rgba(241,236,225,.22)}
+.action .sh-rot,.action .sh-mais{color:var(--sea)}
+.action .sh h2{color:#fff}
+.sh-mais:focus-visible,.sh+*:focus-visible{outline:3px solid var(--foco);outline-offset:3px}
+@media (max-width:600px){.sh{margin-bottom:var(--e4)}}

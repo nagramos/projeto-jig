@@ -622,6 +622,7 @@ html.menu-aberto{overflow:hidden}
 .dc-mini span{width:38px;height:38px;border:1px solid var(--line);border-radius:8px;background:#fff;display:grid;place-items:center;overflow:hidden}
 .dc-mini img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
 @media (max-width:900px){.dc-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:12px;margin-inline:-20px;padding-inline:20px;scrollbar-width:thin}.dc-row>.dc{flex:0 0 84%;scroll-snap-align:center}}
+@media (max-width:640px){.dc-row{margin-inline:-16px;padding-inline:16px}}
 
 /* ---------- home: Notícias do mundo do jig ---------- */
 .noti{padding:6px 0 30px}

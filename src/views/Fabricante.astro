@@ -4,6 +4,7 @@ import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
 import { fabricantes, FAIXAS, series, faixaTotal, totalCores, faixasDoJig, rotuloPais, nomePais, urlFab } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
+import { tituloFab, descricaoFab } from '../lib/seo.js';
 
 const { fab, lang = 'pt' } = Astro.props;
 const t = tr(lang);
@@ -41,7 +42,7 @@ const jsonLd = [
     { '@type': 'ListItem', position: 3, name: fab.name, item: SITE + urlFab(fab, lang) } ] },
 ];
 ---
-<Base title={fab.name} description={`${t('{n}: {j} jigs com pesos, cores e medidas.', { n: fab.name, j: jigsFab.length })}${paisNome ? ` ${paisNome}.` : ''}`} ativo="fabricantes" lang={lang} alternates={{ pt: urlFab(fab), en: urlFab(fab, 'en') }} imagem={jigsFab.find(j => j.images?.main)?.images.main} jsonLd={jsonLd}>
+<Base title={tituloFab(fab, lang)} description={descricaoFab(fab, jigsFab, lang)} ativo="fabricantes" lang={lang} alternates={{ pt: urlFab(fab), en: urlFab(fab, 'en') }} imagem={jigsFab.find(j => j.images?.main)?.images.main} jsonLd={jsonLd}>
   <div class="maker-hero" slot="head">
     <div class:list={['tile', { dark: fab.logoBg === 'dark' }]}>
       {fab.logo ? <img src={fab.logo} alt={fab.name}> : <div class="wm">{fab.name}</div>}

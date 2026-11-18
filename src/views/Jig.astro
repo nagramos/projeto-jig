@@ -3,10 +3,12 @@ import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
 import { nomePais, jigs, fabricante, urlFab, urlJig, pesos, textoPesos, atualizadoEm } from '../lib/dados.js';
+import { artigosDoJig, urlArtigo, CATEGORIAS } from '../lib/artigos.js';
 import { tr, rota, SITE, numL, dataL } from '../lib/i18n.js';
 
 const { jig, lang = 'pt' } = Astro.props;
 const t = tr(lang);
+const artigosJig = lang === 'pt' ? artigosDoJig(jig) : [];
 const fab = fabricante(jig.manufacturer);
 const lista = pesos(jig);
 const num = n => numL(n, lang);
@@ -204,6 +206,19 @@ const jsonLd = [
           </div>
           <a href="/aprenda/">{t('Ir para Aprenda →')}</a>
         </div>
+      </section>
+    )}
+
+    {artigosJig.length > 0 && (
+      <section style="padding-top:0" id="artigos-do-jig">
+        <div class="sec-head"><div><div class="kicker">Aprenda <span class="jp">学ぶ</span></div><h2>Guias e termos desta ficha</h2></div></div>
+        <ul class="art-cards">{artigosJig.map(a => (
+          <li><a href={urlArtigo(a)}>
+            {a.capa && <img class="art-cartao-img" src={a.capa.sm} alt="" width="640" height="360" loading="lazy" decoding="async">}
+            <span class="art-tag">{a.tipo === 'guias' ? 'Guia' : 'Termo'} · {CATEGORIAS[a.categoria]}</span>
+            <b>{a.titulo}</b>
+            <small>{a.resumo}</small>
+          </a></li>))}</ul>
       </section>
     )}
 

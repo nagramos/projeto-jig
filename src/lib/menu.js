@@ -15,7 +15,11 @@ export const MENU = [
   // grupo com "href" e sem "itens" = link direto, sem submenu
   { id: 'acao', nome: 'Jigs em ação', href: '/jigs-em-acao/' },
   { id: 'noticias', nome: 'Notícias', href: '/noticias/' },
-  { id: 'aprenda', nome: 'Aprenda', href: '/aprenda/', soPt: true }, // a página Aprenda existe só em português
+  { id: 'aprenda', nome: 'Aprenda', itens: [ // a seção Aprenda existe só em português
+    { id: 'aprenda', nome: 'Vídeos', href: '/aprenda/', soPt: true },
+    { id: 'aprenda-glossario', nome: 'Glossário', href: '/aprenda/glossario/', soPt: true },
+    { id: 'aprenda-guias', nome: 'Guias', href: '/aprenda/guias/', soPt: true },
+  ] },
   { id: 'sobre', nome: 'Sobre', itens: [
     { id: 'projeto', nome: 'O projeto', emBreve: true },
     { id: 'instagram', nome: 'Instagram', href: 'https://www.instagram.com/macrojig/', externo: true },

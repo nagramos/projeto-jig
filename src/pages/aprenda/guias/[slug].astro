@@ -1,0 +1,7 @@
+---
+import Artigo from '../../../views/Artigo.astro';
+import { guias } from '../../../lib/artigos.js';
+export const getStaticPaths = () => guias.map(a => ({ params: { slug: a.slug }, props: { artigo: a } }));
+const { artigo } = Astro.props;
+---
+<Artigo artigo={artigo} />

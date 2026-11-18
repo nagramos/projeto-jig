@@ -7,12 +7,13 @@ const arq = (g) => (Object.values(g)[0] || {});
 const antigas = arq(import.meta.glob('../../data/noticias.json', { eager: true, import: 'default' })).itens || [];
 const auto = arq(import.meta.glob('../../data/noticias-auto.json', { eager: true, import: 'default' })).itens || [];
 const manuais = arq(import.meta.glob('../../data/noticias-manual.json', { eager: true, import: 'default' })).itens || [];
+const traducoes = arq(import.meta.glob('../../data/noticias-traducoes.json', { eager: true, import: 'default' }));
 const ocultas = new Set(Object.values(import.meta.glob('../../data/noticias-ocultas.json', { eager: true, import: 'default' }))[0] || []);
 
 const norm = n => {
   const titulo = n.titulo || n.ja || n.pt || '';
   return {
-    id: n.id || n.url, data: n.data, fonte: n.fonte, url: n.url, titulo, pt: n.pt || null, en: n.en || null,
+    id: n.id || n.url, data: n.data, fonte: n.fonte, url: n.url, titulo, pt: n.pt || traducoes[n.id]?.pt || null, en: n.en || traducoes[n.id]?.en || null,
     idioma: n.idioma || (n.ja ? 'ja' : idiomaDoTitulo(titulo)), formato: n.formato || 'artigo',
     linha: n.linha || classificar(`${n.ja || ''} ${n.pt || ''} ${n.en || ''} ${n.titulo || ''}`), marca: n.marca || null,
     videoId: n.videoId || null, imagem: n.imagem || null, rede: n.rede || null,

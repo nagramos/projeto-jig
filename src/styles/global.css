@@ -862,3 +862,21 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 /* foco visível: índigo sobre claro, laranja sobre azul-escuro */
 :where(a,button,input,select,summary,[tabindex]):focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
 .action :focus-visible,header.top :focus-visible,.painel :focus-visible,footer.site :focus-visible{outline-color:var(--foco)}
+
+/* ---------- busca em destaque no hero (redesenho da home, etapa 3) ---------- */
+.hero-busca{display:flex;align-items:center;gap:var(--e2);width:100%;max-width:520px;min-height:52px;margin:0 0 var(--e5);padding:4px 4px 4px var(--e4);background:#fff;border-radius:999px;box-shadow:0 14px 30px -16px rgba(0,0,0,.6)}
+.hero-busca svg{flex:0 0 auto;width:20px;height:20px;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round}
+.hero-busca input{flex:1;min-width:0;border:0;background:none;color:var(--ink);font-size:16px;padding:10px 0;outline:none}
+.hero-busca input::placeholder{color:var(--muted)}
+.hero-busca:focus-within{outline:3px solid var(--foco);outline-offset:3px}
+.hero-busca .btn{flex:0 0 auto;min-height:44px}
+.hero-busca .btn i{font-style:normal}
+/* celular: a busca ocupa a largura toda, numa linha própria embaixo do hero, sem cobrir os jigs */
+@media (max-width:860px){
+  .hero{padding-bottom:116px}
+  .hero .art{top:calc(44% - 50px)}
+  .hero .txt{position:static}
+  .hero .txt>*{position:relative;z-index:1}
+  .hero .txt>.hero-busca{position:absolute;z-index:2;left:16px;right:16px;bottom:18px;width:auto;max-width:none;margin:0}
+}
+@media (min-width:561px) and (max-width:860px){.hero .txt>.hero-busca{left:20px;right:20px}}

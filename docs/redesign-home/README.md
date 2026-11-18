@@ -1,4 +1,6 @@
-# Redesenho da home
+# Redesenho da home (feito no ChatGPT)
 
-- `PROMPT-REDESIGN-HOME.md`: prompt para o GPT criar o diagnóstico, o sistema de design e os previews da home completa (desktop e mobile).
-- `referencias/`: capturas da home em 19/11/2026 (1440 px e 390 px), página inteira e seção por seção, mais menus abertos. Anexar ao GPT junto com o prompt.
+- `Jigpedia_pacote_GPT_redesign_home_2026-11-19.zip`: pacote completo para o ChatGPT (prompt, capturas, código atual, conteúdo e dados reais, assets).
+- `PROMPT-PARA-O-GPT.md`: o prompt (também dentro do ZIP).
+- `PACOTE-LEIA-ME.md`: como usar o pacote.
+- `referencias/`: as capturas da home (também dentro do ZIP).

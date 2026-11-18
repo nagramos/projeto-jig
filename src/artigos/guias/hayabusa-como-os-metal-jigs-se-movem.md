@@ -11,7 +11,7 @@ jigs:
   - hayabusa/jack-eye-makimaki
   - hayabusa/jack-eye-shot
   - hayabusa/jack-eye-finder
-  - hayabusa/jack-eye-grocky
+  - hayabusa/jack-eye-groggy
 relacionados:
   - jerk
   - one-pitch-e-meio-passo
@@ -31,7 +31,7 @@ fontes:
 Vídeos subaquáticos do artigo (ir ao trecho):
 
 - [Jack Eye Ace](#jack-eye-ace--um-jig-de-apelo-agressivo)
-- [Jack Eye Grocky](#jack-eye-grocky--um-slow-jig-que-oscila-intensamente)
+- [Jack Eye Groggy](#jack-eye-groggy--um-slow-jig-que-oscila-intensamente)
 - [Jack Eye Makimaki](#jack-eye-makimaki--o-jig-com-blade-feito-para-recolher)
 - [Jack Eye Shot](#jack-eye-shot--um-jig-padrão-e-versátil)
 - [Jack Eye Finder](#jack-eye-finder--um-modelo-versátil-para-peixes-menores)
@@ -78,9 +78,9 @@ Para esta demonstração, a HEAT selecionou cinco modelos da linha **Jack Eye**,
 
 **Jack Eye Ace:** lançado em 2019; 20, 30, 40 e 60 g; nove cores informadas no artigo.
 
-![Jack Eye Grocky (foto do produto)](/images/aprenda/hayabusa/metal-jigs/06_fs416_9.jpg "Foto: Hayabusa HEAT")
+![Jack Eye Groggy (foto do produto)](/images/aprenda/hayabusa/metal-jigs/06_fs416_9.jpg "Foto: Hayabusa HEAT")
 
-**Jack Eye Grocky:** lançado em 2019; 20, 30, 40 e 60 g; nove cores informadas no artigo.
+**Jack Eye Groggy:** lançado em 2019; 20, 30, 40 e 60 g; nove cores informadas no artigo.
 
 ![Jack Eye Makimaki (foto do produto)](/images/aprenda/hayabusa/metal-jigs/07_fs417_2.jpg "Foto: Hayabusa HEAT")
 
@@ -106,13 +106,13 @@ Segundo a apresentação do produto, o **Jack Eye Ace** apresenta distribuição
 
 De acordo com as observações descritas pela HEAT, um único jerk faz a traseira oscilar de um lado para o outro, produzindo um sinal visual forte. Na queda livre, também oscila lateralmente. Quando há tensão na linha ou influência da corrente, podem surgir movimentos irregulares: deslizamentos para os lados, espirais e até momentos sem uma ação muito marcada. A impressão geral do autor é que o jig responde de modo definido aos comandos.
 
-### Jack Eye Grocky — um slow jig que oscila intensamente
+### Jack Eye Groggy — um slow jig que oscila intensamente
 
-![Jack Eye Grocky](/images/aprenda/hayabusa/metal-jigs/11_IMG_2797_2019.jpg "Foto: Hayabusa HEAT")
+![Jack Eye Groggy](/images/aprenda/hayabusa/metal-jigs/11_IMG_2797_2019.jpg "Foto: Hayabusa HEAT")
 
 Esse modelo também é apresentado como adequado a arremessos longos. Seu corpo compacto e um pouco achatado, assimétrico e semelhante a uma folha, foi desenhado para promover uma **queda oscilante (*flutter*)**. Mas como se dá o movimento real na descida?
 
-[Vídeo subaquático: Grocky](https://youtu.be/1ljSJCSq9RI)
+[Vídeo subaquático: Groggy](https://youtu.be/1ljSJCSq9RI)
 
 Na avaliação da HEAT, o corpo parece captar bastante resistência da água e cai lentamente, alternando a posição da cabeça e da cauda, enquanto gira ao redor do próprio eixo. Após um jerk que o desloca pouco, com aspecto solto, a descida oscilante também chama atenção. Durante o recolhimento contínuo, o autor observa uma rotação do corpo que pode produzir flashes de luz bastante perceptíveis.
 
@@ -154,15 +154,15 @@ Na descrição da HEAT, quando recolhido, o jig apresenta discreta oscilação l
 
 Depois de observar as imagens subaquáticas, fica claro que cada modelo se move de maneira própria. Por isso, não é simples afirmar categoricamente que uma isca é sempre ideal para determinada situação. Ainda assim, a HEAT montou um quadro de classificação, levando em conta a característica predominante observada em cada vídeo.
 
-![Quadro de classificação da HEAT: Ace e Shot em A, Grocky e Finder em B, Makimaki em C](/images/aprenda/hayabusa/metal-jigs/42bc7184212075aab3c11cd6a3d0dfeb.jpg "Quadro original em japonês: Hayabusa HEAT")
+![Quadro de classificação da HEAT: Ace e Shot em A, Groggy e Finder em B, Makimaki em C](/images/aprenda/hayabusa/metal-jigs/42bc7184212075aab3c11cd6a3d0dfeb.jpg "Quadro original em japonês: Hayabusa HEAT")
 
 | Tipo (coluna do quadro) | Modelos |
 |---|---|
 | A. Atração agressiva com jerk | Ace, Shot |
-| B. Atração natural na queda | Grocky, Finder |
+| B. Atração natural na queda | Groggy, Finder |
 | C. Busca ampla com recolhimento contínuo | Makimaki |
 
-**Leitura da tabela original:** as colunas são **A: atração agressiva com jerk**, **B: atração natural na queda** e **C: busca ampla com recolhimento contínuo**. O quadro apresenta **Ace** e **Shot** orientados à ação A, **Grocky** e **Finder** à ação B e **Makimaki** à ação C; alguns modelos aparecem visualmente aproximados da fronteira entre categorias, para indicar versatilidade. Esta leitura do diagrama é editorial e deve ser conferida com o gráfico original antes de virar dados estruturados sobre os produtos.
+**Leitura da tabela original:** as colunas são **A: atração agressiva com jerk**, **B: atração natural na queda** e **C: busca ampla com recolhimento contínuo**. O quadro apresenta **Ace** e **Shot** orientados à ação A, **Groggy** e **Finder** à ação B e **Makimaki** à ação C; alguns modelos aparecem visualmente aproximados da fronteira entre categorias, para indicar versatilidade. Esta leitura do diagrama é editorial e deve ser conferida com o gráfico original antes de virar dados estruturados sobre os produtos.
 
 É importante observar que essa classificação representa apenas a **perspectiva da equipe HEAT** e deve ser entendida como referência. O artigo recomenda observar os jigs que o pescador já possui ou pretende comprar e classificá-los de forma simples, mesmo por aproximação; assim, fica mais fácil decidir quando utilizá-los.
 

@@ -3,7 +3,7 @@
   "slug": "jack-eye-finder",
   "manufacturer": "hayabusa",
   "name": "JACK EYE FINDER",
-  "nameJa": null,
+  "nameJa": "ジャックアイファインダー",
   "series": null,
   "category": "metal-jig",
   "status": "extracted",
@@ -34,17 +34,111 @@
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ピンクイワシ",
+      "name": "ピンクイワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-finder/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS414-1.png",
+      "jan": []
+    },
+    {
+      "code": "02",
+      "nameJa": "ブルーイワシ",
+      "name": "ブルーイワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-finder/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS414-2.png",
+      "jan": []
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルピンハーフグリーン",
+      "name": "ブルピンハーフグリーン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-finder/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS414-3.png",
+      "jan": []
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-finder/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS414-4.png",
+      "jan": []
+    },
+    {
+      "code": "05",
+      "nameJa": "フルシルバー",
+      "name": "フルシルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7,
+        12
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-finder/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS414-5.png",
+      "jan": []
+    }
+  ],
   "features": [],
   "description": {
-    "ja": "",
-    "pt": "Jig leve da linha Jack Eye (3 a 12 g), citado pela Hayabusa HEAT entre os de ação B. Modelo FS414. Pesos conforme a Hayabusa HEAT; cores, preços e medidas ainda não conferidos na página oficial."
+    "ja": "アジやメバルなどのライトターゲットを狙い撃ち。\n\n胴打ちのキラメキと、オーロラスレッド、ブライトンのトリプルアピール。フラット部分で水を受け流し、スリット部分で水流を乱す設計。ただ巻き時は、フラフラと左右にウォブリングしながら、イレギュラーアクションを発生させます。",
+    "pt": "Jig leve da linha Jack Eye para light game (aji, mebaru e outros alvos pequenos). Segundo a descrição oficial, o corpo tem uma parte plana que escoa a água e uma fenda que perturba o fluxo; no recolhimento faz um wobbling irregular para os lados. 5 cores. Os pesos (3, 5, 7 e 12 g) vêm da Hayabusa HEAT; a página oficial não abria (404) em 18/11/2026, por isso pesos oficiais, medidas e JAN ainda não foram conferidos."
   },
   "images": {
-    "main": "/images/jigs/hayabusa/jack-eye-finder/001.jpg",
+    "main": "/images/jigs/hayabusa/jack-eye-finder/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "iL0ClUSHzTs",
+      "title": "JACKEY FINDER 水中映像",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.hayabusa.co.jp/hayabusa/products/FS414/",
     "additional": [
@@ -57,10 +151,11 @@
   },
   "discontinued": false,
   "addedAt": "2026-11-17",
+  "addedTs": "2026-11-18T08:59:29.715Z",
   "source": {
-    "reader": "manual/heat-hayabusa",
-    "url": "https://heat-hayabusa.com/2019/06/24/metaljiggs/",
-    "fetchedAt": "2026-11-17",
+    "reader": "novos/hayabusa-jackeye",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS414/",
+    "fetchedAt": "2026-11-18",
     "reviewedAt": null
   }
 }

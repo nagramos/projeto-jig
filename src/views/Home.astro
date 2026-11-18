@@ -47,8 +47,8 @@ const diaTermo = lang === 'pt' && glossario.length ? doDia(glossario) : null;
 const diaGuia = lang === 'pt' && guias.length ? doDia(guias) : null;
 const rodizioDia = { termo: diaTermo?.lista || [], guia: diaGuia?.lista || [] };
 const cartoesDia = [
-  diaTermo && { chave: 'termo', titulo: t('Termo do dia'), a: diaTermo.atual, ler: t('Ler o verbete'), mais: '/aprenda/glossario/', rotuloMais: t('Glossário completo') },
-  diaGuia && { chave: 'guia', titulo: t('Guia do dia'), a: diaGuia.atual, ler: t('Ler o guia'), mais: '/aprenda/guias/', rotuloMais: t('Todos os guias') },
+  diaTermo && { chave: 'termo', titulo: t('Termo do dia'), a: diaTermo.atual, ler: t('Ler o verbete'), mais: '/aprenda/glossario/', rotuloMais: t('Glossário') },
+  diaGuia && { chave: 'guia', titulo: t('Guia do dia'), a: diaGuia.atual, ler: t('Ler o guia'), mais: '/aprenda/guias/', rotuloMais: t('Guias') },
 ].filter(Boolean);
 
 // ilustração do topo: 3 cores da Jigpara Short
@@ -145,13 +145,13 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
   </section>
 
   {cartoesDia.length > 0 && (
-    <section class="action action-dia" aria-labelledby="dia-titulo">
+    <section class="action-dia" aria-labelledby="dia-titulo">
       <div class="wrap">
-        <div class="sec-head"><h2 class="kicker" id="dia-titulo"><span class="k jp" aria-hidden="true">辞</span>{t('Glossário e Guias')}</h2><span class="dia-atalhos"><a class="more" href="/aprenda/glossario/">{t('Glossário')} →</a><a class="more" href="/aprenda/guias/">{t('Guias')} →</a></span></div>
+        <div class="sec-head"><h2 class="kicker" id="dia-titulo">{t('Guias e Glossário')}</h2></div>
         <div class="dia-row">
           {cartoesDia.map(({ chave, titulo, a, ler, mais, rotuloMais }) => (
             <div class="dia-bloco" data-dia={chave}>
-              <div class="vh"><h3>{titulo}</h3></div>
+              <div class="dia-cab"><h3>{titulo}</h3><a class="dia-mais" href={mais}>{rotuloMais} <i aria-hidden="true">↗</i></a></div>
               <a class="dia-cartao" href={a.url}>
                 <span class="dia-capa" style={a.capa ? `background-image:url(${a.capa})` : ''} aria-hidden="true"></span>
                 <span class="dia-corpo"><b class="dia-tit">{a.titulo}</b><span class="dia-res">{a.resumo}</span><span class="dia-ler">{ler} →</span></span>

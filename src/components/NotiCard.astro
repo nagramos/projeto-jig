@@ -35,12 +35,12 @@ const IDIOMA = { ja: '日本語', en: 'EN', pt: 'PT' };
   )}
   <div class="noti-corpo">
     <div class="noti-cab">
-      <span class="noti-tags">
-        <span class="noti-fmt">{t(FORMATO[n.formato] || 'Artigo')}</span>
+      <span class="noti-meta">
+        <b class="noti-fmt">{t(FORMATO[n.formato] || 'Artigo')}</b>
         {mostrarLinha && <span class="noti-assunto">{t(linha.nome)}</span>}
-        <span class="noti-idioma">{IDIOMA[n.idioma] || ''}</span>
+        {n.idioma !== lang && <span class="noti-idioma">{IDIOMA[n.idioma] || ''}</span>}
       </span>
-      <span class="noti-carimbo" aria-hidden="true"><b>{dia}</b><small>{mes}</small></span>
+      <time class="noti-data" datetime={n.data}>{dia} {mes}</time>
     </div>
     <h3><a href={n.url} target="_blank" rel="noopener noreferrer">{titulo}</a></h3>
     {original && <p class="noti-orig" lang={n.idioma}>{original}</p>}

@@ -2,11 +2,12 @@
 // Selo padrão de "origem da marca" (não é o país de fabricação). Usado na ficha do jig e na página do fabricante.
 import { nomePais } from '../lib/dados.js';
 import { tr, rota } from '../lib/i18n.js';
+import { urlPaisHub } from '../lib/hubs.js';
 const { code, claro = false, lang = 'pt' } = Astro.props;
 const t = tr(lang);
 ---
 {code && (
-  <a class:list={['origem-pill', { claro }]} href={rota(lang, `/jigs/?pais=${code}`)} title={t('País de origem da marca (não é o país de fabricação). Ver todos os jigs de marcas deste país.')}>
+  <a class:list={['origem-pill', { claro }]} href={urlPaisHub(code, lang) || rota(lang, `/jigs/?pais=${code}`)} title={t('País de origem da marca (não é o país de fabricação). Ver todos os jigs de marcas deste país.')}>
     <i aria-hidden="true"></i><span>{t('Marca de origem')}: <b>{nomePais(code, lang)}</b></span>
   </a>
 )}

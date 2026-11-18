@@ -1,0 +1,8 @@
+---
+import V from '../../../views/Hub.astro';
+import { hubsPeso } from '../../../lib/hubs.js';
+export function getStaticPaths() {
+  return hubsPeso.map(hub => ({ params: { id: hub.id }, props: { hub } }));
+}
+---
+<V hub={Astro.props.hub} tipo="peso" lang="en" />

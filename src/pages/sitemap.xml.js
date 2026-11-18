@@ -2,6 +2,7 @@
 import { jigs, fabricantes, urlJig, urlFab, atualizadoEm, noticias } from '../lib/dados.js';
 import { SITE, rota } from '../lib/i18n.js';
 import { glossario, guias, urlArtigo } from '../lib/artigos.js';
+import { hubsPeso, hubsPais } from '../lib/hubs.js';
 
 const dia = ms => new Date(ms || Date.now()).toISOString().slice(0, 10);
 const hoje = dia();
@@ -16,6 +17,8 @@ export function GET() {
   itens.push({ pt: '/aprenda/', lastmod: hoje }); // a página Aprenda existe só em português
   itens.push({ pt: '/aprenda/glossario/', lastmod: hoje }, { pt: '/aprenda/guias/', lastmod: hoje });
   for (const a of [...glossario, ...guias]) itens.push({ pt: urlArtigo(a), lastmod: a.revisado });
+  for (const h of hubsPeso) comPar(`/peso/${h.id}/`);
+  for (const h of hubsPais) comPar(`/pais/${h.slug}/`);
   for (const f of fabricantes) itens.push({ pt: urlFab(f), en: urlFab(f, 'en'), lastmod: dia(Math.max(0, ...f.jigs.map(atualizadoEm))) });
   for (const j of jigs) itens.push({ pt: urlJig(j), en: urlJig(j, 'en'), lastmod: dia(atualizadoEm(j)) });
 

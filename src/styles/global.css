@@ -908,6 +908,17 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .noti-meta .noti-idioma{border:0;border-radius:0;padding:0;font-size:12px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
 .noti-data{flex:0 0 auto;font-size:12px;font-weight:600;color:var(--muted);white-space:nowrap}
 
+/* ---------- páginas de agrupamento por peso e por país ---------- */
+.hub{padding-block:var(--e5) var(--secao-y)}
+.hub section{margin-top:var(--e6)}
+.hub h2{margin:0 0 var(--e4);font-size:24px;letter-spacing:0;text-transform:none}
+.hub h2 small{font-size:15px;font-weight:500;margin-left:var(--e2)}
+.hub-guia{margin:0 0 var(--e4);font-size:15px;color:var(--muted)}
+.hub-guia a,.hub-mais a{color:var(--shu);font-weight:600}
+.hub-viz{display:flex;flex-wrap:wrap;align-items:center;gap:var(--e2)}
+.hub-viz>span{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-right:var(--e2)}
+.hub-mais{margin:var(--e5) 0 0;font-size:15px}
+
 /* ---------- códigos JAN na ficha do jig ---------- */
 .jan-bloco{margin-top:var(--e5);border:1px solid var(--line);border-radius:var(--r-md);background:#fff}
 .jan-bloco summary{cursor:pointer;padding:var(--e3) var(--e4);font-weight:700;font-size:15px;min-height:var(--alvo);display:flex;align-items:center}

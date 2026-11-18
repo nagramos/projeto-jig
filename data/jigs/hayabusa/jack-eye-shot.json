@@ -3,7 +3,7 @@
   "slug": "jack-eye-shot",
   "manufacturer": "hayabusa",
   "name": "JACK EYE SHOT",
-  "nameJa": null,
+  "nameJa": "ジャックアイショット",
   "series": null,
   "category": "metal-jig",
   "status": "extracted",
@@ -34,17 +34,224 @@
     }
   ],
   "variants": [],
-  "colors": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "ピンクイワシ",
+      "name": "ピンクイワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-shot/001.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS412-1.png",
+      "jan": [
+        "4993722826729",
+        "4993722826774",
+        "4993722826828",
+        "4993722826873"
+      ]
+    },
+    {
+      "code": "02",
+      "nameJa": "ブルーイワシ",
+      "name": "ブルーイワシ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-shot/002.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS412-2.png",
+      "jan": [
+        "4993722826736",
+        "4993722826781",
+        "4993722826835",
+        "4993722826880"
+      ]
+    },
+    {
+      "code": "03",
+      "nameJa": "ブルピンハーフグリーン",
+      "name": "ブルピンハーフグリーン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-shot/003.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS412-3.png",
+      "jan": [
+        "4993722826743",
+        "4993722826798",
+        "4993722826842",
+        "4993722826897"
+      ]
+    },
+    {
+      "code": "04",
+      "nameJa": "アカキン",
+      "name": "アカキン",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-shot/004.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS412-4.png",
+      "jan": [
+        "4993722826750",
+        "4993722826804",
+        "4993722826859",
+        "4993722826903"
+      ]
+    },
+    {
+      "code": "05",
+      "nameJa": "フルシルバー",
+      "name": "フルシルバー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-shot/005.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS412-5.png",
+      "jan": [
+        "4993722826767",
+        "4993722826811",
+        "4993722826866",
+        "4993722826910"
+      ]
+    },
+    {
+      "code": "06",
+      "nameJa": "チャートバック",
+      "name": "チャートバック",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-shot/006.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS412-6.png",
+      "jan": [
+        "4993722893912",
+        "4993722893950",
+        "4993722893998",
+        "4993722894032"
+      ]
+    },
+    {
+      "code": "07",
+      "nameJa": "シグナルキャンディ",
+      "name": "シグナルキャンディ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-shot/007.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS412-7.png",
+      "jan": [
+        "4993722893929",
+        "4993722893967",
+        "4993722894001",
+        "4993722894049"
+      ]
+    },
+    {
+      "code": "08",
+      "nameJa": "グローゼブラ",
+      "name": "グローゼブラ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-shot/008.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS412-8.png",
+      "jan": [
+        "4993722893936",
+        "4993722893974",
+        "4993722894018",
+        "4993722894056"
+      ]
+    },
+    {
+      "code": "09",
+      "nameJa": "エスケープアジ",
+      "name": "エスケープアジ",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/hayabusa/jack-eye-shot/009.webp",
+      "sourceImage": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS412-9.png",
+      "jan": [
+        "4993722893943",
+        "4993722893981",
+        "4993722894025",
+        "4993722894063"
+      ]
+    }
+  ],
   "features": [],
   "description": {
-    "ja": "",
-    "pt": "Jig padrão e versátil da linha Jack Eye, classificado pela Hayabusa HEAT como de ação A (jerks e queda). Modelo FS412. Pesos conforme a Hayabusa HEAT; cores, preços e medidas ainda não conferidos na página oficial."
+    "ja": "ジャークでは暴れすぎず引き重り感を軽減し、ただ巻きでは規則正しくウォブリング。フォール時は、木の葉のようにヒラヒラと舞いフラッシング効果でバイトを誘発する、アシストフックを標準装備した即実戦可能なメタルジグ。",
+    "pt": "Jig padrão da linha Jack Eye, de uso geral no shore jigging, com assist de série. Segundo a descrição oficial, no jerk não fica violento, no recolhimento faz uma ondulação regular e na queda oscila como uma folha, com brilho. 20, 30, 40 e 60 g, em 9 cores. Pesos e JAN vêm do catálogo oficial 2018–2019; em 18/11/2026 a página do produto no site oficial não abria (404), então a disponibilidade atual não está confirmada."
   },
   "images": {
-    "main": "/images/jigs/hayabusa/jack-eye-shot/001.jpg",
+    "main": "/images/jigs/hayabusa/jack-eye-shot/001.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "HTrT9COeaMg",
+      "title": "JACKEYE SHOT 水中映像",
+      "scope": "model",
+      "lang": "ja"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.hayabusa.co.jp/hayabusa/products/FS412/",
     "additional": [
@@ -57,10 +264,11 @@
   },
   "discontinued": false,
   "addedAt": "2026-11-17",
+  "addedTs": "2026-11-18T08:59:15.126Z",
   "source": {
-    "reader": "manual/heat-hayabusa",
-    "url": "https://heat-hayabusa.com/2019/06/24/metaljiggs/",
-    "fetchedAt": "2026-11-17",
+    "reader": "novos/hayabusa-jackeye",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS412/",
+    "fetchedAt": "2026-11-18",
     "reviewedAt": null
   }
 }

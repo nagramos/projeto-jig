@@ -12,7 +12,7 @@ jigs:
   - hayabusa/jack-eye-shot
   - hayabusa/jack-eye-kicktail
   - hayabusa/jack-eye-finder
-  - hayabusa/jack-eye-grocky
+  - hayabusa/jack-eye-groggy
 relacionados:
   - jerk
   - one-pitch-e-meio-passo
@@ -133,11 +133,11 @@ Os pesos, cores e atributos abaixo reproduzem o que era **informado no artigo or
 
 Segundo a Hayabusa, o **Jack Eye Ace** se destaca pela capacidade de arremessar longe. O equilíbrio de peso voltado à traseira pretende facilitar a distância mesmo para pescadores menos experientes. O acabamento holográfico assimétrico e as vibrações do corpo a cada jerk também são destacados pela marca como atributos de atração. A fonte listava **20, 30, 40 e 60 g**, com **nove cores**.
 
-### Jack Eye Grocky — slow jig compacto de queda oscilante
+### Jack Eye Groggy — slow jig compacto de queda oscilante
 
-![Jack Eye Grocky (foto do produto)](/images/aprenda/hayabusa/light-shore/FS416.jpg "Foto: Hayabusa HEAT")
+![Jack Eye Groggy (foto do produto)](/images/aprenda/hayabusa/light-shore/FS416.jpg "Foto: Hayabusa HEAT")
 
-O **Jack Eye Grocky** tem corpo compacto, pensado para arremessos longos, e formato levemente achatado e assimétrico, semelhante a uma folha. Segundo o fabricante, sua queda com *flutter* busca lembrar um peixe-isca debilitado. A publicação listava **20, 30, 40 e 60 g**, com **nove cores**.
+O **Jack Eye Groggy** tem corpo compacto, pensado para arremessos longos, e formato levemente achatado e assimétrico, semelhante a uma folha. Segundo o fabricante, sua queda com *flutter* busca lembrar um peixe-isca debilitado. A publicação listava **20, 30, 40 e 60 g**, com **nove cores**.
 
 ### Jack Eye Makimaki — jig com blade de recolhimento simples
 

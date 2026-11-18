@@ -141,11 +141,17 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
           </div>
         ))}
       </div>
-      {cartoesDia.length > 0 && (
-        <div class="vrow rolavel dia-row">
+    </div>
+  </section>
+
+  {cartoesDia.length > 0 && (
+    <section class="action action-dia" aria-labelledby="dia-titulo">
+      <div class="wrap">
+        <div class="sec-head"><h2 class="kicker" id="dia-titulo"><span class="k jp" aria-hidden="true">辞</span>{t('Glossário e Guias')}</h2><span class="dia-atalhos"><a class="more" href="/aprenda/glossario/">{t('Glossário')} →</a><a class="more" href="/aprenda/guias/">{t('Guias')} →</a></span></div>
+        <div class="dia-row">
           {cartoesDia.map(({ chave, titulo, a, ler, mais, rotuloMais }) => (
-            <div class="vbloco dia" data-dia={chave}>
-              <div class="vh"><h3>{titulo}</h3><a class="more" href={mais}>{rotuloMais} →</a></div>
+            <div class="dia-bloco" data-dia={chave}>
+              <div class="vh"><h3>{titulo}</h3></div>
               <a class="dia-cartao" href={a.url}>
                 <span class="dia-capa" style={a.capa ? `background-image:url(${a.capa})` : ''} aria-hidden="true"></span>
                 <span class="dia-corpo"><b class="dia-tit">{a.titulo}</b><span class="dia-res">{a.resumo}</span><span class="dia-ler">{ler} →</span></span>
@@ -153,9 +159,9 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
             </div>
           ))}
         </div>
-      )}
-    </div>
-  </section>
+      </div>
+    </section>
+  )}
 
   {maria && (
     <section class="colecao" aria-labelledby="colecao-titulo">

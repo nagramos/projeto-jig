@@ -898,3 +898,12 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 }
 /* tablet (861 a 1060 px): o campo de busca do cabeçalho encolhe para o botão de idioma não passar da tela */
 @media (min-width:861px) and (max-width:1060px){nav.main .search{min-width:140px}nav.main .grupos{gap:0}}
+
+/* ---------- cartões de notícia: metadados em uma linha só (redesenho, etapa 5) ----------
+   Formato em destaque, assunto e idioma de origem em texto simples (idioma só quando difere do da página) e a data à direita. */
+.noti-cab{display:flex;align-items:baseline;justify-content:space-between;gap:var(--e3);min-height:0}
+.noti-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px var(--e3);min-width:0;font-size:12px;line-height:1.4;color:var(--muted)}
+.noti-meta .noti-fmt,.fmt-video .noti-meta .noti-fmt,.fmt-post .noti-meta .noti-fmt{background:none;border-radius:0;padding:0;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--shu)}
+.noti-meta .noti-assunto{background:none;border-radius:0;padding:0;font-size:12px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+.noti-meta .noti-idioma{border:0;border-radius:0;padding:0;font-size:12px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+.noti-data{flex:0 0 auto;font-size:12px;font-weight:600;color:var(--muted);white-space:nowrap}

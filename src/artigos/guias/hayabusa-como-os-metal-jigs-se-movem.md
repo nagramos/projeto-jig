@@ -11,7 +11,7 @@ jigs:
   - hayabusa/jack-eye-makimaki
   - hayabusa/jack-eye-shot
   - hayabusa/jack-eye-finder
-  - hayabusa/jack-eye-grocky
+  - hayabusa/jack-eye-groggy
 relacionados:
   - jerk
   - one-pitch-e-meio-passo

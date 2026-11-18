@@ -3,42 +3,83 @@
   "slug": "jack-eye-finder",
   "manufacturer": "hayabusa",
   "name": "JACK EYE FINDER",
-  "nameJa": null,
+  "nameJa": "ジャックアイファインダー",
   "series": null,
   "category": "metal-jig",
   "status": "extracted",
-  "sizes": [
+  "sizes": [],
+  "variants": [],
+  "colors": [
     {
-      "weightG": 3,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
+      "code": "01",
+      "nameJa": "ピンクイワシ",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
     },
     {
-      "weightG": 5,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
+      "code": "02",
+      "nameJa": "ブルーイワシ",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
     },
     {
-      "weightG": 7,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
+      "code": "03",
+      "nameJa": "ブルピンハーフグリーン",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
     },
     {
-      "weightG": 12,
-      "lengthMm": null,
-      "widthMm": null,
-      "priceJpy": null
+      "code": "04",
+      "nameJa": "アカキン",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
+    },
+    {
+      "code": "05",
+      "nameJa": "フルシルバー",
+      "name": "",
+      "nameReviewed": false,
+      "family": null,
+      "familyJa": null,
+      "isNew": false,
+      "weightsG": [],
+      "jan": [],
+      "image": null,
+      "sourceImage": null
     }
   ],
-  "variants": [],
-  "colors": [],
   "features": [],
   "description": {
-    "ja": "",
-    "pt": "Jig leve da linha Jack Eye (3 a 12 g), citado pela Hayabusa HEAT entre os de ação B. Modelo FS414. Pesos conforme a Hayabusa HEAT; cores, preços e medidas ainda não conferidos na página oficial."
+    "ja": "アジやメバルなどのライトターゲットを狙い撃ち。\n\n胴打ちのキラメキと、オーロラスレッド、ブライトンのトリプルアピール。フラット部分で水を受け流し、スリット部分で水流を乱す設計。ただ巻き時は、フラフラと左右にウォブリングしながら、イレギュラーアクションを発生させます。",
+    "pt": ""
   },
   "images": {
     "main": "/images/jigs/hayabusa/jack-eye-finder/001.jpg",
@@ -55,12 +96,13 @@
   "howToFish": {
     "pt": ""
   },
-  "discontinued": false,
+  "discontinued": null,
   "addedAt": "2026-11-17",
   "source": {
-    "reader": "manual/heat-hayabusa",
-    "url": "https://heat-hayabusa.com/2019/06/24/metaljiggs/",
+    "reader": "manual/pacote-gpt-hayabusa",
+    "url": "https://www.hayabusa.co.jp/hayabusa/products/FS414/",
     "fetchedAt": "2026-11-17",
-    "reviewedAt": null
+    "reviewedAt": null,
+    "note": "lista de 5 cores na página oficial indexada; pesos/JAN não recuperados"
   }
 }

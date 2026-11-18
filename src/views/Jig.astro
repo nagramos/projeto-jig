@@ -131,7 +131,7 @@ const jsonLd = [
                       {(c.image || (!jig.semFotoIlustrativa && (v.image || jig.images?.main))) && <img src={c.image || v.image || jig.images.main} alt={c.image ? `${jig.name} ${c.name}` : t('{j} (foto ilustrativa)', { j: jig.name })} loading="lazy" decoding="async">}
                       {!c.image && !jig.semFotoIlustrativa && (v.image || jig.images?.main) && <span class="ilus">{t('Foto ilustrativa')}</span>}
                       <b>#{c.code}{c.isNew && <span class="novo">{t('NOVA')}</span>}</b>
-                      <div class="n">{c.name}</div>
+                      <div class="n">{c.name || c.nameJa}</div>
                       <div class="ja jp">{c.nameJa}</div>
                       <div class="p">{(c.weightsG || []).map(num).join(' · ')} g</div>
                     </div>

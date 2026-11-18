@@ -1,0 +1,96 @@
+---
+// Página de agrupamento (peso ou país): título, parágrafo com dados reais, links para páginas vizinhas e a grade de jigs ou marcas.
+import Base from '../layouts/Base.astro';
+import JigCard from '../components/JigCard.astro';
+import BrandTile from '../components/BrandTile.astro';
+import { hubsPeso, hubsPais, topMarcas, urlPeso, cortar } from '../lib/hubs.js';
+import { nomePais, pesos, totalCores, faixaTotal } from '../lib/dados.js';
+import { tr, rota, SITE } from '../lib/i18n.js';
+
+const { hub, tipo, lang = 'pt' } = Astro.props; // tipo: 'peso' | 'pais'
+const t = tr(lang);
+const en = lang === 'en';
+const LIMITE = 96;
+const guia = '/aprenda/guias/como-ler-as-especificacoes/';
+const nPais = new Set(hub.jigs.map(j => (j.manufacturer))).size;
+
+let titulo, h1, descricao, intro, vizinhos = [], caminho, alternates;
+if (tipo === 'peso') {
+  const rotulo = hub.tipo === 'exato' ? `${hub.peso} g` : (en ? hub.faixa.label.replace('Até', 'Up to') : hub.faixa.label);
+  const rotuloH1 = hub.tipo === 'exato' ? `${hub.peso} g` : rotulo;
+  const marcas = topMarcas(hub.jigs, 3);
+  const nMarcas = nPais;
+  const lista = marcas.map(m => `${m.fab.name} (${m.n})`);
+  const topTxt = lista.length > 1 ? `${lista.slice(0, -1).join(', ')} ${en ? 'and' : 'e'} ${lista.at(-1)}` : lista.join('');
+  h1 = en ? `${rotuloH1} metal jigs` : `Metal jigs de ${rotuloH1}`;
+  titulo = en ? `${rotuloH1} metal jigs: models, brands and colors` : `Metal jigs de ${rotuloH1}: modelos, marcas e cores`;
+  descricao = cortar(en
+    ? `${hub.jigs.length} metal jigs of ${rotuloH1} from ${nMarcas} brands, with photos, colors and sizes.${topTxt ? ` Models from ${topTxt}.` : ''} On Jigpedia.`
+    : `${hub.jigs.length} metal jigs de ${rotuloH1} de ${nMarcas} marcas, com fotos, cores e medidas.${topTxt ? ` Modelos de ${topTxt}.` : ''} Na Jigpedia.`);
+  intro = en
+    ? `Jigpedia lists ${hub.jigs.length} jigs of ${rotuloH1} from ${nMarcas} brands.${topTxt ? ` The brands with the most models in this weight are ${topTxt}.` : ''} Each page shows photos of every color, sizes and the maker's link.`
+    : `A Jigpedia reúne ${hub.jigs.length} jigs de ${rotuloH1} de ${nMarcas} marcas.${topTxt ? ` As marcas com mais modelos nesse peso são ${topTxt}.` : ''} Cada ficha mostra as fotos de cada cor, as medidas e o link do fabricante.`;
+  caminho = `/peso/${hub.id}/`;
+  const exatos = hubsPeso.filter(h => h.tipo === 'exato');
+  const i = exatos.findIndex(h => h.id === hub.id);
+  vizinhos = hub.tipo === 'exato'
+    ? [...exatos.slice(Math.max(0, i - 3), i), ...exatos.slice(i + 1, i + 4)].map(h => ({ href: urlPeso(h.id, lang), nome: `${h.peso} g` }))
+    : hubsPeso.filter(h => h.tipo === 'faixa' && h.id !== hub.id).map(h => ({ href: urlPeso(h.id, lang), nome: en ? h.faixa.label.replace('Até', 'Up to') : h.faixa.label }));
+} else {
+  const nome = nomePais(hub.code, lang);
+  const js = hub.jigs;
+  const todos = [...new Set(js.flatMap(pesos))].sort((a, b) => a - b);
+  const faixa = todos.length ? (todos.length === 1 ? `${todos[0]} g` : `${todos[0]}–${todos.at(-1)} g`) : '';
+  const cores = totalCores(js);
+  const topM = hub.marcas.slice(0, 3).map(f => `${f.name} (${f.jigs.length})`);
+  const topTxt = topM.length > 1 ? `${topM.slice(0, -1).join(', ')} ${en ? 'and' : 'e'} ${topM.at(-1)}` : topM.join('');
+  h1 = en ? `Jig brands: ${nome}` : `Marcas de jig: ${nome}`;
+  titulo = en ? `Jig brands: ${nome} (${hub.marcas.length} brands, ${js.length} jigs)` : `Marcas de jig: ${nome} (${hub.marcas.length} marcas, ${js.length} jigs)`;
+  descricao = cortar(en
+    ? `${nome}: ${hub.marcas.length} jig brands and ${js.length} jigs${faixa ? ` from ${faixa}` : ''}, ${cores} colors, with photos and sizes.${topTxt ? ` Brands: ${topTxt}.` : ''} On Jigpedia.`
+    : `${nome}: ${hub.marcas.length} marcas de jig e ${js.length} jigs${faixa ? ` de ${faixa}` : ''}, ${cores} cores, com fotos e medidas.${topTxt ? ` Marcas: ${topTxt}.` : ''} Na Jigpedia.`);
+  intro = en
+    ? `Country: ${nome}. Jigpedia lists ${hub.marcas.length} brands and ${js.length} jigs from this country${faixa ? `, from ${faixa}` : ''}, in ${cores} colors.${topTxt ? ` Brands with the most models: ${topTxt}.` : ''} The country is the brand's origin, which is not always where the jig is made.`
+    : `País: ${nome}. A Jigpedia cataloga ${hub.marcas.length} marcas e ${js.length} jigs desse país${faixa ? `, de ${faixa}` : ''}, em ${cores} cores.${topTxt ? ` Marcas com mais modelos: ${topTxt}.` : ''} O país é a origem da marca, que nem sempre é onde o jig é fabricado.`;
+  caminho = `/pais/${hub.slug}/`;
+  vizinhos = hubsPais.filter(h => h.code !== hub.code).slice(0, 8).map(h => ({ href: rota(lang, `/pais/${h.slug}/`), nome: nomePais(h.code, lang) }));
+}
+const jigsMostrados = hub.jigs.slice(0, LIMITE);
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
+    { '@type': 'ListItem', position: 2, name: h1, item: SITE + rota(lang, caminho) } ] },
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: titulo, description: descricao, url: SITE + rota(lang, caminho), inLanguage: en ? 'en' : 'pt-BR' },
+];
+---
+<Base title={titulo} description={descricao} ativo={tipo === 'peso' ? 'peso' : 'fabricantes'} lang={lang} alternates={{ pt: caminho, en: rota('en', caminho) }} jsonLd={jsonLd}>
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {h1}</div>
+    <h1>{h1}</h1>
+    <p>{intro}</p>
+  </div>
+  <main class="wrap hub">
+    {tipo === 'peso' && (
+      <p class="hub-guia">{en ? 'What does weight mean when choosing a jig?' : 'O que o peso significa na escolha do jig?'} <a href={guia}>{en ? 'Read the guide on specifications (in Portuguese)' : 'Veja o guia Como ler as especificações'} →</a></p>
+    )}
+    {vizinhos.length > 0 && (
+      <nav class="hub-viz" aria-label={tipo === 'peso' ? (en ? 'Other weights' : 'Outros pesos') : (en ? 'Other countries' : 'Outros países')}>
+        <span>{tipo === 'peso' ? (en ? 'Other weights' : 'Outros pesos') : (en ? 'Other countries' : 'Outros países')}</span>
+        {vizinhos.map(v => <a class="faixa" href={v.href}>{v.nome}</a>)}
+      </nav>
+    )}
+    {tipo === 'pais' && (
+      <section>
+        <h2>{en ? 'Brands' : 'Marcas'} <small class="muted">{hub.marcas.length}</small></h2>
+        <div class="fab-grid">{hub.marcas.map(f => <BrandTile fab={f} lang={lang} />)}</div>
+      </section>
+    )}
+    <section>
+      <h2>{tipo === 'peso' ? (en ? 'Jigs' : 'Jigs') : (en ? 'Jigs with the most colors' : 'Jigs com mais cores')} <small class="muted">{hub.jigs.length}</small></h2>
+      <div class="grid-jigs">{(tipo === 'pais' ? jigsMostrados.slice(0, 24) : jigsMostrados).map(j => <JigCard jig={j} lang={lang} />)}</div>
+      {(tipo === 'peso' ? hub.jigs.length > LIMITE : hub.jigs.length > 24) && (
+        <p class="hub-mais"><a href={rota(lang, tipo === 'pais' ? `/jigs/?pais=${hub.code}` : (hub.tipo === 'faixa' ? `/jigs/?peso=${hub.id}` : '/jigs/'))}>{en ? 'See all in the catalog' : 'Ver todos no catálogo'} →</a></p>
+      )}
+    </section>
+  </main>
+</Base>

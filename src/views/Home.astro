@@ -4,6 +4,7 @@ import BrandTile from '../components/BrandTile.astro';
 import LinhaDescobrir from '../components/LinhaDescobrir.astro';
 import Noticias from '../components/Noticias.astro';
 import SecaoCab from '../components/SecaoCab.astro';
+import { temHubPeso, urlPeso, mapaPaisHub } from '../lib/hubs.js';
 import { glossario, guias, urlArtigo } from '../lib/artigos.js';
 import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, videoDestaque, videosEmAcao, videosCadastrados, paises, nomePais } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
@@ -15,7 +16,7 @@ const nomeP = p => nomePais(p.code, lang);
 const total = jigs.length;
 const topPaises = paises.slice(0, 5);
 const continentes = Object.entries(Object.groupBy(paises, p => p.continente));
-const textosJs = { marca: t('marca'), marcas: t('marcas'), ver: t('Ver os jigs →'), limpar: t('Limpar'), video: t('Vídeo'), jigsUrl: rota(lang, '/jigs/') };
+const textosJs = { marca: t('marca'), marcas: t('marcas'), ver: t('Ver os jigs →'), limpar: t('Limpar'), video: t('Vídeo'), jigsUrl: rota(lang, '/jigs/'), paisHub: mapaPaisHub(lang) };
 const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
 
 // faixa "Coleção Maria" (abaixo dos vídeos): leva à página histórica do fabricante Maria
@@ -119,7 +120,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
       <div class="peso" id="peso">
         <h3>{t('Escolha pelo peso')}</h3>
         <div class="faixas rolavel">
-          {FAIXAS.map(f => <a class="faixa" href={rota(lang, `/jigs/?peso=${f.id}`)}>{t(f.label)}</a>)}
+          {FAIXAS.map(f => <a class="faixa" href={temHubPeso(f.id) ? urlPeso(f.id, lang) : rota(lang, `/jigs/?peso=${f.id}`)}>{t(f.label)}</a>)}
         </div>
       </div>
     </div>
@@ -214,7 +215,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
     document.getElementById('pais-todos').setAttribute('aria-pressed', String(!atual));
     document.querySelectorAll('.chip-p').forEach(b => b.classList.toggle('on', b.dataset.pais === atual));
     info.hidden = !atual;
-    if (atual) info.innerHTML = `${n} ${n === 1 ? T.marca : T.marcas} · ${nomes[atual]} · <a href="${T.jigsUrl}?pais=${atual}">${T.ver}</a> · <button type="button" id="pais-limpar">${T.limpar}</button>`;
+    if (atual) info.innerHTML = `${n} ${n === 1 ? T.marca : T.marcas} · ${nomes[atual]} · <a href="${T.paisHub[atual] || `${T.jigsUrl}?pais=${atual}`}">${T.ver}</a> · <button type="button" id="pais-limpar">${T.limpar}</button>`;
     document.querySelectorAll('#letters button').forEach(b => { b.disabled = !box.querySelector(`.brand:not(.all):not([hidden])[data-l="${b.dataset.l}"]`); });
   }
   document.getElementById('pais-chips').addEventListener('click', e => { const b = e.target.closest('[data-pais]'); if (b) escolher(b.dataset.pais); else if (e.target.closest('#pais-todos')) escolher(''); });

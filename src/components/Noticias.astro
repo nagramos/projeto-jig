@@ -10,7 +10,7 @@ const lista = umPorLinha(6);
 {lista.length > 0 && (
   <section class="noti" aria-labelledby="noti-titulo">
     <div class="wrap">
-      <div class="sec-head"><h2 class="kicker" id="noti-titulo"><span class="k jp" aria-hidden="true">報</span>{t('Notícias do mundo do jig')}</h2><a class="more" href={rota(lang, '/noticias/')}>{t('Ver todas')} →</a></div>
+      <div class="sec-head"><h2 class="kicker" id="noti-titulo"><span class="k jp" aria-hidden="true">報</span>Jig News</h2><a class="more" href={rota(lang, '/noticias/')}>{t('Ver todas')} →</a></div>
       <div class="noti-row rolavel">
         {lista.map(n => <NotiCard n={n} lang={lang} mostrarLinha />)}
       </div>

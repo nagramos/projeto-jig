@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import BrandTile from '../components/BrandTile.astro';
 import LinhaDescobrir from '../components/LinhaDescobrir.astro';
 import Noticias from '../components/Noticias.astro';
+import { glossario, guias, urlArtigo } from '../lib/artigos.js';
 import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, videoDestaque, videosEmAcao, videosCadastrados, paises, nomePais } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 
@@ -33,9 +34,22 @@ const rodizio = {
   aprenda: videosCadastrados.filter(x => x.colecao === 'aprenda' && x.youtubeId).map(x => [x.youtubeId, x.titulo, x.canal || '']),
 };
 const blocosVideo = [
-  { chave: 'acao', titulo: t('Jigs em ação'), v: vAcao, mais: rota(lang, '/jigs-em-acao/'), rotulo: t('Ver todos') },
-  { chave: 'aprenda', titulo: t('Aprenda'), v: vAprenda, mais: '/aprenda/', rotulo: t('Começar a aprender') },
+  { chave: 'acao', titulo: t('Vídeos por Jig'), v: vAcao, mais: rota(lang, '/jigs-em-acao/'), rotulo: t('Ver todos') },
+  { chave: 'aprenda', titulo: t('Aulas em vídeo'), v: vAprenda, mais: '/aprenda/', rotulo: t('Ver todas as aulas') },
 ];
+// Termo e guia do dia (só em português: os artigos ainda não têm tradução). O servidor escolhe pela data da publicação;
+// o script da página troca pela data de Brasília de quem abre, sempre sem repetir até passar por todos.
+const dia = Math.floor((Date.now() - 3 * 3600e3) / 86400e3);
+const passoDia = n => [7, 11, 13, 5, 3, 1].find(p => n % p !== 0) || 1;
+const resumo = a => ({ slug: a.slug, titulo: a.titulo, resumo: a.resumo, url: urlArtigo(a), capa: a.capa?.sm || null, cat: a.categoria });
+const doDia = lista => { const l = lista.map(resumo); return { lista: l, atual: l[(dia * passoDia(l.length)) % l.length] }; };
+const diaTermo = lang === 'pt' && glossario.length ? doDia(glossario) : null;
+const diaGuia = lang === 'pt' && guias.length ? doDia(guias) : null;
+const rodizioDia = { termo: diaTermo?.lista || [], guia: diaGuia?.lista || [] };
+const cartoesDia = [
+  diaTermo && { chave: 'termo', titulo: t('Termo do dia'), a: diaTermo.atual, ler: t('Ler o verbete'), mais: '/aprenda/glossario/', rotuloMais: t('Glossário completo') },
+  diaGuia && { chave: 'guia', titulo: t('Guia do dia'), a: diaGuia.atual, ler: t('Ler o guia'), mais: '/aprenda/guias/', rotuloMais: t('Todos os guias') },
+].filter(Boolean);
 
 // ilustração do topo: 3 cores da Jigpara Short
 const short = jigs.find(j => j.id === 'major-craft/jigpara-short');
@@ -108,12 +122,14 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
   <Noticias lang={lang} />
 
   <script type="application/json" id="rodizio-dados" set:html={JSON.stringify(rodizio)} />
-  <section class="action" id="videos">
+  <script type="application/json" id="rodizio-dia" set:html={JSON.stringify(rodizioDia)} />
+  <section class="action" id="videos" aria-labelledby="aprenda-titulo">
     <div class="wrap">
+      <div class="sec-head"><h2 class="kicker" id="aprenda-titulo"><span class="k jp" aria-hidden="true">学</span>{t('Aprenda')}</h2><a class="more" href="/aprenda/">{t('Começar a aprender')} →</a></div>
       <div class="vrow rolavel">
         {blocosVideo.map(({ chave, titulo, v, mais, rotulo }) => (
           <div class="vbloco" data-rodizio={chave}>
-            <div class="vh"><h2>{titulo}</h2>{mais && <a class="more" href={mais}>{rotulo} →</a>}</div>
+            <div class="vh"><h3>{titulo}</h3>{mais && <a class="more" href={mais}>{rotulo} →</a>}</div>
             {v
               ? <>
                   <div class="video"><button class="facade" type="button" data-id={v.youtubeId} aria-label={t('Assistir: {t}', { t: v.titulo })}>
@@ -125,6 +141,19 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
           </div>
         ))}
       </div>
+      {cartoesDia.length > 0 && (
+        <div class="vrow rolavel dia-row">
+          {cartoesDia.map(({ chave, titulo, a, ler, mais, rotuloMais }) => (
+            <div class="vbloco dia" data-dia={chave}>
+              <div class="vh"><h3>{titulo}</h3><a class="more" href={mais}>{rotuloMais} →</a></div>
+              <a class="dia-cartao" href={a.url}>
+                <span class="dia-capa" style={a.capa ? `background-image:url(${a.capa})` : ''} aria-hidden="true"></span>
+                <span class="dia-corpo"><b class="dia-tit">{a.titulo}</b><span class="dia-res">{a.resumo}</span><span class="dia-ler">{ler} →</span></span>
+              </a>
+            </div>
+          ))}
+        </div>
+      )}
     </div>
   </section>
 
@@ -202,6 +231,21 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
       const c1 = bloco.querySelector('.vcanal'); if (c1) c1.textContent = canal;
     });
   } catch (e) { /* sem rodízio: fica o vídeo de destaque */ }
+  // termo e guia do dia: pela data de Brasília, sem repetir até passar por todos
+  try {
+    const dd = JSON.parse(document.getElementById('rodizio-dia').textContent);
+    const dia = Math.floor((Date.now() - 3 * 3600e3) / 86400e3);
+    const passoD = n => [7, 11, 13, 5, 3, 1].find(p => n % p !== 0) || 1;
+    document.querySelectorAll('[data-dia]').forEach(bloco => {
+      const lista = dd[bloco.dataset.dia] || []; if (lista.length < 2) return;
+      const a = lista[(dia * passoD(lista.length)) % lista.length];
+      const c = bloco.querySelector('.dia-cartao'); if (!c) return;
+      c.href = a.url;
+      c.querySelector('.dia-capa').style.backgroundImage = a.capa ? `url(${a.capa})` : '';
+      c.querySelector('.dia-tit').textContent = a.titulo;
+      c.querySelector('.dia-res').textContent = a.resumo;
+    });
+  } catch (e) { /* sem rodízio: fica o do dia da publicação */ }
   // vídeos: o YouTube só carrega ao tocar
   document.getElementById('videos').addEventListener('click', e => {
     const f = e.target.closest('.facade'); if (!f) return;

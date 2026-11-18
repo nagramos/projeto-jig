@@ -9,10 +9,10 @@ const linhas = linhasComItens();
 const topo = recentes(8);
 const vids = videos();
 ---
-<Base title={t('Notícias do mundo do jig')} description={t('Novos jigs, varas e molinetes para light shore jigging, avaliações, vídeos dos fabricantes, eventos e técnica: o que há de novo no Japão, dos últimos 6 meses.')} ativo="noticias" lang={lang} alternates={{ pt: '/noticias/', en: '/en/noticias/' }}>
+<Base title="Jig News" description={t('Novos jigs, varas e molinetes para light shore jigging, avaliações, vídeos dos fabricantes, eventos e técnica: o que há de novo no Japão, dos últimos 6 meses.')} ativo="noticias" lang={lang} alternates={{ pt: '/noticias/', en: '/en/noticias/' }}>
   <div class="page-head" slot="head">
     <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {t('Notícias')}</div>
-    <h1>{t('Notícias do mundo do jig')}</h1>
+    <h1>Jig News</h1>
     <p>{t('Lançamentos, testes e vídeos do Japão dos últimos 6 meses, reunidos automaticamente toda segunda-feira. Mostramos só o título e levamos você à fonte original.')}</p>
   </div>
   <main class="wrap noti-pagina">

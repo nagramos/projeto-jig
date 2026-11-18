@@ -1,6 +1,6 @@
 # Prompt do GPT: carrossel de Instagram da Jigpedia (português)
 
-Criado em 19/11/2026. Os números (258 marcas, 1.605 jigs, 34 países) são de 18/11/2026: conferir e atualizar antes de postar. Versão em inglês: `PROMPT-CARROSSEL-EN.md`.
+Criado em 18/11/2026. Os números (258 marcas, 1.605 jigs, 34 países) são de 18/11/2026: conferir e atualizar antes de postar. Versão em inglês: `PROMPT-CARROSSEL-EN.md`.
 
 Como usar: colar o bloco abaixo no GPT. Formato das imagens: 1080 x 1350 px (4:5).
 

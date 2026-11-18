@@ -1,6 +1,6 @@
 # GPT prompt: Jigpedia Instagram carousel (English)
 
-Created 19 Nov 2026. The numbers (258 brands, 1,605 jigs, 34 countries) are from 18 Nov 2026: check and update before posting. Portuguese version: `PROMPT-CARROSSEL-PT.md`.
+Created 18 Nov 2026. The numbers (258 brands, 1,605 jigs, 34 countries) are from 18 Nov 2026: check and update before posting. Portuguese version: `PROMPT-CARROSSEL-PT.md`.
 
 How to use: paste the block below into GPT. Image format: 1080 x 1350 px (4:5).
 

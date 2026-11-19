@@ -1,0 +1,22 @@
+{
+  "marcas": [
+    {
+      "id": "exemplo-marca",
+      "tipo": "padrao",
+      "resumo_pt": "Exemplo é uma marca de Japão com 3 jigs cadastrados na Jigpedia, de 20 a 60 g, em 18 cores. Entre os modelos estão A, B e C. As fotos, as medidas e o link do fabricante estão em cada ficha.",
+      "resumo_en": "Exemplo is a brand from Japan with 3 jigs listed on Jigpedia, from 20 to 60 g, in 18 colors. Models include A, B and C. Each page has photos, sizes and the maker's link.",
+      "fontes": [],
+      "observacao": ""
+    }
+  ],
+  "paises": [
+    {
+      "codigo": "JP",
+      "tipo": "fonte",
+      "texto_pt": "(120 a 180 palavras, com fatos de fonte e uma frase com os dados do CSV)",
+      "texto_en": "(120 to 180 words)",
+      "fontes": ["https://exemplo.org/fonte-1", "https://exemplo.org/fonte-2"],
+      "observacao": ""
+    }
+  ]
+}

@@ -929,3 +929,6 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .jan-tab tbody th{white-space:nowrap;font-weight:600}
 .jan-cod{display:inline-flex;flex-direction:column;margin:0 var(--e4) var(--e2) 0;font-variant-numeric:tabular-nums}
 .jan-cod small{font-size:11px;color:var(--muted)}
+
+.fontes-marca{margin:var(--e2) 0 0;font-size:13px;color:var(--muted)}
+.fontes-marca a{color:var(--shu);font-weight:600}

@@ -56,3 +56,18 @@ Marque quando verificar. Para cada site, o que procurar: página do produto, fot
 - [ ] Gamakatsu https://www.gamakatsu.co.jp/ ; Nories https://www.nories.com/ ; RAID JAPAN https://www.raidjapan.com/ ; UZU http://www.uzusfl.com/ ; Shintowa https://shintowa.thebase.in/ ; Gosen https://www.gosen.jp/
 - [ ] Shimano (outros modelos; Wind Lip e Trident foram excluídos por tipo): https://fish.shimano.com/
 - [ ] 74 marcas do menu do Yahoo: `docs/prompts-gpt/pacote-pro/yahoo_marcas_pendentes_da_lista.csv`
+
+
+## D. Itens de tipo duvidoso que o GPT apontou ao escrever os resumos (19/11/2026)
+
+Decisão do dono: manter, tirar do catálogo ou reclassificar. Nada foi alterado nas fichas.
+
+| Marca | Modelo | Dúvida |
+|---|---|---|
+| STORM | GX Jig Minnow | A Rapala Japan descreve corpo de resina sólida transparente com peso interno: não é metal jig. |
+| tailwalk | KEISON JIG MINNOW | O catálogo oficial o põe em categoria de jig minnow, separada dos jigs. |
+| TICT | Plapan | A ficha não confirma corpo metálico; pode ser vibração ou plástico. |
+| Waterland | Spin Sonic | Corpo metálico com lâmina giratória: pode ser blade bait, não metal jig clássico. |
+| MADNESS | Shiriten Vibe e Bakuree Spin | Nomes e propostas de iscas diferentes de metal jig tradicional; conferir ficha a ficha. |
+| Shimotsuke | TM Tobimaru, TM Tobizaru | No site da Ohashi Fishing Gear aparecem como TuringMonkey; conferir marca ou submarca. |
+| YO-ZURI, ZERO NANA HOOK | (marcas) | Aparecem sob a estrutura da DUEL e da mazume; não afirmar empresa independente. |

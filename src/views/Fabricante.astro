@@ -14,6 +14,7 @@ const faixasUsadas = FAIXAS.filter(f => jigsFab.some(j => faixasDoJig(j).include
 const cores = totalCores(jigsFab);
 const paisNome = nomePais(fab.country, lang);
 // em inglês, sem texto traduzido, entra uma frase objetiva montada com os dados (evita página vazia)
+const fontesMarca = [...new Map((fab.summarySources || []).map(u => [new URL(u).hostname.replace(/^www\./, ''), u])).entries()].slice(0, 3);
 const resumo = lang === 'en'
   ? (fab.summary?.en || `${fab.name}${fab.nameJa ? ` (${fab.nameJa})` : ''} is a jig brand${paisNome ? ` from ${paisNome}` : ''}. Jigpedia lists ${jigsFab.length} ${jigsFab.length === 1 ? 'model' : 'models'} with weights${totalCores(jigsFab) ? ', colors' : ''} and lengths.`)
   : (fab.summary?.pt || '');
@@ -71,6 +72,7 @@ const jsonLd = [
         <div class="sec-head"><div><div class="kicker">{t('A marca')} <span class="jp">ブランド</span></div><h2>{t('Sobre {n}', { n: fab.name })}</h2></div></div>
         {dados.length > 0 && <dl class="dados-marca">{dados.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
         {resumo && <p>{resumo}</p>}
+        {fontesMarca.length > 0 && <p class="fontes-marca">{t('Fontes')}: {fontesMarca.map(([h, u], i) => <>{i > 0 && ' · '}<a href={u} target="_blank" rel="noopener">{h} ↗</a></>)}</p>}
         {fab.filhas && <p>{t('Marcas do grupo')}: {fab.filhas.map((x, i) => <>{i > 0 && ' · '}<a href={urlFab(x, lang)}>{x.name}</a></>)}</p>}
         {fab.marcaMae && <p>{t('Parte do grupo')} <a href={urlFab(fab.marcaMae, lang)}>{fab.marcaMae.name}</a>.</p>}
         {historia && <p>{historia}</p>}

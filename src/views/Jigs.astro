@@ -1,11 +1,21 @@
 ---
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
-import { jigs, fabricantes, FAIXAS, paises, nomePais } from '../lib/dados.js';
+import { jigs, fabricantes, FAIXAS, paises, nomePais, urlJig, pesos, faixaPesos, faixasDoJig, fabricante } from '../lib/dados.js';
 import { tr, rota } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
-const textosJs = { um: t('{n} jig', { n: '#' }), varios: t('{n} jigs', { n: '#' }) };
+const PASSO = 60; // jigs por vez: a página abre leve e o "Carregar mais" mostra o resto
+const textosJs = { um: t('{n} jig', { n: '#' }), varios: t('{n} jigs', { n: '#' }), mais: t('Carregar mais'), restam: t('restam {n}', { n: '#' }), cor: t('cor'), cores: t('cores'), fora: t('Fora de linha'), passo: PASSO };
+// Dados compactos de todos os jigs (para filtrar e mostrar mais sem pôr 1.600 cartões na página)
+const itens = jigs.map(j => {
+  const fab = fabricante(j.manufacturer);
+  return {
+    u: urlJig(j, lang), n: j.name, m: fab?.name || '', f: j.manufacturer, p: fab?.country || '',
+    x: faixasDoJig(j).join(' '), b: [j.name, j.nameJa, fab?.name, j.series].filter(Boolean).join(' ').toLowerCase(),
+    i: j.images?.main || '', w: faixaPesos(pesos(j), lang), c: j.colors?.length || 0, o: j.discontinued ? 1 : 0,
+  };
+});
 ---
 <Base title={t('Catálogo de jigs')} ativo="jigs" lang={lang} alternates={{ pt: '/jigs/', en: '/en/jigs/' }} description={t('{j} jigs de {m} marcas. Filtre por marca, peso ou nome.', { j: jigs.length, m: fabricantes.length })}>
   <div class="page-head" slot="head">
@@ -33,47 +43,65 @@ const textosJs = { um: t('{n} jig', { n: '#' }), varios: t('{n} jigs', { n: '#' 
         <span class="contagem" id="contagem">{t('{n} jigs', { n: jigs.length })}</span>
       </form>
       <div class="grid-jigs" id="lista">
-        {jigs.map(j => <JigCard jig={j} lang={lang} />)}
+        {jigs.slice(0, PASSO).map(j => <JigCard jig={j} lang={lang} />)}
       </div>
+      <div class="mais-box"><button type="button" class="vmais" id="mais" hidden></button></div>
       <div class="vazio-box" id="nada" hidden>{t('Nenhum jig encontrado com esses filtros.')}</div>
     </section>
   </main>
 </Base>
 
 <script type="application/json" id="i18n-jigs" set:html={JSON.stringify(textosJs)}></script>
+<script type="application/json" id="dados-jigs" set:html={JSON.stringify(itens)}></script>
 <script>
   const T = JSON.parse(document.getElementById('i18n-jigs').textContent);
+  const TODOS = JSON.parse(document.getElementById('dados-jigs').textContent);
   const form = document.getElementById('filtros');
-  const cards = [...document.querySelectorAll('#lista .card')];
+  const lista = document.getElementById('lista');
   const contagem = document.getElementById('contagem');
   const nada = document.getElementById('nada');
+  const mais = document.getElementById('mais');
   const params = new URLSearchParams(location.search);
   for (const k of ['fabricante', 'pais', 'peso', 'q']) if (params.get(k)) form.elements[k].value = params.get(k);
 
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  // mesmo cartão do componente JigCard
+  const cartao = j => `<a class="card" href="${esc(j.u)}">${j.i
+    ? `<div class="img"><img src="${esc(j.i)}" alt="${esc(j.m ? j.m + ' ' + j.n : j.n)}" loading="lazy" decoding="async"></div>`
+    : '<div class="img vazio" aria-hidden="true"></div>'}<div class="body"><div class="mk">${esc(j.m)}</div><h3><span class="nm">${esc(j.n)}</span>${j.o ? `<span class="fora">${esc(T.fora)}</span>` : ''}</h3><div class="w"><span class="p">${esc(j.w)}</span>${j.c > 0 ? `<span class="c"><i aria-hidden="true"></i>${j.c} ${j.c === 1 ? T.cor : T.cores}</span>` : ''}</div></div></a>`;
+
+  let filtrados = TODOS, mostrados = 0, primeiro = true;
+  function pintar(reiniciar) {
+    if (reiniciar) { lista.innerHTML = ''; mostrados = 0; }
+    const fim = Math.min(mostrados + T.passo, filtrados.length);
+    lista.insertAdjacentHTML('beforeend', filtrados.slice(mostrados, fim).map(cartao).join(''));
+    mostrados = fim;
+    const resta = filtrados.length - mostrados;
+    mais.hidden = resta <= 0;
+    mais.textContent = `${T.mais} (${T.restam.replace('#', String(resta))})`;
+  }
   function aplicar() {
     const fab = form.elements.fabricante.value;
     const pais = form.elements.pais.value;
     const peso = form.elements.peso.value;
     const q = form.elements.q.value.trim().toLowerCase();
-    let n = 0;
-    for (const c of cards) {
-      const ok = (!fab || c.dataset.fab === fab)
-        && (!pais || c.dataset.pais === pais)
-        && (!peso || c.dataset.faixas.split(' ').includes(peso))
-        && (!q || c.dataset.busca.includes(q));
-      c.hidden = !ok;
-      if (ok) n++;
-    }
+    filtrados = TODOS.filter(c => (!fab || c.f === fab) && (!pais || c.p === pais) && (!peso || c.x.split(' ').includes(peso)) && (!q || c.b.includes(q)));
+    const n = filtrados.length;
     contagem.textContent = (n === 1 ? T.um : T.varios).replace('#', String(n));
     nada.hidden = n > 0;
+    // primeira passada sem filtro: os primeiros cartões já vieram no HTML
+    if (primeiro && n === TODOS.length) { mostrados = lista.children.length; const resta = n - mostrados; mais.hidden = resta <= 0; mais.textContent = `${T.mais} (${T.restam.replace('#', String(resta))})`; }
+    else pintar(true);
+    primeiro = false;
     const u = new URL(location.href);
     for (const k of ['fabricante', 'pais', 'peso', 'q']) form.elements[k].value ? u.searchParams.set(k, form.elements[k].value.trim()) : u.searchParams.delete(k);
     history.replaceState(null, '', u);
   }
   form.addEventListener('input', aplicar);
+  mais.addEventListener('click', () => pintar(false));
   aplicar();
 </script>
 
 <style>
-  .card[hidden]{display:none}
+  .mais-box{display:flex;justify-content:center}
 </style>

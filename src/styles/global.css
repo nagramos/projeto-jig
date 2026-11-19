@@ -932,3 +932,5 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 
 .fontes-marca{margin:var(--e2) 0 0;font-size:13px;color:var(--muted)}
 .fontes-marca a{color:var(--shu);font-weight:600}
+
+.hub-contexto p{max-width:75ch;line-height:1.65}

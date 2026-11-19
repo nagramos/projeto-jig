@@ -2,6 +2,7 @@
 // Geradas dos dados do catálogo. Só existem quando há jigs suficientes (evita página rasa).
 import { jigs, fabricantes, paises, FAIXAS, faixasDoJig, pesos, PAISES, nomePais, fabricante } from './dados.js';
 import { rota } from './i18n.js';
+import paisesTextos from '../../data/paises-textos.json';
 
 export const MIN_PESO = 12; // jigs para existir uma página de peso
 export const MIN_PAIS = 8; // jigs para existir uma página de país
@@ -56,3 +57,6 @@ export function cortar(texto, max = 155) {
   const c = t.slice(0, max - 1);
   return c.slice(0, c.lastIndexOf(' ')).replace(/[,;:(\s]+$/, '') + '…';
 }
+
+/** Texto de contexto do país (escrito com fontes), se houver: { pt, en, fontes } */
+export const textoPais = code => paisesTextos[code] || null;

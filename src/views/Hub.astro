@@ -3,7 +3,7 @@
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import BrandTile from '../components/BrandTile.astro';
-import { hubsPeso, hubsPais, topMarcas, urlPeso, cortar } from '../lib/hubs.js';
+import { hubsPeso, hubsPais, topMarcas, urlPeso, cortar, textoPais } from '../lib/hubs.js';
 import { nomePais, pesos, totalCores, faixaTotal } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 
@@ -56,6 +56,8 @@ if (tipo === 'peso') {
   vizinhos = hubsPais.filter(h => h.code !== hub.code).slice(0, 8).map(h => ({ href: rota(lang, `/pais/${h.slug}/`), nome: nomePais(h.code, lang) }));
 }
 const jigsMostrados = hub.jigs.slice(0, LIMITE);
+const contexto = tipo === 'pais' ? textoPais(hub.code) : null;
+const fontesCtx = [...new Map((contexto?.fontes || []).map(u => [new URL(u).hostname.replace(/^www\./, ''), u])).entries()].slice(0, 3);
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
@@ -78,6 +80,13 @@ const jsonLd = [
         <span>{tipo === 'peso' ? (en ? 'Other weights' : 'Outros pesos') : (en ? 'Other countries' : 'Outros países')}</span>
         {vizinhos.map(v => <a class="faixa" href={v.href}>{v.nome}</a>)}
       </nav>
+    )}
+    {contexto && (
+      <section class="hub-contexto">
+        <h2>{en ? `Jig fishing context: ${nomePais(hub.code, lang)}` : `Contexto da pesca com jig: ${nomePais(hub.code, lang)}`}</h2>
+        <p>{en ? contexto.en : contexto.pt}</p>
+        {fontesCtx.length > 0 && <p class="fontes-marca">{en ? 'Sources' : 'Fontes'}: {fontesCtx.map(([h, u], i) => <>{i > 0 && ' · '}<a href={u} target="_blank" rel="noopener">{h} ↗</a></>)}</p>}
+      </section>
     )}
     {tipo === 'pais' && (
       <section>

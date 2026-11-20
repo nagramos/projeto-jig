@@ -36,3 +36,6 @@ Lições das rodadas importadas: o GPT erra ao dizer que não há logo ou foto (
 - Escritos e salvos aqui: [BR-01](BR-01.md) (Brasil, substituído pelo BR-02) e [AM-01](AM-01.md) (América do Sul e Canadá, a enviar).
 - [BR-02](BR-02.md): Brasil e Cone Sul (Argentina, Uruguai e Paraguai). Voltou parcial em 19/11/2026: NS Iscas Artificiais (37 modelos) importada; Maruri fora (origem não comprovada, site bloqueou o acesso); Gênesis, Big Ones, Real Jigs, Cromer, Jig Lumi, Jumelo, Itaipu, HS, Grouper e NG Artificiais ficaram pendentes.
 - [BR-03](BR-03.md): Brasil, segunda passada (fechar as pendentes e varrer estado por estado). Status: a enviar.
+
+## Revisão de uma marca
+- [ZEAKE-01](ZEAKE-01.md): revisão completa da Zeake (Japão). Voltou em 20/11/2026; as fotos originais e os textos oficiais foram lidos pelo Claude direto das páginas do site, e o pacote do GPT serviu para conferir os 123 códigos e nomes de cor (coincidiram 100%). Importado.

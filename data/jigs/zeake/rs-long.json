@@ -3,30 +3,16 @@
   "slug": "rs-long",
   "manufacturer": "zeake",
   "name": "RS-LONG",
-  "nameJa": null,
+  "nameJa": "RSロング",
   "series": null,
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 60,
-      "lengthMm": 129
-    },
-    {
-      "weightG": 80,
-      "lengthMm": 142
-    },
-    {
-      "weightG": 100,
-      "lengthMm": 153
-    },
-    {
-      "weightG": 120,
-      "lengthMm": 162
-    },
-    {
-      "weightG": 150,
-      "lengthMm": 176
+      "lengthMm": 129,
+      "widthMm": null,
+      "priceJpy": 1155
     }
   ],
   "variants": [],
@@ -36,116 +22,147 @@
       "nameJa": "フルシルバー",
       "name": "Full Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
-        60,
-        80,
-        100,
-        120,
-        150
+        60
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/rs-long/RSL001.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01172-1-341x228x43x19x263x175x1664260487.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC01172-1.jpg",
+      "jan": []
     },
     {
       "code": "RSL002",
       "nameJa": "マイワシ",
       "name": "Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
-        60,
-        80,
-        100,
-        120,
-        150
+        60
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/rs-long/RSL002.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01170-1-341x228x43x29x263x175x1664260484.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC01170-1.jpg",
+      "jan": []
+    },
+    {
+      "code": "RSL003",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": "/images/jigs/zeake/rs-long/RSL003.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC01167-1.jpg",
+      "jan": []
     },
     {
       "code": "RSL005",
       "nameJa": "ブルーピンク",
       "name": "Blue Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
-        60,
-        80,
-        100,
-        120,
-        150
+        60
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/rs-long/RSL005.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01171-1-341x228x46x29x263x175x1664260485.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC01171-1.jpg",
+      "jan": []
     },
     {
       "code": "RSL008",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
-        60,
-        80,
-        100,
-        120,
-        150
+        60
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/rs-long/RSL008.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01173-1-341x228x46x22x263x175x1664260488.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC01173-1.jpg",
+      "jan": []
     },
     {
       "code": "RSL016",
       "nameJa": "グローヘッドシルバー",
       "name": "Glow Head Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
-        60,
-        80,
-        100,
-        120,
-        150
+        60
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/rs-long/RSL016.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01174-1-370x247x65x33x263x175x1664260490.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC01174-1.jpg",
+      "jan": []
     },
     {
       "code": "RSL017",
       "nameJa": "グローピンク",
       "name": "Glow Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
-        60,
-        80,
-        100,
-        120,
-        150
+        60
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/rs-long/RSL017.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/RS-long-341x228x43x31x263x175x1666246303.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/RS-long.jpg",
+      "jan": []
+    },
+    {
+      "code": "RSL018",
+      "nameJa": "アカキングローベリー",
+      "name": "Red-Gold Glow Belly",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": "/images/jigs/zeake/rs-long/RSL018.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC01165-1.jpg",
+      "jan": []
+    },
+    {
+      "code": "RSL019",
+      "nameJa": "グリーンシルバー",
+      "name": "Green Silver",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": "/images/jigs/zeake/rs-long/RSL019.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC01169-1.jpg",
+      "jan": []
+    },
+    {
+      "code": "RSL050",
+      "nameJa": "グリーンゴールドグローベリー",
+      "name": "Green Gold Glow Belly",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60
+      ],
+      "image": "/images/jigs/zeake/rs-long/RSL050.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC01168-1.jpg",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "大型青物ショア・オフショア対応ジグ\n\n<strong class=\"brz-cp-color8\"\n\n>feature\n\nRSロングは、ショア、オフショアを問わず、大型青物などをメインターゲットに開発。1日中キャストすることを考慮し操作性と軽快さを追求。\n\n重心をセンターよりの後方にすることで、安定した飛行姿勢のロングキャストを実現。左右非対称のボディは、ジャーク時の軽快さと斜めのスライドフォールを再現。\n\nストレスの少ないロッドワークで左右にスライドしながら広範囲にアピールします。\n\nボディに対し垂直に設定されたアイは、フックの可動域を広くし、フォール時のフッキング効率を高め、本来のサイズ感を強調することで、ターゲットを魅了します。\n\n左右非対称\n\n片側、スリット入り",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/zeake/rs-long/RSL001.webp",
     "gallery": []
@@ -159,31 +176,13 @@
   "howToFish": {
     "pt": ""
   },
+  "discontinued": false,
   "addedAt": "2026-11-06",
   "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "zeake-rs-long"
-    ],
-    "reader": "zeake",
+    "reader": "novos/zeake-revisao",
     "url": "https://zeake.jp/items/rs-long/",
-    "fetchedAt": "2026-11-06",
-    "reviewedAt": "2026-11-06"
-  },
-  "discontinued": false,
-  "features": [],
-  "description": {
-    "ja": "RSロングは、ショア、オフショアを問わず、大型青物などをメインターゲットに開発。1日中キャストすることを考慮し操作性と軽快さを追求。\n\n重心をセンターよりの後方にすることで、安定した飛行姿勢のロングキャストを実現。左右非対称のボディは、ジャーク時の軽快さと斜めのスライドフォールを再現。\n\nストレスの少ないロッドワークで左右にスライドしながら広範囲にアピールします。\n\nボディに対し垂直に設定されたアイは、フックの可動域を広くし、フォール時のフッキング効率を高め、本来のサイズ感を強調することで、ターゲットを魅了します。",
-    "pt": ""
-  },
-  "usage": [
-    {
-      "image": "/images/jigs/zeake/rs-long/uso-1.webp",
-      "source": "https://zeake.jp/wp-content/uploads/brizy/imgs/19d3aaa5c9028c715c0cd3df78774d22-510x340x0x0x497x340x1666341068.jpg"
-    },
-    {
-      "image": "/images/jigs/zeake/rs-long/uso-2.webp",
-      "source": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC01068-1-555x370x0x0x555x370x1666246583.jpg"
-    }
-  ]
+    "fetchedAt": "2026-11-20",
+    "reviewedAt": null,
+    "note": "Códigos, nomes de cor, preços (com imposto) e textos copiados da página oficial; peso por cor = pesos da tabela de preço da mesma seção da página. A linha tem também 80/100/120/150 g (fora do catálogo, que só traz até 60 g)."
+  }
 }

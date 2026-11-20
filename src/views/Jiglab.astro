@@ -34,7 +34,8 @@ const passos = [
       <h1>Jiglab</h1>
       <p class="jg-lede">{t('Escolha o jig certo para cada peixe, cenário e condição do mar.')}</p>
       <div class="jg-caixa">
-        <iframe src="/jogos/jiglab/jogo.html" title="Jiglab" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+        {/* sem ".html": o Cloudflare redireciona (307) de /jogo.html para /jogo; apontamos direto para evitar o salto extra */}
+        <iframe src="/jogos/jiglab/jogo" title="Jiglab" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
       </div>
       <section class="jg-como" aria-labelledby="como-jogar-titulo">
         <h2 id="como-jogar-titulo">{t('Como jogar')}</h2>

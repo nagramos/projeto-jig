@@ -1,0 +1,538 @@
+{
+  "id": "ns-iscas-artificiais/pita",
+  "slug": "pita",
+  "manufacturer": "ns-iscas-artificiais",
+  "name": "Pita",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 50,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": null,
+      "name": "Hotstamp Listra Glow Preto",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/001.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772853057099-2c4xld.jpg",
+      "jan": []
+    },
+    {
+      "code": "002",
+      "nameJa": null,
+      "name": "Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/002.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773108257476-f9vs3q.jpg",
+      "jan": []
+    },
+    {
+      "code": "003",
+      "nameJa": null,
+      "name": "Listra Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/003.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773106827724-j3hqo9.jpeg",
+      "jan": []
+    },
+    {
+      "code": "004",
+      "nameJa": null,
+      "name": "Hotstamp Glow Killer",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/004.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773107001972-pj1ynb.jpeg",
+      "jan": []
+    },
+    {
+      "code": "005",
+      "nameJa": null,
+      "name": "Glow Laranjão",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/005.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773107240956-p8yak2.jpeg",
+      "jan": []
+    },
+    {
+      "code": "006",
+      "nameJa": null,
+      "name": "Hotstamp Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/006.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773107444312-lbqq2c.jpg",
+      "jan": []
+    },
+    {
+      "code": "007",
+      "nameJa": null,
+      "name": "Hotstamp Listra Glow Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/007.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773107662387-jlgzv6.jpg",
+      "jan": []
+    },
+    {
+      "code": "008",
+      "nameJa": null,
+      "name": "Hotstamp Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/008.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773107892042-9pb9mp.jpg",
+      "jan": []
+    },
+    {
+      "code": "009",
+      "nameJa": null,
+      "name": "Listra Glow Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/009.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773109415688-075rn4.jpg",
+      "jan": []
+    },
+    {
+      "code": "010",
+      "nameJa": null,
+      "name": "Cromado",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/010.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773109612484-0zcc6g.jpg",
+      "jan": []
+    },
+    {
+      "code": "011",
+      "nameJa": null,
+      "name": "Hotstamp Prata",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/011.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773109825358-m7jo2v.jpg",
+      "jan": []
+    },
+    {
+      "code": "012",
+      "nameJa": null,
+      "name": "Hotstamp Listra Glow Prata",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/012.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773110015016-qqi77.jpg",
+      "jan": []
+    },
+    {
+      "code": "013",
+      "nameJa": null,
+      "name": "Hotstamp Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/013.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774984018561-iun1jtv.jpg",
+      "jan": []
+    },
+    {
+      "code": "014",
+      "nameJa": null,
+      "name": "Hotstamp Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/014.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774191166721-fq0w2.jpg",
+      "jan": []
+    },
+    {
+      "code": "015",
+      "nameJa": null,
+      "name": "Listra Glow Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/015.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774191313094-zxeirp.jpg",
+      "jan": []
+    },
+    {
+      "code": "016",
+      "nameJa": null,
+      "name": "Hotstamp Cofrinho",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/016.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774375282277-you1e7.jpg",
+      "jan": []
+    },
+    {
+      "code": "017",
+      "nameJa": null,
+      "name": "Hotstamp Olinda",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/017.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/media/IMG_9589.jpg",
+      "jan": []
+    },
+    {
+      "code": "018",
+      "nameJa": null,
+      "name": "Hotstamp Fusilier",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/018.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/media/IMG_9627.jpg",
+      "jan": []
+    },
+    {
+      "code": "019",
+      "nameJa": null,
+      "name": "Hotstamp Listra Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/019.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774375811504-sjamao.jpg",
+      "jan": []
+    },
+    {
+      "code": "020",
+      "nameJa": null,
+      "name": "Hotstamp Listra Glow Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/020.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774192766305-0fy966.jpg",
+      "jan": []
+    },
+    {
+      "code": "021",
+      "nameJa": null,
+      "name": "Hotstamp Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/021.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774193401958-5exj8e.jpg",
+      "jan": []
+    },
+    {
+      "code": "022",
+      "nameJa": null,
+      "name": "Glow Perfeita",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/022.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/media/IMG_9587.jpg",
+      "jan": []
+    },
+    {
+      "code": "023",
+      "nameJa": null,
+      "name": "Hotstamp Glow Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/023.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774193736801-tu0kn.jpg",
+      "jan": []
+    },
+    {
+      "code": "024",
+      "nameJa": null,
+      "name": "Hotstamp Listra Glow Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/024.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774193910618-x1xwo.jpg",
+      "jan": []
+    },
+    {
+      "code": "025",
+      "nameJa": null,
+      "name": "Hotstamp Glow Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/025.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774984030970-nuojlh.jpg",
+      "jan": []
+    },
+    {
+      "code": "026",
+      "nameJa": null,
+      "name": "Hotstamp Galaxy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/026.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774375379959-dxvks7c.jpg",
+      "jan": []
+    },
+    {
+      "code": "027",
+      "nameJa": null,
+      "name": "Hotstamp Glow Cofrinho",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/027.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774376364615-0q65g.jpg",
+      "jan": []
+    },
+    {
+      "code": "028",
+      "nameJa": null,
+      "name": "Hotstamp Glow Fusilier",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/028.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/media/IMG_9627.jpg",
+      "jan": []
+    },
+    {
+      "code": "029",
+      "nameJa": null,
+      "name": "Hotstamp Listra Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/029.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774376744376-28n6ib.jpg",
+      "jan": []
+    },
+    {
+      "code": "030",
+      "nameJa": null,
+      "name": "Hotstamp Listra Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/030.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774376920749-519mbn.jpg",
+      "jan": []
+    },
+    {
+      "code": "031",
+      "nameJa": null,
+      "name": "Hotstamp Listra Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/031.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774377085132-np2g7.jpg",
+      "jan": []
+    },
+    {
+      "code": "032",
+      "nameJa": null,
+      "name": "Hotstamp Glow Olinda",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/032.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/media/IMG_9589.jpg",
+      "jan": []
+    },
+    {
+      "code": "033",
+      "nameJa": null,
+      "name": "Hotstamp Glow Galaxy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/033.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774384843094-tyxfeg.jpg",
+      "jan": []
+    },
+    {
+      "code": "034",
+      "nameJa": null,
+      "name": "Hotstamp Sunset",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/034.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774385047963-o99u7.jpg",
+      "jan": []
+    },
+    {
+      "code": "035",
+      "nameJa": null,
+      "name": "Hotstamp Glow Sunset",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        50
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/pita/035.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774385274689-e3ztug.jpg",
+      "jan": []
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/ns-iscas-artificiais/pita/001.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.nsiscas.com.br/produtos/pita",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-20",
+  "addedTs": "2026-11-20T06:01:23.575Z",
+  "source": {
+    "reader": "novos/ns-iscas-artificiais",
+    "url": "https://www.nsiscas.com.br/produtos/pita",
+    "fetchedAt": "2026-11-20",
+    "reviewedAt": null
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "id": "ns-iscas-artificiais/mie",
+  "slug": "mie",
+  "manufacturer": "ns-iscas-artificiais",
+  "name": "Mie",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 10,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": null,
+      "name": "Glow Laranjão",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/001.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773012868965-ch9v98.jpg",
+      "jan": []
+    },
+    {
+      "code": "002",
+      "nameJa": null,
+      "name": "Hotstamp Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/002.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773012252200-iqi9ha.jpg",
+      "jan": []
+    },
+    {
+      "code": "003",
+      "nameJa": null,
+      "name": "Hotstamp Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/003.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773012325562-0kdys4.jpg",
+      "jan": []
+    },
+    {
+      "code": "004",
+      "nameJa": null,
+      "name": "Inteiro Laranjão",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/004.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773012399743-7graan.jpg",
+      "jan": []
+    },
+    {
+      "code": "005",
+      "nameJa": null,
+      "name": "Glow Perfeita",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/005.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773012475362-klxrd.jpg",
+      "jan": []
+    },
+    {
+      "code": "006",
+      "nameJa": null,
+      "name": "Hotstamp Rosa Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/006.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773012538201-egu27s.jpg",
+      "jan": []
+    },
+    {
+      "code": "007",
+      "nameJa": null,
+      "name": "Hotstamp Listra Glow Prata",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/007.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773012619933-5atux.jpg",
+      "jan": []
+    },
+    {
+      "code": "008",
+      "nameJa": null,
+      "name": "Listra Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/008.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773012695689-ctk0s8.jpg",
+      "jan": []
+    },
+    {
+      "code": "009",
+      "nameJa": null,
+      "name": "Cromado",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/009.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773012752759-k6zzrq.jpg",
+      "jan": []
+    },
+    {
+      "code": "010",
+      "nameJa": null,
+      "name": "Inteiro Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/010.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773012806527-ewvm0a.jpg",
+      "jan": []
+    },
+    {
+      "code": "011",
+      "nameJa": null,
+      "name": "Hotstamp Prata",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/011.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773012938089-1fj89.jpg",
+      "jan": []
+    },
+    {
+      "code": "012",
+      "nameJa": null,
+      "name": "Hotstamp Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/012.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774982250097-kfqd4.jpg",
+      "jan": []
+    },
+    {
+      "code": "013",
+      "nameJa": null,
+      "name": "Hotstamp Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/013.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773939357531-bgsqih.jpg",
+      "jan": []
+    },
+    {
+      "code": "014",
+      "nameJa": null,
+      "name": "Listra Glow Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/014.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773939415024-tskgh.jpg",
+      "jan": []
+    },
+    {
+      "code": "015",
+      "nameJa": null,
+      "name": "Listra Glow Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/015.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773939468288-3e2ky.jpg",
+      "jan": []
+    },
+    {
+      "code": "016",
+      "nameJa": null,
+      "name": "Hotstamp Glow Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/016.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773939552212-997675.jpg",
+      "jan": []
+    },
+    {
+      "code": "017",
+      "nameJa": null,
+      "name": "Hotstamp Glow Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/017.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774982260037-dzplsl.jpg",
+      "jan": []
+    },
+    {
+      "code": "018",
+      "nameJa": null,
+      "name": "Hotstamp Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/018.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773939719839-ho60fh.jpg",
+      "jan": []
+    },
+    {
+      "code": "019",
+      "nameJa": null,
+      "name": "Hotstamp Glow Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        30,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/mie/019.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773939787587-51zuzl.jpg",
+      "jan": []
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/ns-iscas-artificiais/mie/001.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.nsiscas.com.br/produtos/mie",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-20",
+  "addedTs": "2026-11-20T05:58:29.044Z",
+  "source": {
+    "reader": "novos/ns-iscas-artificiais",
+    "url": "https://www.nsiscas.com.br/produtos/mie",
+    "fetchedAt": "2026-11-20",
+    "reviewedAt": null
+  }
+}

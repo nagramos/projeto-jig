@@ -1,0 +1,412 @@
+{
+  "id": "ns-iscas-artificiais/bunny",
+  "slug": "bunny",
+  "manufacturer": "ns-iscas-artificiais",
+  "name": "Bunny",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 10,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": null,
+      "name": "Hotstamp Cabeça Vermelha",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/001.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772842251900-4hp74r.jpg",
+      "jan": []
+    },
+    {
+      "code": "002",
+      "nameJa": null,
+      "name": "Hotstamp Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/002.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772842343649-apsaf.jpg",
+      "jan": []
+    },
+    {
+      "code": "003",
+      "nameJa": null,
+      "name": "Hotstamp Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/003.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772842427951-0kmfd.jpg",
+      "jan": []
+    },
+    {
+      "code": "004",
+      "nameJa": null,
+      "name": "Hotstamp Olinda",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/004.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772842525097-n70u1.jpg",
+      "jan": []
+    },
+    {
+      "code": "005",
+      "nameJa": null,
+      "name": "Hotstamp Rosa Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/005.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772842614145-q91y42.jpg",
+      "jan": []
+    },
+    {
+      "code": "006",
+      "nameJa": null,
+      "name": "Cromado",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/006.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772842702743-ky1a0gq.jpg",
+      "jan": []
+    },
+    {
+      "code": "007",
+      "nameJa": null,
+      "name": "Hotstamp Preto",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/007.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773196203272-0x7g9.jpg",
+      "jan": []
+    },
+    {
+      "code": "008",
+      "nameJa": null,
+      "name": "Hotstamp Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/008.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773196260534-ygu7tn.jpg",
+      "jan": []
+    },
+    {
+      "code": "009",
+      "nameJa": null,
+      "name": "Hotstamp Roxo",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/009.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773196321910-tinhz.jpg",
+      "jan": []
+    },
+    {
+      "code": "010",
+      "nameJa": null,
+      "name": "Hotstamp Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/010.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773871333393-rcqtr.jpg",
+      "jan": []
+    },
+    {
+      "code": "011",
+      "nameJa": null,
+      "name": "Hotstamp Cofrinho",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/011.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773871381385-sc6x0b.jpg",
+      "jan": []
+    },
+    {
+      "code": "012",
+      "nameJa": null,
+      "name": "Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/012.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773871598101-5rbwdn.jpg",
+      "jan": []
+    },
+    {
+      "code": "013",
+      "nameJa": null,
+      "name": "Hotstamp Fusilier",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/013.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773871649504-fkkmwo.jpg",
+      "jan": []
+    },
+    {
+      "code": "014",
+      "nameJa": null,
+      "name": "Hotstamp Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/014.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773871723525-1lo8ol.jpg",
+      "jan": []
+    },
+    {
+      "code": "015",
+      "nameJa": null,
+      "name": "Hotstamp Glow Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/015.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773871934042-7wd7zc.jpg",
+      "jan": []
+    },
+    {
+      "code": "016",
+      "nameJa": null,
+      "name": "Hotstamp Glow Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/016.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773871997886-l6svlg.jpg",
+      "jan": []
+    },
+    {
+      "code": "017",
+      "nameJa": null,
+      "name": "Hotstamp Glow Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/017.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773872077461-fod40n.jpg",
+      "jan": []
+    },
+    {
+      "code": "018",
+      "nameJa": null,
+      "name": "Hotstamp Glow Cabeça Vermelha",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/018.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773872145003-hn3rsh.jpg",
+      "jan": []
+    },
+    {
+      "code": "019",
+      "nameJa": null,
+      "name": "Hotstamp Glow Cofrinho",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/019.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773872241833-qcwtke.jpg",
+      "jan": []
+    },
+    {
+      "code": "020",
+      "nameJa": null,
+      "name": "Hotstamp Glow Fusilier",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/020.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773872301864-l2htpb.jpg",
+      "jan": []
+    },
+    {
+      "code": "021",
+      "nameJa": null,
+      "name": "Hotstamp Glow Olinda",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/021.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773872368502-21o6o9.jpg",
+      "jan": []
+    },
+    {
+      "code": "022",
+      "nameJa": null,
+      "name": "Hotstamp Glow Preto",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        30
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/bunny/022.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773872430885-7efq2.jpg",
+      "jan": []
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/ns-iscas-artificiais/bunny/001.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.nsiscas.com.br/produtos/bunny",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-20",
+  "addedTs": "2026-11-20T05:52:05.137Z",
+  "source": {
+    "reader": "novos/ns-iscas-artificiais",
+    "url": "https://www.nsiscas.com.br/produtos/bunny",
+    "fetchedAt": "2026-11-20",
+    "reviewedAt": null
+  }
+}

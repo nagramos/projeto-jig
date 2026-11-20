@@ -1,0 +1,492 @@
+{
+  "id": "ns-iscas-artificiais/hidda",
+  "slug": "hidda",
+  "manufacturer": "ns-iscas-artificiais",
+  "name": "Hidda",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": null,
+      "name": "Hotstamp Glow Killer",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/001.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772847776550-12gf2.jpeg",
+      "jan": []
+    },
+    {
+      "code": "002",
+      "nameJa": null,
+      "name": "Holográfico Olinda",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/002.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772848062835-bpb6ap.jpeg",
+      "jan": []
+    },
+    {
+      "code": "003",
+      "nameJa": null,
+      "name": "Holográfico Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/003.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772848514945-cp361c.jpeg",
+      "jan": []
+    },
+    {
+      "code": "004",
+      "nameJa": null,
+      "name": "Holográfico Verde Bandeira",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/004.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772849027884-7o22z.jpeg",
+      "jan": []
+    },
+    {
+      "code": "005",
+      "nameJa": null,
+      "name": "Holográfico Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/005.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772849263391-ec76f.jpeg",
+      "jan": []
+    },
+    {
+      "code": "006",
+      "nameJa": null,
+      "name": "Cromado Holográfico Cromado",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/006.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772849517972-w4rhff.jpeg",
+      "jan": []
+    },
+    {
+      "code": "007",
+      "nameJa": null,
+      "name": "Holográfico Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/007.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1772849729180-cxh7hj.jpeg",
+      "jan": []
+    },
+    {
+      "code": "008",
+      "nameJa": null,
+      "name": "Holográfico Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/008.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774378605528-ehd80r.jpg",
+      "jan": []
+    },
+    {
+      "code": "009",
+      "nameJa": null,
+      "name": "Cromado",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/009.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774378775275-3mv3a.jpg",
+      "jan": []
+    },
+    {
+      "code": "010",
+      "nameJa": null,
+      "name": "Holográfico Cofrinho",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/010.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/media/IMG_9688.jpg",
+      "jan": []
+    },
+    {
+      "code": "011",
+      "nameJa": null,
+      "name": "Holográfico Fusilier",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/011.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/media/IMG_9689.jpg",
+      "jan": []
+    },
+    {
+      "code": "012",
+      "nameJa": null,
+      "name": "Hotstamp Galaxy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/012.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773878144683-g1rw3k4.jpg",
+      "jan": []
+    },
+    {
+      "code": "013",
+      "nameJa": null,
+      "name": "Hotstamp Sunset",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/013.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773878269304-61pl9.jpg",
+      "jan": []
+    },
+    {
+      "code": "014",
+      "nameJa": null,
+      "name": "Holográfico Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/014.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773878589638-cflepn.jpeg",
+      "jan": []
+    },
+    {
+      "code": "015",
+      "nameJa": null,
+      "name": "Holográfico Glow Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/015.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773878801445-1kfl9i.jpeg",
+      "jan": []
+    },
+    {
+      "code": "016",
+      "nameJa": null,
+      "name": "Holográfico Glow Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/016.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774378617643-vy5fxa.jpg",
+      "jan": []
+    },
+    {
+      "code": "017",
+      "nameJa": null,
+      "name": "Holográfico Glow Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/017.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773879139480-0rd218.jpeg",
+      "jan": []
+    },
+    {
+      "code": "018",
+      "nameJa": null,
+      "name": "Holográfico Ilhéus",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/018.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774379023870-racs36.jpg",
+      "jan": []
+    },
+    {
+      "code": "019",
+      "nameJa": null,
+      "name": "Holográfico Glow Cofrinho",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/019.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/media/IMG_9688.jpg",
+      "jan": []
+    },
+    {
+      "code": "020",
+      "nameJa": null,
+      "name": "Holográfico Glow Fusilier",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/020.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/media/IMG_9689.jpg",
+      "jan": []
+    },
+    {
+      "code": "021",
+      "nameJa": null,
+      "name": "Hotstamp Glow Galaxy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/021.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773879806328-gocf5.jpg",
+      "jan": []
+    },
+    {
+      "code": "022",
+      "nameJa": null,
+      "name": "Hotstamp Glow Sunset",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/022.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773879973439-0o75i.jpg",
+      "jan": []
+    },
+    {
+      "code": "023",
+      "nameJa": null,
+      "name": "Hotstamp Listra Glow Prata",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/023.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774379384516-g2agmj.jpg",
+      "jan": []
+    },
+    {
+      "code": "024",
+      "nameJa": null,
+      "name": "Hotstamp Listra Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/024.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774379534519-6v4d0y.jpg",
+      "jan": []
+    },
+    {
+      "code": "025",
+      "nameJa": null,
+      "name": "Glow Laranjão",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/025.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/media/IMG_9651.jpg",
+      "jan": []
+    },
+    {
+      "code": "026",
+      "nameJa": null,
+      "name": "Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/026.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/media/br-default-large_default.jpg",
+      "jan": []
+    },
+    {
+      "code": "027",
+      "nameJa": null,
+      "name": "Glow Guarajuba",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/hidda/027.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/media/IMG_6863.jpg",
+      "jan": []
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/ns-iscas-artificiais/hidda/001.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.nsiscas.com.br/produtos/hidda",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-20",
+  "addedTs": "2026-11-20T05:54:38.988Z",
+  "source": {
+    "reader": "novos/ns-iscas-artificiais",
+    "url": "https://www.nsiscas.com.br/produtos/hidda",
+    "fetchedAt": "2026-11-20",
+    "reviewedAt": null
+  }
+}

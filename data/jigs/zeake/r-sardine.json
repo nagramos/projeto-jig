@@ -3,52 +3,52 @@
   "slug": "r-sardine",
   "manufacturer": "zeake",
   "name": "R-SARDINE",
-  "nameJa": null,
+  "nameJa": "Rサーディン",
   "series": null,
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 6,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": 650
+      "priceJpy": 715
     },
     {
       "weightG": 10,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": 680
+      "priceJpy": 748
     },
     {
       "weightG": 15,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": 700
+      "priceJpy": 770
     },
     {
       "weightG": 20,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": 800
+      "priceJpy": 880
     },
     {
       "weightG": 30,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": 850
+      "priceJpy": 935
     },
     {
       "weightG": 40,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": 900
+      "priceJpy": 990
     },
     {
       "weightG": 60,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": 970
+      "priceJpy": 1067
     }
   ],
   "variants": [],
@@ -56,10 +56,9 @@
     {
       "code": "RS001",
       "nameJa": "ハガレシルバー",
-      "name": "ハガレSilver",
+      "name": "Hagare Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         6,
@@ -70,17 +69,16 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/r-sardine/RS001.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/fbb8a0fdac6074d004844eca153445d3-420x280x79x75x263x175x1666227809.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/fbb8a0fdac6074d004844eca153445d3.jpg",
+      "jan": []
     },
     {
       "code": "RS002",
       "nameJa": "マイワシ",
       "name": "Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         6,
@@ -91,17 +89,36 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/r-sardine/RS002.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/62b41a71b6b55efb091d2df8387fae37-433x289x81x86x263x175x1666227810.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/62b41a71b6b55efb091d2df8387fae37.jpg",
+      "jan": []
+    },
+    {
+      "code": "RS003",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/r-sardine/RS003.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/56ddbb87ec66a7390e8d898c235386ef.jpg",
+      "jan": []
     },
     {
       "code": "SB004",
       "nameJa": "カタクチ",
       "name": "Anchovy",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         6,
@@ -112,17 +129,116 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/r-sardine/SB004.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/bb49f05f4893dbb51235aeb0d0d1fd00-438x292x92x82x263x175x1666227806.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/bb49f05f4893dbb51235aeb0d0d1fd00.jpg",
+      "jan": []
+    },
+    {
+      "code": "RS005",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/r-sardine/RS005.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/415b0166555cf5d855650def196b2169.jpg",
+      "jan": []
+    },
+    {
+      "code": "RS006",
+      "nameJa": "ハガレアカキン",
+      "name": "Hagare Red-Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/r-sardine/RS006.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/d70ab367c1fc99b11b2a2aae86d68de9.jpg",
+      "jan": []
+    },
+    {
+      "code": "RS007",
+      "nameJa": "レインボーキャンディー",
+      "name": "Rainbow Candy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/r-sardine/RS007.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/6370687b31c90b547be87da2b613248f.jpg",
+      "jan": []
+    },
+    {
+      "code": "RS008",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/r-sardine/RS008.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/c1987a9c53d51d9780815cfacea5decc.jpg",
+      "jan": []
+    },
+    {
+      "code": "RS009",
+      "nameJa": "ZGアカキン",
+      "name": "ZG Red-Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/r-sardine/RS009.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/5eee72f0b0d6d870e3f1fdcd5aa1f598.jpg",
+      "jan": []
     },
     {
       "code": "RS010",
       "nameJa": "ZGグリーンゴールド",
       "name": "ZG Green Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         6,
@@ -133,11 +249,16 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/r-sardine/RS010.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/34f1430de597010510eb140c0fe3bd2e-433x289x85x83x263x175x1666227803.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/34f1430de597010510eb140c0fe3bd2e.jpg",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "カタクチフォルムから生まれたリアルスイミング系メタルジグ\n\n<strong class=\"brz-cp-color8\"\n\n>feature\n\nRサーディン（リアルサーディン）は、フィッシュイーターが最も好むベイトである。\n\n左右対称のセンター後方ウエイトバランスにより、安定した飛距離を確保します。\n\nフォール時はひらひらとベイトが弱って沈むアクションを演出。\n\nストレスの少ないロッドワークで左右にスライドしながら広範囲にアピールします。\n\nボディーに対し垂直に設定されたアイは、フックの自由可動率を広くし、フォール時のフッキング効率を高め、\n\n本来のサイズ感を強調することで、より小型のシルエットでアピールします。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/zeake/r-sardine/RS001.webp",
     "gallery": []
@@ -151,27 +272,13 @@
   "howToFish": {
     "pt": ""
   },
+  "discontinued": false,
   "addedAt": "2026-11-06",
   "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "seed-zeake"
-    ],
-    "reader": "zeake",
+    "reader": "novos/zeake-revisao",
     "url": "https://zeake.jp/items/r-sardine/",
-    "fetchedAt": "2026-11-06",
-    "reviewedAt": "2026-11-06"
-  },
-  "discontinued": false,
-  "features": [],
-  "description": {
-    "ja": "Rサーディン(リアルサーディン)は、フィッシュイーターが最も好むベイトである。\n\n左右対称のセンター後方ウエイトバランスにより、安定した飛距離を確保します。\n\nストレスの少ないロッドワークで左右にスライドしながら広範囲にアピールします。\n\nボディーに対し垂直に設定されたアイは、フックの自由可動率を広くし、フォール時のフッキング効率を高め、",
-    "pt": ""
-  },
-  "usage": [
-    {
-      "image": "/images/jigs/zeake/r-sardine/uso-1.webp",
-      "source": "https://zeake.jp/wp-content/uploads/brizy/imgs/afa8821802d9fd8d85a48bcb9f324bf2-583x389x28x0x555x389x1666228799.jpg"
-    }
-  ]
+    "fetchedAt": "2026-11-20",
+    "reviewedAt": null,
+    "note": "Códigos, nomes de cor, preços (com imposto) e textos copiados da página oficial; peso por cor = pesos da tabela de preço da mesma seção da página."
+  }
 }

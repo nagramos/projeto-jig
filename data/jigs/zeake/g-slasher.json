@@ -3,38 +3,52 @@
   "slug": "g-slasher",
   "manufacturer": "zeake",
   "name": "G-SLASHER",
-  "nameJa": null,
+  "nameJa": "Gスラッシャー",
   "series": null,
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 6,
-      "lengthMm": 45
+      "lengthMm": 45,
+      "widthMm": null,
+      "priceJpy": 715
     },
     {
       "weightG": 10,
-      "lengthMm": 54
+      "lengthMm": 54,
+      "widthMm": null,
+      "priceJpy": 748
     },
     {
       "weightG": 15,
-      "lengthMm": 62
+      "lengthMm": 62,
+      "widthMm": null,
+      "priceJpy": 770
     },
     {
       "weightG": 20,
-      "lengthMm": 67
+      "lengthMm": 67,
+      "widthMm": null,
+      "priceJpy": 880
     },
     {
       "weightG": 30,
-      "lengthMm": 75
+      "lengthMm": 75,
+      "widthMm": null,
+      "priceJpy": 935
     },
     {
       "weightG": 40,
-      "lengthMm": 82
+      "lengthMm": 82,
+      "widthMm": null,
+      "priceJpy": 990
     },
     {
       "weightG": 60,
-      "lengthMm": 94
+      "lengthMm": 94,
+      "widthMm": null,
+      "priceJpy": 1067
     }
   ],
   "variants": [],
@@ -42,10 +56,9 @@
     {
       "code": "GS001",
       "nameJa": "ハガレシルバー",
-      "name": "ハガレSilver",
+      "name": "Hagare Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         6,
@@ -56,11 +69,196 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/g-slasher/GS001.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/c2e4bd754013249316949f304e38086b-368x245x49x57x263x175x1666311909.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/c2e4bd754013249316949f304e38086b.jpg",
+      "jan": []
+    },
+    {
+      "code": "GS002",
+      "nameJa": "マイワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/g-slasher/GS002.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/2f086dce87fe43b31be11bf72a681c36.jpg",
+      "jan": []
+    },
+    {
+      "code": "GS003",
+      "nameJa": "ピンク",
+      "name": "Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/g-slasher/GS003.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/12204c8a52781aaf93c3defcc6ba9c03.jpg",
+      "jan": []
+    },
+    {
+      "code": "GS004",
+      "nameJa": "カタクチ",
+      "name": "Anchovy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/g-slasher/GS004.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/752609a5e942c8fc5dfb47726272758a.jpg",
+      "jan": []
+    },
+    {
+      "code": "GS005",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/g-slasher/GS005.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/d1375b7d95484a93b861af298033e6fb.jpg",
+      "jan": []
+    },
+    {
+      "code": "GS006",
+      "nameJa": "ハガレアカキン",
+      "name": "Hagare Red-Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/g-slasher/GS006.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/f49e6437c03f7b955e077e38bf015b8a.jpg",
+      "jan": []
+    },
+    {
+      "code": "GS007",
+      "nameJa": "レインボーキャンディー",
+      "name": "Rainbow Candy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/g-slasher/GS007.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/f88f13f2025dbac1f215f32c63a7cdf6.jpg",
+      "jan": []
+    },
+    {
+      "code": "GS008",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/g-slasher/GS008.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/55cceff3884d415db9039354076ced8f.jpg",
+      "jan": []
+    },
+    {
+      "code": "GS009",
+      "nameJa": "ZGアカキン",
+      "name": "ZG Red-Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/g-slasher/GS009.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/9d741b2f808788a02e939d3a1b6d64ee.jpg",
+      "jan": []
+    },
+    {
+      "code": "GS010",
+      "nameJa": "ZGグリーンゴールド",
+      "name": "ZG Green Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/zeake/g-slasher/GS010.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/a2a61d202e7fdc390137ac1af89dfafb.jpg",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "シラス、キビナゴ、コウナゴ細身ベイト攻略、\n\nぶっ飛び細身メタルジグ\n\n<strong class=\"brz-cp-color8\"\n\n>feature\n\nGスラッシャー（グラシリス　スラッシャー）は、フィッシュイーターがメインベイトにしているキビナゴやトウゴロウイワシといった細身ベイトをイミテイトしたデザインを採用。\n\nセンター寄りの後方重心バランスで、安定した飛距離を確保します。\n\nスイミング時には水抵抗も少なく素早い泳ぎ出しとジャーキングスライドによる横っ飛び、スライドフォールによる小刻みヒラヒラアクションでターゲットを魅了しバイトに持ち込みます。\n\n後方についた左右のスリットは、飛行バランスを安定させ、フォール時には水絡みを向上。ヒラヒラとアピールしながらスライドフォールします。\n\nボディーに対し垂直に設定されたアイは、フックの自由可動率を広くし、フォール時のフッキング効率を高め、本来のサイズ感を強調することで、より小型のシルエットでアピールします。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/zeake/g-slasher/GS001.webp",
     "gallery": []
@@ -74,35 +272,13 @@
   "howToFish": {
     "pt": ""
   },
+  "discontinued": false,
   "addedAt": "2026-11-06",
   "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "zeake-g-slasher"
-    ],
-    "reader": "zeake",
+    "reader": "novos/zeake-revisao",
     "url": "https://zeake.jp/items/g-slasher/",
-    "fetchedAt": "2026-11-06",
-    "reviewedAt": "2026-11-06"
-  },
-  "discontinued": false,
-  "features": [],
-  "description": {
-    "ja": "Gスラッシャー(グラシリス スラッシャー)は、フィッシュイーターがメインベイトにしているキビナゴやトウゴロウイワシといった細身ベイトをイミテイトしたデザインを採用。\n\nセンター寄りの後方重心バランスで、安定した飛距離を確保します。\n\nスイミング時には水抵抗も少なく素早い泳ぎ出しとジャーキングスライドによる横っ飛び、スライドフォールによる小刻みヒラヒラアクションでターゲットを魅了しバイトに持ち込みます。\n\n後方についた左右のスリットは、飛行バランスを安定させ、フォール時には水絡みを向上。ヒラヒラとアピールしながらスライドフォールします。",
-    "pt": ""
-  },
-  "usage": [
-    {
-      "image": "/images/jigs/zeake/g-slasher/uso-1.webp",
-      "source": "https://zeake.jp/wp-content/uploads/brizy/imgs/8a6c58fbd396dbf31c69b9ca79d52449-748x499x115x124x548x375x1666341066.jpg"
-    },
-    {
-      "image": "/images/jigs/zeake/g-slasher/uso-2.webp",
-      "source": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC07582-555x370x0x1x555x369x1666341032.jpg"
-    },
-    {
-      "image": "/images/jigs/zeake/g-slasher/uso-3.webp",
-      "source": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC03651-555x370x0x1x555x369x1667179182.jpg"
-    }
-  ]
+    "fetchedAt": "2026-11-20",
+    "reviewedAt": null,
+    "note": "Códigos, nomes de cor, preços (com imposto) e textos copiados da página oficial; peso por cor = pesos da tabela de preço da mesma seção da página."
+  }
 }

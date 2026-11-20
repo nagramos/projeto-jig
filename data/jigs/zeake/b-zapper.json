@@ -3,22 +3,28 @@
   "slug": "b-zapper",
   "manufacturer": "zeake",
   "name": "B-ZAPPER",
-  "nameJa": null,
+  "nameJa": "Bザッパー",
   "series": null,
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 20,
-      "lengthMm": 54
+      "lengthMm": 54,
+      "widthMm": null,
+      "priceJpy": 1100
     },
     {
       "weightG": 30,
-      "lengthMm": 60
+      "lengthMm": 60,
+      "widthMm": null,
+      "priceJpy": 1210
     },
     {
       "weightG": 40,
-      "lengthMm": 67
+      "lengthMm": 67,
+      "widthMm": null,
+      "priceJpy": 1320
     }
   ],
   "variants": [],
@@ -28,138 +34,199 @@
       "nameJa": "シルバーグローベイト",
       "name": "Silver Glow Bait",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ001.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02922-1-316x210x39x5x263x175x1664263688.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC02922-1.jpg",
+      "jan": []
+    },
+    {
+      "code": "BZ002",
+      "nameJa": "ブルーピンク",
+      "name": "Blue Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/zeake/b-zapper/BZ002.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/3d41f7ae23f676832bcac9817de7a73b.jpg",
+      "jan": []
+    },
+    {
+      "code": "BZ003",
+      "nameJa": "ゴールドレッドチャート",
+      "name": "Gold Red Chartreuse",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/zeake/b-zapper/BZ003.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/98aeff6f2518ed6b332b4a420122e4c1.jpg",
+      "jan": []
+    },
+    {
+      "code": "BZ004",
+      "nameJa": "ピンクレインボーグローベリー",
+      "name": "Pink Rainbow Glow Belly",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/zeake/b-zapper/BZ004.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC02919-1.jpg",
+      "jan": []
     },
     {
       "code": "BZ005",
       "nameJa": "チャートレインボーオレンジベリー",
       "name": "Chartreuse Rainbow Orange Belly",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ005.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02913-1-315x210x26x15x263x175x1664263678.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC02913-1.jpg",
+      "jan": []
+    },
+    {
+      "code": "BZ006",
+      "nameJa": "アカキングローベリー",
+      "name": "Red-Gold Glow Belly",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        20,
+        30,
+        40
+      ],
+      "image": "/images/jigs/zeake/b-zapper/BZ006.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC02926-1.jpg",
+      "jan": []
     },
     {
       "code": "BZ007",
       "nameJa": "グリーンゴールド グローベリー",
       "name": "Green Gold Glow Belly",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ007.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02924-1-316x210x33x15x263x175x1664263691.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC02924-1.jpg",
+      "jan": []
     },
     {
-      "code": "BZ00",
+      "code": "BZ008",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
-      "image": "/images/jigs/zeake/b-zapper/BZ00.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02910-1-315x210x33x18x263x175x1664263677.jpg"
+      "image": "/images/jigs/zeake/b-zapper/BZ008.webp",
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC02910-1.jpg",
+      "jan": []
     },
     {
       "code": "BZ009",
       "nameJa": "ピンクUVゼブラ",
-      "name": "Pink UVZebra",
+      "name": "Pink UV Zebra",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ009.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/d65e016298c5a9d044094cd11d986555-342x228x47x29x263x175x1666249154.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/d65e016298c5a9d044094cd11d986555.jpg",
+      "jan": []
     },
     {
       "code": "BZ010",
       "nameJa": "ライムレモングローベリー",
-      "name": "ライムレモンGlow Belly",
+      "name": "Lime Lemon Glow Belly",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ010.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02921-1-316x210x30x5x263x175x1664263686.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/09/DSC02921-1.jpg",
+      "jan": []
     },
     {
       "code": "BZ011",
       "nameJa": "ピンクメッキUVゼブラ",
-      "name": "Pink メッキUVZebra",
+      "name": "Pink Plated UV Zebra",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ011.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC02923-315x210x33x15x263x175x1666314873.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/DSC02923.jpg",
+      "jan": []
     },
     {
       "code": "BZ012",
       "nameJa": "グローピンクヘッド",
       "name": "Glow Pink Head",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
         30,
         40
       ],
-      "jan": [],
       "image": "/images/jigs/zeake/b-zapper/BZ012.webp",
-      "sourceImage": "https://zeake.jp/wp-content/uploads/brizy/imgs/f9bff8c0e8ca406e1fcf7d65a7988568-316x210x33x3x263x175x1666249152.jpg"
+      "sourceImage": "https://zeake.jp/wp-content/uploads/2022/10/f9bff8c0e8ca406e1fcf7d65a7988568.jpg",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "巻きもの系メタルブレイドジグ\n\n※ブレイド・トリプルフック標準装備\n\n<strong class=\"brz-cp-color8\"\n\n>feature\n\nB ザッパー（ブレイド、ザッパー）は、メインベイトであるサッパ（ママカリ）をイメージし、葉（リーフ）形状のボディーデザインを採用しました。\n\n左右対称のセンター後方ウエイトバランスと薄型ボディーデザインによるブレイド収納機能により、空気抵抗を軽減し安定した飛距離を実現。\n\nフォール時は平打ちフォールでヒラヒラとターゲットを魅了し、リーリング時には左右にギラギラとボディーを振りながらスイミング。\n\nテールフックに装備されたブレイドが着水時からキラキラと回転し広範囲にアピールします。\n\nリーリングによるストップ＆ゴーで誘う、巻きもの系メタルブレイドジグです。\n\nターゲット（フラットフィッシュ、シーバス、青物、太刀魚、ロックフィッシュ）",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/zeake/b-zapper/BZ001.webp",
     "gallery": []
@@ -173,31 +240,13 @@
   "howToFish": {
     "pt": ""
   },
+  "discontinued": false,
   "addedAt": "2026-11-06",
   "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "zeake-b-zapper"
-    ],
-    "reader": "zeake",
+    "reader": "novos/zeake-revisao",
     "url": "https://zeake.jp/items/b-zapper/",
-    "fetchedAt": "2026-11-06",
-    "reviewedAt": "2026-11-06"
-  },
-  "discontinued": false,
-  "features": [],
-  "description": {
-    "ja": "B ザッパー(ブレイド、ザッパー)は、メインベイトであるサッパ(ママカリ)をイメージし、葉(リーフ)形状のボディーデザインを採用しました。\n\n左右対称のセンター後方ウエイトバランスと薄型ボディーデザインによるブレイド収納機能により、空気抵抗を軽減し安定した飛距離を実現。\n\nフォール時は平打ちフォールでヒラヒラとターゲットを魅了し、リーリング時には左右にギラギラとボディーを振りながらスイミング。\n\nテールフックに装備されたブレイドが着水時からキラキラと回転し広範囲にアピールします。",
-    "pt": ""
-  },
-  "usage": [
-    {
-      "image": "/images/jigs/zeake/b-zapper/uso-1.webp",
-      "source": "https://zeake.jp/wp-content/uploads/brizy/imgs/DSC07622-556x371x41x31x497x340x1666341040.jpg"
-    },
-    {
-      "image": "/images/jigs/zeake/b-zapper/uso-2.webp",
-      "source": "https://zeake.jp/wp-content/uploads/brizy/imgs/6c9cb151c9263188e237a161f04ceac2-555x370x0x0x555x370x1665034726.jpg"
-    }
-  ]
+    "fetchedAt": "2026-11-20",
+    "reviewedAt": null,
+    "note": "Códigos, nomes de cor, preços (com imposto) e textos copiados da página oficial; peso por cor = pesos da tabela de preço da mesma seção da página."
+  }
 }

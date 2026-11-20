@@ -7,12 +7,19 @@ import path from 'node:path';
 import sharp from 'sharp';
 import { DATA, PUBLIC, lerJson, gravarJson, hoje, baixar, pausa } from '../lib/comum.js';
 
-async function salvarImagem(url, destino) {
+async function salvarImagem(url, destino, aparar = false) {
   if (fs.existsSync(destino)) return true;
   // caminho local (ex.: recorte de uma tabela de cores) ou endereço na internet
   const buf = url.startsWith('/') ? fs.readFileSync(url) : await baixar(url, { binario: true });
   fs.mkdirSync(path.dirname(destino), { recursive: true });
-  await sharp(buf).resize({ width: 800, height: 800, fit: 'inside', withoutEnlargement: true }).webp({ quality: 82 }).toFile(destino);
+  let img = sharp(buf);
+  if (aparar) {
+    // fotos de estúdio em fundo claro: corta a margem em volta do jig e deixa 5% de respiro, para ele preencher o cartão
+    const { data, info } = await sharp(buf).trim({ threshold: 14 }).toBuffer({ resolveWithObject: true });
+    const pad = Math.round(Math.max(info.width, info.height) * 0.05);
+    img = sharp(data).extend({ top: pad, bottom: pad, left: pad, right: pad, background: '#ffffff' });
+  }
+  await img.resize({ width: 800, height: 800, fit: 'inside', withoutEnlargement: true }).webp({ quality: 84 }).toFile(destino);
   return true;
 }
 
@@ -29,7 +36,7 @@ export function gravarFabricante(f) {
 }
 
 /**
- * m: { fab, slug, name, nameJa, url, urls?, sizes:[{weightG,lengthMm,priceJpy}], colors:[{code,nameJa,name,image,weightsG,isNew,tags}],
+ * m: { fab, slug, name, nameJa, url, urls?, aparar?, sizes:[{weightG,lengthMm,priceJpy}], colors:[{code,nameJa,name,image,weightsG,isNew,tags}],
  *      description, features:[], videos:[youtubeId], galeria:[url], variants:[] }
  */
 export async function gravarModelo(m) {
@@ -43,7 +50,7 @@ export async function gravarModelo(m) {
     const nomeArq = code.replace(/[^\w-]/g, '_').padStart(3, '0') + '.webp';
     let image = null;
     if (c.image) {
-      try { await salvarImagem(c.image, path.join(pastaImg, nomeArq)); image = `/images/jigs/${m.fab}/${m.slug}/${nomeArq}`; }
+      try { await salvarImagem(c.image, path.join(pastaImg, nomeArq), !!m.aparar); image = `/images/jigs/${m.fab}/${m.slug}/${nomeArq}`; }
       catch (e) { console.log(`   ! foto ${m.slug} ${code}: ${e.message}`); }
       await pausa(120);
     }

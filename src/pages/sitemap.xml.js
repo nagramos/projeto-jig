@@ -11,6 +11,7 @@ export function GET() {
   const itens = []; // { pt?, en?, lastmod }
   const comPar = (caminho, lastmod = hoje) => itens.push({ pt: caminho, en: rota('en', caminho), lastmod });
   comPar('/'); comPar('/fabricantes/'); comPar('/jigs/'); comPar('/jigs-em-acao/');
+  comPar('/jogos/jiglab/'); comPar('/app/bora/');
   const ultimoJig = dia(Math.max(...jigs.map(atualizadoEm)));
   comPar('/ultimos/', ultimoJig);
   comPar('/noticias/', noticias[0]?.data || hoje);

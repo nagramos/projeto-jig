@@ -4,17 +4,26 @@
 // O endereço do app abaixo (pesca.nikollas-ramos.workers.dev) é o atual; passa para bora.jigpedia.com
 // quando o subdomínio for configurado.
 import Base from '../layouts/Base.astro';
-import { tr, rota } from '../lib/i18n.js';
+import { tr, rota, SITE } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
 const BORA_URL = 'https://pesca.nikollas-ramos.workers.dev/';
+const caminho = lang === 'en' ? '/en/app/bora/' : '/app/bora/';
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Bora', url: SITE + caminho,
+  description: t('Bora é um app grátis com tábua de marés (preamar e baixa-mar), vento, ondas e Lua no seu ponto de pesca, para Android e iPhone.'),
+  applicationCategory: 'WeatherApplication', operatingSystem: 'Android, iOS, Web',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' },
+  inLanguage: lang === 'en' ? 'en' : 'pt-BR', publisher: { '@type': 'Organization', name: 'Jigpedia', url: SITE },
+}];
 ---
 <Base
-  title="Bora"
+  title={t('Bora: tábua de marés, vento e ondas grátis')}
   ativo=""
   lang={lang}
   alternates={{ pt: '/app/bora/', en: '/en/app/bora/' }}
-  description={t('Bora: vento, maré, ondas e Lua no seu ponto de pesca. Grátis, para Android e iPhone.')}
+  description={t('Bora é um app grátis com tábua de marés (preamar e baixa-mar), vento, ondas e Lua no seu ponto de pesca, para Android e iPhone.')}
+  jsonLd={jsonLd}
   noindex={true}
 >
   <div class="crumbs" slot="head"><a href={rota(lang, '/')}>{t('Início')}</a> › Bora</div>
@@ -24,7 +33,7 @@ const BORA_URL = 'https://pesca.nikollas-ramos.workers.dev/';
         <img class="bo-icone" src="/images/home/bora-icone.webp" width="120" height="120" alt="" loading="lazy">
         <div>
           <h1>Bora <span class="bo-selo">{t('App grátis')} · beta</span></h1>
-          <p class="bo-lede">{t('Vento, maré, ondas e Lua no seu ponto de pesca. Seu ponto, seu mar.')}</p>
+          <p class="bo-lede">{t('Bora é um app grátis com tábua de marés (preamar e baixa-mar), vento, ondas e Lua no seu ponto de pesca, para Android e iPhone.')}</p>
           <a class="btn" href={BORA_URL} target="_blank" rel="noopener">{t('Abrir o Bora')} <i aria-hidden="true">→</i></a>
           <p class="bo-beta">{t('Em testes (beta): o índice de condições para pesca ainda está em desenvolvimento.')}</p>
         </div>

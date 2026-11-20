@@ -4,9 +4,16 @@
 // a partir de ferramentas/brutos/jiglab/jiglab-fonte.html — edite a fonte, nunca o jogo.html direto)
 // e, abaixo, instruções de como jogar escritas por nós.
 import Base from '../layouts/Base.astro';
-import { tr, rota } from '../lib/i18n.js';
+import { tr, rota, SITE } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
+const caminho = lang === 'en' ? '/en/jogos/jiglab/' : '/jogos/jiglab/';
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'VideoGame', name: 'Jiglab', url: SITE + caminho,
+  description: t('Jiglab é um jogo de pesca online e grátis: escolha o jig certo para cada peixe, cenário e condição do mar, sem baixar nada.'),
+  genre: 'Educational', gamePlatform: 'Web Browser', applicationCategory: 'Game', isAccessibleForFree: true,
+  inLanguage: lang === 'en' ? 'en' : 'pt-BR', publisher: { '@type': 'Organization', name: 'Jigpedia', url: SITE },
+}];
 const passos = [
   t('Veja o peixe-alvo e as condições no topo: cenário, maré, vento, água e hora do dia.'),
   t('Escolha um dos quatro jigs da lista: cada um cai e se recolhe de um jeito diferente.'),
@@ -18,11 +25,12 @@ const passos = [
 ];
 ---
 <Base
-  title="Jiglab"
+  title={t('Jiglab: jogo de pesca online e grátis')}
   ativo=""
   lang={lang}
   alternates={{ pt: '/jogos/jiglab/', en: '/en/jogos/jiglab/' }}
-  description={t('Jiglab: escolha o jig certo para cada peixe, cenário e condição do mar. Um jogo educativo do Jigpedia.')}
+  description={t('Jiglab é um jogo de pesca online e grátis: escolha o jig certo para cada peixe, cenário e condição do mar, sem baixar nada.')}
+  jsonLd={jsonLd}
   noindex={true}
   cabecalhoMinimo
   rodapeMinimo
@@ -32,7 +40,7 @@ const passos = [
   <main class="jg-pagina">
     <div class="wrap">
       <h1>Jiglab</h1>
-      <p class="jg-lede">{t('Escolha o jig certo para cada peixe, cenário e condição do mar.')}</p>
+      <p class="jg-lede">{t('Jiglab é um jogo de pesca online e grátis: escolha o jig certo para cada peixe, cenário e condição do mar, sem baixar nada.')}</p>
       <div class="jg-caixa">
         {/* sem ".html": o Cloudflare redireciona (307) de /jogo.html para /jogo; apontamos direto para evitar o salto extra */}
         <iframe src="/jogos/jiglab/jogo" title="Jiglab" loading="lazy" allow="fullscreen" allowfullscreen></iframe>

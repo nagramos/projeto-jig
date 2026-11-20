@@ -35,6 +35,8 @@ const EN = {
   'Ícone do Bora: um pampo saltando sobre ondas, com o sol vermelho ao fundo': 'Bora icon: a pompano leaping over waves with a red sun behind it',
   // página do jogo Jiglab
   'Jiglab: escolha o jig certo para cada peixe, cenário e condição do mar. Um jogo educativo do Jigpedia.': 'Jiglab: pick the right jig for each fish, spot and sea condition. An educational game by Jigpedia.',
+  'Jiglab: jogo de pesca online e grátis': 'Jiglab: free online fishing game',
+  'Jiglab é um jogo de pesca online e grátis: escolha o jig certo para cada peixe, cenário e condição do mar, sem baixar nada.': 'Jiglab is a free online fishing game: pick the right jig for each fish, spot and sea condition, no download needed.',
   'Jiglab é um protótipo educativo do Jigpedia.': 'Jiglab is an educational prototype by Jigpedia.',
   'Como jogar': 'How to play',
   'Veja o peixe-alvo e as condições no topo: cenário, maré, vento, água e hora do dia.': 'Check the target fish and the conditions at the top: spot, tide, wind, water and time of day.',
@@ -47,6 +49,8 @@ const EN = {
   'Protótipo educativo do Jigpedia: as regras são simplificadas e a profundidade do desenho é exagerada, para ensinar os conceitos. Os quatro jigs do jogo (F-SARDINE, R-SARDINE, Z-SARDINE e S-BIT) são uma homenagem de fã à linha da Zeake, sem vínculo oficial com o fabricante.': 'An educational prototype by Jigpedia: the rules are simplified and the drawn depth is exaggerated, to teach the concepts. The game’s four jigs (F-SARDINE, R-SARDINE, Z-SARDINE and S-BIT) are a fan tribute to the Zeake line, with no official link to the manufacturer.',
   // página do app Bora
   'Bora: vento, maré, ondas e Lua no seu ponto de pesca. Grátis, para Android e iPhone.': 'Bora: wind, tide, waves and Moon at your fishing spot. Free, for Android and iPhone.',
+  'Bora: tábua de marés, vento e ondas grátis': 'Bora: free tide table, wind and waves',
+  'Bora é um app grátis com tábua de marés (preamar e baixa-mar), vento, ondas e Lua no seu ponto de pesca, para Android e iPhone.': 'Bora is a free app with a tide table (high and low tide), wind, waves and Moon at your fishing spot, for Android and iPhone.',
   'Em testes (beta): o índice de condições para pesca ainda está em desenvolvimento.': 'In testing (beta): the fishing conditions index is still under development.',
   'Como instalar no celular': 'How to install on your phone',
   'Não precisa de loja de aplicativos: o Bora é instalado direto do navegador, em alguns toques.': 'No app store needed: Bora installs straight from the browser, in a few taps.',

@@ -1,0 +1,539 @@
+{
+  "id": "ns-iscas-artificiais/shino",
+  "slug": "shino",
+  "manufacturer": "ns-iscas-artificiais",
+  "name": "Shinô",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 10,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "001",
+      "nameJa": null,
+      "name": "Hotstamp Galaxy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/001.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773172909220-ib60cq.jpeg",
+      "jan": []
+    },
+    {
+      "code": "002",
+      "nameJa": null,
+      "name": "Cromado",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/002.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773173286455-tf0c2.jpeg",
+      "jan": []
+    },
+    {
+      "code": "003",
+      "nameJa": null,
+      "name": "Hotstamp Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/003.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773173418876-6y3yko9.jpeg",
+      "jan": []
+    },
+    {
+      "code": "004",
+      "nameJa": null,
+      "name": "Hotstamp Dourado",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/004.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773173742853-60unw5.jpeg",
+      "jan": []
+    },
+    {
+      "code": "005",
+      "nameJa": null,
+      "name": "Hotstamp Rosa Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/005.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773173959590-0gt0u8.jpeg",
+      "jan": []
+    },
+    {
+      "code": "006",
+      "nameJa": null,
+      "name": "Hotstamp Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/006.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773174133358-0jhxz.jpeg",
+      "jan": []
+    },
+    {
+      "code": "007",
+      "nameJa": null,
+      "name": "Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/007.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773174278802-if23qf.jpeg",
+      "jan": []
+    },
+    {
+      "code": "008",
+      "nameJa": null,
+      "name": "Glow Perfeita",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/008.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773174379424-r2uurf.jpeg",
+      "jan": []
+    },
+    {
+      "code": "009",
+      "nameJa": null,
+      "name": "Hotstamp Prata",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/009.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773174592638-lyfyoe.jpeg",
+      "jan": []
+    },
+    {
+      "code": "010",
+      "nameJa": null,
+      "name": "Hotstamp Listra Glow Prata",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/010.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773174716652-f3i104.jpeg",
+      "jan": []
+    },
+    {
+      "code": "011",
+      "nameJa": null,
+      "name": "Listra Glow Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/011.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773174868406-uwnfcl.jpeg",
+      "jan": []
+    },
+    {
+      "code": "012",
+      "nameJa": null,
+      "name": "Glow Laranjão",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/012.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773174969520-i8jyae.jpeg",
+      "jan": []
+    },
+    {
+      "code": "013",
+      "nameJa": null,
+      "name": "Listra Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/013.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773175067539-b5o5ok.jpeg",
+      "jan": []
+    },
+    {
+      "code": "014",
+      "nameJa": null,
+      "name": "Glow Rosão",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/014.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1773175760226-x32y4s.jpeg",
+      "jan": []
+    },
+    {
+      "code": "015",
+      "nameJa": null,
+      "name": "Hotstamp Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/015.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774380269332-ro1bni.jpg",
+      "jan": []
+    },
+    {
+      "code": "016",
+      "nameJa": null,
+      "name": "Hotstamp Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/016.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774215633906-1bgqgj.jpg",
+      "jan": []
+    },
+    {
+      "code": "017",
+      "nameJa": null,
+      "name": "Hotstamp Sunset",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/017.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774215811776-k606u.jpg",
+      "jan": []
+    },
+    {
+      "code": "018",
+      "nameJa": null,
+      "name": "Listra Glow Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/018.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774215970157-y3ipob.jpg",
+      "jan": []
+    },
+    {
+      "code": "019",
+      "nameJa": null,
+      "name": "Hotstamp Cofrinho",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/019.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774216122999-en36c.jpg",
+      "jan": []
+    },
+    {
+      "code": "020",
+      "nameJa": null,
+      "name": "Hotstamp Fusilier",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/020.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774216233866-y1liv8.jpg",
+      "jan": []
+    },
+    {
+      "code": "021",
+      "nameJa": null,
+      "name": "Hotstamp Olinda",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/021.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774216326995-uk6yeo.jpg",
+      "jan": []
+    },
+    {
+      "code": "022",
+      "nameJa": null,
+      "name": "Hotstamp Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/022.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774216473412-3daat7.jpeg",
+      "jan": []
+    },
+    {
+      "code": "023",
+      "nameJa": null,
+      "name": "Hotstamp Glow Verde",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/023.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774216642859-vs7rqq.jpeg",
+      "jan": []
+    },
+    {
+      "code": "024",
+      "nameJa": null,
+      "name": "Hotstamp Glow Laranja",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/024.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774380254432-i53zo.jpg",
+      "jan": []
+    },
+    {
+      "code": "025",
+      "nameJa": null,
+      "name": "Hotstamp Glow Azul",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/025.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774220303821-pwh6qb.jpg",
+      "jan": []
+    },
+    {
+      "code": "026",
+      "nameJa": null,
+      "name": "Hotstamp Glow Galaxy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/026.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774220429169-408si.jpeg",
+      "jan": []
+    },
+    {
+      "code": "027",
+      "nameJa": null,
+      "name": "Hotstamp Glow Sunset",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/027.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774220544407-u8zbf4.jpg",
+      "jan": []
+    },
+    {
+      "code": "028",
+      "nameJa": null,
+      "name": "Hotstamp Listra Glow Rosa",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        10,
+        20,
+        40,
+        60
+      ],
+      "image": "/images/jigs/ns-iscas-artificiais/shino/028.webp",
+      "sourceImage": "https://nehizkpxlwesserryhrs.supabase.co/storage/v1/object/public/variation-images/variations/1774380392290-j57ovd.jpg",
+      "jan": []
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/ns-iscas-artificiais/shino/001.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.nsiscas.com.br/produtos/shino",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-20",
+  "addedTs": "2026-11-20T06:02:50.074Z",
+  "source": {
+    "reader": "novos/ns-iscas-artificiais",
+    "url": "https://www.nsiscas.com.br/produtos/shino",
+    "fetchedAt": "2026-11-20",
+    "reviewedAt": null
+  }
+}

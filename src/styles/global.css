@@ -439,33 +439,28 @@ html.menu-aberto{overflow:hidden}
   .galeria.hist{grid-template-columns:repeat(2,1fr);gap:10px}
 }
 
-/* ---------- home: faixa "Coleção Maria" (abaixo dos vídeos, leva à página histórica da Maria) ---------- */
-.colecao{padding:var(--secao-y) 0}
-.col-faixa{position:relative;display:grid;grid-template-columns:1fr;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:linear-gradient(115deg,#ffffff 0%,#f4f6f9 55%,#e3ebf3 100%);transition:box-shadow .15s,border-color .15s}
-.col-faixa:hover{border-color:var(--indigo);box-shadow:0 18px 36px -22px rgba(15,31,61,.55)}
-.col-txt{position:relative;z-index:1;padding:22px 20px 0}
-.col-logo{display:block;width:120px;height:auto;mix-blend-mode:multiply;margin-bottom:8px}
-.col-txt h2{position:relative;margin:0;padding-left:12px;font-size:22px;line-height:1.2;letter-spacing:0;color:var(--indigo)}
-.col-txt h2::before{content:"";position:absolute;left:0;top:2px;bottom:2px;width:3px;border-radius:2px;background:var(--shu);transform:skewX(-14deg)}
-.col-txt h2 em{font-style:normal;color:var(--shu)}
-.col-txt p{margin:4px 0 14px 12px;font-size:14px;color:var(--muted)}
-.col-txt .btn{white-space:nowrap}
-.col-txt .btn i{font-style:normal;transition:transform .15s}
-.col-faixa:hover .btn{background:#b9371f}
-.col-faixa:hover .btn i{transform:translateX(4px)}
-.col-art{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:14px 18px;padding:18px 16px 22px}
-.col-art img{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 8px rgba(15,31,61,.2));transition:transform .25s}
-.col-art .m1{width:92%}
-.col-art .m4{width:84%;justify-self:center}
-.col-faixa:hover .col-art img{transform:translateY(-3px)}
+/* ---------- home: "Jogue e pesque" (Jiglab e Bora), no lugar da faixa da Maria ---------- */
+.jogos{padding:var(--secao-y) 0}
+.jg-grade{display:grid;grid-template-columns:1fr;gap:var(--e4)}
+.jg-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:#fff;transition:box-shadow .15s,border-color .15s}
+.jg-card:hover{border-color:var(--indigo);box-shadow:0 18px 36px -22px rgba(15,31,61,.55)}
+.jg-card picture,.jg-card img{display:block;width:100%}
+.jg-card img{height:auto;aspect-ratio:4/3;object-fit:cover}
+.jg-corpo{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:18px 20px 22px}
+.jg-corpo h3{display:flex;align-items:center;gap:10px;flex-wrap:nowrap;margin:0;font-size:24px;line-height:1.15;color:var(--indigo);white-space:nowrap}
+.jg-selo{font-size:12px;font-weight:700;letter-spacing:0;color:var(--shu);border:1px solid currentColor;border-radius:999px;padding:2px 9px}
+.jg-corpo p{margin:0 0 10px;font-size:15px;color:var(--muted);max-width:46ch}
+.jg-corpo .btn i{font-style:normal;transition:transform .15s}
+.jg-card:hover .btn{background:#b9371f}
+.jg-card:hover .btn i{transform:translateX(4px)}
+@media (min-width:701px){
+  .jg-card img{aspect-ratio:16/9}
+}
 @media (min-width:861px){
-  .colecao{padding:34px 0 40px}
-  .col-faixa{grid-template-columns:minmax(300px,.8fr) 1.2fr}
-  .col-txt{padding:32px 0 32px 40px;align-self:center}
-  .col-logo{width:170px;margin-bottom:12px}
-  .col-txt h2{font-size:30px;padding-left:14px}
-  .col-txt p{margin:4px 0 20px 14px;font-size:15px}
-  .col-art{gap:18px 34px;padding:26px 40px 26px 10px}
+  .jogos{padding:34px 0 40px}
+  .jg-grade{grid-template-columns:1fr 1fr;gap:var(--e5)}
+  .jg-corpo{padding:22px 26px 26px}
+  .jg-corpo h3{font-size:28px}
 }
 
 /* ---------- menu: grupos que são link direto (Jigs em ação, Aprenda) ---------- */
@@ -845,10 +840,10 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 
 /* ---------- família de cartões, botões e foco (redesenho da home, etapa 2) ----------
    Um só molde: borda fina, raio, sombra mínima e hover que não desloca o cartão. */
-.tile,.dc,.noti-card,.col-faixa{border:1px solid var(--line);box-shadow:var(--sombra-cartao);transition:border-color .15s,box-shadow .15s}
-.dc,.noti-card,.col-faixa{border-radius:var(--r-lg)}
+.tile,.dc,.noti-card,.jg-card{border:1px solid var(--line);box-shadow:var(--sombra-cartao);transition:border-color .15s,box-shadow .15s}
+.dc,.noti-card,.jg-card{border-radius:var(--r-lg)}
 .tile{border-radius:var(--r-md)}
-.brand:hover .tile,.dc:hover,.noti-card:hover,.col-faixa:hover{transform:none;border-color:var(--indigo);box-shadow:var(--sombra-hover)}
+.brand:hover .tile,.dc:hover,.noti-card:hover,.jg-card:hover{transform:none;border-color:var(--indigo);box-shadow:var(--sombra-hover)}
 .vbloco .video,.vbloco .dia-capa{border-radius:var(--r-md)}
 .dc-mini span{border-radius:var(--r-sm)}
 /* botões: mesma altura (alvo de toque de 44 px), mesmo hover */

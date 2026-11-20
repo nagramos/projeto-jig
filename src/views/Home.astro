@@ -19,15 +19,6 @@ const continentes = Object.entries(Object.groupBy(paises, p => p.continente));
 const textosJs = { marca: t('marca'), marcas: t('marcas'), ver: t('Ver os jigs →'), limpar: t('Limpar'), video: t('Vídeo'), jigsUrl: rota(lang, '/jigs/'), paisHub: mapaPaisHub(lang) };
 const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
 
-// faixa "Coleção Maria" (abaixo dos vídeos): leva à página histórica do fabricante Maria
-const maria = fabricante('maria');
-const mariaJigs = [
-  { src: '/images/home/maria-1.webp', cls: 'm1' },
-  { src: '/images/home/maria-2.webp', cls: 'm2' },
-  { src: '/images/home/maria-3.webp', cls: 'm3' },
-  { src: '/images/home/maria-4.webp', cls: 'm4' },
-];
-
 const vAcao = videoDestaque('acao');
 const vAprenda = videoDestaque('aprenda');
 // Rodízio na home: os mesmos vídeos cadastrados no site, trocando a cada 6 horas (o script lá embaixo escolhe pelo horário de Brasília).
@@ -169,23 +160,35 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
     </div>
   </section>
 
-  {maria && (
-    <section class="colecao" aria-labelledby="colecao-titulo">
-      <div class="wrap">
-        <a class="col-faixa" href={urlFab(maria, lang)}>
-          <div class="col-txt">
-            {maria.logo && <img class="col-logo" src={maria.logo} alt="Maria Japan" loading="lazy">}
-            <h2 id="colecao-titulo">{t('Coleção')} <em>Maria</em></h2>
-            <p>{t('Os jigs que fizeram história')}</p>
-            <span class="btn">{t('Explorar')} <i aria-hidden="true">→</i></span>
+  <section class="jogos" aria-labelledby="jogos-titulo">
+    <div class="wrap">
+      <SecaoCab rotulo={t('Do Jigpedia para a água')} titulo={t('Jogue e pesque')} id="jogos-titulo" />
+      <div class="jg-grade">
+        <a class="jg-card" href={rota(lang, '/jogos/jiglab/')}>
+          <picture>
+            <source media="(max-width: 700px)" srcset="/images/home/jiglab-card-4x3.webp" width="900" height="675">
+            <img src="/images/home/jiglab-card-16x9.webp" width="1200" height="675" alt={t('Capturas do jogo Jiglab: a tela de escolha do jig e uma pescaria em andamento')} loading="lazy">
+          </picture>
+          <div class="jg-corpo">
+            <h3>Jiglab <span class="jg-selo">{t('Jogo grátis')}</span></h3>
+            <p>{t('Escolha o jig certo para cada peixe, cenário e condição do mar.')}</p>
+            <span class="btn">{t('Jogar agora')} <i aria-hidden="true">→</i></span>
           </div>
-          <div class="col-art" aria-hidden="true">
-            {mariaJigs.map(m => <img class={m.cls} src={m.src} alt="" loading="lazy">)}
+        </a>
+        <a class="jg-card" href={rota(lang, '/app/bora/')}>
+          <picture>
+            <source media="(max-width: 700px)" srcset="/images/home/bora-card-4x3.webp" width="900" height="675">
+            <img src="/images/home/bora-card-16x9.webp" width="1200" height="675" alt={t('Ícone do Bora: um pampo saltando sobre ondas, com o sol vermelho ao fundo')} loading="lazy">
+          </picture>
+          <div class="jg-corpo">
+            <h3>Bora <span class="jg-selo">{t('App grátis')} · beta</span></h3>
+            <p>{t('Vento, maré, ondas e Lua no seu ponto de pesca. Seu ponto, seu mar.')}</p>
+            <span class="btn">{t('Abrir o Bora')} <i aria-hidden="true">→</i></span>
           </div>
         </a>
       </div>
-    </section>
-  )}
+    </div>
+  </section>
 </Base>
 
 <script type="application/json" id="i18n-home" set:html={JSON.stringify(textosJs)}></script>

@@ -28,6 +28,11 @@ const EN = {
   'Ver os jigs →': 'See the jigs →', 'Limpar': 'Clear', 'Até 6 g': 'Up to 6 g',
   'Ver todos': 'See all', 'Começar a aprender': 'Start learning', 'Vídeos por Jig': 'Videos by jig', 'Fontes': 'Sources', 'Carregar mais': 'Load more', 'restam {n}': '{n} left', 'Códigos JAN ({n} cores)': 'JAN codes ({n} colors)', 'Cor': 'Color', 'Código JAN por peso': 'JAN code by weight', 'Catálogo': 'Catalog', 'Explore os jigs': 'Explore the jigs', 'Ver todas as marcas': 'See all brands', 'Conhecimento': 'Knowledge', 'Notícias do Japão': 'News from Japan', 'Todo dia': 'Every day', 'Aulas em vídeo': 'Video lessons', 'Termo do dia': 'Term of the day', 'Guias e Glossário': 'Guides and Glossary (PT)', 'Guia do dia': 'Guide of the day', 'Ler o verbete': 'Read the entry', 'Ler o guia': 'Read the guide', 'Glossário completo': 'Full glossary', 'Todos os guias': 'All guides', 'Ver todas as aulas': 'See all lessons', 'Assistir: {t}': 'Watch: {t}', 'Vídeo': 'Video',
   'Coleção': 'Collection', 'Os jigs que fizeram história': 'The jigs that made history', 'Explorar': 'Explore',
+  'Do Jigpedia para a água': 'From Jigpedia to the water', 'Jogue e pesque': 'Play and fish', 'Jogo grátis': 'Free game', 'App grátis': 'Free app',
+  'Escolha o jig certo para cada peixe, cenário e condição do mar.': 'Pick the right jig for each fish, spot and sea condition.', 'Jogar agora': 'Play now',
+  'Vento, maré, ondas e Lua no seu ponto de pesca. Seu ponto, seu mar.': 'Wind, tide, waves and Moon at your fishing spot. Your spot, your sea.', 'Abrir o Bora': 'Open Bora',
+  'Capturas do jogo Jiglab: a tela de escolha do jig e uma pescaria em andamento': 'Screenshots of the Jiglab game: the jig selection screen and a fishing session in progress',
+  'Ícone do Bora: um pampo saltando sobre ondas, com o sol vermelho ao fundo': 'Bora icon: a pompano leaping over waves with a red sun behind it',
   // continentes
   'Ásia': 'Asia', 'Europa': 'Europe', 'Américas': 'Americas', 'Oceania': 'Oceania', 'África': 'Africa', 'Outros': 'Other',
   // Descubra

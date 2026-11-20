@@ -1,0 +1,61 @@
+---
+// Página do jogo Jiglab: cabeçalho e rodapé reduzidos do Jigpedia, o jogo embutido num iframe
+// (o arquivo do jogo, em public/jogos/jiglab/jogo.html, é gerado por `npm run jiglab:build`
+// a partir de ferramentas/brutos/jiglab/jiglab-fonte.html — edite a fonte, nunca o jogo.html direto)
+// e, abaixo, instruções de como jogar escritas por nós.
+import Base from '../layouts/Base.astro';
+import { tr, rota } from '../lib/i18n.js';
+const { lang = 'pt' } = Astro.props;
+const t = tr(lang);
+const passos = [
+  t('Veja o peixe-alvo e as condições no topo: cenário, maré, vento, água e hora do dia.'),
+  t('Escolha um dos quatro jigs da lista: cada um cai e se recolhe de um jeito diferente.'),
+  t('Toque em Lançar e depois em Arremessar! para jogar a isca na água.'),
+  t('Segure Recolher para puxar a linha e toque em Jerk para dar um puxão. Ajuste o ângulo da Vara e a velocidade do Molinete para variar a recolhida.'),
+  t('Toque em Analisar o mar (📡) para ver pistas de onde está o cardume.'),
+  t('Pegou um peixe? Ele entra no Álbum de peixes. Tente o Desafio do dia ou apenas Contemplar o cenário, sem pressa.'),
+  t('Troque o Cenário, ajuste o som ou o modo Economia no menu (☰), e jogue em Tela cheia (⛶) se quiser.'),
+];
+---
+<Base
+  title="Jiglab"
+  ativo=""
+  lang={lang}
+  alternates={{ pt: '/jogos/jiglab/', en: '/en/jogos/jiglab/' }}
+  description={t('Jiglab: escolha o jig certo para cada peixe, cenário e condição do mar. Um jogo educativo do Jigpedia.')}
+  noindex={true}
+  cabecalhoMinimo
+  rodapeMinimo
+  rodapeNota={t('Jiglab é um protótipo educativo do Jigpedia.')}
+>
+  <div class="crumbs" slot="head"><a href={rota(lang, '/')}>{t('Início')}</a> › Jiglab</div>
+  <main class="jg-pagina">
+    <div class="wrap">
+      <h1>Jiglab</h1>
+      <p class="jg-lede">{t('Escolha o jig certo para cada peixe, cenário e condição do mar.')}</p>
+      <div class="jg-caixa">
+        <iframe src="/jogos/jiglab/jogo.html" title="Jiglab" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+      </div>
+      <section class="jg-como" aria-labelledby="como-jogar-titulo">
+        <h2 id="como-jogar-titulo">{t('Como jogar')}</h2>
+        <ol>
+          {passos.map(p => <li>{p}</li>)}
+        </ol>
+        <p class="jg-nota">{t('Protótipo educativo do Jigpedia: as regras são simplificadas e a profundidade do desenho é exagerada, para ensinar os conceitos. Os quatro jigs do jogo (F-SARDINE, R-SARDINE, Z-SARDINE e S-BIT) são uma homenagem de fã à linha da Zeake, sem vínculo oficial com o fabricante.')}</p>
+      </section>
+    </div>
+  </main>
+</Base>
+
+<style>
+  .jg-pagina{padding:var(--secao-y) 0 48px}
+  .jg-pagina h1{margin:0 0 6px;font-size:clamp(28px,4vw,38px);color:var(--indigo)}
+  .jg-lede{margin:0 0 20px;font-size:16px;color:var(--muted);max-width:60ch}
+  .jg-caixa{width:min(100%,1100px);margin:0 auto;aspect-ratio:20/9;border-radius:16px;overflow:hidden;background:#2a1a6e;box-shadow:0 18px 36px -22px rgba(15,31,61,.55)}
+  .jg-caixa iframe{display:block;width:100%;height:100%;border:0}
+  .jg-como{max-width:760px;margin:36px auto 0}
+  .jg-como h2{font-size:22px;color:var(--indigo);margin:0 0 12px}
+  .jg-como ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px}
+  .jg-como li{font-size:15px;line-height:1.5;color:var(--ink)}
+  .jg-nota{margin:20px 0 0;font-size:13px;color:var(--muted);line-height:1.5}
+</style>

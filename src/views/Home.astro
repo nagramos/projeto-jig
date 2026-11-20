@@ -175,8 +175,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
             <span class="btn">{t('Jogar agora')} <i aria-hidden="true">→</i></span>
           </div>
         </a>
-        <!-- teste: o endereço final será bora.jigpedia.com -->
-        <a class="jg-card" href="https://pesca.nikollas-ramos.workers.dev/" rel="noopener">
+        <a class="jg-card" href={rota(lang, '/app/bora/')}>
           <picture>
             <source media="(max-width: 700px)" srcset="/images/home/bora-card-4x3.webp" width="900" height="675">
             <img src="/images/home/bora-card-16x9.webp" width="1200" height="675" alt={t('Ícone do Bora: um pampo saltando sobre ondas, com o sol vermelho ao fundo')} loading="lazy">

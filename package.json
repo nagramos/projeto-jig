@@ -13,13 +13,15 @@
     "ler:majorcraft": "node ferramentas/ler.js major-craft",
     "ler:versoes": "node ferramentas/ler-versoes-navegador.cjs",
     "importar:fotos": "node ferramentas/importar-fotos.js",
-    "auditoria": "node ferramentas/auditoria.js"
+    "auditoria": "node ferramentas/auditoria.js",
+    "jiglab:build": "node ferramentas/novos/jiglab-minificar.js"
   },
   "dependencies": {
     "astro": "7.4.1"
   },
   "devDependencies": {
     "fflate": "0.8.3",
-    "sharp": "0.35.5"
+    "sharp": "0.35.5",
+    "terser": "5.51.3"
   }
 }

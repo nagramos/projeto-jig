@@ -1,0 +1,78 @@
+---
+// Página do app Bora dentro do Jigpedia: apresentação, botão para abrir o app e tutorial de instalação
+// (Android e iPhone), já que o próprio Bora ainda não mostra essa instrução na primeira visita.
+// O endereço do app abaixo (pesca.nikollas-ramos.workers.dev) é o atual; passa para bora.jigpedia.com
+// quando o subdomínio for configurado.
+import Base from '../layouts/Base.astro';
+import { tr, rota } from '../lib/i18n.js';
+const { lang = 'pt' } = Astro.props;
+const t = tr(lang);
+const BORA_URL = 'https://pesca.nikollas-ramos.workers.dev/';
+---
+<Base
+  title="Bora"
+  ativo=""
+  lang={lang}
+  alternates={{ pt: '/app/bora/', en: '/en/app/bora/' }}
+  description={t('Bora: vento, maré, ondas e Lua no seu ponto de pesca. Grátis, para Android e iPhone.')}
+  noindex={true}
+>
+  <div class="crumbs" slot="head"><a href={rota(lang, '/')}>{t('Início')}</a> › Bora</div>
+  <main class="bo-pagina">
+    <div class="wrap">
+      <div class="bo-topo">
+        <img class="bo-icone" src="/images/home/bora-icone.webp" width="120" height="120" alt="" loading="lazy">
+        <div>
+          <h1>Bora <span class="bo-selo">{t('App grátis')} · beta</span></h1>
+          <p class="bo-lede">{t('Vento, maré, ondas e Lua no seu ponto de pesca. Seu ponto, seu mar.')}</p>
+          <a class="btn" href={BORA_URL} target="_blank" rel="noopener">{t('Abrir o Bora')} <i aria-hidden="true">→</i></a>
+          <p class="bo-beta">{t('Em testes (beta): o índice de condições para pesca ainda está em desenvolvimento.')}</p>
+        </div>
+      </div>
+
+      <section class="bo-instalar" aria-labelledby="instalar-titulo">
+        <h2 id="instalar-titulo">{t('Como instalar no celular')}</h2>
+        <p class="bo-nota">{t('Não precisa de loja de aplicativos: o Bora é instalado direto do navegador, em alguns toques.')}</p>
+        <div class="bo-grade">
+          <div class="bo-card">
+            <h3>Android (Chrome)</h3>
+            <ol>
+              <li>{t('Abra o Bora no Chrome.')}</li>
+              <li>{t('Toque no menu ⋮ no canto superior direito.')}</li>
+              <li>{t('Toque em "Instalar aplicativo" (ou "Adicionar à tela inicial").')}</li>
+              <li>{t('Confirme: o ícone do Bora aparece na tela inicial, como um app comum.')}</li>
+            </ol>
+          </div>
+          <div class="bo-card">
+            <h3>iPhone (Safari)</h3>
+            <ol>
+              <li>{t('Abra o Bora no Safari (precisa ser o Safari, não o Chrome).')}</li>
+              <li>{t('Toque no ícone de compartilhar (o quadrado com a seta para cima).')}</li>
+              <li>{t('Role e toque em "Adicionar à Tela de Início".')}</li>
+              <li>{t('Toque em "Adicionar": o ícone do Bora aparece na tela inicial.')}</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</Base>
+
+<style>
+  .bo-pagina{padding:var(--secao-y) 0 48px}
+  .bo-topo{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+  .bo-icone{flex:none;width:120px;height:120px;border-radius:28px}
+  .bo-topo h1{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0;font-size:clamp(28px,4vw,38px);color:var(--indigo)}
+  .bo-selo{font-size:13px;font-weight:700;color:var(--shu);border:1px solid currentColor;border-radius:999px;padding:3px 11px}
+  .bo-lede{margin:8px 0 16px;font-size:16px;color:var(--muted);max-width:52ch}
+  .bo-beta{margin:12px 0 0;font-size:13px;color:var(--muted);max-width:52ch}
+  .bo-instalar{margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+  .bo-instalar h2{font-size:22px;color:var(--indigo);margin:0 0 6px}
+  .bo-nota{margin:0 0 20px;font-size:14px;color:var(--muted)}
+  .bo-grade{display:grid;grid-template-columns:1fr;gap:20px}
+  .bo-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+  .bo-card h3{margin:0 0 10px;font-size:17px;color:var(--indigo)}
+  .bo-card ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
+  .bo-card li{font-size:14.5px;line-height:1.5;color:var(--ink)}
+  @media (min-width:701px){ .bo-grade{grid-template-columns:1fr 1fr} }
+</style>

@@ -1002,3 +1002,6 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
   .familias .sec-head{margin-bottom:14px}
   .familias .sec-head h2{font-size:22px}
 }
+.btn-comp{cursor:pointer;font-family:inherit}
+.link-erro{align-self:center;font-size:13px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.art-meta .btn-comp{margin-left:10px;padding:5px 14px;font-size:13px}

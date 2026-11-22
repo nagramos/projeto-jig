@@ -1,0 +1,121 @@
+---
+import Base from '../layouts/Base.astro';
+import { fabricantes, jigs, paises, totalCores } from '../lib/dados.js';
+import { rota, SITE } from '../lib/i18n.js';
+const { lang = 'pt' } = Astro.props;
+const en = lang === 'en';
+const n = { marcas: fabricantes.length, jigs: jigs.length, paises: paises.length, cores: totalCores(jigs) };
+const f = x => x.toLocaleString(en ? 'en-US' : 'pt-BR');
+// Texto da página (30 linhas): escrito para quem pesquisa jigs e para os buscadores. Os números vêm do catálogo.
+const secoes = en ? [
+  ['What Jigpedia is', [
+    `Jigpedia is a free encyclopedia of metal jigs: ${f(n.jigs)} models from ${f(n.marcas)} brands in ${n.paises} countries.`,
+    'Each jig page lists its weights, lengths when the maker publishes them, colors, photos and JAN codes.',
+    'It covers metal jigs, micro jigs, tungsten jigs and blade jigs for shore jigging, light shore jigging (LSJ), super light jigging (SLJ) and offshore jigging.',
+    'Jigpedia does not sell anything: it is a neutral reference, so you can compare models before you buy.',
+    'The site is in Portuguese (Brazil) and English, and every brand and jig page exists in both languages.',
+  ]],
+  ['Where the information comes from', [
+    'Data comes from the makers\' official pages, catalogs and product sheets, read directly and not copied from stores.',
+    'Descriptions in Portuguese and English are translated from the maker\'s original text, usually Japanese, and what only the maker claims is credited to the maker.',
+    'Each jig shows when its data was read from the source and when a person last checked it.',
+    'When a number cannot be confirmed, such as a length or a JAN code, the page leaves it blank instead of guessing.',
+    'Brand pages list their sources, so you can check every statement against the original.',
+  ]],
+  ['How to use it', [
+    'Browse by brand, by weight range or by country, or search for a model name, a weight or a color.',
+    'Brand pages group jigs by family, such as Jigpara, Slow Blatt or Saltiga, so you can see the whole line at a glance.',
+    'The glossary explains terms such as hirauchi, one-pitch, gō, center of gravity and slow jig.',
+    'The guides help you choose weights, read specifications and understand how jigs fall and move.',
+    'Jigs in action collects manufacturer videos, and the news section gathers launches and tests from Japan every week.',
+  ]],
+  ['Why weights and sizes matter', [
+    'A jig\'s weight, length and body shape decide how far it casts, how fast it falls and how it moves.',
+    'Japanese makers often state weight in grams and, for some lines, in gō (号), so Jigpedia shows both when it knows them.',
+    'Comparing the same weight across brands shows large differences in length and silhouette.',
+    'Colors are listed with their official codes, which helps you find the exact color in a store.',
+    'JAN barcodes are shown when the maker publishes them, so you can match a jig to the product you hold.',
+  ]],
+  ['Corrections and contributions', [
+    'Spotted an error, a missing model or a better photo? Tell us and we will check it against the official source.',
+    'Send a direct message on Instagram @MacroJig with the jig name, what is wrong and a link to the source.',
+    'Maker or distributor? Write to us with your catalog and we will add or update your line.',
+    'Corrections are checked before they go live, and the page shows the date of the last check.',
+    'Pages that are incomplete are marked, and we complete them as soon as an official source is available.',
+  ]],
+  ['Where the project is going', [
+    'More brands, from Japan, Korea, Australia, Brazil and other countries, each with its families and its history.',
+    'More guides in Portuguese about choosing a jig by fish, technique and weight.',
+    'A larger archive of official photos, videos and specifications, always with the source cited.',
+    'Everything stays free to read and is updated every week, with new jigs listed under Latest jigs.',
+    'Follow the project on Instagram @MacroJig to see new brands and jigs as they arrive.',
+  ]],
+] : [
+  ['O que é o Jigpedia', [
+    `O Jigpedia é uma enciclopédia gratuita de metal jigs: ${f(n.jigs)} modelos de ${f(n.marcas)} marcas, de ${n.paises} países.`,
+    'Cada página de jig mostra os pesos, os comprimentos quando o fabricante os informa, as cores, as fotos e os códigos JAN.',
+    'Reúne metal jigs, micro jigs, jigs de tungstênio e blade jigs para shore jigging, light shore jigging (LSJ), super light jigging (SLJ) e jigging offshore.',
+    'O Jigpedia não vende nada: é uma referência neutra, para você comparar modelos antes de comprar.',
+    'O site está em português do Brasil e em inglês, e toda página de marca e de jig existe nos dois idiomas.',
+  ]],
+  ['De onde vêm as informações', [
+    'Os dados vêm das páginas oficiais, dos catálogos e das fichas técnicas dos fabricantes, lidos direto na fonte e não copiados de lojas.',
+    'As descrições em português e em inglês são traduzidas do texto original do fabricante, quase sempre em japonês, e o que só o fabricante afirma vem atribuído a ele.',
+    'Cada jig mostra quando seus dados foram lidos na fonte e quando uma pessoa os conferiu pela última vez.',
+    'Quando um número não pode ser confirmado, como um comprimento ou um código JAN, a página deixa em branco em vez de chutar.',
+    'As páginas de marca listam suas fontes, para você conferir cada afirmação no original.',
+  ]],
+  ['Como usar', [
+    'Navegue por marca, por faixa de peso ou por país, ou busque o nome de um modelo, um peso ou uma cor.',
+    'As páginas de marca agrupam os jigs por família, como Jigpara, Slow Blatt ou Saltiga, para você ver a linha inteira de uma vez.',
+    'O glossário explica termos como hirauchi, one-pitch, gō, centro de gravidade e slow jig.',
+    'Os guias ajudam a escolher pesos, ler especificações e entender como os jigs caem e se movem.',
+    'Jigs em ação reúne vídeos dos fabricantes, e as notícias trazem toda semana lançamentos e testes do Japão.',
+  ]],
+  ['Por que peso e medidas importam', [
+    'O peso, o comprimento e o formato do corpo de um jig definem até onde ele chega, a que velocidade cai e como se move.',
+    'Os fabricantes japoneses costumam indicar o peso em gramas e, em algumas linhas, em gō (号), e o Jigpedia mostra os dois quando os conhece.',
+    'Comparar o mesmo peso entre marcas revela grandes diferenças de comprimento e de silhueta.',
+    'As cores aparecem com os códigos oficiais, o que ajuda a achar a cor exata na loja.',
+    'Os códigos de barras JAN aparecem quando o fabricante os publica, para você ligar o jig ao produto que tem em mãos.',
+  ]],
+  ['Correções e contribuições', [
+    'Viu um erro, um modelo que falta ou uma foto melhor? Avise e conferimos na fonte oficial.',
+    'Mande uma mensagem direta no Instagram @MacroJig com o nome do jig, o que está errado e um link da fonte.',
+    'É fabricante ou distribuidor? Escreva com o seu catálogo, e acrescentamos ou atualizamos a sua linha.',
+    'As correções são conferidas antes de entrar no ar, e a página mostra a data da última conferência.',
+    'As páginas incompletas são marcadas, e as completamos assim que houver fonte oficial.',
+  ]],
+  ['Para onde o projeto vai', [
+    'Mais marcas, do Japão, da Coreia, da Austrália, do Brasil e de outros países, cada uma com suas famílias e sua história.',
+    'Mais guias em português sobre como escolher um jig por peixe, técnica e peso.',
+    'Um acervo maior de fotos, vídeos e especificações oficiais, sempre com a fonte citada.',
+    'Tudo continua gratuito para ler e é atualizado toda semana, com os jigs novos em Últimos jigs.',
+    'Siga o projeto no Instagram @MacroJig para ver as marcas e os jigs novos assim que chegam.',
+  ]],
+];
+const titulo = en ? 'About the project' : 'O projeto';
+const descricao = en ? `Jigpedia is a free, neutral encyclopedia of metal jigs: ${f(n.jigs)} models from ${f(n.marcas)} brands, with weights, colors, photos and official sources.` : `O Jigpedia é uma enciclopédia gratuita e neutra de metal jigs: ${f(n.jigs)} modelos de ${f(n.marcas)} marcas, com pesos, cores, fotos e fontes oficiais.`;
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'AboutPage', name: titulo, url: SITE + rota(lang, '/projeto/'), inLanguage: en ? 'en' : 'pt-BR', description: descricao, about: { '@type': 'Thing', name: en ? 'Metal jigs' : 'Metal jigs' } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: en ? 'Home' : 'Início', item: SITE + rota(lang, '/') },
+    { '@type': 'ListItem', position: 2, name: titulo, item: SITE + rota(lang, '/projeto/') } ] },
+];
+---
+<Base title={en ? 'About Jigpedia: the metal jig encyclopedia' : 'Sobre o Jigpedia: a enciclopédia de metal jigs'} description={descricao} ativo="projeto" lang={lang} alternates={{ pt: '/projeto/', en: '/en/projeto/' }} jsonLd={ld}>
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href={rota(lang, '/')}>{en ? 'Home' : 'Início'}</a> › {titulo}</div>
+    <h1>{en ? 'About Jigpedia' : 'Sobre o Jigpedia'}</h1>
+    <p>{en ? 'A free, neutral encyclopedia of metal jigs, built on official sources.' : 'Uma enciclopédia gratuita e neutra de metal jigs, feita com fontes oficiais.'}</p>
+  </div>
+  <main class="wrap" style="max-width:760px">
+    {secoes.map(([h, linhas]) => (
+      <section style="margin:0 0 28px">
+        <h2>{h}</h2>
+        {linhas.map(l => <p>{l}</p>)}
+      </section>
+    ))}
+    <p><a href={rota(lang, '/contato/')}>{en ? 'Contact' : 'Contato'}</a> · <a href="https://www.instagram.com/macrojig/" target="_blank" rel="noopener">Instagram @MacroJig ↗</a></p>
+  </main>
+</Base>

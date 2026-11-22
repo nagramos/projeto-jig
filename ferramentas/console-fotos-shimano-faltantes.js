@@ -154,8 +154,8 @@
 "SKU_5VJJT32U06"
 ]
 ];
-  if (!location.hostname.endsWith('shimano.com')) { alert('Abra primeiro uma foto de dassets2.shimano.com (veja o passo 1) e rode de novo.'); return; }
-  let ok = 0, erro = 0;
+  if (location.hostname !== 'dassets2.shimano.com') { alert('Esta aba não é a da foto. Abra a foto do passo 1 (o endereço tem que começar com dassets2.shimano.com), cole o script nessa aba e rode de novo.'); return; }
+  let ok = 0, erro = 0, seguidas = 0;
   for (const [url, sku] of fotos) {
     try {
       const r = await fetch(url);
@@ -164,8 +164,9 @@
       a.href = URL.createObjectURL(await r.blob());
       a.download = sku + '.jpg';
       document.body.appendChild(a); a.click(); a.remove();
-      ok++;
-    } catch (e) { erro++; console.log('falhou', sku, e.message); }
+      ok++; seguidas = 0;
+    } catch (e) { erro++; seguidas++; console.log('falhou', sku, e.message); }
+    if (seguidas >= 3) { console.log('Parei: 3 falhas seguidas. Confira se esta aba é a da foto (dassets2.shimano.com).'); break; }
     console.log(ok + erro, 'de', fotos.length);
     await new Promise(r => setTimeout(r, 900));
   }

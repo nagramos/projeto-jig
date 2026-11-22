@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import { jigs, fabricantes, FAIXAS, paises, nomePais, urlJig, pesos, faixaPesos, faixasDoJig, fabricante, totalJigsMarca } from '../lib/dados.js';
 import { tr, rota } from '../lib/i18n.js';
+import { norm, camposBusca } from '../lib/busca.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
 const PASSO = 60; // jigs por vez: a página abre leve e o "Carregar mais" mostra o resto
@@ -12,7 +13,7 @@ const itens = jigs.map(j => {
   const fab = fabricante(j.manufacturer);
   return {
     u: urlJig(j, lang), n: j.name, m: fab?.name || '', f: j.manufacturer, g: [j.manufacturer, fab?.parent].filter(Boolean).join(' '), p: fab?.country || '',
-    x: faixasDoJig(j).join(' '), e: pesos(j).filter(Number.isInteger).map(w => `${w}-g`).join(' '), b: [j.name, j.nameJa, fab?.name, j.series].filter(Boolean).join(' ').toLowerCase(),
+    x: faixasDoJig(j).join(' '), ...camposBusca(j, fab), e: pesos(j).filter(Number.isInteger).map(w => `${w}-g`).join(' '),
     i: j.images?.main || '', w: faixaPesos(pesos(j), lang), c: j.colors?.length || 0, o: j.discontinued ? 1 : 0,
   };
 });
@@ -39,7 +40,7 @@ const itens = jigs.map(j => {
           <option value="">{t('Todos os pesos')}</option>
           {FAIXAS.map(f => <option value={f.id}>{t(f.label)}</option>)}
         </select>
-        <input class="input" name="q" type="search" placeholder={t('Nome do jig…')} aria-label={t('Buscar por nome')}>
+        <input class="input" name="q" type="search" placeholder={t('Buscar jig ou fabricante…')} aria-label={t('Buscar jig ou fabricante')}>
         <span class="contagem" id="contagem">{t('{n} jigs', { n: jigs.length })}</span>
       </form>
       <div class="grid-jigs" id="lista">
@@ -52,9 +53,12 @@ const itens = jigs.map(j => {
 </Base>
 
 <script type="application/json" id="i18n-jigs" set:html={JSON.stringify(textosJs)}></script>
+<script type="application/json" id="palavras-marcas" set:html={JSON.stringify(Object.fromEntries(fabricantes.map(f => [f.id, norm([f.name, f.nameJa].filter(Boolean).join(' '))])))}></script>
 <script type="application/json" id="dados-jigs" set:html={JSON.stringify(itens)}></script>
 <script>
+  import { norm, pontua } from '../lib/busca.js';
   const T = JSON.parse(document.getElementById('i18n-jigs').textContent);
+  const MARCAS = JSON.parse(document.getElementById('palavras-marcas').textContent);
   const TODOS = JSON.parse(document.getElementById('dados-jigs').textContent);
   const form = document.getElementById('filtros');
   const lista = document.getElementById('lista');
@@ -87,8 +91,14 @@ const itens = jigs.map(j => {
     const fab = form.elements.fabricante.value;
     const pais = form.elements.pais.value;
     const peso = form.elements.peso.value;
-    const q = form.elements.q.value.trim().toLowerCase();
-    filtrados = TODOS.filter(c => (!fab || c.g.split(' ').includes(fab)) && (!pais || c.p === pais) && (!peso || c.x.split(' ').includes(peso) || c.e.split(' ').includes(peso)) && (!q || c.b.includes(q)));
+    const palavras = norm(form.elements.q.value).split(' ').filter(Boolean);
+    filtrados = TODOS.filter(c => (!fab || c.g.split(' ').includes(fab)) && (!pais || c.p === pais) && (!peso || c.x.split(' ').includes(peso) || c.e.split(' ').includes(peso)));
+    if (palavras.length) {
+      // todas as palavras da busca, em qualquer campo e ordem; marca + modelo exatos primeiro, depois as variantes
+      const pontos = new Map();
+      filtrados = filtrados.filter(c => { const s = pontua(palavras, c, MARCAS[c.f] || ''); if (s === null) return false; pontos.set(c, s); return true; });
+      filtrados = filtrados.map((c, i) => [c, i]).sort((a, b) => pontos.get(b[0]) - pontos.get(a[0]) || a[1] - b[1]).map(x => x[0]);
+    }
     const n = filtrados.length;
     contagem.textContent = (n === 1 ? T.um : T.varios).replace('#', String(n));
     nada.hidden = n > 0;

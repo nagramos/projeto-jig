@@ -4,9 +4,9 @@ import BrandTile from '../components/BrandTile.astro';
 import LinhaDescobrir from '../components/LinhaDescobrir.astro';
 import Noticias from '../components/Noticias.astro';
 import SecaoCab from '../components/SecaoCab.astro';
+import VideosHome from '../components/VideosHome.astro';
 import { temHubPeso, urlPeso, mapaPaisHub } from '../lib/hubs.js';
-import { glossario, guias, urlArtigo } from '../lib/artigos.js';
-import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, videoDestaque, videosEmAcao, videosCadastrados, paises, nomePais } from '../lib/dados.js';
+import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, paises, nomePais } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 
 const { lang = 'pt' } = Astro.props;
@@ -18,31 +18,6 @@ const topPaises = paises.slice(0, 5);
 const continentes = Object.entries(Object.groupBy(paises, p => p.continente));
 const textosJs = { marca: t('marca'), marcas: t('marcas'), ver: t('Ver os jigs →'), limpar: t('Limpar'), video: t('Vídeo'), jigsUrl: rota(lang, '/jigs/'), paisHub: mapaPaisHub(lang) };
 const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
-
-const vAcao = videoDestaque('acao');
-const vAprenda = videoDestaque('aprenda');
-// Rodízio na home: os mesmos vídeos cadastrados no site, trocando a cada 6 horas (o script lá embaixo escolhe pelo horário de Brasília).
-const rodizio = {
-  acao: videosEmAcao().map(x => [x.id, x.jig.name, x.fab?.name || '']),
-  aprenda: videosCadastrados.filter(x => x.colecao === 'aprenda' && x.youtubeId).map(x => [x.youtubeId, x.titulo, x.canal || '']),
-};
-const blocosVideo = [
-  { chave: 'acao', titulo: t('Vídeos de Metal Jig'), v: vAcao, mais: rota(lang, '/videos/'), rotulo: t('Ver todos') },
-  { chave: 'aprenda', titulo: t('Aulas em vídeo'), v: vAprenda, mais: '/aprenda/', rotulo: t('Ver todas as aulas') },
-];
-// Termo e guia do dia (só em português: os artigos ainda não têm tradução). O servidor escolhe pela data da publicação;
-// o script da página troca pela data de Brasília de quem abre, sempre sem repetir até passar por todos.
-const dia = Math.floor((Date.now() - 3 * 3600e3) / 86400e3);
-const passoDia = n => [7, 11, 13, 5, 3, 1].find(p => n % p !== 0) || 1;
-const resumo = a => ({ slug: a.slug, titulo: a.titulo, resumo: a.resumo, url: urlArtigo(a), capa: a.capa?.sm || null, cat: a.categoria });
-const doDia = lista => { const l = lista.map(resumo); return { lista: l, atual: l[(dia * passoDia(l.length)) % l.length] }; };
-const diaTermo = lang === 'pt' && glossario.length ? doDia(glossario) : null;
-const diaGuia = lang === 'pt' && guias.length ? doDia(guias) : null;
-const rodizioDia = { termo: diaTermo?.lista || [], guia: diaGuia?.lista || [] };
-const cartoesDia = [
-  diaTermo && { chave: 'termo', titulo: t('Termo do dia'), a: diaTermo.atual, ler: t('Ler o verbete'), mais: '/aprenda/glossario/', rotuloMais: t('Glossário') },
-  diaGuia && { chave: 'guia', titulo: t('Guia do dia'), a: diaGuia.atual, ler: t('Ler o guia'), mais: '/aprenda/guias/', rotuloMais: t('Guias') },
-].filter(Boolean);
 
 // ilustração do topo: 3 cores da Jigpara Short
 const short = jigs.find(j => j.id === 'major-craft/jigpara-short');
@@ -121,44 +96,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
 
   <Noticias lang={lang} />
 
-  <script type="application/json" id="rodizio-dados" set:html={JSON.stringify(rodizio)} />
-  <script type="application/json" id="rodizio-dia" set:html={JSON.stringify(rodizioDia)} />
-  <section class="action" id="videos" aria-labelledby="aprenda-titulo">
-    <div class="wrap">
-      <SecaoCab rotulo={t('Conhecimento')} titulo={t('Aprenda')} href="/aprenda/" link={t('Começar a aprender')} id="aprenda-titulo" />
-      <div class="aprenda-grade">
-      <div class="vrow rolavel">
-          {blocosVideo.map(({ chave, titulo, v, mais, rotulo }) => (
-            <div class="vbloco" data-rodizio={chave}>
-              <div class="vh"><h3>{titulo}</h3>{mais && <a class="more" href={mais}>{rotulo} →</a>}</div>
-              {v
-                ? <>
-                    <div class="video"><button class="facade" type="button" data-id={v.youtubeId} aria-label={t('Assistir: {t}', { t: v.titulo })}>
-                      <img src={`https://i.ytimg.com/vi/${v.youtubeId}/mqdefault.jpg`} alt="" loading="lazy" onerror="this.remove()"><span class="play"></span></button></div>
-                    <p class="vtitulo">{v.titulo}</p>
-                    <span class="vcanal">{v.canal}</span>
-                  </>
-                : <div class="vvazio">{t('Em breve')}</div>}
-            </div>
-          ))}
-        </div>
-        {cartoesDia.length > 0 && (
-          <div class="vrow rolavel dia-row">
-            {cartoesDia.map(({ chave, titulo, a, mais, rotuloMais }) => (
-              <div class="vbloco" data-dia={chave}>
-                <div class="vh"><h3>{titulo}</h3><a class="more" href={mais}>{rotuloMais} →</a></div>
-                <a class="dia-cartao" href={a.url}>
-                  <span class="video dia-capa" style={a.capa ? `background-image:url(${a.capa})` : ''} aria-hidden="true"></span>
-                  <p class="vtitulo dia-tit">{a.titulo}</p>
-                  <span class="vcanal dia-res">{a.resumo}</span>
-                </a>
-              </div>
-            ))}
-          </div>
-        )}
-      </div>
-    </div>
-  </section>
+  <VideosHome lang={lang} />
 
   <section class="jogos" aria-labelledby="jogos-titulo">
     <div class="wrap">
@@ -231,39 +169,4 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
     painel.querySelectorAll('.pais-grupo').forEach(g => { g.hidden = ![...g.querySelectorAll('.chip-p')].some(b => !b.hidden); });
   });
   const pPais = new URLSearchParams(location.search).get('pais'); if (pPais && nomes[pPais]) escolher(pPais);
-  // rodízio dos vídeos da home: a cada 6 horas (horário de Brasília) muda o vídeo, sempre diferente do período anterior
-  try {
-    const dados = JSON.parse(document.getElementById('rodizio-dados').textContent);
-    const periodo = Math.floor((Date.now() - 3 * 3600e3) / (6 * 3600e3));
-    const passo = n => [7, 11, 13, 5, 3, 1].find(p => n % p !== 0) || 1;
-    document.querySelectorAll('[data-rodizio]').forEach((bloco, k) => {
-      const lista = dados[bloco.dataset.rodizio] || []; if (lista.length < 2) return;
-      const [id, titulo, canal] = lista[(periodo * passo(lista.length) + k * 3) % lista.length];
-      const f = bloco.querySelector('.facade'); if (!f) return;
-      f.dataset.id = id; f.setAttribute('aria-label', titulo);
-      const img = f.querySelector('img'); if (img) img.src = `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
-      const t1 = bloco.querySelector('.vtitulo'); if (t1) t1.textContent = titulo;
-      const c1 = bloco.querySelector('.vcanal'); if (c1) c1.textContent = canal;
-    });
-  } catch (e) { /* sem rodízio: fica o vídeo de destaque */ }
-  // termo e guia do dia: pela data de Brasília, sem repetir até passar por todos
-  try {
-    const dd = JSON.parse(document.getElementById('rodizio-dia').textContent);
-    const dia = Math.floor((Date.now() - 3 * 3600e3) / 86400e3);
-    const passoD = n => [7, 11, 13, 5, 3, 1].find(p => n % p !== 0) || 1;
-    document.querySelectorAll('[data-dia]').forEach(bloco => {
-      const lista = dd[bloco.dataset.dia] || []; if (lista.length < 2) return;
-      const a = lista[(dia * passoD(lista.length)) % lista.length];
-      const c = bloco.querySelector('.dia-cartao'); if (!c) return;
-      c.href = a.url;
-      c.querySelector('.dia-capa').style.backgroundImage = a.capa ? `url(${a.capa})` : '';
-      c.querySelector('.dia-tit').textContent = a.titulo;
-      c.querySelector('.dia-res').textContent = a.resumo;
-    });
-  } catch (e) { /* sem rodízio: fica o do dia da publicação */ }
-  // vídeos: o YouTube só carrega ao tocar
-  document.getElementById('videos').addEventListener('click', e => {
-    const f = e.target.closest('.facade'); if (!f) return;
-    f.parentElement.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.dataset.id}?autoplay=1&rel=0" title="${T.video}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-  });
 </script>

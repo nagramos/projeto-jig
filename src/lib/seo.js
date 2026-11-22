@@ -20,7 +20,10 @@ export function tituloFab(fab, lang = 'pt') {
 const TITULO_MAX = 54;
 export function tituloJig(jig, fab, lang = 'pt') {
   const nome = temMarca(jig.name, fab.name) ? jig.name : `${jig.name} ${fab.name}`;
-  const versoes = lang === 'en' ? [`${nome}: weights, colors and sizes`, `${nome}: weights and colors`, `${nome}: weights`] : [`${nome}: pesos, cores e medidas`, `${nome}: pesos e cores`, `${nome}: pesos`];
+  const comMedidas = (jig.sizes || []).some(s => s.lengthMm); // só promete "medidas" se a ficha mostra comprimento
+  const versoes = lang === 'en'
+    ? [...(comMedidas ? [`${nome}: weights, colors and sizes`] : []), `${nome}: weights and colors`, `${nome}: weights`]
+    : [...(comMedidas ? [`${nome}: pesos, cores e medidas`] : []), `${nome}: pesos e cores`, `${nome}: pesos`];
   return versoes.find(v => v.length <= TITULO_MAX) || nome;
 }
 

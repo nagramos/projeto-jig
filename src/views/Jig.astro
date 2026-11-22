@@ -171,7 +171,7 @@ const jsonLd = [
     {jig.images?.gallery?.length > 0 && (
       <section style="padding-top:10px">
         <div class="sec-head"><div><div class="kicker">{t('Do fabricante')} <span class="jp">カラー</span></div><h2>{t('Fotos das cores')}</h2></div></div>
-        <div class="galeria">{jig.images.gallery.map(src => <a href={src} target="_blank" rel="noopener"><img src={src} alt={`${fab.name} ${jig.name}`} loading="lazy" decoding="async"></a>)}</div>
+        <div class="galeria">{jig.images.gallery.map((src, i) => <a href={src} target="_blank" rel="noopener"><img src={src} alt={t('{m} {j}: foto {n} de {t}', { m: fab.name, j: jig.name, n: i + 1, t: jig.images.gallery.length })} loading="lazy" decoding="async"></a>)}</div>
       </section>
     )}
 
@@ -241,8 +241,8 @@ const jsonLd = [
 
     <p class="fonte-linha">
       <span>{t('Fonte: ')}{fonteUrl ? <a href={fonteUrl} target="_blank" rel="noopener">{hostFonte} ↗</a> : t('cadastro manual')}</span>
-      <span>{t('coletado em {d}', { d: dataBR(jig.source?.fetchedAt || jig.addedAt) })}</span>
-      <span>{jig.source?.reviewedAt ? t('conferido em {d}', { d: dataBR(jig.source.reviewedAt) }) : t('ainda não conferido por pessoa')}</span>
+      <span>{t('dados lidos na fonte em {d}', { d: dataBR(jig.source?.fetchedAt || jig.addedAt) })}</span>
+      <span>{jig.source?.reviewedAt ? t('última conferência por pessoa em {d}', { d: dataBR(jig.source.reviewedAt) }) : t('ainda não conferido por pessoa')}</span>
       {jig.discontinued && <span>{t('fora de linha')}</span>}
     </p>
 

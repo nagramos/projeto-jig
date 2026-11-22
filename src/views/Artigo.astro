@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import { urlArtigo, achar, CATEGORIAS } from '../lib/artigos.js';
 import { urlFab } from '../lib/dados.js';
+import { cortar } from '../lib/seo.js';
 // Página de um artigo (verbete do glossário ou guia). Texto só em português.
 const { artigo: a } = Astro.props;
 const ehGlossario = a.tipo === 'glossario';
@@ -27,7 +28,7 @@ const ld = [
     { '@type': 'ListItem', position: 4, name: a.titulo, item: 'https://jigpedia.com' + url }] },
 ];
 ---
-<Base title={a.titulo} description={a.resumo} imagem={a.capa?.og} ativo={ehGlossario ? 'aprenda-glossario' : 'aprenda-guias'} jsonLd={ld} tipo="article">
+<Base title={a.titulo} description={cortar(a.resumo, 155)} imagem={a.capa?.og} ativo={ehGlossario ? 'aprenda-glossario' : 'aprenda-guias'} jsonLd={ld} tipo="article">
   <div class="page-head" slot="head">
     <div class="crumbs"><a href="/">Início</a> › <a href="/aprenda/">Aprenda</a> › <a href={`/aprenda/${a.tipo}/`}>{secao}</a> › {a.titulo}</div>
     <h1>{a.titulo}</h1>

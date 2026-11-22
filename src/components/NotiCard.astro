@@ -10,6 +10,7 @@ const cls = FONTE_COR[n.fonte] || (n.formato === 'video' ? 'f-vd' : n.formato ==
 const d = new Date(n.data + 'T12:00:00Z');
 const p = new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'pt-BR', { timeZone: 'UTC', day: '2-digit', month: 'short' }).formatToParts(d);
 const dia = p.find(x => x.type === 'day')?.value; const mes = (p.find(x => x.type === 'month')?.value || '').replace('.', '');
+const ano = n.data.slice(0, 4);
 const titulo = (lang === 'en' ? n.en : n.pt) || n.pt || n.en || n.titulo;
 const original = titulo !== n.titulo && n.idioma !== (lang === 'en' ? 'en' : 'pt') ? n.titulo : null;
 const marca = marcaDe(n.marca);
@@ -40,7 +41,7 @@ const IDIOMA = { ja: '日本語', en: 'EN', pt: 'PT' };
         {mostrarLinha && <span class="noti-assunto">{t(linha.nome)}</span>}
         {n.idioma !== lang && <span class="noti-idioma">{IDIOMA[n.idioma] || ''}</span>}
       </span>
-      <time class="noti-data" datetime={n.data}>{dia} {mes}</time>
+      <time class="noti-data" datetime={n.data}>{dia} {mes} {ano}</time>
     </div>
     <h3><a href={n.url} target="_blank" rel="noopener noreferrer">{titulo}</a></h3>
     {original && <p class="noti-orig" lang={n.idioma}>{original}</p>}

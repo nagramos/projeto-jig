@@ -592,6 +592,32 @@ html.menu-aberto{overflow:hidden}
 .dados-marca>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .dados-marca dt{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .dados-marca dd{margin:4px 0 0;font-size:14px}
+.familias{padding-top:var(--secao-y,32px)}
+.fam-grade{display:flex;flex-wrap:nowrap;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:2px 2px 12px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.fam-grade::-webkit-scrollbar{height:6px}
+.fam-grade::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px}
+.fam{flex:0 0 auto;width:min(170px,44vw);scroll-snap-align:start;display:flex;flex-direction:column;align-items:stretch;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 10px 12px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s,box-shadow .15s}
+.fam:hover,.fam:focus-visible{border-color:var(--shu);transform:translateY(-2px)}
+.fam.on{border-color:var(--shu);box-shadow:0 0 0 2px rgba(200,64,42,.18)}
+.fam-img{width:100%;aspect-ratio:1/1;border-radius:10px;background:#f4f6f8;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.fam-img img{width:100%;height:100%;object-fit:contain}
+.fam-txt{display:flex;flex-direction:column;gap:1px;min-width:0;padding:0 2px}
+.fam b{font-size:15px;line-height:1.25;color:var(--ai)}
+.fam-txt span{font-size:13px}
+.fam small{font-size:12px;color:var(--muted);line-height:1.35}
+@media(min-width:861px){.fam{width:196px}}
+.limpar-cat{margin-left:auto;background:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--ai);cursor:pointer}
+.limpar-cat[hidden]{display:none}
+.faq{max-width:760px;padding-top:var(--secao-y,32px)}
+.faq details{border-bottom:1px solid var(--line);padding:2px 0}
+.faq summary{cursor:pointer;font-weight:600;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--shu);font-size:20px;line-height:1}
+.faq details[open] summary::after{content:'–'}
+.faq details p{margin:0 0 14px;line-height:1.6;color:var(--ink,inherit)}
+.nota-indep{max-width:760px;margin:var(--secao-y,32px) 0;padding:16px 18px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--shu);border-radius:12px;font-size:14px;line-height:1.6}
+.nota-indep p{margin:6px 0 0;color:var(--muted)}
+.nota-indep a{color:var(--ai);font-weight:600}
 
 /* Comprimentos: uma linha discreta sob os botões de peso (sem tabela) */
 .medidas-linha{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:10px 0 0;font-size:13px;color:var(--muted)}

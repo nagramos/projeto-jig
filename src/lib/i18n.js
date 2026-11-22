@@ -11,6 +11,30 @@ export const OUTRO = { pt: 'en', en: 'pt' };
 export const rota = (lang, caminho) => (lang === 'en' && caminho.startsWith('/') && !caminho.startsWith('//') ? '/en' + caminho : caminho);
 
 const EN = {
+  'Outros modelos': 'Other models', 'Mostrar todos os modelos': 'Show all models',
+  // página de marca enciclopédica
+  'Quantos jigs da {m} estão na Jigpedia?': 'How many {m} jigs are on Jigpedia?',
+  'A Jigpedia tem {k} modelos da {m}, com pesos de {f} e {c} cores cadastradas.': 'Jigpedia lists {k} {m} models, with weights of {f} and {c} colors.',
+  'Qual é o jig mais leve e o mais pesado da {m}?': 'What are the lightest and the heaviest {m} jigs?',
+  'O mais leve do catálogo é o {a}, de {pa}; o mais pesado é o {b}, de {pb}.': 'The lightest in the catalog is the {a}, at {pa}; the heaviest is the {b}, at {pb}.',
+  'Quais são as séries da {m}?': 'What are the {m} series?',
+  'As séries cadastradas são: {l}.': 'The series listed are: {l}.',
+  'Qual modelo da {m} tem mais cores?': 'Which {m} model has the most colors?',
+  'O {a}, com {c} cores cadastradas.': 'The {a}, with {c} colors listed.',
+  'A {m} tem jigs fora de linha?': 'Does {m} have discontinued jigs?',
+  '{k} dos {n} modelos estão marcados como fora de linha pelo fabricante.': '{k} of the {n} models are marked as discontinued by the manufacturer.',
+  'Onde está o catálogo oficial da {m}?': 'Where is the official {m} catalog?',
+  'No site oficial do fabricante: {u}. A Jigpedia é um projeto informativo e não vende produtos.': "On the maker's official site: {u}. Jigpedia is an informational project and does not sell products.",
+  'Jigs {m}': '{m} jigs',
+  'A linha': 'The line',
+  'Famílias de {m}': '{m} families',
+  '{n} cores': '{n} colors',
+  'Dúvidas comuns': 'Common questions',
+  'Perguntas frequentes sobre {m}': '{m} frequently asked questions',
+  'Um projeto informativo': 'An informational project',
+  'A Jigpedia é uma enciclopédia sem loja: não vende produtos. Os dados e as fotos vêm do site oficial do fabricante, e as imagens e marcas pertencem a ele.': "Jigpedia is an encyclopedia with no store: it does not sell products. Data and photos come from the maker's official site, and the images and trademarks belong to them.",
+  'Última leitura do site oficial: {d}.': 'Last read of the official site: {d}.',
+  'Ver o catálogo oficial': 'See the official catalog',
   // menu e estrutura
   'Catálogo': 'Catalog', 'Jigs': 'Jigs', 'Marcas': 'Brands', 'Por peso': 'By weight', 'Jigs em ação': 'Jigs in action', 'Aprenda': 'Learn (PT)', 'Glossário': 'Glossary (PT)', 'Guias': 'Guides (PT)', 'Sobre': 'About',
   'O projeto': 'The project', 'Contato': 'Contact', 'em breve': 'soon', 'Em breve': 'Coming soon',

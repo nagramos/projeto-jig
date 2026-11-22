@@ -105,7 +105,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
             const c = ed?.cartoes?.[s.chave];
             return (
               <a class="fam" href={`?serie=${encodeURIComponent(s.chave)}#modelos`} data-s={s.chave}>
-                <span class="fam-img">{s.foto ? <img src={s.foto} alt={`${fab.name} ${s.nome}`} loading="lazy" decoding="async"> : null}{c && <em class="fam-uso">{L(c.uso)}</em>}</span>
+                <span class="fam-img">{s.foto ? <img src={s.foto} alt={`${fab.name} ${s.nome}`} loading="lazy" decoding="async"> : null}</span>
                 <span class="fam-txt">
                   <b>{s.nome}</b>
                   {c && <span class="fam-curta">{L(c.curta)}</span>}

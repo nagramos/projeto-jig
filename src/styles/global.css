@@ -601,7 +601,6 @@ html.menu-aberto{overflow:hidden}
 .fam.on{border-color:var(--shu);box-shadow:0 0 0 2px rgba(200,64,42,.2)}
 .fam-img{position:relative;width:100%;aspect-ratio:1/1;border-radius:10px;background:#f4f6f8;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .fam-img img{width:100%;height:100%;object-fit:contain}
-.fam-uso{position:absolute;left:8px;bottom:8px;font-style:normal;font-size:11.5px;font-weight:600;line-height:1;background:var(--ai);color:#fff;padding:5px 9px;border-radius:999px}
 .fam-txt{display:flex;flex-direction:column;gap:3px;min-width:0;padding:0 2px}
 .fam b{font-size:16px;line-height:1.25;color:var(--ai)}
 .fam-curta{font-size:13px;line-height:1.4;color:var(--ink,inherit)}

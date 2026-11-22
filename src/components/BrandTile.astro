@@ -1,10 +1,10 @@
 ---
-import { urlFab } from '../lib/dados.js';
+import { urlFab, totalJigsMarca } from '../lib/dados.js';
 const { fab, lang = 'pt' } = Astro.props;
 ---
 <a class="brand" href={urlFab(fab, lang)} data-l={fab.name[0].toUpperCase()} data-pais={fab.country || ''} title={fab.name}>
   <div class:list={['tile', { dark: fab.logoBg === 'dark' }]}>
     {fab.logo ? <img src={fab.logo} alt={fab.name} loading="lazy"> : <div class="wm">{fab.name}</div>}
   </div>
-  <div class="cap"><span>{fab.name}</span><span>{fab.jigs.length}</span></div>
+  <div class="cap"><span>{fab.name}</span><span>{totalJigsMarca(fab)}</span></div>
 </a>

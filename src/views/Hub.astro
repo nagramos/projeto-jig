@@ -98,7 +98,7 @@ const jsonLd = [
       <h2>{tipo === 'peso' ? (en ? 'Jigs' : 'Jigs') : (en ? 'Jigs with the most colors' : 'Jigs com mais cores')} <small class="muted">{hub.jigs.length}</small></h2>
       <div class="grid-jigs">{(tipo === 'pais' ? jigsMostrados.slice(0, 24) : jigsMostrados).map(j => <JigCard jig={j} lang={lang} />)}</div>
       {(tipo === 'peso' ? hub.jigs.length > LIMITE : hub.jigs.length > 24) && (
-        <p class="hub-mais"><a href={rota(lang, tipo === 'pais' ? `/jigs/?pais=${hub.code}` : (hub.tipo === 'faixa' ? `/jigs/?peso=${hub.id}` : '/jigs/'))}>{en ? 'See all in the catalog' : 'Ver todos no catálogo'} →</a></p>
+        <p class="hub-mais"><a href={rota(lang, tipo === 'pais' ? `/jigs/?pais=${hub.code}` : `/jigs/?peso=${hub.id}`)}>{en ? 'See all in the catalog' : 'Ver todos no catálogo'} →</a></p>
       )}
     </section>
   </main>

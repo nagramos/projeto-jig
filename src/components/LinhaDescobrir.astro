@@ -4,7 +4,7 @@
 // O servidor já entrega o cartão do dia da construção do site; um script pequeno atualiza para o dia de quem abre a página.
 import fs from 'node:fs';
 import path from 'node:path';
-import { fabricantes, jigs, paises, novidades, urlJig, urlFab, nomePais } from '../lib/dados.js';
+import { fabricantes, jigs, paises, novidades, urlJig, urlFab, nomePais, totalJigsMarca } from '../lib/dados.js';
 import { tr, rota } from '../lib/i18n.js';
 import SecaoCab from './SecaoCab.astro';
 const { lang = 'pt' } = Astro.props;
@@ -17,7 +17,7 @@ const temMapa = code => fs.existsSync(path.join(process.cwd(), 'public/images/ma
 const listaPaises = paises.filter(p => temMapa(p.code)).map(p => ({ code: p.code, href: rota(lang, `/fabricantes/?pais=${p.code}`), mapa: `/images/mapas/${p.code.toLowerCase()}.svg`, nome: nomePais(p.code, lang), ja: NOME_JA[p.code] || '', marcas: p.marcas, jigs: p.jigs }));
 const listaMarcas = fabricantes.filter(f => marcasHeroi[f.id]).map(f => {
   const j = f.jigs.find(x => x.slug === marcasHeroi[f.id]);
-  return j && { id: f.id, nome: f.name, pais: nomePais(f.country, lang), n: f.jigs.length, img: j.images.main, jig: j.name, url: urlFab(f, lang) };
+  return j && { id: f.id, nome: f.name, pais: nomePais(f.country, lang), n: totalJigsMarca(f), img: j.images.main, jig: j.name, url: urlFab(f, lang) };
 }).filter(Boolean);
 const recentes = novidades(4);
 

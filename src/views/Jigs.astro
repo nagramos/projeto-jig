@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
-import { jigs, fabricantes, FAIXAS, paises, nomePais, urlJig, pesos, faixaPesos, faixasDoJig, fabricante } from '../lib/dados.js';
+import { jigs, fabricantes, FAIXAS, paises, nomePais, urlJig, pesos, faixaPesos, faixasDoJig, fabricante, totalJigsMarca } from '../lib/dados.js';
 import { tr, rota } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
@@ -11,8 +11,8 @@ const textosJs = { um: t('{n} jig', { n: '#' }), varios: t('{n} jigs', { n: '#' 
 const itens = jigs.map(j => {
   const fab = fabricante(j.manufacturer);
   return {
-    u: urlJig(j, lang), n: j.name, m: fab?.name || '', f: j.manufacturer, p: fab?.country || '',
-    x: faixasDoJig(j).join(' '), b: [j.name, j.nameJa, fab?.name, j.series].filter(Boolean).join(' ').toLowerCase(),
+    u: urlJig(j, lang), n: j.name, m: fab?.name || '', f: j.manufacturer, g: [j.manufacturer, fab?.parent].filter(Boolean).join(' '), p: fab?.country || '',
+    x: faixasDoJig(j).join(' '), e: pesos(j).filter(Number.isInteger).map(w => `${w}-g`).join(' '), b: [j.name, j.nameJa, fab?.name, j.series].filter(Boolean).join(' ').toLowerCase(),
     i: j.images?.main || '', w: faixaPesos(pesos(j), lang), c: j.colors?.length || 0, o: j.discontinued ? 1 : 0,
   };
 });
@@ -29,7 +29,7 @@ const itens = jigs.map(j => {
       <form class="filtros" id="filtros" onsubmit="return false">
         <select name="fabricante" aria-label={t('Marca')}>
           <option value="">{t('Todas as marcas')}</option>
-          {fabricantes.map(f => <option value={f.id}>{f.name} ({f.jigs.length})</option>)}
+          {fabricantes.filter(f => totalJigsMarca(f) > 0).map(f => <option value={f.id}>{f.name} ({totalJigsMarca(f)})</option>)}
         </select>
         <select name="pais" aria-label={t('País da marca')}>
           <option value="">{t('Todos os países')}</option>
@@ -62,6 +62,9 @@ const itens = jigs.map(j => {
   const nada = document.getElementById('nada');
   const mais = document.getElementById('mais');
   const params = new URLSearchParams(location.search);
+  // peso exato (ex.: ?peso=30-g) não é uma faixa da lista: entra como uma opção a mais, já selecionada
+  const pesoUrl = params.get('peso');
+  if (pesoUrl && /^\d+-g$/.test(pesoUrl) && ![...form.elements.peso.options].some(o => o.value === pesoUrl)) form.elements.peso.add(new Option(pesoUrl.replace('-g', ' g'), pesoUrl));
   for (const k of ['fabricante', 'pais', 'peso', 'q']) if (params.get(k)) form.elements[k].value = params.get(k);
 
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -85,7 +88,7 @@ const itens = jigs.map(j => {
     const pais = form.elements.pais.value;
     const peso = form.elements.peso.value;
     const q = form.elements.q.value.trim().toLowerCase();
-    filtrados = TODOS.filter(c => (!fab || c.f === fab) && (!pais || c.p === pais) && (!peso || c.x.split(' ').includes(peso)) && (!q || c.b.includes(q)));
+    filtrados = TODOS.filter(c => (!fab || c.g.split(' ').includes(fab)) && (!pais || c.p === pais) && (!peso || c.x.split(' ').includes(peso) || c.e.split(' ').includes(peso)) && (!q || c.b.includes(q)));
     const n = filtrados.length;
     contagem.textContent = (n === 1 ? T.um : T.varios).replace('#', String(n));
     nada.hidden = n > 0;

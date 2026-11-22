@@ -1,37 +1,12 @@
 ---
-// Coração de favoritos. Guarda no navegador (localStorage), sem conta e sem enviar nada a servidor.
-// id: "jig:marca/modelo", "video:youtubeId", "aula:youtubeId". variante: 'icone' (sobre a foto) ou 'botao' (ao lado de Compartilhar).
-const { id, lang = 'pt', variante = 'icone' } = Astro.props;
-const en = lang === 'en';
-const salvar = en ? 'Save to favorites' : 'Salvar nos favoritos';
-const salvo = en ? 'Saved. Click to remove' : 'Salvo. Clique para remover';
-const texto = en ? 'Save' : 'Salvar';
-const textoSalvo = en ? 'Saved' : 'Salvo';
+// Coração de favoritos (só markup). O comportamento fica no script global do Base.astro: guarda no navegador (localStorage), sem conta e sem enviar nada a servidor.
+// id: "jig:marca/modelo", "video:youtubeId" ou "aula:youtubeId". `link`: dentro de um <a> usa <span role="button"> (botão dentro de link não é HTML válido).
+// `posicao`: 'foto' (cantinho da foto) ou 'card' (canto do cartão).
+const { id, lang = 'pt', link = false, posicao = 'foto' } = Astro.props;
+const rotulo = lang === 'en' ? 'Save to favorites' : 'Salvar nos favoritos';
+const caminho = 'M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 5 6 5c2 0 3.3 1 4 2.2h4C14.7 6 16 5 18 5c3.3 0 5.1 3.4 3.6 6.8C19.5 16.4 12 21 12 21z';
+const cls = `fav fav-icone fav-${posicao}`;
 ---
-<button type="button" class:list={['fav', `fav-${variante}`]} data-fav={id} data-salvar={salvar} data-salvo={salvo} aria-pressed="false" aria-label={salvar} title={salvar}>
-  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 5 6 5c2 0 3.3 1 4 2.2h4C14.7 6 16 5 18 5c3.3 0 5.1 3.4 3.6 6.8C19.5 16.400 12 21 12 21z"/></svg>
-  {variante === 'botao' && <span class="fav-txt" data-t={texto} data-ts={textoSalvo}>{texto}</span>}
-</button>
-<script is:inline>
-  (function () {
-    if (window.__favInit) return; window.__favInit = 1;
-    var K = 'jigpedia:favoritos';
-    function ler() { try { return JSON.parse(localStorage.getItem(K)) || []; } catch (e) { return []; } }
-    function gravar(l) { try { localStorage.setItem(K, JSON.stringify(l)); } catch (e) {} }
-    function pintar(b, on) {
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      var r = on ? b.dataset.salvo : b.dataset.salvar; b.title = r; b.setAttribute('aria-label', r);
-      var t = b.querySelector('.fav-txt'); if (t) t.textContent = on ? t.dataset.ts : t.dataset.t;
-    }
-    function todos() { var s = ler(); document.querySelectorAll('.fav').forEach(function (b) { pintar(b, s.indexOf(b.dataset.fav) > -1); }); }
-    document.addEventListener('click', function (e) {
-      var b = e.target.closest && e.target.closest('.fav'); if (!b) return;
-      e.preventDefault(); e.stopPropagation();
-      var s = ler(), i = s.indexOf(b.dataset.fav);
-      if (i > -1) s.splice(i, 1); else s.push(b.dataset.fav);
-      gravar(s); todos();
-    });
-    window.addEventListener('storage', todos);
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', todos); else todos();
-  })();
-</script>
+{link
+  ? <span class={cls} role="button" tabindex="0" data-fav={id} aria-pressed="false" aria-label={rotulo} title={rotulo}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={caminho} /></svg></span>
+  : <button type="button" class={cls} data-fav={id} aria-pressed="false" aria-label={rotulo} title={rotulo}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={caminho} /></svg></button>}

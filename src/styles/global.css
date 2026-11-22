@@ -1186,7 +1186,34 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .fav-icone{position:absolute;bottom:8px;right:8px;z-index:2;width:var(--alvo);height:var(--alvo);background:none;border:0;padding:0}
 .fav-icone svg{width:26px;height:26px;filter:drop-shadow(0 1px 2px rgba(15,31,61,.18))}
 .fav-icone:hover svg{stroke:var(--shu)}
-.fav-botao{background:transparent;border:1px solid var(--line);border-radius:999px;padding:0 18px;min-height:var(--alvo);font-size:15px;font-weight:600}
-.fav-botao:hover{border-color:var(--shu)}
-.fav-botao[aria-pressed="true"]{border-color:var(--shu);background:var(--shu-soft);color:var(--shu)}
 .fav:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+
+/* Favoritos nos cartões e no cabeçalho */
+.card .img{position:relative}
+.card .fav-icone{bottom:4px;right:4px}
+.vcard{position:relative}
+.vcard .vl,.vcard .au-tg{padding-right:40px}
+.fav-card{bottom:6px;right:6px}
+.ib.fav-top{position:relative}
+.fav-top i{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:var(--shu);color:#fff;font-size:11px;font-style:normal;font-weight:700;line-height:18px;text-align:center}
+.fav-top i[hidden]{display:none}
+@media (min-width:861px){.ib.fav-top{display:inline-grid;width:34px;height:34px;margin-left:-8px}.ib.fav-top svg{width:18px;height:18px}.ib.fav-top:hover{background:rgba(255,255,255,.18)}}
+
+/* Página Favoritos */
+.fv{padding-bottom:40px}
+.fv-sec{margin-top:34px}
+.fv-sec h2{margin:0 0 4px;font-size:24px}
+.fv-sec h2 small{font-size:15px;font-weight:400;color:var(--muted)}
+.fv-sec .vgrid{margin-top:14px}
+.fv-sec .grid-jigs{margin-top:14px}
+.fv-vazio{margin-top:34px;padding:30px 26px;background:#fff;border:1px solid var(--line);border-radius:16px;text-align:center}
+.fv-vazio h2{margin:0 0 6px;font-size:22px}
+.fv-vazio p{margin:0 auto;max-width:480px;color:var(--muted)}
+.fv-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px !important}
+.fv-banner{margin-top:26px;padding:16px 20px;background:var(--shu-soft);border:1px solid var(--shu);border-radius:14px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.fv-banner p{margin:0;font-weight:600}
+.fv-banner a{color:var(--shu);text-decoration:underline}
+.fv-acoes{margin-top:34px}
+.fv [hidden]{display:none !important}
+.fv section{padding:0}
+.fv .fv-sec{margin-top:30px}

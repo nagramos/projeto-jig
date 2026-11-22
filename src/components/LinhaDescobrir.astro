@@ -33,12 +33,6 @@ const dados = JSON.stringify({ paises: listaPaises, marcas: listaMarcas, t: { ma
   <div class="wrap">
     <SecaoCab rotulo={t('Todo dia')} titulo={t('Descubra')} id="desc-titulo" />
     <div class="dc-row">
-      {recentes[0] && <a class="dc" href={rota(lang, '/ultimos/')}>
-        <div class="dc-rot"><span class="k jp" aria-hidden="true">新</span>{t('Novidades')}</div>
-        <div class="dc-vis dc-cheia"><img src={recentes[0].img} alt={recentes[0].nome} width="520" height="300" loading="lazy"></div>
-        <div class="dc-txt"><h3>{t('Atualizações')}</h3><p>{recentes[0].nome} · {recentes[0].fab?.name}</p></div>
-        <div class="dc-pe"><span class="btn">{t('Confira →')}</span><span class="dc-mini" aria-hidden="true">{recentes.slice(1).map(j => <span><img src={j.img} alt="" width="38" height="38" loading="lazy"></span>)}</span></div>
-      </a>}
       {marca && <a class="dc" id="dc-marca" href={marca.url}>
         <div class="dc-rot"><span class="k jp" aria-hidden="true">注</span>{t('Marca em foco')}</div>
         <div class="dc-vis"><img src={marca.img} alt="" width="520" height="300" loading="lazy"></div>
@@ -50,6 +44,12 @@ const dados = JSON.stringify({ paises: listaPaises, marcas: listaMarcas, t: { ma
         <div class="dc-vis dc-mapa"><img src={pais.mapa} alt="" width="720" height="380" loading="lazy"></div>
         <div class="dc-txt"><h3>{pais.nome}{pais.ja && <small class="jp">{pais.ja}</small>}</h3><p>{pais.marcas} {pais.marcas === 1 ? t('marca') : t('marcas')} · {pais.jigs} {t('jigs')}</p></div>
         <div class="dc-pe"><span class="btn">{t('Explore →')}</span></div>
+      </a>}
+      {recentes[0] && <a class="dc" href={rota(lang, '/ultimos/')}>
+        <div class="dc-rot"><span class="k jp" aria-hidden="true">新</span>{t('Novidades')}</div>
+        <div class="dc-vis dc-cheia"><img src={recentes[0].img} alt={recentes[0].nome} width="520" height="300" loading="lazy"></div>
+        <div class="dc-txt"><h3>{t('Atualizações')}</h3><p>{recentes[0].nome} · {recentes[0].fab?.name}</p></div>
+        <div class="dc-pe"><span class="btn">{t('Confira →')}</span><span class="dc-mini" aria-hidden="true">{recentes.slice(1).map(j => <span><img src={j.img} alt="" width="38" height="38" loading="lazy"></span>)}</span></div>
       </a>}
     </div>
   </div>

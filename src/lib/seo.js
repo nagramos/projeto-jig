@@ -15,9 +15,13 @@ export function tituloFab(fab, lang = 'pt') {
   const e = fab.editorial?.meta?.[lang === 'en' ? 'en' : 'pt']?.title; if (e) return e;
   return lang === 'en' ? `${fab.name} jigs: models, weights and colors` : `Jigs ${fab.name}: modelos, pesos e cores`;
 }
+// O título da ficha leva o nome e a marca e, se couber, o que a página traz. O Google corta por volta de 60 caracteres e o site
+// acrescenta " · Jigpedia" (11), então o texto aqui tem até 54: tenta a versão completa, depois duas mais curtas e, por último, só o nome.
+const TITULO_MAX = 54;
 export function tituloJig(jig, fab, lang = 'pt') {
   const nome = temMarca(jig.name, fab.name) ? jig.name : `${jig.name} ${fab.name}`;
-  return lang === 'en' ? `${nome}: weights, colors and sizes` : `${nome}: pesos, cores e medidas`;
+  const versoes = lang === 'en' ? [`${nome}: weights, colors and sizes`, `${nome}: weights and colors`, `${nome}: weights`] : [`${nome}: pesos, cores e medidas`, `${nome}: pesos e cores`, `${nome}: pesos`];
+  return versoes.find(v => v.length <= TITULO_MAX) || nome;
 }
 
 export function descricaoFab(fab, jigsFab, lang = 'pt') {

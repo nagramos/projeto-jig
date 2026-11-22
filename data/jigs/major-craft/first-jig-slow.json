@@ -6,7 +6,7 @@
   "nameJa": "ファーストジグ スロー",
   "series": "First Jig",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 130,
@@ -48,12 +48,11 @@
   "variants": [],
   "colors": [
     {
-      "code": "3",
+      "code": "03",
       "nameJa": "レッドゴールド（ケイムラ）",
       "name": "Red Gold （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -64,15 +63,22 @@
         300
       ],
       "image": "/images/jigs/major-craft/first-jig-slow/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow3_redgold-hook.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow3_redgold-hook.png",
+      "jan": [
+        "4573236323480",
+        "4573236323558",
+        "4573236323626",
+        "4573236323695",
+        "4573236323763",
+        "4573236323831"
+      ]
     },
     {
-      "code": "4",
+      "code": "04",
       "nameJa": "ブルーピンク",
       "name": "Blue Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -83,15 +89,22 @@
         300
       ],
       "image": "/images/jigs/major-craft/first-jig-slow/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow4_bluepink-hook.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow4_bluepink-hook.png",
+      "jan": [
+        "4573236323497",
+        "4573236323565",
+        "4573236323633",
+        "4573236323701",
+        "4573236323770",
+        "4573236323848"
+      ]
     },
     {
-      "code": "7",
+      "code": "07",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -102,15 +115,22 @@
         300
       ],
       "image": "/images/jigs/major-craft/first-jig-slow/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow7_zebraglow-main.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow7_zebraglow-main.png",
+      "jan": [
+        "4573236323503",
+        "4573236323572",
+        "4573236323640",
+        "4573236323718",
+        "4573236323787",
+        "4573236323855"
+      ]
     },
     {
       "code": "11",
       "nameJa": "グリーンゴールド（ケイムラ）",
       "name": "Green Gold （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -121,15 +141,22 @@
         300
       ],
       "image": "/images/jigs/major-craft/first-jig-slow/011.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow11_greengold-hook.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow11_greengold-hook.png",
+      "jan": [
+        "4573236323510",
+        "4573236323589",
+        "4573236323657",
+        "4573236323725",
+        "4573236323794",
+        "4573236323862"
+      ]
     },
     {
       "code": "48",
       "nameJa": "ゼブラレッドゴールド",
       "name": "Zebra Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -140,15 +167,22 @@
         300
       ],
       "image": "/images/jigs/major-craft/first-jig-slow/048.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow48_zebragold-hook.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow48_zebragold-hook.png",
+      "jan": [
+        "4573236323527",
+        "4573236323596",
+        "4573236323664",
+        "4573236323732",
+        "4573236323800",
+        "4573236323879"
+      ]
     },
     {
       "code": "56",
       "nameJa": "ブラックゼブラ",
       "name": "Black Zebra",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -159,15 +193,22 @@
         300
       ],
       "image": "/images/jigs/major-craft/first-jig-slow/056.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow56_uraomote.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow56_uraomote.png",
+      "jan": [
+        "4573236323534",
+        "4573236323602",
+        "4573236323671",
+        "4573236323749",
+        "4573236323817",
+        "4573236323886"
+      ]
     },
     {
       "code": "57",
       "nameJa": "グローヘッド",
-      "name": "Glow ヘッド",
+      "name": "Glow Head",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -178,52 +219,47 @@
         300
       ],
       "image": "/images/jigs/major-craft/first-jig-slow/057.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow57_glowhead-hook.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/fj-slow57_glowhead-hook.png",
+      "jan": [
+        "4573236323541",
+        "4573236323619",
+        "4573236323688",
+        "4573236323756",
+        "4573236323824",
+        "4573236323893"
+      ]
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "日本製フックにフッ素コートを施した驚異の貫通力が魅力のゲキサスアシストフック付き\nややフロント重心の横を向きやすい設計で、移動距離が小さく、安定したアクションが可能\nすぐに使えるファーストジグ スローモデル！\n前後にフックがついてすぐに使える\n安心の日本製フックによる、驚異の貫通力が魅力のアシストフック＜ゲキサス＞が前後（フロントとリア）に付いているから、フィールドですぐに使えます。プレスリングも付いているから強度も安心。スペアフックの選択も迷うことなくスムーズ。ショートバイトでも確実にフッキングに持ち込みます。\nビギナーも安心\nややフロント重心の横を向きやすい設計で、移動距離が小さく、ビギナーでも安定したアクションが可能です。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/first-jig-slow/003.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/first-jig-slow/g01.webp",
+      "/images/jigs/major-craft/first-jig-slow/g02.webp",
+      "/images/jigs/major-craft/first-jig-slow/g03.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/fjsw/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/FJSW.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-34c992e7738d"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/fjsw/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "安心の日本製フックによる、驚異の貫通力が魅力のアシストフック＜ゲキサス＞が前後（フロントとリア）に付いているから、フィールドですぐに使えます。プレスリングも付いているから強度も安心。スペアフックの選択も迷うことなくスムーズ。ショートバイトでも確実にフッキングに持ち込みます。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/first-jig-slow/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJSW-1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/first-jig-slow/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJSW-2-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/first-jig-slow/uso-3.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJSW-3-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:06:30.773Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/fjsw/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN lidos do PDF oficial do modelo. Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

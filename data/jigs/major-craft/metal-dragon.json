@@ -6,7 +6,7 @@
   "nameJa": "メタルドラゴン",
   "series": "Metal Dragon",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 200,
@@ -30,12 +30,11 @@
   "variants": [],
   "colors": [
     {
-      "code": "6",
+      "code": "06",
       "nameJa": "ブルーシルバー",
       "name": "Blue Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         200,
@@ -43,15 +42,15 @@
         300
       ],
       "image": "/images/jigs/major-craft/metal-dragon/006.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon1.png",
+      "jan": []
     },
     {
-      "code": "7",
+      "code": "07",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         200,
@@ -59,15 +58,15 @@
         300
       ],
       "image": "/images/jigs/major-craft/metal-dragon/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon2.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon2.png",
+      "jan": []
     },
     {
-      "code": "8",
+      "code": "08",
       "nameJa": "シルバー",
       "name": "Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         200,
@@ -75,15 +74,15 @@
         300
       ],
       "image": "/images/jigs/major-craft/metal-dragon/008.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon3.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon3.png",
+      "jan": []
     },
     {
       "code": "46",
       "nameJa": "ミラーシルバー",
       "name": "Mirror Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         200,
@@ -91,15 +90,15 @@
         300
       ],
       "image": "/images/jigs/major-craft/metal-dragon/046.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon4.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon4.png",
+      "jan": []
     },
     {
       "code": "47",
       "nameJa": "グローシルバー （夜光縁取り）",
       "name": "Glow Silver （Glow 縁取り）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         200,
@@ -107,15 +106,15 @@
         300
       ],
       "image": "/images/jigs/major-craft/metal-dragon/047.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon5.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon5.png",
+      "jan": []
     },
     {
       "code": "53",
       "nameJa": "ケイムラシルバー",
       "name": "Keimura (UV) Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         200,
@@ -123,15 +122,15 @@
         300
       ],
       "image": "/images/jigs/major-craft/metal-dragon/053.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon6.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon6.png",
+      "jan": []
     },
     {
       "code": "55",
       "nameJa": "ケイムラミラー",
       "name": "Keimura (UV) Mirror",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         200,
@@ -139,15 +138,15 @@
         300
       ],
       "image": "/images/jigs/major-craft/metal-dragon/055.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon7.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon7.png",
+      "jan": []
     },
     {
       "code": "57",
       "nameJa": "グローヘッド",
-      "name": "Glow ヘッド",
+      "name": "Glow Head",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         200,
@@ -155,52 +154,38 @@
         300
       ],
       "image": "/images/jigs/major-craft/metal-dragon/057.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon8.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon8.png",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "太刀魚パターンに最適！\nタチウオパターンの最強ウエポン！\n切れ味バツグン！\n別名メカ太刀魚の最強カラー！\n別名メカ太刀魚とも呼ばれる程に太刀魚と見間違うほどのリアル系バーチカルジグ。切れ味バツグンのシャープな形状で軽い力で大きく横っ飛びし水平フォールで食わせます。秋から冬の太刀魚パターンで太刀魚を喰らうブリを狙う最強ウェポンに、太刀パターンの効く最強カラー登場。光りが届きにくい水深でも太刀魚のキラメキで青物を誘う「ケイムラカラー」とバイトマーカー的に光るグローヘッドで最強太刀パターンが確立です。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/metal-dragon/006.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/metal-dragon/g01.webp"
+    ]
   },
-  "videos": [
-    {
-      "provider": "youtube",
-      "youtubeId": "lBSsS26EGjg",
-      "title": "",
-      "scope": "model",
-      "lang": "ja"
-    }
-  ],
+  "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/mdgn/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/MDGN20211111.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-e96602d417b3"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/mdgn/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "別名メカ太刀魚とも呼ばれる程に太刀魚と見間違うほどのリアル系バーチカルジグ。切れ味バツグンのシャープな形状で軽い力で大きく横っ飛びし水平フォールで食わせます。秋から冬の太刀魚パターンで太刀魚を喰らうブリを狙う最強ウェポンに、太刀パターンの効く最強カラー登場。光りが届きにくい水深でも太刀魚のキラメキで青物を誘う「ケイムラカラー」とバイトマーカー的に光るグローヘッドで最強太刀パターンが確立です。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/metal-dragon/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/metal-dragon-1-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:11:43.124Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/mdgn/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN não importados (PDF oficial com formato que não deu para ler com segurança). Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

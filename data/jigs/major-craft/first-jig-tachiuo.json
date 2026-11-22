@@ -6,7 +6,7 @@
   "nameJa": "ファーストジグ タチウオ",
   "series": "First Jig",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 130,
@@ -36,12 +36,11 @@
   "variants": [],
   "colors": [
     {
-      "code": "3",
+      "code": "03",
       "nameJa": "レッドゴールド（ケイムラ）",
       "name": "Red Gold （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -50,15 +49,20 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-tachiuo/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ3_REDGOLD.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ3_REDGOLD.png",
+      "jan": [
+        "4573236323015",
+        "4573236323084",
+        "4573236323152",
+        "4573236323220"
+      ]
     },
     {
-      "code": "4",
+      "code": "04",
       "nameJa": "ゼブラレッドゴールド",
       "name": "Zebra Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -67,15 +71,20 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-tachiuo/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ4zebra-redgold-hook.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ4zebra-redgold-hook.png",
+      "jan": [
+        "4573236322896",
+        "4573236322926",
+        "4573236322957",
+        "4573236322988"
+      ]
     },
     {
-      "code": "7",
+      "code": "07",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -84,15 +93,20 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-tachiuo/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ7_ZEBRAGLOW.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ7_ZEBRAGLOW.png",
+      "jan": [
+        "4573236323022",
+        "4573236323091",
+        "4573236323169",
+        "4573236323237"
+      ]
     },
     {
-      "code": "8",
+      "code": "08",
       "nameJa": "レッドゼブラオレンジゴールド",
       "name": "Red Zebra Orange Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -101,15 +115,20 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-tachiuo/008.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ8redzebra-orangegold-hook.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ8redzebra-orangegold-hook.png",
+      "jan": [
+        "4573236322902",
+        "4573236322933",
+        "4573236322964",
+        "4573236322995"
+      ]
     },
     {
       "code": "23",
       "nameJa": "パープル（ケイムラ）",
       "name": "Purple （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -118,15 +137,20 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-tachiuo/023.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ23_PURPLE-UV.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ23_PURPLE-UV.png",
+      "jan": [
+        "4573236323039",
+        "4573236323107",
+        "4573236323176",
+        "4573236323244"
+      ]
     },
     {
       "code": "34",
       "nameJa": "コットンキャンディグロー",
       "name": "コットンCandy Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -135,15 +159,20 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-tachiuo/034.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ34cotton-candy-hook.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ34cotton-candy-hook.png",
+      "jan": [
+        "4573236322919",
+        "4573236322940",
+        "4573236322971",
+        "4573236323008"
+      ]
     },
     {
       "code": "41",
       "nameJa": "ピンクパープルゼブラ",
       "name": "Pink Purple Zebra",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -152,15 +181,20 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-tachiuo/041.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ41_PIMKPURPLE-ZEBRA.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ41_PIMKPURPLE-ZEBRA.png",
+      "jan": [
+        "4573236323046",
+        "4573236323114",
+        "4573236323183",
+        "4573236323251"
+      ]
     },
     {
       "code": "42",
       "nameJa": "ピンクパープル（ケイムラ）",
       "name": "Pink Purple （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -169,15 +203,20 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-tachiuo/042.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ42_PINKPURPLE.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ42_PINKPURPLE.png",
+      "jan": [
+        "4573236323053",
+        "4573236323121",
+        "4573236323190",
+        "4573236323268"
+      ]
     },
     {
       "code": "45",
       "nameJa": "ドピンク",
       "name": "ドPink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -186,15 +225,20 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-tachiuo/045.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ45_DO-PINK.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ45_DO-PINK.png",
+      "jan": [
+        "4573236323060",
+        "4573236323138",
+        "4573236323206",
+        "4573236323275"
+      ]
     },
     {
       "code": "46",
       "nameJa": "ミラーシルバー（ケイムラ）",
       "name": "Mirror Silver （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         130,
@@ -203,52 +247,45 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-tachiuo/046.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ46_MIRROR-SILVER-UV.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ46_MIRROR-SILVER-UV.png",
+      "jan": [
+        "4573236323077",
+        "4573236323145",
+        "4573236323213",
+        "4573236323282"
+      ]
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "日本製フックにフッ素コートを施した驚異の貫通力が魅力のゲキサスクアトロフック付き\nすぐに使えるタチウオジギング専用モデル！\nゲキサスフックが前後（フロントとリア）に付いているから、フィールドですぐに使えます。ゲキサスフックは日本製フックにフッ素コートを施した驚異の貫通力が魅力。ショートバイトでも確実にフッキングに持ち込みます。収縮チューブ付きスイベルを採用。ライントラブルが激減しました。\nビギナーも安心\nリア重心だから無駄な動きが少なく沈下スピードが速いため、ポイントへの到達が早く、ライバルに差がつきます。フォールを入れないスイムアクションでも、フォール入りワンピッチアクションでも柔軟に対応できる設計なので、ビギナーも安心してお使いいただけます。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/first-jig-tachiuo/003.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/first-jig-tachiuo/g01.webp",
+      "/images/jigs/major-craft/first-jig-tachiuo/g02.webp",
+      "/images/jigs/major-craft/first-jig-tachiuo/g03.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/fjtj/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/FJTJ20230917.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-801be1c625ce"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/fjtj/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "ゲキサスフックが前後（フロントとリア）に付いているから、フィールドですぐに使えます。ゲキサスフックは日本製フックにフッ素コートを施した驚異の貫通力が魅力。ショートバイトでも確実にフッキングに持ち込みます。収縮チューブ付きスイベルを採用。ライントラブルが激減しました。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/first-jig-tachiuo/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ-1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/first-jig-tachiuo/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ-3-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/first-jig-tachiuo/uso-3.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/FJTJ-4-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:06:47.748Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/fjtj/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN lidos do PDF oficial do modelo. Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

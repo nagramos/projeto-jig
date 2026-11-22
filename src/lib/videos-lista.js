@@ -24,7 +24,7 @@ export function registrosVideos(lang = 'pt') {
     return {
       i: v.id, t: titulo, o: ed.titulo ? (v.title || '') : '', c: v.channel || '', l: v.lang || '', k: tipo, g: tags,
       f: v.fab?.id || '', fn: v.fab?.name || '', fu: v.fab ? rota(lang, `/videos/${v.fab.id}/`) : '',
-      j: v.jigs.map(j => [j.name, urlJig(j, lang)]), v: ed.variante?.nome || '', q,
+      j: v.jigs.map(j => [j.name, urlJig(j, lang)]), v: ed.variante?.nome || '', vu: ed.variante?.url || '', q,
     };
   });
 }

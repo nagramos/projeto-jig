@@ -99,7 +99,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
   <main class="wrap">
     {famDados.length >= 2 && (
       <section class="familias" aria-labelledby="familias-t">
-        <div class="sec-head"><h2 id="familias-t">{t('Famílias de {m}', { m: fab.name })}</h2></div>
+        <div class="sec-head"><h2 id="familias-t">{t('Jigs {m} por família', { m: fab.name })}</h2></div>
         <div class="fam-grade">
           {famDados.map(s => {
             const c = ed?.cartoes?.[s.chave];
@@ -124,7 +124,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
     )}
 
     <section class="maker-cat" id="modelos">
-      <div class="sec-head"><h2>{t('Modelos')}</h2></div>
+      <div class="sec-head"><h2>{famDados.length >= 2 ? t('Todos os jigs') : t('Modelos')}</h2></div>
       {lista.length > 0 && famDados.length < 2 && (
         <div class="chips" id="series" style="margin-bottom:16px">
           <button type="button" class="chip on" data-s="">{t('Todas as séries')} <span>{jigsFab.length}</span></button>

@@ -1048,3 +1048,50 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .vfig .video{border-radius:12px}
 .vfig .video .play{width:56px;height:56px;box-shadow:0 0 0 7px rgba(212,67,42,.25)}
 .vfig .video .play::after{border-left-width:16px;border-top-width:10px;border-bottom-width:10px;margin-left:5px}
+
+/* ---------- home: vídeos de metal jig, aulas e texto do glossário e dos guias ---------- */
+.hv .hv-cab{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;margin-bottom:16px}
+.hv h2{margin:0;font-size:clamp(24px,4.2vw,34px);line-height:1.2;color:#fff;text-wrap:balance}
+.hv .hv-cab p{margin:2px 0 0;font-size:14px;color:#aeb9d1}
+.hv-ctrl{display:flex;align-items:center;gap:14px}
+.hv-mais{font-size:14px;font-weight:700;color:var(--sea);white-space:nowrap}
+.hv-mais:hover{text-decoration:underline;text-underline-offset:3px}
+.hv-setas{display:none;gap:8px}
+.hv-setas button{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:20px;line-height:1;cursor:pointer}
+.hv-setas button:hover{background:rgba(255,255,255,.1)}
+.hv-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-inline:-20px;padding:2px 20px 14px}
+.hv-rail::-webkit-scrollbar{display:none}
+.hv-card{flex:0 0 78%;scroll-snap-align:start;min-width:0}
+.hv-th{position:relative;aspect-ratio:16/9;border-radius:var(--r-md);overflow:hidden}
+.hv-marca{position:absolute;left:10px;bottom:10px;z-index:2;background:rgba(10,19,40,.84);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;pointer-events:none;line-height:1.5}
+.hv-card h3{margin:10px 0 0;font-size:16px;line-height:1.3;color:#fff}
+.hv-card h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.hv-t{margin:2px 0 0;font-size:13px;line-height:1.4;color:#aeb9d1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hv-c{margin:2px 0 0;font-size:12px;color:#8793ad;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hv-fim{flex:0 0 62%;scroll-snap-align:start;align-self:flex-start;aspect-ratio:16/9;border:1px dashed rgba(255,255,255,.3);border-radius:var(--r-md);display:flex;flex-direction:column;justify-content:center;gap:4px;padding:16px;color:#fff}
+.hv-fim b{font-size:19px;line-height:1.2}
+.hv-fim span{font-size:13px;color:#aeb9d1}
+.hv-fim:hover{border-color:var(--sea)}
+.hv-barra{height:3px;background:rgba(255,255,255,.14);border-radius:3px;overflow:hidden}
+.hv-barra i{display:block;height:100%;width:30%;background:var(--sea);border-radius:3px}
+.hv-aulas{margin-top:26px;padding-top:22px;border-top:1px solid rgba(241,236,225,.18)}
+.hv-aulas .hv-cab h2{font-size:clamp(19px,3vw,22px)}
+.hv-peq{flex-basis:56%}
+.hv-peq h3{font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hv-peq .hv-th .play{width:40px;height:40px}
+.hv-saber{background:var(--paper);padding:22px 0 26px}
+.hv-saber h2{margin:0 0 2px;font-size:15px;line-height:1.4;color:var(--indigo)}
+.hv-saber-grade{display:grid;grid-template-columns:1fr}
+.hv-saber-grade a{display:block;padding:11px 0;border-top:1px solid var(--line);font-size:14.5px;line-height:1.6;color:var(--ink)}
+.hv-saber-grade b{display:inline-block;margin-right:8px;padding:0 10px;border-radius:999px;background:rgba(43,122,138,.13);color:#1d6371;font-size:12px;font-weight:600;line-height:1.7;vertical-align:1px}
+.hv-saber-grade strong{font-weight:400}
+.hv-saber-grade i{font-style:normal;color:var(--ai);font-weight:700;margin-left:4px}
+.hv-saber-grade a:hover strong{text-decoration:underline;text-decoration-color:var(--ai);text-underline-offset:3px}
+@media(min-width:861px){
+  .hv-card{flex-basis:300px}
+  .hv-fim{flex-basis:240px}
+  .hv-peq{flex-basis:230px}
+  .hv-setas{display:flex}
+  .hv-saber-grade{grid-template-columns:1fr 1fr;column-gap:48px}
+}
+@media(prefers-reduced-motion:no-preference){.hv-rail{scroll-behavior:smooth}}

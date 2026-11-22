@@ -1,0 +1,120 @@
+---
+// Destaque da home: vídeos de metal jig por fabricante (um por marca, 12 por dia, ordem sorteada pela data de Brasília),
+// faixa de aulas em vídeo (só em português) e, no fim, o termo do glossário e o guia do dia em texto.
+import { videosCatalogo, videosCadastrados, urlJig } from '../lib/dados.js';
+import { glossario, guias, urlArtigo } from '../lib/artigos.js';
+import { tr, rota } from '../lib/i18n.js';
+import { diaBrasilia, embaralha } from '../lib/sorteio.js';
+const { lang = 'pt' } = Astro.props;
+const t = tr(lang), pt = lang === 'pt';
+const dia = diaBrasilia();
+const N_MARCAS = 12, N_AULAS = 8, POR_MARCA = 4;
+
+// marcas com vídeo: [{ marca, id, videos: [[ytId, jig, título, canal, urlJig]] }]
+const porMarca = new Map();
+for (const v of videosCatalogo()) {
+  if (!v.fab) continue;
+  if (!porMarca.has(v.fab.id)) porMarca.set(v.fab.id, { marca: v.fab.name, id: v.fab.id, videos: [] });
+  const e = porMarca.get(v.fab.id);
+  if (e.videos.length < POR_MARCA) e.videos.push([v.id, v.jigs[0].name, v.title || v.jigs[0].name, v.channel || '', urlJig(v.jigs[0], lang)]);
+}
+const marcas = [...porMarca.values()];
+const escolha = (d) => embaralha(marcas, d).slice(0, N_MARCAS).map((m, i) => ({ marca: m.marca, id: m.id, v: embaralha(m.videos, d, i + 1)[0] }));
+const hoje = escolha(dia);
+
+const aulasTodas = videosCadastrados.filter(x => x.colecao === 'aprenda' && x.youtubeId).map(x => [x.youtubeId, x.titulo, x.canal || '']);
+const aulasHoje = pt ? embaralha(aulasTodas, dia, 99).slice(0, N_AULAS) : [];
+
+const resumo = a => ({ titulo: a.titulo, url: urlArtigo(a) });
+const doDia = lista => { const l = lista.map(resumo); return { lista: l, atual: embaralha(l, dia, 7)[0] }; };
+const termo = pt && glossario.length ? doDia(glossario) : null;
+const guia = pt && guias.length ? doDia(guias) : null;
+const dados = { marcas, aulas: aulasTodas, termo: termo?.lista || [], guia: guia?.lista || [], ler: { canal: t('Canal'), ver: t('Ver todos os vídeos'), busque: t('Busque por modelo ou marca'), videosUrl: rota(lang, '/videos/') } };
+---
+<script type="application/json" id="hv-dados" set:html={JSON.stringify(dados)} />
+<section class="action hv" id="videos" aria-labelledby="hv-titulo" data-dia={dia}>
+  <div class="wrap">
+    <div class="hv-cab">
+      <div><h2 id="hv-titulo">{t('Vídeos de Metal Jig')}</h2><p>{t('Por fabricante e modelo')}</p></div>
+      <div class="hv-ctrl">
+        <div class="hv-setas"><button type="button" data-seta="-1" aria-label={t('Anterior')}>‹</button><button type="button" data-seta="1" aria-label={t('Próximo')}>›</button></div>
+        <a class="hv-mais" href={rota(lang, '/videos/')}>{t('Ver todos os vídeos')} →</a>
+      </div>
+    </div>
+    <div class="hv-rail" id="hv-rail" tabindex="-1">
+      {hoje.map(({ marca, v }) => (
+        <div class="hv-card">
+          <div class="hv-th video"><button class="facade" type="button" data-id={v[0]} data-t={v[2]} aria-label={t('Assistir {j}', { j: v[2] })}>
+            <img src={`https://i.ytimg.com/vi/${v[0]}/mqdefault.jpg`} alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button><span class="hv-marca">{marca}</span></div>
+          <h3><a href={v[4]}>{v[1]}</a></h3>
+          <p class="hv-t">{v[2]}</p>
+          <p class="hv-c">{t('Canal')}: {v[3]}</p>
+        </div>
+      ))}
+      <a class="hv-fim" href={rota(lang, '/videos/')}><b>{t('Ver todos os vídeos')}</b><span>{t('Busque por modelo ou marca')}</span></a>
+    </div>
+    <div class="hv-barra" aria-hidden="true"><i id="hv-barra"></i></div>
+
+    {pt && aulasHoje.length > 0 && (
+      <div class="hv-aulas">
+        <div class="hv-cab hv-cab-peq"><h2>{t('Aulas em vídeo')}</h2><a class="hv-mais" href="/aprenda/">{t('Ver todas as aulas')} →</a></div>
+        <div class="hv-rail hv-rail-peq" id="hv-aulas">
+          {aulasHoje.map(([id, titulo, canal]) => (
+            <div class="hv-card hv-peq">
+              <div class="hv-th video"><button class="facade" type="button" data-id={id} data-t={titulo} aria-label={t('Assistir {j}', { j: titulo })}>
+                <img src={`https://i.ytimg.com/vi/${id}/mqdefault.jpg`} alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button></div>
+              <h3>{titulo}</h3>
+              {canal && <p class="hv-c">{canal}</p>}
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+  </div>
+</section>
+{termo && guia && (
+  <section class="hv-saber" aria-labelledby="hv-saber-t">
+    <div class="wrap">
+      <h2 id="hv-saber-t">Para entender os jigs</h2>
+      <div class="hv-saber-grade">
+        <a href={termo.atual.url} data-dia="termo"><b>Glossário</b><strong>{termo.atual.titulo}</strong><i aria-hidden="true">→</i></a>
+        <a href={guia.atual.url} data-dia="guia"><b>Guias</b><strong>{guia.atual.titulo}</strong><i aria-hidden="true">→</i></a>
+      </div>
+    </div>
+  </section>
+)}
+
+<script>
+  import { diaBrasilia, embaralha } from '../lib/sorteio.js';
+  const D = JSON.parse(document.getElementById('hv-dados').textContent);
+  const sec = document.getElementById('hv-titulo').closest('section');
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const dia = diaBrasilia();
+  // troca o sorteio da hora da publicação pelo do dia de Brasília de quem abre a página
+  if (Number(sec.dataset.dia) !== dia) {
+    const rail = document.getElementById('hv-rail');
+    const fim = rail.querySelector('.hv-fim');
+    const cards = embaralha(D.marcas, dia).slice(0, 12).map((m, i) => { const v = embaralha(m.videos, dia, i + 1)[0]; return `<div class="hv-card"><div class="hv-th video"><button class="facade" type="button" data-id="${esc(v[0])}" data-t="${esc(v[2])}" aria-label="${esc(v[2])}"><img src="https://i.ytimg.com/vi/${esc(v[0])}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button><span class="hv-marca">${esc(m.marca)}</span></div><h3><a href="${esc(v[4])}">${esc(v[1])}</a></h3><p class="hv-t">${esc(v[2])}</p><p class="hv-c">${esc(D.ler.canal)}: ${esc(v[3])}</p></div>`; }).join('');
+    rail.querySelectorAll('.hv-card').forEach(c => c.remove());
+    fim.insertAdjacentHTML('beforebegin', cards);
+    const ra = document.getElementById('hv-aulas');
+    if (ra && D.aulas.length) {
+      ra.innerHTML = embaralha(D.aulas, dia, 99).slice(0, 8).map(([id, titulo, canal]) => `<div class="hv-card hv-peq"><div class="hv-th video"><button class="facade" type="button" data-id="${esc(id)}" data-t="${esc(titulo)}" aria-label="${esc(titulo)}"><img src="https://i.ytimg.com/vi/${esc(id)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button></div><h3>${esc(titulo)}</h3>${canal ? `<p class="hv-c">${esc(canal)}</p>` : ''}</div>`).join('');
+    }
+    for (const [chave, lista] of [['termo', D.termo], ['guia', D.guia]]) {
+      const a = document.querySelector(`[data-dia="${chave}"]`); if (!a || !lista.length) continue;
+      const x = embaralha(lista, dia, 7)[0]; a.href = x.url; a.querySelector('strong').textContent = x.titulo;
+    }
+  }
+  // setas e barra de progresso do carrossel
+  const rail = document.getElementById('hv-rail'), barra = document.getElementById('hv-barra');
+  document.querySelectorAll('[data-seta]').forEach(b => b.addEventListener('click', () => rail.scrollBy({ left: Number(b.dataset.seta) * Math.min(rail.clientWidth * 0.8, 640), behavior: 'smooth' })));
+  const mover = () => { barra.style.marginLeft = (rail.scrollLeft / Math.max(1, rail.scrollWidth - rail.clientWidth)) * 70 + '%'; };
+  rail.addEventListener('scroll', mover, { passive: true });
+  // o YouTube só carrega ao tocar na miniatura
+  sec.addEventListener('click', e => {
+    const f = e.target.closest('.facade'); if (!f) return;
+    f.parentElement.querySelector('.hv-marca')?.remove();
+    f.parentElement.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.dataset.id}?autoplay=1&rel=0" title="${esc(f.dataset.t || '')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  });
+</script>

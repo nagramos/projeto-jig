@@ -48,7 +48,9 @@ function cores(h, todos) {
     const m = (spans[0] || '').match(/^#\s*(\d+)\s*(.*)$/); if (!m) continue;
     const href = li.match(/<a href="([^"]+)" class="js-popup_img"/)?.[1]; const src = li.match(/<img[^>]*src="([^"]+)"/)?.[1];
     const ws = new Set(); for (const g of ds.split(',').map(x => x.trim()).filter(Boolean)) (grupos[g] || todosNum(g)).forEach(w => ws.add(w));
-    const pesos = [...ws].filter(w => todos.includes(w));
+    // o site às vezes erra o peso no filtro de cores (Jigpara TG: tabela 32 g, filtro 30 g): peso fora da tabela, a até 2 g de um peso da tabela que nenhum grupo cita, vale esse peso
+    const citados = new Set(Object.values(grupos).flat());
+    const pesos = [...new Set([...ws].map(w => todos.includes(w) ? w : (todos.find(s => !citados.has(s) && Math.abs(s - w) <= 2) ?? w)))].filter(w => todos.includes(w));
     lista.push({ cod: m[1].replace(/^0+(?=\d)/, '').padStart(2, '0'), n: +m[1], nome: m[2].trim(), foto: href || (src && src.replace(/-\d+x\d+(\.\w+)$/, '$1')), thumb: src, pesos: pesos.length ? pesos : todos, etiqueta: spans.slice(1).join(' / '), novo: /NEW/i.test(spans.slice(1).join(' ')) });
   }
   return lista;

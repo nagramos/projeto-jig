@@ -71,6 +71,8 @@ export const paises = Object.values(Object.groupBy(fabricantes.filter(f => f.cou
   .sort((a, b) => b.marcas - a.marcas || a.nome.localeCompare(b.nome, 'pt'));
 
 export const fabricante = id => fabricantes.find(f => f.id === id);
+/** Quantidade de modelos de uma marca como a página da marca mostra: inclui as marcas filhas (jigsGrupo), quando há. */
+export const totalJigsMarca = f => (f.jigsGrupo || f.jigs).length;
 export const urlJig = (j, lang = 'pt') => rota(lang, `/jigs/${j.manufacturer}/${j.slug}/`);
 export const urlFab = (f, lang = 'pt') => rota(lang, `/fabricantes/${typeof f === 'string' ? f : f.id}/`);
 

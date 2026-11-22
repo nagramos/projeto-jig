@@ -63,7 +63,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
         {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => <button type="button" data-l={l} disabled={!letras.has(l)} aria-label={t('Marcas com {l}', { l })}>{l}</button>)}
       </div>
       <div class="brands rolavel" id="brands">
-        <a class="brand all" href={rota(lang, '/fabricantes/')}><div class="tile"><div class="wm"><small>{t('Ver')}</small><b>{t('TODOS')}</b><small>{t('os Jigs')}</small></div></div><div class="cap"><span>{t('Todos')}</span><span>{fabricantes.length}</span></div></a>
+        <a class="brand all" href={rota(lang, '/jigs/')}><div class="tile"><div class="wm"><small>{t('Ver')}</small><b>{t('TODOS')}</b><small>{t('os Jigs')}</small></div></div><div class="cap"><span>{t('Todos')}</span><span>{total}</span></div></a>
         {fabricantes.map(f => <BrandTile fab={f} lang={lang} />)}
       </div>
       <div class="pais" id="pais">

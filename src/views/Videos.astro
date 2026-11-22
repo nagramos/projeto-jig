@@ -76,7 +76,7 @@ const cartao = r => ({ r, tipo: r.k ? tipoNome(r.k) : '', idioma: r.l && r.l !==
           <h2 class="vt">{r.t}</h2>
           {r.o && <p class="vo" lang="ja">{r.o}</p>}
           <p class="vc">{r.k && <b class="vtipo">{tipoNome(r.k)}</b>}{t('Canal')}: {r.c}{r.l && r.l !== lang ? ` · ${IDIOMA[r.l] || r.l}` : ''}</p>
-          {r.v && <p class="vvar">{t('Variante')}: <b>{r.v}</b></p>}
+          {r.v && <p class="vvar">{t('Variante')}: {r.vu ? <a href={r.vu} target="_blank" rel="noopener"><b>{r.v}</b> ↗</a> : <b>{r.v}</b>}</p>}
           <p class="vj">
             {r.j.slice(0, 3).map(j => <a href={j[1]}>{j[0]}</a>)}
             {r.j.length > 3 && <span>+{r.j.length - 3}</span>}
@@ -116,7 +116,7 @@ const cartao = r => ({ r, tipo: r.k ? tipoNome(r.k) : '', idioma: r.l && r.l !==
   const cartao = r => `<article class="vcard"><div class="video"><button class="facade" type="button" data-id="${esc(r.i)}" data-t="${esc(r.t)}" aria-label="${esc(C.txt.assistir.replace('@', r.t))}"><img src="https://i.ytimg.com/vi/${esc(r.i)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button></div>`
     + `<h2 class="vt">${esc(r.t)}</h2>${r.o ? `<p class="vo" lang="ja">${esc(r.o)}</p>` : ''}`
     + `<p class="vc">${r.k ? `<b class="vtipo">${esc(C.tipos[r.k])}</b>` : ''}${esc(C.txt.canal)}: ${esc(r.c)}${r.l && r.l !== C.lang ? ` · ${esc(C.idiomas[r.l] || r.l)}` : ''}</p>`
-    + `${r.v ? `<p class="vvar">${esc(C.txt.variante)}: <b>${esc(r.v)}</b></p>` : ''}`
+    + `${r.v ? `<p class="vvar">${esc(C.txt.variante)}: ${r.vu ? `<a href="${esc(r.vu)}" target="_blank" rel="noopener"><b>${esc(r.v)}</b> ↗</a>` : `<b>${esc(r.v)}</b>`}</p>` : ''}`
     + `<p class="vj">${r.j.slice(0, 3).map(j => `<a href="${esc(j[1])}">${esc(j[0])}</a>`).join('')}${r.j.length > 3 ? `<span>+${r.j.length - 3}</span>` : ''}${!C.marcaFixa && r.f ? `<a class="vf" href="${esc(r.fu)}">${esc(r.fn)}</a>` : ''}</p>`
     + `<p class="vl"><a href="${esc(r.j[0][1])}">${esc(C.txt.ficha)}</a><a href="https://www.youtube.com/watch?v=${esc(r.i)}" target="_blank" rel="noopener">${esc(C.txt.yt)} ↗</a></p></article>`;
   const conta = n => (n === 1 ? C.txt.um : C.txt.varios).replace('#', String(n));

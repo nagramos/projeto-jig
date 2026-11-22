@@ -1,0 +1,486 @@
+{
+  "id": "daiwa/overdrive",
+  "slug": "overdrive",
+  "manufacturer": "daiwa",
+  "name": "OVERDRIVE",
+  "nameJa": "オーバードライブ",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 28,
+      "lengthMm": 65,
+      "widthMm": null,
+      "priceJpy": 1700
+    },
+    {
+      "weightG": 32,
+      "lengthMm": 80,
+      "widthMm": null,
+      "priceJpy": 1900
+    },
+    {
+      "weightG": 35,
+      "lengthMm": 95,
+      "widthMm": null,
+      "priceJpy": 1850
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 107,
+      "widthMm": null,
+      "priceJpy": 1900
+    },
+    {
+      "weightG": 45,
+      "lengthMm": 120,
+      "widthMm": null,
+      "priceJpy": 1950
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "アデルヒラメチャートマーブル",
+      "name": "アデルヒGlitter Chartreuse マーブル",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28,
+        32,
+        35,
+        40,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/001.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive/tsuika/main/OVER_DRIVE_80S_ADEL_HIRAME_CHART_MARBLE_4550133498138.jpg?rev=33909dee86de415683b92eae27445c21",
+      "jan": [
+        "4550133708596",
+        "4550133498138",
+        "4550133498046",
+        "4550133745546",
+        "4550133498084"
+      ]
+    },
+    {
+      "code": "02",
+      "nameJa": "アデルヒラメピンクマーブル",
+      "name": "アデルヒGlitter Pink マーブル",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28,
+        32,
+        35,
+        40,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/002.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive/tsuika/main/OVER_DRIVE_80S_ADEL_HIRAME_PINK_MARBLE_4550133498145.jpg?rev=c5ef9800892f42ba9ec0539669ddd0e0",
+      "jan": [
+        "4550133708602",
+        "4550133498145",
+        "4550133498053",
+        "4550133745553",
+        "4550133498091"
+      ]
+    },
+    {
+      "code": "03",
+      "nameJa": "マットチャート",
+      "name": "Matte Chartreuse",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28,
+        32,
+        35,
+        40,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/003.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive/tsuika/main/OVER_DRIVE_80S_MATTE_CHART_4550133498169.jpg?rev=59cc264b2a2e45bd9b61547d6126d51d",
+      "jan": [
+        "4550133708619",
+        "4550133498169",
+        "4550133498060",
+        "4550133745560",
+        "4550133498107"
+      ]
+    },
+    {
+      "code": "04",
+      "nameJa": "マットピンク",
+      "name": "Matte Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28,
+        32,
+        35,
+        40,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/004.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive/tsuika/main/OVER_DRIVE_80S_MATTE_PINK_4550133498176.jpg?rev=3202082c97194b2c81bafa80d730cc10",
+      "jan": [
+        "4550133708626",
+        "4550133498176",
+        "4550133498077",
+        "4550133745577",
+        "4550133498114"
+      ]
+    },
+    {
+      "code": "05",
+      "nameJa": "マットピンクグローベリー",
+      "name": "Matte Pink Glow Belly",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28,
+        40
+      ],
+      "image": "/images/jigs/daiwa/overdrive/005.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive/tsuika/main/OVER_DRIVE_65S_MATTE_PINK_GLOW_BELLY_4550133708633.jpg?rev=7720616c05594743bd46eb47f74796ab",
+      "jan": [
+        "4550133708633",
+        "4550133745584"
+      ]
+    },
+    {
+      "code": "06",
+      "nameJa": "LIチャートヘッドイワシ",
+      "name": "LI Chartreuse Head Sardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28,
+        32,
+        35,
+        40,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/006.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive_li/__icsFiles/afieldfile/2023/03/13/OverDriveLaserImpact_95S_LIChartHeadIwashi.jpg?rev=1bc4fc7592b846499cf0a8cb78106180",
+      "jan": [
+        "4550133708916",
+        "4550133432347",
+        "4550133394997",
+        "4550133745591",
+        "4550133395079"
+      ]
+    },
+    {
+      "code": "07",
+      "nameJa": "LIチャートマーブル",
+      "name": "LI Chartreuse マーブル",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28,
+        32,
+        35,
+        40,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/007.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive_li/__icsFiles/afieldfile/2023/03/13/OverDriveLaserImpact_95S_LIChartMarble.jpg?rev=86f5b2eef86446d8b6b1e157da1c4a07",
+      "jan": [
+        "4550133708923",
+        "4550133432354",
+        "4550133395000",
+        "4550133745607",
+        "4550133395086"
+      ]
+    },
+    {
+      "code": "08",
+      "nameJa": "LIブルピンイワシ",
+      "name": "LI Blue-Pink Sardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28,
+        32,
+        35,
+        40,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/008.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive_li/tsuika_260715/OVER_DRIVE_107S-LI_LI_BLUEPIN_IWASHI_4550133745614.jpg?rev=330701edb157414d90cca2e5534e88c9",
+      "jan": [
+        "4550133708947",
+        "4550133432378",
+        "4550133395024",
+        "4550133745614",
+        "4550133395109"
+      ]
+    },
+    {
+      "code": "09",
+      "nameJa": "LIマックスレーザー",
+      "name": "LIマックスレーザー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28,
+        32,
+        35,
+        40,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/009.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive_li/__icsFiles/afieldfile/2023/03/13/OverDriveLaserImpact_95S_LIMaxLaser.jpg?rev=4555978295a54a76b6e95ff8243a0af4",
+      "jan": [
+        "4550133708954",
+        "4550133432385",
+        "4550133395031",
+        "4550133745621",
+        "4550133395116"
+      ]
+    },
+    {
+      "code": "10",
+      "nameJa": "LIダブルレッドゴールド",
+      "name": "LI Double Red Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        28,
+        32,
+        35,
+        40,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/010.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive_li/tsuika/OVER_DRIVE_95S-LI_LI_DOUBLE_RED_GOLD_4550133506987.jpg?rev=600e07e00852484bb081ddbfbcef7920",
+      "jan": [
+        "4550133708961",
+        "4550133507076",
+        "4550133506987",
+        "4550133745638",
+        "4550133507014"
+      ]
+    },
+    {
+      "code": "11",
+      "nameJa": "アデルグリーンゴールドレッドベリー",
+      "name": "アデルGreen Gold Red Belly",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        35,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/011.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive/tsuika/main/OVER_DRIVE_80S_ADEL_GREEN_GOLD_RED_BELLY_4550133498121.jpg?rev=2b28343a6e1a47c1ad6853f77e4853d1",
+      "jan": [
+        "4550133498121",
+        "4550133228858",
+        "4550133228957"
+      ]
+    },
+    {
+      "code": "12",
+      "nameJa": "ダブルレッドゴールド",
+      "name": "Double Red Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        35,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/012.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive/tsuika/main/OVER_DRIVE_80S_DOUBLE_RED_GOLD_4550133498152.jpg?rev=18ca953102dc4c848f5c90d18ac31a4c",
+      "jan": [
+        "4550133498152",
+        "4550133228933",
+        "4550133229039"
+      ]
+    },
+    {
+      "code": "13",
+      "nameJa": "LIカタクチ",
+      "name": "LI Anchovy",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        35,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/013.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive_li/__icsFiles/afieldfile/2023/03/13/OverDriveLaserImpact_95S_LIKatakuchi.jpg?rev=8b168c68c1a54e6a834c9f239c2017b2",
+      "jan": [
+        "4550133432323",
+        "4550133394973",
+        "4550133395055"
+      ]
+    },
+    {
+      "code": "14",
+      "nameJa": "LIピンクイワシ",
+      "name": "LI Pink Sardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        35,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/014.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive_li/__icsFiles/afieldfile/2023/03/13/OverDriveLaserImpact_95S_LIPinkIwashi.jpg?rev=d3731da9b76f4163ab8cc340474e79a2",
+      "jan": [
+        "4550133432361",
+        "4550133395017",
+        "4550133395093"
+      ]
+    },
+    {
+      "code": "15",
+      "nameJa": "LIレッドヘッド",
+      "name": "LI Red Head",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        35,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/015.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive_li/__icsFiles/afieldfile/2023/05/23/OverDriveLaserImpact_120S_LIRedHead.jpg?rev=361180d9a8014345a12fef9f99c346a2",
+      "jan": [
+        "4550133432392",
+        "4550133395048",
+        "4550133395123"
+      ]
+    },
+    {
+      "code": "16",
+      "nameJa": "LIピンクヘッドレーザー",
+      "name": "LI Pink Head レーザー",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        35,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/016.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive_li/tsuika/OVER_DRIVE_95S-LI_LI_PINK_HEAD_LASER_4550133506994.jpg?rev=5a72b28771ff4805bf998861c12f178b",
+      "jan": [
+        "4550133507083",
+        "4550133506994",
+        "4550133507021"
+      ]
+    },
+    {
+      "code": "17",
+      "nameJa": "LIブルピンマーブル",
+      "name": "LI Blue-Pink マーブル",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        32,
+        35,
+        45
+      ],
+      "image": "/images/jigs/daiwa/overdrive/017.webp",
+      "sourceImage": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/overdrive_li/tsuika/OVER_DRIVE_95S-LI_LI_BLUEPIN_MARBLE_4550133507007.jpg?rev=e7c76b73ecfd4bb9b47dcaf83dde3ea0",
+      "jan": [
+        "4550133507090",
+        "4550133507007",
+        "4550133507038"
+      ]
+    },
+    {
+      "code": "18",
+      "nameJa": "レッドヘッドグローベリー",
+      "name": "Red Head Glow Belly",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        35,
+        45
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": [
+        "4550133228940",
+        "4550133229046"
+      ]
+    }
+  ],
+  "features": [
+    {
+      "ja": "頭部ヘッドフィン",
+      "pt": ""
+    },
+    {
+      "ja": "3分割高フラッシングサイドデザイン(ノーマル)",
+      "pt": ""
+    },
+    {
+      "ja": "3分割高フラッシングサイドデザイン(レーザーインパクト)",
+      "pt": ""
+    },
+    {
+      "ja": "貫通ワイヤー仕様",
+      "pt": ""
+    },
+    {
+      "ja": "マットピンクグローベリー(下側:夜光発光時)",
+      "pt": ""
+    }
+  ],
+  "description": {
+    "ja": "2026.06=65S 2026.09=107S, 107S-LI",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/daiwa/overdrive/001.webp",
+    "gallery": []
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.daiwa.com/jp/product/hi65fyu",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-22",
+  "addedTs": "2026-11-22T15:05:42.273Z",
+  "source": {
+    "reader": "daiwa",
+    "url": "https://www.daiwa.com/jp/product/hi65fyu",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": null,
+    "note": "Página oficial lida em 22/11/2026."
+  }
+}

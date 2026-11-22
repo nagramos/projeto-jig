@@ -6,7 +6,7 @@
   "nameJa": "クロスライド ブレード",
   "series": "Crossride",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -24,244 +24,246 @@
   "variants": [],
   "colors": [
     {
-      "code": "3",
+      "code": "03",
       "nameJa": "ケイムラ赤金",
-      "name": "Keimura (UV) Red Gold",
+      "name": "Keimura (UV) Red-Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb3.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb3.png",
+      "jan": []
     },
     {
       "code": "15",
       "nameJa": "ケイムライワシ",
       "name": "Keimura (UV) Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/015.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb15.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb15.png",
+      "jan": []
     },
     {
       "code": "29",
       "nameJa": "ケイムラピンクイワシ",
       "name": "Keimura (UV) Pink Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/029.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb29.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb29.png",
+      "jan": []
     },
     {
       "code": "33",
       "nameJa": "イエローコットン",
       "name": "Yellow コットン",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/033.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb33.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb33.png",
+      "jan": []
     },
     {
       "code": "46",
       "nameJa": "ケイムラミラーシルバー",
       "name": "Keimura (UV) Mirror Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/046.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb46.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb46.png",
+      "jan": []
     },
     {
       "code": "78",
       "nameJa": "ケイムラブルピンイワシ",
-      "name": "Keimura (UV) ブルピンSardine",
+      "name": "Keimura (UV) Blue-Pink Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/078.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb78.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb78.png",
+      "jan": []
     },
     {
       "code": "80",
       "nameJa": "LIVE ケイムライワシ",
       "name": "LIVE Keimura (UV) Sardine",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/080.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb80.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb80.png",
+      "jan": []
     },
     {
       "code": "83",
       "nameJa": "LIVE ケイムラ金アジ",
       "name": "LIVE Keimura (UV) Gold Horse Mackerel",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/083.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb83.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb83.png",
+      "jan": []
     },
     {
       "code": "85",
       "nameJa": "LIVE ケイムラ金サバ",
       "name": "LIVE Keimura (UV) Gold Mackerel",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/085.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb85.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb85.png",
+      "jan": []
     },
     {
       "code": "87",
       "nameJa": "LIVE 腹グローキビナゴ",
       "name": "LIVE Belly-Glow Silver-Stripe Herring",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/087.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb87.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb87.png",
+      "jan": []
     },
     {
       "code": "97",
       "nameJa": "ダメージイワシ(ケイムラ）",
       "name": "Damage Sardine (Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait-damage",
-      "familyJa": "ライブベイトカラー ダメージ鱗",
+      "tags": [
+        "ライブベイトカラー ダメージ鱗"
+      ],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/097.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb97.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb97.png",
+      "jan": []
     },
     {
       "code": "98",
       "nameJa": "ダメージ金イワシ(ケイムラ)",
       "name": "Damage Gold Sardine (Keimura (UV) )",
       "nameReviewed": false,
-      "family": "live-bait-damage",
-      "familyJa": "ライブベイトカラー ダメージ鱗",
+      "tags": [
+        "ライブベイトカラー ダメージ鱗"
+      ],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/098.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb98.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb98.png",
+      "jan": []
     },
     {
       "code": "99",
       "nameJa": "ダメージ腹グローイワシ",
       "name": "Damage Belly-Glow Sardine",
       "nameReviewed": false,
-      "family": "live-bait-damage",
-      "familyJa": "ライブベイトカラー ダメージ鱗",
+      "tags": [
+        "ライブベイトカラー ダメージ鱗"
+      ],
       "isNew": false,
       "weightsG": [
         30,
         40
       ],
       "image": "/images/jigs/major-craft/crossride-blade/099.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb99.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/xrb99.png",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "太軸フックと高強度のスナップを標準装備。不意の大型青物にも安心してファイトが楽しめます。\nタイトアクション。速巻きがオススメ。\nワイドアクション。スローでも高波動で猛烈にアピール。\nライブベイトカラー\nライブベイト ダメージ鱗カラー\n抜群の飛距離とアクションを合わせ持つ、ショアジギング専門ルアー！\n限られたチャンスをものにするために信頼して投げ続けられるショアジギング専門ブランド〈クロスライド〉。 そのこだわりのポテンシャルが、ショアジギングの世界を一新します。太軸フックと高強度のスナップを標準装備。不意の大型青物にも安心してファイトが楽しめます。安定した飛行姿勢による抜群の飛距離。高バランス設計が水平に近いスイミング姿勢を保ち、スローから速巻きまで対応します。\n弱り切った魚の最終形「ダメージ鱗」シリーズ！\n弱り切ったイワシの傷んだ鱗を再現。これで喰わなきゃ諦めたくなる最終手段のカラーです。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/crossride-blade/003.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/crossride-blade/g01.webp",
+      "/images/jigs/major-craft/crossride-blade/g02.webp",
+      "/images/jigs/major-craft/crossride-blade/g03.webp",
+      "/images/jigs/major-craft/crossride-blade/g04.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/xrb/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/XR-BLADE20220526-2.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-2ead522d38c8"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/xrb/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "限られたチャンスをものにするために信頼して投げ続けられるショアジギング専門ブランド〈クロスライド〉。 そのこだわりのポテンシャルが、ショアジギングの世界を一新します。太軸フックと高強度のスナップを標準装備。不意の大型青物にも安心してファイトが楽しめます。安定した飛行姿勢による抜群の飛距離。高バランス設計が水平に近いスイミング姿勢を保ち、スローから速巻きまで対応します。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/crossride-blade/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/XRB-1-1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/crossride-blade/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/XRB-2-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/crossride-blade/uso-3.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/XRB-3-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:06:04.215Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/xrb/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN não importados (PDF oficial com formato que não deu para ler com segurança). Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

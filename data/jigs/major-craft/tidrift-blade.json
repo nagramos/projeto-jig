@@ -18,7 +18,7 @@
       "weightG": 18,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 830
     },
     {
       "weightG": 25,
@@ -31,8 +31,8 @@
   "colors": [
     {
       "code": "01",
-      "nameJa": "イワシ(ケイムラ)",
-      "name": "Sardine (UV)",
+      "nameJa": "イワシ（ケイムラ）",
+      "name": "Sardine （Keimura (UV) ）",
       "nameReviewed": false,
       "tags": [],
       "isNew": false,
@@ -47,8 +47,8 @@
     },
     {
       "code": "02",
-      "nameJa": "レッドゴールド(ケイムラ)",
-      "name": "Red Gold (UV)",
+      "nameJa": "レッドゴールド（ケイムラ）",
+      "name": "Red Gold （Keimura (UV) ）",
       "nameReviewed": false,
       "tags": [],
       "isNew": false,
@@ -62,9 +62,9 @@
       "jan": []
     },
     {
-      "code": "03",
-      "nameJa": "グリーンゴールド(ケイムラ)",
-      "name": "Green Gold (UV)",
+      "code": "03-1",
+      "nameJa": "グリーンゴールド（ケイムラ）",
+      "name": "Green Gold （Keimura (UV) ）",
       "nameReviewed": false,
       "tags": [],
       "isNew": false,
@@ -73,14 +73,14 @@
         18,
         25
       ],
-      "image": "/images/jigs/major-craft/tidrift-blade/003.webp",
+      "image": "/images/jigs/major-craft/tidrift-blade/03-1.webp",
       "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/TD18-3-GREENGOLD-nosnap.png",
       "jan": []
     },
     {
       "code": "04",
-      "nameJa": "ブルーピンク (ケイムラ)",
-      "name": "Blue Pink (UV)",
+      "nameJa": "ブルーピンク (ケイムラ）",
+      "name": "Blue Pink (Keimura (UV) ）",
       "nameReviewed": false,
       "tags": [],
       "isNew": false,
@@ -95,8 +95,8 @@
     },
     {
       "code": "05",
-      "nameJa": "ピンクイワシ (ケイムラ)",
-      "name": "Pink Sardine (UV)",
+      "nameJa": "ピンクイワシ (ケイムラ）",
+      "name": "Pink Sardine (Keimura (UV) ）",
       "nameReviewed": false,
       "tags": [],
       "isNew": false,
@@ -110,9 +110,9 @@
       "jan": []
     },
     {
-      "code": "06",
-      "nameJa": "チャートキャンディ (ケイムラ)",
-      "name": "Chartreuse Candy (UV)",
+      "code": "03-2",
+      "nameJa": "チャートキャンディ (ケイムラ）",
+      "name": "Chartreuse Candy (Keimura (UV) ）",
       "nameReviewed": false,
       "tags": [],
       "isNew": false,
@@ -121,14 +121,14 @@
         18,
         25
       ],
-      "image": "/images/jigs/major-craft/tidrift-blade/006.webp",
+      "image": "/images/jigs/major-craft/tidrift-blade/03-2.webp",
       "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/TD18-6-CHARTCANDY-nosnap.png",
       "jan": []
     },
     {
       "code": "07",
-      "nameJa": "ボラコノシロ (ケイムラ)",
-      "name": "Mullet Konoshiro (UV)",
+      "nameJa": "ボラコノシロ (ケイムラ）",
+      "name": "ボラコノシロ (Keimura (UV) ）",
       "nameReviewed": false,
       "tags": [],
       "isNew": false,
@@ -144,22 +144,18 @@
   ],
   "features": [],
   "description": {
-    "ja": "鉄板が突出したバンパーヘッドが風を切り裂き、驚異の飛距離を叩き出す。水中では水を切り裂き軽い巻き心地を実現。バンパー効果でストラクチャーやボトムを感知しやすく、ヘッドへのダメージも軽減。 糸絡みや根掛かりが少なく、スムーズにゲームを楽しめます。 シーバスをはじめ、全魚種に対応し、オカッパリ、ボート問わず、幅広く活躍します。",
+    "ja": "空気・水を切り裂く抵抗軽減鉄板バイブレーション\n鉄板が突出したバンパーヘッドが風を切り裂き、驚異の飛距離を叩き出す。水中では水を切り裂き軽い巻き心地を実現。バンパー効果でストラクチャーやボトムを感知しやすく、ヘッドへのダメージも軽減。 糸絡みや根掛かりが少なく、スムーズにゲームを楽しめます。 シーバスをはじめ、全魚種に対応し、オカッパリ、ボート問わず、幅広く活躍します。",
     "pt": ""
   },
   "images": {
     "main": "/images/jigs/major-craft/tidrift-blade/001.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/tidrift-blade/g01.webp",
+      "/images/jigs/major-craft/tidrift-blade/g02.webp",
+      "/images/jigs/major-craft/tidrift-blade/g03.webp"
+    ]
   },
-  "videos": [
-    {
-      "provider": "youtube",
-      "youtubeId": "6IhzVuMh7Tw",
-      "title": "",
-      "scope": "model",
-      "lang": "ja"
-    }
-  ],
+  "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/trb/",
     "additional": [],
@@ -170,24 +166,12 @@
   },
   "discontinued": false,
   "addedAt": "2026-11-07",
+  "addedTs": "2026-11-22T12:12:14.680Z",
   "source": {
-    "reader": "novos/major-craft",
+    "reader": "novos/major-craft-revisao",
     "url": "https://www.majorcraft.co.jp/lure/trb/",
-    "fetchedAt": "2026-11-07",
-    "reviewedAt": null
-  },
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/tidrift-blade/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/TDB-1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/tidrift-blade/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/TDB-3-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/tidrift-blade/uso-3.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/TDB-2-1024x1024.png"
-    }
-  ]
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": null,
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN não importados (PDF oficial com formato que não deu para ler com segurança). Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

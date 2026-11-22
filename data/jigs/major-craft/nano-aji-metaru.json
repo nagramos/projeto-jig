@@ -6,7 +6,7 @@
   "nameJa": "ナノアジメタル",
   "series": "Nano Aji Metaru",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 0.6,
@@ -60,12 +60,11 @@
   "variants": [],
   "colors": [
     {
-      "code": "1",
+      "code": "01",
       "nameJa": "イワシ（ケイムラ）",
       "name": "Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         0.6,
@@ -78,15 +77,15 @@
         5
       ],
       "image": "/images/jigs/major-craft/nano-aji-metaru/001.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal1.png",
+      "jan": []
     },
     {
-      "code": "2",
+      "code": "02",
       "nameJa": "マメアジ（ケイムラ）",
       "name": "マメHorse Mackerel（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         0.6,
@@ -99,15 +98,15 @@
         5
       ],
       "image": "/images/jigs/major-craft/nano-aji-metaru/002.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal2.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal2.png",
+      "jan": []
     },
     {
-      "code": "3",
+      "code": "03",
       "nameJa": "レッドゴールド（ケイムラ）",
       "name": "Red Gold （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         0.6,
@@ -120,15 +119,15 @@
         5
       ],
       "image": "/images/jigs/major-craft/nano-aji-metaru/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal3.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal3.png",
+      "jan": []
     },
     {
-      "code": "4",
+      "code": "04",
       "nameJa": "グリーンゴールド（ケイムラ）",
       "name": "Green Gold （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         0.6,
@@ -141,15 +140,15 @@
         5
       ],
       "image": "/images/jigs/major-craft/nano-aji-metaru/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal4.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal4.png",
+      "jan": []
     },
     {
-      "code": "5",
+      "code": "05",
       "nameJa": "ブルーピンク（ケイムラ）",
       "name": "Blue Pink （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         0.6,
@@ -162,15 +161,15 @@
         5
       ],
       "image": "/images/jigs/major-craft/nano-aji-metaru/005.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal5.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal5.png",
+      "jan": []
     },
     {
-      "code": "6",
+      "code": "06",
       "nameJa": "グローチャート",
       "name": "Glow Chartreuse",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         0.6,
@@ -183,15 +182,15 @@
         5
       ],
       "image": "/images/jigs/major-craft/nano-aji-metaru/006.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal6.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal6.png",
+      "jan": []
     },
     {
-      "code": "7",
+      "code": "07",
       "nameJa": "グローピンク",
       "name": "Glow Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         0.6,
@@ -204,15 +203,15 @@
         5
       ],
       "image": "/images/jigs/major-craft/nano-aji-metaru/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal7.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal7.png",
+      "jan": []
     },
     {
-      "code": "8",
+      "code": "08",
       "nameJa": "グロー",
       "name": "Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         0.6,
@@ -225,52 +224,40 @@
         5
       ],
       "image": "/images/jigs/major-craft/nano-aji-metaru/008.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal8.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal8.png",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "吸い込みやすさ抜群！！\nひらひらスイム＆スローフォールでアジを誘惑！\n日本製小アジ胴打ゴールドサビキが吸い込みバツグン。\nひらひらと泳いで誘い、ひらひらとフォールして喰わせます。\n魚皮的フィルムとティンセルがセットされたアシストフックは、集魚効果抜群で、吸い込みやすさも優れています。日本製フック小あじ胴打ちゴールドが口の小さな豆アジはもちろん、多種多様なターゲットをしっかりフッキングします。\nアジ・小アジ・イワシ・小サバ・カマス・メバル・カサゴ",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/nano-aji-metaru/001.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/nano-aji-metaru/g01.webp",
+      "/images/jigs/major-craft/nano-aji-metaru/g02.webp",
+      "/images/jigs/major-craft/nano-aji-metaru/g03.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/ad-ajimeta/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/nanoaji-metal202103.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-b913947357c7"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/ad-ajimeta/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "ひらひらと泳いで誘い、ひらひらとフォールして喰わせます。 魚皮的フィルムとティンセルがセットされたアシストフックは、集魚効果抜群で、吸い込みやすさも優れています。日本製フック小あじ胴打ちゴールドが口の小さな豆アジはもちろん、多種多様なターゲットをしっかりフッキングします。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/nano-aji-metaru/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal-1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/nano-aji-metaru/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal-3-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/nano-aji-metaru/uso-3.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal-2-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:11:51.777Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/ad-ajimeta/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN não importados (PDF oficial com formato que não deu para ler com segurança). Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

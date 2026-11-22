@@ -6,7 +6,7 @@
   "nameJa": "ジグパラ スピン",
   "series": "Jigpara",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 3,
@@ -54,54 +54,55 @@
   "variants": [],
   "colors": [
     {
-      "code": "01",
+      "code": "01-1",
       "nameJa": "イワシ",
       "name": "Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
-        3,
-        5,
-        7,
         18,
         25,
         30,
         40
       ],
-      "image": "/images/jigs/major-craft/jigpara-spin/001.webp",
+      "image": "/images/jigs/major-craft/jigpara-spin/01-1.webp",
       "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN18g-01.png",
-      "jan": []
+      "jan": [
+        "4560350797143",
+        "4560350797204",
+        "4560350797198",
+        "4560350797327"
+      ]
     },
     {
-      "code": "03",
+      "code": "03-1",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
-        3,
-        5,
-        7,
         18,
         25,
         30,
         40
       ],
-      "image": "/images/jigs/major-craft/jigpara-spin/003.webp",
+      "image": "/images/jigs/major-craft/jigpara-spin/03-1.webp",
       "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN18g-03.png",
-      "jan": []
+      "jan": [
+        "4560350797150",
+        "4560350797211",
+        "4560350797198",
+        "4560350797334"
+      ]
     },
     {
       "code": "05",
       "nameJa": "カタクチ",
       "name": "Anchovy",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         18,
@@ -110,36 +111,42 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-spin/005.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN18g-05.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN18g-05.png",
+      "jan": [
+        "4560350797198",
+        "4560350795101",
+        "4560350795149",
+        "4560350797198"
+      ]
     },
     {
-      "code": "07",
+      "code": "07-1",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
-        3,
-        5,
-        7,
         18,
         25,
         30,
         40
       ],
-      "image": "/images/jigs/major-craft/jigpara-spin/007.webp",
+      "image": "/images/jigs/major-craft/jigpara-spin/07-1.webp",
       "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN18g-07.png",
-      "jan": []
+      "jan": [
+        "4560350797167",
+        "4560350797228",
+        "4560350797198",
+        "4560350797341"
+      ]
     },
     {
       "code": "09",
       "nameJa": "イエローチャート",
       "name": "Yellow Chartreuse",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         18,
@@ -148,15 +155,20 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-spin/009.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN18g-09.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN18g-09.png",
+      "jan": [
+        "4560350797198",
+        "4560350795118",
+        "4560350795156",
+        "4560350797198"
+      ]
     },
     {
       "code": "24",
       "nameJa": "ゼブラパープル",
       "name": "Zebra Purple",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         18,
@@ -165,36 +177,42 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-spin/024.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN40g-24.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN40g-24.png",
+      "jan": [
+        "4560350797174",
+        "4560350797235",
+        "4560350797198",
+        "4560350797358"
+      ]
     },
     {
-      "code": "26",
+      "code": "26-1",
       "nameJa": "ゼブラピンク",
       "name": "Zebra Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
-        3,
-        5,
-        7,
         18,
         25,
         30,
         40
       ],
-      "image": "/images/jigs/major-craft/jigpara-spin/026.webp",
+      "image": "/images/jigs/major-craft/jigpara-spin/26-1.webp",
       "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN25g-26.png",
-      "jan": []
+      "jan": [
+        "4560350797181",
+        "4560350797242",
+        "4560350797198",
+        "4560350797365"
+      ]
     },
     {
       "code": "29",
       "nameJa": "ピンクイワシ",
       "name": "Pink Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         18,
@@ -203,15 +221,20 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-spin/029.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN18g-29.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN18g-29.png",
+      "jan": [
+        "4560350797198",
+        "4560350795125",
+        "4560350795163",
+        "4560350797198"
+      ]
     },
     {
       "code": "34",
       "nameJa": "コットンキャンディ",
       "name": "コットンCandy",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         18,
@@ -220,15 +243,20 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-spin/034.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN30g-34.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN30g-34.png",
+      "jan": [
+        "4560350797198",
+        "4560350797259",
+        "4560350797198",
+        "4560350797372"
+      ]
     },
     {
       "code": "73",
       "nameJa": "キビナゴ",
       "name": "Silver-Stripe Herring",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         18,
@@ -237,15 +265,60 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-spin/073.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN18g-73.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN18g-73.png",
+      "jan": [
+        "4560350797198",
+        "4560350795132",
+        "4560350795170",
+        "4560350797198"
+      ]
+    },
+    {
+      "code": "01-2",
+      "nameJa": "イワシ",
+      "name": "Sardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "image": "/images/jigs/major-craft/jigpara-spin/01-2.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN3g-01.png",
+      "jan": [
+        "4560350799277",
+        "4560350799345",
+        "4560350799413"
+      ]
+    },
+    {
+      "code": "03-2",
+      "nameJa": "レッドゴールド",
+      "name": "Red Gold",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "image": "/images/jigs/major-craft/jigpara-spin/03-2.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN3g-03.png",
+      "jan": [
+        "4560350799284",
+        "4560350799352",
+        "4560350799420"
+      ]
     },
     {
       "code": "04",
       "nameJa": "ブルーピンク",
       "name": "Blue Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         3,
@@ -253,15 +326,39 @@
         7
       ],
       "image": "/images/jigs/major-craft/jigpara-spin/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN3g-04.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN3g-04.png",
+      "jan": [
+        "4560350799291",
+        "4560350799369",
+        "4560350799437"
+      ]
+    },
+    {
+      "code": "07-2",
+      "nameJa": "ゼブラグロー",
+      "name": "Zebra Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "image": "/images/jigs/major-craft/jigpara-spin/07-2.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN3g-07.png",
+      "jan": [
+        "4560350799307",
+        "4560350799376",
+        "4560350799444"
+      ]
     },
     {
       "code": "17",
       "nameJa": "ケイムラシラス",
-      "name": "Keimura (UV) シラス",
+      "name": "Keimura (UV) Whitebait",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         3,
@@ -269,15 +366,19 @@
         7
       ],
       "image": "/images/jigs/major-craft/jigpara-spin/017.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN3g-17.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN3g-17.png",
+      "jan": [
+        "4560350799314",
+        "4560350799383",
+        "4560350799451"
+      ]
     },
     {
       "code": "19",
       "nameJa": "オールグロー",
       "name": "オールGlow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         3,
@@ -285,48 +386,63 @@
         7
       ],
       "image": "/images/jigs/major-craft/jigpara-spin/019.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN7g-19.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN7g-19.png",
+      "jan": [
+        "4560350799321",
+        "4560350799390",
+        "4560350799468"
+      ]
+    },
+    {
+      "code": "26-2",
+      "nameJa": "ゼブラピンク",
+      "name": "Zebra Pink",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        3,
+        5,
+        7
+      ],
+      "image": "/images/jigs/major-craft/jigpara-spin/26-2.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSPIN7g-26.png",
+      "jan": [
+        "4560350799338",
+        "4560350799406",
+        "4560350799475"
+      ]
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "【生産終了】Jigpara スピン\n自然なフォールアクションを演出する魚雷フィン\nベイトフィッシュの定番カタクチイワシカラー、マッディーな潮色で目立つイエローチャート、マヅメ時に威力の必須カラーピンクイワシ、春から夏には、持っておきたいキビナゴカラー。豊富なバリエーションを生かしたカラーローテーションで、スレやすいデイシーバス攻略が更に楽しくなるでしょう。",
+    "pt": ""
+  },
   "images": {
-    "main": "/images/jigs/major-craft/jigpara-spin/001.webp",
-    "gallery": []
+    "main": "/images/jigs/major-craft/jigpara-spin/01-1.webp",
+    "gallery": [
+      "/images/jigs/major-craft/jigpara-spin/g01.webp",
+      "/images/jigs/major-craft/jigpara-spin/g02.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/jpspin/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/JP-SPIN.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-0e5afb6c964e"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/jpspin/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "ベイトフィッシュの定番カタクチイワシカラー、マッディーな潮色で目立つイエローチャート、マヅメ時に威力の必須カラーピンクイワシ、春から夏には、持っておきたいキビナゴカラー。豊富なバリエーションを生かしたカラーローテーションで、スレやすいデイシーバス攻略が更に楽しくなるでしょう。",
-    "pt": ""
-  },
   "discontinued": true,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/jigpara-spin/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSP_1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/jigpara-spin/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/12/JPSP_2-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:09:20.011Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/jpspin/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN lidos do PDF oficial do modelo. Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

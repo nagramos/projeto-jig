@@ -6,7 +6,7 @@
   "nameJa": "ジグパラ ジェット",
   "series": "Jigpara",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 20,
@@ -30,12 +30,11 @@
   "variants": [],
   "colors": [
     {
-      "code": "1",
+      "code": "01",
       "nameJa": "イワシ",
       "name": "Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -43,15 +42,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/001.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet1-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet1-1.png",
+      "jan": []
     },
     {
-      "code": "2",
+      "code": "02",
       "nameJa": "ピンク",
       "name": "Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -59,15 +58,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/002.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet2-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet2-1.png",
+      "jan": []
     },
     {
-      "code": "3",
+      "code": "03",
       "nameJa": "赤金",
-      "name": "Red Gold",
+      "name": "Red-Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -75,15 +74,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet3-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet3-1.png",
+      "jan": []
     },
     {
-      "code": "4",
+      "code": "04",
       "nameJa": "ブルーピンク",
       "name": "Blue Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -91,15 +90,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet4-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet4-1.png",
+      "jan": []
     },
     {
-      "code": "7",
+      "code": "07",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -107,15 +106,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet7.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet7.png",
+      "jan": []
     },
     {
-      "code": "8",
+      "code": "08",
       "nameJa": "シルバー",
       "name": "Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -123,15 +122,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/008.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet8.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet8.png",
+      "jan": []
     },
     {
       "code": "11",
       "nameJa": "緑金",
       "name": "緑Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -139,15 +138,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/011.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet11.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet11.png",
+      "jan": []
     },
     {
       "code": "19",
       "nameJa": "オールグロー",
       "name": "オールGlow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -155,15 +154,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/019.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet19.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet19.png",
+      "jan": []
     },
     {
       "code": "24",
       "nameJa": "ゼブラパープル",
       "name": "Zebra Purple",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -171,15 +170,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/024.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet24.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet24.png",
+      "jan": []
     },
     {
       "code": "26",
       "nameJa": "ゼブラピンク",
       "name": "Zebra Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -187,15 +186,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/026.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet26.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet26.png",
+      "jan": []
     },
     {
       "code": "27",
       "nameJa": "ブルーイワシ",
       "name": "Blue Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -203,15 +202,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/027.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet27.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet27.png",
+      "jan": []
     },
     {
       "code": "28",
       "nameJa": "キャンディーイワシ",
       "name": "Candy ーSardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -219,15 +218,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/028.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet28.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet28.png",
+      "jan": []
     },
     {
       "code": "29",
       "nameJa": "ピンクイワシ",
       "name": "Pink Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -235,15 +234,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/029.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet29.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet29.png",
+      "jan": []
     },
     {
       "code": "30",
       "nameJa": "ゼブライワシ",
       "name": "Zebra Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -251,15 +250,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/030.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet30.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet30.png",
+      "jan": []
     },
     {
       "code": "77",
       "nameJa": "ゼブラ赤金",
-      "name": "Zebra Red Gold",
+      "name": "Zebra Red-Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -267,15 +266,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/077.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet77.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet77.png",
+      "jan": []
     },
     {
       "code": "43",
       "nameJa": "ピンクゴールド",
       "name": "Pink Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -283,15 +282,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/043.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet43.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet43.png",
+      "jan": []
     },
     {
       "code": "44",
       "nameJa": "イカナゴ",
       "name": "Sand Lance",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -299,15 +298,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/044.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet44.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet44.png",
+      "jan": []
     },
     {
       "code": "34",
       "nameJa": "コットンキャンディ",
       "name": "コットンCandy",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -315,44 +314,38 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-jet/034.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet34.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/jp-jet34.png",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "＜日本製オリジナルフック＞フロントとリアに搭載。\n遠投性能を追求し、さらに飛距離を！\n遠投性能を追求しさらなる飛距離をたたき出す！\n超リア重心のフライングシェイプの飛距離重視モデル。ただ巻きでも生命観溢れるウォブリングアクションで魚を引き寄せます。引き抵抗の少ないフロント形状は一日中投げ続けても疲れにくく、ヒットタイムを逃しません。とにかく軽く飛ばしたい・簡単ショアジグを楽しみたい方にオススメなジグパラジェットが発射されます。\nフロントアシストフック リアトレブルフック付き",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/jigpara-jet/001.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/jigpara-jet/g01.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/jps-jet/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/JP-jet.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-506a92ceae21"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/jps-jet/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "超リア重心のフライングシェイプの飛距離重視モデル。ただ巻きでも生命観溢れるウォブリングアクションで魚を引き寄せます。引き抵抗の少ないフロント形状は一日中投げ続けても疲れにくく、ヒットタイムを逃しません。とにかく軽く飛ばしたい・簡単ショアジグを楽しみたい方にオススメなジグパラジェットが発射されます。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/jigpara-jet/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPS-JET-1-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:07:29.742Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/jps-jet/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN não importados (PDF oficial com formato que não deu para ler com segurança). Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

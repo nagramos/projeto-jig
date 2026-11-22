@@ -6,7 +6,7 @@
   "nameJa": "ジグパラ タングステン",
   "series": "Jigpara",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 10,
@@ -82,15 +82,14 @@
       "nameJa": "イワシ",
       "name": "Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         10,
         14,
         18,
         24,
-        30,
+        32,
         40,
         50,
         60,
@@ -99,22 +98,22 @@
         120
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/001.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG01.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG01.png",
+      "jan": []
     },
     {
       "code": "02",
       "nameJa": "ピンク",
       "name": "Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         10,
         14,
         18,
         24,
-        30,
+        32,
         40,
         50,
         60,
@@ -123,22 +122,22 @@
         120
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/002.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG02.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG02.png",
+      "jan": []
     },
     {
       "code": "03",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         10,
         14,
         18,
         24,
-        30,
+        32,
         40,
         50,
         60,
@@ -147,22 +146,22 @@
         120
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG03.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG03.png",
+      "jan": []
     },
     {
       "code": "04",
       "nameJa": "ブルーピンク",
       "name": "Blue Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         10,
         14,
         18,
         24,
-        30,
+        32,
         40,
         50,
         60,
@@ -171,22 +170,22 @@
         120
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG04.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG04.png",
+      "jan": []
     },
     {
       "code": "07",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         10,
         14,
         18,
         24,
-        30,
+        32,
         40,
         50,
         60,
@@ -195,19 +194,19 @@
         120
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG07.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG07.png",
+      "jan": []
     },
     {
       "code": "11",
       "nameJa": "グリーンゴールド",
       "name": "Green Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         24,
-        30,
+        32,
         40,
         50,
         60,
@@ -216,19 +215,19 @@
         120
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/011.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG11.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG11.png",
+      "jan": []
     },
     {
       "code": "34",
       "nameJa": "コットンキャンディ",
       "name": "コットンCandy",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         24,
-        30,
+        32,
         40,
         50,
         60,
@@ -237,19 +236,19 @@
         120
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/034.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG34.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG34.png",
+      "jan": []
     },
     {
       "code": "49",
       "nameJa": "オレンジゴールド",
       "name": "Orange Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         24,
-        30,
+        32,
         40,
         50,
         60,
@@ -258,196 +257,203 @@
         120
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/049.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG49.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG49.png",
+      "jan": []
     },
     {
       "code": "80",
       "nameJa": "ライブ イワシ（ケイムラ）",
       "name": "Live Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         24,
-        30,
+        32,
         40,
         50,
         60
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/080.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG80-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG80-1.png",
+      "jan": []
     },
     {
       "code": "81",
       "nameJa": "ライブ 金イワシ（ケイムラ）",
       "name": "Live Gold Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         24,
-        30,
+        32,
         40,
         50,
         60
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/081.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG81-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG81-1.png",
+      "jan": []
     },
     {
       "code": "82",
       "nameJa": "ライブ アジ（ケイムラ）",
       "name": "Live Horse Mackerel（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         24,
-        30,
+        32,
         40,
         50,
         60
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/082.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG82-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG82-1.png",
+      "jan": []
     },
     {
       "code": "83",
       "nameJa": "ライブ 金アジ（ケイムラ）",
       "name": "Live Gold Horse Mackerel（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         24,
-        30,
+        32,
         40,
         50,
         60
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/083.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG83-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG83-1.png",
+      "jan": []
     },
     {
       "code": "84",
       "nameJa": "ライブ サバ（ケイムラ）",
       "name": "Live Mackerel（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         24,
-        30,
+        32,
         40,
         50,
         60
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/084.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG84-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG84-1.png",
+      "jan": []
     },
     {
       "code": "85",
       "nameJa": "ライブ 金サバ（ケイムラ）",
       "name": "Live Gold Mackerel（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         24,
-        30,
+        32,
         40,
         50,
         60
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/085.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG85-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG85-1.png",
+      "jan": []
     },
     {
       "code": "86",
       "nameJa": "ライブ キビナゴ（ケイムラ）",
       "name": "Live Silver-Stripe Herring（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         24,
-        30,
+        32,
         40,
         50,
         60
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/086.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG86-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG86-1.png",
+      "jan": []
     },
     {
       "code": "87",
       "nameJa": "ライブ 腹グローキビナゴ（ケイムラ）",
       "name": "Live Belly-Glow Silver-Stripe Herring（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         24,
-        30,
+        32,
         40,
         50,
         60
       ],
       "image": "/images/jigs/major-craft/jigpara-tg/087.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG87-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JP-TG87-1.png",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "こだわりゲイプで刺さり抜群のオリジナルフック。全てのサイズにフックを標準搭載し、開封後すぐに使用可能。\n80〜120g フロントWアシストフック仕様\n40〜60g フロントダブルフック仕様\n10〜32g フロントシングル＆リアトレブルフック仕様\nいわゆる「ショート」の普遍的オールマイティアクション\nライブベイトカラー\nシブったときの最終兵器\n開けてすぐ使えるフック標準装備\nショアジグでぶっ飛ばすもよし、オフショアで多彩な魚種を狙うのもよし\n抜群に安定した飛行姿勢を生み出すリアバランスセッティングは、圧倒的な飛距離を実現しつつも、ジグパラ本来のナチュラルなスイミングアクションを確保。ノーマルシリーズ同様にただ巻きでもしっかりアピールする扱いやすさと、フック標準装備で開封してすぐ投げられる気軽さも◎。\n従来の定番的なカラーに、太平洋側や北陸などの東部日本海側での定番色「グリーンゴールド」、湖色に関係なく万能カラーとして威力を発揮する「コットンキャンディ」、西日本の人気カラーとして知られ、根魚に最も有効な「オレンジゴールド」の3色を加え、日本各地で色々な魚を狙う事が可能なカラーをラインナップ。さらに、生感覚にライブベイトカラーが、シブい状況やプレシャーの掛かった状況で威力を発揮する最強ルアーになること間違いなし！ショアジギングからオフショアのスーパーライトジギング（SLJ）にも活躍するでしょう。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/jigpara-tg/001.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/jigpara-tg/g01.webp",
+      "/images/jigs/major-craft/jigpara-tg/g02.webp",
+      "/images/jigs/major-craft/jigpara-tg/g03.webp",
+      "/images/jigs/major-craft/jigpara-tg/g04.webp",
+      "/images/jigs/major-craft/jigpara-tg/g05.webp",
+      "/images/jigs/major-craft/jigpara-tg/g06.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/jptg/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/Jigpara-TG20200915.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-df3235c7c359"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/jptg/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "従来の定番的なカラーに、太平洋側や北陸などの東部日本海側での定番色「グリーンゴールド」、湖色に関係なく万能カラーとして威力を発揮する「コットンキャンディ」、西日本の人気カラーとして知られ、根魚に最も有効な「オレンジゴールド」の3色を加え、日本各地で色々な魚を狙う事が可能なカラーをラインナップ。さらに、生感覚にライブベイトカラーが、シブい状況やプレシャーの掛かった状況で威力を発揮する最強ルアーになること間違いなし！ショアジギングからオフショアのスーパーライトジギング（SLJ）にも活躍するでしょう。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/jigpara-tg/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPTG-5-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/jigpara-tg/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPTG-1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/jigpara-tg/uso-3.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPTG-2-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:09:46.008Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/jptg/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN não importados (PDF oficial com formato que não deu para ler com segurança). Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

@@ -6,7 +6,7 @@
   "nameJa": "ジグパラ バーチカル ロングスロー",
   "series": "Jigpara",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 100,
@@ -76,8 +76,7 @@
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -92,15 +91,15 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_03.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_03.png",
+      "jan": []
     },
     {
       "code": "07",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -115,15 +114,15 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_07.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_07.png",
+      "jan": []
     },
     {
       "code": "08",
       "nameJa": "シルバー",
       "name": "Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -137,15 +136,15 @@
         400
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/008.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_08.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_08.png",
+      "jan": []
     },
     {
       "code": "75",
       "nameJa": "レッド",
       "name": "Red",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -160,15 +159,15 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/075.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_75.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_75.png",
+      "jan": []
     },
     {
       "code": "76",
       "nameJa": "ピンクゴールド",
       "name": "Pink Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -183,15 +182,15 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/076.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_76.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_76.png",
+      "jan": []
     },
     {
       "code": "53",
       "nameJa": "ケイムラシルバー",
       "name": "Keimura (UV) Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -206,15 +205,15 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/053.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_53.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_53.png",
+      "jan": []
     },
     {
       "code": "55",
       "nameJa": "ケイムラミラー",
       "name": "Keimura (UV) Mirror",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -228,15 +227,15 @@
         400
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/055.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_55.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_55.png",
+      "jan": []
     },
     {
       "code": "56",
       "nameJa": "ブラックゼブラ",
       "name": "Black Zebra",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -251,15 +250,15 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/056.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_56.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_56.png",
+      "jan": []
     },
     {
       "code": "57",
       "nameJa": "グローヘッド",
-      "name": "Glow ヘッド",
+      "name": "Glow Head",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -274,15 +273,15 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/057.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_57.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVL150_57.png",
+      "jan": []
     },
     {
       "code": "65",
       "nameJa": "マットブラック",
       "name": "Matte Black",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         200,
@@ -293,15 +292,17 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/065.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-250_65.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-250_65.png",
+      "jan": []
     },
     {
       "code": "66",
       "nameJa": "マットゼブラチャートオレンジ",
       "name": "Matte Zebra Chartreuse Orange",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "NEW SIZE"
+      ],
       "isNew": true,
       "weightsG": [
         120,
@@ -315,15 +316,17 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/066.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-250_66.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-250_66.png",
+      "jan": []
     },
     {
       "code": "67",
       "nameJa": "マットゼブラチャートイエロー",
       "name": "Matte Zebra Chartreuse Yellow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "NEW SIZE"
+      ],
       "isNew": true,
       "weightsG": [
         120,
@@ -337,15 +340,17 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/067.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-350_67.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-350_67.png",
+      "jan": []
     },
     {
       "code": "68",
       "nameJa": "マットゼブラチャートピンク",
       "name": "Matte Zebra Chartreuse Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "NEW SIZE"
+      ],
       "isNew": true,
       "weightsG": [
         120,
@@ -359,15 +364,17 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/068.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-250_68.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-250_68.png",
+      "jan": []
     },
     {
       "code": "113",
       "nameJa": "スーパーグローブルーゼブラ(UV)",
       "name": "スーパーGlow Blue Zebra (UV)",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "NEW SIZE"
+      ],
       "isNew": true,
       "weightsG": [
         120,
@@ -380,15 +387,17 @@
         400
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/113.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-113_uv-glow-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-113_uv-glow-1.png",
+      "jan": []
     },
     {
       "code": "114",
       "nameJa": "スーパーグローオレンジゼブラ(UV)",
       "name": "スーパーGlow Orange Zebra (UV)",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "NEW SIZE"
+      ],
       "isNew": true,
       "weightsG": [
         120,
@@ -401,15 +410,17 @@
         400
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/114.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-114_uv-glow-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-114_uv-glow-1.png",
+      "jan": []
     },
     {
       "code": "115",
       "nameJa": "スーパーグローグリーンゼブラ(UV)",
       "name": "スーパーGlow Green Zebra (UV)",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "NEW SIZE"
+      ],
       "isNew": true,
       "weightsG": [
         120,
@@ -422,15 +433,17 @@
         400
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/115.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-115_uv-glow-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-115_uv-glow-1.png",
+      "jan": []
     },
     {
       "code": "116",
       "nameJa": "レインボー(UV)",
       "name": "Rainbow (UV)",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "NEW SIZE"
+      ],
       "isNew": true,
       "weightsG": [
         120,
@@ -443,52 +456,38 @@
         400
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/116.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-116_uv-glow-1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPVLS-116_uv-glow-1.png",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "6層マルチレイヤードコーティング\n独自の断面形状により反転流をおこし、安定したフォール姿勢を保ちます。\n2026年11月 新サイズ発売\n人気のゼブラグロー系に近海で活躍間違いなしのサイズがラインナップ！\n近海スロージギングで狙うハタ類などのロックフィッシュからタチウオや青物などスロージグの鉄板カラーを120ｇ-180ｇにもラインナップ。ロング系スロージグの人気モデル「ジグパラバーチカルロングスロー」がさらに充実のラインナップ！\nスロージギングをもっと手軽にはじめて欲しいというコンセプトで開発されたジグパラバーチカルロングスロー\n軽い力でシャクれ、簡単にスライドアクションからの水平フォールに持ち込める最適なバランス。ディープエリアからシャロー・中層エリアまで攻略できる豊富なカラーラインアップ。\nマグロジギングからタチウオジギングまでスロー系ロングジグ\nスロージギングをもっと手軽にはじめて欲しいというコンセプトで開発されたジグパラバーチカルロングスローモデル。軽い力でシャクれ、簡単にスライドアクションからの水平フォールに持ち込める最適なバランス、アングラーの意図のままに水平フォールが持続できる独自の断面形状による反転流フォール。ライトなタチウオジギングから中深海ジギングと幅広く対応するスロー専用ジグです。\nフォールスピードとシャクリやすさに拘った非対象ボディーで中深海ジギングから太刀魚ジギングまで対応。\n水切りの良いエッジの効いた形状は、フォールスピードと引き抵抗を軽減に効果抜群、ジギング初心者でも気軽にディープエリア攻略も楽しめます。重心は若干フロントよりにしているので、ジャーク時にジグが飛びやすく、スムーズな平行姿勢に持っていくことが可能。いままでスロージギングのジャークは疲れるという事で敬遠気味だった方には、お勧めなジグに仕上がっています。気軽に始めるスロージギングのために設計された「ロングスローモデル」でディープやボトムに潜む魚と勝負してみてください。\nジグの重さ以外で中深海ジギングに踏み込めなかった理由として、ジグの価格がありました。そんな「はじめての中深海」を応援すべく最高のコストパフォーマンスです。もちろん上級者も納得のフォール姿勢と軽快な引きで、もっと気軽にもっと簡単に中深海ジギングを楽しんで頂きたい。もちろんジギングのタチウオパターンにもオススメです。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/jigpara-vertical-long-slow/003.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/jigpara-vertical-long-slow/g01.webp"
+    ]
   },
-  "videos": [
-    {
-      "provider": "youtube",
-      "youtubeId": "P-kE0YPOnbg",
-      "title": "",
-      "scope": "model",
-      "lang": "ja"
-    }
-  ],
+  "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/jpv-ls/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "https://www.majorcraft.co.jp/wp-content/uploads/2026/10/JPV-LS20261002.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-5cc6d595b7e8"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/jpv-ls/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "水切りの良いエッジの効いた形状は、フォールスピードと引き抵抗を軽減に効果抜群、ジギング初心者でも気軽にディープエリア攻略も楽しめます。重心は若干フロントよりにしているので、ジャーク時にジグが飛びやすく、スムーズな平行姿勢に持っていくことが可能。いままでスロージギングのジャークは疲れるという事で敬遠気味だった方には、お勧めなジグに仕上がっています。気軽に始めるスロージギングのために設計された「ロングスローモデル」でディープやボトムに潜む魚と勝負してみてください。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/jigpara-vertical-long-slow/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JPV-LS-1-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:10:05.809Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/jpv-ls/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN não importados (PDF oficial com formato que não deu para ler com segurança). Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

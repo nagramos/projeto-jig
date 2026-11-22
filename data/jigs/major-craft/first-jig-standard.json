@@ -6,7 +6,7 @@
   "nameJa": "ファーストジグ スタンダード",
   "series": "First Jig",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 100,
@@ -42,12 +42,11 @@
   "variants": [],
   "colors": [
     {
-      "code": "1",
+      "code": "01",
       "nameJa": "イワシ",
       "name": "Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -57,15 +56,21 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-standard/001.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj1.png",
+      "jan": [
+        "4573236195599",
+        "4573236195674",
+        "4573236195759",
+        "4573236195834",
+        "4573236195513"
+      ]
     },
     {
-      "code": "3",
+      "code": "03",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -75,15 +80,21 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-standard/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj2.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj2.png",
+      "jan": [
+        "4573236195605",
+        "4573236195681",
+        "4573236195766",
+        "4573236195841",
+        "4573236195520"
+      ]
     },
     {
-      "code": "4",
+      "code": "04",
       "nameJa": "ブルーピンク",
       "name": "Blue Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -93,15 +104,21 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-standard/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj3.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj3.png",
+      "jan": [
+        "4573236195612",
+        "4573236195698",
+        "4573236195773",
+        "4573236195858",
+        "4573236195537"
+      ]
     },
     {
-      "code": "7",
+      "code": "07",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -111,15 +128,21 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-standard/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj4.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj4.png",
+      "jan": [
+        "4573236195629",
+        "4573236195704",
+        "4573236195780",
+        "4573236195865",
+        "4573236195544"
+      ]
     },
     {
-      "code": "8",
+      "code": "08",
       "nameJa": "シルバー",
       "name": "Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -129,15 +152,21 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-standard/008.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj5.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj5.png",
+      "jan": [
+        "4573236195636",
+        "4573236195711",
+        "4573236195797",
+        "4573236195872",
+        "4573236195551"
+      ]
     },
     {
       "code": "11",
       "nameJa": "グリーンゴールド",
       "name": "Green Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -147,15 +176,21 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-standard/011.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj6.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj6.png",
+      "jan": [
+        "4573236195643",
+        "4573236195728",
+        "4573236195803",
+        "4573236195889",
+        "4573236195568"
+      ]
     },
     {
       "code": "29",
       "nameJa": "ピンクイワシ",
       "name": "Pink Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -165,15 +200,21 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-standard/029.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj7.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj7.png",
+      "jan": [
+        "4573236195650",
+        "4573236195735",
+        "4573236195810",
+        "4573236195896",
+        "4573236195575"
+      ]
     },
     {
       "code": "48",
       "nameJa": "ゼブラレッドゴールド",
       "name": "Zebra Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         100,
@@ -183,48 +224,45 @@
         200
       ],
       "image": "/images/jigs/major-craft/first-jig-standard/048.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj8.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/fj8.png",
+      "jan": [
+        "4573236195667",
+        "4573236195742",
+        "4573236195827",
+        "4573236195902",
+        "4573236195582"
+      ]
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "まずはこれから。スタンダードなフォルムで使いやすく、フォール姿勢の安定感も抜群です。\nオールインワンの本格派ジグ「ファーストジグ」再来！\nもう迷わない、初めてのジギングは「ファーストジグ」で決まりです。\n貫通力抜群の日本製職人仕上げのZOCフックを標準装備した「すぐに使える」ファーストジグが再登場！ジグ形状はジギング初心者や女性アングラーも軽い力でジャークが出来る水切れの良いシャープな形状に、横跳びし易いややフロント重心設計。安定した水平フォール姿勢を保つ非対称ボディなど、こだわりが詰まったデザインです。袋から出して直ぐにリーダーに結べるよう「オトクリング」のソリッドリングも標準装備。もう迷わない、初めてのジギングは「ファーストジグ」で決まりです。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/first-jig-standard/001.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/first-jig-standard/g01.webp",
+      "/images/jigs/major-craft/first-jig-standard/g02.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/fj/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/firstjig2020.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-7d6dede685c8"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/fj/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "貫通力抜群の日本製職人仕上げのZOCフックを標準装備した「すぐに使える」ファーストジグが再登場！ジグ形状はジギング初心者や女性アングラーも軽い力でジャークが出来る水切れの良いシャープな形状に、横跳びし易いややフロント重心設計。安定した水平フォール姿勢を保つ非対称ボディなど、こだわりが詰まったデザインです。袋から出して直ぐにリーダーに結べるよう「オトクリング」のソリッドリングも標準装備。もう迷わない、初めてのジギングは「ファーストジグ」で決まりです。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/first-jig-standard/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/FJ-1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/first-jig-standard/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/FJ-2-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:06:38.770Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/fj/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN lidos do PDF oficial do modelo. Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

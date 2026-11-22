@@ -5,8 +5,8 @@
   "type": "module",
   "description": "Jigpedia — a enciclopédia dos jigs",
   "scripts": {
-    "dev": "node ferramentas/preparar-artigos.js && node ferramentas/gerar-gpt-rev01.js && astro dev",
-    "build": "node ferramentas/preparar-artigos.js && node ferramentas/gerar-gpt-rev01.js && astro build",
+    "dev": "node ferramentas/preparar-artigos.js && node ferramentas/gerar-gpt-rev01.js && node ferramentas/gerar-gpt-seo02.js && astro dev",
+    "build": "node ferramentas/preparar-artigos.js && node ferramentas/gerar-gpt-rev01.js && node ferramentas/gerar-gpt-seo02.js && astro build",
     "preview": "astro preview",
     "importar": "node ferramentas/importar-planilha.js",
     "ler": "node ferramentas/ler.js",

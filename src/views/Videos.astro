@@ -1,20 +1,27 @@
 ---
 import Base from '../layouts/Base.astro';
-import { videosCatalogo, urlJig, urlFab } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 import { cortar } from '../lib/seo.js';
-// Página Vídeos de Metal Jig: hub (todas as marcas) ou página de uma marca (prop "fab").
-const { lang = 'pt', fab = null } = Astro.props;
+import { registrosVideos, TIPOS } from '../lib/videos-lista.js';
+import { POR_PAGINA } from './videos-paginas.js';
+// Página Vídeos de Metal Jig: galeria geral ou de uma marca (prop "fab"). O servidor desenha a página pedida (24 vídeos);
+// o resto vem por "Mostrar mais", pelos filtros (arquivo /videos/busca.json) ou pelos links de página.
+const { lang = 'pt', fab = null, pagina = 1 } = Astro.props;
 const t = tr(lang), en = lang === 'en';
-const todos = videosCatalogo();
-const porMarca = Object.groupBy(todos, v => v.fab?.id || '');
-const marcas = Object.values(porMarca).map(l => ({ fab: l[0].fab, n: l.length })).filter(m => m.fab).sort((a, b) => a.fab.name.localeCompare(b.fab.name));
-const videos = fab ? todos.filter(v => v.fab?.id === fab.id) : todos;
-const norm = s => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const todos = registrosVideos(lang);
+const marcasMapa = new Map();
+for (const r of todos) if (r.f) marcasMapa.set(r.f, { id: r.f, name: r.fn, n: (marcasMapa.get(r.f)?.n || 0) + 1 });
+const marcas = [...marcasMapa.values()].sort((a, b) => a.name.localeCompare(b.name));
+const videos = fab ? todos.filter(r => r.f === fab.id) : todos;
+const totalPag = Math.max(1, Math.ceil(videos.length / POR_PAGINA));
+const lista = videos.slice((pagina - 1) * POR_PAGINA, pagina * POR_PAGINA);
 const IDIOMA = { ja: '日本語', en: 'English', pt: 'Português', tr: 'Türkçe', ko: '한국어' };
-const caminho = fab ? `/videos/${fab.id}/` : '/videos/';
-const titulo = fab ? (en ? `${fab.name} videos: metal jigs by model` : `Vídeos ${fab.name}: metal jigs por modelo`) : (en ? 'Metal jig videos by brand and model' : 'Vídeos de metal jig por fabricante e modelo');
-const h1 = fab ? (en ? `${fab.name} videos` : `Vídeos ${fab.name}`) : (en ? 'Metal Jig Videos' : 'Vídeos de Metal Jig');
+const base = fab ? `/videos/${fab.id}/` : '/videos/';
+const caminho = pagina > 1 ? `${base}pagina/${pagina}/` : base;
+const nomeH = en ? 'Metal Jig Videos' : 'Vídeos de Metal Jig';
+const titulo0 = fab ? (en ? `${fab.name} videos: metal jigs by model` : `Vídeos ${fab.name}: metal jigs por modelo`) : (en ? 'Metal jig videos by brand and model' : 'Vídeos de metal jig por fabricante e modelo');
+const titulo = pagina > 1 ? `${titulo0} · ${en ? 'page' : 'página'} ${pagina}` : titulo0;
+const h1 = fab ? (en ? `${fab.name} videos` : `Vídeos ${fab.name}`) : nomeH;
 const sub = fab
   ? (en ? `${videos.length} videos of ${fab.name} metal jigs, by model.` : `${videos.length} ${videos.length === 1 ? 'vídeo' : 'vídeos'} de metal jigs ${fab.name}, por modelo.`)
   : (en ? `By brand and model. ${videos.length} videos from ${marcas.length} brands.` : `Por fabricante e modelo. ${videos.length} vídeos de ${marcas.length} marcas.`);
@@ -23,72 +30,144 @@ const desc = cortar(fab
   : (en ? `${videos.length} metal jig videos from ${marcas.length} brands: official demos, real fishing and underwater footage, each linked to its model page.` : `${videos.length} vídeos de metal jig de ${marcas.length} marcas: demonstrações oficiais, pescarias reais e imagens submarinas, cada um ligado à página do modelo.`), 155);
 const ld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
   { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
-  { '@type': 'ListItem', position: 2, name: en ? 'Metal Jig Videos' : 'Vídeos de Metal Jig', item: SITE + rota(lang, '/videos/') },
-  ...(fab ? [{ '@type': 'ListItem', position: 3, name: fab.name, item: SITE + rota(lang, caminho) }] : []) ] }];
-const busca = v => norm([v.title, v.channel, v.fab?.name, ...v.jigs.map(j => j.name)].join(' '));
+  { '@type': 'ListItem', position: 2, name: nomeH, item: SITE + rota(lang, '/videos/') },
+  ...(fab ? [{ '@type': 'ListItem', position: 3, name: fab.name, item: SITE + rota(lang, base) }] : []) ] }];
+const tiposUsados = Object.keys(TIPOS).filter(k => videos.some(r => r.k === k));
+const tipoNome = k => TIPOS[k][lang];
+const linkPag = n => rota(lang, n === 1 ? base : `${base}pagina/${n}/`);
+const paginas = Array.from({ length: totalPag }, (_, i) => i + 1).filter(n => n === 1 || n === totalPag || Math.abs(n - pagina) <= 2);
+const cfg = {
+  lang, marcaFixa: fab?.id || '', jsonUrl: rota(lang, '/videos/busca.json'), total: videos.length, pagina, porPagina: POR_PAGINA,
+  txt: { um: t('{n} vídeo', { n: '#' }), varios: t('{n} vídeos', { n: '#' }), canal: t('Canal'), ficha: t('Ver ficha do jig'), yt: t('Abrir no YouTube'), variante: t('Variante'), assistir: t('Assistir {j}', { j: '@' }), todas: t('Todas as marcas'), erro: t('Não foi possível carregar mais vídeos. Tente de novo.') },
+  tipos: Object.fromEntries(Object.entries(TIPOS).map(([k, v]) => [k, v[lang]])), idiomas: IDIOMA, base: rota(lang, '/videos/'),
+};
+const cartao = r => ({ r, tipo: r.k ? tipoNome(r.k) : '', idioma: r.l && r.l !== lang ? (IDIOMA[r.l] || r.l) : '' });
 ---
 <Base title={titulo} description={desc} ativo="videos" lang={lang} alternates={{ pt: caminho, en: rota('en', caminho) }} jsonLd={ld}>
   <div class="page-head" slot="head">
-    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {fab ? <><a href={rota(lang, '/videos/')}>{en ? 'Metal Jig Videos' : 'Vídeos de Metal Jig'}</a> › {fab.name}</> : (en ? 'Metal Jig Videos' : 'Vídeos de Metal Jig')}</div>
+    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {fab ? <><a href={rota(lang, '/videos/')}>{nomeH}</a> › {fab.name}</> : nomeH}</div>
     <h1>{h1}</h1>
     <p>{sub}</p>
   </div>
   <main class="wrap">
-    <div class="vbusca">
+    <form class="vctrl" id="vctrl" onsubmit="return false" role="search">
       <label class="art-busca"><span class="sr-only">{t('Buscar vídeo')}</span>
-        <input type="search" id="vq" placeholder={t('Buscar por modelo, marca ou título')} autocomplete="off" enterkeyhint="search"></label>
-      <span class="contagem" id="vcont" aria-live="polite"></span>
-    </div>
-    {!fab && (
-      <nav class="chips vmarcas" aria-label={en ? 'Brands' : 'Marcas'}>
-        {marcas.map(m => <a class="chip" href={rota(lang, `/videos/${m.fab.id}/`)}>{m.fab.name}<span>{m.n}</span></a>)}
-      </nav>
+        <input type="search" id="vq" name="q" placeholder={t('Buscar por modelo, marca ou título')} autocomplete="off" enterkeyhint="search"></label>
+      {!fab && (
+        <label class="vsel"><span class="sr-only">{t('Marca')}</span>
+          <select id="vmarca" name="marca"><option value="">{t('Todas as marcas')}</option>{marcas.map(m => <option value={m.id}>{m.name} ({m.n})</option>)}</select></label>
+      )}
+      <span class="contagem" id="vcont" aria-live="polite">{(videos.length === 1 ? t('{n} vídeo', { n: 1 }) : t('{n} vídeos', { n: videos.length }))}</span>
+    </form>
+    {tiposUsados.length > 0 && (
+      <div class="chips vtipos" id="vtipos" role="group" aria-label={t('Tipo de vídeo')}>
+        <button type="button" class="chip on" data-tipo="">{t('Todos os tipos')}</button>
+        {tiposUsados.map(k => <button type="button" class="chip" data-tipo={k}>{tipoNome(k)}</button>)}
+      </div>
     )}
-    {fab && (
-      <p class="vvoltar"><a href={rota(lang, '/videos/')}>← {en ? 'All brands' : 'Todas as marcas'}</a> · <a href={urlFab(fab, lang)}>{en ? `All ${fab.name} jigs` : `Todos os jigs ${fab.name}`}</a></p>
-    )}
+    {fab && <p class="vvoltar"><a href={rota(lang, '/videos/')}>← {en ? 'All brands' : 'Todas as marcas'}</a> · <a href={rota(lang, `/fabricantes/${fab.id}/`)}>{en ? `All ${fab.name} jigs` : `Todos os jigs ${fab.name}`}</a></p>}
+
     <div class="vgrid" id="vgrid">
-      {videos.map(v => (
-        <article class="vcard" data-q={busca(v)} hidden>
-          <div class="video"><button class="facade" type="button" data-id={v.id} data-t={v.title || v.jigs[0].name} aria-label={t('Assistir {j}', { j: v.title || v.jigs[0].name })}>
-            <img src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button></div>
-          <h2 class="vt">{v.title || v.jigs[0].name}</h2>
-          {v.channel && <p class="vc">{t('Canal')}: {v.channel}{v.lang && v.lang !== lang ? ` · ${IDIOMA[v.lang] || v.lang}` : ''}</p>}
+      {lista.map(r => (
+        <article class="vcard">
+          <div class="video"><button class="facade" type="button" data-id={r.i} data-t={r.t} aria-label={t('Assistir {j}', { j: r.t })}>
+            <img src={`https://i.ytimg.com/vi/${r.i}/mqdefault.jpg`} alt="" width="320" height="180" loading={pagina === 1 && lista.indexOf(r) < 4 ? 'eager' : 'lazy'} decoding="async" onerror="this.remove()"><span class="play"></span></button></div>
+          <h2 class="vt">{r.t}</h2>
+          {r.o && <p class="vo" lang="ja">{r.o}</p>}
+          <p class="vc">{r.k && <b class="vtipo">{tipoNome(r.k)}</b>}{t('Canal')}: {r.c}{r.l && r.l !== lang ? ` · ${IDIOMA[r.l] || r.l}` : ''}</p>
+          {r.v && <p class="vvar">{t('Variante')}: <b>{r.v}</b></p>}
           <p class="vj">
-            {v.jigs.slice(0, 3).map(j => <a href={urlJig(j, lang)}>{j.name}</a>)}
-            {v.jigs.length > 3 && <span>+{v.jigs.length - 3}</span>}
-            {!fab && v.fab && <a class="vf" href={rota(lang, `/videos/${v.fab.id}/`)}>{v.fab.name}</a>}
+            {r.j.slice(0, 3).map(j => <a href={j[1]}>{j[0]}</a>)}
+            {r.j.length > 3 && <span>+{r.j.length - 3}</span>}
+            {!fab && r.f && <a class="vf" href={r.fu}>{r.fn}</a>}
           </p>
+          <p class="vl"><a href={r.j[0][1]}>{t('Ver ficha do jig')}</a><a href={`https://www.youtube.com/watch?v=${r.i}`} target="_blank" rel="noopener">{t('Abrir no YouTube')} ↗</a></p>
         </article>
       ))}
     </div>
     <p class="vvazio" id="vvazio" hidden>{t('Nenhum vídeo encontrado. Tente outro modelo ou marca.')}</p>
-    <button class="vmais" id="vmais" type="button">{t('Mostrar mais vídeos')}</button>
+    <button class="vmais" id="vmais" type="button" hidden={pagina >= totalPag}>{t('Mostrar mais vídeos')}</button>
+
+    {totalPag > 1 && (
+      <nav class="vpag" id="vpag" aria-label={t('Páginas')}>
+        {pagina > 1 && <a rel="prev" href={linkPag(pagina - 1)}>← {t('Anterior')}</a>}
+        {paginas.map((n, i) => <>{i > 0 && n - paginas[i - 1] > 1 && <span class="vpag-gap">…</span>}<a href={linkPag(n)} aria-current={n === pagina ? 'page' : undefined} class:list={[{ on: n === pagina }]}>{n}</a></>)}
+        {pagina < totalPag && <a rel="next" href={linkPag(pagina + 1)}>{t('Próximo')} →</a>}
+      </nav>
+    )}
+
+    {!fab && (
+      <details class="vmarcas-det">
+        <summary>{t('Páginas por marca')} ({marcas.length})</summary>
+        <nav class="chips vmarcas" aria-label={en ? 'Brands' : 'Marcas'}>{marcas.map(m => <a class="chip" href={rota(lang, `/videos/${m.id}/`)}>{m.name}<span>{m.n}</span></a>)}</nav>
+      </details>
+    )}
   </main>
 </Base>
 
-<script type="application/json" id="i18n-vid" set:html={JSON.stringify({ um: t('{n} vídeo', { n: '#' }), varios: t('{n} vídeos', { n: '#' }) })}></script>
+<script type="application/json" id="vcfg" set:html={JSON.stringify(cfg)}></script>
 <script>
-  const T = JSON.parse(document.getElementById('i18n-vid').textContent);
-  const POR_PAGINA = 24;
-  const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-  const cards = [...document.querySelectorAll('.vcard')];
-  const mais = document.getElementById('vmais'), q = document.getElementById('vq'), cont = document.getElementById('vcont'), vazio = document.getElementById('vvazio');
-  let mostrados = POR_PAGINA;
-  q.value = new URLSearchParams(location.search).get('q') || '';
-  function atualizar() {
-    const termos = norm(q.value).split(/\s+/).filter(Boolean);
-    const alvo = cards.filter(c => termos.every(x => c.dataset.q.includes(x)));
-    cards.forEach(c => (c.hidden = true));
-    alvo.slice(0, mostrados).forEach(c => (c.hidden = false));
-    mais.hidden = alvo.length <= mostrados; vazio.hidden = alvo.length > 0;
-    cont.textContent = (alvo.length === 1 ? T.um : T.varios).replace('#', String(alvo.length));
+  import { norm } from '../lib/busca.js';
+  const C = JSON.parse(document.getElementById('vcfg').textContent);
+  const grid = document.getElementById('vgrid'), mais = document.getElementById('vmais'), cont = document.getElementById('vcont'), vazio = document.getElementById('vvazio'), nav = document.getElementById('vpag');
+  const q = document.getElementById('vq'), sel = document.getElementById('vmarca'), tipos = document.getElementById('vtipos');
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const cartao = r => `<article class="vcard"><div class="video"><button class="facade" type="button" data-id="${esc(r.i)}" data-t="${esc(r.t)}" aria-label="${esc(C.txt.assistir.replace('@', r.t))}"><img src="https://i.ytimg.com/vi/${esc(r.i)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button></div>`
+    + `<h2 class="vt">${esc(r.t)}</h2>${r.o ? `<p class="vo" lang="ja">${esc(r.o)}</p>` : ''}`
+    + `<p class="vc">${r.k ? `<b class="vtipo">${esc(C.tipos[r.k])}</b>` : ''}${esc(C.txt.canal)}: ${esc(r.c)}${r.l && r.l !== C.lang ? ` · ${esc(C.idiomas[r.l] || r.l)}` : ''}</p>`
+    + `${r.v ? `<p class="vvar">${esc(C.txt.variante)}: <b>${esc(r.v)}</b></p>` : ''}`
+    + `<p class="vj">${r.j.slice(0, 3).map(j => `<a href="${esc(j[1])}">${esc(j[0])}</a>`).join('')}${r.j.length > 3 ? `<span>+${r.j.length - 3}</span>` : ''}${!C.marcaFixa && r.f ? `<a class="vf" href="${esc(r.fu)}">${esc(r.fn)}</a>` : ''}</p>`
+    + `<p class="vl"><a href="${esc(r.j[0][1])}">${esc(C.txt.ficha)}</a><a href="https://www.youtube.com/watch?v=${esc(r.i)}" target="_blank" rel="noopener">${esc(C.txt.yt)} ↗</a></p></article>`;
+  const conta = n => (n === 1 ? C.txt.um : C.txt.varios).replace('#', String(n));
+
+  let acervo = null, resultado = [], mostrados = 0, filtrando = false, padrao = C.porPagina;
+  const estado = () => ({ q: q.value.trim(), marca: sel ? sel.value : '', tipo: tipos ? (tipos.querySelector('.on')?.dataset.tipo || '') : '' });
+  const gravaUrl = () => { const e = estado(), u = new URL(location.href); for (const k of ['q', 'marca', 'tipo']) e[k] ? u.searchParams.set(k, e[k]) : u.searchParams.delete(k); history.replaceState(null, '', u); };
+  async function carregar() {
+    if (acervo) return acervo;
+    const r = await fetch(C.jsonUrl); if (!r.ok) throw new Error(String(r.status));
+    acervo = (await r.json()).filter(x => !C.marcaFixa || x.f === C.marcaFixa); return acervo;
   }
-  q.addEventListener('input', () => { mostrados = POR_PAGINA; atualizar(); });
-  mais.addEventListener('click', () => { mostrados += POR_PAGINA; atualizar(); });
-  document.getElementById('vgrid').addEventListener('click', e => {
-    const f = e.target.closest('.facade'); if (!f) return;
-    f.parentElement.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.dataset.id}?autoplay=1&rel=0" title="${(f.dataset.t || '').replace(/"/g, '&quot;')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  function pinta(reinicia) {
+    if (reinicia) { grid.innerHTML = ''; mostrados = 0; }
+    const fim = Math.min(mostrados + C.porPagina, resultado.length);
+    grid.insertAdjacentHTML('beforeend', resultado.slice(mostrados, fim).map(cartao).join(''));
+    mostrados = fim; mais.hidden = mostrados >= resultado.length; vazio.hidden = resultado.length > 0; cont.textContent = conta(resultado.length);
+  }
+  async function aplicar() {
+    const e = estado(); const palavras = norm(e.q).split(' ').filter(Boolean);
+    gravaUrl();
+    if (!palavras.length && !e.marca && !e.tipo) { // sem filtro: volta à página que veio no HTML
+      if (filtrando) { location.href = location.pathname; }
+      return;
+    }
+    filtrando = true; if (nav) nav.hidden = true;
+    try { await carregar(); } catch { cont.textContent = C.txt.erro; return; }
+    resultado = acervo.filter(r => (!e.marca || r.f === e.marca) && (!e.tipo || r.k === e.tipo) && palavras.every(p => r.q.includes(p)));
+    pinta(true);
+  }
+  // "Mostrar mais" sem filtro: acrescenta os próximos vídeos da ordem geral, depois dos que já estão na página
+  mais.addEventListener('click', async () => {
+    if (filtrando) { pinta(false); return; }
+    try { await carregar(); } catch { cont.textContent = C.txt.erro; return; }
+    const ini = (C.pagina - 1) * C.porPagina + mostradosHtml();
+    const prox = acervo.slice(ini, ini + C.porPagina);
+    grid.insertAdjacentHTML('beforeend', prox.map(cartao).join(''));
+    mais.hidden = ini + prox.length >= acervo.length;
   });
-  atualizar();
+  const mostradosHtml = () => grid.children.length;
+  mais.hidden = (C.pagina - 1) * C.porPagina + grid.children.length >= C.total;
+  let tm; q.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(aplicar, 150); });
+  sel?.addEventListener('change', aplicar);
+  tipos?.addEventListener('click', e => { const b = e.target.closest('[data-tipo]'); if (!b) return; tipos.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); aplicar(); });
+  // restaura a busca e os filtros da URL (compartilhar, recarregar, voltar de uma ficha)
+  const pu = new URLSearchParams(location.search);
+  q.value = pu.get('q') || ''; if (sel && pu.get('marca')) sel.value = pu.get('marca');
+  if (tipos && pu.get('tipo')) tipos.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x.dataset.tipo === pu.get('tipo')));
+  if (pu.get('q') || pu.get('marca') || pu.get('tipo')) aplicar();
+  // o YouTube só carrega ao tocar na miniatura
+  grid.addEventListener('click', e => {
+    const f = e.target.closest('.facade'); if (!f) return;
+    f.parentElement.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.dataset.id}?autoplay=1&rel=0" title="${esc(f.dataset.t || '')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  });
 </script>

@@ -14,7 +14,7 @@ const EN = {
   'Jigs {m} por família': '{m} jigs by family', 'Todos os jigs': 'All jigs',
   'desde {a}': 'since {a}',
   'Como a linha se organiza': 'How the line is organized', 'Cada família em detalhe': 'Each family in detail', 'Linha do tempo': 'Timeline', 'História': 'History', 'Fontes dos textos': 'Sources for the texts',
-  'Outros modelos': 'Other models', 'Mostrar todos os modelos': 'Show all models', 'Sobre esta família': 'About this family', 'Canal': 'Channel', 'Ver todos': 'Show all', 'Ler mais': 'Read more', 'Ler menos': 'Read less',
+  'Outros modelos': 'Other models', 'Mostrar todos os modelos': 'Show all models', 'Sobre esta família': 'About this family', 'Tipo de vídeo': 'Video type', 'Todos os tipos': 'All types', 'Ver ficha do jig': 'See the jig page', 'Abrir no YouTube': 'Open on YouTube', 'Variante': 'Variant', 'Páginas por marca': 'Pages by brand', 'Páginas': 'Pages', 'Não foi possível carregar mais vídeos. Tente de novo.': 'Could not load more videos. Try again.', 'Ação subaquática': 'Underwater action', 'Demonstração': 'Demonstration', 'Pescaria': 'Fishing trip', 'Técnica': 'Technique', 'Canal': 'Channel', 'Ver todos': 'Show all', 'Ler mais': 'Read more', 'Ler menos': 'Read less',
   // página de marca enciclopédica
   'Quantos jigs da {m} estão na Jigpedia?': 'How many {m} jigs are on Jigpedia?',
   'A Jigpedia tem {k} modelos da {m}, com pesos de {f} e {c} cores cadastradas.': 'Jigpedia lists {k} {m} models, with weights of {f} and {c} colors.',

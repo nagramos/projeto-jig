@@ -1,0 +1,7 @@
+---
+import V from '../../../views/Videos.astro';
+import { totalPaginas } from '../../../views/videos-paginas.js';
+export function getStaticPaths() { return Array.from({ length: totalPaginas() - 1 }, (_, i) => ({ params: { n: String(i + 2) } })); }
+const { n } = Astro.params;
+---
+<V lang="pt" pagina={Number(n)} />

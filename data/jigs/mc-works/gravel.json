@@ -124,12 +124,14 @@
   "features": [
     {
       "ja": "価格は本体価格（税抜）",
-      "pt": ""
+      "pt": "Preço do corpo do jig, sem impostos",
+      "en": "Price is for the jig body, excluding tax"
     }
   ],
   "description": {
     "ja": "非対称ボディから生まれる予測不能なトリックアクションが警戒心の強い青物を魅了。\n絶妙なウエイトバランスを見つけ出し安定した飛行姿勢と飛距離を確保します。\n縦の早い釣りを得意とする「TARMAC」に対して\nある一定のレンジを長く且つより多くのアクションを得意とする「GRAVEL」は\nテスト段階ではビッグサイズの青物が数多くヒット実績があります。",
-    "pt": ""
+    "pt": "O corpo assimétrico gera uma ação 'truque' imprevisível que seduz pelágicos desconfiados. Um equilíbrio de peso refinado garante voo estável e distância. Enquanto o 'TARMAC' é forte na pesca vertical rápida, o 'GRAVEL' é forte em manter uma faixa por mais tempo e com mais ação, e na fase de testes teve muitos resultados com pelágicos grandes.",
+    "en": "The asymmetrical body creates an unpredictable trick action that lures wary pelagics. A finely found weight balance secures a stable flight posture and distance. Whereas the 'TARMAC' excels at fast vertical fishing, the 'GRAVEL' excels at working a given depth for longer and with more action, and in testing it had many hits on big pelagics."
   },
   "images": {
     "main": "/images/jigs/mc-works/gravel/g01.webp",
@@ -154,6 +156,7 @@
     "reader": "novos/mc-works",
     "url": "https://www.mcworks.jp/products/2687",
     "fetchedAt": "2026-11-07",
-    "reviewedAt": null
+    "reviewedAt": null,
+    "note": "Descrição em português e inglês traduzida do texto oficial em japonês da MC Works (22/11/2026)."
   }
 }

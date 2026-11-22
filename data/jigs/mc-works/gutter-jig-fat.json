@@ -105,16 +105,19 @@
   "features": [
     {
       "ja": "※発売カラーは画像のものとは異なる場合がございます",
-      "pt": ""
+      "pt": "Observação: as cores à venda podem ser diferentes das da imagem",
+      "en": "Note: colors on sale may differ from those in the image"
     },
     {
       "ja": "価格は本体価格（税抜）",
-      "pt": ""
+      "pt": "Preço do corpo do jig, sem impostos",
+      "en": "Price is for the jig body, excluding tax"
     }
   ],
   "description": {
     "ja": "ショートピッチ操作でトリッキーなアクションを演出。\n硬すぎるロッドは引き重りするので、DUAL EDGE又はREAL FUSIONを使って頂きたい。",
-    "pt": ""
+    "pt": "Cria uma ação traiçoeira com operação de passo curto. Uma vara dura demais pesa na puxada, por isso o fabricante pede usar as varas DUAL EDGE ou REAL FUSION.",
+    "en": "Creates a tricky action with short-pitch operation. A rod that is too stiff adds pulling weight, so the maker asks you to use the DUAL EDGE or REAL FUSION rods."
   },
   "images": {
     "main": "/images/jigs/mc-works/gutter-jig-fat/g01.webp",
@@ -138,6 +141,7 @@
     "reader": "novos/mc-works",
     "url": "https://www.mcworks.jp/products/1448",
     "fetchedAt": "2026-11-07",
-    "reviewedAt": null
+    "reviewedAt": null,
+    "note": "Descrição em português e inglês traduzida do texto oficial em japonês da MC Works (22/11/2026)."
   }
 }

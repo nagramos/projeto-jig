@@ -153,16 +153,19 @@
   "features": [
     {
       "ja": "※発売カラーは画像のものとは異なる場合がございます",
-      "pt": ""
+      "pt": "Observação: as cores à venda podem ser diferentes das da imagem",
+      "en": "Note: colors on sale may differ from those in the image"
     },
     {
       "ja": "価格は本体価格（税抜）",
-      "pt": ""
+      "pt": "Preço do corpo do jig, sem impostos",
+      "en": "Price is for the jig body, excluding tax"
     }
   ],
   "description": {
     "ja": "最も扱い易い標準バランスのGUTTERJIG。\n底物からブリ、ヒラマサまで守備範囲は広い\n操作は基本的にワンピッチアクションで大丈夫です。",
-    "pt": ""
+    "pt": "É o GUTTER JIG de equilíbrio padrão, o mais fácil de operar. Cobre de peixes de fundo a buri e hiramasa. Basicamente, a ação de one-pitch basta.",
+    "en": "The GUTTER JIG with the standard balance, the easiest to handle. Its range runs from bottom fish to buri and hiramasa. Basically a one-pitch action is enough."
   },
   "images": {
     "main": "/images/jigs/mc-works/gutter-jig-reguler/g01.webp",
@@ -186,6 +189,7 @@
     "reader": "novos/mc-works",
     "url": "https://www.mcworks.jp/products/1452",
     "fetchedAt": "2026-11-07",
-    "reviewedAt": null
+    "reviewedAt": null,
+    "note": "Descrição em português e inglês traduzida do texto oficial em japonês da MC Works (22/11/2026)."
   }
 }

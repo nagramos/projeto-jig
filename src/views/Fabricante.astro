@@ -19,6 +19,7 @@ const resumo = lang === 'en'
   ? (fab.summary?.en || `${fab.name}${fab.nameJa ? ` (${fab.nameJa})` : ''} is a jig brand${paisNome ? ` from ${paisNome}` : ''}. Jigpedia lists ${jigsFab.length} ${jigsFab.length === 1 ? 'model' : 'models'} with weights${totalCores(jigsFab) ? ', colors' : ''} and lengths.`)
   : (fab.summary?.pt || '');
 const historia = lang === 'en' ? (fab.history?.en || '') : (fab.history?.pt || '');
+const ed = fab.editorial || null; const L = o => (o ? (lang === 'en' ? o.en : o.pt) : '');
 const dados = [
   [t('Sede'), fab.headquarters && fab.headquarters !== nomePais(fab.country) && fab.headquarters !== nomePais(fab.country, lang) ? fab.headquarters : null],
   [t('Fundação'), fab.founded],
@@ -39,8 +40,8 @@ const leve = comPeso.length ? comPeso.reduce((a, b) => (Math.min(...b.p) < Math.
 const pesado = comPeso.length ? comPeso.reduce((a, b) => (Math.max(...b.p) > Math.max(...a.p) ? b : a)) : null;
 const maisCores = [...jigsFab].sort((a, b) => (b.colors?.length || 0) - (a.colors?.length || 0))[0];
 const foraLinha = jigsFab.filter(j => j.discontinued).length;
-const faq = [];
-if (jigsFab.length >= 3) {
+const faq = ed?.faq ? ed.faq.map(x => [L(x.q), L(x.a)]) : [];
+if (!ed?.faq && jigsFab.length >= 3) {
   faq.push([t('Quantos jigs da {m} estão na Jigpedia?', { m: fab.name }), t('A Jigpedia tem {k} modelos da {m}, com pesos de {f} e {c} cores cadastradas.', { k: jigsFab.length, m: fab.name, f: faixaTotal(jigsFab, lang), c: cores })]);
   if (leve && pesado && Math.min(...leve.p) !== Math.max(...pesado.p)) faq.push([t('Qual é o jig mais leve e o mais pesado da {m}?', { m: fab.name }), t('O mais leve do catálogo é o {a}, de {pa}; o mais pesado é o {b}, de {pb}.', { a: nomeModelo(leve.j), pa: textoPesos([Math.min(...leve.p)], lang), b: nomeModelo(pesado.j), pb: textoPesos([Math.max(...pesado.p)], lang) })]);
   if (famDados.filter(s => s.chave !== '__outros').length >= 2) faq.push([t('Quais são as séries da {m}?', { m: fab.name }), t('As séries cadastradas são: {l}.', { l: famDados.filter(s => s.chave !== '__outros').map(s => `${s.nome} (${s.quantidade})`).join(', ') })]);
@@ -104,7 +105,8 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
         {fontesMarca.length > 0 && <p class="fontes-marca">{t('Fontes')}: {fontesMarca.map(([h, u], i) => <>{i > 0 && ' · '}<a href={u} target="_blank" rel="noopener">{h} ↗</a></>)}</p>}
         {fab.filhas && <p>{t('Marcas do grupo')}: {fab.filhas.map((x, i) => <>{i > 0 && ' · '}<a href={urlFab(x, lang)}>{x.name}</a></>)}</p>}
         {fab.marcaMae && <p>{t('Parte do grupo')} <a href={urlFab(fab.marcaMae, lang)}>{fab.marcaMae.name}</a>.</p>}
-        {historia && <p>{historia}</p>}
+        {historia && historia.split('\n\n').map(p => <p>{p}</p>)}
+        {ed?.organizacao && <><h3 class="sub-marca">{t('Como a linha se organiza')}</h3><p>{L(ed.organizacao)}</p></>}
       </section>
     )}
 
@@ -147,6 +149,21 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
       </div>
     </section>
 
+    {ed?.familias && (
+      <section class="fam-detalhe" aria-labelledby="famd-t">
+        <div class="sec-head"><div><div class="kicker">{t('A linha')} <span class="jp">シリーズ</span></div><h2 id="famd-t">{t('Cada família em detalhe')}</h2></div></div>
+        {famDados.filter(s => s.chave !== '__outros' && ed.familias[s.nome]).map(s => <article><h3>{s.nome}</h3><p>{L(ed.familias[s.nome])}</p></article>)}
+        {ed.outros && <article><h3>{t('Outros modelos')}</h3><p>{L(ed.outros)}</p><ul>{ed.outros.modelos.map(x => <li><b>{x.nome}</b>: {L(x)}</li>)}</ul></article>}
+      </section>
+    )}
+
+    {ed?.linhaDoTempo?.length > 0 && (
+      <section class="linha-tempo" aria-labelledby="lt-t">
+        <div class="sec-head"><div><div class="kicker">{t('História')} <span class="jp">歴史</span></div><h2 id="lt-t">{t('Linha do tempo')}</h2></div></div>
+        <ol>{ed.linhaDoTempo.map(x => <li><b>{x.ano}</b><span>{L(x)}</span></li>)}</ol>
+      </section>
+    )}
+
     {faq.length > 0 && (
       <section class="faq" aria-labelledby="faq-t">
         <div class="sec-head"><div><div class="kicker">{t('Dúvidas comuns')} <span class="jp">よくある質問</span></div><h2 id="faq-t">{t('Perguntas frequentes sobre {m}', { m: fab.name })}</h2></div></div>
@@ -159,6 +176,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
       <p>{t('A Jigpedia é uma enciclopédia sem loja: não vende produtos. Os dados e as fotos vêm do site oficial do fabricante, e as imagens e marcas pertencem a ele.')}
         {ultimaLeitura && <> {t('Última leitura do site oficial: {d}.', { d: lang === 'en' ? ultimaLeitura : dataBr(ultimaLeitura) })}</>}
         {fab.links?.website && <> <a href={fab.links.website} target="_blank" rel="noopener">{t('Ver o catálogo oficial')} ↗</a></>}</p>
+      {ed?.fontes?.length > 0 && <><b class="fontes-t">{t('Fontes dos textos')}</b><ul class="fontes-lista">{ed.fontes.map(f => <li><a href={f.url} target="_blank" rel="noopener">{L(f)} ↗</a></li>)}</ul></>}
     </aside>
   </main>
 </Base>

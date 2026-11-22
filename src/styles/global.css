@@ -608,6 +608,19 @@ html.menu-aberto{overflow:hidden}
 @media(min-width:861px){.fam{width:196px}}
 .limpar-cat{margin-left:auto;background:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--ai);cursor:pointer}
 .limpar-cat[hidden]{display:none}
+.sub-marca{margin:20px 0 8px;font-size:18px;color:var(--indigo,var(--ai))}
+.fam-detalhe,.linha-tempo{max-width:760px;padding-top:var(--secao-y,32px)}
+.fam-detalhe article{margin:0 0 22px}
+.fam-detalhe h3{margin:0 0 6px;font-size:18px;color:var(--ai)}
+.fam-detalhe p{margin:0 0 8px;line-height:1.65}
+.fam-detalhe ul{margin:6px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.55}
+.linha-tempo ol{list-style:none;margin:0 0 0 8px;padding:0;border-left:2px solid var(--line)}
+.linha-tempo li{display:flex;gap:14px;padding:0 0 16px 16px;position:relative}
+.linha-tempo li::before{content:'';position:absolute;left:-6px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--shu)}
+.linha-tempo b{flex:0 0 46px;color:var(--ai)}
+.linha-tempo span{line-height:1.55}
+.fontes-t{display:block;margin-top:12px;font-size:13px}
+.fontes-lista{margin:6px 0 0;padding-left:18px;font-size:13px;line-height:1.6}
 .faq{max-width:760px;padding-top:var(--secao-y,32px)}
 .faq details{border-bottom:1px solid var(--line);padding:2px 0}
 .faq summary{cursor:pointer;font-weight:600;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}

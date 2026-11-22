@@ -12,6 +12,7 @@ export function cortar(texto, max = 155) {
 const temMarca = (nome, marca) => nome.toLowerCase().includes(marca.toLowerCase());
 
 export function tituloFab(fab, lang = 'pt') {
+  const e = fab.editorial?.meta?.[lang === 'en' ? 'en' : 'pt']?.title; if (e) return e;
   return lang === 'en' ? `${fab.name} jigs: models, weights and colors` : `Jigs ${fab.name}: modelos, pesos e cores`;
 }
 export function tituloJig(jig, fab, lang = 'pt') {
@@ -20,6 +21,7 @@ export function tituloJig(jig, fab, lang = 'pt') {
 }
 
 export function descricaoFab(fab, jigsFab, lang = 'pt') {
+  const e = fab.editorial?.meta?.[lang === 'en' ? 'en' : 'pt']?.description; if (e) return e;
   const n = jigsFab.length;
   const cores = totalCores(jigsFab);
   const pais = nomePais(fab.country, lang);

@@ -24,13 +24,15 @@ MARCA(S) DESTA RODADA (o dono troca este bloco)
 3. VARREDURA COMPLETA, MARCA POR MARCA (a parte mais importante)
 a) Abra o catálogo oficial da marca (página de produtos/lineup, versão japonesa e, se houver, global/EN) e REGISTRE TODOS os produtos, um por um, em escopo_produtos.csv: nome, URL, categoria, decisão (entra / não entra / pendente_tipo) e motivo. Não pule produtos esgotados, descontinuados, de lançamento 2025 e 2026, nem os que só aparecem na loja oficial, em catálogo PDF, em sitemap.xml ou em página antiga arquivada (Wayback Machine).
 b) Compare com cadastro_modelos.csv e classifique cada produto de escopo: JÁ TEMOS (confira os dados), NOVO (não temos) ou DIVERGENTE (temos, mas o registro junta ou divide produtos de forma errada; explique).
-c) Procure também produtos que a marca vende só por varejistas oficiais (loja própria no Rakuten/Yahoo, lojas de pesca da marca) e lançamentos futuros anunciados.
+c) FAMÍLIAS: dê a cada produto de escopo a família (série) a que ele pertence, com o nome que o site oficial usa (ex.: na Major Craft, "Jigpara", "Maki Jig", "First Jig"). Famílias com UM só modelo serão reunidas por nós numa seção "Outros"; marque-as como "serie_unitaria". Indique também a ordem em que o site apresenta as famílias.
+d) Procure também produtos que a marca vende só por varejistas oficiais (loja própria no Rakuten/Yahoo, lojas de pesca da marca) e lançamentos futuros anunciados.
 
 4. O QUE TRAZER POR MODELO (NOVO ou para corrigir o que temos)
 - Nome oficial como está no site, nome em katakana (se houver), tipo (metal_jig, micro_jig, tungstenio, zinco, vib, blade_jig), material, URL oficial, ano de lançamento se aparecer.
 - Descrição e características COPIADAS EM JAPONÊS, sem resumir, mais a frase de conceito do topo.
 - TABELA DE PESOS: para cada peso, comprimento em mm (página, imagem de especificação ou catálogo oficial), preço sem imposto e com imposto, anzóis (tamanho e tipo) quando houver. Se não achar, escreva "não encontrado"; NUNCA invente comprimento.
 - Quais pesos EXISTEM em cada cor (não suponha que toda cor existe em todos os pesos).
+- Para os textos da página da marca: uso indicado pelo fabricante (da margem/shore, de barco ou os dois), peixes-alvo CITADOS pelo fabricante, técnica ou recolhimento indicado e ação do jig, tudo COPIADO do site (em japonês) e só com o que estiver escrito; não deduza.
 - Vídeos oficiais (YouTube) do modelo.
 - JAN por cor e peso (13 dígitos) só se aparecer em fonte oficial; senão "não encontrado".
 
@@ -44,9 +46,11 @@ Hoje temos WebP de até 800 px, às vezes miniaturas. Para CADA cor de CADA mode
 (a) URL da foto atual que o catálogo usa, se você conseguir reconhecê-la (pelo cadastro_cores.csv);
 (b) URL do ARQUIVO ORIGINAL ou da MAIOR versão disponível (muitos sites guardam o original sem o sufixo de tamanho, tipo -300x300, ou em um caminho /uploads/ sem "thumb"/"small"; teste);
 (c) largura x altura que você VIU abrindo a imagem;
-(d) tipo: cor isolada, jig em uso, galeria, tabela de especificação, UV/glow;
+(d) tipo: capa_modelo, capa_familia, cor isolada, jig em uso, galeria, tabela de especificação, UV/glow;
 (e) qual peso o exemplar da foto parece ser, se der para ver;
 (f) se é MELHOR que a nossa (maior, fundo limpo, jig inteiro, sem texto de promoção por cima) e por quê.
+Para CADA MODELO traga também a FOTO DE CAPA: a melhor foto única do jig inteiro (de lado, sem cortar nenhuma ponta), fundo limpo ou neutro, sem texto de promoção, sem preço, sem embalagem, sem marca d'água e, de preferência, com 1000 px ou mais no lado maior. É a foto que vai representar o modelo num cartão pequeno.
+Para CADA FAMÍLIA traga a FOTO DE FAMÍLIA: a foto de capa do modelo mais representativo da família (diga qual modelo e por quê). Vale também para a "família" das séries com um modelo só (as que reuniremos em "Outros"): traga a foto de capa de cada uma. Se um grupo de fotos mostra vários jigs juntos, avise: precisamos de uma foto de UM jig.
 Traga também fotos de galeria, de tamanho e de especificação do modelo. Se um original não existir, diga qual foi a maior versão. NUNCA invente URL. Se tiver Python com rede, valide (status 200, content-type image/*); se não, abra no navegador e escreva "aberta no navegador". O Claude confere por HTTP depois.
 
 7. DADOS DA EMPRESA (uma vez por marca)
@@ -59,12 +63,13 @@ Navegador real primeiro. Uma requisição por vez, com pausa de vários segundos
 Dado que não encontrar: "não encontrado". NÃO invente peso, comprimento, JAN, cor, fabricação ou URL. Marque confiança (alta, média, baixa) em cada linha e diga de onde veio o dado quando não for a página principal do produto. Quando o site e o cadastro atual discordarem, o SITE OFICIAL manda; liste cada diferença em conflitos_com_cadastro.csv.
 
 10. ENTREGA (um ZIP por rodada)
-LEIA_PRIMEIRO.md (por marca: quantos produtos o site tem, quantos já tínhamos, NOVOS, DIVERGENTES, fotos melhores encontradas, o que ficou pendente e por quê), escopo_produtos.csv, modelos.csv, tamanhos.csv, cores.csv, fotos.csv, empresa.csv, videos.csv, conflitos_com_cadastro.csv, descartadas.csv e base_completa.xlsx. Separador ponto e vírgula, UTF-8 com BOM. Uma coluna "marca" em todo CSV.
+LEIA_PRIMEIRO.md (por marca: quantas famílias oficiais e quais têm um modelo só; quantos produtos o site tem, quantos já tínhamos, NOVOS, DIVERGENTES, fotos melhores encontradas, o que ficou pendente e por quê), escopo_produtos.csv, modelos.csv, familias.csv, tamanhos.csv, cores.csv, fotos.csv, empresa.csv, videos.csv, conflitos_com_cadastro.csv, descartadas.csv e base_completa.xlsx. Separador ponto e vírgula, UTF-8 com BOM. Uma coluna "marca" em todo CSV.
 - escopo_produtos.csv: marca; produto; url; categoria; situacao (JÁ TEMOS / NOVO / DIVERGENTE / fora do escopo); decisao (entra / não entra / pendente_tipo); motivo
-- modelos.csv: marca; modelo_oficial; slug_no_jigpedia_se_ja_existe; nome_katakana; tipo; material; url_pagina_oficial; ano_lancamento; conceito_ja; descricao_ja; caracteristicas_ja; tem_lamina; observacoes_pesos_maiores; nivel_confianca; observacoes
+- modelos.csv: marca; modelo_oficial; familia; slug_no_jigpedia_se_ja_existe; nome_katakana; tipo; material; url_pagina_oficial; ano_lancamento; uso_indicado (shore / barco / ambos / não informado); alvos_citados_ja; tecnica_indicada_ja; url_foto_de_capa; conceito_ja; descricao_ja; caracteristicas_ja; tem_lamina; observacoes_pesos_maiores; nivel_confianca; observacoes
+- familias.csv: marca; familia (nome oficial); ordem_no_site; modelos (lista); serie_unitaria (sim / não); descricao_ja (do site, se houver); modelo_da_foto_de_familia; url_foto_de_familia; largura; altura; motivo_da_escolha
 - tamanhos.csv: marca; modelo; peso_g; comprimento_mm; preco_sem_imposto_jpy; preco_com_imposto_jpy; anzol; fonte; nivel_confianca
 - cores.csv: marca; modelo; codigo_completo; nome_ja; nome_en; origem_nome_en (oficial / tradução própria / incerta); pesos_disponiveis; lote_ou_ano; jan_por_peso; ordem_no_site; observacoes
-- fotos.csv: marca; modelo; codigo_cor; url_foto_atual_jigpedia; url_original_ou_maior; largura; altura; tipo_foto; peso_do_exemplar; melhor_que_a_atual (sim / não / igual) ; motivo; status (aberta no navegador / validada por HTTP / não abriu)
+- fotos.csv: marca; modelo; codigo_cor; url_foto_atual_jigpedia; url_original_ou_maior; largura; altura; tipo_foto (capa_modelo / capa_familia / cor / galeria / especificação / uv_glow); peso_do_exemplar; melhor_que_a_atual (sim / não / igual) ; motivo; status (aberta no navegador / validada por HTTP / não abriu)
 - empresa.csv: marca; campo; valor; fonte
 - videos.csv: marca; modelo; titulo; youtube_id_ou_url; fonte
 - conflitos_com_cadastro.csv: marca; modelo; campo; valor_no_cadastro_atual; valor_no_site; observacao

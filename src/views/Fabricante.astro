@@ -117,14 +117,19 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
           })}
         </div>
         <div class="fam-painel" id="fam-painel" hidden>
-          <div><h3 id="fp-t"></h3><p id="fp-p"></p></div>
-          <button type="button" id="fp-x" aria-label={t('Mostrar todos os modelos')}>×</button>
+          <div class="fp-top">
+            <h3 id="fp-t"></h3>
+            <button type="button" id="fp-mais" class="fp-mais" aria-expanded="false" aria-controls="fp-p">{t('Sobre esta família')} <span aria-hidden="true">▾</span></button>
+            <button type="button" id="fp-x" class="fp-x">× {t('Ver todos')}</button>
+          </div>
+          <p id="fp-p" hidden></p>
         </div>
       </section>
     )}
 
     <section class="maker-cat" id="modelos">
       <div class="sec-head"><h2>{famDados.length >= 2 ? t('Todos os jigs') : t('Modelos')}</h2></div>
+      <p class="contagem" id="contagem" aria-live="polite">{t('{n} modelos', { n: jigsFab.length })}</p>
       {lista.length > 0 && famDados.length < 2 && (
         <div class="chips" id="series" style="margin-bottom:16px">
           <button type="button" class="chip on" data-s="">{t('Todas as séries')} <span>{jigsFab.length}</span></button>
@@ -136,7 +141,6 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
           <option value="">{t('Todos os pesos')}</option>
           {faixasUsadas.map(f => <option value={f.id}>{t(f.label)}</option>)}
         </select>
-        <span class="contagem" id="contagem">{t('{n} modelos', { n: jigsFab.length })}</span>
         <button type="button" class="limpar-cat" id="limpar-cat" hidden>{t('Mostrar todos os modelos')}</button>
       </div>
       <div class="grid-jigs" id="lista">
@@ -201,7 +205,12 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
     const painel = document.getElementById('fam-painel');
     if (painel) {
       const art = serie && document.querySelector(`article[data-fam="${CSS.escape(serie)}"]`);
-      if (art) { document.getElementById('fp-t').textContent = art.querySelector('h4').textContent; document.getElementById('fp-p').textContent = art.querySelector('p').textContent; painel.hidden = false; } else painel.hidden = true;
+      if (art) {
+        document.getElementById('fp-t').textContent = art.querySelector('h4').textContent;
+        const fp = document.getElementById('fp-p'); fp.textContent = art.querySelector('p').textContent; fp.hidden = true;
+        document.getElementById('fp-mais').setAttribute('aria-expanded', 'false'); painel.classList.remove('aberto');
+        painel.hidden = false;
+      } else painel.hidden = true;
     }
     let n = 0;
     for (const it of itens) {
@@ -210,11 +219,17 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
       it.hidden = !ok;
       if (ok) n++;
     }
-    contagem.textContent = (n === 1 ? T.um : T.varios).replace('#', String(n));
+    const nomeFam = serie && serie !== '__outros' ? document.querySelector(`.fam[data-s="${CSS.escape(serie)}"] b`)?.textContent : '';
+    contagem.textContent = (nomeFam ? nomeFam + ' · ' : '') + (n === 1 ? T.um : T.varios).replace('#', String(n));
   }
   botoes.forEach(b => b.addEventListener('click', () => { serie = b.dataset.s; aplicar(); }));
   document.querySelectorAll('.fam').forEach(a => a.addEventListener('click', e => { e.preventDefault(); serie = a.dataset.s; aplicar(); }));
   document.getElementById('fp-x')?.addEventListener('click', () => { serie = ''; aplicar(); });
+  document.getElementById('fp-mais')?.addEventListener('click', e => {
+    const b = e.currentTarget, abre = b.getAttribute('aria-expanded') !== 'true';
+    b.setAttribute('aria-expanded', String(abre)); document.getElementById('fp-p').hidden = !abre;
+    document.getElementById('fam-painel').classList.toggle('aberto', abre);
+  });
   peso.addEventListener('change', aplicar);
   document.getElementById('limpar-cat')?.addEventListener('click', () => { serie = ''; aplicar(); });
   aplicar();

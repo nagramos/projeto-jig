@@ -165,8 +165,13 @@ const jsonLd = [
     {(jig.features?.length > 0 || textoDesc || lang === 'en') && (
       <section style="padding-top:0">
         <div class="sec-head"><div><div class="kicker">{t('Do fabricante')} <span class="jp">特徴</span></div><h2>{t('Características')}</h2></div></div>
-        {textoDesc ? <p class="desc-jig">{textoDesc}</p> : (lang === 'en' && <p class="desc-jig">{resumoEn}</p>)}
-        {jig.features?.length > 0 && <ul class="feats">{jig.features.map(f => <li>{f.image && <a href={f.image} target="_blank" rel="noopener" class="feat-img"><img src={f.image} alt={f.title || jig.name} loading="lazy" decoding="async"></a>}{f.title && <strong>{f.title}. </strong>}{(lang === 'en' ? f.en : f.pt) || <span class="jp">{f.ja}</span>}</li>)}</ul>}
+        <div class="carac" id="carac">
+          <div class="carac-corpo">
+            {textoDesc ? <p class="desc-jig">{textoDesc}</p> : (lang === 'en' && <p class="desc-jig">{resumoEn}</p>)}
+            {jig.features?.length > 0 && <ul class="feats">{jig.features.map(f => <li>{f.image && <a href={f.image} target="_blank" rel="noopener" class="feat-img"><img src={f.image} alt={f.title || jig.name} loading="lazy" decoding="async"></a>}{f.title && <strong>{f.title}. </strong>}{(lang === 'en' ? f.en : f.pt) || <span class="jp">{f.ja}</span>}</li>)}</ul>}
+          </div>
+          <button type="button" class="carac-btn" id="carac-btn" aria-expanded="false" aria-controls="carac" data-mais={t('Ler mais')} data-menos={t('Ler menos')} hidden>{t('Ler mais')} <span aria-hidden="true">▾</span></button>
+        </div>
       </section>
     )}
 
@@ -174,6 +179,13 @@ const jsonLd = [
       <section style="padding-top:10px">
         <div class="sec-head"><div><div class="kicker">{t('Do fabricante')} <span class="jp">カラー</span></div><h2>{t('Fotos das cores')}</h2></div></div>
         <div class="galeria">{jig.images.gallery.map((src, i) => <a href={src} target="_blank" rel="noopener"><img src={src} alt={t('{m} {j}: foto {n} de {t}', { m: fab.name, j: jig.name, n: i + 1, t: jig.images.gallery.length })} loading="lazy" decoding="async"></a>)}</div>
+      </section>
+    )}
+
+    {jig.videos?.length > 0 && (
+      <section style="padding-top:0">
+        <div class="sec-head"><div><div class="kicker">{t('Vídeos')} <span class="jp">動画</span></div><h2>{t('Jigs em ação')}</h2></div></div>
+        <div class="videos">{jig.videos.map(v => <div class="video"><iframe src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}`} title={v.title || jig.name} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>)}</div>
       </section>
     )}
 
@@ -205,13 +217,6 @@ const jsonLd = [
             </div>
           </>
         ))}
-      </section>
-    )}
-
-    {jig.videos?.length > 0 && (
-      <section style="padding-top:0">
-        <div class="sec-head"><div><div class="kicker">{t('Vídeos')} <span class="jp">動画</span></div><h2>{t('Jigs em ação')}</h2></div></div>
-        <div class="videos">{jig.videos.map(v => <div class="video"><iframe src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}`} title={v.title || jig.name} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>)}</div>
       </section>
     )}
 
@@ -305,4 +310,25 @@ const jsonLd = [
       document.getElementById('foto').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
   });
+</script>
+
+<script>
+  // Características recolhidas no celular: prévia de 3 linhas e botão "Ler mais". Sem JS o texto aparece inteiro.
+  (function () {
+    const box = document.getElementById('carac'), btn = document.getElementById('carac-btn');
+    if (!box || !btn) return;
+    const mq = window.matchMedia('(max-width: 860px)');
+    function ajusta() {
+      const mobile = mq.matches;
+      box.classList.toggle('js', mobile); btn.hidden = !mobile;
+      if (!mobile) { box.classList.remove('aberto'); btn.setAttribute('aria-expanded', 'false'); }
+    }
+    btn.addEventListener('click', () => {
+      const abre = !box.classList.contains('aberto');
+      box.classList.toggle('aberto', abre); btn.setAttribute('aria-expanded', String(abre));
+      btn.firstChild.textContent = (abre ? btn.dataset.menos : btn.dataset.mais) + ' ';
+      btn.lastElementChild.textContent = abre ? '▴' : '▾';
+    });
+    mq.addEventListener('change', ajusta); ajusta();
+  })();
 </script>

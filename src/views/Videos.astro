@@ -28,6 +28,7 @@ const sub = fab
 const desc = cortar(fab
   ? (en ? `Watch ${videos.length} videos of ${fab.name} metal jigs: official demos, real fishing and underwater footage, linked to each model.` : `Assista a ${videos.length} vídeos de metal jigs ${fab.name}: demonstrações oficiais, pescarias reais e imagens submarinas, ligados a cada modelo.`)
   : (en ? `${videos.length} metal jig videos from ${marcas.length} brands: official demos, real fishing and underwater footage, each linked to its model page.` : `${videos.length} vídeos de metal jig de ${marcas.length} marcas: demonstrações oficiais, pescarias reais e imagens submarinas, cada um ligado à página do modelo.`), 155);
+const descPag = pagina > 1 ? cortar(`${en ? 'Page' : 'Página'} ${pagina} ${en ? 'of' : 'de'} ${totalPag}: ${desc}`, 155) : desc;
 const ld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
   { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
   { '@type': 'ListItem', position: 2, name: nomeH, item: SITE + rota(lang, '/videos/') },
@@ -43,7 +44,7 @@ const cfg = {
 };
 const cartao = r => ({ r, tipo: r.k ? tipoNome(r.k) : '', idioma: r.l && r.l !== lang ? (IDIOMA[r.l] || r.l) : '' });
 ---
-<Base title={titulo} description={desc} ativo="videos" lang={lang} alternates={{ pt: caminho, en: rota('en', caminho) }} jsonLd={ld}>
+<Base title={titulo} description={descPag} ativo="videos" lang={lang} alternates={{ pt: caminho, en: rota('en', caminho) }} jsonLd={ld}>
   <div class="page-head" slot="head">
     <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {fab ? <><a href={rota(lang, '/videos/')}>{nomeH}</a> › {fab.name}</> : nomeH}</div>
     <h1>{h1}</h1>

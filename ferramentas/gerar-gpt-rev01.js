@@ -5,8 +5,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, PUBLIC, RAIZ, lerJson } from './lib/comum.js';
 
-const MARCAS = ['little-jack'];
+const MARCAS = ['little-jack', 'major-craft'];
 const ALVOS = { 'little-jack': ['Metal Adict Type Zero (já temos Metal Adict 05 e Type03)'] };
+const NOTAS = { 'major-craft': 'O site da Major Craft é grande, com muitas páginas e categorias separadas por linha (Jigpara, Jigpara Vertical, Jigpara Micro, Maki Jig, First Jig, Tachijigi Dojo, Crossride e outras), além de catálogo em PDF (há versão em inglês). Abra TODAS as categorias de jig e de lure, as páginas de produtos antigos ou fora de linha e o catálogo em PDF; não pare na primeira categoria. Hoje 26 dos 33 modelos nossos estão sem comprimento: o catálogo em PDF e as tabelas de especificação costumam trazê-los.' };
 
 const md = fs.readFileSync(path.join(RAIZ, 'docs/prompts-gpt/REV-01.md'), 'utf8');
 let prompt = md.match(/```text\n([\s\S]*?)\n```/)[1];
@@ -33,7 +34,7 @@ for (const id of MARCAS) {
   const bloco = `MARCA DESTA RODADA\n- ${m.name} (site oficial cadastrado: ${m.links?.website || '-'}) — ${js.length} modelos no Jigpedia hoje.\n\n` +
     `1. CADASTRO ATUAL DO JIGPEDIA (colado aqui, não há anexos)\nO objetivo é CORRIGIR, COMPLETAR e ACRESCENTAR, não repetir.\n` +
     `Lacunas desta marca: modelos sem NENHUM comprimento: ${semC.join(', ') || 'nenhum'}; sem NENHUM preço: ${semP.join(', ') || 'nenhum'}.\n` +
-    (ALVOS[id] ? `Modelos que sabemos que faltam: ${ALVOS[id].join('; ')}.\n` : '') + `\n${fixos}\n\n` + linhas.join('\n') + '\n\n';
+    (ALVOS[id] ? `Modelos que sabemos que faltam: ${ALVOS[id].join('; ')}.\n` : '') + (NOTAS[id] ? `Atenção com o site desta marca: ${NOTAS[id]}\n` : '') + `\n${fixos}\n\n` + linhas.join('\n') + '\n\n';
   const final = prompt.slice(0, ini) + bloco + prompt.slice(fim);
   const dir = path.join(PUBLIC, 'gpt/rev-01'); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, id + '.txt'), final.replace(/\n10\. ENTREGA/, '\n10. ENTREGA'));

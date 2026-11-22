@@ -27,7 +27,12 @@ const dados = [
 
 // famílias (séries), perguntas frequentes e nota de fonte: tudo montado só com dados do catálogo
 const dataBr = s => (s ? s.split('-').reverse().join('/') : '');
-const famDados = lista.map(s => { const js = jigsFab.filter(j => j.series === s.nome); return { ...s, faixa: faixaTotal(js, lang), cores: totalCores(js) }; });
+// cartões de categoria: séries com 2+ modelos; as de um modelo só (e os jigs sem série) ficam juntas em "Outros". A foto é a do modelo com mais cores da categoria.
+const nomesFam = new Set(lista.filter(s => s.quantidade >= 2).map(s => s.nome));
+const dadosCat = (nome, chave, js) => ({ nome, chave, quantidade: js.length, faixa: faixaTotal(js, lang), cores: totalCores(js), foto: [...js].filter(j => j.images?.main).sort((a, b) => (b.colors?.length || 0) - (a.colors?.length || 0))[0]?.images.main || null });
+const famDados = lista.filter(s => nomesFam.has(s.nome)).map(s => dadosCat(s.nome, s.nome, jigsFab.filter(j => j.series === s.nome)));
+const jigsOutros = jigsFab.filter(j => !nomesFam.has(j.series));
+if (famDados.length >= 2 && jigsOutros.length) famDados.push(dadosCat(t('Outros modelos'), '__outros', jigsOutros));
 const nomeModelo = j => j.name;
 const comPeso = jigsFab.map(j => ({ j, p: pesos(j) })).filter(x => x.p.length);
 const leve = comPeso.length ? comPeso.reduce((a, b) => (Math.min(...b.p) < Math.min(...a.p) ? b : a)) : null;
@@ -38,7 +43,7 @@ const faq = [];
 if (jigsFab.length >= 3) {
   faq.push([t('Quantos jigs da {m} estão na Jigpedia?', { m: fab.name }), t('A Jigpedia tem {k} modelos da {m}, com pesos de {f} e {c} cores cadastradas.', { k: jigsFab.length, m: fab.name, f: faixaTotal(jigsFab, lang), c: cores })]);
   if (leve && pesado && Math.min(...leve.p) !== Math.max(...pesado.p)) faq.push([t('Qual é o jig mais leve e o mais pesado da {m}?', { m: fab.name }), t('O mais leve do catálogo é o {a}, de {pa}; o mais pesado é o {b}, de {pb}.', { a: nomeModelo(leve.j), pa: textoPesos([Math.min(...leve.p)], lang), b: nomeModelo(pesado.j), pb: textoPesos([Math.max(...pesado.p)], lang) })]);
-  if (famDados.length >= 2) faq.push([t('Quais são as séries da {m}?', { m: fab.name }), t('As séries cadastradas são: {l}.', { l: famDados.map(s => `${s.nome} (${s.quantidade})`).join(', ') })]);
+  if (famDados.filter(s => s.chave !== '__outros').length >= 2) faq.push([t('Quais são as séries da {m}?', { m: fab.name }), t('As séries cadastradas são: {l}.', { l: famDados.filter(s => s.chave !== '__outros').map(s => `${s.nome} (${s.quantidade})`).join(', ') })]);
   if ((maisCores?.colors?.length || 0) > 1) faq.push([t('Qual modelo da {m} tem mais cores?', { m: fab.name }), t('O {a}, com {c} cores cadastradas.', { a: maisCores.name, c: maisCores.colors.length })]);
   if (foraLinha > 0) faq.push([t('A {m} tem jigs fora de linha?', { m: fab.name }), t('{k} dos {n} modelos estão marcados como fora de linha pelo fabricante.', { k: foraLinha, n: jigsFab.length })]);
   if (fab.links?.website) faq.push([t('Onde está o catálogo oficial da {m}?', { m: fab.name }), t('No site oficial do fabricante: {u}. A Jigpedia é um projeto informativo e não vende produtos.', { u: fab.links.website })]);
@@ -108,10 +113,13 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
         <div class="sec-head"><div><div class="kicker">{t('A linha')} <span class="jp">シリーズ</span></div><h2 id="familias-t">{t('Famílias de {m}', { m: fab.name })}</h2></div></div>
         <div class="fam-grade">
           {famDados.map(s => (
-            <a class="fam" href={`?serie=${encodeURIComponent(s.nome)}#modelos`} data-s={s.nome}>
-              <b>{s.nome}</b>
-              <span>{s.quantidade === 1 ? t('{n} modelo', { n: s.quantidade }) : t('{n} modelos', { n: s.quantidade })}</span>
-              <small>{[s.faixa, s.cores ? t('{n} cores', { n: s.cores }) : ''].filter(Boolean).join(' · ')}</small>
+            <a class="fam" href={`?serie=${encodeURIComponent(s.chave)}#modelos`} data-s={s.chave}>
+              <span class="fam-img">{s.foto ? <img src={s.foto} alt={`${fab.name} ${s.nome}`} loading="lazy" decoding="async"> : null}</span>
+              <span class="fam-txt">
+                <b>{s.nome}</b>
+                <span>{s.quantidade === 1 ? t('{n} modelo', { n: s.quantidade }) : t('{n} modelos', { n: s.quantidade })}</span>
+                <small>{[s.faixa, s.cores ? t('{n} cores', { n: s.cores }) : ''].filter(Boolean).join(' · ')}</small>
+              </span>
             </a>
           ))}
         </div>
@@ -120,7 +128,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
 
     <section class="maker-cat" id="modelos">
       <div class="sec-head"><div><div class="kicker">{t('Catálogo')} <span class="jp">ラインナップ</span></div><h2>{t('Modelos')}</h2></div></div>
-      {lista.length > 0 && (
+      {lista.length > 0 && famDados.length < 2 && (
         <div class="chips" id="series" style="margin-bottom:16px">
           <button type="button" class="chip on" data-s="">{t('Todas as séries')} <span>{jigsFab.length}</span></button>
           {lista.map(s => <button type="button" class="chip" data-s={s.nome}>{s.nome} <span>{s.quantidade}</span></button>)}
@@ -132,9 +140,10 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
           {faixasUsadas.map(f => <option value={f.id}>{t(f.label)}</option>)}
         </select>
         <span class="contagem" id="contagem">{t('{n} modelos', { n: jigsFab.length })}</span>
+        <button type="button" class="limpar-cat" id="limpar-cat" hidden>{t('Mostrar todos os modelos')}</button>
       </div>
       <div class="grid-jigs" id="lista">
-        {jigsFab.map(j => <div class="item" data-serie={j.series || ''}><JigCard jig={j} comFabricante={!!fab.jigsGrupo} etiqueta lang={lang} /></div>)}
+        {jigsFab.map(j => <div class="item" data-serie={j.series || ''} data-outros={nomesFam.has(j.series) ? '0' : '1'}><JigCard jig={j} comFabricante={!!fab.jigsGrupo} etiqueta lang={lang} /></div>)}
       </div>
     </section>
 
@@ -164,10 +173,12 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
   let serie = new URLSearchParams(location.search).get('serie') || '';
   function aplicar() {
     botoes.forEach(b => b.classList.toggle('on', b.dataset.s === serie));
+    document.querySelectorAll('.fam').forEach(a => a.classList.toggle('on', a.dataset.s === serie));
+    const lc = document.getElementById('limpar-cat'); if (lc) lc.hidden = !serie;
     let n = 0;
     for (const it of itens) {
       const card = it.firstElementChild;
-      const ok = (!serie || it.dataset.serie === serie) && (!peso.value || card.dataset.faixas.split(' ').includes(peso.value));
+      const ok = (!serie || (serie === '__outros' ? it.dataset.outros === '1' : it.dataset.serie === serie)) && (!peso.value || card.dataset.faixas.split(' ').includes(peso.value));
       it.hidden = !ok;
       if (ok) n++;
     }
@@ -176,6 +187,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
   botoes.forEach(b => b.addEventListener('click', () => { serie = b.dataset.s; aplicar(); }));
   document.querySelectorAll('.fam').forEach(a => a.addEventListener('click', e => { e.preventDefault(); serie = a.dataset.s; aplicar(); document.getElementById('modelos').scrollIntoView({ behavior: 'smooth' }); }));
   peso.addEventListener('change', aplicar);
+  document.getElementById('limpar-cat')?.addEventListener('click', () => { serie = ''; aplicar(); });
   aplicar();
 </script>
 

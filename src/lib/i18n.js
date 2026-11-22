@@ -11,6 +11,7 @@ export const OUTRO = { pt: 'en', en: 'pt' };
 export const rota = (lang, caminho) => (lang === 'en' && caminho.startsWith('/') && !caminho.startsWith('//') ? '/en' + caminho : caminho);
 
 const EN = {
+  'Outros modelos': 'Other models', 'Mostrar todos os modelos': 'Show all models',
   // página de marca enciclopédica
   'Quantos jigs da {m} estão na Jigpedia?': 'How many {m} jigs are on Jigpedia?',
   'A Jigpedia tem {k} modelos da {m}, com pesos de {f} e {c} cores cadastradas.': 'Jigpedia lists {k} {m} models, with weights of {f} and {c} colors.',

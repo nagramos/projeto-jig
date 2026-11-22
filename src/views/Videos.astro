@@ -1,0 +1,94 @@
+---
+import Base from '../layouts/Base.astro';
+import { videosCatalogo, urlJig, urlFab } from '../lib/dados.js';
+import { tr, rota, SITE } from '../lib/i18n.js';
+import { cortar } from '../lib/seo.js';
+// Página Vídeos de Metal Jig: hub (todas as marcas) ou página de uma marca (prop "fab").
+const { lang = 'pt', fab = null } = Astro.props;
+const t = tr(lang), en = lang === 'en';
+const todos = videosCatalogo();
+const porMarca = Object.groupBy(todos, v => v.fab?.id || '');
+const marcas = Object.values(porMarca).map(l => ({ fab: l[0].fab, n: l.length })).filter(m => m.fab).sort((a, b) => a.fab.name.localeCompare(b.fab.name));
+const videos = fab ? todos.filter(v => v.fab?.id === fab.id) : todos;
+const norm = s => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const IDIOMA = { ja: '日本語', en: 'English', pt: 'Português', tr: 'Türkçe', ko: '한국어' };
+const caminho = fab ? `/videos/${fab.id}/` : '/videos/';
+const titulo = fab ? (en ? `${fab.name} videos: metal jigs by model` : `Vídeos ${fab.name}: metal jigs por modelo`) : (en ? 'Metal jig videos by brand and model' : 'Vídeos de metal jig por fabricante e modelo');
+const h1 = fab ? (en ? `${fab.name} videos` : `Vídeos ${fab.name}`) : (en ? 'Metal Jig Videos' : 'Vídeos de Metal Jig');
+const sub = fab
+  ? (en ? `${videos.length} videos of ${fab.name} metal jigs, by model.` : `${videos.length} ${videos.length === 1 ? 'vídeo' : 'vídeos'} de metal jigs ${fab.name}, por modelo.`)
+  : (en ? `By brand and model. ${videos.length} videos from ${marcas.length} brands.` : `Por fabricante e modelo. ${videos.length} vídeos de ${marcas.length} marcas.`);
+const desc = cortar(fab
+  ? (en ? `Watch ${videos.length} videos of ${fab.name} metal jigs: official demos, real fishing and underwater footage, linked to each model.` : `Assista a ${videos.length} vídeos de metal jigs ${fab.name}: demonstrações oficiais, pescarias reais e imagens submarinas, ligados a cada modelo.`)
+  : (en ? `${videos.length} metal jig videos from ${marcas.length} brands: official demos, real fishing and underwater footage, each linked to its model page.` : `${videos.length} vídeos de metal jig de ${marcas.length} marcas: demonstrações oficiais, pescarias reais e imagens submarinas, cada um ligado à página do modelo.`), 155);
+const ld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
+  { '@type': 'ListItem', position: 2, name: en ? 'Metal Jig Videos' : 'Vídeos de Metal Jig', item: SITE + rota(lang, '/videos/') },
+  ...(fab ? [{ '@type': 'ListItem', position: 3, name: fab.name, item: SITE + rota(lang, caminho) }] : []) ] }];
+const busca = v => norm([v.title, v.channel, v.fab?.name, ...v.jigs.map(j => j.name)].join(' '));
+---
+<Base title={titulo} description={desc} ativo="videos" lang={lang} alternates={{ pt: caminho, en: rota('en', caminho) }} jsonLd={ld}>
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {fab ? <><a href={rota(lang, '/videos/')}>{en ? 'Metal Jig Videos' : 'Vídeos de Metal Jig'}</a> › {fab.name}</> : (en ? 'Metal Jig Videos' : 'Vídeos de Metal Jig')}</div>
+    <h1>{h1}</h1>
+    <p>{sub}</p>
+  </div>
+  <main class="wrap">
+    <div class="vbusca">
+      <label class="art-busca"><span class="sr-only">{t('Buscar vídeo')}</span>
+        <input type="search" id="vq" placeholder={t('Buscar por modelo, marca ou título')} autocomplete="off" enterkeyhint="search"></label>
+      <span class="contagem" id="vcont" aria-live="polite"></span>
+    </div>
+    {!fab && (
+      <nav class="chips vmarcas" aria-label={en ? 'Brands' : 'Marcas'}>
+        {marcas.map(m => <a class="chip" href={rota(lang, `/videos/${m.fab.id}/`)}>{m.fab.name}<span>{m.n}</span></a>)}
+      </nav>
+    )}
+    {fab && (
+      <p class="vvoltar"><a href={rota(lang, '/videos/')}>← {en ? 'All brands' : 'Todas as marcas'}</a> · <a href={urlFab(fab, lang)}>{en ? `All ${fab.name} jigs` : `Todos os jigs ${fab.name}`}</a></p>
+    )}
+    <div class="vgrid" id="vgrid">
+      {videos.map(v => (
+        <article class="vcard" data-q={busca(v)} hidden>
+          <div class="video"><button class="facade" type="button" data-id={v.id} data-t={v.title || v.jigs[0].name} aria-label={t('Assistir {j}', { j: v.title || v.jigs[0].name })}>
+            <img src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button></div>
+          <h2 class="vt">{v.title || v.jigs[0].name}</h2>
+          {v.channel && <p class="vc">{t('Canal')}: {v.channel}{v.lang && v.lang !== lang ? ` · ${IDIOMA[v.lang] || v.lang}` : ''}</p>}
+          <p class="vj">
+            {v.jigs.slice(0, 3).map(j => <a href={urlJig(j, lang)}>{j.name}</a>)}
+            {v.jigs.length > 3 && <span>+{v.jigs.length - 3}</span>}
+            {!fab && v.fab && <a class="vf" href={rota(lang, `/videos/${v.fab.id}/`)}>{v.fab.name}</a>}
+          </p>
+        </article>
+      ))}
+    </div>
+    <p class="vvazio" id="vvazio" hidden>{t('Nenhum vídeo encontrado. Tente outro modelo ou marca.')}</p>
+    <button class="vmais" id="vmais" type="button">{t('Mostrar mais vídeos')}</button>
+  </main>
+</Base>
+
+<script type="application/json" id="i18n-vid" set:html={JSON.stringify({ um: t('{n} vídeo', { n: '#' }), varios: t('{n} vídeos', { n: '#' }) })}></script>
+<script>
+  const T = JSON.parse(document.getElementById('i18n-vid').textContent);
+  const POR_PAGINA = 24;
+  const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  const cards = [...document.querySelectorAll('.vcard')];
+  const mais = document.getElementById('vmais'), q = document.getElementById('vq'), cont = document.getElementById('vcont'), vazio = document.getElementById('vvazio');
+  let mostrados = POR_PAGINA;
+  q.value = new URLSearchParams(location.search).get('q') || '';
+  function atualizar() {
+    const termos = norm(q.value).split(/\s+/).filter(Boolean);
+    const alvo = cards.filter(c => termos.every(x => c.dataset.q.includes(x)));
+    cards.forEach(c => (c.hidden = true));
+    alvo.slice(0, mostrados).forEach(c => (c.hidden = false));
+    mais.hidden = alvo.length <= mostrados; vazio.hidden = alvo.length > 0;
+    cont.textContent = (alvo.length === 1 ? T.um : T.varios).replace('#', String(alvo.length));
+  }
+  q.addEventListener('input', () => { mostrados = POR_PAGINA; atualizar(); });
+  mais.addEventListener('click', () => { mostrados += POR_PAGINA; atualizar(); });
+  document.getElementById('vgrid').addEventListener('click', e => {
+    const f = e.target.closest('.facade'); if (!f) return;
+    f.parentElement.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.dataset.id}?autoplay=1&rel=0" title="${(f.dataset.t || '').replace(/"/g, '&quot;')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  });
+  atualizar();
+</script>

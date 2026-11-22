@@ -114,7 +114,7 @@ section{padding:60px 0}
 .jig-photo{background:#fff;border:1px solid var(--line);border-radius:16px;aspect-ratio:5/3;display:grid;place-items:center;padding:24px;position:sticky;top:16px}
 .jig-photo img{max-height:100%;object-fit:contain}
 .jig-photo.vazio{background:#fff var(--jig-vazio) center/40% no-repeat}
-.jig-photo .legenda{position:absolute;left:68px;bottom:22px;font-size:12px;color:var(--muted)}
+.jig-photo .legenda{position:absolute;left:16px;bottom:12px;font-size:12px;color:var(--muted)}
 .jig-info .maker-tile{display:inline-grid;place-items:center;width:110px;height:64px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:6px}
 .jig-info .maker-tile img{max-width:92%;max-height:46px;object-fit:contain}
 .jig-info h1{margin:18px 0 2px;font-size:44px;line-height:1.05;letter-spacing:0}
@@ -1182,8 +1182,10 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .fav svg{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round;transition:transform .15s,fill .15s,stroke .15s}
 .fav[aria-pressed="true"] svg{fill:var(--shu);stroke:var(--shu)}
 .fav:active svg{transform:scale(.88)}
-.fav-icone{position:absolute;bottom:12px;left:12px;z-index:2;width:var(--alvo);height:var(--alvo);border-radius:50%;background:rgba(255,255,255,.92);border:1px solid var(--line);box-shadow:0 2px 8px rgba(15,31,61,.12);padding:0}
-.fav-icone:hover{border-color:var(--shu)}
+/* só o coração, sem círculo; a área de toque continua com 44 px */
+.fav-icone{position:absolute;bottom:8px;right:8px;z-index:2;width:var(--alvo);height:var(--alvo);background:none;border:0;padding:0}
+.fav-icone svg{width:26px;height:26px;filter:drop-shadow(0 1px 2px rgba(15,31,61,.18))}
+.fav-icone:hover svg{stroke:var(--shu)}
 .fav-botao{background:transparent;border:1px solid var(--line);border-radius:999px;padding:0 18px;min-height:var(--alvo);font-size:15px;font-weight:600}
 .fav-botao:hover{border-color:var(--shu)}
 .fav-botao[aria-pressed="true"]{border-color:var(--shu);background:var(--shu-soft);color:var(--shu)}

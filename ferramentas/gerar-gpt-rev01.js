@@ -5,9 +5,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, PUBLIC, RAIZ, lerJson } from './lib/comum.js';
 
-const MARCAS = ['little-jack', 'major-craft'];
-const ALVOS = { 'little-jack': ['Metal Adict Type Zero (já temos Metal Adict 05 e Type03)'] };
-const NOTAS = { 'major-craft': 'O site da Major Craft é grande, com muitas páginas e categorias separadas por linha (Jigpara, Jigpara Vertical, Jigpara Micro, Maki Jig, First Jig, Tachijigi Dojo, Crossride e outras), além de catálogo em PDF (há versão em inglês). Abra TODAS as categorias de jig e de lure, as páginas de produtos antigos ou fora de linha e o catálogo em PDF; não pare na primeira categoria. Hoje 26 dos 33 modelos nossos estão sem comprimento: o catálogo em PDF e as tabelas de especificação costumam trazê-los.' };
+const MARCAS = ['little-jack', 'major-craft', 'shimano'];
+const ALVOS = { 'little-jack': ['Metal Adict Type Zero (já temos Metal Adict 05 e Type03)'], shimano: ['Soare Metal Shot TG'] };
+const NOTAS = { shimano: 'A Shimano tem site japonês (fish.shimano.com/ja-JP) e sites globais/regionais com nomes e fotos às vezes diferentes: confira os dois. Varra todas as linhas de jig e de lure (de margem e de barco) e os lançamentos 2025 e 2026. Já decidimos que Wind Lip (jig minnow) e Trident (sinking pencil) estão FORA do escopo; não os reabra. Procure especialmente variantes (por exemplo versões Shot, TG/tungstênio e Spanish Mackerel) que possam estar juntas num registro nosso ou faltando.', 'major-craft': 'O site da Major Craft é grande, com muitas páginas e categorias separadas por linha (Jigpara, Jigpara Vertical, Jigpara Micro, Maki Jig, First Jig, Tachijigi Dojo, Crossride e outras), além de catálogo em PDF (há versão em inglês). Abra TODAS as categorias de jig e de lure, as páginas de produtos antigos ou fora de linha e o catálogo em PDF; não pare na primeira categoria. Hoje 26 dos 33 modelos nossos estão sem comprimento: o catálogo em PDF e as tabelas de especificação costumam trazê-los.' };
 
 const md = fs.readFileSync(path.join(RAIZ, 'docs/prompts-gpt/REV-01.md'), 'utf8');
 let prompt = md.match(/```text\n([\s\S]*?)\n```/)[1];

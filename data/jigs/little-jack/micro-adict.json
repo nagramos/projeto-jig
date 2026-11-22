@@ -6,136 +6,155 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 1.5,
-      "lengthMm": null,
+      "lengthMm": 22.5,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 600
     },
     {
       "weightG": 2,
-      "lengthMm": null,
+      "lengthMm": 25,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 630
     }
   ],
   "variants": [],
   "colors": [
     {
-      "code": "1",
+      "code": "01",
       "nameJa": "イワシ",
       "name": "Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         1.5,
         2
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict/001.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_1-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_1-250x250.jpg",
+      "jan": [
+        "4589924904640",
+        "4589924904718"
+      ]
     },
     {
-      "code": "2",
+      "code": "02",
       "nameJa": "フラッシュベイト",
       "name": "Flash Bait",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         1.5,
         2
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict/002.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_2-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_2-250x250.jpg",
+      "jan": [
+        "4589924904657",
+        "4589924904725"
+      ]
     },
     {
-      "code": "3",
+      "code": "03",
       "nameJa": "ブルー・ピンク",
       "name": "Blue ・Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         1.5,
         2
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict/003.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_3-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_3-250x250.jpg",
+      "jan": [
+        "4589924904664",
+        "4589924904732"
+      ]
     },
     {
-      "code": "4",
+      "code": "04",
       "nameJa": "ピンクイワシ",
       "name": "Pink Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         1.5,
         2
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict/004.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_4-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_4-250x250.jpg",
+      "jan": [
+        "4589924904671",
+        "4589924904749"
+      ]
     },
     {
-      "code": "5",
+      "code": "05",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         1.5,
         2
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict/005.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_5-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_5-250x250.jpg",
+      "jan": [
+        "4589924904688",
+        "4589924904756"
+      ]
     },
     {
-      "code": "6",
+      "code": "06",
       "nameJa": "グロウピンクヘッドケイムラサーベル",
       "name": "グロウPink Head Keimura (UV) サーベル",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         1.5,
         2
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict/006.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_6-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_6-250x250.jpg",
+      "jan": [
+        "4589924904695",
+        "4589924904763"
+      ]
     },
     {
-      "code": "7",
+      "code": "07",
       "nameJa": "グロウピンク",
       "name": "グロウPink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         1.5,
         2
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict/007.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_7-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/Micro_Adict_1.5g_7-250x250.jpg",
+      "jan": [
+        "4589924904701",
+        "4589924904770"
+      ]
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "もはやエサやサビキ\n驚愕の指のひらサイズでリアルフォルム。更にはキビキビアクションする最小級メタルジグがマイクロアディクトです。魚の群れに遭遇するとボトムまで落ちる事無く、バイトが連発。まさにサビキやエサと同類のメタルジグです。その軽さ、小ささに加え、ティンセルフックを標準採用し抜群の吸い込みを実現。連結を打ち抜きリングにする事で絡みも軽減しています。\n#01 イワシ\n#02 フラッシュベイト\n#03 ブルー・ピンク\n#04 ピンクイワシ\n#05 レッドゴールド\n#06 グロウピンクヘッドケイムラサーベル\n#07 グロウピンク",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/little-jack/micro-adict/001.webp",
     "gallery": []
@@ -149,21 +168,14 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-06",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "import-20261102-little-jack-8efd925114"
-    ],
-    "reader": "little-jack",
-    "url": "https://www.little-jack-lure.com/?page_id=3066",
-    "fetchedAt": "2026-11-06",
-    "reviewedAt": "2026-11-06"
-  },
   "discontinued": false,
-  "features": [],
-  "description": {
-    "ja": "驚愕の指のひらサイズでリアルフォルム。更にはキビキビアクションする最小級メタルジグがマイクロアディクトです。魚の群れに遭遇するとボトムまで落ちる事無く、バイトが連発。まさにサビキやエサと同類のメタルジグです。その軽さ、小ささに加え、ティンセルフックを標準採用し抜群の吸い込みを実現。連結を打ち抜きリングにする事で絡みも軽減しています。",
-    "pt": ""
+  "addedAt": "2026-11-06",
+  "addedTs": "2026-11-22T11:33:34.683Z",
+  "source": {
+    "reader": "novos/little-jack-revisao",
+    "url": "https://www.little-jack-lure.com/?page_id=3066",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, comprimentos, preços (sem imposto), cores, JAN e fotos copiados da página oficial."
   }
 }

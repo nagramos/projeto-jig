@@ -6,7 +6,7 @@
   "nameJa": "ジグパラ サーフ",
   "series": "Jigpara",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 28,
@@ -34,8 +34,7 @@
       "nameJa": "イワシ",
       "name": "Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         28,
@@ -43,15 +42,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-surf/001.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-01.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-01.png",
+      "jan": []
     },
     {
       "code": "03",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         28,
@@ -59,15 +58,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-surf/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-03.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-03.png",
+      "jan": []
     },
     {
       "code": "04",
       "nameJa": "ブルーピンク",
       "name": "Blue Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         28,
@@ -75,15 +74,17 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-surf/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-04.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-04.png",
+      "jan": []
     },
     {
       "code": "09",
       "nameJa": "フルピンク腹グロー（夜光）",
-      "name": "フルPink Belly-Glow （Glow ）",
+      "name": "Full Pink Belly-Glow （Glow ）",
       "nameReviewed": false,
-      "family": "glow",
-      "familyJa": "グロー系",
+      "tags": [
+        "グロー系"
+      ],
       "isNew": false,
       "weightsG": [
         28,
@@ -91,15 +92,17 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-surf/009.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-09.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-09.png",
+      "jan": []
     },
     {
       "code": "10",
       "nameJa": "マットピンク（夜光）",
       "name": "Matte Pink （Glow ）",
       "nameReviewed": false,
-      "family": "glow",
-      "familyJa": "グロー系",
+      "tags": [
+        "グロー系"
+      ],
       "isNew": false,
       "weightsG": [
         28,
@@ -107,15 +110,17 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-surf/010.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-10.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-10.png",
+      "jan": []
     },
     {
       "code": "11",
       "nameJa": "マットチャート（夜光）",
       "name": "Matte Chartreuse （Glow ）",
       "nameReviewed": false,
-      "family": "glow",
-      "familyJa": "グロー系",
+      "tags": [
+        "グロー系"
+      ],
       "isNew": false,
       "weightsG": [
         28,
@@ -123,15 +128,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-surf/011.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-11.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-11.png",
+      "jan": []
     },
     {
       "code": "50",
       "nameJa": "ヒラメゴールド",
-      "name": "ヒラメGold",
+      "name": "ヒGlitter Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         28,
@@ -139,15 +144,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-surf/050.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-50.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-50.png",
+      "jan": []
     },
     {
       "code": "51",
       "nameJa": "ブルーキャンディ",
       "name": "Blue Candy",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         28,
@@ -155,15 +160,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-surf/051.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-51.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-51.png",
+      "jan": []
     },
     {
       "code": "52",
       "nameJa": "ピンクキャンディ",
       "name": "Pink Candy",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         28,
@@ -171,15 +176,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-surf/052.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-52.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jpsurf-52.png",
+      "jan": []
     },
     {
       "code": "120",
       "nameJa": "ピンクヘッド ゴールド（ケイムラ）",
-      "name": "Pink ヘッド Gold （Keimura (UV) ）",
+      "name": "Pink Head Gold （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         28,
@@ -187,15 +192,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-surf/120.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jp-surf-120-nohook.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jp-surf-120-nohook.png",
+      "jan": []
     },
     {
       "code": "121",
       "nameJa": "背黒イワシ（ケイムラ）",
       "name": "背Black Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         28,
@@ -203,15 +208,15 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-surf/121.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jp-surf-121-nohook.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jp-surf-121-nohook.png",
+      "jan": []
     },
     {
       "code": "122",
       "nameJa": "キス（ケイムラ）",
       "name": "キス（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         28,
@@ -219,48 +224,39 @@
         40
       ],
       "image": "/images/jigs/major-craft/jigpara-surf/122.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jp-surf-122-nohook.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/jp-surf-122-nohook.png",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "リトリーブでしっかりとアピールできる細かなS字＆テールアクション\nフラットフィッシュがターゲット\nぶっ飛びミノーライク・メタルジグ\nミノーやジグヘッド系ルアーでは届かない沖のブレイクや潮目をダイレクトに狙うにはメタルジグが圧倒的に優位。ジグパラサーフはサーフゲームにおいて重要な飛距離重視のリア重心のボディーを採用。浮き上がりを抑えたスリムなボディ形状にアピール力抜群のブレードを装着しているので、スローリトリーブにも対応します。\nマゴチ、ヒラメ等のフラットフィッシュを狙って、サーフエリアでカッ飛ばしたい。でもメタルジグよりミノーライクなナチュラルスイムアクションが欲しい・・・そんな時にこそ大活躍の「JIGPARA SURF」。ただ巻きスイムアクションに磨きをかけた、浅場でも丹念に探ることができるミノー風味メタルジグで離岸流を直撃して下さい！\n抜群のフッキング率\n下からのバイトを確実に獲るべく、トレブルフック2本の本格仕様。十分な太軸かつ先端が非常に鋭いフックを採用しており、大型ヒラメのバイトにも対応。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/jigpara-surf/001.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/jigpara-surf/g01.webp",
+      "/images/jigs/major-craft/jigpara-surf/g02.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/jrsurf/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "https://www.majorcraft.co.jp/wp-content/uploads/2026/09/JPSURF20260916.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-300d08166db3"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/jrsurf/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "マゴチ、ヒラメ等のフラットフィッシュを狙って、サーフエリアでカッ飛ばしたい。でもメタルジグよりミノーライクなナチュラルスイムアクションが欲しい・・・そんな時にこそ大活躍の「JIGPARA SURF」。ただ巻きスイムアクションに磨きをかけた、浅場でも丹念に探ることができるミノー風味メタルジグで離岸流を直撃して下さい！",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/jigpara-surf/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JP-SURF-4-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/jigpara-surf/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/09/JP-SURF-2-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:09:29.923Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/jrsurf/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN não importados (PDF oficial com formato que não deu para ler com segurança). Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

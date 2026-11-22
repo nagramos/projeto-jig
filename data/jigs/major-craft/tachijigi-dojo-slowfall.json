@@ -6,7 +6,7 @@
   "nameJa": "タチジギ道場 スローフォールタイプ",
   "series": "Tachijigi Dojo",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 80,
@@ -52,8 +52,7 @@
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -64,15 +63,15 @@
         210
       ],
       "image": "/images/jigs/major-craft/tachijigi-dojo-slowfall/001.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl1.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl1.png",
+      "jan": []
     },
     {
       "code": "02",
       "nameJa": "ゼブラピンク",
       "name": "Zebra Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -83,15 +82,15 @@
         210
       ],
       "image": "/images/jigs/major-craft/tachijigi-dojo-slowfall/002.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl2.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl2.png",
+      "jan": []
     },
     {
       "code": "03",
       "nameJa": "ゼブラパープル",
       "name": "Zebra Purple",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -102,15 +101,15 @@
         210
       ],
       "image": "/images/jigs/major-craft/tachijigi-dojo-slowfall/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl3.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl3.png",
+      "jan": []
     },
     {
       "code": "04",
       "nameJa": "ゼブラレッドゴールド",
       "name": "Zebra Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -121,15 +120,15 @@
         210
       ],
       "image": "/images/jigs/major-craft/tachijigi-dojo-slowfall/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl4.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl4.png",
+      "jan": []
     },
     {
       "code": "05",
       "nameJa": "パープル",
       "name": "Purple",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -140,15 +139,15 @@
         210
       ],
       "image": "/images/jigs/major-craft/tachijigi-dojo-slowfall/005.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl5.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl5.png",
+      "jan": []
     },
     {
       "code": "06",
       "nameJa": "シルバー",
       "name": "Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -159,15 +158,15 @@
         210
       ],
       "image": "/images/jigs/major-craft/tachijigi-dojo-slowfall/006.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl6.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl6.png",
+      "jan": []
     },
     {
       "code": "07",
       "nameJa": "ピンク",
       "name": "Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -178,15 +177,15 @@
         210
       ],
       "image": "/images/jigs/major-craft/tachijigi-dojo-slowfall/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl7.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl7.png",
+      "jan": []
     },
     {
       "code": "08",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -197,56 +196,39 @@
         210
       ],
       "image": "/images/jigs/major-craft/tachijigi-dojo-slowfall/008.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl8.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-sl8.png",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "フォールで狙う「スローフォールタイプ」\n楽なシャクリで自動的にアクション。タチウオジギング専用設計。食い渋ったらスローフォール。しっかり魅せて、ドラゴンをゲット！\n後部を滑らかにした独自の低重心形状により水の抵抗を逃し、素早く安定したフォール姿勢で沈みます。刺さり重視の日本製針「タチジギ道場 4本針」「タチジギ道場 アシストフック」採用。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/tachijigi-dojo-slowfall/001.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/tachijigi-dojo-slowfall/g01.webp",
+      "/images/jigs/major-craft/tachijigi-dojo-slowfall/g02.webp"
+    ]
   },
-  "videos": [
-    {
-      "provider": "youtube",
-      "youtubeId": "mHMOJgWfSAE",
-      "title": "",
-      "scope": "model",
-      "lang": "ja"
-    }
-  ],
+  "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/tjd_slow-2/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/TJD-SLOW.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-d28834b450fd"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/tjd_slow-2/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/tachijigi-dojo-slowfall/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-3-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/tachijigi-dojo-slowfall/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2025/05/tachijigi-dojyo-4-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:11:59.316Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/tjd_slow-2/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN não importados (PDF oficial com formato que não deu para ler com segurança). Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

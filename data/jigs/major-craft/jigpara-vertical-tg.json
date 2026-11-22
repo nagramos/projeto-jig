@@ -6,7 +6,7 @@
   "nameJa": "ジグパラ バーチカル タングステン",
   "series": "Jigpara",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 40,
@@ -58,8 +58,7 @@
       "nameJa": "ピンク",
       "name": "Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         40,
@@ -71,15 +70,15 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/002.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_02.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_02.png",
+      "jan": []
     },
     {
       "code": "03",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         40,
@@ -91,15 +90,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_03.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_03.png",
+      "jan": []
     },
     {
       "code": "04",
       "nameJa": "ブルーピンク(UV)",
       "name": "Blue Pink (UV)",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "東京湾タチウオカラー",
+      "tags": [
+        "東京湾タチウオカラー"
+      ],
       "isNew": false,
       "weightsG": [
         40,
@@ -111,15 +112,15 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG80g_4bluepink.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG80g_4bluepink.png",
+      "jan": []
     },
     {
       "code": "07",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         40,
@@ -131,15 +132,15 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_07.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_07.png",
+      "jan": []
     },
     {
       "code": "08",
       "nameJa": "シルバー",
       "name": "Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         40,
@@ -151,15 +152,15 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/008.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_08.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_08.png",
+      "jan": []
     },
     {
       "code": "11",
       "nameJa": "グリーンゴールド",
       "name": "Green Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         40,
@@ -171,15 +172,15 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/011.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_11.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_11.png",
+      "jan": []
     },
     {
       "code": "15",
       "nameJa": "ケイムラ イワシ",
       "name": "Keimura (UV) Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         40,
@@ -191,15 +192,15 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/015.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_15.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_15.png",
+      "jan": []
     },
     {
       "code": "16",
       "nameJa": "ケイムラ カタクチ",
       "name": "Keimura (UV) Anchovy",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         40,
@@ -211,15 +212,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/016.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_16.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_16.png",
+      "jan": []
     },
     {
       "code": "42",
       "nameJa": "ピンクパープル",
       "name": "Pink Purple",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "東京湾タチウオカラー",
+      "tags": [
+        "東京湾タチウオカラー"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -229,15 +232,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/042.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG150g_42pinkpurple.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG150g_42pinkpurple.png",
+      "jan": []
     },
     {
       "code": "57",
       "nameJa": "グローヘッド",
-      "name": "Glow ヘッド",
+      "name": "Glow Head",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "東京湾タチウオカラー",
+      "tags": [
+        "東京湾タチウオカラー"
+      ],
       "isNew": false,
       "weightsG": [
         40,
@@ -249,15 +254,15 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/057.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG150g_57glowhead.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG150g_57glowhead.png",
+      "jan": []
     },
     {
       "code": "77",
       "nameJa": "ゼブラレッドゴールド",
       "name": "Zebra Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         40,
@@ -269,15 +274,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/077.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_77.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG80_77.png",
+      "jan": []
     },
     {
       "code": "81",
       "nameJa": "ライブ金イワシ(UV)",
       "name": "Live Gold Sardine (UV)",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         40,
@@ -289,15 +296,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/081.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG80g_81live-kiniwashi.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG80g_81live-kiniwashi.png",
+      "jan": []
     },
     {
       "code": "83",
       "nameJa": "ライブ金アジ(UV)",
       "name": "Live Gold Horse Mackerel(UV)",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         40,
@@ -309,15 +318,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/083.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG80g_83live-kinaji-UV.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG80g_83live-kinaji-UV.png",
+      "jan": []
     },
     {
       "code": "110",
       "nameJa": "サンライズレッド",
       "name": "サンライズRed",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "NEW COLOR"
+      ],
       "isNew": true,
       "weightsG": [
         80,
@@ -327,15 +338,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/110.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG40_02.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG40_02.png",
+      "jan": []
     },
     {
       "code": "111",
       "nameJa": "サンライズピンク",
       "name": "サンライズPink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "NEW COLOR"
+      ],
       "isNew": true,
       "weightsG": [
         80,
@@ -345,15 +358,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/111.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG40_01.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG40_01.png",
+      "jan": []
     },
     {
       "code": "112",
       "nameJa": "サンセットパープル",
       "name": "サンセットPurple",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [
+        "NEW COLOR"
+      ],
       "isNew": true,
       "weightsG": [
         80,
@@ -363,52 +378,41 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-tg/112.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG40_03.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPV-TG40_03.png",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "SLJ・マダイジギング対応。青物の他、鯛や根魚にも効く！\n東京湾タチウオカラー\nライブベイトカラー\n高比重タングステンで差をつけろ！\nライバルに差がつく、タングステン仕様。\nSLJ・マダイジギング対応。青物、鯛、根魚にも効く！\nタングステンは鉛よりも高比重。沈下速度が速いため真っ先に沈み、ライバルに差を付けます。また、底を取る回数が増えることで、ヒットチャンスが大幅にUPします。\nコンパクトなシルエットは、ベイトが小さい時や、ハイプレッシャー時にとても効果的です。\nワンピッチやフォール、ただ巻きなど、全てのアクションに対応するオールマイティなジグ形状。ターゲットを選びません。\n塗装がはがれにくい”Super multilayered coating”を採用。耐久性に優れており、安心してお使いいただけます。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/jigpara-vertical-tg/002.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/jigpara-vertical-tg/g01.webp",
+      "/images/jigs/major-craft/jigpara-vertical-tg/g02.webp",
+      "/images/jigs/major-craft/jigpara-vertical-tg/g03.webp",
+      "/images/jigs/major-craft/jigpara-vertical-tg/g04.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/jpvtg/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/JPVTG202411.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-40c4a42ebecf"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/jpvtg/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "タングステンは鉛よりも高比重。沈下速度が速いため真っ先に沈み、ライバルに差を付けます。また、底を取る回数が増えることで、ヒットチャンスが大幅にUPします。 コンパクトなシルエットは、ベイトが小さい時や、ハイプレッシャー時にとても効果的です。 ワンピッチやフォール、ただ巻きなど、全てのアクションに対応するオールマイティなジグ形状。ターゲットを選びません。 塗装がはがれにくい”Super multilayered coating”を採用。耐久性に優れており、安心してお使いいただけます。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/jigpara-vertical-tg/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG-1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/jigpara-vertical-tg/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG-4-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/jigpara-vertical-tg/uso-3.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/JPVTG-3-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:10:59.885Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/jpvtg/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN não importados (PDF oficial com formato que não deu para ler com segurança). Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

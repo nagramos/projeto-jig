@@ -6,7 +6,7 @@
   "nameJa": "ジグパラ バーチカル クウェル",
   "series": "Jigpara",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 150,
@@ -54,12 +54,13 @@
   "variants": [],
   "colors": [
     {
-      "code": "1",
+      "code": "01",
       "nameJa": "シルバー",
       "name": "Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "ケイムラ",
+      "tags": [
+        "NEW"
+      ],
       "isNew": true,
       "weightsG": [
         150,
@@ -71,15 +72,25 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-quell/001.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-1-uv.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-1-uv.png",
+      "jan": [
+        "4573236331652",
+        "4573236331751",
+        "4573236331850",
+        "4573236331959",
+        "4573236332055",
+        "4573236332154",
+        "4573236332253"
+      ]
     },
     {
-      "code": "2",
+      "code": "02",
       "nameJa": "ブラックバック クローム",
-      "name": "Black バック クローム",
+      "name": "Black Back クローム",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "ケイムラ",
+      "tags": [
+        "NEW"
+      ],
       "isNew": true,
       "weightsG": [
         150,
@@ -90,15 +101,24 @@
         400
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-quell/002.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-2-uv.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-2-uv.png",
+      "jan": [
+        "4573236331669",
+        "4573236331768",
+        "4573236331867",
+        "4573236331966",
+        "4573236332062",
+        "4573236332161"
+      ]
     },
     {
-      "code": "3",
+      "code": "03",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "ケイムラ",
+      "tags": [
+        "NEW"
+      ],
       "isNew": true,
       "weightsG": [
         150,
@@ -109,15 +129,24 @@
         400
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-quell/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-3-uv.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-3-uv.png",
+      "jan": [
+        "4573236331676",
+        "4573236331775",
+        "4573236331874",
+        "4573236331973",
+        "4573236332079",
+        "4573236332178"
+      ]
     },
     {
-      "code": "4",
+      "code": "04",
       "nameJa": "モヒート",
       "name": "モヒート",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "ケイムラ",
+      "tags": [
+        "NEW"
+      ],
       "isNew": true,
       "weightsG": [
         150,
@@ -128,15 +157,24 @@
         400
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-quell/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-4-uv.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-4-uv.png",
+      "jan": [
+        "4573236331683",
+        "4573236331782",
+        "4573236331881",
+        "4573236331980",
+        "4573236332086",
+        "4573236332185"
+      ]
     },
     {
-      "code": "5",
+      "code": "05",
       "nameJa": "パッション",
       "name": "パッション",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "ケイムラ",
+      "tags": [
+        "NEW"
+      ],
       "isNew": true,
       "weightsG": [
         150,
@@ -148,15 +186,25 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-quell/005.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-5-uv.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-5-uv.png",
+      "jan": [
+        "4573236331690",
+        "4573236331799",
+        "4573236331898",
+        "4573236331997",
+        "4573236332093",
+        "4573236332192",
+        "4573236332260"
+      ]
     },
     {
-      "code": "6",
+      "code": "06",
       "nameJa": "スーパーグローゼブラグロー",
       "name": "スーパーGlow Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "ケイムラ",
+      "tags": [
+        "NEW"
+      ],
       "isNew": true,
       "weightsG": [
         150,
@@ -168,15 +216,25 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-quell/006.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-6-uv.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-6-uv.png",
+      "jan": [
+        "4573236331706",
+        "4573236331805",
+        "4573236331904",
+        "4573236332000",
+        "4573236332109",
+        "4573236332208",
+        "4573236332277"
+      ]
     },
     {
-      "code": "7",
+      "code": "07",
       "nameJa": "スーパーグローピンクグロー",
       "name": "スーパーGlow Pink Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "超夜光採用",
+      "tags": [
+        "NEW"
+      ],
       "isNew": true,
       "weightsG": [
         150,
@@ -188,15 +246,25 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-quell/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-7-uv.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-7-uv.png",
+      "jan": [
+        "4573236331713",
+        "4573236331812",
+        "4573236331911",
+        "4573236332017",
+        "4573236332116",
+        "4573236332215",
+        "4573236332284"
+      ]
     },
     {
-      "code": "8",
+      "code": "08",
       "nameJa": "スーパーグローレッドスポットグロー",
       "name": "スーパーGlow Red スポットGlow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "ケイムラ",
+      "tags": [
+        "NEW"
+      ],
       "isNew": true,
       "weightsG": [
         150,
@@ -208,15 +276,25 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-quell/008.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-8-uv.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-8-uv.png",
+      "jan": [
+        "4573236331720",
+        "4573236331829",
+        "4573236331928",
+        "4573236332024",
+        "4573236332123",
+        "4573236332222",
+        "4573236332291"
+      ]
     },
     {
-      "code": "9",
+      "code": "09",
       "nameJa": "レインボー",
       "name": "Rainbow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "ケイムラ",
+      "tags": [
+        "NEW"
+      ],
       "isNew": true,
       "weightsG": [
         150,
@@ -228,15 +306,25 @@
         500
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-quell/009.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-9-uv.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-9-uv.png",
+      "jan": [
+        "4573236331737",
+        "4573236331836",
+        "4573236331935",
+        "4573236332031",
+        "4573236332130",
+        "4573236332239",
+        "4573236332307"
+      ]
     },
     {
       "code": "10",
       "nameJa": "ジェットブラック",
       "name": "ジェットBlack",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "超夜光採用",
+      "tags": [
+        "NEW"
+      ],
       "isNew": true,
       "weightsG": [
         150,
@@ -247,52 +335,49 @@
         400
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-quell/010.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-10-uv.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/10/JPVQ-10-uv.png",
+      "jan": [
+        "4573236331744",
+        "4573236331843",
+        "4573236331942",
+        "4573236332048",
+        "4573236332147",
+        "4573236332246"
+      ]
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "タナを刻みやすく、高いホバリング性能でバイトを誘発\n2025年10月発売\n複雑な２枚潮などの状況下で潮を切ってボトムに到達してくれる沈下性能と、その様な状況下でもしっかりアクションしてターゲットにアピールすることが可能です。\n【アクション】\nジャーク後のフォールアクションは、水平姿勢からのヒラ打ちロールアクションの波動と強烈なフラッシングでターゲットを誘います。わずかにフロント寄りに重心を設定することで、あえてバックスライドを抑え、水平フォールを演出しやすく設計。できるだけその位置に留まろうとするホバリングアクションでバイトを誘発します。\n【レンジキープ力】\nあえて垂直方向への抜けを抑えた設計で、狙いのタナを細かく刻むことが可能であり、より戦略的にアングラーの意図したレンジを攻めることができます。\n特徴のある山型形状が、エラーのないフォールアクションを演出し、複雑な潮流でも底取りを容易にします。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/jigpara-vertical-quell/001.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/jigpara-vertical-quell/g01.webp",
+      "/images/jigs/major-craft/jigpara-vertical-quell/g02.webp",
+      "/images/jigs/major-craft/jigpara-vertical-quell/g03.webp",
+      "/images/jigs/major-craft/jigpara-vertical-quell/g04.webp",
+      "/images/jigs/major-craft/jigpara-vertical-quell/g05.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/jpvq/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/JPVQ.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-499a638272b0"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/jpvq/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "【アクション】 ジャーク後のフォールアクションは、水平姿勢からのヒラ打ちロールアクションの波動と強烈なフラッシングでターゲットを誘います。わずかにフロント寄りに重心を設定することで、あえてバックスライドを抑え、水平フォールを演出しやすく設計。できるだけその位置に留まろうとするホバリングアクションでバイトを誘発します。 【レンジキープ力】 あえて垂直方向への抜けを抑えた設計で、狙いのタナを細かく刻むことが可能であり、より戦略的にアングラーの意図したレンジを攻めることができます。 【形状】 特徴のある山型形状が、エラーのないフォールアクションを演出し、複雑な潮流でも底取りを容易にします。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/jigpara-vertical-quell/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2025/09/JPVQ-1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/jigpara-vertical-quell/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2025/09/JPVQ-4-1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/jigpara-vertical-quell/uso-3.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2025/09/JPVQ-5-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:10:23.716Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/jpvq/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN lidos do PDF oficial do modelo. Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

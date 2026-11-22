@@ -6,7 +6,7 @@
   "nameJa": "ジグパラ バーチカル ショート",
   "series": "Jigpara",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 80,
@@ -60,12 +60,11 @@
   "variants": [],
   "colors": [
     {
-      "code": "02",
+      "code": "02-1",
       "nameJa": "ピンク",
       "name": "Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -74,16 +73,16 @@
         150,
         180
       ],
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/002.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV02.png"
+      "image": "/images/jigs/major-craft/jigpara-vertical-short/02-1.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV02.png",
+      "jan": []
     },
     {
-      "code": "03",
+      "code": "03-1",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -92,16 +91,16 @@
         150,
         180
       ],
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV03.png"
+      "image": "/images/jigs/major-craft/jigpara-vertical-short/03-1.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV03.png",
+      "jan": []
     },
     {
-      "code": "04",
+      "code": "04-1",
       "nameJa": "ブルーピンク",
       "name": "Blue Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -110,16 +109,16 @@
         150,
         180
       ],
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV04.png"
+      "image": "/images/jigs/major-craft/jigpara-vertical-short/04-1.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV04.png",
+      "jan": []
     },
     {
-      "code": "07",
+      "code": "07-1",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -128,16 +127,16 @@
         150,
         180
       ],
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV07.png"
+      "image": "/images/jigs/major-craft/jigpara-vertical-short/07-1.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV07.png",
+      "jan": []
     },
     {
-      "code": "08",
+      "code": "08-1",
       "nameJa": "シルバー",
       "name": "Silver",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -146,16 +145,16 @@
         150,
         180
       ],
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/008.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV08.png"
+      "image": "/images/jigs/major-craft/jigpara-vertical-short/08-1.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV08.png",
+      "jan": []
     },
     {
-      "code": "15",
+      "code": "15-1",
       "nameJa": "ケイムラ イワシ",
       "name": "Keimura (UV) Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         80,
@@ -164,16 +163,18 @@
         150,
         180
       ],
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/015.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV15.png"
+      "image": "/images/jigs/major-craft/jigpara-vertical-short/15-1.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV15.png",
+      "jan": []
     },
     {
       "code": "80",
       "nameJa": "ライブイワシ（ケイムラ）",
       "name": "Live Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -183,15 +184,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/080.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV80.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV80.png",
+      "jan": []
     },
     {
       "code": "81",
       "nameJa": "ライブ金イワシ（ケイムラ）",
       "name": "Live Gold Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -201,15 +204,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/081.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV81.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV81.png",
+      "jan": []
     },
     {
       "code": "82",
       "nameJa": "ライブアジ（ケイムラ）",
       "name": "Live Horse Mackerel（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -219,15 +224,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/082.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV82.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV82.png",
+      "jan": []
     },
     {
       "code": "83",
       "nameJa": "ライブ金アジ（ケイムラ）",
       "name": "Live Gold Horse Mackerel（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -237,15 +244,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/083.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV83.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV83.png",
+      "jan": []
     },
     {
       "code": "84",
       "nameJa": "ライブサバ（ケイムラ）",
       "name": "Live Mackerel（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -255,15 +264,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/084.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV84.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV84.png",
+      "jan": []
     },
     {
       "code": "85",
       "nameJa": "ライブ金サバ（ケイムラ）",
       "name": "Live Gold Mackerel（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -273,15 +284,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/085.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV85.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV85.png",
+      "jan": []
     },
     {
       "code": "86",
       "nameJa": "ライブキビナゴ（ケイムラ）",
       "name": "Live Silver-Stripe Herring（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -291,15 +304,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/086.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV86.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV86.png",
+      "jan": []
     },
     {
       "code": "87",
       "nameJa": "ライブ腹グローキビナゴ（ケイムラ）",
       "name": "Live Belly-Glow Silver-Stripe Herring（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -309,15 +324,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/087.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV87.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV87.png",
+      "jan": []
     },
     {
       "code": "88",
       "nameJa": "ライブコノシロ（ケイムラ）",
       "name": "Live コノシロ（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -327,15 +344,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/088.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV88.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV88.png",
+      "jan": []
     },
     {
       "code": "89",
       "nameJa": "ライブ腹グローコノシロ（ケイムラ）",
       "name": "Live Belly-Glow コノシロ（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -345,15 +364,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/089.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV89.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV89.png",
+      "jan": []
     },
     {
       "code": "97",
       "nameJa": "ダメージイワシ（ケイムラ）",
       "name": "Damage Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait-damage",
-      "familyJa": "ライブベイトカラー ダメージ鱗",
+      "tags": [
+        "ライブベイトカラー ダメージ鱗"
+      ],
       "isNew": false,
       "weightsG": [
         200,
@@ -361,15 +382,17 @@
         300
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/097.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV99.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV99.png",
+      "jan": []
     },
     {
       "code": "98",
       "nameJa": "ダメージ金イワシ（ケイムラ）",
       "name": "Damage Gold Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait-damage",
-      "familyJa": "ライブベイトカラー ダメージ鱗",
+      "tags": [
+        "ライブベイトカラー ダメージ鱗"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -379,15 +402,17 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/098.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV98.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV98.png",
+      "jan": []
     },
     {
       "code": "99",
       "nameJa": "ダメージ腹グローイワシ（ケイムラ）",
       "name": "Damage Belly-Glow Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait-damage",
-      "familyJa": "ライブベイトカラー ダメージ鱗",
+      "tags": [
+        "ライブベイトカラー ダメージ鱗"
+      ],
       "isNew": false,
       "weightsG": [
         80,
@@ -397,148 +422,149 @@
         180
       ],
       "image": "/images/jigs/major-craft/jigpara-vertical-short/099.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV97.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV97.png",
+      "jan": []
     },
     {
-      "code": "02",
+      "code": "02-2",
       "nameJa": "ピンク ★ホログラム別パターン",
       "name": "Pink ★Holo グラム別パターン",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "オーバー200シリーズ",
+      "tags": [
+        "オーバー200シリーズ"
+      ],
       "isNew": false,
       "weightsG": [
         200,
         250,
         300
       ],
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/002.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV200-02.png"
+      "image": "/images/jigs/major-craft/jigpara-vertical-short/02-2.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV200-02.png",
+      "jan": []
     },
     {
-      "code": "03",
+      "code": "03-2",
       "nameJa": "レッドゴールド ★ホログラム別パターン",
       "name": "Red Gold ★Holo グラム別パターン",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "オーバー200シリーズ",
+      "tags": [
+        "オーバー200シリーズ"
+      ],
       "isNew": false,
       "weightsG": [
         200,
         250,
         300
       ],
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV200-03.png"
+      "image": "/images/jigs/major-craft/jigpara-vertical-short/03-2.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV200-03.png",
+      "jan": []
     },
     {
-      "code": "04",
+      "code": "04-2",
       "nameJa": "ブルーピンク ★ホログラム別パターン",
       "name": "Blue Pink ★Holo グラム別パターン",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "オーバー200シリーズ",
+      "tags": [
+        "オーバー200シリーズ"
+      ],
       "isNew": false,
       "weightsG": [
         200,
         250,
         300
       ],
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/004.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV200-04.png"
+      "image": "/images/jigs/major-craft/jigpara-vertical-short/04-2.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV200-04.png",
+      "jan": []
     },
     {
-      "code": "07",
+      "code": "07-2",
       "nameJa": "ゼブラグロー ★ホログラム別パターン",
       "name": "Zebra Glow ★Holo グラム別パターン",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "オーバー200シリーズ",
+      "tags": [
+        "オーバー200シリーズ"
+      ],
       "isNew": false,
       "weightsG": [
         200,
         250,
         300
       ],
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV200-07.png"
+      "image": "/images/jigs/major-craft/jigpara-vertical-short/07-2.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV200-07.png",
+      "jan": []
     },
     {
-      "code": "08",
+      "code": "08-2",
       "nameJa": "シルバー ★ホログラム別パターン",
       "name": "Silver ★Holo グラム別パターン",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "オーバー200シリーズ",
+      "tags": [
+        "オーバー200シリーズ"
+      ],
       "isNew": false,
       "weightsG": [
         200,
         250,
         300
       ],
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/008.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV200-08.png"
+      "image": "/images/jigs/major-craft/jigpara-vertical-short/08-2.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV200-08.png",
+      "jan": []
     },
     {
-      "code": "15",
+      "code": "15-2",
       "nameJa": "ケイムライワシ ★ホログラム別パターン",
       "name": "Keimura (UV) Sardine ★Holo グラム別パターン",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": "オーバー200シリーズ",
+      "tags": [
+        "オーバー200シリーズ"
+      ],
       "isNew": false,
       "weightsG": [
         200,
         250,
         300
       ],
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/015.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV200-15.png"
+      "image": "/images/jigs/major-craft/jigpara-vertical-short/15-2.webp",
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV200-15.png",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "オールマイティなショートモデル\n水中では小魚に変身するジギング用ライブベイト！\nダメージ鱗カラー\nオーバー200シリーズ\n飛びすぎずにしっかりと水を噛み、アピール力の強い普遍的なシルエット&アクション。じゃか巻きからワンピッチまで幅広く対応。\nキャスティングモデルで好評価だった塗装は、今回更に1層増やし「6層マルチレイヤードコーティング」仕様に。塗装の剥がれやロストを気にせず、激しい根にガンガンと落とし込めるリーズナブルプライスを実現。\n太刀魚カラーは5色ラインナップ\nナチュラルな定番アクション、ロストを恐れず攻める太刀魚ジギングにピッタリ。歯傷から塗装がはがれてこない5層マルチコーティング仕様。ハイシーズンの太刀魚ジギングに持ってこいです。\nライブベイトカラー\n水中では小魚に変身するジギング用ライブベイト！太陽光が届きにくい水中では、紫外線によりボディーに隠された小魚が出現！ケイムラ仕様の光る小魚とジグパラの波動のダブル効果で思わず魚も口を使うでしょう。\nライブベイト ダメージ鱗カラー\nフィッシュイーターに襲われ、剥がれた鱗を再現。リアル鱗ホロの乱反射でアピール力抜群です。\nOVER200シリーズ\n釣果を求めて今まで狙わなかった潮の早いポイントで大型青物を狙うようになってきました。より早く沈めるために200ｇを超えるジグの必要性が急速に高まっています。もちろんロッドやリールの性能向上でヘビーウェイトジグを体力に不安な人でも扱えるようになったのも事実。さらに多くのジギンガーにヘビーウェイトジグを使った大物狙いに出かけてもらいたい。ジグパラ オーバー200シリーズ出港です。",
+    "pt": ""
+  },
   "images": {
-    "main": "/images/jigs/major-craft/jigpara-vertical-short/002.webp",
-    "gallery": []
+    "main": "/images/jigs/major-craft/jigpara-vertical-short/02-1.webp",
+    "gallery": [
+      "/images/jigs/major-craft/jigpara-vertical-short/g01.webp",
+      "/images/jigs/major-craft/jigpara-vertical-short/g02.webp",
+      "/images/jigs/major-craft/jigpara-vertical-short/g03.webp",
+      "/images/jigs/major-craft/jigpara-vertical-short/g04.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/jpv/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "https://www.majorcraft.co.jp/wp-content/uploads/2026/09/JPVS20260916.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-372bc319b6af"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/jpv/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "釣果を求めて今まで狙わなかった潮の早いポイントで大型青物を狙うようになってきました。より早く沈めるために200ｇを超えるジグの必要性が急速に高まっています。もちろんロッドやリールの性能向上でヘビーウェイトジグを体力に不安な人でも扱えるようになったのも事実。さらに多くのジギンガーにヘビーウェイトジグを使った大物狙いに出かけてもらいたい。ジグパラ オーバー200シリーズ出港です。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV88-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV02-1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/jigpara-vertical-short/uso-3.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPV-2-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:10:46.440Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/jpv/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN não importados (PDF oficial com formato que não deu para ler com segurança). Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

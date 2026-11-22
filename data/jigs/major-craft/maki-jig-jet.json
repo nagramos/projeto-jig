@@ -6,7 +6,7 @@
   "nameJa": "マキジグ ジェット",
   "series": "Maki Jig",
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 30,
@@ -30,12 +30,11 @@
   "variants": [],
   "colors": [
     {
-      "code": "3",
+      "code": "03",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
@@ -43,15 +42,15 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/003.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR3.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR3.png",
+      "jan": []
     },
     {
-      "code": "7",
+      "code": "07",
       "nameJa": "ゼブラグロー",
       "name": "Zebra Glow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
@@ -59,15 +58,15 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/007.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR7.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR7.png",
+      "jan": []
     },
     {
-      "code": "8",
+      "code": "08",
       "nameJa": "シルバー（ケイムラ）",
       "name": "Silver （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
@@ -75,15 +74,15 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/008.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR-8.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR-8.png",
+      "jan": []
     },
     {
       "code": "15",
       "nameJa": "ケイムライワシ",
       "name": "Keimura (UV) Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
@@ -91,15 +90,15 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/015.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR15.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR15.png",
+      "jan": []
     },
     {
       "code": "19",
       "nameJa": "スーパーグロー",
       "name": "スーパーGlow",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
@@ -107,15 +106,15 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/019.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR19.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR19.png",
+      "jan": []
     },
     {
       "code": "29",
       "nameJa": "ピンクイワシ（ケイムラ）",
       "name": "Pink Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
@@ -123,15 +122,15 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/029.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR29.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR29.png",
+      "jan": []
     },
     {
       "code": "77",
       "nameJa": "ゼブラレッドゴールド",
       "name": "Zebra Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
@@ -139,15 +138,15 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/077.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR77.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR77.png",
+      "jan": []
     },
     {
       "code": "78",
       "nameJa": "ブルピンイワシ（ケイムラ）",
-      "name": "ブルピンSardine （Keimura (UV) ）",
+      "name": "Blue-Pink Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
@@ -155,15 +154,15 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/078.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR78.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR78.png",
+      "jan": []
     },
     {
       "code": "79",
       "nameJa": "緑金アジ（ケイムラ）",
       "name": "緑Gold Horse Mackerel（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
@@ -171,15 +170,17 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/079.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR79.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR79.png",
+      "jan": []
     },
     {
       "code": "80",
       "nameJa": "ライブ イワシ（ケイムラ）",
       "name": "Live Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         30,
@@ -187,15 +188,17 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/080.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR80.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR80.png",
+      "jan": []
     },
     {
       "code": "81",
       "nameJa": "ライブ 金イワシ（ケイムラ）",
       "name": "Live Gold Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         30,
@@ -203,15 +206,17 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/081.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR81.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR81.png",
+      "jan": []
     },
     {
       "code": "84",
       "nameJa": "ライブ サバ（ケイムラ）",
       "name": "Live Mackerel（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         30,
@@ -219,15 +224,17 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/084.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR84.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR84.png",
+      "jan": []
     },
     {
       "code": "85",
       "nameJa": "ライブ 金サバ（ケイムラ）",
       "name": "Live Gold Mackerel（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         30,
@@ -235,15 +242,17 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/085.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR85.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR85.png",
+      "jan": []
     },
     {
       "code": "86",
       "nameJa": "ライブ キビナゴ（ケイムラ）",
       "name": "Live Silver-Stripe Herring（Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         30,
@@ -251,15 +260,17 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/086.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR86.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR86.png",
+      "jan": []
     },
     {
       "code": "87",
       "nameJa": "ライブ 腹グローキビナゴ",
       "name": "Live Belly-Glow Silver-Stripe Herring",
       "nameReviewed": false,
-      "family": "live-bait",
-      "familyJa": "ライブベイトカラー",
+      "tags": [
+        "ライブベイトカラー"
+      ],
       "isNew": false,
       "weightsG": [
         30,
@@ -267,15 +278,17 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/087.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR87.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR87.png",
+      "jan": []
     },
     {
       "code": "97",
       "nameJa": "ダメージ イワシ（ケイムラ）",
       "name": "Damage Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait-damage",
-      "familyJa": "ライブベイトカラー ダメージ鱗",
+      "tags": [
+        "ライブベイトカラー ダメージ鱗"
+      ],
       "isNew": false,
       "weightsG": [
         30,
@@ -283,15 +296,17 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/097.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR97.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR97.png",
+      "jan": []
     },
     {
       "code": "98",
       "nameJa": "ダメージ 金イワシ（ケイムラ）",
       "name": "Damage Gold Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait-damage",
-      "familyJa": "ライブベイトカラー ダメージ鱗",
+      "tags": [
+        "ライブベイトカラー ダメージ鱗"
+      ],
       "isNew": false,
       "weightsG": [
         30,
@@ -299,15 +314,17 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/098.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR98.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR98.png",
+      "jan": []
     },
     {
       "code": "99",
       "nameJa": "ダメージ 腹グローイワシ（ケイムラ）",
       "name": "Damage Belly-Glow Sardine （Keimura (UV) ）",
       "nameReviewed": false,
-      "family": "live-bait-damage",
-      "familyJa": "ライブベイトカラー ダメージ鱗",
+      "tags": [
+        "ライブベイトカラー ダメージ鱗"
+      ],
       "isNew": false,
       "weightsG": [
         30,
@@ -315,52 +332,40 @@
         60
       ],
       "image": "/images/jigs/major-craft/maki-jig-jet/099.webp",
-      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR99.png"
+      "sourceImage": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET_COLOR99.png",
+      "jan": []
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "フライングシェイプ採用\nライブベイトカラー\nライブベイト ダメージ鱗カラー\nショアジグからSLJまで「巻くだけジグ」\nフライングシェイプ採用！超ぶっ飛び「MAKI JIG JET」\nイワシなどの小魚を追い回すターゲットには、ジャークやスライドなどのアクションでヒットに持ち込むパターンが一般的ですが、マイクロベイトなどの動きの遅いベイトに着いたターゲットには全く通用しない場合があります。そんな時に最も有効なのがブレード付きにジグになります。あえてジグの動きを制御し、ブレードのフラッシングと微波動だけでヒットに持ち込める「巻くだけジグ」でマイクロベイトパターンを攻略してください。サバやサゴシ・サワラといったリアから食いつく魚や、根魚・マダイなどの鯛ラバで釣れる魚にも効果抜群！ターゲットを選ばない巻くだけジグ「マキジグ」でショアジギングからスーパーライトジギングまで楽しめるでしょう。\nMAKI JIG JETは、リア重心が驚異の飛距離と素早いフォールで、チャンスを逃がしません。ジグに対して垂直なアイでキャスト＆フォール時にフックとブレードを一体化、最大級の飛距離を叩き出します。ロングボディがサワラ・サゴシ狙いにおススメです。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/major-craft/maki-jig-jet/003.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/major-craft/maki-jig-jet/g01.webp",
+      "/images/jigs/major-craft/maki-jig-jet/g02.webp",
+      "/images/jigs/major-craft/maki-jig-jet/g03.webp"
+    ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.majorcraft.co.jp/lure/maki-jet/",
     "additional": [],
-    "whereToBuy": [],
-    "janPdf": "http://www.majorcraft.co.jp/wp-content/uploads/2025/09/MAKI-JET202205.pdf"
+    "whereToBuy": []
   },
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-05",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "bulk-major-craft-13fd825779a6"
-    ],
-    "reader": "majorcraft",
-    "url": "https://www.majorcraft.co.jp/lure/maki-jet/",
-    "fetchedAt": "2026-11-05",
-    "reviewedAt": "2026-11-06"
-  },
-  "features": [],
-  "description": {
-    "ja": "イワシなどの小魚を追い回すターゲットには、ジャークやスライドなどのアクションでヒットに持ち込むパターンが一般的ですが、マイクロベイトなどの動きの遅いベイトに着いたターゲットには全く通用しない場合があります。そんな時に最も有効なのがブレード付きにジグになります。あえてジグの動きを制御し、ブレードのフラッシングと微波動だけでヒットに持ち込める「巻くだけジグ」でマイクロベイトパターンを攻略してください。サバやサゴシ・サワラといったリアから食いつく魚や、根魚・マダイなどの鯛ラバで釣れる魚にも効果抜群！ターゲットを選ばない巻くだけジグ「マキジグ」でショアジギングからスーパーライトジギングまで楽しめるでしょう。",
-    "pt": ""
-  },
   "discontinued": false,
-  "usage": [
-    {
-      "image": "/images/jigs/major-craft/maki-jig-jet/uso-1.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET-1-1-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/maki-jig-jet/uso-2.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET-4-1024x1024.png"
-    },
-    {
-      "image": "/images/jigs/major-craft/maki-jig-jet/uso-3.webp",
-      "source": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-JET-5-1024x1024.png"
-    }
-  ]
+  "addedAt": "2026-11-05",
+  "addedTs": "2026-11-22T12:11:14.252Z",
+  "source": {
+    "reader": "novos/major-craft-revisao",
+    "url": "https://www.majorcraft.co.jp/lure/maki-jet/",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, preços de tabela (sem imposto; \"オープン価格\" fica sem preço), cores com código e nome, peso de cada cor e fotos originais copiados da página oficial. JAN não importados (PDF oficial com formato que não deu para ler com segurança). Comprimentos só onde já os tínhamos ou a página traz."
+  }
 }

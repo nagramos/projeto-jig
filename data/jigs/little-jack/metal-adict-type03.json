@@ -6,63 +6,47 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 16,
-      "lengthMm": null,
+      "lengthMm": 66,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 800
     },
     {
       "weightG": 20,
-      "lengthMm": null,
+      "lengthMm": 83,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 830
     },
     {
       "weightG": 30,
-      "lengthMm": null,
+      "lengthMm": 83,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 850
     },
     {
       "weightG": 40,
-      "lengthMm": null,
+      "lengthMm": 90,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 900
     },
     {
       "weightG": 60,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 980
     }
   ],
   "variants": [],
   "colors": [
     {
-      "code": "1",
-      "nameJa": "レーザーイワシ+リアルプリント",
-      "name": "レーザーSardine +リアルプリント",
+      "code": "01",
+      "nameJa": "レーザーイワシ＋リアルプリント",
+      "name": "レーザーSardine ＋リアルプリント",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
-      "isNew": false,
-      "weightsG": [
-        60
-      ],
-      "jan": [],
-      "image": "/images/jigs/little-jack/metal-adict-type03/001.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_1-250x250.jpg"
-    },
-    {
-      "code": "2",
-      "nameJa": "オーシャンイワシ縦ホロ+リアルプリント",
-      "name": "オーシャンSardine 縦Holo +リアルプリント",
-      "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         16,
@@ -71,122 +55,214 @@
         40,
         60
       ],
-      "jan": [],
+      "image": "/images/jigs/little-jack/metal-adict-type03/001.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_1-250x250.jpg",
+      "jan": [
+        "4589924907894",
+        "4589924907818",
+        "4589924905746",
+        "4589924905821",
+        "4589924909874"
+      ]
+    },
+    {
+      "code": "02",
+      "nameJa": "オーシャンイワシ縦ホロ＋リアルプリント",
+      "name": "オーシャンSardine 縦Holo ＋リアルプリント",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        16,
+        20,
+        30,
+        40,
+        60
+      ],
       "image": "/images/jigs/little-jack/metal-adict-type03/002.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_2-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_2-250x250.jpg",
+      "jan": [
+        "4589924907900",
+        "4589924907825",
+        "4589924905753",
+        "4589924905838",
+        "4589924909881"
+      ]
     },
     {
-      "code": "3",
-      "nameJa": "ピンクイワシ縦ホロ+リアルプリント",
-      "name": "Pink Sardine 縦Holo +リアルプリント",
+      "code": "03",
+      "nameJa": "ピンクイワシ縦ホロ＋リアルプリント",
+      "name": "Pink Sardine 縦Holo ＋リアルプリント",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
+        16,
+        20,
+        30,
+        40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-type03/003.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_3-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_3-250x250.jpg",
+      "jan": [
+        "4589924907917",
+        "4589924907832",
+        "4589924905760",
+        "4589924905845",
+        "4589924909898"
+      ]
     },
     {
-      "code": "4",
-      "nameJa": "ブルーピンク縦ホロイワシ+リアルプリント",
-      "name": "Blue Pink 縦Holo Sardine +リアルプリント",
+      "code": "04",
+      "nameJa": "ブルーピンク縦ホロイワシ＋リアルプリント",
+      "name": "Blue Pink 縦Holo Sardine ＋リアルプリント",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
+        16,
+        20,
+        30,
+        40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-type03/004.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_4-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_4-250x250.jpg",
+      "jan": [
+        "4589924907924",
+        "4589924907849",
+        "4589924905777",
+        "4589924905852",
+        "4589924909904"
+      ]
     },
     {
-      "code": "5",
-      "nameJa": "レッドゴールド縦ホロ+リアルプリント",
-      "name": "Red Gold 縦Holo +リアルプリント",
+      "code": "05",
+      "nameJa": "レッドゴールド縦ホロ＋リアルプリント",
+      "name": "Red Gold 縦Holo ＋リアルプリント",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
+        16,
+        20,
+        30,
+        40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-type03/005.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_5-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_5-250x250.jpg",
+      "jan": [
+        "4589924907931",
+        "4589924907856",
+        "4589924905784",
+        "4589924905869",
+        "4589924909911"
+      ]
     },
     {
-      "code": "6",
-      "nameJa": "極カタクチ縦ホロ+リアルプリント",
-      "name": "極Anchovy縦Holo +リアルプリント",
+      "code": "06",
+      "nameJa": "極カタクチ縦ホロ＋リアルプリント",
+      "name": "極Anchovy縦Holo ＋リアルプリント",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
+        16,
+        20,
+        30,
+        40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-type03/006.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_6-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_6-250x250.jpg",
+      "jan": [
+        "4589924907948",
+        "4589924907863",
+        "4589924905791",
+        "4589924905876",
+        "4589924909928"
+      ]
     },
     {
-      "code": "7",
-      "nameJa": "リアルベイト縦ホロ+リアルプリント",
-      "name": "リアルBait 縦Holo +リアルプリント",
+      "code": "07",
+      "nameJa": "リアルベイト縦ホロ＋リアルプリント",
+      "name": "リアルBait 縦Holo ＋リアルプリント",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
+        16,
+        20,
+        30,
+        40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-type03/007.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_7-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_7-250x250.jpg",
+      "jan": [
+        "4589924907955",
+        "4589924907870",
+        "4589924905807",
+        "4589924905883",
+        "4589924909935"
+      ]
     },
     {
-      "code": "8",
-      "nameJa": "ゼブラグロウイワシ+リアルプリント",
-      "name": "Zebra グロウSardine +リアルプリント",
+      "code": "08",
+      "nameJa": "ゼブラグロウイワシ＋リアルプリント",
+      "name": "Zebra グロウSardine ＋リアルプリント",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
+        16,
+        20,
+        30,
+        40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-type03/008.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_8-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-03_30g_8-250x250.jpg",
+      "jan": [
+        "4589924907962",
+        "4589924907887",
+        "4589924905814",
+        "4589924905890",
+        "4589924909942"
+      ]
     },
     {
-      "code": "9",
-      "nameJa": "トウゴロウイワシ+リアルプリント",
-      "name": "トウゴロウSardine +リアルプリント",
+      "code": "09",
+      "nameJa": "トウゴロウイワシ＋リアルプリント",
+      "name": "トウゴロウSardine ＋リアルプリント",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
+        16,
+        20,
+        30,
+        40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-type03/009.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/06/ma03-16g_9-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/06/ma03-16g_9-250x250.jpg",
+      "jan": [
+        "4589924908426",
+        "4589924908440",
+        "4589924908464",
+        "4589924908488",
+        "4589924909959"
+      ]
     },
     {
       "code": "10",
       "nameJa": "チャートヘッドグローベリー+RP",
       "name": "Chartreuse Head Glow Belly +RP",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         16,
@@ -195,84 +271,112 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-type03/010.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/06/ma03-16g_10-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/06/ma03-16g_10-250x250.jpg",
+      "jan": [
+        "4589924908433",
+        "4589924908457",
+        "4589924908471",
+        "4589924908495",
+        "4589924909966"
+      ]
     },
     {
       "code": "11",
       "nameJa": "極キビナゴ",
       "name": "極Silver-Stripe Herring",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
+        30,
+        40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-type03/011.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/08/11-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/08/11-250x250.jpg",
+      "jan": [
+        "4589924909799",
+        "4589924909836",
+        "4589924909973"
+      ]
     },
     {
       "code": "12",
       "nameJa": "極ウルメイワシ",
       "name": "極ウルメSardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
+        30,
+        40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-type03/012.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/08/12-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/08/12-250x250.jpg",
+      "jan": [
+        "4589924909805",
+        "4589924909843",
+        "4589924909980"
+      ]
     },
     {
       "code": "13",
       "nameJa": "シラス",
       "name": "Whitebait",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
+        30,
+        40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-type03/013.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/08/13-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/08/13-250x250.jpg",
+      "jan": [
+        "4589924909812",
+        "4589924909850",
+        "4589924909997"
+      ]
     },
     {
       "code": "14",
       "nameJa": "グリーンゴールド",
       "name": "Green Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
+        30,
+        40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-type03/014.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/08/14-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/08/14-250x250.jpg",
+      "jan": [
+        "4589924909829",
+        "4589924909867",
+        "4571549840014"
+      ]
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "見紛うリアル。まさにベイトな動き\nまさにエサ！「まっすぐ」泳ぐから釣れる。カタクチイワシの泳ぐ様を再現し、アクションしない、回転しないメタルジグを開発。左右非対称湾曲ボディーがわずかに微アクションを生みながらスーッと真っすぐ動き、過剰なアピールを排除した低活性時のスレた魚、多くの人がキャストしたスレきったフィールドでも釣果をもたらします。\nフォール時も水平姿勢を保ちながらゆっくりとフォールし見事に弱ったイワシを演出。潮に乗せながらのリフト＆フォールさせることでアプローチし、メタルジグよりもフライに近い、まさにカタクチイワシなモデルがメタルアディクト03です。\nまた、トゥイッチやジャークで喰わせの間やパニックアクションをアングラーの意のままに、トップウォータープラグのように演出可能。更には生命感を宿した湾曲した左右非対称リアルフォルム、フォルムによる乱反射面、フォール・スイム時のシルエットでナチュラルにアピールしバイトに繋がるのも魅力です。大型フックの装着と本体により近くフックをセッティングできる、リアにアイを二つ設けた半固定の大型ティンセルフック装着システムを採用。バケや弓角のようなイメージを持ち、サイズアップした大型フックの装着とラインとフックの絡みを解消しつつ、バイトにしっかりと対応できる構造が最大の特徴です。通常リアフックに用いられるトレブルフックよりも懐が深く、サイズアップしたフックを本体近くにキープすることにより快適な使用感とフッキングの良さを両立しています。\nまた、リアフックを外すことによりメタルジグライクな左右のイレギュラーアクションも可能です。\n低活性時、スレたターゲット攻略にも威力を発揮する見紛うリアル、METAL ADICT 03。バイトに直結するリアルをメタルジグに注入しています。",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/little-jack/metal-adict-type03/001.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/little-jack/metal-adict-type03/g01.webp",
+      "/images/jigs/little-jack/metal-adict-type03/g02.webp",
+      "/images/jigs/little-jack/metal-adict-type03/g03.webp",
+      "/images/jigs/little-jack/metal-adict-type03/g04.webp"
+    ]
   },
-  "videos": [
-    {
-      "provider": "youtube",
-      "youtubeId": "VFNzhVeO03Y",
-      "title": "",
-      "scope": "model",
-      "lang": "ja"
-    }
-  ],
+  "videos": [],
   "links": {
     "manufacturer": "https://www.little-jack-lure.com/?page_id=3151",
     "additional": [],
@@ -281,21 +385,14 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-06",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "import-20261102-little-jack-bac1c353c4"
-    ],
-    "reader": "little-jack",
-    "url": "https://www.little-jack-lure.com/?page_id=3151",
-    "fetchedAt": "2026-11-06",
-    "reviewedAt": "2026-11-06"
-  },
   "discontinued": false,
-  "features": [],
-  "description": {
-    "ja": "まさにエサ!「まっすぐ」泳ぐから釣れる。カタクチイワシの泳ぐ様を再現し、アクションしない、回転しないメタルジグを開発。左右非対称湾曲ボディーがわずかに微アクションを生みながらスーッと真っすぐ動き、過剰なアピールを排除した低活性時のスレた魚、多くの人がキャストしたスレきったフィールドでも釣果をもたらします。 フォール時も水平姿勢を保ちながらゆっくりとフォールし見事に弱ったイワシを演出。潮に乗せながらのリフト&フォールさせることでアプローチし、メタルジグよりもフライに近い、まさにカタクチイワシなモデルがメタルアディクト03です。 また、トゥイッチやジャークで喰わせの間やパニックアクションをアングラーの意のままに、トップウォータープラグのように演出可能。更には生命感を宿した湾曲した左右非対称リアルフォルム、フォルムによる乱反射面、フォール・スイム時のシルエットでナチュラルにアピールしバイトに繋がるのも魅力です。大型フックの装着と本体により近くフックをセッティングできる、リアにアイを二つ設けた半固定の大型ティンセルフック装着システムを採用。バケや弓角のようなイメージを持ち、サイズアップした大型フックの装着とラインとフックの絡みを解消しつつ、バイトにしっかりと対応できる構造が最大の特徴です。通常リアフックに用いられるトレブルフックよりも懐が深く、サイズアップしたフックを本体近くにキープすることにより快適な使用感とフッキングの良さを両立しています。 また、リアフックを外すことによりメタルジグライクな左右のイレギュラーアクションも可能です。 低活性時、スレたターゲット攻略にも威力を発揮する見紛うリアル、METAL ADICT 03。バイトに直結するリアルをメタルジグに注入しています。",
-    "pt": ""
+  "addedAt": "2026-11-06",
+  "addedTs": "2026-11-22T11:33:11.459Z",
+  "source": {
+    "reader": "novos/little-jack-revisao",
+    "url": "https://www.little-jack-lure.com/?page_id=3151",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, comprimentos, preços (sem imposto), cores, JAN e fotos copiados da página oficial."
   }
 }

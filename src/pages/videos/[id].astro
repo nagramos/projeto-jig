@@ -1,9 +1,0 @@
----
-import V from '../../views/Videos.astro';
-import { videosCatalogo } from '../../lib/dados.js';
-export function getStaticPaths() {
-  const marcas = new Map(videosCatalogo().filter(v => v.fab).map(v => [v.fab.id, v.fab]));
-  return [...marcas.values()].map(fab => ({ params: { id: fab.id }, props: { fab } }));
-}
----
-<V fab={Astro.props.fab} lang="pt" />

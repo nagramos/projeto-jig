@@ -173,6 +173,9 @@ export function videosEmAcao() {
 }
 /** Catálogo da página Vídeos: cada vídeo uma vez, com todas as fichas em que aparece.
  *  Item: { id, title, channel, lang, jigs: [jig], fab } (fab = marca da primeira ficha). Ordem: marcas alternadas, a de mais vídeos primeiro. */
+// Revisão editorial dos vídeos (data/videos-revisados.json): por id do YouTube, título em português e inglês, tipo
+// (subaquatica | demonstracao | pescaria | tecnica), tags e, se o vídeo trata de uma variante, { nome, url }.
+const revisados = Object.values(import.meta.glob('../../data/videos-revisados.json', { eager: true, import: 'default' }))[0] || {};
 export function videosCatalogo() {
   const mapa = new Map();
   for (const j of jigs) for (const v of j.videos || []) {
@@ -184,6 +187,7 @@ export function videosCatalogo() {
   }
   const porMarca = new Map();
   for (const e of mapa.values()) { const k = e.fab?.id || ''; if (!porMarca.has(k)) porMarca.set(k, []); porMarca.get(k).push(e); }
+  for (const e of mapa.values()) if (revisados[e.id]) e.ed = revisados[e.id];
   const filas = [...porMarca.values()].sort((a, b) => b.length - a.length);
   for (const f of filas) f.sort((a, b) => a.jigs[0].name.localeCompare(b.jigs[0].name));
   const lista = [];

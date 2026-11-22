@@ -599,7 +599,7 @@ html.menu-aberto{overflow:hidden}
 .fam{flex:0 0 auto;width:min(200px,56vw);scroll-snap-align:start;display:flex;flex-direction:column;align-items:stretch;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 10px 14px;color:inherit;text-decoration:none;transition:border-color .15s,box-shadow .15s}
 .fam:hover,.fam:focus-visible{border-color:var(--shu)}
 .fam.on{border-color:var(--shu);box-shadow:0 0 0 2px rgba(200,64,42,.2)}
-.fam-img{position:relative;width:100%;aspect-ratio:1/1;border-radius:10px;background:#f4f6f8;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.fam-img{position:relative;width:100%;aspect-ratio:1/1;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .fam-img img{width:100%;height:100%;object-fit:contain}
 .fam-txt{display:flex;flex-direction:column;gap:3px;min-width:0;padding:0 2px}
 .fam b{font-size:16px;line-height:1.25;color:var(--ai)}

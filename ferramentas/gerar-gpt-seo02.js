@@ -5,12 +5,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, PUBLIC, RAIZ, lerJson } from './lib/comum.js';
 
-const MARCAS = ['major-craft', 'little-jack', 'shimano'];
+const MARCAS = ['major-craft', 'little-jack', 'shimano', 'daiwa'];
 const md = fs.readFileSync(path.join(RAIZ, 'docs/prompts-gpt/SEO-02.md'), 'utf8');
 const prompt = md.match(/```text\n([\s\S]*?)\n```/)[1];
 // O catálogo guarda "Jigpara" como uma série só; o site da marca separa Vertical e Micro como linhas próprias. Para o texto, a Jigpedia usa a divisão do site.
 // Shimano: as famílias vêm do campo series de cada jig (ferramentas/novos/shimano-familias.js).
-const NOTAS = { shimano: 'A página de produto da Shimano (fish.shimano.com) pode bloquear acesso automático; use o navegador, as versões ja-JP e global, o catálogo em PDF e as páginas de conteúdo (fishingstyle, special_contents). Os nomes de família abaixo são agrupamentos da Jigpedia pelo nome dos produtos, não necessariamente linhas oficiais: confirme como a Shimano chama cada linha e, se o nome oficial for outro, explique em "lacunas" sem mudar os nomes dos grupos no JSON. Já decidido: Wind Lip (jig minnow) e Trident (sinking pencil) estão fora do escopo.' };
+const NOTAS = { daiwa: 'O site oficial da Daiwa (daiwa.com/jp) abre normalmente. Os nomes de família abaixo são agrupamentos da Jigpedia pelo nome dos produtos, não necessariamente linhas oficiais: confirme como a Daiwa chama cada linha (Saltiga, Kyohga, TG Bait, Samurai, Flat Junkie Hirametal, Moazan, Kohga…) e, se o nome oficial for outro, explique em "lacunas" sem mudar os nomes dos grupos no JSON. Kohga (Blade Breaker TG Tamagami e Head) são tai-rabá (tairaba), não jigs metálicos clássicos: diga isso no texto. Os dois Zakana vêm do site da Daiwa dos EUA (daiwa.us).', shimano: 'A página de produto da Shimano (fish.shimano.com) pode bloquear acesso automático; use o navegador, as versões ja-JP e global, o catálogo em PDF e as páginas de conteúdo (fishingstyle, special_contents). Os nomes de família abaixo são agrupamentos da Jigpedia pelo nome dos produtos, não necessariamente linhas oficiais: confirme como a Shimano chama cada linha e, se o nome oficial for outro, explique em "lacunas" sem mudar os nomes dos grupos no JSON. Já decidido: Wind Lip (jig minnow) e Trident (sinking pencil) estão fora do escopo.' };
 const famLittleJack = j => (j.slug.startsWith('metal-adict') ? 'Metal Adict' : j.slug.startsWith('micro-adict') ? 'Micro Adict' : j.slug.startsWith('morekeen') ? 'MoreKeen' : null);
 const FAMILIA = { 'little-jack': famLittleJack, 'major-craft': j => (j.series === 'Jigpara' ? (j.slug.startsWith('jigpara-vertical') ? 'Jigpara Vertical' : j.slug.startsWith('jigpara-micro') ? 'Jigpara Micro' : 'Jigpara') : j.series) };
 // Complemento: depois da primeira rodada, pede só o texto das famílias que ainda não têm (menos para o GPT ler e conferir).

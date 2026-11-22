@@ -13,6 +13,8 @@ const prompt = md.match(/```text\n([\s\S]*?)\n```/)[1];
 const NOTAS = { shimano: 'A página de produto da Shimano (fish.shimano.com) pode bloquear acesso automático; use o navegador, as versões ja-JP e global, o catálogo em PDF e as páginas de conteúdo (fishingstyle, special_contents). Os nomes de família abaixo são agrupamentos da Jigpedia pelo nome dos produtos, não necessariamente linhas oficiais: confirme como a Shimano chama cada linha e, se o nome oficial for outro, explique em "lacunas" sem mudar os nomes dos grupos no JSON. Já decidido: Wind Lip (jig minnow) e Trident (sinking pencil) estão fora do escopo.' };
 const famLittleJack = j => (j.slug.startsWith('metal-adict') ? 'Metal Adict' : j.slug.startsWith('micro-adict') ? 'Micro Adict' : j.slug.startsWith('morekeen') ? 'MoreKeen' : null);
 const FAMILIA = { 'little-jack': famLittleJack, 'major-craft': j => (j.series === 'Jigpara' ? (j.slug.startsWith('jigpara-vertical') ? 'Jigpara Vertical' : j.slug.startsWith('jigpara-micro') ? 'Jigpara Micro' : 'Jigpara') : j.series) };
+// Complemento: depois da primeira rodada, pede só o texto das famílias que ainda não têm (menos para o GPT ler e conferir).
+const COMPL = { shimano: { familias: ['Ocea Sixride / Sixside', 'Ocea Tungman', 'Ocea SL Sardine', 'Ocea EJ', 'Ocea Long Waver'], outros: ['OCEA FLAT LIGHT', 'OCEA METAL SHOT TG SPANISH MACKEREL', 'OCEA PEBBLE LIGHT', 'OCEA SARDINE WAVER SAKURA SP'], jaTem: 'Coltsniper, Ocea Stinger Butterfly, Soare, Spin Beam, Ocea Fall, Current Sniper Jig, Exsence e 三型投式 30g' } };
 const fm = n => String(n).replace('.', ',');
 
 for (const id of MARCAS) {
@@ -35,5 +37,13 @@ for (const id of MARCAS) {
     `- Resumo atual no site (pode e deve ser melhorado, sem contradizer os dados): ${m.summary?.pt || '-'}\n` + (NOTAS[id] ? `- Atenção com o site desta marca: ${NOTAS[id]}\n` : '') + '\n' + linhas.join('\n') + '\n\n';
   const dir = path.join(PUBLIC, 'gpt/seo-02'); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, id + '.txt'), bloco + prompt);
+  const c = COMPL[id];
+  if (c) {
+    const sel = [...fams.filter(f => c.familias.includes(f)).map(f => [f, js.filter(j => j.series === f)]), ['Outros (modelos que ainda faltam descrever)', js.filter(j => c.outros.includes(j.name.toUpperCase()))]].filter(([, l]) => l.length);
+    const ln = sel.flatMap(([nome, l]) => [`GRUPO PARA ESCREVER AGORA: ${nome} — ${l.length} ${l.length === 1 ? 'modelo' : 'modelos'}, pesos de ${faixa(l)}`, ...l.map(j => `  - ${j.name}: pesos ${pesos(j).map(fm).join(' / ')} g; ${j.colors.length} cores; página oficial ${j.links.manufacturer}`)]);
+    const aviso = `COMPLEMENTO — LEIA ISTO PRIMEIRO. Esta é a segunda rodada da marca ${m.name}. Já temos o texto de: ${c.jaTem}, além de história, linha do tempo e perguntas. Escreva SOMENTE os grupos listados abaixo, no mesmo formato JSON de sempre: preencha "familias" (uma entrada por grupo de família), "outros" (só os modelos listados no grupo "Outros"), "fontes" e "lacunas"; deixe "historia", "linha_do_tempo", "faq" e "termos_de_busca" como listas ou textos vazios. Mantenha os nomes dos grupos exatamente como estão. Todas as regras abaixo continuam valendo (nada inventado, cada fato com fonte aberta por você agora).\n\n`;
+    fs.writeFileSync(path.join(dir, id + '-complemento.txt'), aviso + `MARCA: ${m.name}\n` + ln.join('\n') + '\n\n' + prompt);
+    console.log(`gpt/seo-02/${id}-complemento.txt: ${sel.length} grupos`);
+  }
   console.log(`gpt/seo-02/${id}.txt: ${((bloco + prompt).length / 1024).toFixed(1)} KB`);
 }

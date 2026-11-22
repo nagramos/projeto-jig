@@ -4,10 +4,35 @@
   "manufacturer": "duo",
   "name": "Drag Metal TG Heavy",
   "nameJa": null,
-  "series": null,
+  "series": "Drag Metal",
   "category": "metal-jig",
   "status": "reviewed",
-  "sizes": [],
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": 60,
+      "widthMm": null,
+      "priceJpy": 3190
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 65,
+      "widthMm": null,
+      "priceJpy": 3410
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": 3740
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 75,
+      "widthMm": null,
+      "priceJpy": 4290
+    }
+  ],
   "variants": [],
   "colors": [
     {
@@ -18,7 +43,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/duo/drag-metal-tg-heavy/PHA0026.webp",
       "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/06/DMTG_HEAVY_PHA0026.jpg"
@@ -31,7 +61,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/duo/drag-metal-tg-heavy/PHA0040.webp",
       "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/06/DMTG_HEAVY_PHA0040.jpg"
@@ -44,7 +79,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/duo/drag-metal-tg-heavy/PHA0055.webp",
       "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/06/DMTG_HEAVY_PHA0055.jpg"
@@ -57,7 +97,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/duo/drag-metal-tg-heavy/PHA0187.webp",
       "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/06/DMTG_HEAVY_PHA0187.jpg"
@@ -70,7 +115,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/duo/drag-metal-tg-heavy/PJA0005.webp",
       "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/06/DMTG_HEAVY_PJA0005.jpg"
@@ -83,7 +133,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/duo/drag-metal-tg-heavy/PJA0045.webp",
       "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/06/DMTG_HEAVY_PJA0045.jpg"
@@ -96,7 +151,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/duo/drag-metal-tg-heavy/PJA0101.webp",
       "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/06/DMTG_HEAVY_PJA0101.jpg"
@@ -109,7 +169,12 @@
       "family": null,
       "familyJa": null,
       "isNew": false,
-      "weightsG": [],
+      "weightsG": [
+        80,
+        100,
+        120,
+        150
+      ],
       "jan": [],
       "image": "/images/jigs/duo/drag-metal-tg-heavy/PCC0509.webp",
       "sourceImage": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/06/DMTG_HEAVY_PCC0509.jpg"
@@ -145,7 +210,8 @@
     "reader": "duo",
     "url": "https://www.duo-inc.co.jp/product/45",
     "fetchedAt": "2026-11-06",
-    "reviewedAt": "2026-11-06"
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, medidas e preços (com imposto) lidos da página oficial em 22/11/2026."
   },
   "discontinued": false,
   "features": [],

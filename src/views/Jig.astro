@@ -184,7 +184,7 @@ const jsonLd = [
 
     {jig.videos?.length > 0 && (
       <section style="padding-top:0">
-        <div class="sec-head"><div><div class="kicker">{t('Vídeos')} <span class="jp">動画</span></div><h2>{t('Jigs em ação')}</h2></div></div>
+        <div class="sec-head"><div><div class="kicker">{t('Vídeos')} <span class="jp">動画</span></div><h2>{lang === 'en' ? `${jig.name} videos` : `Vídeos do ${jig.name}`}</h2></div></div>
         <div class="videos">{jig.videos.map(v => <div class="video"><iframe src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}`} title={v.title || jig.name} loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>)}</div>
       </section>
     )}

@@ -169,6 +169,25 @@ export function videosEmAcao() {
   }
   return lista;
 }
+/** Catálogo da página Vídeos: cada vídeo uma vez, com todas as fichas em que aparece.
+ *  Item: { id, title, channel, lang, jigs: [jig], fab } (fab = marca da primeira ficha). Ordem: marcas alternadas, a de mais vídeos primeiro. */
+export function videosCatalogo() {
+  const mapa = new Map();
+  for (const j of jigs) for (const v of j.videos || []) {
+    if (!v.youtubeId) continue;
+    let e = mapa.get(v.youtubeId);
+    if (!e) { e = { id: v.youtubeId, title: '', channel: '', lang: '', jigs: [], fab: fabricante(j.manufacturer) }; mapa.set(v.youtubeId, e); }
+    if (!e.title && v.title) { e.title = v.title; e.channel = v.channel || ''; e.lang = v.lang || ''; }
+    if (!e.jigs.includes(j)) e.jigs.push(j);
+  }
+  const porMarca = new Map();
+  for (const e of mapa.values()) { const k = e.fab?.id || ''; if (!porMarca.has(k)) porMarca.set(k, []); porMarca.get(k).push(e); }
+  const filas = [...porMarca.values()].sort((a, b) => b.length - a.length);
+  for (const f of filas) f.sort((a, b) => a.jigs[0].name.localeCompare(b.jigs[0].name));
+  const lista = [];
+  for (let i = 0; filas.some(f => i < f.length); i++) for (const f of filas) if (i < f.length) lista.push(f[i]);
+  return lista;
+}
 // ---------- vídeos cadastrados (data/videos/*.json) ----------
 // Campos: titulo, youtube (link), youtubeId, canal, fabricante (opcional), jig (opcional), tema (opcional),
 // colecao ("acao" = Jigs em ação | "aprenda" = página Aprenda) e destaqueHome (true/false).

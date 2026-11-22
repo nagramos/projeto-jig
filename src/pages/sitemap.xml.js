@@ -1,5 +1,5 @@
 // Mapa do site para os buscadores: todas as páginas em português e em inglês, com os endereços alternativos (hreflang).
-import { jigs, fabricantes, urlJig, urlFab, atualizadoEm, noticias } from '../lib/dados.js';
+import { jigs, fabricantes, urlJig, urlFab, atualizadoEm, noticias, videosCatalogo } from '../lib/dados.js';
 import { SITE, rota } from '../lib/i18n.js';
 import { glossario, guias, urlArtigo } from '../lib/artigos.js';
 import { hubsPeso, hubsPais } from '../lib/hubs.js';
@@ -10,7 +10,7 @@ const hoje = dia();
 export function GET() {
   const itens = []; // { pt?, en?, lastmod }
   const comPar = (caminho, lastmod = hoje) => itens.push({ pt: caminho, en: rota('en', caminho), lastmod });
-  comPar('/'); comPar('/fabricantes/'); comPar('/jigs/'); comPar('/jigs-em-acao/');
+  comPar('/'); comPar('/fabricantes/'); comPar('/jigs/'); comPar('/videos/');
   comPar('/projeto/'); comPar('/contato/'); comPar('/jogos/jiglab/'); comPar('/app/bora/');
   const ultimoJig = dia(Math.max(...jigs.map(atualizadoEm)));
   comPar('/ultimos/', ultimoJig);
@@ -18,6 +18,7 @@ export function GET() {
   itens.push({ pt: '/aprenda/', lastmod: hoje }); // a página Aprenda existe só em português
   itens.push({ pt: '/aprenda/glossario/', lastmod: hoje }, { pt: '/aprenda/guias/', lastmod: hoje });
   for (const a of [...glossario, ...guias]) itens.push({ pt: urlArtigo(a), lastmod: a.revisado });
+  for (const id of new Set(videosCatalogo().filter(v => v.fab).map(v => v.fab.id))) comPar(`/videos/${id}/`);
   for (const h of hubsPeso) comPar(`/peso/${h.id}/`);
   for (const h of hubsPais) comPar(`/pais/${h.slug}/`);
   for (const f of fabricantes) itens.push({ pt: urlFab(f), en: urlFab(f, 'en'), lastmod: dia(Math.max(0, ...f.jigs.map(atualizadoEm))) });

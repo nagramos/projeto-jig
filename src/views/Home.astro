@@ -27,7 +27,7 @@ const rodizio = {
   aprenda: videosCadastrados.filter(x => x.colecao === 'aprenda' && x.youtubeId).map(x => [x.youtubeId, x.titulo, x.canal || '']),
 };
 const blocosVideo = [
-  { chave: 'acao', titulo: t('Vídeos por Jig'), v: vAcao, mais: rota(lang, '/jigs-em-acao/'), rotulo: t('Ver todos') },
+  { chave: 'acao', titulo: t('Vídeos de Metal Jig'), v: vAcao, mais: rota(lang, '/videos/'), rotulo: t('Ver todos') },
   { chave: 'aprenda', titulo: t('Aulas em vídeo'), v: vAprenda, mais: '/aprenda/', rotulo: t('Ver todas as aulas') },
 ];
 // Termo e guia do dia (só em português: os artigos ainda não têm tradução). O servidor escolhe pela data da publicação;

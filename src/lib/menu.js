@@ -13,10 +13,10 @@ export const MENU = [
     { id: 'peso', nome: 'Por peso', href: '/#peso' },
   ] },
   // grupo com "href" e sem "itens" = link direto, sem submenu
-  { id: 'acao', nome: 'Jigs em ação', href: '/jigs-em-acao/' },
+  { id: 'videos', nome: 'Vídeos', href: '/videos/' },
   { id: 'noticias', nome: 'Notícias', href: '/noticias/' },
   { id: 'aprenda', nome: 'Aprenda', itens: [ // a seção Aprenda existe só em português
-    { id: 'aprenda', nome: 'Vídeos', href: '/aprenda/', soPt: true },
+    { id: 'aprenda', nome: 'Aulas em vídeo', href: '/aprenda/', soPt: true },
     { id: 'aprenda-glossario', nome: 'Glossário', href: '/aprenda/glossario/', soPt: true },
     { id: 'aprenda-guias', nome: 'Guias', href: '/aprenda/guias/', soPt: true },
   ] },

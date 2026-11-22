@@ -20,7 +20,7 @@ const base = fab ? `/videos/${fab.id}/` : '/videos/';
 const caminho = pagina > 1 ? `${base}pagina/${pagina}/` : base;
 const nomeH = en ? 'Metal Jig Videos' : 'Vídeos de Metal Jig';
 const titulo0 = fab ? (en ? `${fab.name} videos: metal jigs by model` : `Vídeos ${fab.name}: metal jigs por modelo`) : (en ? 'Metal jig videos by brand and model' : 'Vídeos de metal jig por fabricante e modelo');
-const titulo = pagina > 1 ? `${titulo0} · ${en ? 'page' : 'página'} ${pagina}` : titulo0;
+const titulo = pagina > 1 ? `${titulo0} · ${en ? 'p.' : 'p.'} ${pagina}` : titulo0;
 const h1 = fab ? (en ? `${fab.name} videos` : `Vídeos ${fab.name}`) : nomeH;
 const sub = fab
   ? (en ? `${videos.length} videos of ${fab.name} metal jigs, by model.` : `${videos.length} ${videos.length === 1 ? 'vídeo' : 'vídeos'} de metal jigs ${fab.name}, por modelo.`)

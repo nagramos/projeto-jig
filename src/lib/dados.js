@@ -206,16 +206,6 @@ export function videoDestaque(colecao) {
   return v ? { ...v, fab: v.fabricante ? fabricante(v.fabricante) : null, jigObj: v.jig ? jigs.find(j => j.id === v.jig) : null } : null;
 }
 
-// ---------- página Aprenda (data/aprenda.json + vídeos com colecao "aprenda") ----------
-const arquivosAprenda = import.meta.glob('../../data/aprenda.json', { eager: true, import: 'default' });
-const APRENDA = Object.values(arquivosAprenda)[0] || { secoes: [], selecao: [] };
-const videoPorId = id => videosCadastrados.find(v => v.youtubeId === id);
-/** Dados prontos para a página: destaque, faixa de seleção e seções com os vídeos já resolvidos (na ordem do arquivo) */
-export function aprendaPagina() {
-  const r = ids => ids.map(id => videoPorId(id) || (() => { throw new Error(`Aprenda: vídeo sem registro: ${id}`); })());
-  return { ...APRENDA, destaqueVideo: r([APRENDA.destaque])[0], selecaoVideos: r(APRENDA.selecao || []), secoes: APRENDA.secoes.map(s => ({ ...s, lista: r(s.videos) })) };
-}
-
 // Notícias do mundo do jig (curadoria semanal, data/noticias.json): do mais novo ao mais antigo
 const arquivosNoticias = import.meta.glob('../../data/noticias.json', { eager: true, import: 'default' });
 export const noticias = [...((Object.values(arquivosNoticias)[0] || {}).itens || [])].sort((a, b) => b.data.localeCompare(a.data));

@@ -1,0 +1,481 @@
+{
+  "id": "little-jack/metal-adict-type01",
+  "slug": "metal-adict-type01",
+  "manufacturer": "little-jack",
+  "name": "METAL ADICT type01",
+  "nameJa": null,
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 12,
+      "lengthMm": 51,
+      "widthMm": null,
+      "priceJpy": 780
+    },
+    {
+      "weightG": 18,
+      "lengthMm": 58,
+      "widthMm": null,
+      "priceJpy": 820
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 67,
+      "widthMm": null,
+      "priceJpy": 850
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 75,
+      "widthMm": null,
+      "priceJpy": 900
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 85,
+      "widthMm": null,
+      "priceJpy": 1050
+    }
+  ],
+  "variants": [],
+  "colors": [
+    {
+      "code": "01",
+      "nameJa": "レーザーマイワシ+RP",
+      "name": "レーザーSardine +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        12,
+        18,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/001.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-01_12g_1-250x250.jpg",
+      "jan": [
+        "4589924905371",
+        "4589924905456",
+        "4589924904008",
+        "4589924904077",
+        "4589924905531"
+      ]
+    },
+    {
+      "code": "02",
+      "nameJa": "縦ホロマイワシ+RP",
+      "name": "縦Holo Sardine +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        12,
+        18,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/002.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-01_12g_2-250x250.jpg",
+      "jan": [
+        "4589924905388",
+        "4589924905463",
+        "4589924904015",
+        "4589924904084",
+        "4589924905548"
+      ]
+    },
+    {
+      "code": "03",
+      "nameJa": "縦ホロピンクイワシ+RP",
+      "name": "縦Holo Pink Sardine +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        12,
+        18,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/003.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-01_12g_3-250x250.jpg",
+      "jan": [
+        "4589924905395",
+        "4589924905470",
+        "4589924904022",
+        "4589924904091",
+        "4589924905555"
+      ]
+    },
+    {
+      "code": "04",
+      "nameJa": "ブルーピンクイワシ+RP",
+      "name": "Blue Pink Sardine +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        12,
+        18,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/004.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-01_12g_4-250x250.jpg",
+      "jan": [
+        "4589924905401",
+        "4589924905487",
+        "4589924904039",
+        "4589924904107",
+        "4589924905562"
+      ]
+    },
+    {
+      "code": "05",
+      "nameJa": "レッドゴールド+RP",
+      "name": "Red Gold +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        12,
+        18,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/005.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-01_12g_5-250x250.jpg",
+      "jan": [
+        "4589924905418",
+        "4589924905494",
+        "4589924904046",
+        "4589924904114",
+        "4589924905579"
+      ]
+    },
+    {
+      "code": "06",
+      "nameJa": "トウゴロウイワシ+RP",
+      "name": "トウゴロウSardine +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        12,
+        18,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/006.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-01_12g_6-250x250.jpg",
+      "jan": [
+        "4589924905425",
+        "4589924905500",
+        "4589924904053",
+        "4589924904121",
+        "4589924905586"
+      ]
+    },
+    {
+      "code": "07",
+      "nameJa": "サーフベイト+RP",
+      "name": "サーフBait +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        12,
+        18,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/007.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-01_12g_7-250x250.jpg",
+      "jan": [
+        "4589924905432",
+        "4589924905517",
+        "4589924905593"
+      ]
+    },
+    {
+      "code": "08",
+      "nameJa": "リアルマイワシゼブラ+RP",
+      "name": "リアルSardine Zebra +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        12,
+        18,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/008.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-01_12g_8-250x250.jpg",
+      "jan": [
+        "4589924905449",
+        "4589924905524",
+        "4589924904381",
+        "4589924904411",
+        "4589924906804"
+      ]
+    },
+    {
+      "code": "09",
+      "nameJa": "ケイムラオーシャンイワシ＋RP",
+      "name": "Keimura (UV) オーシャンSardine ＋RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        12,
+        18,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/009.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/06/ma01-30g_9-250x250.jpg",
+      "jan": [
+        "4589924908174",
+        "4589924908204",
+        "4589924906811"
+      ]
+    },
+    {
+      "code": "10",
+      "nameJa": "極カタクチレーザーホロ+RP",
+      "name": "極AnchovyレーザーHolo +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        12,
+        18,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/010.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/06/ma01-30g_10-250x250.jpg",
+      "jan": [
+        "4589924908181",
+        "4589924908211",
+        "4589924908297"
+      ]
+    },
+    {
+      "code": "11",
+      "nameJa": "チャートヘッドグローベリー+RP",
+      "name": "Chartreuse Head Glow Belly +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        12,
+        18,
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/011.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/06/ma01-30g_11-250x250.jpg",
+      "jan": [
+        "4589924908198",
+        "4589924908228",
+        "4589924905975",
+        "4589924905999",
+        "4589924908303"
+      ]
+    },
+    {
+      "code": "12",
+      "nameJa": "ゼブラグロウイワシ",
+      "name": "Zebra グロウSardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/012.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/METAL_ADICT-01-30g_12-250x250.jpg",
+      "jan": [
+        "4589924905982",
+        "4589924906002",
+        "4589924909737"
+      ]
+    },
+    {
+      "code": "13",
+      "nameJa": "ケイムラオーシャンイワシ+RP",
+      "name": "Keimura (UV) オーシャンSardine +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/013.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/06/ma01-40g_13-250x250.jpg",
+      "jan": [
+        "4589924908235",
+        "4589924908266",
+        "4589924909744"
+      ]
+    },
+    {
+      "code": "14",
+      "nameJa": "極カタクチレーザーホロ+RP",
+      "name": "極AnchovyレーザーHolo +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/014.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/06/ma01-40g_14-250x250.jpg",
+      "jan": [
+        "4589924908242",
+        "4589924908273",
+        "4589924909751"
+      ]
+    },
+    {
+      "code": "15",
+      "nameJa": "チャートヘッドグローベリー+RP",
+      "name": "Chartreuse Head Glow Belly +RP",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/015.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/06/ma01-40g_15-250x250.jpg",
+      "jan": [
+        "4589924908259",
+        "4589924908280"
+      ]
+    },
+    {
+      "code": "16",
+      "nameJa": "極キビナゴ",
+      "name": "極Silver-Stripe Herring",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/016.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/11/17-250x250.jpg",
+      "jan": [
+        "4589924909676",
+        "4589924909706"
+      ]
+    },
+    {
+      "code": "17",
+      "nameJa": "極ウルメイワシ",
+      "name": "極ウルメSardine",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/017.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/11/18-250x250.jpg",
+      "jan": [
+        "4589924909683",
+        "4589924909713"
+      ]
+    },
+    {
+      "code": "18",
+      "nameJa": "アジ",
+      "name": "Horse Mackerel",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/018.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/11/16-250x250.jpg",
+      "jan": [
+        "4589924909690",
+        "4589924909720"
+      ]
+    },
+    {
+      "code": "SP01",
+      "nameJa": null,
+      "name": "FRENCH MACKEREL",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        30,
+        40,
+        60
+      ],
+      "image": "/images/jigs/little-jack/metal-adict-type01/SP01.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2023/11/MA-01_saba-30g40g-250x250.jpg",
+      "jan": [
+        "4571549842957",
+        "4571549844098",
+        "4571549844104"
+      ]
+    }
+  ],
+  "features": [],
+  "description": {
+    "ja": "圧倒的な釣果を誇るコンパクトジグ\nアクション、フォール姿勢、ライン絡みのなさ、リアルさ、フォルム、サイズ感。\nそれら全てを兼ね備えた唯一無二のメタルジグが「METAL ADICT type-01」です。プラグ並みに作りこまれた造形とリアルプリントを施した圧倒的なリアルさに加えて、スプーンの要素を取り入れた左右非対称のボディはタングステン並みのコンパクトなシルエットでベイトを演出します。センターバランスに近いボディは飛距離とアクションを両立させ、投げてしゃくるだけではないショアジギングの奥深さを体現します。左右非対称ボディは、リトリーブ時にひらひらと動き、プラグライクな釣りでもしっかりとアピールします。フォール時にも不規則にひらひらと舞うアクションは、フラッシングと相まってターゲットを強烈に惹き付け、青物からシーバス、根魚にサーフのヒラメゲームまで対応してしまいます。同サイズ帯で際立つコンパクトなフォルムは、十分な飛距離を生むとともに、活性の低い状況でも思わずターゲットに口を使わせてしまうはずです。\n12g、18gはまさにベイトなサイズ感。\n堤防エリアや遠浅のフィールド等、従来のサイズでは攻略できなかったフィールドまでしっかりと対応できるコンパクトサイズ！フックを常夜灯でのアピールも期待できる金針仕様になっています。ライトタックルやエギングタックルでも簡単にアクションがつけられるので初心者にもおすすめです。",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/little-jack/metal-adict-type01/001.webp",
+    "gallery": [
+      "/images/jigs/little-jack/metal-adict-type01/g01.webp",
+      "/images/jigs/little-jack/metal-adict-type01/g02.webp",
+      "/images/jigs/little-jack/metal-adict-type01/g03.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.little-jack-lure.com/?page_id=3182",
+    "additional": [],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-22",
+  "addedTs": "2026-11-22T11:34:31.143Z",
+  "source": {
+    "reader": "novos/little-jack-revisao",
+    "url": "https://www.little-jack-lure.com/?page_id=3182",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": null,
+    "note": "Pesos, comprimentos, preços (sem imposto), cores, JAN e fotos copiados da página oficial. A linha tem também 80 g (fora do catálogo, que só traz até 60 g)."
+  }
+}

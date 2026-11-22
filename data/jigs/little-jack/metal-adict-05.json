@@ -3,7 +3,7 @@
   "slug": "metal-adict-05",
   "manufacturer": "little-jack",
   "name": "METAL ADICT 05",
-  "nameJa": "METAL ADICT 05",
+  "nameJa": null,
   "series": null,
   "category": "metal-jig",
   "status": "extracted",
@@ -12,217 +12,256 @@
       "weightG": 30,
       "lengthMm": 88,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 850
     },
     {
       "weightG": 40,
       "lengthMm": 98,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 900
     },
     {
       "weightG": 60,
       "lengthMm": 111,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 980
     }
   ],
   "variants": [],
   "colors": [
     {
-      "code": "1",
+      "code": "01",
       "nameJa": "極 SANMA",
       "name": "極 SANMA",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-05/001.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908952.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908952-250x250.jpg",
+      "jan": [
+        "4589924908754",
+        "4589924908853",
+        "4589924908952"
+      ]
     },
     {
-      "code": "2",
+      "code": "02",
       "nameJa": "極 IWASHI",
       "name": "極 IWASHI",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-05/002.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908976.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908976-250x250.jpg",
+      "jan": [
+        "4589924908761",
+        "4589924908860",
+        "4589924908969"
+      ]
     },
     {
-      "code": "3",
-      "nameJa": "MAIWASHI VERTICAL HOLO",
+      "code": "03",
+      "nameJa": null,
       "name": "MAIWASHI VERTICAL HOLO",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-05/003.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908969.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908969-250x250.jpg",
+      "jan": [
+        "4589924908778",
+        "4589924908877",
+        "4589924908976"
+      ]
     },
     {
-      "code": "4",
+      "code": "04",
       "nameJa": "極 KATAKUCHI",
       "name": "極 KATAKUCHI",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-05/004.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908983.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908983-250x250.jpg",
+      "jan": [
+        "4589924908785",
+        "4589924908884",
+        "4589924908983"
+      ]
     },
     {
-      "code": "5",
-      "nameJa": "IKANAGO",
+      "code": "05",
+      "nameJa": null,
       "name": "IKANAGO",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-05/005.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908990.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908990-250x250.jpg",
+      "jan": [
+        "4589924908792",
+        "4589924908891",
+        "4589924908990"
+      ]
     },
     {
-      "code": "6",
-      "nameJa": "TACHIUO",
+      "code": "06",
+      "nameJa": null,
       "name": "TACHIUO",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-05/006.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924909003.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924909003-250x250.jpg",
+      "jan": [
+        "4589924908808",
+        "4589924908907",
+        "4589924909003"
+      ]
     },
     {
-      "code": "7",
-      "nameJa": "BLUE PINK SANMA",
+      "code": "07",
+      "nameJa": null,
       "name": "BLUE PINK SANMA",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-05/007.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924909010.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924909010-250x250.jpg",
+      "jan": [
+        "4589924908815",
+        "4589924908914",
+        "4589924909010"
+      ]
     },
     {
-      "code": "8",
-      "nameJa": "KEIMURA IWASHI",
+      "code": "08",
+      "nameJa": null,
       "name": "KEIMURA IWASHI",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-05/008.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924909034.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924909034-250x250.jpg",
+      "jan": [
+        "4589924908822",
+        "4589924908921",
+        "4589924909027"
+      ]
     },
     {
-      "code": "9",
-      "nameJa": "CHART HEAD GLOW BELLY",
+      "code": "09",
+      "nameJa": null,
       "name": "CHART HEAD GLOW BELLY",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-05/009.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924909027.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924909027-250x250.jpg",
+      "jan": [
+        "4589924908839",
+        "4589924908938",
+        "4589924909034"
+      ]
     },
     {
       "code": "10",
-      "nameJa": "GREEN GOLD",
+      "nameJa": null,
       "name": "GREEN GOLD",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         30,
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-05/010.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924909041.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924909041-250x250.jpg",
+      "jan": [
+        "4589924908846",
+        "4589924908945",
+        "4589924909041"
+      ]
     },
     {
       "code": "11",
       "nameJa": "極 KIBINAGO",
       "name": "極 KIBINAGO",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
+        30,
+        40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/metal-adict-05/011.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/08/05-kibinago.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2021/08/05-kibinago-250x250.jpg",
+      "jan": [
+        "4571549840434",
+        "4571549840441",
+        "4571549840458"
+      ]
     }
   ],
   "features": [],
   "description": {
-    "ja": "METAL ADICTシリーズに待望のロングジグが登場!ショアからオフショアまで幅広く対応! シリーズの最大の特徴であるリアルフォルムとリアルフィニッシュはそのままに、シャクリ易さと細長くリアルなベイトフォルムに特徴を持たせたタイプ05は、サンマをモチーフに先端を尖らせたリアルなフォルムからシャクリ時に僅かな力で強い跳ね上がるアクションを生み、また、フォール時には、ターゲットにナチュラルに長くアピールする水平フォールを採用。キビキビとした逃げ惑うベイトの動きとヒラを打ちフラッシングしながら弱ったベイトを連想させる水平フォールでターゲットを翻弄します。",
+    "ja": "超リアル＆ハイレスポンスのロングモデル登場！\nシリーズの最大の特徴であるリアルフォルムとリアルフィニッシュはそのままに、シャクリ易さと細長くリアルなベイトフォルムに特徴を持たせたタイプ05は、サンマをモチーフに先端を尖らせたリアルなフォルムからシャクリ時に僅かな力で強い跳ね上がるアクションを生み、また、フォール時には、ターゲットにナチュラルに長くアピールする水平フォールを採用。キビキビとした逃げ惑うベイトの動きとヒラを打ちフラッシングしながら弱ったベイトを連想させる水平フォールでターゲットを翻弄します。",
     "pt": "Jig longo da série METAL ADICT, inspirado no sanma (peixe-sabre do Pacífico) de ponta afilada: salta forte com pouca força no jerk e cai na horizontal, balançando e brilhando como isca fraca. Do costão ao offshore. Cores com acabamento realista. A tabela do fabricante vai até 150 g; aqui entram só os pesos de até 60 g (30, 40 e 60 g), com anzol duplo assist BKK de fábrica."
   },
   "images": {
     "main": "/images/jigs/little-jack/metal-adict-05/001.webp",
-    "gallery": []
+    "gallery": [
+      "/images/jigs/little-jack/metal-adict-05/g01.webp",
+      "/images/jigs/little-jack/metal-adict-05/g02.webp",
+      "/images/jigs/little-jack/metal-adict-05/g03.webp"
+    ]
   },
   "videos": [],
   "links": {
@@ -237,9 +276,10 @@
   "addedAt": "2026-11-13",
   "addedTs": "2026-11-13T22:14:50.017Z",
   "source": {
-    "reader": "little-jack",
+    "reader": "novos/little-jack-revisao",
     "url": "https://www.little-jack-lure.com/?page_id=2933",
-    "fetchedAt": "2026-11-13",
-    "reviewedAt": null
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": null,
+    "note": "Pesos, comprimentos, preços (sem imposto), cores, JAN e fotos copiados da página oficial. A linha tem também 80/100/125/150 g (fora do catálogo, que só traz até 60 g)."
   }
 }

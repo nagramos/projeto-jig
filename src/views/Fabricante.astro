@@ -19,6 +19,7 @@ const resumo = lang === 'en'
   ? (fab.summary?.en || `${fab.name}${fab.nameJa ? ` (${fab.nameJa})` : ''} is a jig brand${paisNome ? ` from ${paisNome}` : ''}. Jigpedia lists ${jigsFab.length} ${jigsFab.length === 1 ? 'model' : 'models'} with weights${totalCores(jigsFab) ? ', colors' : ''} and lengths.`)
   : (fab.summary?.pt || '');
 const historia = lang === 'en' ? (fab.history?.en || '') : (fab.history?.pt || '');
+const ed = fab.editorial || null; const L = o => (o ? (lang === 'en' ? o.en : o.pt) : '');
 const dados = [
   [t('Sede'), fab.headquarters && fab.headquarters !== nomePais(fab.country) && fab.headquarters !== nomePais(fab.country, lang) ? fab.headquarters : null],
   [t('Fundação'), fab.founded],
@@ -39,8 +40,8 @@ const leve = comPeso.length ? comPeso.reduce((a, b) => (Math.min(...b.p) < Math.
 const pesado = comPeso.length ? comPeso.reduce((a, b) => (Math.max(...b.p) > Math.max(...a.p) ? b : a)) : null;
 const maisCores = [...jigsFab].sort((a, b) => (b.colors?.length || 0) - (a.colors?.length || 0))[0];
 const foraLinha = jigsFab.filter(j => j.discontinued).length;
-const faq = [];
-if (jigsFab.length >= 3) {
+const faq = ed?.faq ? ed.faq.map(x => [L(x.q), L(x.a)]) : [];
+if (!ed?.faq && jigsFab.length >= 3) {
   faq.push([t('Quantos jigs da {m} estão na Jigpedia?', { m: fab.name }), t('A Jigpedia tem {k} modelos da {m}, com pesos de {f} e {c} cores cadastradas.', { k: jigsFab.length, m: fab.name, f: faixaTotal(jigsFab, lang), c: cores })]);
   if (leve && pesado && Math.min(...leve.p) !== Math.max(...pesado.p)) faq.push([t('Qual é o jig mais leve e o mais pesado da {m}?', { m: fab.name }), t('O mais leve do catálogo é o {a}, de {pa}; o mais pesado é o {b}, de {pb}.', { a: nomeModelo(leve.j), pa: textoPesos([Math.min(...leve.p)], lang), b: nomeModelo(pesado.j), pb: textoPesos([Math.max(...pesado.p)], lang) })]);
   if (famDados.filter(s => s.chave !== '__outros').length >= 2) faq.push([t('Quais são as séries da {m}?', { m: fab.name }), t('As séries cadastradas são: {l}.', { l: famDados.filter(s => s.chave !== '__outros').map(s => `${s.nome} (${s.quantidade})`).join(', ') })]);
@@ -96,38 +97,34 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
   </div>
 
   <main class="wrap">
-    {(resumo || historia || dados.length > 0 || fab.filhas || fab.marcaMae) && (
-      <section class="sobre-marca" style="padding-bottom:0">
-        <div class="sec-head"><div><div class="kicker">{t('A marca')} <span class="jp">ブランド</span></div><h2>{t('Sobre {n}', { n: fab.name })}</h2></div></div>
-        {dados.length > 0 && <dl class="dados-marca">{dados.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
-        {resumo && <p>{resumo}</p>}
-        {fontesMarca.length > 0 && <p class="fontes-marca">{t('Fontes')}: {fontesMarca.map(([h, u], i) => <>{i > 0 && ' · '}<a href={u} target="_blank" rel="noopener">{h} ↗</a></>)}</p>}
-        {fab.filhas && <p>{t('Marcas do grupo')}: {fab.filhas.map((x, i) => <>{i > 0 && ' · '}<a href={urlFab(x, lang)}>{x.name}</a></>)}</p>}
-        {fab.marcaMae && <p>{t('Parte do grupo')} <a href={urlFab(fab.marcaMae, lang)}>{fab.marcaMae.name}</a>.</p>}
-        {historia && <p>{historia}</p>}
-      </section>
-    )}
-
     {famDados.length >= 2 && (
       <section class="familias" aria-labelledby="familias-t">
-        <div class="sec-head"><div><div class="kicker">{t('A linha')} <span class="jp">シリーズ</span></div><h2 id="familias-t">{t('Famílias de {m}', { m: fab.name })}</h2></div></div>
+        <div class="sec-head"><h2 id="familias-t">{t('Jigs {m} por família', { m: fab.name })}</h2></div>
         <div class="fam-grade">
-          {famDados.map(s => (
-            <a class="fam" href={`?serie=${encodeURIComponent(s.chave)}#modelos`} data-s={s.chave}>
-              <span class="fam-img">{s.foto ? <img src={s.foto} alt={`${fab.name} ${s.nome}`} loading="lazy" decoding="async"> : null}</span>
-              <span class="fam-txt">
-                <b>{s.nome}</b>
-                <span>{s.quantidade === 1 ? t('{n} modelo', { n: s.quantidade }) : t('{n} modelos', { n: s.quantidade })}</span>
-                <small>{[s.faixa, s.cores ? t('{n} cores', { n: s.cores }) : ''].filter(Boolean).join(' · ')}</small>
-              </span>
-            </a>
-          ))}
+          {famDados.map(s => {
+            const c = ed?.cartoes?.[s.chave];
+            return (
+              <a class="fam" href={`?serie=${encodeURIComponent(s.chave)}#modelos`} data-s={s.chave}>
+                <span class="fam-img">{s.foto ? <img src={s.foto} alt={`${fab.name} ${s.nome}`} loading="lazy" decoding="async"> : null}</span>
+                <span class="fam-txt">
+                  <b>{s.nome}</b>
+                  {c && <span class="fam-curta">{L(c.curta)}</span>}
+                  <span class="fam-n">{s.quantidade === 1 ? t('{n} modelo', { n: s.quantidade }) : t('{n} modelos', { n: s.quantidade })}</span>
+                  <small>{[s.faixa, s.cores ? t('{n} cores', { n: s.cores }) : ''].filter(Boolean).join(', ')}</small>
+                </span>
+              </a>
+            );
+          })}
+        </div>
+        <div class="fam-painel" id="fam-painel" hidden>
+          <div><h3 id="fp-t"></h3><p id="fp-p"></p></div>
+          <button type="button" id="fp-x" aria-label={t('Mostrar todos os modelos')}>×</button>
         </div>
       </section>
     )}
 
     <section class="maker-cat" id="modelos">
-      <div class="sec-head"><div><div class="kicker">{t('Catálogo')} <span class="jp">ラインナップ</span></div><h2>{t('Modelos')}</h2></div></div>
+      <div class="sec-head"><h2>{famDados.length >= 2 ? t('Todos os jigs') : t('Modelos')}</h2></div>
       {lista.length > 0 && famDados.length < 2 && (
         <div class="chips" id="series" style="margin-bottom:16px">
           <button type="button" class="chip on" data-s="">{t('Todas as séries')} <span>{jigsFab.length}</span></button>
@@ -147,9 +144,33 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
       </div>
     </section>
 
+    {(resumo || historia || dados.length > 0 || fab.filhas || fab.marcaMae) && (
+      <details class="sobre-linha" id="sobre">
+        <summary><span class="sl-t">{t('Sobre {n}', { n: fab.name })}</span><span class="sl-s">{[paisNome, fab.founded ? t('desde {a}', { a: fab.founded }) : ''].filter(Boolean).join(', ')}</span></summary>
+        <div class="sl-corpo sobre-marca">
+          {dados.length > 0 && <dl class="dados-marca">{dados.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
+          {resumo && <p>{resumo}</p>}
+          {fontesMarca.length > 0 && <p class="fontes-marca">{t('Fontes')}: {fontesMarca.map(([h, u], i) => <>{i > 0 && ', '}<a href={u} target="_blank" rel="noopener">{h} ↗</a></>)}</p>}
+          {fab.filhas && <p>{t('Marcas do grupo')}: {fab.filhas.map((x, i) => <>{i > 0 && ', '}<a href={urlFab(x, lang)}>{x.name}</a></>)}</p>}
+          {fab.marcaMae && <p>{t('Parte do grupo')} <a href={urlFab(fab.marcaMae, lang)}>{fab.marcaMae.name}</a>.</p>}
+          {historia && historia.split('\n\n').map(p => <p>{p}</p>)}
+          {ed?.organizacao && <><h3 class="sub-marca">{t('Como a linha se organiza')}</h3><p>{L(ed.organizacao)}</p></>}
+          {ed?.familias && <div class="fam-detalhe">
+            <h3 class="sub-marca">{t('Cada família em detalhe')}</h3>
+            {famDados.filter(s => s.chave !== '__outros' && ed.familias[s.nome]).map(s => <article data-fam={s.chave}><h4>{s.nome}</h4><p>{L(ed.familias[s.nome])}</p></article>)}
+            {ed.outros && <article data-fam="__outros"><h4>{t('Outros modelos')}</h4><p>{L(ed.outros)}</p><ul>{ed.outros.modelos.map(x => <li><b>{x.nome}</b>: {L(x)}</li>)}</ul></article>}
+          </div>}
+          {ed?.linhaDoTempo?.length > 0 && <div class="linha-tempo">
+            <h3 class="sub-marca">{t('Linha do tempo')}</h3>
+            <ol>{ed.linhaDoTempo.map(x => <li><b>{x.ano}</b><span>{L(x)}</span></li>)}</ol>
+          </div>}
+        </div>
+      </details>
+    )}
+
     {faq.length > 0 && (
       <section class="faq" aria-labelledby="faq-t">
-        <div class="sec-head"><div><div class="kicker">{t('Dúvidas comuns')} <span class="jp">よくある質問</span></div><h2 id="faq-t">{t('Perguntas frequentes sobre {m}', { m: fab.name })}</h2></div></div>
+        <div class="sec-head"><h2 id="faq-t">{t('Perguntas frequentes sobre {m}', { m: fab.name })}</h2></div>
         {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
       </section>
     )}
@@ -159,6 +180,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
       <p>{t('A Jigpedia é uma enciclopédia sem loja: não vende produtos. Os dados e as fotos vêm do site oficial do fabricante, e as imagens e marcas pertencem a ele.')}
         {ultimaLeitura && <> {t('Última leitura do site oficial: {d}.', { d: lang === 'en' ? ultimaLeitura : dataBr(ultimaLeitura) })}</>}
         {fab.links?.website && <> <a href={fab.links.website} target="_blank" rel="noopener">{t('Ver o catálogo oficial')} ↗</a></>}</p>
+      {ed?.fontes?.length > 0 && <><b class="fontes-t">{t('Fontes dos textos')}</b><ul class="fontes-lista">{ed.fontes.map(f => <li><a href={f.url} target="_blank" rel="noopener">{L(f)} ↗</a></li>)}</ul></>}
     </aside>
   </main>
 </Base>
@@ -175,6 +197,11 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
     botoes.forEach(b => b.classList.toggle('on', b.dataset.s === serie));
     document.querySelectorAll('.fam').forEach(a => a.classList.toggle('on', a.dataset.s === serie));
     const lc = document.getElementById('limpar-cat'); if (lc) lc.hidden = !serie;
+    const painel = document.getElementById('fam-painel');
+    if (painel) {
+      const art = serie && document.querySelector(`article[data-fam="${CSS.escape(serie)}"]`);
+      if (art) { document.getElementById('fp-t').textContent = art.querySelector('h4').textContent; document.getElementById('fp-p').textContent = art.querySelector('p').textContent; painel.hidden = false; } else painel.hidden = true;
+    }
     let n = 0;
     for (const it of itens) {
       const card = it.firstElementChild;
@@ -185,7 +212,8 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
     contagem.textContent = (n === 1 ? T.um : T.varios).replace('#', String(n));
   }
   botoes.forEach(b => b.addEventListener('click', () => { serie = b.dataset.s; aplicar(); }));
-  document.querySelectorAll('.fam').forEach(a => a.addEventListener('click', e => { e.preventDefault(); serie = a.dataset.s; aplicar(); document.getElementById('modelos').scrollIntoView({ behavior: 'smooth' }); }));
+  document.querySelectorAll('.fam').forEach(a => a.addEventListener('click', e => { e.preventDefault(); serie = a.dataset.s; aplicar(); }));
+  document.getElementById('fp-x')?.addEventListener('click', () => { serie = ''; aplicar(); });
   peso.addEventListener('change', aplicar);
   document.getElementById('limpar-cat')?.addEventListener('click', () => { serie = ''; aplicar(); });
   aplicar();

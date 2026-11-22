@@ -596,18 +596,45 @@ html.menu-aberto{overflow:hidden}
 .fam-grade{display:flex;flex-wrap:nowrap;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:2px 2px 12px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
 .fam-grade::-webkit-scrollbar{height:6px}
 .fam-grade::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px}
-.fam{flex:0 0 auto;width:min(170px,44vw);scroll-snap-align:start;display:flex;flex-direction:column;align-items:stretch;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 10px 12px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s,box-shadow .15s}
-.fam:hover,.fam:focus-visible{border-color:var(--shu);transform:translateY(-2px)}
-.fam.on{border-color:var(--shu);box-shadow:0 0 0 2px rgba(200,64,42,.18)}
-.fam-img{width:100%;aspect-ratio:1/1;border-radius:10px;background:#f4f6f8;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.fam{flex:0 0 auto;width:min(200px,56vw);scroll-snap-align:start;display:flex;flex-direction:column;align-items:stretch;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 10px 14px;color:inherit;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.fam:hover,.fam:focus-visible{border-color:var(--shu)}
+.fam.on{border-color:var(--shu);box-shadow:0 0 0 2px rgba(200,64,42,.2)}
+.fam-img{position:relative;width:100%;aspect-ratio:1/1;border-radius:10px;background:#f4f6f8;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .fam-img img{width:100%;height:100%;object-fit:contain}
-.fam-txt{display:flex;flex-direction:column;gap:1px;min-width:0;padding:0 2px}
-.fam b{font-size:15px;line-height:1.25;color:var(--ai)}
-.fam-txt span{font-size:13px}
+.fam-txt{display:flex;flex-direction:column;gap:3px;min-width:0;padding:0 2px}
+.fam b{font-size:16px;line-height:1.25;color:var(--ai)}
+.fam-curta{font-size:13px;line-height:1.4;color:var(--ink,inherit)}
+.fam-n{font-size:13px;font-weight:600;margin-top:4px}
 .fam small{font-size:12px;color:var(--muted);line-height:1.35}
-@media(min-width:861px){.fam{width:196px}}
+@media(min-width:861px){.fam{width:228px}}
+.fam-painel{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;margin-top:6px;padding:14px 16px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--shu);border-radius:12px;max-width:820px}
+.fam-painel[hidden]{display:none}
+.fam-painel h3{margin:0 0 4px;font-size:17px;color:var(--ai)}
+.fam-painel p{margin:0;font-size:14.5px;line-height:1.6}
+.fam-painel button{flex:0 0 auto;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:20px;line-height:1;color:var(--muted);cursor:pointer}
 .limpar-cat{margin-left:auto;background:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--ai);cursor:pointer}
 .limpar-cat[hidden]{display:none}
+.sub-marca{margin:20px 0 8px;font-size:18px;color:var(--indigo,var(--ai))}
+.sobre-linha{margin:var(--secao-y,32px) 0 0;background:#fff;border:1px solid var(--line);border-radius:14px}
+.sobre-linha>summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:12px;padding:15px 18px}
+.sobre-linha>summary::-webkit-details-marker{display:none}
+.sobre-linha>summary::after{content:'';flex:0 0 auto;margin-left:auto;align-self:center;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
+.sobre-linha[open]>summary::after{transform:rotate(-135deg)}
+.sl-t{font-weight:700;color:var(--ai);font-size:17px;flex:0 0 auto}
+.sl-s{color:var(--muted);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.sl-corpo{padding:2px 18px 20px;max-width:800px}
+.fam-detalhe,.linha-tempo{max-width:760px;padding-top:6px}
+.fam-detalhe article{margin:0 0 18px}
+.fam-detalhe h4{margin:0 0 4px;font-size:16px;color:var(--ai)}
+.fam-detalhe p{margin:0 0 8px;line-height:1.65}
+.fam-detalhe ul{margin:6px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.55}
+.linha-tempo ol{list-style:none;margin:0 0 0 8px;padding:0;border-left:2px solid var(--line)}
+.linha-tempo li{display:flex;gap:14px;padding:0 0 16px 16px;position:relative}
+.linha-tempo li::before{content:'';position:absolute;left:-6px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--shu)}
+.linha-tempo b{flex:0 0 46px;color:var(--ai)}
+.linha-tempo span{line-height:1.55}
+.fontes-t{display:block;margin-top:12px;font-size:13px}
+.fontes-lista{margin:6px 0 0;padding-left:18px;font-size:13px;line-height:1.6}
 .faq{max-width:760px;padding-top:var(--secao-y,32px)}
 .faq details{border-bottom:1px solid var(--line);padding:2px 0}
 .faq summary{cursor:pointer;font-weight:600;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
@@ -955,3 +982,23 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .fontes-marca a{color:var(--shu);font-weight:600}
 
 .hub-contexto p{max-width:75ch;line-height:1.65}
+
+/* Página de marca no celular: topo compacto para as famílias e os jigs aparecerem logo na primeira tela */
+@media(max-width:860px){
+  .maker-hero{grid-template-columns:72px 1fr;gap:10px 14px;align-items:start;padding:10px 0 14px}
+  .maker-hero .tile{width:72px;height:72px;padding:6px}
+  .maker-hero .tile img{max-height:44px}
+  .maker-hero h1{font-size:28px;margin:0}
+  .maker-hero .jp{font-size:14px}
+  .maker-hero .crumbs{font-size:12px;margin-bottom:2px}
+  .maker-hero .facts{display:flex;flex-wrap:wrap;gap:2px 14px;margin:8px 0 0}
+  .maker-hero .facts div{background:none;padding:0;display:flex;gap:5px;align-items:baseline}
+  .maker-hero .facts b{display:inline;font-size:15px}
+  .maker-hero .facts span{font-size:13px}
+  .maker-hero .maker-links{grid-column:1/-1;gap:8px;justify-content:flex-start}
+  .maker-hero .mlink{font-size:0;gap:0;padding:4px}
+  .maker-hero .mlink i{width:34px;height:34px}
+  .familias{padding-top:14px}
+  .familias .sec-head{margin-bottom:14px}
+  .familias .sec-head h2{font-size:22px}
+}

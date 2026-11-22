@@ -3,7 +3,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 const RAIZ = path.resolve(import.meta.dirname, '..');
 const cur = JSON.parse(fs.readFileSync(path.join(RAIZ, `ferramentas/brutos/videos/${process.argv[2]}.json`), 'utf8'));
-const OFICIAL = /DAIWA Salt Water Fishing|SHIMANO TV公式|Shimano Fishing NZ|DUO公式|Palms official|JACKALLSTATION|XESTATV|studio jackson|Megabass Channel/i;
+const OFICIAL = /DAIWA Salt Water Fishing|DAIWA JAPAN|SHIMANO TV公式|Shimano Fishing NZ|DUO公式|Palms official|JACKALLSTATION|XESTATV|studio jackson|Megabass Channel|リトルジャック|Little Jack/i;
 const ids = [...new Set(Object.values(cur.fichas).flat())]; const info = {};
 for (const id of ids) {
   const r = await fetch(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${id}&format=json`);

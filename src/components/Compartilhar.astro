@@ -1,0 +1,24 @@
+---
+// Botão "Compartilhar" (menu do celular ou copia o link) e link "Viu algum erro?" (DM no Instagram).
+const { lang = 'pt', so = 'ambos' } = Astro.props; // so: 'ambos' | 'compartilhar' | 'erro'
+const en = lang === 'en';
+const L = {
+  compartilhar: en ? 'Share' : 'Compartilhar',
+  copiado: en ? 'Link copied' : 'Link copiado',
+  erro: en ? 'Spotted a mistake?' : 'Viu algum erro?',
+};
+---
+{so !== 'erro' && <button type="button" class="btn ghost btn-comp" data-copiado={L.copiado} data-titulo={L.compartilhar}>{L.compartilhar}</button>}
+{so !== 'compartilhar' && <a class="link-erro" href="https://ig.me/m/macrojig" target="_blank" rel="noopener">{L.erro}</a>}
+<script is:inline>
+  (function () {
+    if (window.__compInit) return; window.__compInit = 1;
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('.btn-comp'); if (!b) return;
+      var url = location.href.split('#')[0], titulo = document.title;
+      if (navigator.share) { navigator.share({ title: titulo, url: url }).catch(function () {}); return; }
+      var ok = function () { var o = b.textContent; b.textContent = b.dataset.copiado; setTimeout(function () { b.textContent = o; }, 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(ok, function () {});
+    });
+  })();
+</script>

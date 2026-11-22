@@ -1,4 +1,5 @@
 ---
+import Compartilhar from '../components/Compartilhar.astro';
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import { urlArtigo, achar, CATEGORIAS } from '../lib/artigos.js';
@@ -36,7 +37,7 @@ const ld = [
   </div>
   <main class="wrap pag-artigo">
     <article class="art-corpo">
-      <p class="art-meta"><a class="art-tag" href={`/aprenda/${a.tipo}/`}>{CATEGORIAS[a.categoria]}</a></p>
+      <p class="art-meta"><a class="art-tag" href={`/aprenda/${a.tipo}/`}>{CATEGORIAS[a.categoria]}</a><Compartilhar so="compartilhar" /></p>
       {a.capa && (
         <figure class="art-capa">
           <img src={a.capa.src} alt={a.capa.alt} width="1600" height="900" fetchpriority="high" decoding="async">
@@ -76,7 +77,7 @@ const ld = [
           <ul class="art-fontes">{a.fontes.map(f => <li><a href={f.url} target="_blank" rel="noopener">{f.rotulo || host(f.url)}</a> <small>{host(f.url)}</small></li>)}</ul>
         </section>)}
 
-      <p class="art-rev">Revisado em {data}. Trajetórias e esquemas deste site são ilustrações, não medições de um modelo.</p>
+      <p class="art-rev">Revisado em {data}. Trajetórias e esquemas deste site são ilustrações, não medições de um modelo. <Compartilhar so="erro" /></p>
     </article>
   </main>
   <script is:inline>

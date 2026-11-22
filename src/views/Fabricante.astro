@@ -150,6 +150,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
         <div class="sl-corpo sobre-marca">
           {dados.length > 0 && <dl class="dados-marca">{dados.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
           {resumo && <p>{resumo}</p>}
+          {fab.historyLink?.url && <p class="fontes-marca"><a href={fab.historyLink.url} target="_blank" rel="noopener">{lang === 'en' ? fab.historyLink.en : fab.historyLink.pt} ↗</a></p>}
           {fontesMarca.length > 0 && <p class="fontes-marca">{t('Fontes')}: {fontesMarca.map(([h, u], i) => <>{i > 0 && ', '}<a href={u} target="_blank" rel="noopener">{h} ↗</a></>)}</p>}
           {fab.filhas && <p>{t('Marcas do grupo')}: {fab.filhas.map((x, i) => <>{i > 0 && ', '}<a href={urlFab(x, lang)}>{x.name}</a></>)}</p>}
           {fab.marcaMae && <p>{t('Parte do grupo')} <a href={urlFab(fab.marcaMae, lang)}>{fab.marcaMae.name}</a>.</p>}

@@ -258,8 +258,7 @@ footer.site .ig:hover{color:var(--indigo)}
 .vmais{display:block;margin:28px auto 0;padding:11px 26px;border:1px solid var(--indigo);border-radius:999px;background:#fff;color:var(--indigo);font:inherit;font-weight:700;cursor:pointer}
 
 
-/* =====================================================================
-   Home v2 — pensada primeiro para o celular; no computador só se expande.
+/* ==============================================================   Home v2 — pensada primeiro para o celular; no computador só se expande.
    Cada bloco ocupa uma linha (carrossel horizontal no celular).
    ===================================================================== */
 .rolavel{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch}
@@ -1042,3 +1041,10 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
   .vmarcas{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:8px;scrollbar-width:thin;margin-right:-16px;padding-right:16px}
   .vmarcas .chip{flex:0 0 auto;white-space:nowrap}
 }
+.vfig{margin:0}
+.vfig figcaption{margin-top:8px;font-size:14px;line-height:1.4;display:flex;flex-direction:column;gap:2px}
+.vfig figcaption b{font-weight:600;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vfig figcaption span{color:var(--muted);font-size:13px}
+.vfig .video{border-radius:12px}
+.vfig .video .play{width:56px;height:56px;box-shadow:0 0 0 7px rgba(212,67,42,.25)}
+.vfig .video .play::after{border-left-width:16px;border-top-width:10px;border-bottom-width:10px;margin-left:5px}

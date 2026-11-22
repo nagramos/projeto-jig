@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { rota, SITE } from '../lib/i18n.js';
+const { lang = 'pt' } = Astro.props;
+const en = lang === 'en';
+const titulo = en ? 'Contact' : 'Contato';
+const descricao = en ? 'Report an error, suggest a jig or brand, or get in touch with Jigpedia through Instagram @MacroJig.' : 'Avise um erro, sugira um jig ou uma marca, ou fale com o Jigpedia pelo Instagram @MacroJig.';
+const ld = [{ '@context': 'https://schema.org', '@type': 'ContactPage', name: titulo, url: SITE + rota(lang, '/contato/'), inLanguage: en ? 'en' : 'pt-BR', description: descricao }];
+---
+<Base title={en ? 'Contact and corrections: reach Jigpedia' : 'Contato e correções: fale com o Jigpedia'} description={descricao} ativo="contato" lang={lang} alternates={{ pt: '/contato/', en: '/en/contato/' }} jsonLd={ld}>
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href={rota(lang, '/')}>{en ? 'Home' : 'Início'}</a> › {titulo}</div>
+    <h1>{titulo}</h1>
+    <p>{en ? 'The fastest way to reach Jigpedia is a direct message on Instagram.' : 'O jeito mais rápido de falar com o Jigpedia é uma mensagem direta no Instagram.'}</p>
+  </div>
+  <main class="wrap" style="max-width:760px">
+    <p><a href="https://www.instagram.com/macrojig/" target="_blank" rel="noopener"><b>Instagram @MacroJig ↗</b></a></p>
+    <h2>{en ? 'What to send' : 'O que mandar'}</h2>
+    <ul>
+      <li>{en ? 'An error: the jig name, what is wrong and a link to the official source.' : 'Um erro: o nome do jig, o que está errado e um link da fonte oficial.'}</li>
+      <li>{en ? 'A missing jig or brand: the name and the official page.' : 'Um jig ou uma marca que falta: o nome e a página oficial.'}</li>
+      <li>{en ? 'A better photo: the jig name and the photo, if you have the right to share it.' : 'Uma foto melhor: o nome do jig e a foto, se você tem o direito de compartilhá-la.'}</li>
+      <li>{en ? 'Makers and distributors: your catalog and the products you want listed.' : 'Fabricantes e distribuidores: o catálogo e os produtos que quer ver listados.'}</li>
+    </ul>
+    <p>{en ? 'We check every correction against the official source before it goes live.' : 'Conferimos cada correção na fonte oficial antes de ela entrar no ar.'}</p>
+    <p><a href={rota(lang, '/projeto/')}>{en ? 'About the project' : 'Sobre o projeto'}</a></p>
+  </main>
+</Base>

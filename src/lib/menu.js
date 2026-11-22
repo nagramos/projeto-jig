@@ -21,8 +21,8 @@ export const MENU = [
     { id: 'aprenda-guias', nome: 'Guias', href: '/aprenda/guias/', soPt: true },
   ] },
   { id: 'sobre', nome: 'Sobre', itens: [
-    { id: 'projeto', nome: 'O projeto', emBreve: true },
+    { id: 'projeto', nome: 'O projeto', href: '/projeto/' },
     { id: 'instagram', nome: 'Instagram', href: 'https://www.instagram.com/macrojig/', externo: true },
-    { id: 'contato', nome: 'Contato', emBreve: true },
+    { id: 'contato', nome: 'Contato', href: '/contato/' },
   ] },
 ].slice(0, MAX_GRUPOS);

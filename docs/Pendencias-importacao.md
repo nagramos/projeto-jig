@@ -71,3 +71,9 @@ Decisão do dono: manter, tirar do catálogo ou reclassificar. Nada foi alterado
 | MADNESS | Shiriten Vibe e Bakuree Spin | Nomes e propostas de iscas diferentes de metal jig tradicional; conferir ficha a ficha. |
 | Shimotsuke | TM Tobimaru, TM Tobizaru | No site da Ohashi Fishing Gear aparecem como TuringMonkey; conferir marca ou submarca. |
 | YO-ZURI, ZERO NANA HOOK | (marcas) | Aparecem sob a estrutura da DUEL e da mazume; não afirmar empresa independente. |
+
+## Shimano (22/11/2026): fotos pendentes
+- **37 fotos de cor** ainda sem arquivo local: Soare Metal Shot TG (7), Exsence Salvage Blade Hi Appeal (7), Center Sardine Sakura Special (8, edição nova), Easy Pebble (5), Pebble Stick (5), Ocea Fallshot Blade (4) e Center Sardine (1). Os endereços já estão nos cadastros (`colors[].sourceImage`).
+- O servidor de fotos (`dassets2.shimano.com`) mostra a foto no navegador, mas recusa pedido automático (403) até com script no Chrome do dono; só dá para salvar uma a uma (botão direito, salvar imagem). Quando houver as `SKU_*.jpg` numa pasta: `node ferramentas/novos/shimano-fotos.js <pasta>`.
+- **三型投式 30g** (Shimano, surf, 30 g, ¥1.300, 10 cores; página ja-JP `surf/jig_spoon/a155f00000c5cwmqaf_p.html`): jig de surf não importado porque o nome em inglês não está claro; decidir nome e incluir.
+- Rodada: páginas salvas pelo navegador do dono com `ferramentas/console-paginas-shimano.js` e importadas com `ferramentas/novos/shimano-revisao.js`.

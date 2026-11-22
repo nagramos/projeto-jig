@@ -1,0 +1,203 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/i18n.js';
+import { cortar } from '../lib/seo.js';
+import { urlArtigo } from '../lib/artigos.js';
+import { registrosAulas, paginasAulas, ROTULOS, EIXOS, CAMPO, POR_PAGINA, tem, formatarTempo } from '../lib/aulas.js';
+// Página Aulas em vídeo (/aprenda/): lista geral (com páginas) ou página de um assunto/estilo (prop "pagina_tema").
+// O servidor desenha a página pedida; busca, filtros e "Mostrar mais" usam /aprenda/busca.json no navegador.
+const { pagina = 1, tema = null } = Astro.props; // tema: { eixo, valor, titulo, intro, rel }
+const todas = registrosAulas();
+const base = tema ? `/aprenda/${tema.eixo}/${tema.valor}/` : '/aprenda/';
+const lista0 = tema ? todas.filter(r => tem(r, tema.eixo, tema.valor)) : todas;
+const totalPag = Math.max(1, Math.ceil(lista0.length / POR_PAGINA));
+const lista = lista0.slice((pagina - 1) * POR_PAGINA, pagina * POR_PAGINA);
+const caminho = pagina > 1 ? `${base}pagina/${pagina}/` : base;
+const h1 = tema ? tema.titulo : 'Aulas em vídeo';
+const titulo0 = tema ? `${tema.titulo}: aulas em vídeo` : 'Aulas em vídeo de metal jig: do básico ao avançado';
+const titulo = pagina > 1 ? `${titulo0} · p. ${pagina}` : titulo0;
+const sub = tema ? tema.intro : 'Do básico ao avançado: escolha o nível e filtre por estilo de pesca, assunto, peixe e tipo de jig.';
+const desc0 = tema
+  ? cortar(`${tema.intro} ${lista0.length} aulas em vídeo, do iniciante ao avançado.`, 155)
+  : cortar(`${todas.length} aulas em vídeo de metal jig, do básico ao avançado: técnica, equipamento, arremesso, escolha do jig e pesca de praia, com título em português.`, 155);
+const desc = pagina > 1 ? cortar(`Página ${pagina} de ${totalPag}: ${desc0}`, 155) : desc0;
+const ld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: 'Início', item: SITE + '/' },
+  { '@type': 'ListItem', position: 2, name: 'Aulas em vídeo', item: SITE + '/aprenda/' },
+  ...(tema ? [{ '@type': 'ListItem', position: 3, name: tema.titulo, item: SITE + base }] : []) ] }];
+const contagem = (eixo, valor) => lista0.filter(r => tem(r, eixo, valor)).length;
+const TRILHA = [
+  ['Entenda o que é e como começar', 'Fundamentos para iniciantes', '?nivel=iniciante&assunto=fundamentos'],
+  ['Monte o equipamento', 'Vara, carretilha, linha e líder', '?assunto=equipamento'],
+  ['Escolha o jig', 'Peso, formato e tipo', '?nivel=iniciante&assunto=escolher-o-jig'],
+  ['Aprenda o one-pitch', 'A ação mais básica do shore jigging', '?nivel=iniciante&assunto=tecnica'],
+  ['Ganhe distância', 'Arremesso e pendulum cast', '?assunto=arremesso'],
+];
+const paginasLinks = paginasAulas();
+const nav = n => (n === 1 ? base : `${base}pagina/${n}/`);
+const janela = Array.from({ length: totalPag }, (_, i) => i + 1).filter(n => n === 1 || n === totalPag || Math.abs(n - pagina) <= 2);
+const cfg = {
+  fixo: tema ? { eixo: tema.eixo, valor: tema.valor } : null, pagina, porPagina: POR_PAGINA, total: lista0.length, jsonUrl: '/aprenda/busca.json', rotulos: ROTULOS,
+  eixos: EIXOS, campo: CAMPO,
+};
+const tempo = s => formatarTempo(s);
+---
+<Base title={titulo} description={desc} ativo="aprenda" alternates={{ pt: caminho }} jsonLd={ld}>
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href="/">Início</a> › {tema ? <><a href="/aprenda/">Aulas em vídeo</a> › {tema.titulo}</> : 'Aulas em vídeo'}</div>
+    <h1>{h1}</h1>
+    <p>{sub}</p>
+  </div>
+  <main class="wrap au">
+    {!tema && pagina === 1 && (
+      <section class="au-trilha" aria-labelledby="au-trilha-t">
+        <h2 id="au-trilha-t">Comece por aqui</h2>
+        <ol class="au-passos">
+          {TRILHA.map(([t, s, q]) => <li><a href={`/aprenda/${q}#aulas`}><div><b>{t}</b><span>{s}</span></div></a></li>)}
+        </ol>
+      </section>
+    )}
+
+    <section id="aulas" aria-label="Buscar e filtrar as aulas">
+      <form class="au-ctrl" id="au-form" onsubmit="return false" role="search">
+        <input class="au-busca" type="search" id="au-q" name="q" placeholder="Buscar por assunto, jig ou canal" autocomplete="off" enterkeyhint="search" aria-label="Buscar aulas">
+        <div class="au-niveis" id="au-niveis" role="group" aria-label="Nível">
+          <button type="button" data-nivel="" aria-pressed="true">Todos</button>
+          {Object.entries(ROTULOS.nivel).map(([c, r]) => <button type="button" data-nivel={c} aria-pressed="false">{r}</button>)}
+        </div>
+        <div class="au-linhaf" id="au-dds">
+          {EIXOS.filter(([eixo]) => !(tema && tema.eixo === eixo)).map(([eixo, nome]) => (
+            <div class="au-dd" data-eixo={eixo}>
+              <button type="button" class="au-dd-b" aria-expanded="false" aria-controls={`au-p-${eixo}`}>{nome} <span class="au-c" hidden></span> ▾</button>
+              <div class="au-painel" id={`au-p-${eixo}`} hidden>
+                {Object.entries(ROTULOS[eixo]).map(([c, r]) => <label><input type="radio" name={`au-${eixo}`} value={c}> {r} <small>{contagem(eixo, c)}</small></label>)}
+              </div>
+            </div>
+          ))}
+        </div>
+        <div class="au-ativos" id="au-ativos"></div>
+        <p class="au-cont" id="au-cont" aria-live="polite">{lista0.length} {lista0.length === 1 ? 'vídeo' : 'vídeos'}</p>
+      </form>
+
+      <div class="au-grade" id="au-grade">
+        {lista.map(r => (
+          <article class="vcard au-card">
+            <div class="video au-th"><button class="facade" type="button" data-id={r.i} data-s={r.st} data-t={r.t} aria-label={`Assistir: ${r.t}`}>
+              <img src={`https://i.ytimg.com/vi/${r.i}/mqdefault.jpg`} alt="" width="320" height="180" loading={pagina === 1 && lista.indexOf(r) < 4 ? 'eager' : 'lazy'} decoding="async" onerror="this.remove()"><span class="play"></span></button>
+              <span class="au-nv">{ROTULOS.nivel[r.n]}</span>{r.s && <span class="au-sel">{r.s}</span>}</div>
+            <h2 class="vt">{r.t}</h2>
+            <p class="vc">{r.c}</p>
+            {r.ent.length > 0 && <p class="au-ent"><span aria-hidden="true">▶</span>{r.ent.map(e => <button type="button" data-id={r.i} data-s={e[1]} data-t={r.t}>{e[2] || ROTULOS.assunto[e[0]]} {tempo(e[1])}</button>)}</p>}
+            <p class="au-tg">{r.e.map(x => <span>{ROTULOS.estilo[x]}</span>)}{r.a.map(x => <span>{ROTULOS.assunto[x]}</span>)}</p>
+          </article>
+        ))}
+      </div>
+      <p class="vvazio" id="au-vazio" hidden>Nenhuma aula com essa combinação. Tire um filtro para ver mais.</p>
+      <button class="vmais" id="au-mais" type="button" hidden={pagina >= totalPag}>Mostrar mais aulas</button>
+
+      {totalPag > 1 && (
+        <nav class="vpag" id="au-pag" aria-label="Páginas">
+          {pagina > 1 && <a rel="prev" href={nav(pagina - 1)}>← Anterior</a>}
+          {janela.map((n, i) => <>{i > 0 && n - janela[i - 1] > 1 && <span class="vpag-gap">…</span>}<a href={nav(n)} aria-current={n === pagina ? 'page' : undefined} class:list={[{ on: n === pagina }]}>{n}</a></>)}
+          {pagina < totalPag && <a rel="next" href={nav(pagina + 1)}>Próximo →</a>}
+        </nav>
+      )}
+    </section>
+
+    {tema && tema.rel.length > 0 && (
+      <section class="au-rel" aria-labelledby="au-rel-t">
+        <h2 id="au-rel-t">Para aprofundar</h2>
+        <ul>{tema.rel.map(a => <li><a href={urlArtigo(a)}>{a.tipo === 'guias' ? 'Guia' : 'Glossário'}: {a.titulo}</a></li>)}</ul>
+      </section>
+    )}
+
+    <details class="vmarcas-det">
+      <summary>Páginas por assunto e por estilo</summary>
+      <nav class="chips vmarcas" aria-label="Assuntos e estilos">{paginasLinks.map(p => <a class="chip" href={p.caminho}>{ROTULOS[p.eixo][p.valor]}<span>{p.total}</span></a>)}</nav>
+    </details>
+    <p class="au-creditos">Vídeos dos seus autores, incorporados do YouTube. Títulos em português são nossos; o título original e o canal aparecem na página do vídeo.</p>
+  </main>
+</Base>
+
+<script type="application/json" id="au-cfg" set:html={JSON.stringify(cfg)}></script>
+<script>
+  import { norm } from '../lib/busca.js';
+  const C = JSON.parse(document.getElementById('au-cfg').textContent);
+  const R = C.rotulos, CAMPO = C.campo;
+  const grade = document.getElementById('au-grade'), mais = document.getElementById('au-mais'), cont = document.getElementById('au-cont'), vazio = document.getElementById('au-vazio'), pag = document.getElementById('au-pag');
+  const q = document.getElementById('au-q'), niveis = document.getElementById('au-niveis'), ativos = document.getElementById('au-ativos');
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const tempo = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+  const st = { q: '', nivel: '', estilo: '', assunto: '', peixe: '', tipo: '' };
+  const eixosVar = Object.keys(st).filter(k => k !== 'q');
+  let acervo = null, resultado = [], mostrados = 0, filtrando = false;
+
+  const tem = (r, eixo, valor) => { if (eixo === 'nivel') return r.n === valor; const l = r[CAMPO[eixo]]; return l.includes(valor) || (eixo === 'tipo' && valor !== 'varios' && l.includes('varios')); };
+  const base = r => !C.fixo || tem(r, C.fixo.eixo, C.fixo.valor);
+  const passa = (r, ign) => base(r) && eixosVar.every(k => k === ign || !st[k] || tem(r, k, st[k])) && (!st.q || norm(st.q).split(' ').filter(Boolean).every(p => r.q.includes(p)));
+  const cartao = (r, assuntoAtivo) => {
+    // com um assunto escolhido, o vídeo abre no trecho desse assunto (quando há)
+    const e = assuntoAtivo ? r.ent.find(x => x[0] === assuntoAtivo) : null; const s = e ? e[1] : r.st;
+    return `<article class="vcard au-card"><div class="video au-th"><button class="facade" type="button" data-id="${esc(r.i)}" data-s="${s}" data-t="${esc(r.t)}" aria-label="${esc('Assistir: ' + r.t)}"><img src="https://i.ytimg.com/vi/${esc(r.i)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button><span class="au-nv">${esc(R.nivel[r.n])}</span>${r.s ? `<span class="au-sel">${esc(r.s)}</span>` : ''}</div>`
+      + `<h2 class="vt">${esc(r.t)}</h2><p class="vc">${esc(r.c)}</p>`
+      + (r.ent.length ? `<p class="au-ent"><span aria-hidden="true">▶</span>${r.ent.map(x => `<button type="button" data-id="${esc(r.i)}" data-s="${x[1]}" data-t="${esc(r.t)}">${esc(x[2] || R.assunto[x[0]])} ${tempo(x[1])}</button>`).join('')}</p>` : '')
+      + `<p class="au-tg">${r.e.map(x => `<span>${esc(R.estilo[x])}</span>`).join('')}${r.a.map(x => `<span>${esc(R.assunto[x])}</span>`).join('')}</p></article>`;
+  };
+  async function carregar() {
+    if (acervo) return acervo;
+    const r = await fetch(C.jsonUrl); if (!r.ok) throw new Error(String(r.status));
+    acervo = await r.json(); return acervo;
+  }
+  const lerUrl = () => { const p = new URLSearchParams(location.search); st.q = p.get('q') || ''; for (const k of eixosVar) st[k] = (p.get(k) && R[k] && R[k][p.get(k)]) ? p.get(k) : ''; };
+  const gravaUrl = () => { const u = new URL(location.href); (u.searchParams.delete('q')); if (st.q) u.searchParams.set('q', st.q); for (const k of eixosVar) { st[k] ? u.searchParams.set(k, st[k]) : u.searchParams.delete(k); } history.replaceState(null, '', u); };
+  function desenhaControles() {
+    q.value = st.q;
+    niveis.querySelectorAll('[data-nivel]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.nivel === st.nivel)));
+    document.querySelectorAll('.au-dd').forEach(d => {
+      const eixo = d.dataset.eixo, c = d.querySelector('.au-c'); c.hidden = !st[eixo]; c.textContent = st[eixo] ? '1' : '';
+      d.querySelectorAll('input').forEach(i => { i.checked = st[eixo] === i.value; if (acervo) { const n = acervo.filter(r => passa(r, eixo) && tem(r, eixo, i.value)).length; const s = i.parentElement.querySelector('small'); s.textContent = n; i.parentElement.classList.toggle('zero', !n); } });
+    });
+    ativos.innerHTML = [['nivel', R.nivel], ...Object.keys(R).filter(k => k !== 'nivel').map(k => [k, R[k]])].filter(([k]) => st[k] && !(C.fixo && C.fixo.eixo === k)).map(([k, m]) => `<button type="button" class="au-x" data-rm="${k}">${esc(m[st[k]])} ×</button>`).join('') + (eixosVar.some(k => st[k]) || st.q ? '<button type="button" class="au-lim" data-lim>Limpar filtros</button>' : '');
+  }
+  function pinta(reinicia) {
+    if (reinicia) { grade.innerHTML = ''; mostrados = 0; }
+    const fim = Math.min(mostrados + C.porPagina, resultado.length);
+    grade.insertAdjacentHTML('beforeend', resultado.slice(mostrados, fim).map(r => cartao(r, st.assunto)).join(''));
+    mostrados = fim; mais.hidden = mostrados >= resultado.length; vazio.hidden = resultado.length > 0;
+    cont.textContent = `${resultado.length} ${resultado.length === 1 ? 'vídeo' : 'vídeos'}`;
+  }
+  async function aplicar() {
+    gravaUrl(); desenhaControles();
+    const sem = !st.q && !eixosVar.some(k => st[k]);
+    if (sem) { if (filtrando) { location.href = location.pathname; } return; }
+    filtrando = true; if (pag) pag.hidden = true;
+    try { await carregar(); } catch { cont.textContent = 'Não foi possível carregar as aulas. Tente de novo.'; return; }
+    resultado = acervo.filter(r => passa(r, ''));
+    desenhaControles(); pinta(true);
+  }
+  mais.addEventListener('click', async () => {
+    if (filtrando) { pinta(false); return; }
+    try { await carregar(); } catch { cont.textContent = 'Não foi possível carregar mais aulas. Tente de novo.'; return; }
+    const todos = acervo.filter(base), ini = (C.pagina - 1) * C.porPagina + grade.children.length, prox = todos.slice(ini, ini + C.porPagina);
+    grade.insertAdjacentHTML('beforeend', prox.map(r => cartao(r, '')).join('')); mais.hidden = ini + prox.length >= todos.length;
+  });
+  let tm; q.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(() => { st.q = q.value.trim(); aplicar(); }, 150); });
+  niveis.addEventListener('click', e => { const b = e.target.closest('[data-nivel]'); if (!b) return; st.nivel = b.dataset.nivel; aplicar(); });
+  document.querySelectorAll('.au-dd').forEach(d => {
+    const btn = d.querySelector('.au-dd-b'), painel = d.querySelector('.au-painel');
+    btn.addEventListener('click', () => { const abre = painel.hidden; document.querySelectorAll('.au-painel').forEach(p => (p.hidden = true)); document.querySelectorAll('.au-dd-b').forEach(b => b.setAttribute('aria-expanded', 'false')); painel.hidden = !abre; btn.setAttribute('aria-expanded', String(abre)); carregar().then(desenhaControles).catch(() => {}); });
+    painel.addEventListener('change', e => { st[d.dataset.eixo] = e.target.value; painel.hidden = true; btn.setAttribute('aria-expanded', 'false'); aplicar(); });
+  });
+  document.addEventListener('click', e => { if (!e.target.closest('.au-dd')) { document.querySelectorAll('.au-painel').forEach(p => (p.hidden = true)); document.querySelectorAll('.au-dd-b').forEach(b => b.setAttribute('aria-expanded', 'false')); } });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.querySelectorAll('.au-painel').forEach(p => (p.hidden = true)); document.querySelectorAll('.au-dd-b').forEach(b => b.setAttribute('aria-expanded', 'false')); } });
+  ativos.addEventListener('click', e => { const x = e.target.closest('[data-rm]'); if (x) { st[x.dataset.rm] = ''; aplicar(); } if (e.target.closest('[data-lim]')) { Object.keys(st).forEach(k => (st[k] = '')); aplicar(); } });
+  // o YouTube só carrega ao tocar; cada botão abre no ponto do assunto
+  grade.addEventListener('click', e => {
+    const b = e.target.closest('[data-id]'); if (!b) return;
+    const th = b.closest('.au-card').querySelector('.au-th'), s = Number(b.dataset.s) || 0;
+    th.querySelectorAll('.au-nv, .au-sel').forEach(x => x.remove());
+    th.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1&rel=0${s ? `&start=${s}` : ''}" title="${esc(b.dataset.t || '')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  });
+  lerUrl(); desenhaControles();
+  if (st.q || eixosVar.some(k => st[k])) aplicar();
+</script>

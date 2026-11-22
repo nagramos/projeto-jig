@@ -1,0 +1,17 @@
+---
+// Páginas de aulas em vídeo além da raiz: /aprenda/pagina/N/, /aprenda/assunto/<assunto>/ e /aprenda/estilo/<estilo>/ (com suas páginas).
+import V from '../../views/Aulas.astro';
+import { registrosAulas, paginasAulas, totalPaginasLista, tem } from '../../lib/aulas.js';
+export function getStaticPaths() {
+  const regs = registrosAulas(), rotas = [];
+  for (let n = 2; n <= totalPaginasLista(regs.length); n++) rotas.push({ params: { r: `pagina/${n}` }, props: { pagina: n } });
+  for (const p of paginasAulas()) {
+    const tema = { eixo: p.eixo, valor: p.valor, titulo: p.titulo, intro: p.intro, rel: p.rel };
+    rotas.push({ params: { r: `${p.eixo}/${p.valor}` }, props: { tema, pagina: 1 } });
+    const total = totalPaginasLista(regs.filter(x => tem(x, p.eixo, p.valor)).length);
+    for (let n = 2; n <= total; n++) rotas.push({ params: { r: `${p.eixo}/${p.valor}/pagina/${n}` }, props: { tema, pagina: n } });
+  }
+  return rotas;
+}
+---
+<V {...Astro.props} />

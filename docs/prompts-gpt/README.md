@@ -39,3 +39,4 @@ Lições das rodadas importadas: o GPT erra ao dizer que não há logo ou foto (
 
 ## Revisão de uma marca
 - [ZEAKE-01](ZEAKE-01.md): revisão completa da Zeake (Japão). Voltou em 20/11/2026; as fotos originais e os textos oficiais foram lidos pelo Claude direto das páginas do site, e o pacote do GPT serviu para conferir os 123 códigos e nomes de cor (coincidiram 100%). Importado.
+- [REV-01](REV-01.md): prompt UNIVERSAL de revisão profunda de marcas já cadastradas (novos modelos, melhores fotos, comprimentos, preços, cores). Uma marca grande ou um lote de até 3 pequenas por rodada. Status: a enviar (primeira rodada sugerida: Little Jack + Breaden + BlueBlue).

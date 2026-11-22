@@ -141,12 +141,14 @@
   "features": [
     {
       "ja": "価格は本体価格（税抜）",
-      "pt": ""
+      "pt": "Preço do corpo do jig, sem impostos",
+      "en": "Price is for the jig body, excluding tax"
     }
   ],
   "description": {
     "ja": "ラフなキャストをしても安定した飛行姿勢を確保し、\nフォールスピードを犠牲にしないウエイト配分、少ないエネルギーでダートするレスポンス。\nショアキャスティング用のジグに求められる要素はまず投げる事を前提としている為、\n飛距離を出せる事が必須です。そしてロングロッドで扱えるレスポンスの良さ、それはしゃくった時の引き抵抗であったり、\n如何に少ないロッドアクションで青物にアピールする動きを演出出来るかが求められます。\nターマックはアングラーが意図的にイレギュラーアクションを起こせる様に対称ボディ形状を採用し、\nワンピッチジャークやジャカジャカ巻きでは素直な動きが青物を魅了します。\n単調な動きの中で敢えて使い手が入力エネルギーを不規則にコントロールする事で\n食わせの間をこちら側で作ることが出来るよう設計しており、\n素早いフォールとマニュアルなレスポンスを兼ね備えたショア専用のジグとなっています。",
-    "pt": ""
+    "pt": "Mesmo com arremessos descuidados, garante uma postura de voo estável, um peso que não sacrifica a velocidade de queda e uma ação de dardo com pouca energia. O que se exige de um jig para casting na costa começa por poder ser lançado, então o alcance é indispensável. Pede-se também resposta para varas longas, ou seja, baixa resistência ao jerkar e capacidade de criar, com pouca ação de vara, um movimento que atraia o pelágico. O Tarmac usa um corpo simétrico para que o pescador crie ações irregulares de propósito: com one-pitch ou recolhimento rápido, o movimento limpo seduz os pelágicos. Dentro do movimento monótono, o pescador controla de propósito a energia de entrada de forma irregular e cria ele mesmo o 'intervalo da mordida'. É um jig dedicado à costa, com queda rápida e resposta manual.",
+    "en": "Even with rough casts it secures a stable flight posture, a weight distribution that doesn't sacrifice fall speed and a response that darts with little energy. What a shore casting jig needs starts from being cast, so casting distance is essential. It also needs responsiveness on a long rod: low pulling resistance when jerking and the ability to create, with little rod action, a movement that appeals to pelagics. The Tarmac uses a symmetrical body so that the angler can create irregular actions on purpose: with one-pitch or fast winding, the clean movement lures pelagics. Within a monotonous movement, the angler deliberately varies the input energy irregularly and so creates the 'bite window' himself. A shore-dedicated jig that combines a fast fall with manual response."
   },
   "images": {
     "main": "/images/jigs/mc-works/tarmac/g01.webp",
@@ -170,6 +172,7 @@
     "reader": "novos/mc-works",
     "url": "https://www.mcworks.jp/products/1461",
     "fetchedAt": "2026-11-07",
-    "reviewedAt": null
+    "reviewedAt": null,
+    "note": "Descrição em português e inglês traduzida do texto oficial em japonês da MC Works (22/11/2026)."
   }
 }

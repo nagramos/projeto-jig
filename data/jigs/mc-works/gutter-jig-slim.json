@@ -165,16 +165,19 @@
   "features": [
     {
       "ja": "※カラーは発売時によって画像のものとは異なる場合がございます",
-      "pt": ""
+      "pt": "Observação: as cores podem diferir das da imagem conforme o lançamento",
+      "en": "Note: colors may differ from those in the image depending on the release"
     },
     {
       "ja": "価格は本体価格（税抜）",
-      "pt": ""
+      "pt": "Preço do corpo do jig, sem impostos",
+      "en": "Price is for the jig body, excluding tax"
     }
   ],
   "description": {
     "ja": "ロングダーティングアクションが有利条件下で使って頂きたい、\nGUTTER JIGのロング&スリムモデル。\nレギュラーモデルより引き抵抗も軽く、\nポーズをとったワンピッチアクションでバイトを誘います。",
-    "pt": ""
+    "pt": "É o modelo longo e fino do GUTTER JIG, para usar quando o long darting é vantajoso. Tem resistência de recolhimento menor que o modelo regular e provoca a mordida em one-pitch com pausas.",
+    "en": "The long, slim model of the GUTTER JIG, to use when long darting action is advantageous. It has lower pull resistance than the regular model and triggers bites with one-pitch action including pauses."
   },
   "images": {
     "main": "/images/jigs/mc-works/gutter-jig-slim/g01.webp",
@@ -199,6 +202,7 @@
     "reader": "novos/mc-works",
     "url": "https://www.mcworks.jp/products/1451",
     "fetchedAt": "2026-11-07",
-    "reviewedAt": null
+    "reviewedAt": null,
+    "note": "Descrição em português e inglês traduzida do texto oficial em japonês da MC Works (22/11/2026)."
   }
 }

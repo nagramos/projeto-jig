@@ -593,8 +593,10 @@ html.menu-aberto{overflow:hidden}
 .dados-marca dt{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .dados-marca dd{margin:4px 0 0;font-size:14px}
 .familias{padding-top:var(--secao-y,32px)}
-.fam-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.fam{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px 10px 10px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s,box-shadow .15s}
+.fam-grade{display:flex;flex-wrap:nowrap;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:2px 2px 12px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.fam-grade::-webkit-scrollbar{height:6px}
+.fam-grade::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px}
+.fam{flex:0 0 auto;width:min(258px,78vw);scroll-snap-align:start;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px 10px 10px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s,box-shadow .15s}
 .fam:hover,.fam:focus-visible{border-color:var(--shu);transform:translateY(-2px)}
 .fam.on{border-color:var(--shu);box-shadow:0 0 0 2px rgba(200,64,42,.18)}
 .fam-img{flex:0 0 68px;height:68px;border-radius:10px;background:#f4f6f8;display:flex;align-items:center;justify-content:center;overflow:hidden}

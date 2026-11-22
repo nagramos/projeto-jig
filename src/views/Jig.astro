@@ -1,5 +1,6 @@
 ---
 import Compartilhar from '../components/Compartilhar.astro';
+import Favorito from '../components/Favorito.astro';
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
@@ -63,6 +64,7 @@ const jsonLd = [
   <main class="wrap">
     <div class="jig-top">
       <div class:list={['jig-photo', { vazio: !jig.images?.main }]} id="foto">
+        <Favorito id={`jig:${jig.id}`} lang={lang} />
         {jig.images?.main && <img id="foto-img" src={jig.images.main} alt={`${fab.name} ${jig.name}`}>}
         <span class="legenda" id="foto-legenda">{jig.images?.main ? '' : t('Foto ainda não cadastrada')}</span>
       </div>

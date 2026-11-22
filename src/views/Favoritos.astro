@@ -1,0 +1,125 @@
+---
+import Base from '../layouts/Base.astro';
+import { rota } from '../lib/i18n.js';
+import { ROTULOS } from '../lib/aulas.js';
+const { lang = 'pt' } = Astro.props;
+const en = lang === 'en';
+const titulo = en ? 'My favorites' : 'Meus favoritos';
+const desc = en ? 'Jigs, videos and lessons you saved on this device.' : 'Jigs, vídeos e aulas que você salvou neste aparelho.';
+const T = en ? {
+  jigs: 'Jigs', videos: 'Videos', aulas: 'Video lessons', vazioT: 'Nothing saved yet', vazio: 'Tap the heart on a jig, video or lesson to keep it here.',
+  copiar: 'Copy link to my list', copiado: 'Link copied', compartilhar: 'Share my list', canal: 'Channel', ficha: 'See jig page', fora: 'Discontinued', cor: 'color', cores: 'colors',
+  assistir: 'Watch @', banner: 'This is a list shared with you (# items).', salvarTudo: 'Save all to my favorites', salvou: 'Saved to your favorites.', ver: 'See my favorites', erro: 'Could not load the list. Try again.',
+  ver1: 'Browse jigs', ver2: 'Browse videos', ver3: 'Video lessons (Portuguese)',
+} : {
+  jigs: 'Jigs', videos: 'Vídeos', aulas: 'Aulas em vídeo', vazioT: 'Nada salvo ainda', vazio: 'Toque no coração de um jig, vídeo ou aula para guardá-lo aqui.',
+  copiar: 'Copiar link da minha lista', copiado: 'Link copiado', compartilhar: 'Compartilhar minha lista', canal: 'Canal', ficha: 'Ver ficha do jig', fora: 'Fora de linha', cor: 'cor', cores: 'cores',
+  assistir: 'Assistir @', banner: 'Esta é uma lista compartilhada com você (# itens).', salvarTudo: 'Salvar tudo nos meus favoritos', salvou: 'Salvo nos seus favoritos.', ver: 'Ver meus favoritos', erro: 'Não foi possível carregar a lista. Tente de novo.',
+  ver1: 'Ver os jigs', ver2: 'Ver os vídeos', ver3: 'Aulas em vídeo',
+};
+const cfg = { lang, T, nivel: ROTULOS.nivel, jigsJson: rota(lang, '/favoritos/jigs.json'), videosJson: rota(lang, '/videos/busca.json'), aulasJson: '/aprenda/busca.json', base: rota(lang, '/favoritos/') };
+---
+<Base title={titulo} description={desc} ativo="" lang={lang} noindex={true} alternates={{ pt: '/favoritos/', en: '/en/favoritos/' }}>
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href={rota(lang, '/')}>{en ? 'Home' : 'Início'}</a> › {titulo}</div>
+    <h1>{titulo}</h1>
+    <p>{en ? 'Saved in this browser. No account needed, and nothing is sent to a server.' : 'Salvos neste navegador. Não precisa de conta, e nada é enviado a servidor.'}</p>
+  </div>
+
+  <main class="wrap fv">
+    <div class="fv-banner" id="fv-banner" hidden>
+      <p id="fv-banner-txt"></p>
+      <button type="button" class="btn" id="fv-importar"></button>
+    </div>
+
+    <div class="fv-vazio" id="fv-vazio" hidden>
+      <h2>{T.vazioT}</h2>
+      <p>{T.vazio}</p>
+      <p class="fv-links"><a class="btn" href={rota(lang, '/jigs/')}>{T.ver1}</a><a class="btn ghost" href={rota(lang, '/videos/')}>{T.ver2}</a><a class="btn ghost" href="/aprenda/">{T.ver3}</a></p>
+    </div>
+
+    <noscript><p class="aviso">{en ? 'Favorites need JavaScript enabled.' : 'Os favoritos precisam do JavaScript ligado.'}</p></noscript>
+
+    <section class="fv-sec" id="fv-jigs" hidden><h2>{T.jigs} <small id="fv-n-jigs"></small></h2><div class="grid-jigs" id="fv-g-jigs"></div></section>
+    <section class="fv-sec" id="fv-videos" hidden><h2>{T.videos} <small id="fv-n-videos"></small></h2><div class="vgrid" id="fv-g-videos"></div></section>
+    <section class="fv-sec" id="fv-aulas" hidden><h2>{T.aulas} <small id="fv-n-aulas"></small></h2><div class="vgrid" id="fv-g-aulas"></div></section>
+
+    <p class="fv-acoes" id="fv-acoes" hidden><button type="button" class="btn ghost" id="fv-copiar">{T.copiar}</button></p>
+  </main>
+</Base>
+<script type="application/json" id="fv-cfg" set:html={JSON.stringify(cfg)}></script>
+<script>
+  const C = JSON.parse(document.getElementById('fv-cfg').textContent), T = C.T;
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const VALIDO = /^(jig|video|aula):[A-Za-z0-9_\-./]{1,120}$/;
+  const params = new URLSearchParams(location.search);
+  const compartilhada = params.has('l');
+  const ids = compartilhada
+    ? [...new Set((params.get('l') || '').split(',').filter(x => VALIDO.test(x)))].slice(0, 200).reverse() // o link guarda do mais antigo ao mais novo; a tela mostra o mais novo primeiro
+    : window.jigFav.ler().filter(x => VALIDO.test(x)).slice().reverse();
+  const por = tipo => ids.filter(x => x.startsWith(tipo + ':')).map(x => x.slice(tipo.length + 1));
+  const busca = url => fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); });
+
+  const cartaoJig = j => `<a class="card" href="${esc(j.u)}"><div class="img${j.i ? '' : ' vazio'}">${j.i ? `<img src="${esc(j.i)}" alt="${esc(j.m ? j.m + ' ' + j.n : j.n)}" loading="lazy" decoding="async">` : ''}${window.jigFav.html('jig:' + j.d, true)}</div><div class="body"><div class="mk">${esc(j.m)}</div><h3><span class="nm">${esc(j.n)}</span>${j.o ? `<span class="fora">${esc(T.fora)}</span>` : ''}</h3><div class="w"><span class="p">${esc(j.w)}</span>${j.c > 0 ? `<span class="c"><i aria-hidden="true"></i>${j.c} ${j.c === 1 ? T.cor : T.cores}</span>` : ''}</div></div></a>`;
+  const thumb = (id, t, extra) => `<div class="video"><button class="facade" type="button" data-id="${esc(id)}" data-t="${esc(t)}" aria-label="${esc(T.assistir.replace('@', t))}"><img src="https://i.ytimg.com/vi/${esc(id)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button>${extra || ''}</div>`;
+  const cartaoVideo = r => `<article class="vcard" data-fv="video:${esc(r.i)}">${thumb(r.i, r.t)}<h3 class="vt">${esc(r.t)}</h3><p class="vc">${esc(T.canal)}: ${esc(r.c)}</p>${r.j && r.j[0] ? `<p class="vl"><a href="${esc(r.j[0][1])}">${esc(T.ficha)}</a></p>` : ''}${window.jigFav.html('video:' + r.i, false, 'card')}</article>`;
+  const cartaoAula = r => `<article class="vcard au-card" data-fv="aula:${esc(r.i)}">${thumb(r.i, r.t, `<span class="au-nv">${esc(C.nivel[r.n] || '')}</span>`)}<h3 class="vt">${esc(r.t)}</h3><p class="vc">${esc(r.c)}</p><p class="vl"><a href="/aprenda/">${esc(T.aulas)}</a></p>${window.jigFav.html('aula:' + r.i, false, 'card')}</article>`;
+
+  async function bloco(tipo, url, chave, desenha, sec, grade, num) {
+    const lista = por(tipo); if (!lista.length) return 0;
+    const dados = await busca(url), mapa = new Map(dados.map(d => [d[chave], d]));
+    const itens = lista.map(x => mapa.get(x)).filter(Boolean);
+    if (!itens.length) return 0;
+    $(grade).innerHTML = itens.map(desenha).join(''); $(num).textContent = `(${itens.length})`; $(sec).hidden = false;
+    return itens.length;
+  }
+  function atualizaResumo() {
+    const n = ['jigs', 'videos', 'aulas'].reduce((t, k) => { const g = $('fv-g-' + k); const c = g.querySelectorAll('.fav').length; $('fv-n-' + k).textContent = c ? `(${c})` : ''; $('fv-' + k).hidden = !c; return t + c; }, 0);
+    $('fv-vazio').hidden = n > 0 || compartilhada;
+    $('fv-acoes').hidden = compartilhada || n === 0;
+  }
+  async function montar() {
+    try {
+      await Promise.all([
+        bloco('jig', C.jigsJson, 'd', cartaoJig, 'fv-jigs', 'fv-g-jigs', 'fv-n-jigs'),
+        bloco('video', C.videosJson, 'i', cartaoVideo, 'fv-videos', 'fv-g-videos', 'fv-n-videos'),
+        bloco('aula', C.aulasJson, 'i', cartaoAula, 'fv-aulas', 'fv-g-aulas', 'fv-n-aulas'),
+      ]);
+    } catch (e) { $('fv-vazio').hidden = false; $('fv-vazio').querySelector('h2').textContent = T.erro; return; }
+    atualizaResumo();
+  }
+
+  // reprodução no próprio cartão
+  document.addEventListener('click', e => {
+    const f = e.target.closest('.facade'); if (!f || !f.closest('.fv')) return;
+    f.parentElement.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.dataset.id}?autoplay=1&rel=0" title="${esc(f.dataset.t || '')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  });
+
+  if (compartilhada) {
+    if (!ids.length) { $('fv-vazio').hidden = false; }
+    else {
+      $('fv-banner').hidden = false; $('fv-banner-txt').textContent = T.banner.replace('#', String(ids.length)); $('fv-importar').textContent = T.salvarTudo;
+      $('fv-importar').addEventListener('click', () => {
+        const meus = window.jigFav.ler(); ids.slice().reverse().forEach(x => { if (!meus.includes(x)) meus.push(x); }); window.jigFav.gravar(meus); window.jigFav.atualizar();
+        $('fv-banner-txt').innerHTML = `${esc(T.salvou)} <a href="${esc(C.base)}">${esc(T.ver)}</a>`; $('fv-importar').hidden = true;
+      });
+      montar();
+    }
+  } else {
+    montar();
+    // ao desmarcar o coração, o cartão sai da lista
+    document.addEventListener('jigfav', e => {
+      if (e.detail.salvo) return;
+      document.querySelectorAll(`.fv .fav[data-fav="${CSS.escape(e.detail.id)}"]`).forEach(b => (b.closest('.card, .vcard') || b).remove());
+      atualizaResumo();
+    });
+    $('fv-copiar').addEventListener('click', async () => {
+      const lista = window.jigFav.ler(); if (!lista.length) return;
+      const url = `${location.origin}${C.base}?l=${lista.map(encodeURIComponent).join(',')}`;
+      if (navigator.share) { navigator.share({ title: document.title, url }).catch(() => {}); return; }
+      const b = $('fv-copiar'), antes = b.textContent;
+      try { await navigator.clipboard.writeText(url); b.textContent = T.copiado; setTimeout(() => { b.textContent = antes; }, 2000); } catch (e) { prompt(T.copiar, url); }
+    });
+  }
+</script>

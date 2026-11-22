@@ -1,4 +1,5 @@
 ---
+import Favorito from '../components/Favorito.astro';
 import Base from '../layouts/Base.astro';
 import { tr, rota, SITE } from '../lib/i18n.js';
 import { cortar } from '../lib/seo.js';
@@ -83,6 +84,7 @@ const cartao = r => ({ r, tipo: r.k ? tipoNome(r.k) : '', idioma: r.l && r.l !==
             {!fab && r.f && <a class="vf" href={r.fu}>{r.fn}</a>}
           </p>
           <p class="vl"><a href={r.j[0][1]}>{t('Ver ficha do jig')}</a><a href={`https://www.youtube.com/watch?v=${r.i}`} target="_blank" rel="noopener">{t('Abrir no YouTube')} ↗</a></p>
+          <Favorito id={`video:${r.i}`} lang={lang} posicao="card" />
         </article>
       ))}
     </div>
@@ -118,7 +120,7 @@ const cartao = r => ({ r, tipo: r.k ? tipoNome(r.k) : '', idioma: r.l && r.l !==
     + `<p class="vc">${r.k ? `<b class="vtipo">${esc(C.tipos[r.k])}</b>` : ''}${esc(C.txt.canal)}: ${esc(r.c)}${r.l && r.l !== C.lang ? ` · ${esc(C.idiomas[r.l] || r.l)}` : ''}</p>`
     + `${r.v ? `<p class="vvar">${esc(C.txt.variante)}: ${r.vu ? `<a href="${esc(r.vu)}" target="_blank" rel="noopener"><b>${esc(r.v)}</b> ↗</a>` : `<b>${esc(r.v)}</b>`}</p>` : ''}`
     + `<p class="vj">${r.j.slice(0, 3).map(j => `<a href="${esc(j[1])}">${esc(j[0])}</a>`).join('')}${r.j.length > 3 ? `<span>+${r.j.length - 3}</span>` : ''}${!C.marcaFixa && r.f ? `<a class="vf" href="${esc(r.fu)}">${esc(r.fn)}</a>` : ''}</p>`
-    + `<p class="vl"><a href="${esc(r.j[0][1])}">${esc(C.txt.ficha)}</a><a href="https://www.youtube.com/watch?v=${esc(r.i)}" target="_blank" rel="noopener">${esc(C.txt.yt)} ↗</a></p></article>`;
+    + `<p class="vl"><a href="${esc(r.j[0][1])}">${esc(C.txt.ficha)}</a><a href="https://www.youtube.com/watch?v=${esc(r.i)}" target="_blank" rel="noopener">${esc(C.txt.yt)} ↗</a></p>${window.jigFav.html('video:' + r.i, false, 'card')}</article>`;
   const conta = n => (n === 1 ? C.txt.um : C.txt.varios).replace('#', String(n));
 
   let acervo = null, resultado = [], mostrados = 0, filtrando = false, padrao = C.porPagina;

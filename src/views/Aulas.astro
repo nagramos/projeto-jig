@@ -1,4 +1,5 @@
 ---
+import Favorito from '../components/Favorito.astro';
 import Base from '../layouts/Base.astro';
 import { SITE } from '../lib/i18n.js';
 import { cortar } from '../lib/seo.js';
@@ -89,6 +90,7 @@ const tempo = s => formatarTempo(s);
             <p class="vc">{r.c}</p>
             {r.ent.length > 0 && <p class="au-ent"><span aria-hidden="true">▶</span>{r.ent.map(e => <button type="button" data-id={r.i} data-s={e[1]} data-t={r.t}>{e[2] || ROTULOS.assunto[e[0]]} {tempo(e[1])}</button>)}</p>}
             <p class="au-tg">{r.e.map(x => <span>{ROTULOS.estilo[x]}</span>)}{r.a.map(x => <span>{ROTULOS.assunto[x]}</span>)}</p>
+            <Favorito id={`aula:${r.i}`} posicao="card" />
           </article>
         ))}
       </div>
@@ -141,7 +143,7 @@ const tempo = s => formatarTempo(s);
     return `<article class="vcard au-card"><div class="video au-th"><button class="facade" type="button" data-id="${esc(r.i)}" data-s="${s}" data-t="${esc(r.t)}" aria-label="${esc('Assistir: ' + r.t)}"><img src="https://i.ytimg.com/vi/${esc(r.i)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button><span class="au-nv">${esc(R.nivel[r.n])}</span>${r.s ? `<span class="au-sel">${esc(r.s)}</span>` : ''}</div>`
       + `<h2 class="vt">${esc(r.t)}</h2><p class="vc">${esc(r.c)}</p>`
       + (r.ent.length ? `<p class="au-ent"><span aria-hidden="true">▶</span>${r.ent.map(x => `<button type="button" data-id="${esc(r.i)}" data-s="${x[1]}" data-t="${esc(r.t)}">${esc(x[2] || R.assunto[x[0]])} ${tempo(x[1])}</button>`).join('')}</p>` : '')
-      + `<p class="au-tg">${r.e.map(x => `<span>${esc(R.estilo[x])}</span>`).join('')}${r.a.map(x => `<span>${esc(R.assunto[x])}</span>`).join('')}</p></article>`;
+      + `<p class="au-tg">${r.e.map(x => `<span>${esc(R.estilo[x])}</span>`).join('')}${r.a.map(x => `<span>${esc(R.assunto[x])}</span>`).join('')}</p>${window.jigFav.html('aula:' + r.i, false, 'card')}</article>`;
   };
   async function carregar() {
     if (acervo) return acervo;

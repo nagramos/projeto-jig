@@ -12,7 +12,7 @@ const textosJs = { um: t('{n} jig', { n: '#' }), varios: t('{n} jigs', { n: '#' 
 const itens = jigs.map(j => {
   const fab = fabricante(j.manufacturer);
   return {
-    u: urlJig(j, lang), n: j.name, m: fab?.name || '', f: j.manufacturer, g: [j.manufacturer, fab?.parent].filter(Boolean).join(' '), p: fab?.country || '',
+    d: j.id, u: urlJig(j, lang), n: j.name, m: fab?.name || '', f: j.manufacturer, g: [j.manufacturer, fab?.parent].filter(Boolean).join(' '), p: fab?.country || '',
     x: faixasDoJig(j).join(' '), ...camposBusca(j, fab), e: pesos(j).filter(Number.isInteger).map(w => `${w}-g`).join(' '),
     i: j.images?.main || '', w: faixaPesos(pesos(j), lang), c: j.colors?.length || 0, o: j.discontinued ? 1 : 0,
   };
@@ -74,8 +74,8 @@ const itens = jigs.map(j => {
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   // mesmo cartão do componente JigCard
   const cartao = j => `<a class="card" href="${esc(j.u)}">${j.i
-    ? `<div class="img"><img src="${esc(j.i)}" alt="${esc(j.m ? j.m + ' ' + j.n : j.n)}" loading="lazy" decoding="async"></div>`
-    : '<div class="img vazio" aria-hidden="true"></div>'}<div class="body"><div class="mk">${esc(j.m)}</div><h3><span class="nm">${esc(j.n)}</span>${j.o ? `<span class="fora">${esc(T.fora)}</span>` : ''}</h3><div class="w"><span class="p">${esc(j.w)}</span>${j.c > 0 ? `<span class="c"><i aria-hidden="true"></i>${j.c} ${j.c === 1 ? T.cor : T.cores}</span>` : ''}</div></div></a>`;
+    ? `<div class="img"><img src="${esc(j.i)}" alt="${esc(j.m ? j.m + ' ' + j.n : j.n)}" loading="lazy" decoding="async">${window.jigFav.html('jig:' + j.d, true)}</div>`
+    : `<div class="img vazio">${window.jigFav.html('jig:' + j.d, true)}</div>`}<div class="body"><div class="mk">${esc(j.m)}</div><h3><span class="nm">${esc(j.n)}</span>${j.o ? `<span class="fora">${esc(T.fora)}</span>` : ''}</h3><div class="w"><span class="p">${esc(j.w)}</span>${j.c > 0 ? `<span class="c"><i aria-hidden="true"></i>${j.c} ${j.c === 1 ? T.cor : T.cores}</span>` : ''}</div></div></a>`;
 
   let filtrados = TODOS, mostrados = 0, primeiro = true;
   function pintar(reiniciar) {

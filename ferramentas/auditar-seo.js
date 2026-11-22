@@ -68,8 +68,8 @@ for (const p of paginas) {
   if (/noindex/i.test(robots)) { marca('noindex', url); continue; }
   const titulo = txt((h.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '');
   const desc = ((h.match(/<meta[^>]+name="description"[^>]+content="([^"]*)"/i) || [])[1] || '').trim();
-  if (!titulo) marca('sem-titulo', url); else { if (titulo.length < 25) marca('titulo-curto', url, titulo); if (titulo.length > 65) marca('titulo-longo', url, titulo.length + ' car.'); titulos.set(titulo, [...(titulos.get(titulo) || []), url]); }
-  if (!desc) marca('sem-descricao', url); else { if (desc.length < 70) marca('descricao-curta', url, desc.length + ' car.'); if (desc.length > 170) marca('descricao-longa', url, desc.length + ' car.'); descricoes.set(desc, [...(descricoes.get(desc) || []), url]); }
+  if (!titulo) marca('sem-titulo', url); else { if (titulo.length < 25) marca('titulo-curto', url, titulo); if (titulo.length > 65) marca('titulo-longo', url, titulo.length + ' car.'); { const ch = (url.startsWith('/en/') ? 'en|' : 'pt|') + titulo; titulos.set(ch, [...(titulos.get(ch) || []), url]); } }
+  if (!desc) marca('sem-descricao', url); else { if (desc.length < 70) marca('descricao-curta', url, desc.length + ' car.'); if (desc.length > 170) marca('descricao-longa', url, desc.length + ' car.'); { const ch = (url.startsWith('/en/') ? 'en|' : 'pt|') + desc; descricoes.set(ch, [...(descricoes.get(ch) || []), url]); } }
   const can = (h.match(/<link[^>]+rel="canonical"[^>]+href="([^"]*)"/i) || [])[1];
   if (!can) marca('sem-canonico', url); else if (norm(can) !== url) marca('canonico-diferente', url, can);
   const hl = [...h.matchAll(/<link[^>]+rel="alternate"[^>]+hreflang="([^"]*)"[^>]+href="([^"]*)"/gi)];
@@ -84,7 +84,7 @@ for (const p of paginas) {
   if (sitemap.size && !sitemap.has(url)) marca('fora-do-sitemap', url);
   for (const [, href] of h.matchAll(/<a\b[^>]+href="([^"]+)"/gi)) { const n = norm(href); if (!n || n === url) continue; if (/\.[a-z0-9]+$/i.test(n)) continue; recebe.set(n, (recebe.get(n) || 0) + 1); if (!existePagina(n) && !n.startsWith('/gpt/')) marca('link-quebrado', url, href); }
 }
-for (const [t, us] of titulos) if (us.length > 1) for (const u of us) marca('titulo-duplicado', u, `${us.length} páginas: "${t.slice(0, 50)}"`);
+for (const [t, us] of titulos) if (us.length > 1) for (const u of us) marca('titulo-duplicado', u, `${us.length} páginas: "${t.slice(3, 53)}"`);
 for (const [d, us] of descricoes) if (us.length > 1) for (const u of us) marca('descricao-duplicada', u, `${us.length} páginas`);
 for (const u of existentes) if (!tipoFiltro && u !== '/' && u !== '/en/' && !recebe.has(u) && u !== '/404/') marca('orfa', u);
 

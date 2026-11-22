@@ -3,7 +3,7 @@
   "slug": "exalis-01",
   "manufacturer": "little-jack",
   "name": "EXALIS-01",
-  "nameJa": "EXALIS-01",
+  "nameJa": null,
   "series": null,
   "category": "metal-jig",
   "status": "extracted",
@@ -12,36 +12,35 @@
       "weightG": 20,
       "lengthMm": 47,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 902
     },
     {
       "weightG": 30,
       "lengthMm": 54,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 939
     },
     {
       "weightG": 40,
       "lengthMm": 59,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 989
     },
     {
       "weightG": 60,
       "lengthMm": 68,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 1050
     }
   ],
   "variants": [],
   "colors": [
     {
-      "code": "1",
+      "code": "01",
       "nameJa": "極AJI",
       "name": "極AJI",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -49,17 +48,21 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/exalis-01/001.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/09/4571549850488.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/09/4571549850488-250x250.jpg",
+      "jan": [
+        "4571549850211",
+        "4571549850303",
+        "4571549850396",
+        "4571549850488"
+      ]
     },
     {
-      "code": "2",
+      "code": "02",
       "nameJa": "蒼AJI",
       "name": "蒼AJI",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -67,17 +70,21 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/exalis-01/002.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/09/4571549850495.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/09/4571549850495-250x250.jpg",
+      "jan": [
+        "4571549850228",
+        "4571549850310",
+        "4571549850402",
+        "4571549850495"
+      ]
     },
     {
-      "code": "3",
-      "nameJa": "AJIGO(UV)",
+      "code": "03",
+      "nameJa": null,
       "name": "AJIGO(UV)",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -85,17 +92,21 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/exalis-01/003.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/10/4571549850501.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/10/4571549850501-250x250.jpg",
+      "jan": [
+        "4571549850235",
+        "4571549850327",
+        "4571549850419",
+        "4571549850501"
+      ]
     },
     {
-      "code": "4",
-      "nameJa": "BLUE PINK(UV)",
+      "code": "04",
+      "nameJa": null,
       "name": "BLUE PINK(UV)",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -103,17 +114,21 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/exalis-01/004.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/10/4571549850518.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/10/4571549850518-250x250.jpg",
+      "jan": [
+        "4571549850242",
+        "4571549850334",
+        "4571549850426",
+        "4571549850518"
+      ]
     },
     {
-      "code": "5",
-      "nameJa": "THE AJI GLOW BELLY",
+      "code": "05",
+      "nameJa": null,
       "name": "THE AJI GLOW BELLY",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -121,17 +136,21 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/exalis-01/005.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/10/5b.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/10/5b-250x250.jpg",
+      "jan": [
+        "4571549850259",
+        "4571549850341",
+        "4571549850433",
+        "4571549850525"
+      ]
     },
     {
-      "code": "6",
-      "nameJa": "GLOW ZEBRA SHIMA-AJI",
+      "code": "06",
+      "nameJa": null,
       "name": "GLOW ZEBRA SHIMA-AJI",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -139,17 +158,21 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/exalis-01/006.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/10/6.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/10/6-250x250.jpg",
+      "jan": [
+        "4571549850266",
+        "4571549850358",
+        "4571549850440",
+        "4571549850532"
+      ]
     },
     {
-      "code": "7",
-      "nameJa": "PINK & GOLD LAME",
+      "code": "07",
+      "nameJa": null,
       "name": "PINK & GOLD LAME",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -157,17 +180,21 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/exalis-01/007.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/09/4571549850549.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/09/4571549850549-250x250.jpg",
+      "jan": [
+        "4571549850273",
+        "4571549850365",
+        "4571549850457",
+        "4571549850549"
+      ]
     },
     {
-      "code": "8",
-      "nameJa": "REAL GREEN GOLD UV",
+      "code": "08",
+      "nameJa": null,
       "name": "REAL GREEN GOLD UV",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -175,17 +202,21 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/exalis-01/008.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/10/8.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/10/8-250x250.jpg",
+      "jan": [
+        "4571549850280",
+        "4571549850372",
+        "4571549850464",
+        "4571549850556"
+      ]
     },
     {
-      "code": "9",
-      "nameJa": "TITANIUM FLASH UV",
+      "code": "09",
+      "nameJa": null,
       "name": "TITANIUM FLASH UV",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         20,
@@ -193,14 +224,19 @@
         40,
         60
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/exalis-01/009.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/10/9.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2026/10/9-250x250.jpg",
+      "jan": [
+        "4571549850297",
+        "4571549850389",
+        "4571549850471",
+        "4571549850563"
+      ]
     }
   ],
   "features": [],
   "description": {
-    "ja": "",
+    "ja": "ボディ表面に細かい凹凸をつけることで、より広範囲へのフラッシングアピールが可能になりました。\n20g・30g・40g・60gの4ウェイトで多様なフィールドに対応。コンパクトボディにより、ブレード付きでありながら安定した飛距離と素早いフォールを実現し、速い潮の中でも抜群のレンジキープ性能を誇ります。また小型ベイトにマッチするシルエットで、吸い込みやすくフッキング率を向上させます。\nブレードにはメタルアディクトZEROで定評のあるフラットブレードを採用し、フックには信頼性の高いBKKフックを装備。\n#01 極AJI\n#02 蒼AJI",
     "pt": "Metal jig compacto com lâmina (blade) achatada no rabo, a mesma do Metal Adict Zero, e anzóis BKK. A superfície do corpo tem uma textura fina que espalha a luz e amplia o brilho (flash) a mais distância. Em quatro pesos (20, 30, 40 e 60 g), o corpo compacto dá lançamento estável, queda rápida e boa manutenção de profundidade mesmo em correnteza forte; o formato esguio imita iscas pequenas e favorece a pegada. Lançamento previsto para novembro de 2026."
   },
   "images": {
@@ -210,9 +246,7 @@
   "videos": [],
   "links": {
     "manufacturer": "https://www.little-jack-lure.com/?page_id=4627",
-    "additional": [
-      "https://www.little-jack-lure.com/?page_id=2191"
-    ],
+    "additional": [],
     "whereToBuy": []
   },
   "howToFish": {
@@ -222,9 +256,10 @@
   "addedAt": "2026-11-13",
   "addedTs": "2026-11-13T23:29:30.669Z",
   "source": {
-    "reader": "little-jack",
+    "reader": "novos/little-jack-revisao",
     "url": "https://www.little-jack-lure.com/?page_id=4627",
-    "fetchedAt": "2026-11-13",
-    "reviewedAt": null
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": null,
+    "note": "Pesos, comprimentos, preços (sem imposto), cores, JAN e fotos copiados da página oficial."
   }
 }

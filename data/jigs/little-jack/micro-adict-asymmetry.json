@@ -6,168 +6,191 @@
   "nameJa": null,
   "series": null,
   "category": "metal-jig",
-  "status": "reviewed",
+  "status": "extracted",
   "sizes": [
     {
       "weightG": 3,
-      "lengthMm": null,
+      "lengthMm": 35,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 630
     },
     {
       "weightG": 5,
-      "lengthMm": null,
+      "lengthMm": 41,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 650
     }
   ],
   "variants": [],
   "colors": [
     {
-      "code": "1",
+      "code": "01",
       "nameJa": "マイワシ",
       "name": "Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         3,
         5
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict-asymmetry/001.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/MicroAdictAsymmetry_3g_1-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/MicroAdictAsymmetry_3g_1-250x250.jpg",
+      "jan": [
+        "4589924906507",
+        "4589924906569"
+      ]
     },
     {
-      "code": "2",
+      "code": "02",
       "nameJa": "トウゴロウイワシ",
       "name": "トウゴロウSardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         3,
         5
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict-asymmetry/002.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/MicroAdictAsymmetry_3g_2-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/MicroAdictAsymmetry_3g_2-250x250.jpg",
+      "jan": [
+        "4589924906514",
+        "4589924906576"
+      ]
     },
     {
-      "code": "3",
+      "code": "03",
       "nameJa": "ブルーピンク",
       "name": "Blue Pink",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         3,
         5
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict-asymmetry/003.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/MicroAdictAsymmetry_3g_3-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/MicroAdictAsymmetry_3g_3-250x250.jpg",
+      "jan": [
+        "4589924906521",
+        "4589924906583"
+      ]
     },
     {
-      "code": "4",
+      "code": "04",
       "nameJa": "レッドゴールド",
       "name": "Red Gold",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         3,
         5
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict-asymmetry/004.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/MicroAdictAsymmetry_3g_4-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/MicroAdictAsymmetry_3g_4-250x250.jpg",
+      "jan": [
+        "4589924906538",
+        "4589924906590"
+      ]
     },
     {
-      "code": "5",
+      "code": "05",
       "nameJa": "ケイムラパープルイワシ",
       "name": "Keimura (UV) Purple Sardine",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         3,
         5
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict-asymmetry/005.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/MicroAdictAsymmetry_3g_5-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/MicroAdictAsymmetry_3g_5-250x250.jpg",
+      "jan": [
+        "4589924906545",
+        "4589924906606"
+      ]
     },
     {
-      "code": "6",
+      "code": "06",
       "nameJa": "オキアミグロウ",
       "name": "オキアミグロウ",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         3,
         5
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict-asymmetry/006.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/MicroAdictAsymmetry_3g_6-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/04/MicroAdictAsymmetry_3g_6-250x250.jpg",
+      "jan": [
+        "4589924906552",
+        "4589924906613"
+      ]
     },
     {
-      "code": "7",
-      "nameJa": "LENS ZAKO UV",
+      "code": "07",
+      "nameJa": null,
       "name": "LENS ZAKO UV",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         3,
         5
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict-asymmetry/007.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908655-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908655-250x250.jpg",
+      "jan": [
+        "4589924908624",
+        "4589924908655"
+      ]
     },
     {
-      "code": "8",
-      "nameJa": "NAGO",
+      "code": "08",
+      "nameJa": null,
       "name": "NAGO",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         3,
         5
       ],
-      "jan": [],
       "image": "/images/jigs/little-jack/micro-adict-asymmetry/008.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908662-250x250.jpg"
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908662-250x250.jpg",
+      "jan": [
+        "4589924908631",
+        "4589924908662"
+      ]
     },
     {
-      "code": "CHART HEAD GLOW BELLY",
-      "nameJa": "CHART HEAD GLOW BELLY",
+      "code": "09",
+      "nameJa": null,
       "name": "CHART HEAD GLOW BELLY",
       "nameReviewed": false,
-      "family": null,
-      "familyJa": null,
+      "tags": [],
       "isNew": false,
       "weightsG": [
         3,
         5
       ],
-      "jan": [],
-      "image": "/images/jigs/little-jack/micro-adict-asymmetry/CHART HEAD GLOW BELLY.webp",
-      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908679-250x250.jpg"
+      "image": "/images/jigs/little-jack/micro-adict-asymmetry/009.webp",
+      "sourceImage": "https://www.little-jack-lure.com/hp/wp-content/uploads/2020/08/4589924908679-250x250.jpg",
+      "jan": [
+        "4589924908648",
+        "4589924908679"
+      ]
     }
   ],
+  "features": [],
+  "description": {
+    "ja": "左右非対称ボディーでチラチラ泳ぐ\n特に活躍するサイズ、かつ、魚に違和感を与えないジグ、それが「マイクロアディクトアシンメトリー」です。人気で完売したBLINKSを仕様を変えてマイナーチェンジ。まるで本物を使っているかのようなリアルさに、生命感を感じる湾曲したボディ、左右非対称な形状が生み出すフラッシングとアピール抜群のティンセル付きフックは魚種を問いません。フォール時にはやや不規則に動き、トゥイッチを加えながら動かすことで、チラッチラッとフラッシングしながらアピールします。\n予測できないアクションとキラキラ光るその様はまさにジャコそのもの。打ち抜きリング仕様のティンセル付きアシストフックを採用し、吸い込みでのフッキング、フォールでのトラブルを軽減させています。\n#01 マイワシ\n#02 トウゴロウイワシ\n#03 ブルーピンク\n#04 レッドゴールド\n#05 ケイムラパープルイワシ\n#06 オキアミグロウ",
+    "pt": ""
+  },
   "images": {
     "main": "/images/jigs/little-jack/micro-adict-asymmetry/001.webp",
     "gallery": []
@@ -181,21 +204,14 @@
   "howToFish": {
     "pt": ""
   },
-  "addedAt": "2026-11-06",
-  "source": {
-    "sheet": "Jigpedia_Links_por_Fabricante.xlsx",
-    "importIds": [
-      "import-20261102-little-jack-8cd1eb177b"
-    ],
-    "reader": "little-jack",
-    "url": "https://www.little-jack-lure.com/?page_id=3050",
-    "fetchedAt": "2026-11-06",
-    "reviewedAt": "2026-11-06"
-  },
   "discontinued": false,
-  "features": [],
-  "description": {
-    "ja": "特に活躍するサイズ、かつ、魚に違和感を与えないジグ、それが「マイクロアディクトアシンメトリー」です。人気で完売したBLINKSを仕様を変えてマイナーチェンジ。まるで本物を使っているかのようなリアルさに、生命感を感じる湾曲したボディ、左右非対称な形状が生み出すフラッシングとアピール抜群のティンセル付きフックは魚種を問いません。フォール時にはやや不規則に動き、トゥイッチを加えながら動かすことで、チラッチラッとフラッシングしながらアピールします。 予測できないアクションとキラキラ光るその様はまさにジャコそのもの。打ち抜きリング仕様のティンセル付きアシストフックを採用し、吸い込みでのフッキング、フォールでのトラブルを軽減させています。",
-    "pt": ""
+  "addedAt": "2026-11-06",
+  "addedTs": "2026-11-22T11:33:24.427Z",
+  "source": {
+    "reader": "novos/little-jack-revisao",
+    "url": "https://www.little-jack-lure.com/?page_id=3050",
+    "fetchedAt": "2026-11-22",
+    "reviewedAt": "2026-11-06",
+    "note": "Pesos, comprimentos, preços (sem imposto), cores, JAN e fotos copiados da página oficial."
   }
 }

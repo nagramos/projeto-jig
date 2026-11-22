@@ -88,12 +88,15 @@ async function existe(u) { try { const r = await fetch(u, { method: 'HEAD' }); r
 
 const antigos = {};
 for (const m of MODELOS) {
+  if (process.env.SO && !process.env.SO.split(',').includes(m.slug)) continue;
   const url = BASE + '?page_id=' + m.id;
   const L = linhas(await baixar(url)); await pausa(1200);
   const todosSz = spec(L).sort((a, b) => a.weightG - b.weightG);
   const sizes = todosSz.filter(s => s.weightG <= MAX_G), acima = todosSz.filter(s => s.weightG > MAX_G).map(s => s.weightG);
   const noEscopo = new Set(sizes.map(s => s.weightG));
-  const J = jans(L, todosSz), chs = charts(L, todosSz.map(s => s.weightG), J), jmap = J.mapa, tx = textos(L);
+  const J = jans(L, todosSz); const snap = w => { if (noEscopo.has(w) || todosSz.some(s => s.weightG === w)) return w; const q = [...noEscopo].find(x => Math.abs(x - w) <= 2); return q ?? w; };
+  for (const mp of Object.values(J.mapa)) for (const w of Object.keys(mp)) { const s = snap(+w); if (s !== +w) { mp[s] = mp[w]; delete mp[w]; } }
+  const chs = charts(L, todosSz.map(s => s.weightG), J), jmap = J.mapa, tx = textos(L);
   const cores = new Map();
   for (const ch of chs) for (const it of ch.itens) {
     const k = it.cod; const ws = ch.pesos.filter(w => noEscopo.has(w)); if (!ws.length) continue;
@@ -110,11 +113,11 @@ for (const m of MODELOS) {
   await gravarModelo({
     fab: FAB, slug: m.slug, name: m.name, nameJa: null, url, sizes,
     colors: lista.map(c => ({ code: c.n, nameJa: japones(c.nome) ? c.nome : null, name: japones(c.nome) ? traduzirCor(c.nome) : c.nome, weightsG: [...c.pesos], image: c.fotoUrl, fonte: c.foto })),
-    description: tx.descricao, features: [], galeria: tx.fotos,
+    description: tx.descricao, features: [], galeria: tx.fotos.slice(0, 10),
   });
   const j = lerJson(arq);
   j.colors.forEach((c, i) => { const mp = jmap[lista[i].n]; if (!mp) return; const js = c.weightsG.map(w => mp[w]); if (js.every(Boolean)) c.jan = js; });
   j.status = 'extracted';
-  j.source = { ...j.source, reader: 'novos/little-jack-revisao', note: `Pesos, comprimentos, preços (sem imposto), cores, JAN e fotos copiados da página oficial.${acima.length ? ` A linha tem também ${acima.join('/')} g (fora do catálogo, que só traz até ${MAX_G} g).` : ''}` };
+  j.source = { ...j.source, reader: 'novos/little-jack-revisao', note: `Pesos, comprimentos, preços (sem imposto), cores, JAN e fotos copiados da página oficial.${acima.length ? ` A linha tem também ${acima.join('/')} g (fora do catálogo, que só traz até ${MAX_G} g).` : ''}${m.slug === 'morekeen-02' ? ' A tabela JAN da página oficial chama o peso de 38 g de 40 g; os JAN foram ligados ao 38 g.' : ''}` };
   gravarJson(arq, j);
 }

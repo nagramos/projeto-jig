@@ -212,6 +212,14 @@ https://jigpedia.com/videos/xesta/
 
 As demais páginas (33 marcas em `/videos/<marca>/`, as numeradas `/videos/pagina/2/` em diante e as versões `/en/…`) o Google descobre pelo sitemap: em **Sitemaps**, confirmar que `https://jigpedia.com/sitemap.xml` foi lido de novo. Quando surgir a página `/jigs/pesca-vertical/`, pedir a indexação dela e das páginas de cada marca que mudar.
 
+### Leitura do Search Console, Brasil (3 meses, tela de 23/11/2026)
+
+Números: 1 clique, 79 impressões, CTR 1,3%, posição média 17,6 (2ª página). As impressões começaram a subir em 17/11 (de quase 0 a 24 por dia em 21/11), coerente com site recém-indexado; volume ainda baixo demais para decidir ajustes finos.
+
+Páginas que apareceram (impressões): `/jigs/jigging-pro/tungsten-jig/` (4, consulta "jig tungsteno"), `/fabricantes/taira/` (3), `/fabricantes/dtd/` (3), `/jigs/little-jack/exalis-01/`, `/jigs/daiwa/samurai-jig-r-ss/`, `/fabricantes/magbite/`, `/fabricantes/xesta/`, `/en/fabricantes/adusta/`, `/jigs/viviendo-la-pesca/blade-jig/`, `/en/fabricantes/mangrove-studio/` (1 cada); 14 páginas no total.
+
+Conclusões: (1) o Brasil chega principalmente por **páginas de marca** (taira, dtd, magbite, xesta) e por fichas de marca+modelo; "taira marca", "marca taira" e "d t d" são buscas pela marca em si. (2) Por isso o **título e a descrição das páginas de marca em PT** (número de modelos, tipo de jig, onde comprar/como escolher) são o ajuste de maior retorno para o público brasileiro; já estava na lista de títulos em PT. (3) "jig tungsteno" leva a uma ficha da Jigging Pro: avaliar uma página/filtro por material (tungstênio) como oportunidade. (4) Repetir a leitura em ~14/12 antes de mexer em títulos.
+
 ## 7. Domínios (situação em 23/11/2026)
 
 Todos os domínios do projeto estão liberados e testados: `www.deepliner.com`, `www.e-natureboys.com`, `cb-one.co.jp`, `www.mcworks.jp`, `www.bozles.com`, `yamaria.co.jp`, `breaden.net`, `www.bluebluefishing.com`, `seafloor-control.com`, `beat-jig.com`, `shout-net.com`, `urocolure.com`, `xesta.jp`, `seafalcon.jp`, `www.tailwalk.jp`, `www.jackall.co.jp`, `jackson.jp`, `www.megabass.co.jp`, `www.hayabusa.co.jp`, `www.nsiscas.com.br` e `www.youtube.com`.
@@ -226,6 +234,7 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 23/11/2026: Search Console Brasil lido (1 clique, 79 impressões, posição 17,6; entrada principal por páginas de marca). Registrado na seção 6.
 - 23/11/2026: retorno do ChatGPT para a Maria avaliado: só 2 fichas com texto, nenhuma com japonês literal. Plano revisado (3 fichas por leitura direta, 12 sem texto oficial). O item 1 (inglês urgente) fica concluído, exceto essas 3 fichas da Maria.
 - 23/11/2026: retorno do ChatGPT para a BlueBlue guardado (12 fichas; japonês do retorno descartado por ser resumo), prompt da Maria guardado e avaliação dos títulos em português registrada. Pendências na seção 3.
 - 23/11/2026: resultado do ChatGPT sobre Catup, Neap Tackle e JLC guardado como pendência (seção 3). Decidido: incluir todos os pesos oficiais de Neap e JLC. Descoberta: o CATUP já é modelo da MC Works no catálogo.

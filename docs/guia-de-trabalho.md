@@ -32,11 +32,11 @@ Números de 23/11/2026. "Sem descrição" conta fichas a que falta o texto em po
 | 5 | Xesta | 29 | 4 | 15 | liberado | varredura; comprimento (0/29); descrições faltantes |
 | 6 | Sea Falcon / Bluing Hearts | 29 | 1 | 28 | liberado | varredura; comprimento (1/29); vídeos |
 | 7 | Tailwalk | 5 | 4 | 5 | liberado | varredura; 4 descrições PT/EN |
-| 8 | Deep Liner | 15 | 0 | 15 | **bloqueado** | varredura; comprimento (0/15) |
-| 9 | Nature Boys | 14 | **14** | 14 | **bloqueado** | varredura; **14 descrições PT/EN** |
-| 10 | CB ONE | 15 | 0 | 15 | **bloqueado** | varredura; classificar por modelo (há jigs de arremesso, como F1 e D3) |
-| 11 | MC Works | 16 | 0 | 16 | **bloqueado** | varredura; comprimento (0/16); vídeos |
-| 12 | Bozles | 14 | **14** | 14 | **bloqueado** | varredura; **14 descrições PT/EN** |
+| 8 | Deep Liner | 15 | 0 | 15 | liberado | varredura; comprimento (0/15) |
+| 9 | Nature Boys | 14 | **14** | 14 | liberado | varredura; **14 descrições PT/EN** |
+| 10 | CB ONE | 15 | 0 | 15 | liberado | varredura em `cb-one.co.jp` (o cadastro guarda `www.cbone.co.jp`, que não existe mais: corrigir); classificar por modelo (há jigs de arremesso, como F1 e D3) |
+| 11 | MC Works | 16 | 0 | 16 | liberado | varredura; comprimento (0/16); vídeos |
+| 12 | Bozles | 14 | **14** | 14 | liberado | varredura; **14 descrições PT/EN** |
 
 Fora do projeto: Evergreen e Smith (generalistas), Shimano e Daiwa (só se mapeiam como hoje).
 
@@ -82,32 +82,23 @@ Fora do projeto: Evergreen e Smith (generalistas), Shimano e Daiwa (só se mapei
 
 **5. Depois dos dados do Search Console**: páginas individuais de vídeo (piloto com VideoObject), só com medição real.
 
-## Domínios a liberar no ambiente
+## Domínios (situação em 23/11/2026)
 
-Projeto vertical (varredura; Deep Liner, Nature Boys, CB ONE, MC Works e Bozles; para a CB ONE vão os dois endereços, porque o cadastro e a lista do dono divergem):
-```text
-www.deepliner.com
-deepliner.com
-www.e-natureboys.com
-e-natureboys.com
-www.cbone.co.jp
-cbone.co.jp
-www.cb-one.co.jp
-cb-one.co.jp
-www.mcworks.jp
-mcworks.jp
-bozles.com
-www.bozles.com
-```
+Liberados e testados: `www.deepliner.com`, `www.e-natureboys.com`, `cb-one.co.jp`, `www.mcworks.jp`, `www.bozles.com`, `yamaria.co.jp`, `breaden.net`, `seafloor-control.com`, `beat-jig.com`, `shout-net.com`, `urocolure.com`, `xesta.jp`, `seafalcon.jp`, `www.tailwalk.jp`, `www.jackall.co.jp`, `jackson.jp`, `www.megabass.co.jp`, `www.hayabusa.co.jp` e `www.youtube.com`.
 
-Editorial com fontes oficiais (Maria, BlueBlue, Breaden):
+**Falta liberar** (o endereço sem `www` redireciona para ele e fica bloqueado):
 ```text
-www.yamaria.co.jp
-yamaria.co.jp
-bluebluefishing.com
 www.bluebluefishing.com
-breaden.net
-www.breaden.net
 ```
 
-Já liberados e em uso: `seafloor-control.com`, `beat-jig.com`, `shout-net.com`, `urocolure.com`, `www.jackall.co.jp`, `jackson.jp`, `www.megabass.co.jp`, `www.hayabusa.co.jp`, `xesta.jp`, `seafalcon.jp`, `www.tailwalk.jp` e `www.youtube.com`.
+Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o endereço certo da CB ONE é `cb-one.co.jp`. Se algum site carregar fotos ou arquivos de outro domínio, a sessão avisa qual liberar.
+
+## Como acompanhar o andamento
+
+- **Painel:** peça "status do projeto" em qualquer sessão. A sessão roda `node ferramentas/progresso-projeto.js` e mostra, por marca, jigs, descrições PT/EN, vídeos, comprimentos, jigs marcados como vertical e editorial. Lê só os dados reais do repositório, sem build.
+- **Registro:** a seção abaixo ganha uma linha a cada PR mesclado, com a data. É a memória do projeto entre sessões.
+- **Guia:** este arquivo é a fila oficial. Itens concluídos ganham a data no registro; a ordem não muda sem decisão do dono.
+
+## Registro de andamento
+
+- 23/11/2026: base de dados e textos das marcas verticais já existentes no catálogo (Deep Liner, CB ONE, Seafloor Control, &beat, Shout! e outras); descrições PT/EN de Deep Liner, CB ONE, Megabass e Seafloor Control concluídas (PRs 251 a 254). Guia criado (PR 257). Domínios liberados. **Próximo passo:** base técnica da categoria vertical, com prévia para aprovação.

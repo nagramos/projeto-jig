@@ -190,6 +190,7 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 23/11/2026: Hayabusa, 18 descrições em PT e EN (e os destaques de cada ficha) traduzidas do japonês oficial do catálogo, com nota de fonte; a do Muso Snapper (sem japonês) vem do resumo em português.
 - 23/11/2026: JLC Lures, 4 descrições em inglês traduzidas do resumo em português, com nota de fonte. Fecha o bloco Little Jack, Hart, Fujin, Vega e JLC. Faltam em inglês: Maria, BlueBlue, Hayabusa e Bozles.
 - 23/11/2026: Vega Fishing, 4 descrições em inglês traduzidas do resumo em português, com nota de fonte.
 - 23/11/2026: Fujin, 6 descrições em inglês traduzidas do resumo em português, com nota de fonte.

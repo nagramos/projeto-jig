@@ -88,6 +88,14 @@ Cores oficiais: Real Jig e Real Slow Jig: Jampuga; Sepia; Caballa; Doncella; Cal
 
 **Títulos e descrições em português (resultado do ChatGPT, avaliado em 23/11).** Os modelos de texto do ChatGPT são **piores** que o que o site já tem: as descrições atuais dos jigs trazem pesos, medidas em mm, número de cores, códigos JAN e país; os modelos dele perdem isso e põem enchimento. Aproveitar só: (1) número de cores no título de jig e quantidade de modelos no título de marca, por exemplo "Jigpara Short Major Craft: pesos e 37 cores" e "HAYABUSA: 18 jigs e 117 cores", **mantendo "medidas" quando a ficha tem comprimento**; (2) corrigir as descrições de marca que terminam cortadas em "…" (ex.: Jackall, "ANCHOVYMETAL…"); (3) manter as regras que ele listou (sem superlativos, não prometer foto, vídeo ou medida que a página não tem, não repetir descrições, não usar linguagem de loja). **Antes de aplicar:** o dono manda o print de Desempenho → Consultas com o filtro **País: Brasil** (para ver o que os brasileiros de fato pesquisam). Um PR curto, depois da renovação; comparar o resultado em 3 semanas. Prioridade baixa.
 
+### Plano de SEO até a renovação (24/11) e o que o ChatGPT faz enquanto isso
+
+Em 23/11 "jig Shimano" já aparece na 1ª página do Google (ontem não aparecia): sinal bom, mas a posição ainda oscila em site novo. Sem créditos até 25/11, 21h, o trabalho sem custo é:
+- **Dono:** prints do Search Console (24/11 Indexação → Páginas; ~14/12 Desempenho, também com filtro Brasil); pedir indexação (Inspeção de URL) das páginas novas da Marushin e das marcas principais; cadastrar o site no Bing Webmaster Tools (importar do Search Console); links de fora para o site (descrição dos vídeos do canal, perfil do Instagram, grupos e fóruns de jigging e pesca vertical).
+- **ChatGPT (sem custo de crédito do Claude):** prompts prontos em `docs/prompts-gpt/`: `URO-01` (Uroco, 34 fichas sem descrição), `NB-01` (Nature Boys, 14 sem PT/EN), `MARU-01` (Marushin, 19 fichas sem descrição nem cores), além de `SEO-02` e dos já rodados. Salvar cada retorno em `docs/retornos-gpt/` antes de importar; amostrar 3 afirmações contra a página oficial; `description.ja` só se literal.
+- **Sessão nova (depois de 25/11, 21h), nesta ordem:** BlueBlue e as 3 fichas da Maria; Neap Tackle e JLC; títulos/descrições PT das páginas de marca (esperar dados de 14/12); editorial das outras marcas grandes (Jackall, Jackson, Megabass…); importar os retornos do ChatGPT (Marushin, Uroco, Nature Boys); projeto vertical (Seafloor Control primeiro); alertas da auditoria (36 títulos longos, 4 descrições curtas, 31 sem hreflang, 61 com pouco texto).
+- **Não fazer ainda:** mexer em títulos com 79 impressões no Brasil; criar páginas novas (ex.: "jig tungstênio") antes de a busca se repetir.
+
 ### Modo economia de créditos (até a renovação)
 - **Uma sessão nova para cada bloco de trabalho.** Esta conversa ficou longa, e cada resposta relê tudo; uma sessão nova começa lendo este guia, que é curto.
 - **Texto em massa (tradução, editorial) vai para o ChatGPT com um kit**; a sessão do Claude só valida o JSON e importa.
@@ -232,6 +240,7 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 23/11/2026: Marushin importada (23 jigs, PR 276; faltam cores e descrições). Plano de SEO até a renovação e prompts URO-01, NB-01 e MARU-01 registrados na seção 3.
 - 23/11/2026: agenda do dono reorganizada por data (24/11, 25/11, 14/12) na seção 3, item 0.
 - 23/11/2026: Search Console Brasil lido (1 clique, 79 impressões, posição 17,6; entrada principal por páginas de marca). Registrado na seção 6.
 - 23/11/2026: retorno do ChatGPT para a Maria avaliado: só 2 fichas com texto, nenhuma com japonês literal. Plano revisado (3 fichas por leitura direta, 12 sem texto oficial). O item 1 (inglês urgente) fica concluído, exceto essas 3 fichas da Maria.

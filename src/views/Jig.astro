@@ -4,7 +4,7 @@ import Favorito from '../components/Favorito.astro';
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
-import { nomePais, jigs, fabricante, urlFab, urlJig, pesos, textoPesos, atualizadoEm, ehVertical } from '../lib/dados.js';
+import { nomePais, jigs, fabricante, urlFab, urlJig, pesos, textoPesos, faixaPesos, atualizadoEm, ehVertical } from '../lib/dados.js';
 import { artigosDoJig, urlArtigo, CATEGORIAS } from '../lib/artigos.js';
 import { tr, rota, SITE, numL, dataL } from '../lib/i18n.js';
 import { tituloJig, descricaoJig, janDaCor } from '../lib/seo.js';
@@ -17,6 +17,12 @@ const lista = pesos(jig);
 const num = n => numL(n, lang);
 const cores = jig.colors || [];
 const comprar = jig.links?.whereToBuy || [];
+// cartão de compartilhamento (imagem 1080×1920 gerada no aparelho): só quando o jig tem foto principal
+const amostrasCor = (() => { const l = cores.map(c => c.image).filter(i => i && i !== jig.images?.main); if (!l.length) return []; const n = Math.min(5, l.length), passo = l.length / n; return Array.from({ length: n }, (_, k) => l[Math.floor(k * passo)]); })();
+const cartao = jig.images?.main ? {
+  slug: jig.slug, nome: jig.name, marca: fab.name, pesos: faixaPesos(pesos(jig), lang), cores: cores.length, foto: jig.images.main, amostras: amostrasCor, lang,
+  legenda: `${fab.name} ${jig.name}${pesos(jig).length ? `: ${faixaPesos(pesos(jig), lang)}` : ''}\n${SITE}${urlJig(jig, lang)}`,
+} : null;
 const relacionados = fab.jigs
   .filter(j => j.id !== jig.id && (jig.series ? j.series === jig.series : true))
   .sort((a, b) => (b.images?.main ? 1 : 0) - (a.images?.main ? 1 : 0))
@@ -126,7 +132,7 @@ const jsonLd = [
         <div class="acoes">
           {jig.links?.manufacturer && <a class="btn" href={jig.links.manufacturer} target="_blank" rel="noopener">{t('Ver no fabricante ↗')}</a>}
           {comprar.map(l => <a class="btn ghost" href={l.url || l} target="_blank" rel="noopener">{t('Onde comprar')}{l.store ? `: ${l.store}` : ''} ↗</a>)}
-          <Compartilhar lang={lang} />
+          <Compartilhar lang={lang} cartao={cartao} />
         </div>
         {jig.status === 'basic' && <div class="aviso">{t('Cadastro básico: nome, pesos e link do fabricante.')}</div>}
       </div>

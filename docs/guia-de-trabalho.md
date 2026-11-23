@@ -178,4 +178,5 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 23/11/2026: botão Compartilhar da ficha do jig passa a entregar, no celular, um cartão em imagem (formato de Stories, com o nome Jigpedia, o jig, amostras de cor e `jigpedia.com`); nos aparelhos sem suporte, continua o link. Testado no Instagram (oferece Stories). Ícone pequeno (favicon) trocado pelo desenho do jig.
 - 23/11/2026: descrições PT/EN de Deep Liner, CB ONE, Megabass e Seafloor Control concluídas (PRs 251 a 254); anotações internas de "decisão do dono" removidas do site (PRs 255 e 256). Guia criado (PR 257). Painel de andamento criado e guia reorganizado com a parte de SEO e o Search Console. Domínios todos liberados. Base técnica da categoria vertical pronta para aprovação. **Próximo passo:** Seafloor Control (conferir TG, Nova FFFF e MUU110, comprimentos e marcar os modelos que o fabricante classifica como vertical).

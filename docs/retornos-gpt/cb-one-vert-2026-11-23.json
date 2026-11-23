@@ -1,0 +1,1059 @@
+{
+  "marca": "cb-one",
+  "data_verificacao": "2026-11-23",
+  "site_oficial": "https://cb-one.co.jp/",
+  "correcao_site": {
+    "url_informada_no_cadastro": "https://www.cbone.co.jp/",
+    "url_correta": "https://cb-one.co.jp/",
+    "fonte": "https://cb-one.co.jp/company/"
+  },
+  "escopo_catalogo": {
+    "total_modelos_catalogo_atual": 15,
+    "fonte_catalogo": "https://cb-one.co.jp/products-category/metal-jig/",
+    "fonte_conferencia": "https://cb-one.co.jp/products/",
+    "criterio_situacao": "vigente significa listado na categoria METAL JIG do catálogo atual. Não comprova estoque ou produção contínua.",
+    "historico_completo_de_descontinuados": "não verificado",
+    "observacao_historico": "Nenhum modelo metálico adicional, arquivo de descontinuados ou catálogo oficial em PDF foi localizado nas fontes oficiais consultadas. As listas vazias não demonstram que nunca existiram outros modelos.",
+    "fontes_historico_consultadas": [
+      "https://cb-one.co.jp/products/",
+      "https://cb-one.co.jp/news/",
+      "https://cb-one.co.jp/blog/",
+      "https://cb-one.co.jp/sitemap.xml",
+      "https://cb-one.co.jp/page-sitemap.xml"
+    ]
+  },
+  "catalogo": [
+    {
+      "nome": "C1 LONGLIDE",
+      "pagina_oficial": "https://cb-one.co.jp/products/c1-longlide/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "C1 SEMILONG",
+      "pagina_oficial": "https://cb-one.co.jp/products/c1-semilong/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "C1",
+      "pagina_oficial": "https://cb-one.co.jp/products/c1/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "D3 SEMILONG",
+      "pagina_oficial": "https://cb-one.co.jp/products/d3-semilong/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "F1",
+      "pagina_oficial": "https://cb-one.co.jp/products/f1/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "G2",
+      "pagina_oficial": "https://cb-one.co.jp/products/g2/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "MB1 SEMILONG",
+      "pagina_oficial": "https://cb-one.co.jp/products/mb1-semilong/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "MB1",
+      "pagina_oficial": "https://cb-one.co.jp/products/mb1/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "OCTAGON",
+      "pagina_oficial": "https://cb-one.co.jp/products/octagon/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "QUICK ZERO1",
+      "pagina_oficial": "https://cb-one.co.jp/products/quickzero1/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "XS",
+      "pagina_oficial": "https://cb-one.co.jp/products/xs/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "Z4",
+      "pagina_oficial": "https://cb-one.co.jp/products/z4/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "ZERO1 SEMILONG",
+      "pagina_oficial": "https://cb-one.co.jp/products/zero1-semilong/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "ZERO1",
+      "pagina_oficial": "https://cb-one.co.jp/products/zero1/",
+      "situacao": "vigente"
+    },
+    {
+      "nome": "ZERO2",
+      "pagina_oficial": "https://cb-one.co.jp/products/zero2/",
+      "situacao": "vigente"
+    }
+  ],
+  "faltam_no_jigpedia": [],
+  "sem_pagina_oficial": [],
+  "escopo_comparacao": "Os 15 modelos fornecidos coincidem com os 15 da categoria oficial atual; a comparação histórica permanece não verificada.",
+  "criterio_modalidade": "vertical é o valor normalizado solicitado. G2 e Z4 têm menção literal a vertical; C1 tem slow pitch na imagem oficial; C1 LONGLIDE tem power slow no jigging de atum, enquadrado como equivalente e identificado como tal. Movimentos de subida/descida, queda horizontal, short pitch, velocidade lenta e jigging genérico não foram usados isoladamente para atribuir modalidade.",
+  "modelos": [
+    {
+      "slug": "c1-longlide",
+      "nome": "C1 LONGLIDE",
+      "pagina_oficial": "https://cb-one.co.jp/products/c1-longlide/",
+      "modalidade_oficial": "vertical",
+      "trecho": "マグロジギングのパワースローアクションで高い実績があります。",
+      "url_modalidade": "https://cb-one.co.jp/products/c1-longlide/",
+      "termo_oficial": "マグロジギングのパワースローアクション",
+      "tipo_evidencia": "equivalência: indicação expressa de power slow no jigging de atum",
+      "observacao_modalidade": "O fabricante declara uso em power slow no jigging de atum. O valor vertical normaliza essa indicação como equivalente, conforme o pedido; a página não chama o modelo de slow pitch jig nem usa a palavra vertical para ele.",
+      "comprimentos": [
+        {
+          "peso_g": 110,
+          "comprimento_mm": 154,
+          "fonte": "https://cb-one.co.jp/products/c1-longlide/"
+        },
+        {
+          "peso_g": 140,
+          "comprimento_mm": 174,
+          "fonte": "https://cb-one.co.jp/products/c1-longlide/"
+        },
+        {
+          "peso_g": 170,
+          "comprimento_mm": 185,
+          "fonte": "https://cb-one.co.jp/products/c1-longlide/"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": 191,
+          "fonte": "https://cb-one.co.jp/products/c1-longlide/"
+        },
+        {
+          "peso_g": 230,
+          "comprimento_mm": 215,
+          "fonte": "https://cb-one.co.jp/products/c1-longlide/"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": 241,
+          "fonte": "https://cb-one.co.jp/products/c1-longlide/"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": 259,
+          "fonte": "https://cb-one.co.jp/products/c1-longlide/"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": 276,
+          "fonte": "https://cb-one.co.jp/products/c1-longlide/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/c1-longlide/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/c1-longlide/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "c1-semilong",
+      "nome": "C1 SEMILONG",
+      "pagina_oficial": "https://cb-one.co.jp/products/c1-semilong/",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://cb-one.co.jp/products/c1-semilong/",
+      "observacao_modalidade": "A página cita jigging em geral e também cast & jerk, sem classificar expressamente o modelo como vertical, slow jig ou slow pitch.",
+      "comprimentos": [
+        {
+          "peso_g": 110,
+          "comprimento_mm": 143,
+          "fonte": "https://cb-one.co.jp/products/c1-semilong/"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": 153,
+          "fonte": "https://cb-one.co.jp/products/c1-semilong/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": 163,
+          "fonte": "https://cb-one.co.jp/products/c1-semilong/"
+        },
+        {
+          "peso_g": 175,
+          "comprimento_mm": 176,
+          "fonte": "https://cb-one.co.jp/products/c1-semilong/"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": 183,
+          "fonte": "https://cb-one.co.jp/products/c1-semilong/"
+        },
+        {
+          "peso_g": 320,
+          "comprimento_mm": 205,
+          "fonte": "https://cb-one.co.jp/products/c1-semilong/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/c1-semilong/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/c1-semilong/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "c1",
+      "nome": "C1",
+      "pagina_oficial": "https://cb-one.co.jp/products/c1/",
+      "modalidade_oficial": "vertical",
+      "trecho": "ロング、ショート、ハイピッチ、スローピッチと\nさまざまなロッドワークに追従",
+      "url_modalidade": "https://cb-one.co.jp/wp-content/uploads/2023/12/action-C1.webp",
+      "pagina_que_incorpora_a_evidencia": "https://cb-one.co.jp/products/c1/",
+      "termo_oficial": "スローピッチ",
+      "tipo_evidencia": "indicação expressa de operação slow pitch no diagrama oficial",
+      "observacao_modalidade": "O texto foi lido na imagem oficial de ação, na seção FEATURE. O fabricante informa compatibilidade com slow pitch entre outros movimentos; não afirma uso exclusivo nessa modalidade.",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": 70,
+          "fonte": "https://cb-one.co.jp/products/c1/"
+        },
+        {
+          "peso_g": 45,
+          "comprimento_mm": 88,
+          "fonte": "https://cb-one.co.jp/products/c1/"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": 97,
+          "fonte": "https://cb-one.co.jp/products/c1/"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": 110,
+          "fonte": "https://cb-one.co.jp/products/c1/"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": 118,
+          "fonte": "https://cb-one.co.jp/products/c1/"
+        },
+        {
+          "peso_g": 120,
+          "comprimento_mm": 127,
+          "fonte": "https://cb-one.co.jp/products/c1/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": 144,
+          "fonte": "https://cb-one.co.jp/products/c1/"
+        },
+        {
+          "peso_g": 175,
+          "comprimento_mm": 152,
+          "fonte": "https://cb-one.co.jp/products/c1/"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": 160,
+          "fonte": "https://cb-one.co.jp/products/c1/"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": 180,
+          "fonte": "https://cb-one.co.jp/products/c1/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/c1/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/c1/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "d3-semilong",
+      "nome": "D3 SEMILONG",
+      "pagina_oficial": "https://cb-one.co.jp/products/d3-semilong/",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://cb-one.co.jp/products/d3-semilong/",
+      "observacao_modalidade": "A menção a jigs verticais compara outros jigs ao D3, descrito como horizontal. Ela não classifica o D3 como vertical.",
+      "comprimentos": [
+        {
+          "peso_g": 95,
+          "comprimento_mm": 142,
+          "fonte": "https://cb-one.co.jp/products/d3-semilong/"
+        },
+        {
+          "peso_g": 115,
+          "comprimento_mm": 154,
+          "fonte": "https://cb-one.co.jp/products/d3-semilong/"
+        },
+        {
+          "peso_g": 145,
+          "comprimento_mm": 170,
+          "fonte": "https://cb-one.co.jp/products/d3-semilong/"
+        },
+        {
+          "peso_g": 175,
+          "comprimento_mm": 187,
+          "fonte": "https://cb-one.co.jp/products/d3-semilong/"
+        },
+        {
+          "peso_g": 205,
+          "comprimento_mm": 202,
+          "fonte": "https://cb-one.co.jp/products/d3-semilong/"
+        },
+        {
+          "peso_g": 235,
+          "comprimento_mm": 215,
+          "fonte": "https://cb-one.co.jp/products/d3-semilong/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/d3-semilong/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/d3-semilong/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "f1",
+      "nome": "F1",
+      "pagina_oficial": "https://cb-one.co.jp/products/f1/",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://cb-one.co.jp/products/f1/",
+      "observacao_modalidade": "A menção a jigs verticais é comparativa. O fabricante descreve o F1 para casting e movimentos horizontais.",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": 76,
+          "fonte": "https://cb-one.co.jp/products/f1/"
+        },
+        {
+          "peso_g": 45,
+          "comprimento_mm": 90,
+          "fonte": "https://cb-one.co.jp/products/f1/"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": 100,
+          "fonte": "https://cb-one.co.jp/products/f1/"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": 113,
+          "fonte": "https://cb-one.co.jp/products/f1/"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": 120,
+          "fonte": "https://cb-one.co.jp/products/f1/"
+        },
+        {
+          "peso_g": 120,
+          "comprimento_mm": 130,
+          "fonte": "https://cb-one.co.jp/products/f1/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": 139,
+          "fonte": "https://cb-one.co.jp/products/f1/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/f1/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/f1/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "g2",
+      "nome": "G2",
+      "pagina_oficial": "https://cb-one.co.jp/products/g2/",
+      "modalidade_oficial": "vertical",
+      "trecho": "バーチカルからシャローのキャスト＆ジャークまで",
+      "url_modalidade": "https://cb-one.co.jp/products/g2/",
+      "termo_oficial": "バーチカル",
+      "tipo_evidencia": "menção literal a uso vertical",
+      "observacao_modalidade": "O fabricante cita tanto uso vertical quanto cast & jerk em águas rasas; a classificação não é exclusiva.",
+      "comprimentos": [
+        {
+          "peso_g": 80,
+          "comprimento_mm": 133,
+          "fonte": "https://cb-one.co.jp/products/g2/"
+        },
+        {
+          "peso_g": 110,
+          "comprimento_mm": 158,
+          "fonte": "https://cb-one.co.jp/products/g2/"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": 168,
+          "fonte": "https://cb-one.co.jp/products/g2/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": 177,
+          "fonte": "https://cb-one.co.jp/products/g2/"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": 183,
+          "fonte": "https://cb-one.co.jp/products/g2/"
+        },
+        {
+          "peso_g": 210,
+          "comprimento_mm": 196,
+          "fonte": "https://cb-one.co.jp/products/g2/"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": 210,
+          "fonte": "https://cb-one.co.jp/products/g2/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/g2/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/g2/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "mb1-semilong",
+      "nome": "MB1 SEMILONG",
+      "pagina_oficial": "https://cb-one.co.jp/products/mb1-semilong/",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://cb-one.co.jp/products/mb1-semilong/",
+      "observacao_modalidade": "A página descreve movimentos de subida, descida e queda, sem nomear vertical, slow jig ou slow pitch como modalidade do modelo.",
+      "comprimentos": [
+        {
+          "peso_g": 100,
+          "comprimento_mm": 132,
+          "fonte": "https://cb-one.co.jp/products/mb1-semilong/"
+        },
+        {
+          "peso_g": 120,
+          "comprimento_mm": 147,
+          "fonte": "https://cb-one.co.jp/products/mb1-semilong/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": 159,
+          "fonte": "https://cb-one.co.jp/products/mb1-semilong/"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": 168,
+          "fonte": "https://cb-one.co.jp/products/mb1-semilong/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/mb1-semilong/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/mb1-semilong/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "mb1",
+      "nome": "MB1",
+      "pagina_oficial": "https://cb-one.co.jp/products/mb1/",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://cb-one.co.jp/products/mb1/",
+      "observacao_modalidade": "A página descreve movimentos de subida, descida e queda, sem nomear vertical, slow jig ou slow pitch como modalidade do modelo.",
+      "comprimentos": [
+        {
+          "peso_g": 80,
+          "comprimento_mm": 83,
+          "fonte": "https://cb-one.co.jp/products/mb1/"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": 103,
+          "fonte": "https://cb-one.co.jp/products/mb1/"
+        },
+        {
+          "peso_g": 120,
+          "comprimento_mm": 110,
+          "fonte": "https://cb-one.co.jp/products/mb1/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/mb1/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/mb1/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "octagon",
+      "nome": "OCTAGON",
+      "pagina_oficial": "https://cb-one.co.jp/products/octagon/",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://cb-one.co.jp/products/octagon/",
+      "observacao_modalidade": "A página descreve uso para atuns e pesca à deriva, mas não nomeia vertical, slow jig ou slow pitch como modalidade do modelo.",
+      "comprimentos": [
+        {
+          "peso_g": 300,
+          "comprimento_mm": 235,
+          "fonte": "https://cb-one.co.jp/products/octagon/"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": 247,
+          "fonte": "https://cb-one.co.jp/products/octagon/"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": 258,
+          "fonte": "https://cb-one.co.jp/products/octagon/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/octagon/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/octagon/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "quick-zero1",
+      "nome": "QUICK ZERO1",
+      "pagina_oficial": "https://cb-one.co.jp/products/quickzero1/",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://cb-one.co.jp/products/quickzero1/",
+      "observacao_modalidade": "A página descreve short pitch e pesca na queda, mas não os identifica expressamente como vertical, slow jig ou slow pitch.",
+      "comprimentos": [
+        {
+          "peso_g": 45,
+          "comprimento_mm": 70,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        },
+        {
+          "peso_g": 55,
+          "comprimento_mm": 75,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": 94,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": 100,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": 106,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": 110,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": 116,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": 120,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        },
+        {
+          "peso_g": 230,
+          "comprimento_mm": 124,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": 128,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": 136,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": 142,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": 150,
+          "fonte": "https://cb-one.co.jp/products/quickzero1/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/quickzero1/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/quickzero1/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "xs",
+      "nome": "XS",
+      "pagina_oficial": "https://cb-one.co.jp/products/xs/",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://cb-one.co.jp/products/xs/",
+      "observacao_modalidade": "A referência a super light game e a descrição dos movimentos não identificam expressamente vertical, slow jig ou slow pitch.",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": 58,
+          "fonte": "https://cb-one.co.jp/products/xs/"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": 66,
+          "fonte": "https://cb-one.co.jp/products/xs/"
+        },
+        {
+          "peso_g": 50,
+          "comprimento_mm": 70,
+          "fonte": "https://cb-one.co.jp/products/xs/"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": 76,
+          "fonte": "https://cb-one.co.jp/products/xs/"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": 83,
+          "fonte": "https://cb-one.co.jp/products/xs/"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": 92,
+          "fonte": "https://cb-one.co.jp/products/xs/"
+        },
+        {
+          "peso_g": 120,
+          "comprimento_mm": 95,
+          "fonte": "https://cb-one.co.jp/products/xs/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": 101,
+          "fonte": "https://cb-one.co.jp/products/xs/"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": 107,
+          "fonte": "https://cb-one.co.jp/products/xs/"
+        },
+        {
+          "peso_g": 210,
+          "comprimento_mm": 112,
+          "fonte": "https://cb-one.co.jp/products/xs/"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": 119,
+          "fonte": "https://cb-one.co.jp/products/xs/"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": 124,
+          "fonte": "https://cb-one.co.jp/products/xs/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/xs/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/xs/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "z4",
+      "nome": "Z4",
+      "pagina_oficial": "https://cb-one.co.jp/products/z4/",
+      "modalidade_oficial": "vertical",
+      "trecho": "バーチカルでベイトタックルを使用したワンピッチスロー",
+      "url_modalidade": "https://cb-one.co.jp/products/z4/",
+      "termo_oficial": "バーチカル / ワンピッチスロー",
+      "tipo_evidencia": "menção literal a uso vertical com one pitch slow",
+      "observacao_modalidade": "O fabricante recomenda operação vertical com equipamento de carretilha e one pitch slow.",
+      "comprimentos": [
+        {
+          "peso_g": 80,
+          "comprimento_mm": 105,
+          "fonte": "https://cb-one.co.jp/products/z4/"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": 115,
+          "fonte": "https://cb-one.co.jp/products/z4/"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": 128,
+          "fonte": "https://cb-one.co.jp/products/z4/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": 133,
+          "fonte": "https://cb-one.co.jp/products/z4/"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": 145,
+          "fonte": "https://cb-one.co.jp/products/z4/"
+        },
+        {
+          "peso_g": 210,
+          "comprimento_mm": 155,
+          "fonte": "https://cb-one.co.jp/products/z4/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/z4/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/z4/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "zero1-semilong",
+      "nome": "ZERO1 SEMILONG",
+      "pagina_oficial": "https://cb-one.co.jp/products/zero1-semilong/",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://cb-one.co.jp/products/zero1-semilong/",
+      "observacao_modalidade": "A página descreve one pitch, slide e queda, mas não os identifica expressamente como vertical, slow jig ou slow pitch.",
+      "comprimentos": [
+        {
+          "peso_g": 110,
+          "comprimento_mm": 138,
+          "fonte": "https://cb-one.co.jp/products/zero1-semilong/"
+        },
+        {
+          "peso_g": 140,
+          "comprimento_mm": 158,
+          "fonte": "https://cb-one.co.jp/products/zero1-semilong/"
+        },
+        {
+          "peso_g": 170,
+          "comprimento_mm": 168,
+          "fonte": "https://cb-one.co.jp/products/zero1-semilong/"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": 190,
+          "fonte": "https://cb-one.co.jp/products/zero1-semilong/"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": 208,
+          "fonte": "https://cb-one.co.jp/products/zero1-semilong/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/zero1-semilong/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/zero1-semilong/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "zero1",
+      "nome": "ZERO1",
+      "pagina_oficial": "https://cb-one.co.jp/products/zero1/",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://cb-one.co.jp/products/zero1/",
+      "observacao_modalidade": "A página descreve one pitch short jerk e operação em baixa a média velocidade; isso não foi convertido em classificação slow pitch.",
+      "comprimentos": [
+        {
+          "peso_g": 35,
+          "comprimento_mm": 76,
+          "fonte": "https://cb-one.co.jp/products/zero1/"
+        },
+        {
+          "peso_g": 45,
+          "comprimento_mm": 82,
+          "fonte": "https://cb-one.co.jp/products/zero1/"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": 93,
+          "fonte": "https://cb-one.co.jp/products/zero1/"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": 125,
+          "fonte": "https://cb-one.co.jp/products/zero1/"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": 130,
+          "fonte": "https://cb-one.co.jp/products/zero1/"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": 135,
+          "fonte": "https://cb-one.co.jp/products/zero1/"
+        },
+        {
+          "peso_g": 160,
+          "comprimento_mm": 150,
+          "fonte": "https://cb-one.co.jp/products/zero1/"
+        },
+        {
+          "peso_g": 190,
+          "comprimento_mm": 160,
+          "fonte": "https://cb-one.co.jp/products/zero1/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/zero1/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/zero1/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    },
+    {
+      "slug": "zero2",
+      "nome": "ZERO2",
+      "pagina_oficial": "https://cb-one.co.jp/products/zero2/",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://cb-one.co.jp/products/zero2/",
+      "observacao_modalidade": "A página descreve cast & jerk e recolhimento lento, sem classificação expressa como vertical, slow jig ou slow pitch.",
+      "comprimentos": [
+        {
+          "peso_g": 35,
+          "comprimento_mm": 68,
+          "fonte": "https://cb-one.co.jp/products/zero2/"
+        },
+        {
+          "peso_g": 45,
+          "comprimento_mm": 73,
+          "fonte": "https://cb-one.co.jp/products/zero2/"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": 82,
+          "fonte": "https://cb-one.co.jp/products/zero2/"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": 89,
+          "fonte": "https://cb-one.co.jp/products/zero2/"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": 93,
+          "fonte": "https://cb-one.co.jp/products/zero2/"
+        }
+      ],
+      "criterio_comprimento": {
+        "trecho_ja": "◇全長は金属部分を除く長さです。",
+        "traducao_pt": "O comprimento total exclui as partes metálicas.",
+        "inclui_olhal": "não verificado",
+        "inclui_anel": "não verificado",
+        "inclui_assist_hook": "não verificado",
+        "observacao": "A nota não identifica nominalmente olhal, anel ou assist hook; não foi presumido o significado específico de partes metálicas.",
+        "fonte": "https://cb-one.co.jp/products/zero2/"
+      },
+      "videos": [],
+      "verificacao_videos": {
+        "resultado": "não verificado",
+        "fonte_consultada": "https://cb-one.co.jp/products/zero2/",
+        "observacao": "A página não contém vídeo nem link para YouTube; nenhum vídeo do produto com autoria oficial confirmada foi identificado na pesquisa."
+      }
+    }
+  ],
+  "verificacao_videos_geral": {
+    "canal_oficial_youtube": "não verificado",
+    "fontes_oficiais_consultadas": [
+      "https://cb-one.co.jp/",
+      "https://cb-one.co.jp/products/c1-longlide/",
+      "https://cb-one.co.jp/products/c1-semilong/",
+      "https://cb-one.co.jp/products/c1/",
+      "https://cb-one.co.jp/products/d3-semilong/",
+      "https://cb-one.co.jp/products/f1/",
+      "https://cb-one.co.jp/products/g2/",
+      "https://cb-one.co.jp/products/mb1-semilong/",
+      "https://cb-one.co.jp/products/mb1/",
+      "https://cb-one.co.jp/products/octagon/",
+      "https://cb-one.co.jp/products/quickzero1/",
+      "https://cb-one.co.jp/products/xs/",
+      "https://cb-one.co.jp/products/z4/",
+      "https://cb-one.co.jp/products/zero1-semilong/",
+      "https://cb-one.co.jp/products/zero1/",
+      "https://cb-one.co.jp/products/zero2/"
+    ],
+    "significado_de_lista_vazia": "Nenhum vídeo de autoria oficial confirmado para importar; não equivale a afirmar que o vídeo não existe. Vídeos de terceiros não foram incluídos."
+  },
+  "resumo": {
+    "modelos_conferidos": 15,
+    "combinacoes_peso_comprimento_confirmadas": 103,
+    "modelos_com_indicacao_literal_vertical": [
+      "g2",
+      "z4"
+    ],
+    "modelos_enquadrados_por_equivalencia": [
+      "c1",
+      "c1-longlide"
+    ],
+    "videos_oficiais_confirmados": 0
+  },
+  "orientacao_importacao": "Confrontar por slug e peso com a base do Jigpedia antes de alterar comprimentos já confirmados. Manter os trechos e URLs de evidência ao importar a modalidade; revisar os enquadramentos por equivalência se o validador exigir a palavra vertical literalmente.",
+  "nao_consegui_cobrir": "Histórico completo de modelos descontinuados e páginas antigas removidas; catálogos oficiais em PDF; vídeos de produto com autoria oficial confirmada; definição específica de inclusão de olhal, anel e assist hook. A base atual não foi fornecida com valores de comprimento, portanto não foi possível auditar divergências com os comprimentos já cadastrados."
+}

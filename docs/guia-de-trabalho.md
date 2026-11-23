@@ -190,6 +190,7 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 23/11/2026: Vega Fishing, 4 descrições em inglês traduzidas do resumo em português, com nota de fonte.
 - 23/11/2026: Fujin, 6 descrições em inglês traduzidas do resumo em português, com nota de fonte.
 - 23/11/2026: Hart, 11 descrições em inglês traduzidas do resumo em português (a Hart não tem texto em japonês no catálogo), com nota de fonte.
 - 23/11/2026: Little Jack, 13 descrições em inglês traduzidas do japonês oficial, com nota de fonte (Exalis-01 incluído). Jackall concluída antes (PR 264, 27 fichas).

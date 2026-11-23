@@ -5,7 +5,7 @@ import path from 'node:path';
 import sharp from 'sharp';
 import { DATA, PUBLIC, lerJson, gravarJson, baixar, pausa } from '../lib/comum.js';
 const arq = (f, s) => path.join(DATA, 'jigs', f, s + '.json');
-const NOTA = ' (Entrou mesmo fora do padrão do site, que é metal jig.)';
+const NOTA = '';
 const pt = {
   'daiwa/hirametal-z-blade': 'Jig com lâmina (blade) no rabo, para surf finesse e robalo-flecha/linguado (hirame) arisco. O corpo não tem ação própria: quem atrai é só a vibração da lâmina girando, como uma sardinha nadando sem defesa. Com a recolhida lenta, a resistência da lâmina dá flutuação e deixa o jig rente ao fundo; centro de gravidade muito baixo, fica estável com correnteza ou mar mexido. Tem placa do olhal deslocada para evitar enrosco do anzol e disposição deslocada da lâmina para não embolar e lançar melhor. Lançamento novo da Daiwa em 2026.',
   'jackall/bigbacker-rush-blade': 'Jig de recolhida simples com lâmina, para qualquer pesqueiro e espécie: peixes pelágicos grandes do molhe, linguados na praia e rockfish nas pedras. Na recolhida a lâmina gira e o corpo balança; na queda livre a lâmina "bate" e o jig cai ondulando. O anzol fica logo atrás da lâmina, o que reduz perdas de pegada e evita que lâmina e anzol se enrosquem.',

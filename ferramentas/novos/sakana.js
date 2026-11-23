@@ -33,8 +33,8 @@ const M = [
   { slug: 'shinkai-slow', name: 'Shinkai Slow', pages: ['sakana-shinkai-slow-80gr-y-60gr'], tipo: 'jig', pt: 'Jig de jigging lento (kayak e barco) com acabamento GLOW em várias cores (001 a 008), para sierra, corvina, palometa e vidriola. A linha vai de 60 a 250 g; aqui entra só o de 60 g.' },
   { slug: 'shinkai-deep', name: 'Shinkai Deep', pages: ['sakana-shinkai-deep-60gr-y-80g'], tipo: 'jig', pt: 'Jig de jigging lento para águas mais fundas (kayak e barco), com acabamento GLOW em várias cores (001 a 009). A linha vai de 60 a 150 g; aqui entra só o de 60 g.' },
   { slug: 'beach-runner', name: 'Beach Runner', pages: ['sakana-beach-runner-60gr-y-80gr'], tipo: 'jig', pt: 'Jig metálico para costa e kayak com acabamento GLOW em várias cores (001 a 009). A linha vai de 60 a 120 g; aqui entra só o de 60 g.' },
-  { slug: 'aokura', name: 'Aokura', pages: ['sakana-aokura-31g-y-40g'], tipo: 'vib', pt: 'Metal vibration (VIB) de 31 e 40 g, em cores como Pink Sardine, Red Head e Dark Pink. Entrou por decisão do dono (vibração).' },
-  { slug: 'gunba', name: 'Gunba', pages: ['sakana-metalvib-gunba-30g-74mm'], tipo: 'vib', w: 30, len: { 30: 74 }, pt: 'Metal vibration (VIB) de afundamento (sinking), 74 mm e 30 g, em 7 cores (Natural Sardine, Sardine Special, Blue Especial, Pink Sardine, Red Head, Sardine e Purple Sardine). Entrou por decisão do dono (vibração).' },
+  { slug: 'aokura', name: 'Aokura', pages: ['sakana-aokura-31g-y-40g'], tipo: 'vib', pt: 'Metal vibration (VIB) de 31 e 40 g, em cores como Pink Sardine, Red Head e Dark Pink.' },
+  { slug: 'gunba', name: 'Gunba', pages: ['sakana-metalvib-gunba-30g-74mm'], tipo: 'vib', w: 30, len: { 30: 74 }, pt: 'Metal vibration (VIB) de afundamento (sinking), 74 mm e 30 g, em 7 cores (Natural Sardine, Sardine Special, Blue Especial, Pink Sardine, Red Head, Sardine e Purple Sardine).' },
 ];
 for (const m of M) {
   const vs = []; for (const p of m.pages) vs.push(...await variantes(p));

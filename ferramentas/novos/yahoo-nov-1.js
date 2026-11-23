@@ -60,11 +60,11 @@ for (const m of R) {
 await gravarModelo({ fab: 'rearl', slug: 'bullmeta', name: 'Bullmeta', nameJa: 'ブルメタ', url: RP + 1202, sizes: [{ weightG: 21, lengthMm: 72 }, { weightG: 28, lengthMm: 78 }, { weightG: 32, lengthMm: 106 }],
   colors: ['ゼブラグロー', 'ピンクキャンディー', 'ブルピンうろこいわし', 'うろこシルバー'].map((c, i) => ({ code: String(i + 1).padStart(2, '0'), nameJa: c, name: c, weightsG: [21, 28, 32] })), galeria: [B + 'bm3.jpg'], videos: [],
   description: 'シーバスから青物まで対応の投げて巻くだけ簡単メタルバイブ！樹脂バイブレーションよりも空気抵抗がなく飛距離が大幅アップ。フォールスピードも速く素早く狙いのレンジを攻略！人気２１ｇ、２８ｇ、３２ｇのどストライクサイズに人気カラー４色展開。', features: [] });
-patch('rearl', 'bullmeta', j => { j.images.main = j.images.gallery[0]; j.description.pt = 'Metal vibration "é só lançar e recolher", para robalo e peixes pelágicos. Sem a resistência do ar de uma vibração de resina, voa bem mais longe; cai rápido e chega logo à profundidade. Três tamanhos: 72 mm (21 g), 78 mm (28 g) e 106 mm (32 g), com anzol #8 (#6 no 106) e 4 cores. Entrou por decisão do dono (vibração, fora do padrão de metal jig).'; j.status = 'extracted'; });
+patch('rearl', 'bullmeta', j => { j.images.main = j.images.gallery[0]; j.description.pt = 'Metal vibration "é só lançar e recolher", para robalo e peixes pelágicos. Sem a resistência do ar de uma vibração de resina, voa bem mais longe; cai rápido e chega logo à profundidade. Três tamanhos: 72 mm (21 g), 78 mm (28 g) e 106 mm (32 g), com anzol #8 (#6 no 106) e 4 cores.'; j.status = 'extracted'; });
 await gravarModelo({ fab: 'rearl', slug: 'tai-gomu', name: 'Tai Gomu', nameJa: '鯛GOMU', url: RP + 458, sizes: [{ weightG: 60 }],
   colors: ['蛍光オレギン', 'オレンジサファイア', 'オレンジゴールド', 'ゴールドレッド', 'レッドオレンジ'].map((c, i) => ({ code: String(i + 1).padStart(2, '0'), nameJa: c, name: c, weightsG: [60] })), galeria: [B + 'tg1.jpg'], videos: [],
   description: '喰い込み重視の遊動式。掛かりの良い小針採用。バラシの少ない内向きフックセッティング。', features: [] });
-patch('rearl', 'tai-gomu', j => { j.images.main = j.images.gallery[0]; j.description.pt = 'Tairaba (tai rubber) de cabeça deslizante (yūdō-shiki), que favorece a mordida firme, com anzóis pequenos de boa fisgada em montagem voltada para dentro para perder menos peixe. A linha vai de 60 a 120 g; só o de 60 g está no catálogo. 5 cores. Entrou como exceção de tairaba (≤60 g).'; j.status = 'extracted'; });
+patch('rearl', 'tai-gomu', j => { j.images.main = j.images.gallery[0]; j.description.pt = 'Tairaba (tai rubber) de cabeça deslizante (yūdō-shiki), que favorece a mordida firme, com anzóis pequenos de boa fisgada em montagem voltada para dentro para perder menos peixe. A linha vai de 60 a 120 g; só o de 60 g está no catálogo. 5 cores.'; j.status = 'extracted'; });
 
 // ---------- Takamiya Cosper Jig ----------
 const T = [

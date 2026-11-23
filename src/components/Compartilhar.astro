@@ -1,24 +1,65 @@
 ---
-// Botão "Compartilhar" (menu do celular ou copia o link) e link "Viu algum erro?" (DM no Instagram).
-const { lang = 'pt', so = 'ambos' } = Astro.props; // so: 'ambos' | 'compartilhar' | 'erro'
+// Botão "Compartilhar" e link "Viu algum erro?" (DM no Instagram).
+// Sem `cartao`: menu de compartilhamento do celular com o link, ou copia o link (como sempre).
+// Com `cartao` (ficha do jig): nos aparelhos que aceitam compartilhar imagem, entrega o cartão do jig (Stories, WhatsApp...); nos demais, volta ao link.
+const { lang = 'pt', so = 'ambos', cartao = null } = Astro.props; // so: 'ambos' | 'compartilhar' | 'erro'
 const en = lang === 'en';
 const L = {
   compartilhar: en ? 'Share' : 'Compartilhar',
   copiado: en ? 'Link copied' : 'Link copiado',
   erro: en ? 'Spotted a mistake?' : 'Viu algum erro?',
+  novamente: en ? 'Tap again to share' : 'Toque de novo para compartilhar',
 };
 ---
-{so !== 'erro' && <button type="button" class="btn ghost btn-comp" data-copiado={L.copiado} data-titulo={L.compartilhar}>{L.compartilhar}</button>}
+{so !== 'erro' && <button type="button" class="btn ghost btn-comp" data-copiado={L.copiado} data-titulo={L.compartilhar} data-novamente={L.novamente} data-cartao={cartao ? JSON.stringify(cartao) : undefined}>{L.compartilhar}</button>}
 {so !== 'compartilhar' && <a class="link-erro" href="https://ig.me/m/macrojig" target="_blank" rel="noopener">{L.erro}</a>}
 <script is:inline>
   (function () {
     if (window.__compInit) return; window.__compInit = 1;
-    document.addEventListener('click', function (e) {
-      var b = e.target.closest && e.target.closest('.btn-comp'); if (!b) return;
+    // compartilhar o link: menu do celular ou copiar (usado como padrão e como plano B do cartão)
+    window.__compLink = function (b) {
       var url = location.href.split('#')[0], titulo = document.title;
       if (navigator.share) { navigator.share({ title: titulo, url: url }).catch(function () {}); return; }
       var ok = function () { var o = b.textContent; b.textContent = b.dataset.copiado; setTimeout(function () { b.textContent = o; }, 2000); };
       if (navigator.clipboard) navigator.clipboard.writeText(url).then(ok, function () {});
+    };
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('.btn-comp'); if (!b) return;
+      if (b.dataset.cartao) return; // ficha do jig: quem trata é o script do cartão (abaixo)
+      window.__compLink(b);
     });
   })();
 </script>
+{cartao && <script>
+  // Ficha do jig: um botão só. Aparelho que aceita imagem recebe o cartão; os outros, o link.
+  const botoes = document.querySelectorAll('.btn-comp[data-cartao]');
+  const teste = () => new File(['x'], 'a.jpg', { type: 'image/jpeg' });
+  const aceitaImagem = () => { try { return !!(navigator.canShare && navigator.canShare({ files: [teste()] })); } catch (e) { return false; } };
+  botoes.forEach(b => {
+    const d = JSON.parse(b.dataset.cartao);
+    let pronto = null, gerando = null;
+    const preparar = () => {
+      if (pronto) return Promise.resolve();
+      if (!gerando) gerando = import('../lib/cartao-jig.js').then(m => m.gerarCartao(d)).then(blob => { pronto = new File([blob], `jigpedia-${d.slug}.jpg`, { type: 'image/jpeg' }); }).catch(() => { pronto = null; }).finally(() => { gerando = null; });
+      return gerando;
+    };
+    // já deixa o cartão pronto (só em aparelho que compartilha imagem), para o toque responder na hora
+    if (aceitaImagem()) {
+      (window.requestIdleCallback || (f => setTimeout(f, 1500)))(() => preparar(), { timeout: 4000 });
+      b.addEventListener('pointerdown', () => preparar(), { passive: true });
+    }
+    b.addEventListener('click', async () => {
+      if (!aceitaImagem()) { window.__compLink(b); return; }
+      await preparar();
+      if (!pronto) { window.__compLink(b); return; }
+      try { await navigator.share({ files: [pronto], text: d.legenda }); }
+      catch (err) {
+        if (err && err.name === 'AbortError') return; // a pessoa fechou a lista
+        if (err && err.name === 'NotAllowedError') { // o aparelho exigiu um novo toque; o cartão já está pronto
+          const o = b.dataset.titulo; b.textContent = b.dataset.novamente; setTimeout(() => { b.textContent = o; }, 3000); return;
+        }
+        window.__compLink(b);
+      }
+    });
+  });
+</script>}

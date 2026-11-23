@@ -1,0 +1,97 @@
+{
+  "id": "marushin/shakunetsu",
+  "slug": "shakunetsu",
+  "manufacturer": "marushin",
+  "name": "Shakunetsu",
+  "nameJa": "灼熱",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 150,
+      "lengthMm": 250,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 180,
+      "lengthMm": 260,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 270,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 230,
+      "lengthMm": 285,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 295,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 270,
+      "lengthMm": 305,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 305,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [],
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/marushin/shakunetsu/catalogo.webp",
+    "gallery": [
+      "/images/jigs/marushin/shakunetsu/detalhe-cor.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.mr-dragon.jp/cms/wp-content/uploads/marushin2025catalog.pdf",
+    "additional": [
+      "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=18"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-23",
+  "source": {
+    "reader": "importacao/marushin-pacote-gpt",
+    "url": "https://www.mr-dragon.jp/cms/wp-content/uploads/marushin2025catalog.pdf",
+    "fetchedAt": "2026-11-23",
+    "reviewedAt": null,
+    "note": "Pesos, comprimentos e códigos JAN transcritos de fontes oficiais da Marushin (catálogo oficial); fotos do site/catálogo oficial com a fonte registrada em imageCredits. Importado de pacote preparado em ChatGPT em 2026-11-23; conferência por amostragem pendente. Situação informada: esgotado no catálogo oficial de 2025 (SOLD)."
+  },
+  "imageCredits": {
+    "/images/jigs/marushin/shakunetsu/catalogo.webp": {
+      "tipo": "prancha de catálogo com tabela",
+      "fonte": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=18"
+    },
+    "/images/jigs/marushin/shakunetsu/detalhe-cor.webp": {
+      "tipo": "detalhe do corpo, recorte do catálogo",
+      "fonte": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=18"
+    }
+  }
+}

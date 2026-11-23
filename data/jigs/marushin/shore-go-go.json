@@ -160,13 +160,21 @@
     "main": "/images/jigs/marushin/shore-go-go/00A.webp",
     "gallery": [
       "/images/jigs/marushin/shore-go-go/g01.webp",
-      "/images/jigs/marushin/shore-go-go/g02.webp"
+      "/images/jigs/marushin/shore-go-go/g02.webp",
+      "/images/jigs/marushin/shore-go-go/pkg-catalogo.webp",
+      "/images/jigs/marushin/shore-go-go/pkg-foto-002.webp",
+      "/images/jigs/marushin/shore-go-go/pkg-foto-003.webp",
+      "/images/jigs/marushin/shore-go-go/pkg-foto-004.webp",
+      "/images/jigs/marushin/shore-go-go/pkg-foto-005.webp",
+      "/images/jigs/marushin/shore-go-go/pkg-foto-006.webp"
     ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/1812/",
-    "additional": [],
+    "additional": [
+      "https://www.mr-dragon.jp/cms/wp-content/uploads/marushin2025catalog.pdf#page=11"
+    ],
     "whereToBuy": []
   },
   "howToFish": {
@@ -178,6 +186,135 @@
     "reader": "novos/marushin",
     "url": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/1812/",
     "fetchedAt": "2026-11-08",
-    "reviewedAt": null
-  }
+    "reviewedAt": null,
+    "note": "Pesos, comprimentos e códigos JAN transcritos de fontes oficiais da Marushin (ficha oficial); fotos do site/catálogo oficial com a fonte registrada em imageCredits. Importado de pacote preparado em ChatGPT em 2026-11-23; conferência por amostragem pendente."
+  },
+  "imageCredits": {
+    "/images/jigs/marushin/shore-go-go/pkg-foto-001.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/1812/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/1812/1.jpg"
+    },
+    "/images/jigs/marushin/shore-go-go/pkg-catalogo.webp": {
+      "tipo": "prancha de catálogo com tabela",
+      "fonte": "https://www.mr-dragon.jp/cms/wp-content/uploads/marushin2025catalog.pdf#page=11"
+    },
+    "/images/jigs/marushin/shore-go-go/pkg-foto-002.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/1812/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/1812/2.jpg"
+    },
+    "/images/jigs/marushin/shore-go-go/pkg-foto-003.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/1812/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/1812/3.jpg"
+    },
+    "/images/jigs/marushin/shore-go-go/pkg-foto-004.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/1812/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/1812/4.jpg"
+    },
+    "/images/jigs/marushin/shore-go-go/pkg-foto-005.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/1812/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/1812/5.jpg"
+    },
+    "/images/jigs/marushin/shore-go-go/pkg-foto-006.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/1812/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/1812/6.jpg"
+    }
+  },
+  "janRotulos": [
+    {
+      "jan": "4535090125785",
+      "rotuloJa": "Shore Go! Go! (A)",
+      "weightG": 3
+    },
+    {
+      "jan": "4535090125792",
+      "rotuloJa": "Shore Go! Go! (A)",
+      "weightG": 7
+    },
+    {
+      "jan": "4535090125808",
+      "rotuloJa": "Shore Go! Go! (A)",
+      "weightG": 12
+    },
+    {
+      "jan": "4535090127932",
+      "rotuloJa": "Shore Go! Go! (A)",
+      "weightG": 18
+    },
+    {
+      "jan": "4535090127949",
+      "rotuloJa": "Shore Go! Go! (A)",
+      "weightG": 21
+    },
+    {
+      "jan": "4535090127956",
+      "rotuloJa": "Shore Go! Go! (A)",
+      "weightG": 28
+    },
+    {
+      "jan": "4535090125815",
+      "rotuloJa": "Shore Go! Go! (B)",
+      "weightG": 3
+    },
+    {
+      "jan": "4535090125822",
+      "rotuloJa": "Shore Go! Go! (B)",
+      "weightG": 7
+    },
+    {
+      "jan": "4535090125839",
+      "rotuloJa": "Shore Go! Go! (B)",
+      "weightG": 12
+    },
+    {
+      "jan": "4535090127963",
+      "rotuloJa": "Shore Go! Go! (B)",
+      "weightG": 18
+    },
+    {
+      "jan": "4535090127970",
+      "rotuloJa": "Shore Go! Go! (B)",
+      "weightG": 21
+    },
+    {
+      "jan": "4535090127987",
+      "rotuloJa": "Shore Go! Go! (B)",
+      "weightG": 28
+    },
+    {
+      "jan": "4535090125846",
+      "rotuloJa": "Shore Go! Go! (C)",
+      "weightG": 3
+    },
+    {
+      "jan": "4535090125853",
+      "rotuloJa": "Shore Go! Go! (C)",
+      "weightG": 7
+    },
+    {
+      "jan": "4535090125860",
+      "rotuloJa": "Shore Go! Go! (C)",
+      "weightG": 12
+    },
+    {
+      "jan": "4535090127994",
+      "rotuloJa": "Shore Go! Go! (C)",
+      "weightG": 18
+    },
+    {
+      "jan": "4535090128007",
+      "rotuloJa": "Shore Go! Go! (C)",
+      "weightG": 21
+    },
+    {
+      "jan": "4535090128014",
+      "rotuloJa": "Shore Go! Go! (C)",
+      "weightG": 28
+    }
+  ]
 }

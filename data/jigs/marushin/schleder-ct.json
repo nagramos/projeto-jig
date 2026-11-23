@@ -1,0 +1,79 @@
+{
+  "id": "marushin/schleder-ct",
+  "slug": "schleder-ct",
+  "manufacturer": "marushin",
+  "name": "Schleder-CT",
+  "nameJa": "スロイダーシーティー",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 21,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 28,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [],
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/marushin/schleder-ct/catalogo.webp",
+    "gallery": [
+      "/images/jigs/marushin/schleder-ct/detalhe-cor.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.mr-dragon.jp/cms/wp-content/uploads/marushin2025catalog.pdf",
+    "additional": [
+      "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=13"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-23",
+  "source": {
+    "reader": "importacao/marushin-pacote-gpt",
+    "url": "https://www.mr-dragon.jp/cms/wp-content/uploads/marushin2025catalog.pdf",
+    "fetchedAt": "2026-11-23",
+    "reviewedAt": null,
+    "note": "Pesos, comprimentos e códigos JAN transcritos de fontes oficiais da Marushin (catálogo oficial); fotos do site/catálogo oficial com a fonte registrada em imageCredits. Importado de pacote preparado em ChatGPT em 2026-11-23; conferência por amostragem pendente."
+  },
+  "imageCredits": {
+    "/images/jigs/marushin/schleder-ct/catalogo.webp": {
+      "tipo": "prancha de catálogo com tabela",
+      "fonte": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=13"
+    },
+    "/images/jigs/marushin/schleder-ct/detalhe-cor.webp": {
+      "tipo": "detalhe do corpo, recorte do catálogo",
+      "fonte": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=13"
+    }
+  }
+}

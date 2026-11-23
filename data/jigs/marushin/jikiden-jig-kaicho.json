@@ -172,13 +172,21 @@
     "main": "/images/jigs/marushin/jikiden-jig-kaicho/001.webp",
     "gallery": [
       "/images/jigs/marushin/jikiden-jig-kaicho/g01.webp",
-      "/images/jigs/marushin/jikiden-jig-kaicho/g02.webp"
+      "/images/jigs/marushin/jikiden-jig-kaicho/g02.webp",
+      "/images/jigs/marushin/jikiden-jig-kaicho/pkg-catalogo.webp",
+      "/images/jigs/marushin/jikiden-jig-kaicho/pkg-foto-002.webp",
+      "/images/jigs/marushin/jikiden-jig-kaicho/pkg-foto-003.webp",
+      "/images/jigs/marushin/jikiden-jig-kaicho/pkg-foto-004.webp",
+      "/images/jigs/marushin/jikiden-jig-kaicho/pkg-foto-005.webp",
+      "/images/jigs/marushin/jikiden-jig-kaicho/pkg-foto-006.webp"
     ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/8001/",
-    "additional": [],
+    "additional": [
+      "https://www.mr-dragon.jp/cms/wp-content/uploads/marushin2025catalog.pdf#page=9"
+    ],
     "whereToBuy": []
   },
   "howToFish": {
@@ -190,6 +198,115 @@
     "reader": "novos/marushin",
     "url": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/8001/",
     "fetchedAt": "2026-11-08",
-    "reviewedAt": null
-  }
+    "reviewedAt": null,
+    "note": "Pesos, comprimentos e códigos JAN transcritos de fontes oficiais da Marushin (ficha oficial); fotos do site/catálogo oficial com a fonte registrada em imageCredits. Importado de pacote preparado em ChatGPT em 2026-11-23; conferência por amostragem pendente."
+  },
+  "imageCredits": {
+    "/images/jigs/marushin/jikiden-jig-kaicho/pkg-foto-001.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/8001/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/8001/IMG_2379.jpg"
+    },
+    "/images/jigs/marushin/jikiden-jig-kaicho/pkg-catalogo.webp": {
+      "tipo": "prancha de catálogo com tabela",
+      "fonte": "https://www.mr-dragon.jp/cms/wp-content/uploads/marushin2025catalog.pdf#page=9"
+    },
+    "/images/jigs/marushin/jikiden-jig-kaicho/pkg-foto-002.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/8001/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/8001/IMG_2340.jpg"
+    },
+    "/images/jigs/marushin/jikiden-jig-kaicho/pkg-foto-003.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/8001/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/8001/IMG_2337.jpg"
+    },
+    "/images/jigs/marushin/jikiden-jig-kaicho/pkg-foto-004.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/8001/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/8001/IMG_2331.jpg"
+    },
+    "/images/jigs/marushin/jikiden-jig-kaicho/pkg-foto-005.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/8001/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/8001/f65cad0b0fd8733ff28e666fb622d3ca.png"
+    },
+    "/images/jigs/marushin/jikiden-jig-kaicho/pkg-foto-006.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/8001/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/8001/ac00300a8444343cc759dfde0f351dfb.png"
+    }
+  },
+  "janRotulos": [
+    {
+      "jan": "4535090162131",
+      "rotuloJa": "直伝ジグ 海釣 ピンク",
+      "weightG": 28
+    },
+    {
+      "jan": "4535090162148",
+      "rotuloJa": "直伝ジグ 海釣 ブルー",
+      "weightG": 28
+    },
+    {
+      "jan": "4535090162155",
+      "rotuloJa": "直伝ジグ 海釣 ブルーピンク",
+      "weightG": 28
+    },
+    {
+      "jan": "4535090162162",
+      "rotuloJa": "直伝ジグ 海釣 シルバー",
+      "weightG": 28
+    },
+    {
+      "jan": "4535090162179",
+      "rotuloJa": "直伝ジグ 海釣 レッドG",
+      "weightG": 28
+    },
+    {
+      "jan": "4535090162186",
+      "rotuloJa": "直伝ジグ 海釣 グリーンG",
+      "weightG": 28
+    },
+    {
+      "jan": "4535090162193",
+      "rotuloJa": "直伝ジグ 海釣 キャンディー",
+      "weightG": 28
+    },
+    {
+      "jan": "4535090162209",
+      "rotuloJa": "直伝ジグ 海釣 ピンク",
+      "weightG": 40
+    },
+    {
+      "jan": "4535090162216",
+      "rotuloJa": "直伝ジグ 海釣 ブルー",
+      "weightG": 40
+    },
+    {
+      "jan": "4535090162223",
+      "rotuloJa": "直伝ジグ 海釣 ブルーピンク",
+      "weightG": 40
+    },
+    {
+      "jan": "4535090162230",
+      "rotuloJa": "直伝ジグ 海釣 シルバー",
+      "weightG": 40
+    },
+    {
+      "jan": "4535090162247",
+      "rotuloJa": "直伝ジグ 海釣 レッドG",
+      "weightG": 40
+    },
+    {
+      "jan": "4535090162254",
+      "rotuloJa": "直伝ジグ 海釣 グリーンG",
+      "weightG": 40
+    },
+    {
+      "jan": "4535090162261",
+      "rotuloJa": "直伝ジグ 海釣 キャンディー",
+      "weightG": 40
+    }
+  ]
 }

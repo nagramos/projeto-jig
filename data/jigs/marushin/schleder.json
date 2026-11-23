@@ -1,0 +1,104 @@
+{
+  "id": "marushin/schleder",
+  "slug": "schleder",
+  "manufacturer": "marushin",
+  "name": "Schleder",
+  "nameJa": "スロイダー",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 80,
+      "lengthMm": 95,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 105,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 115,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 160,
+      "lengthMm": 123,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 133,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 250,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 300,
+      "lengthMm": 150,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 350,
+      "lengthMm": 157,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [],
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/marushin/schleder/foto-001.webp",
+    "gallery": [
+      "/images/jigs/marushin/schleder/catalogo.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=17",
+    "additional": [
+      "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=17"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-23",
+  "source": {
+    "reader": "importacao/marushin-pacote-gpt",
+    "url": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=17",
+    "fetchedAt": "2026-11-23",
+    "reviewedAt": null,
+    "note": "Pesos, comprimentos e códigos JAN transcritos de fontes oficiais da Marushin (catálogo oficial); fotos do site/catálogo oficial com a fonte registrada em imageCredits. Importado de pacote preparado em ChatGPT em 2026-11-23; conferência por amostragem pendente."
+  },
+  "imageCredits": {
+    "/images/jigs/marushin/schleder/foto-001.webp": {
+      "tipo": "foto de varejo",
+      "fonte": "https://www.naturum.co.jp/product/?itemcd=2456909",
+      "urlImagem": "https://www.naturum.co.jp/goods/02456/909_1.jpg?20130506103510"
+    },
+    "/images/jigs/marushin/schleder/catalogo.webp": {
+      "tipo": "prancha de catálogo com tabela",
+      "fonte": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=17"
+    }
+  }
+}

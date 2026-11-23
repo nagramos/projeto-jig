@@ -19,6 +19,7 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e 
 - **Fora do projeto:** Evergreen e Smith (generalistas).
 - **Critério de "vertical":** é o do **fabricante**. Se o fabricante não classifica o modelo, não classificamos nem inventamos. Marca-se por modelo, não por marca.
 - Varrer de novo o site oficial de cada marca do projeto para conferir se **todos** os modelos (inclusive descontinuados) estão no catálogo.
+- **Teto de 60 g suspenso para Neap Tackle e JLC Lures (decisão de 23/11):** entram todos os pesos oficiais dessas duas marcas, não só até 60 g. Nas demais marcas pequenas, o teto antigo continua até nova decisão.
 - **Vídeos nas fichas verticais:** entram os vídeos **do produto** em qualquer situação de uso, inclusive de barco com slow pitch. A restrição de tirar vídeos de barco vale **só** para a página Aulas em vídeo (`/aprenda/`), não para as fichas.
 
 ## 3. Fila geral, em ordem (reordenada em 23/11/2026 com os dados do Search Console)
@@ -31,11 +32,12 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e 
 - Repetir os prints de Desempenho (3 meses: Páginas, Consultas e Países) por volta de **14/12**, para comparar com o ponto de partida acima.
 - Rodar no ChatGPT os kits de tradução quando estiverem prontos e devolver o JSON.
 - Mandar os tempos de início dos 8 vídeos longos das Aulas.
+- Quando for fazer a Neap e a JLC: liberar no ambiente `neaptackle.com`, `www.neaptackle.com`, `jlclures.com` e `www.jlclures.com`.
 
 **1. URGENTE: inglês e apelo das páginas que o Google já mostra**
 1. **Descrição em inglês** nas fichas das marcas que já aparecem (cerca de 126): Jackall 29, Hayabusa 18, Maria 15, Bozles 14, Little Jack 13, BlueBlue 12, Hart 11, Fujin 6, Vega Fishing 4, JLC Lures 4. Ordem: primeiro os modelos já vistos no Google (Little Jack, Hart, Fujin, Vega, JLC), depois Maria, BlueBlue, Hayabusa, Bozles e Jackall. **Como:** kit GPT `TR-EN` (um prompt por marca, com o texto em português e o original em japonês lado a lado; o ChatGPT devolve um JSON; a sessão do Claude só valida e importa). Não é preciso traduzir no Claude.
 2. **Títulos e descrições em português** das páginas de jig e de marca (Brasil: 79 impressões, 1 clique): propor 2 ou 3 variações mais atraentes, publicar uma e medir em 3 semanas.
-3. **Marcas com impressão e nenhum clique:** completar o catálogo da Neap Tackle (1 jig) e da JLC (4 jigs) a partir do site oficial; pesquisar "Catup" (não está no catálogo) e decidir se entra.
+3. **Marcas com impressão e nenhum clique:** "catup" **já está no catálogo** (modelo CATUP da MC Works, 40/60/70/90 g, conferido): falta só melhorar título e descrição (item 2). Neap Tackle e JLC Lures: ver "Pendência guardada" abaixo (fazer depois da renovação de 25/11, 21h).
 4. **Editorial em inglês** das marcas que aparecem sem tratamento (Maria, Jackall, BlueBlue), depois do item 1.
 
 **2. Projeto vertical** (seção 4). Reforçado pelo Search Console: Bozles e Sea Falcon já aparecem nas consultas.
@@ -53,6 +55,31 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e 
 - Resumos das notícias.
 
 **6. Depois dos dados do Search Console (por volta de 14/12):** páginas individuais de vídeo (piloto com VideoObject), só com medição real; avaliar versões em outros idiomas se a Europa continuar a dominar.
+
+### Pendência guardada: Neap Tackle e JLC Lures (fazer depois da renovação, 25/11, 21h)
+
+Origem: pesquisa do ChatGPT em 23/11 nos sites oficiais (`neaptackle.com` e `jlclures.com`). **Tudo abaixo deve ser reconferido na página oficial antes de importar**; preços por peso ficaram "não verificados" e **não devem ser cadastrados**. Um PR por marca; descrição em português e inglês, com nota de fonte; seguir a decisão do teto de 60 g (seção 2).
+
+**Neap Tackle (Austrália, 1 jig no catálogo: Lil Dweller 60 g).** Faltam 4 modelos e 1 peso:
+| Modelo | Pesos | Cores |
+|---|---|---|
+| The Fornicator | 130, 180 g | Fusi; Pink/Yellow; Orange; Green; Purple/White |
+| Bottom Dweller | 150, 250, 350 g | Yellow/Aqua Belly; Orange/Yellow Belly; White/Pink Belly; Blue/Pink Belly; Pink/Yellow Belly; Purple/Yellow Belly |
+| Chubee | 100, 150, 200 g | Yellow/White; Pink/White; Green Fusi; Orange Hussar; Purple/Pink; Orange/White |
+| The Kaiten | 100, 150, 200 g | Orange Hussar; Blue Bait; Pink/White; Bleeding Yellow Bait; Electric Fusi |
+| Lil Dweller (já cadastrado) | acrescentar 80 g (já tem 60 g) | Rainbow; Pink; Blue; Green |
+
+Não entram: Wog Heads (cabeça de chumbo com saia, para trolling) e Sabikis (chicote de anzóis para isca): não são metal jigs. Preço: sem verificação por peso.
+
+**JLC Lures (4 jigs no catálogo).** Não falta nenhum modelo da seção oficial JIGS; faltam pesos (todos acima de 60 g). Conta corrigida em 23/11 (o relatório do ChatGPT partiu de uma lista nossa cortada):
+| Modelo | Já temos | Faltam |
+|---|---|---|
+| Real Jig JLC | 3, 7, 15, 30, 60 g | 90, 120, 160, 200, 250 g |
+| Real Slow Jig JLC | 60 g | 100, 150, 200 g |
+| Slow Drop JLC | 5, 10, 20, 35, 50 g | 70, 100, 150 g |
+| Nautilus 1.0 Tenya | 60 g | 100, 150, 200 g |
+
+Cores oficiais: Real Jig e Real Slow Jig: Jampuga; Sepia; Caballa; Doncella; Calamar; Sardina; Julia; Jurel; Tarpón Rosa (o Real Jig também tem Pink Gold). Slow Drop: Verde Oro; Rosa Plata; Rainbow; Naranja Oro; Azul Plata; Amarillo Rosa Glow. Nautilus 1.0: códigos AM, RS, AZ, NA, NG, VE, RB (nomes completos das cores do Tenya: não verificado). Observações: pela própria JLC, o Nautilus pertence à categoria "Tai Rubber", não à seção JIGS; nenhum jig foi encontrado como descontinuado. Catálogo oficial 2025 sem preços.
 
 ### Modo economia de créditos (até a renovação)
 - **Uma sessão nova para cada bloco de trabalho.** Esta conversa ficou longa, e cada resposta relê tudo; uma sessão nova começa lendo este guia, que é curto.
@@ -190,6 +217,7 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 23/11/2026: resultado do ChatGPT sobre Catup, Neap Tackle e JLC guardado como pendência (seção 3). Decidido: incluir todos os pesos oficiais de Neap e JLC. Descoberta: o CATUP já é modelo da MC Works no catálogo.
 - 23/11/2026: Bozles, 14 descrições em PT e EN traduzidas do japonês oficial do catálogo, com nota de fonte. Nenhum jig marcado como vertical (a marcação continua no passo 5 da marca).
 - 23/11/2026: Hayabusa, 18 descrições em PT e EN (e os destaques de cada ficha) traduzidas do japonês oficial do catálogo, com nota de fonte; a do Muso Snapper (sem japonês) vem do resumo em português.
 - 23/11/2026: JLC Lures, 4 descrições em inglês traduzidas do resumo em português, com nota de fonte. Fecha o bloco Little Jack, Hart, Fujin, Vega e JLC. Faltam em inglês: Maria, BlueBlue, Hayabusa e Bozles.

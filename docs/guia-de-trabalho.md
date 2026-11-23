@@ -20,12 +20,12 @@ Atualizado em 23/11/2026. Serve para qualquer sessão retomar o trabalho **na or
 
 ## Marcas do projeto "vertical" (12)
 
-Números de 23/11/2026. "Sem descrição" conta fichas sem texto em português e inglês.
+Números de 23/11/2026. "Sem descrição" conta fichas a que falta o texto em português ou em inglês.
 
 | Ordem | Marca | Jigs hoje | Sem descrição PT/EN | Sem vídeo | Acesso ao site | O que falta |
 |---|---|---|---|---|---|---|
 | 1 | Seafloor Control | 21 | 2 | 11 | liberado | conferir TG, Nova FFFF e MUU110; comprimento (0/21); preços nas imagens |
-| 2 | &beat | 18 | 0 | 12 | liberado | varredura; comprimento (7/18) |
+| 2 | &beat | 18 | 1 | 12 | liberado | varredura; 1 descrição EN; comprimento (7/18) |
 | 3 | Shout! | 20 | 2 | 20 | liberado | varredura; classificar por modelo (há jigs de tachiuo) |
 | 4 | Uroco | 34 | **34** | 34 | liberado | varredura; **34 descrições PT/EN** |
 | 5 | Xesta | 29 | 4 | 15 | liberado | varredura; comprimento (0/29); descrições faltantes |
@@ -35,7 +35,7 @@ Números de 23/11/2026. "Sem descrição" conta fichas sem texto em português e
 | 9 | Nature Boys | 14 | **14** | 14 | **bloqueado** | varredura; **14 descrições PT/EN** |
 | 10 | CB ONE | 15 | 0 | 15 | **bloqueado** | varredura; classificar por modelo (há jigs de arremesso, como F1 e D3) |
 | 11 | MC Works | 16 | 0 | 16 | **bloqueado** | varredura; comprimento (0/16); vídeos |
-| 12 | Bozles | 14 | **13** | 14 | **bloqueado** | varredura; **13 descrições PT/EN** |
+| 12 | Bozles | 14 | **14** | 14 | **bloqueado** | varredura; **14 descrições PT/EN** |
 
 Fora do projeto: Evergreen e Smith (generalistas), Shimano e Daiwa (só se mapeiam como hoje).
 

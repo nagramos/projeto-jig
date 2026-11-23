@@ -1,7 +1,7 @@
 // Mapa do site para os buscadores: todas as páginas em português e em inglês, com os endereços alternativos (hreflang).
 import { totalPaginas, marcasComVideo } from '../views/videos-paginas.js';
 import { registrosAulas, paginasAulas, totalPaginasLista, tem } from '../lib/aulas.js';
-import { jigs, fabricantes, urlJig, urlFab, atualizadoEm, noticias, videosCatalogo } from '../lib/dados.js';
+import { jigs, jigsVerticais, fabricantes, urlJig, urlFab, atualizadoEm, noticias, videosCatalogo } from '../lib/dados.js';
 import { SITE, rota } from '../lib/i18n.js';
 import { glossario, guias, urlArtigo } from '../lib/artigos.js';
 import { hubsPeso, hubsPais } from '../lib/hubs.js';
@@ -13,6 +13,7 @@ export function GET() {
   const itens = []; // { pt?, en?, lastmod }
   const comPar = (caminho, lastmod = hoje) => itens.push({ pt: caminho, en: rota('en', caminho), lastmod });
   comPar('/'); comPar('/fabricantes/'); comPar('/jigs/'); comPar('/videos/');
+  if (jigsVerticais.length) comPar('/jigs/pesca-vertical/', dia(Math.max(...jigsVerticais.map(atualizadoEm)))); // só entra no mapa quando há jigs marcados
   comPar('/projeto/'); comPar('/contato/'); comPar('/jogos/jiglab/'); comPar('/app/bora/');
   const ultimoJig = dia(Math.max(...jigs.map(atualizadoEm)));
   comPar('/ultimos/', ultimoJig);

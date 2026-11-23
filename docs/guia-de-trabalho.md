@@ -7,7 +7,7 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral · 4. Projeto vertical · 
 ## 1. Regras permanentes
 - Responder em português. O dono aprova cada merge dizendo "merge"; "merge e siga" autoriza continuar; só "siga" é continuar sem merge.
 - Discutir e mostrar prévia antes de mudar layout. **Cards por família não são padrão**: consultar o dono antes de usar em qualquer marca. Em marcas com poucos jigs o editorial vai sem famílias.
-- Validar todos os `data/**/*.json` e rodar `ferramentas/auditar-seo.js` antes de cada PR. Um JSON quebrado já derrubou o `main`.
+- Validar todos os `data/**/*.json`, rodar `node ferramentas/validar-vertical.js` e `ferramentas/auditar-seo.js` antes de cada PR. Um JSON quebrado já derrubou o `main`.
 - Nunca mostrar e-mail no site. Instagram (@MacroJig) pode.
 - Não inventar: tradução fiel ao japonês, afirmações atribuídas ao fabricante; sem fonte, não entra.
 - Sem anotação de "decisão do dono" nas descrições do site.
@@ -68,10 +68,13 @@ Números de 23/11/2026. "Sem descrição" conta fichas a que falta o texto em po
 | 11 | MC Works | 16 | 0 | 16 | liberado | varredura; comprimento (0/16); vídeos |
 | 12 | Bozles | 14 | **14** | 14 | liberado | varredura; **14 descrições PT/EN** |
 
-### Base técnica (uma vez, antes da 1ª marca)
-- Campo por jig para a modalidade vertical (`modalidade`), com a fonte da classificação do fabricante.
-- Página `/jigs/pesca-vertical/` (PT e EN) com filtros por marca e peso, texto editorial e links para Aulas em vídeo.
-- Prévia para o dono aprovar antes de publicar.
+### Base técnica (feita; aguarda aprovação do dono)
+- **Campo por jig:** `"modalidade": "vertical"` e `"modalidadeFonte": { "url": "https://…", "trecho": "frase do fabricante", "idioma": "ja" }`. A fonte é obrigatória: `node ferramentas/validar-vertical.js` reprova marcação sem `url` https e sem `trecho`.
+- **Página** `/jigs/pesca-vertical/` (PT) e `/en/jigs/pesca-vertical/` (EN), com filtros por marca, país, peso e busca, texto "como esta lista é feita", dados estruturados (CollectionPage e ItemList).
+- **Enquanto nenhum jig estiver marcado:** a página existe mas sai com `noindex`, fora do sitemap e fora do menu; o item "Pesca vertical" no menu Catálogo e a entrada no sitemap aparecem sozinhos com o primeiro jig marcado.
+- **Ficha do jig marcado:** etiqueta "Pesca vertical", link da fonte e a frase do fabricante.
+- **Como marcar (passo 5 de cada marca):** acrescentar os dois campos acima só nos modelos que o fabricante classifica como vertical e rodar o validador.
+- **Correção junto:** fotos muito altas ou largas deixavam de respeitar o quadrado do card (por exemplo, na página atual da Deep Liner); agora ficam contidas.
 
 ### Passo a passo por marca (um PR por marca)
 1. Ler o índice oficial de produtos e classificar: jig, vara, anzol, acessório.
@@ -175,4 +178,4 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
-- 23/11/2026: descrições PT/EN de Deep Liner, CB ONE, Megabass e Seafloor Control concluídas (PRs 251 a 254); anotações internas de "decisão do dono" removidas do site (PRs 255 e 256). Guia criado (PR 257). Painel de andamento criado e guia reorganizado com a parte de SEO e o Search Console. Domínios todos liberados. **Próximo passo:** base técnica da categoria vertical, com prévia para aprovação.
+- 23/11/2026: descrições PT/EN de Deep Liner, CB ONE, Megabass e Seafloor Control concluídas (PRs 251 a 254); anotações internas de "decisão do dono" removidas do site (PRs 255 e 256). Guia criado (PR 257). Painel de andamento criado e guia reorganizado com a parte de SEO e o Search Console. Domínios todos liberados. Base técnica da categoria vertical pronta para aprovação. **Próximo passo:** Seafloor Control (conferir TG, Nova FFFF e MUU110, comprimentos e marcar os modelos que o fabricante classifica como vertical).

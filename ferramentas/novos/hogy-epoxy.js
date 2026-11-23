@@ -34,7 +34,7 @@ async function familia({ fab, slug, name, tipo, paginas, desc, coresDe }) {
 }
 
 const H = 'hogylures.com';
-const nota = 'Corpo de resina epóxi com núcleo metálico (incluído por decisão do dono do catálogo). Pesos acima de 60 g não foram cadastrados. Dados e fotos da página oficial; onças convertidas para gramas.';
+const nota = 'Corpo de resina epóxi com núcleo metálico. Pesos acima de 60 g não foram cadastrados. Dados e fotos da página oficial; onças convertidas para gramas.';
 await familia({ fab: 'hogy-lure-company', slug: 'epoxy-jig', name: 'Epoxy Jig', desc: 'Jig de praia e de barco com uma página por tamanho. ' + nota,
   paginas: [{ host: H, handle: '3-8oz-2-5inch-epoxy-jig-1', w: [g(0.375)], l: { [g(0.375)]: 63.5 } }, { host: H, handle: '5-8oz-2-5inch-epoxy-jig', w: [g(0.625)], l: { [g(0.625)]: 76.2 } }, { host: H, handle: '7-8oz-3inch-epoxy-jig', w: [g(0.875)], l: { [g(0.875)]: 88.9 } }, { host: H, handle: '1-25oz-3-5inch-epoxy-jig', w: [g(1.25)], l: { [g(1.25)]: 101.6 } }] });
 await familia({ fab: 'hogy-lure-company', slug: 'epoxy-jig-in-line-hook', name: 'Epoxy Jig (In-Line Hook)', desc: 'Versão do Epoxy Jig com anzol em linha. ' + nota,

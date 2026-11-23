@@ -1,6 +1,6 @@
 // Novidades das grandes marcas japonesas (nov/2026): cria o esqueleto de cada modelo com o link oficial;
 // depois rode  npm run ler -- <fabricante> <modelo>  para completar pesos, cores e fotos.
-// VIB, sinking pencil e jig head entram por decisão do dono (fora da regra padrão); a descrição avisa.
+// VIB, sinking pencil e jig head entram por decisão do dono (fora da regra padrão); a descrição não registra mais essa decisão.
 import path from 'node:path';
 import { DATA, lerJson, gravarJson, hoje } from '../lib/comum.js';
 const J = 'https://www.jackall.co.jp/saltwater/shore-casting/products/lure/blue-fish/';

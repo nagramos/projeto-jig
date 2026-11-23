@@ -66,14 +66,14 @@ const JP = 'https://rapala.co.jp/cn4/cn5/';
     sizes: [{ weightG: 10, lengthMm: 80 }, { weightG: 15, lengthMm: 80 }],
     colors: cs.map(c => ({ code: c.code, nameJa: c.nameJa, name: c.code, image: c.image, weightsG: c.pesos })), galeria: [], description: 'ラパラ初！チャターブレードジグ。強めのバイブレーション、ワームストッパー付き3/0フック、シリコンスカート、3Dホログラフィックアイ、プリントブレード。', features: [] });
   patch('rapala', 'rap-v-perch-bladed-jig', j => { j.sizes.forEach(s => { s.hook = '3/0'; });
-    j.description.pt = 'Primeiro chatter blade jig (jig com lâmina vibratória) da Rapala, para bass: vibração forte, anzol 3/0 com trava para trailer de worm, saia de silicone da cor da cabeça, olho holográfico 3D e lâmina estampada. Entrou por decisão do dono (jig com lâmina, fora do padrão de metal jig).'; j.status = 'extracted'; });
+    j.description.pt = 'Primeiro chatter blade jig (jig com lâmina vibratória) da Rapala, para bass: vibração forte, anzol 3/0 com trava para trailer de worm, saia de silicone da cor da cabeça, olho holográfico 3D e lâmina estampada.'; j.status = 'extracted'; });
 }
 { // Rippin' Blade 7
   const html = await baixar(JP + 'rpb7.html');
   const cs = coresRapalaJP(html, JP, null);
   await gravarModelo({ fab: 'rapala', slug: 'rippin-blade-7', name: "Rippin' Blade 7", nameJa: 'リッピンブレード', url: JP + 'rpb7.html',
     sizes: [{ weightG: 16, lengthMm: 70 }], colors: cs.map(c => ({ code: c.code, nameJa: c.nameJa, name: c.code, image: c.image, weightsG: [16] })), galeria: [], description: 'ディープレンジを手早く探れる鉄板バイブレーション。タングステンベリーウエイト、VMCラウンドスナップ標準装備、3ラインアイシステム。', features: [] });
-  patch('rapala', 'rippin-blade-7', j => { j.description.pt = 'Metal vibration (blade bait) para varrer rápido as profundidades. Peso de tungstênio no ventre, snap redondo VMC de série e sistema de três olhais de linha, que permite ajustar a postura na queda e a ação de nado. Funciona com recolhida simples e com lift & fall. Entrou por decisão do dono (vibração, fora do padrão de metal jig).'; j.status = 'extracted'; });
+  patch('rapala', 'rippin-blade-7', j => { j.description.pt = 'Metal vibration (blade bait) para varrer rápido as profundidades. Peso de tungstênio no ventre, snap redondo VMC de série e sistema de três olhais de linha, que permite ajustar a postura na queda e a ação de nado. Funciona com recolhida simples e com lift & fall.'; j.status = 'extracted'; });
 }
 
 // ---------- Rapala EUA: Nano Rap e Jigging Shadow Rap ----------

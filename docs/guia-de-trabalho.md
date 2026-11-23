@@ -190,6 +190,7 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 23/11/2026: Hart, 11 descrições em inglês traduzidas do resumo em português (a Hart não tem texto em japonês no catálogo), com nota de fonte.
 - 23/11/2026: Little Jack, 13 descrições em inglês traduzidas do japonês oficial, com nota de fonte (Exalis-01 incluído). Jackall concluída antes (PR 264, 27 fichas).
 - 23/11/2026: Search Console lido pela primeira vez (ponto de partida). Prioridade passa a ser o público estrangeiro: descrições em inglês das marcas que já aparecem no Google (cerca de 126 fichas, via kit GPT) e títulos em português; projeto vertical logo depois. Guia ganhou o modo economia de créditos.
 - 23/11/2026: Jackall, 27 descrições em inglês traduzidas do japonês oficial (ou do resumo PT quando a página não tem texto). Faltam as 2 do Bambluz (Jig Long Blade e TG SLJ), sem texto de origem. Os resumos PT de várias fichas Bigbacker continuam curtos (não são tradução completa).

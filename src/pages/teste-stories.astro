@@ -6,7 +6,8 @@ import { jigs, fabricante, urlJig, pesos, faixaPesos } from '../lib/dados.js';
 const ESCOLHAS = ['major-craft/jigpara-short', 'deepliner/spy', 'seafloor-control/abyss', 'palms/bitarts-miniature-dax', 'jackson/metal-effect-stay-fall'];
 const amostras = ESCOLHAS.map(id => jigs.find(j => `${j.manufacturer}/${j.slug}` === id)).filter(j => j?.images?.main).map(j => ({
   id: `${j.manufacturer}/${j.slug}`, nome: j.name, marca: fabricante(j.manufacturer)?.name || '', img: j.images.main,
-  pesos: faixaPesos(pesos(j)), lista: pesos(j), cores: j.colors?.length || 0, url: 'https://jigpedia.com' + urlJig(j),
+  pesos: faixaPesos(pesos(j)), lista: pesos(j), cores: j.colors?.length || 0,
+  amostras: (() => { const l = (j.colors || []).map(c => c.image).filter(i => i && i !== j.images.main); if (!l.length) return []; const n = Math.min(5, l.length), passo = l.length / n; return Array.from({ length: n }, (_, k) => l[Math.floor(k * passo)]); })(), url: 'https://jigpedia.com' + urlJig(j),
 }));
 ---
 <Base title="Teste: compartilhar imagem (Stories)" description="Página de teste interna." noindex={true} cabecalhoMinimo={true} rodapeMinimo={true}>
@@ -17,8 +18,8 @@ const amostras = ESCOLHAS.map(id => jigs.find(j => `${j.manufacturer}/${j.slug}`
     <label class="ts-campo">Jig de exemplo
       <select id="ts-jig">{amostras.map(a => <option value={a.id}>{a.marca} {a.nome}</option>)}</select>
     </label>
-    <label class="ts-campo">Layout do cartão
-      <select id="ts-layout"><option value="A">A · Pergunta: "Que jig é esse?"</option><option value="B">B · Ficha: "Todo jig do mundo num só lugar."</option><option value="C">C · Peso: "Qual peso você usa?"</option></select>
+    <label class="ts-campo">Versão do cartão
+      <select id="ts-layout"><option value="1">1 · Como você pediu</option><option value="2">2 · Minha sugestão: com amostras de cor</option></select>
     </label>
     <label class="ts-campo ts-check"><input type="checkbox" id="ts-link" checked> Incluir o link na legenda (WhatsApp usa; o Instagram costuma ignorar)</label>
 
@@ -60,49 +61,52 @@ const amostras = ESCOLHAS.map(id => jigs.find(j => `${j.manufacturer}/${j.slug}`
   function ondasPe(c, img) { const sx = 1040, sw = 840, sh = img.height, dh = Math.round(L * sh / sw); c.drawImage(img, sx, 0, sw, sh, 0, A - dh, L, dh); }
   function foto(c, f, x, y, w, h, pad) { const k = Math.min((w - pad * 2) / f.width, (h - pad * 2) / f.height); const iw = f.width * k, ih = f.height * k; c.drawImage(f, x + (w - iw) / 2, y + (h - ih) / 2, iw, ih); }
   function cartao(c, x, y, w, h, raio) { c.save(); c.shadowColor = 'rgba(40,30,10,.22)'; c.shadowBlur = 30; c.shadowOffsetY = 12; c.fillStyle = '#fff'; retRedondo(c, x, y, w, h, raio); c.fill(); c.restore(); c.strokeStyle = IND; c.lineWidth = 4; retRedondo(c, x, y, w, h, raio); c.stroke(); }
-  // a chamada reduz o tamanho sozinha até caber na largura (nunca é cortada na borda)
-  function chamada(c, linhas, x, y, tam, alinha, larg = 880) { do { c.font = `700 ${tam}px ${SERIF}`; if (Math.max(...linhas.map(t => c.measureText(t).width)) <= larg) break; tam -= 2; } while (tam > 40); c.fillStyle = IND; c.textAlign = alinha; c.textBaseline = 'alphabetic'; linhas.forEach((t, i) => c.fillText(t, x, y + i * tam * 1.1)); }
-  function linhaSerif(c, t, y, tam) { c.font = `700 ${tam}px ${SERIF}`; c.fillStyle = IND; c.textAlign = 'center'; c.fillText(t, L / 2, y); }
-  function dados(a) { return [a.marca, a.pesos, a.cores ? `${a.cores} cores` : ''].filter(Boolean).join(', '); }
+  const umaLinha = (c, t, larg, fonte) => { c.font = fonte; return quebra(c, t, larg, 1)[0]; };
+  // título do jig que cabe na largura (reduz o tamanho sozinho)
+  function tituloJig(c, t, y, larg) { let tam = 88; do { c.font = `700 ${tam}px ${SERIF}`; if (c.measureText(t).width <= larg) break; tam -= 2; } while (tam > 44); c.fillStyle = IND; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(t, L / 2, y); }
+  // foto na horizontal: fotos altas (jig em pé) giram 90° para usar a largura; as demais ficam como o fabricante fotografou
+  function fotoH(c, f, x, y, w, h, pad) {
+    const alta = f.height > f.width * 1.25;
+    c.save(); c.translate(x + w / 2, y + h / 2); if (alta) c.rotate(-Math.PI / 2);
+    const aw = alta ? f.height : f.width, ah = alta ? f.width : f.height, k = Math.min((w - pad * 2) / aw, (h - pad * 2) / ah);
+    c.drawImage(f, -f.width * k / 2, -f.height * k / 2, f.width * k, f.height * k); c.restore();
+  }
+  // fabricante em destaque; embaixo, pesos e cores separados por um filete
+  function dadosJig(c, a, y) {
+    c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillStyle = IND; c.font = `700 56px ${SANS}`; c.fillText(a.marca, L / 2, y);
+    const partes = [a.pesos, a.cores ? `${a.cores} cores` : ''].filter(Boolean); c.font = `500 46px ${SANS}`;
+    const gap = 36, ws = partes.map(t => c.measureText(t).width), tot = ws.reduce((m, n) => m + n, 0) + gap * 2 * (partes.length - 1) + (partes.length > 1 ? 3 * (partes.length - 1) : 0);
+    let x = (L - tot) / 2; c.textAlign = 'left'; c.fillStyle = '#3c4a66';
+    partes.forEach((t, i) => { c.fillText(t, x, y + 66); x += ws[i]; if (i < partes.length - 1) { x += gap; c.fillStyle = '#9aa6bd'; c.fillRect(x, y + 66 - 40, 3, 52); c.fillStyle = '#3c4a66'; x += 3 + gap; } });
+  }
+  function pilula(c, y) { c.fillStyle = VERM; retRedondo(c, 270, y, 540, 96, 48); c.fill(); c.fillStyle = '#fff'; c.font = `700 52px ${SANS}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('jigpedia.com', L / 2, y + 50); c.textBaseline = 'alphabetic'; }
 
-  const umaLinha = (c, t, larg, fonte) => { c.font = fonte; return quebra(c, t, larg, 1)[0]; }
-  // A: a pergunta gigante e a foto levemente inclinada, como foto colada
-  function layoutA(c, a, f) {
-    chamada(c, ['Que jig é esse?'], 110, 730, 118, 'left');
-    c.save(); c.translate(L / 2, 1120); c.rotate(-0.032); cartao(c, -430, -290, 860, 580, 20); foto(c, f, -430, -290, 860, 580, 46); c.restore();
-    linhaSerif(c, umaLinha(c, a.nome, 900, `700 74px ${SERIF}`), 1488, 74);
-    c.font = `500 42px ${SANS}`; c.fillStyle = '#3c4a66'; c.textAlign = 'center'; c.fillText(dados(a), L / 2, 1552);
-    c.font = `700 50px ${SANS}`; c.fillStyle = IND; c.fillText('Descubra tudo em jigpedia.com', L / 2, 1626);
+  // 1: como pedido. nome em cima, foto reta, fabricante, pesos e cores, pílula vermelha
+  function layout1(c, a, f) {
+    tituloJig(c, a.nome, 712, 900);
+    cartao(c, 110, 764, 860, 540, 20); fotoH(c, f, 110, 764, 860, 540, 44);
+    dadosJig(c, a, 1394);
+    pilula(c, 1520);
   }
-  // B: a foto presa a uma etiqueta de museu
-  function layoutB(c, a, f) {
-    chamada(c, ['Todo jig do mundo', 'num só lugar.'], L / 2, 690, 92, 'center', 940);
-    cartao(c, 110, 868, 860, 650, 20); foto(c, f, 110, 868, 860, 430, 36);
-    c.strokeStyle = IND; c.lineWidth = 3; c.beginPath(); c.moveTo(110, 1298); c.lineTo(970, 1298); c.stroke();
-    c.textAlign = 'left'; c.fillStyle = IND; c.font = `700 62px ${SERIF}`; c.fillText(umaLinha(c, a.nome, 780, `700 62px ${SERIF}`), 150, 1380);
-    c.font = `500 40px ${SANS}`; c.fillStyle = '#3c4a66'; c.fillText(dados(a), 150, 1446);
-    c.textAlign = 'center'; c.font = `700 52px ${SANS}`; c.fillStyle = IND; c.fillText('jigpedia.com', L / 2, 1604);
-  }
-  // C: os pesos do jig em fileira, como uma régua
-  function layoutC(c, a, f) {
-    chamada(c, ['Qual peso você usa?'], 110, 730, 100, 'left');
-    cartao(c, 110, 810, 860, 430, 20); foto(c, f, 110, 810, 860, 430, 40);
-    const ps = a.lista || [];
-    if (ps.length >= 2 && ps.length <= 6) {
-      const gap = 16, larg = Math.min(150, (860 - gap * (ps.length - 1)) / ps.length), tot = ps.length * larg + gap * (ps.length - 1); let x = (L - tot) / 2;
-      ps.forEach(pp => { c.fillStyle = '#fff'; c.strokeStyle = IND; c.lineWidth = 4; retRedondo(c, x, 1280, larg, 116, 18); c.fill(); c.stroke(); c.fillStyle = IND; c.textAlign = 'center'; c.font = `700 56px ${SERIF}`; c.fillText(String(pp).replace('.', ','), x + larg / 2, 1349); c.font = `500 28px ${SANS}`; c.fillText('gramas', x + larg / 2, 1382); x += larg + gap; });
-    } else { c.textAlign = 'center'; c.fillStyle = IND; c.font = `700 80px ${SERIF}`; c.fillText(a.pesos || '', L / 2, 1360); }
-    linhaSerif(c, umaLinha(c, a.nome, 900, `700 58px ${SERIF}`), 1488, 58);
-    c.font = `500 40px ${SANS}`; c.fillStyle = '#3c4a66'; c.textAlign = 'center'; c.fillText(a.marca, L / 2, 1544);
-    c.font = `700 46px ${SANS}`; c.fillStyle = IND; c.fillText('Veja pesos e cores em jigpedia.com', L / 2, 1620);
+  // 2: minha sugestão. foto grande sem moldura, amostras reais das outras cores e a mesma pílula
+  function layout2(c, a, f, extras) {
+    tituloJig(c, a.nome, 712, 900);
+    c.save(); c.globalCompositeOperation = 'multiply'; fotoH(c, f, 70, 740, 940, 430, 20); c.restore(); // multiplicar: o fundo claro da foto some no papel
+    if (extras.length) {
+      const t = 150, gap = 18, tot = extras.length * t + gap * (extras.length - 1); let x = (L - tot) / 2;
+      extras.forEach(im => { c.fillStyle = '#fff'; c.strokeStyle = IND; c.lineWidth = 3; retRedondo(c, x, 1190, t, t, 16); c.fill(); c.stroke(); c.save(); retRedondo(c, x, 1190, t, t, 16); c.clip(); fotoH(c, im, x, 1190, t, t, 10); c.restore(); x += t + gap; });
+    }
+    dadosJig(c, a, extras.length ? 1432 : 1290);
+    pilula(c, extras.length ? 1548 : 1420);
   }
 
   async function montar(a) {
-    const [f, ondasImg] = await Promise.all([carrega(a.img), carrega('/images/ondas-rodape.webp')]);
+    const v2 = $('ts-layout').value === '2';
+    const [f, ondasImg, ...extras] = await Promise.all([carrega(a.img), carrega('/images/ondas-rodape.webp'), ...(v2 ? (a.amostras || []).map(carrega) : [])]);
     try { await Promise.all([document.fonts.load(`700 100px "Noto Serif JP"`), document.fonts.load(`500 40px "Noto Sans JP"`), document.fonts.load(`700 40px "Noto Sans JP"`)]); } catch (e) {}
     const cv = document.createElement('canvas'); cv.width = L; cv.height = A; const c = cv.getContext('2d');
     papel(c); nome(c);
-    c.save(); c.translate(0, 26); ({ A: layoutA, B: layoutB, C: layoutC }[$('ts-layout').value] || layoutA)(c, a, f); c.restore();
+    c.save(); c.translate(0, 26); (v2 ? layout2(c, a, f, extras) : layout1(c, a, f)); c.restore();
     ondasPe(c, ondasImg);
     return await new Promise(ok => cv.toBlob(ok, 'image/jpeg', 0.9));
   }

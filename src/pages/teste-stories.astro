@@ -38,49 +38,50 @@ const amostras = ESCOLHAS.map(id => jigs.find(j => `${j.manufacturer}/${j.slug}`
   function retRedondo(c, x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
   function quebra(c, texto, larg, max) { const pal = texto.split(' '); const linhas = []; let l = ''; for (const p of pal) { const t = l ? l + ' ' + p : p; if (c.measureText(t).width > larg && l) { linhas.push(l); l = p; } else l = t; } if (l) linhas.push(l); return linhas.slice(0, max); }
 
-  // marca da Jigpedia (círculo vermelho com os três jigs), a mesma do cabeçalho do site
-  function logo(c, x, y, tam) {
-    const k = tam / 44; c.save(); c.translate(x, y); c.scale(k, k);
-    c.fillStyle = '#d4432a'; c.beginPath(); c.arc(22, 22, 21, 0, Math.PI * 2); c.fill();
-    c.lineCap = 'round'; c.lineWidth = 5;
-    for (const [a, b, cor] of [[[9, 30], [24, 12], '#ffffff'], [[13, 35], [30, 16], '#6fb3bf'], [[19, 38], [35, 21], '#0f1f3d']]) { c.strokeStyle = cor; c.beginPath(); c.moveTo(...a); c.lineTo(...b); c.stroke(); }
-    c.fillStyle = '#d4432a'; for (const [px, py] of [[24, 12], [30, 16], [35, 21]]) { c.beginPath(); c.arc(px, py, 1.4, 0, Math.PI * 2); c.fill(); }
-    c.restore();
+  // papel washi: creme com fibras e pontinhos (sorteio com semente fixa, para a imagem sair igual toda vez)
+  function sorteio(seed) { return () => { seed |= 0; seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  function papel(c) {
+    c.fillStyle = '#f3ead6'; c.fillRect(0, 0, L, A);
+    const v = c.createRadialGradient(L / 2, A / 2, 300, L / 2, A / 2, 1250); v.addColorStop(0, 'rgba(255,250,235,0)'); v.addColorStop(1, 'rgba(190,160,110,.28)'); c.fillStyle = v; c.fillRect(0, 0, L, A);
+    const r = sorteio(7);
+    for (let i = 0; i < 16000; i++) { c.fillStyle = `rgba(120,90,50,${0.04 + r() * 0.08})`; const t = 1 + r() * 1.8; c.fillRect(r() * L, r() * A, t, t); }
+    c.lineWidth = 1;
+    for (let i = 0; i < 1100; i++) { const x = r() * L, y = r() * A, a = r() * Math.PI, n = 14 + r() * 46; c.strokeStyle = r() < .5 ? 'rgba(255,255,255,.28)' : 'rgba(130,100,60,.07)'; c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.cos(a) * n, y + Math.sin(a) * n); c.stroke(); }
   }
-  // ondas (seigaiha) do fundo do site
-  function ondas(c) {
-    const e = 3.6, ts = [[40, -20], [0, 0], [80, 0], [40, 20], [0, 40], [80, 40]];
-    c.fillStyle = '#0f1f3d'; c.fillRect(0, 0, L, A);
-    c.strokeStyle = 'rgba(255,255,255,.05)'; c.lineWidth = 3;
-    for (let ty = -80; ty < A + 80; ty += 40 * e) for (let tx = -80; tx < L + 80; tx += 80 * e) for (const [cx, cy] of ts) for (const r of [38, 28, 18, 8]) { c.beginPath(); c.arc(tx + cx * e, ty + cy * e, r * e, 0, Math.PI * 2); c.stroke(); }
-  }
+  // moldura de estampa (dois filetes, como nas gravuras)
+  function moldura(c) { c.strokeStyle = '#0f1f3d'; c.lineWidth = 7; c.strokeRect(34, 34, L - 68, A - 68); c.lineWidth = 2; c.strokeRect(52, 52, L - 104, A - 104); }
 
   async function montar(a) {
-    const foto = await carrega(a.img);
+    const [foto, ondasImg, icone] = await Promise.all([carrega(a.img), carrega('/images/ondas-rodape.webp'), carrega('/images/jig-icone.png')]);
     try { await document.fonts.load('700 60px "Noto Sans JP"'); } catch (e) {}
     const cv = document.createElement('canvas'); cv.width = L; cv.height = A; const c = cv.getContext('2d');
-    ondas(c);
+    papel(c);
+    // sol vermelho atrás, como nas gravuras (cor da marca)
+    c.fillStyle = 'rgba(212,67,42,.92)'; c.beginPath(); c.arc(870, 322, 108, 0, Math.PI * 2); c.fill();
     const fam = '"Noto Sans JP", system-ui, sans-serif';
-    // topo (fora da faixa que o Instagram cobre com a barra do Story)
-    logo(c, 300, 270, 110); c.fillStyle = '#fff'; c.font = `700 84px ${fam}`; c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillText('Jigpedia', 430, 328);
-    // cartão com a foto
-    const cx = 110, cy = 450, cw = 860, ch = 800;
-    c.save(); c.shadowColor = 'rgba(0,0,0,.35)'; c.shadowBlur = 40; c.shadowOffsetY = 14; c.fillStyle = '#fff'; retRedondo(c, cx, cy, cw, ch, 44); c.fill(); c.restore();
-    const pad = 60, mw = cw - pad * 2, mh = ch - pad * 2, k = Math.min(mw / foto.width, mh / foto.height);
+    // topo: ícone do jig + nome (fora da faixa que o Instagram cobre)
+    c.drawImage(icone, 130, 262, 132, 132);
+    c.fillStyle = '#0f1f3d'; c.font = `700 92px ${fam}`; c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillText('Jigpedia', 286, 332);
+    // cartão com a foto, com filete de estampa
+    const cx = 110, cy = 460, cw = 860, ch = 720;
+    c.save(); c.shadowColor = 'rgba(40,30,10,.28)'; c.shadowBlur = 34; c.shadowOffsetY = 12; c.fillStyle = '#fff'; retRedondo(c, cx, cy, cw, ch, 22); c.fill(); c.restore();
+    c.strokeStyle = '#0f1f3d'; c.lineWidth = 4; retRedondo(c, cx, cy, cw, ch, 22); c.stroke();
+    const pad = 54, mw = cw - pad * 2, mh = ch - pad * 2, k = Math.min(mw / foto.width, mh / foto.height);
     const w = foto.width * k, h = foto.height * k; c.drawImage(foto, cx + (cw - w) / 2, cy + (ch - h) / 2, w, h);
-    // faixa escura atrás dos textos, para ler bem sobre as ondas
-    const g = c.createLinearGradient(0, 1262, 0, A); g.addColorStop(0, 'rgba(15,31,61,0)'); g.addColorStop(.15, 'rgba(15,31,61,.92)'); g.addColorStop(1, 'rgba(15,31,61,.92)'); c.fillStyle = g; c.fillRect(0, 1262, L, A - 1262);
     // textos
     c.textAlign = 'center'; c.textBaseline = 'alphabetic';
-    c.fillStyle = '#9fb1cf'; c.font = `500 40px ${fam}`; c.fillText(a.marca.toUpperCase().split('').join(' '), L / 2, 1340);
-    c.fillStyle = '#fff'; c.font = `700 76px ${fam}`; const linhas = quebra(c, a.nome, 900, 2); linhas.forEach((t, i) => c.fillText(t, L / 2, 1430 + i * 88));
-    const base = 1430 + (linhas.length - 1) * 88;
-    c.fillStyle = '#cfd9ee'; c.font = `500 46px ${fam}`; c.fillText([a.pesos, a.cores ? `${a.cores} cores` : ''].filter(Boolean).join('  ·  '), L / 2, base + 80);
-    // rodapé
-    c.fillStyle = '#d4432a'; retRedondo(c, 250, 1620, 580, 96, 48); c.fill();
-    c.fillStyle = '#fff'; c.font = `700 52px ${fam}`; c.textBaseline = 'middle'; c.fillText('jigpedia.com', L / 2, 1670);
-    const blob = await new Promise(ok => cv.toBlob(ok, 'image/jpeg', 0.92));
-    return blob;
+    c.fillStyle = '#6a5d46'; c.font = `500 38px ${fam}`; c.fillText(a.marca.toUpperCase().split('').join('\u200A'), L / 2, 1262);
+    c.fillStyle = '#0f1f3d'; c.font = `700 80px ${fam}`; const linhas = quebra(c, a.nome, 900, 2); linhas.forEach((t, i) => c.fillText(t, L / 2, 1352 + i * 90));
+    const base = 1352 + (linhas.length - 1) * 90;
+    c.fillStyle = '#3c4a66'; c.font = `500 46px ${fam}`; c.fillText([a.pesos, a.cores ? `${a.cores} cores` : ''].filter(Boolean).join('  ·  '), L / 2, base + 78);
+    // endereço
+    c.fillStyle = '#d4432a'; retRedondo(c, 270, base + 126, 540, 92, 46); c.fill();
+    c.fillStyle = '#fff'; c.font = `700 50px ${fam}`; c.textBaseline = 'middle'; c.fillText('jigpedia.com', L / 2, base + 174);
+    // ondas azuis (arte do site) no pé da imagem: o trecho com o peixe e o jig
+    moldura(c);
+    const sx = 1040, sw = 840, sh = ondasImg.height, dh = Math.round(L * sh / sw);
+    c.drawImage(ondasImg, sx, 0, sw, sh, 0, A - dh, L, dh); // por cima da moldura, como nas estampas
+    return await new Promise(ok => cv.toBlob(ok, 'image/jpeg', 0.9));
   }
 
   let atual = null; // { blob, arquivo, amostra }

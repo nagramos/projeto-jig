@@ -17,6 +17,7 @@ Atualizado em 23/11/2026. Serve para qualquer sessão retomar o trabalho **na or
 - **Fora do projeto:** Evergreen e Smith (generalistas).
 - **Critério de "vertical":** é o do **fabricante**. Se o fabricante não classifica o modelo, não classificamos nem inventamos. Marca-se por modelo, não por marca.
 - Varrer de novo o site oficial de cada marca do projeto para conferir se **todos** os modelos (inclusive descontinuados) estão no catálogo.
+- **Vídeos nas fichas verticais:** entram os vídeos **do produto** em qualquer situação de uso, inclusive de barco com slow pitch. A restrição de tirar vídeos de barco vale **só** para a página Aulas em vídeo (`/aprenda/`), não para as fichas.
 
 ## Marcas do projeto "vertical" (12)
 
@@ -72,7 +73,7 @@ Fora do projeto: Evergreen e Smith (generalistas), Shimano e Daiwa (só se mapei
 **3. Vídeos por marca**
 1. Daiwa: 51 de 70 fichas sem vídeo; incluir Jigpara Vertical TG, ENDer TG e Ika-Jig.
 2. Jackall (26 sem vídeo) e Major Craft (20 sem vídeo).
-3. Marcas do projeto vertical, à medida que forem concluídas. **Pergunta aberta:** nas fichas verticais, vídeos de barco slow pitch são aceitos? (Nas Aulas em vídeo foram removidos.)
+3. Marcas do projeto vertical, à medida que forem concluídas. Vídeos do produto em qualquer situação de uso entram (decisão do dono, ver acima).
 
 **4. Qualidade dos dados**
 - Comprimentos (só 44% das fichas têm).

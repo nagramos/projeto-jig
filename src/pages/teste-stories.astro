@@ -1,0 +1,130 @@
+---
+// PÁGINA DE TESTE (rascunho, não é para o site no ar): mede se o celular oferece Stories do Instagram quando o site compartilha uma IMAGEM de jig.
+// Sem link no site, fora do sitemap, noindex. Não mexe no botão Compartilhar existente.
+import Base from '../layouts/Base.astro';
+import { jigs, fabricante, urlJig, pesos, faixaPesos } from '../lib/dados.js';
+const ESCOLHAS = ['major-craft/jigpara-short', 'deepliner/spy', 'seafloor-control/abyss', 'palms/bitarts-miniature-dax', 'jackson/metal-effect-stay-fall'];
+const amostras = ESCOLHAS.map(id => jigs.find(j => `${j.manufacturer}/${j.slug}` === id)).filter(j => j?.images?.main).map(j => ({
+  id: `${j.manufacturer}/${j.slug}`, nome: j.name, marca: fabricante(j.manufacturer)?.name || '', img: j.images.main,
+  pesos: faixaPesos(pesos(j)), cores: j.colors?.length || 0, url: 'https://jigpedia.com' + urlJig(j),
+}));
+---
+<Base title="Teste: compartilhar imagem (Stories)" description="Página de teste interna." noindex={true} cabecalhoMinimo={true} rodapeMinimo={true}>
+  <main class="wrap ts">
+    <h1>Teste: compartilhar imagem do jig</h1>
+    <p class="ts-aviso"><b>Página de teste.</b> Serve só para ver se o seu celular oferece <b>Stories</b> do Instagram quando o site entrega uma <b>imagem</b>. O botão Compartilhar do site não foi alterado.</p>
+
+    <label class="ts-campo">Jig de exemplo
+      <select id="ts-jig">{amostras.map(a => <option value={a.id}>{a.marca} {a.nome}</option>)}</select>
+    </label>
+    <label class="ts-campo ts-check"><input type="checkbox" id="ts-link" checked> Incluir o link na legenda (WhatsApp usa; o Instagram costuma ignorar)</label>
+
+    <p><button type="button" class="btn" id="ts-botao">Compartilhar a imagem</button></p>
+    <p class="ts-status" id="ts-status" role="status"></p>
+
+    <figure class="ts-fig"><img id="ts-img" alt="Imagem que será compartilhada" width="270" height="480"><figcaption id="ts-cap">Gerando a imagem…</figcaption></figure>
+    <p><a id="ts-baixar" class="btn ghost" href="#" download="jigpedia.jpg" hidden>Baixar a imagem</a></p>
+
+    <details class="ts-diag"><summary>Diagnóstico deste aparelho</summary><pre id="ts-diag"></pre></details>
+  </main>
+</Base>
+<script type="application/json" id="ts-dados" set:html={JSON.stringify(amostras)}></script>
+<script>
+  const AMOSTRAS = JSON.parse(document.getElementById('ts-dados').textContent);
+  const $ = id => document.getElementById(id);
+  const L = 1080, A = 1920; // formato de Stories (9:16)
+
+  const carrega = src => new Promise((ok, erro) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => erro(new Error('foto não carregou: ' + src)); i.src = src; });
+  function retRedondo(c, x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
+  function quebra(c, texto, larg, max) { const pal = texto.split(' '); const linhas = []; let l = ''; for (const p of pal) { const t = l ? l + ' ' + p : p; if (c.measureText(t).width > larg && l) { linhas.push(l); l = p; } else l = t; } if (l) linhas.push(l); return linhas.slice(0, max); }
+
+  // marca da Jigpedia (círculo vermelho com os três jigs), a mesma do cabeçalho do site
+  function logo(c, x, y, tam) {
+    const k = tam / 44; c.save(); c.translate(x, y); c.scale(k, k);
+    c.fillStyle = '#d4432a'; c.beginPath(); c.arc(22, 22, 21, 0, Math.PI * 2); c.fill();
+    c.lineCap = 'round'; c.lineWidth = 5;
+    for (const [a, b, cor] of [[[9, 30], [24, 12], '#ffffff'], [[13, 35], [30, 16], '#6fb3bf'], [[19, 38], [35, 21], '#0f1f3d']]) { c.strokeStyle = cor; c.beginPath(); c.moveTo(...a); c.lineTo(...b); c.stroke(); }
+    c.fillStyle = '#d4432a'; for (const [px, py] of [[24, 12], [30, 16], [35, 21]]) { c.beginPath(); c.arc(px, py, 1.4, 0, Math.PI * 2); c.fill(); }
+    c.restore();
+  }
+  // ondas (seigaiha) do fundo do site
+  function ondas(c) {
+    const e = 3.6, ts = [[40, -20], [0, 0], [80, 0], [40, 20], [0, 40], [80, 40]];
+    c.fillStyle = '#0f1f3d'; c.fillRect(0, 0, L, A);
+    c.strokeStyle = 'rgba(255,255,255,.05)'; c.lineWidth = 3;
+    for (let ty = -80; ty < A + 80; ty += 40 * e) for (let tx = -80; tx < L + 80; tx += 80 * e) for (const [cx, cy] of ts) for (const r of [38, 28, 18, 8]) { c.beginPath(); c.arc(tx + cx * e, ty + cy * e, r * e, 0, Math.PI * 2); c.stroke(); }
+  }
+
+  async function montar(a) {
+    const foto = await carrega(a.img);
+    try { await document.fonts.load('700 60px "Noto Sans JP"'); } catch (e) {}
+    const cv = document.createElement('canvas'); cv.width = L; cv.height = A; const c = cv.getContext('2d');
+    ondas(c);
+    const fam = '"Noto Sans JP", system-ui, sans-serif';
+    // topo (fora da faixa que o Instagram cobre com a barra do Story)
+    logo(c, 300, 270, 110); c.fillStyle = '#fff'; c.font = `700 84px ${fam}`; c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillText('Jigpedia', 430, 328);
+    // cartão com a foto
+    const cx = 110, cy = 450, cw = 860, ch = 800;
+    c.save(); c.shadowColor = 'rgba(0,0,0,.35)'; c.shadowBlur = 40; c.shadowOffsetY = 14; c.fillStyle = '#fff'; retRedondo(c, cx, cy, cw, ch, 44); c.fill(); c.restore();
+    const pad = 60, mw = cw - pad * 2, mh = ch - pad * 2, k = Math.min(mw / foto.width, mh / foto.height);
+    const w = foto.width * k, h = foto.height * k; c.drawImage(foto, cx + (cw - w) / 2, cy + (ch - h) / 2, w, h);
+    // faixa escura atrás dos textos, para ler bem sobre as ondas
+    const g = c.createLinearGradient(0, 1262, 0, A); g.addColorStop(0, 'rgba(15,31,61,0)'); g.addColorStop(.15, 'rgba(15,31,61,.92)'); g.addColorStop(1, 'rgba(15,31,61,.92)'); c.fillStyle = g; c.fillRect(0, 1262, L, A - 1262);
+    // textos
+    c.textAlign = 'center'; c.textBaseline = 'alphabetic';
+    c.fillStyle = '#9fb1cf'; c.font = `500 40px ${fam}`; c.fillText(a.marca.toUpperCase().split('').join(' '), L / 2, 1340);
+    c.fillStyle = '#fff'; c.font = `700 76px ${fam}`; const linhas = quebra(c, a.nome, 900, 2); linhas.forEach((t, i) => c.fillText(t, L / 2, 1430 + i * 88));
+    const base = 1430 + (linhas.length - 1) * 88;
+    c.fillStyle = '#cfd9ee'; c.font = `500 46px ${fam}`; c.fillText([a.pesos, a.cores ? `${a.cores} cores` : ''].filter(Boolean).join('  ·  '), L / 2, base + 80);
+    // rodapé
+    c.fillStyle = '#d4432a'; retRedondo(c, 250, 1620, 580, 96, 48); c.fill();
+    c.fillStyle = '#fff'; c.font = `700 52px ${fam}`; c.textBaseline = 'middle'; c.fillText('jigpedia.com', L / 2, 1670);
+    const blob = await new Promise(ok => cv.toBlob(ok, 'image/jpeg', 0.92));
+    return blob;
+  }
+
+  let atual = null; // { blob, arquivo, amostra }
+  async function gerar() {
+    const a = AMOSTRAS.find(x => x.id === $('ts-jig').value) || AMOSTRAS[0];
+    $('ts-cap').textContent = 'Gerando a imagem…'; $('ts-baixar').hidden = true;
+    try {
+      const blob = await montar(a);
+      atual = { blob, amostra: a, arquivo: new File([blob], `jigpedia-${a.id.replace('/', '-')}.jpg`, { type: 'image/jpeg' }) };
+      const url = URL.createObjectURL(blob); $('ts-img').src = url; $('ts-baixar').href = url; $('ts-baixar').download = atual.arquivo.name;
+      $('ts-cap').textContent = `${(blob.size / 1024).toFixed(0)} KB, ${L}×${A}`;
+    } catch (e) { $('ts-cap').textContent = 'Erro ao gerar: ' + e.message; atual = null; }
+  }
+
+  async function compartilhar() {
+    const st = $('ts-status'); st.textContent = '';
+    if (!atual) await gerar(); if (!atual) return;
+    const a = atual.amostra, legenda = `${a.marca} ${a.nome}: ${a.pesos}` + ($('ts-link').checked ? `\n${a.url}` : '');
+    const dados = { files: [atual.arquivo], text: legenda };
+    if (!(navigator.canShare && navigator.canShare(dados))) {
+      st.textContent = 'Este aparelho ou navegador não compartilha imagem pelo site. Use "Baixar a imagem" abaixo. (Resultado do teste: sem suporte.)'; $('ts-baixar').hidden = false; return;
+    }
+    try { await navigator.share(dados); st.textContent = 'Compartilhado (o aparelho informou sucesso).'; }
+    catch (e) { st.textContent = e.name === 'AbortError' ? 'Você cancelou a lista de compartilhamento.' : `Erro: ${e.name}: ${e.message}`; }
+  }
+
+  function diagnostico() {
+    const ok = !!navigator.share, arq = (() => { try { return !!(navigator.canShare && navigator.canShare({ files: [new File(['x'], 'a.jpg', { type: 'image/jpeg' })] })); } catch (e) { return false; } })();
+    $('ts-diag').textContent = [`navigator.share: ${ok ? 'sim' : 'não'}`, `compartilha arquivo de imagem: ${arq ? 'sim' : 'não'}`, `tela: ${innerWidth}×${innerHeight}`, `navegador: ${navigator.userAgent}`].join('\n');
+  }
+  $('ts-jig').addEventListener('change', gerar); $('ts-botao').addEventListener('click', compartilhar);
+  diagnostico(); gerar();
+</script>
+
+<style>
+  .ts{padding:28px 0 60px;max-width:560px}
+  .ts h1{font-size:28px;margin:0 0 12px}
+  .ts-aviso{background:var(--shu-soft);border:1px solid var(--shu);border-radius:12px;padding:12px 14px;margin:0 0 18px}
+  .ts-campo{display:block;margin:0 0 14px;font-weight:600}
+  .ts-campo select{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;border:1px solid var(--line);border-radius:10px;background:#fff}
+  .ts-check{font-weight:400;display:flex;gap:8px;align-items:flex-start}
+  .ts-status{min-height:1.4em;font-weight:600;color:var(--indigo)}
+  .ts-fig{margin:18px 0}
+  .ts-fig img{display:block;width:270px;max-width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#0f1f3d}
+  .ts-fig figcaption{color:var(--muted);font-size:13px;margin-top:6px}
+  .ts-diag pre{white-space:pre-wrap;word-break:break-word;font-size:12px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}
+</style>

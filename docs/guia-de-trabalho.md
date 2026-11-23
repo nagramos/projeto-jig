@@ -2,7 +2,7 @@
 
 Atualizado em 23/11/2026. Serve para qualquer sessão retomar o trabalho **na ordem**, gastando pouco: uma marca por vez, um PR por marca, sem rediscutir o que já foi decidido.
 
-Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral · 4. Projeto vertical · 5. SEO das marcas · 6. Search Console · 7. Domínios · 8. Como acompanhar e registro.
+Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e o modo economia) · 4. Projeto vertical · 5. SEO das marcas · 6. Search Console · 7. Domínios · 8. Como acompanhar e registro.
 
 ## 1. Regras permanentes
 - Responder em português. O dono aprova cada merge dizendo "merge"; "merge e siga" autoriza continuar; só "siga" é continuar sem merge.
@@ -21,33 +21,45 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral · 4. Projeto vertical · 
 - Varrer de novo o site oficial de cada marca do projeto para conferir se **todos** os modelos (inclusive descontinuados) estão no catálogo.
 - **Vídeos nas fichas verticais:** entram os vídeos **do produto** em qualquer situação de uso, inclusive de barco com slow pitch. A restrição de tirar vídeos de barco vale **só** para a página Aulas em vídeo (`/aprenda/`), não para as fichas.
 
-## 3. Fila geral, em ordem
+## 3. Fila geral, em ordem (reordenada em 23/11/2026 com os dados do Search Console)
+
+**Prioridade atual: o público estrangeiro.** O Search Console (17 a 21/11, 5 dias) mostrou: 29 cliques, 806 impressões, CTR de 3,6%, posição média 9,2, 349 páginas e 124 consultas. O Google mostra sobretudo as páginas **em inglês** (8 das 10 mais vistas são `/en/`), de modelos de marcas pouco conhecidas; a ficha Little Jack Exalis-01 trouxe 15 dos 29 cliques. Os cliques vêm da Europa (Itália, Espanha, Alemanha, Bulgária, França, Grécia). O Brasil tem mais impressões (79), mas só 1 clique. Consultas típicas: "exalis-01", "little jack exalis", "bony hart", "hayabusa jack eye finder", "bozles tg", "bluing hearts"; marcas com impressão e sem clique: "catup" (48), "neap tackle" (25), "jlc lures" (10). As 5 fichas mais vistas **não têm descrição em inglês**; no catálogo, 1.110 de 1.676 fichas estão sem.
 
 **0. Ações do dono (sem custo de crédito)**
-- Search Console: solicitar indexação (lista na seção 6), reenviar `sitemap.xml` e mandar o print de Desempenho.
-- Mandar transcrição ou capítulos dos 8 vídeos longos das Aulas (tempos de início).
+- Abrir `http://jigpedia.com` no navegador e ver se vai sozinho para `https://` (o Google listou 2 endereços `http://`). Se não for, é um ajuste no Cloudflare ("Sempre usar HTTPS").
+- Search Console → Indexação → Páginas: o relatório estava "em processamento" em 23/11; mandar o print a partir de 24/11.
+- Repetir os prints de Desempenho (3 meses: Páginas, Consultas e Países) por volta de **14/12**, para comparar com o ponto de partida acima.
+- Rodar no ChatGPT os kits de tradução quando estiverem prontos e devolver o JSON.
+- Mandar os tempos de início dos 8 vídeos longos das Aulas.
 
-**1. Projeto vertical** (seção 4): base técnica e depois as 12 marcas na ordem da tabela. Todos os sites estão acessíveis.
+**1. URGENTE: inglês e apelo das páginas que o Google já mostra**
+1. **Descrição em inglês** nas fichas das marcas que já aparecem (cerca de 126): Jackall 29, Hayabusa 18, Maria 15, Bozles 14, Little Jack 13, BlueBlue 12, Hart 11, Fujin 6, Vega Fishing 4, JLC Lures 4. Ordem: primeiro os modelos já vistos no Google (Little Jack, Hart, Fujin, Vega, JLC), depois Maria, BlueBlue, Hayabusa, Bozles e Jackall. **Como:** kit GPT `TR-EN` (um prompt por marca, com o texto em português e o original em japonês lado a lado; o ChatGPT devolve um JSON; a sessão do Claude só valida e importa). Não é preciso traduzir no Claude.
+2. **Títulos e descrições em português** das páginas de jig e de marca (Brasil: 79 impressões, 1 clique): propor 2 ou 3 variações mais atraentes, publicar uma e medir em 3 semanas.
+3. **Marcas com impressão e nenhum clique:** completar o catálogo da Neap Tackle (1 jig) e da JLC (4 jigs) a partir do site oficial; pesquisar "Catup" (não está no catálogo) e decidir se entra.
+4. **Editorial em inglês** das marcas que aparecem sem tratamento (Maria, Jackall, BlueBlue), depois do item 1.
 
-**2. Editorial (SEO-02) das marcas grandes fora do projeto vertical** (seção 5)
-1. Jackall: descrições EN feitas em 23/11/2026 (faltam só as 2 do Bambluz, sem texto de origem); depois editorial.
-2. Jackson: só meta, história, linha do tempo e perguntas.
-3. Megabass.
-4. Hayabusa: antes, traduzir as 13 descrições PT e as 18 EN.
-5. Maria e BlueBlue: antes, traduzir as descrições (Maria 1/15, BlueBlue 0/12). Breaden tem só 2 jigs: editorial mínimo.
-6. **NS Iscas (marca brasileira, 37 jigs, só 9 com descrição)**: completar as descrições PT/EN e depois o editorial. Atenção especial por ser do público nacional.
+**2. Projeto vertical** (seção 4). Reforçado pelo Search Console: Bozles e Sea Falcon já aparecem nas consultas.
 
-**3. Vídeos por marca**
+**3. Editorial (SEO-02) das demais marcas grandes** (seção 5), sem cards de família: Jackson, Megabass, Hayabusa (depois do inglês), Breaden e NS Iscas (marca brasileira, 37 jigs, só 9 com descrição).
+
+**4. Vídeos por marca**
 1. Daiwa: 51 de 70 fichas sem vídeo; incluir Jigpara Vertical TG, ENDer TG e Ika-Jig.
 2. Jackall (26 sem vídeo) e Major Craft (20 sem vídeo).
 3. Marcas do projeto vertical, à medida que forem concluídas (decisão da seção 2).
 
-**4. Qualidade dos dados**
+**5. Qualidade dos dados**
 - Comprimentos (só 44% das fichas têm).
 - Conferir: Daiwa Saltiga Blade Jig SS e Partir Jig Long (o comprimento parece estar em cm); preço do Casting Nitro 20 g.
 - Resumos das notícias.
 
-**5. Depois dos dados do Search Console**: páginas individuais de vídeo (piloto com VideoObject), só com medição real.
+**6. Depois dos dados do Search Console (por volta de 14/12):** páginas individuais de vídeo (piloto com VideoObject), só com medição real; avaliar versões em outros idiomas se a Europa continuar a dominar.
+
+### Modo economia de créditos (até a renovação)
+- **Uma sessão nova para cada bloco de trabalho.** Esta conversa ficou longa, e cada resposta relê tudo; uma sessão nova começa lendo este guia, que é curto.
+- **Texto em massa (tradução, editorial) vai para o ChatGPT com um kit**; a sessão do Claude só valida o JSON e importa.
+- **Sem prints, capturas e prévias** quando não forem decisivas; um PR por marca; nenhuma decisão reaberta.
+- **Esforço baixo** nas tarefas mecânicas (importar, validar, conferir); médio só para design e análise.
+- Antes de gastar crédito, peça o painel: "status do projeto" (`node ferramentas/progresso-projeto.js`).
 
 ## 4. Projeto "vertical" (12 marcas)
 
@@ -178,6 +190,7 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 23/11/2026: Search Console lido pela primeira vez (ponto de partida). Prioridade passa a ser o público estrangeiro: descrições em inglês das marcas que já aparecem no Google (cerca de 126 fichas, via kit GPT) e títulos em português; projeto vertical logo depois. Guia ganhou o modo economia de créditos.
 - 23/11/2026: Jackall, 27 descrições em inglês traduzidas do japonês oficial (ou do resumo PT quando a página não tem texto). Faltam as 2 do Bambluz (Jig Long Blade e TG SLJ), sem texto de origem. Os resumos PT de várias fichas Bigbacker continuam curtos (não são tradução completa).
 - 23/11/2026: botão Compartilhar da ficha do jig passa a entregar, no celular, um cartão em imagem (formato de Stories, com o nome Jigpedia, o jig, amostras de cor e `jigpedia.com`); nos aparelhos sem suporte, continua o link. Testado no Instagram (oferece Stories). Ícone pequeno (favicon) trocado pelo desenho do jig.
 - 23/11/2026: descrições PT/EN de Deep Liner, CB ONE, Megabass e Seafloor Control concluídas (PRs 251 a 254); anotações internas de "decisão do dono" removidas do site (PRs 255 e 256). Guia criado (PR 257). Painel de andamento criado e guia reorganizado com a parte de SEO e o Search Console. Domínios todos liberados. Base técnica da categoria vertical pronta para aprovação. **Próximo passo:** Seafloor Control (conferir TG, Nova FFFF e MUU110, comprimentos e marcar os modelos que o fabricante classifica como vertical).

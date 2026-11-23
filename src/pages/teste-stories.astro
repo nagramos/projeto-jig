@@ -6,7 +6,7 @@ import { jigs, fabricante, urlJig, pesos, faixaPesos } from '../lib/dados.js';
 const ESCOLHAS = ['major-craft/jigpara-short', 'deepliner/spy', 'seafloor-control/abyss', 'palms/bitarts-miniature-dax', 'jackson/metal-effect-stay-fall'];
 const amostras = ESCOLHAS.map(id => jigs.find(j => `${j.manufacturer}/${j.slug}` === id)).filter(j => j?.images?.main).map(j => ({
   id: `${j.manufacturer}/${j.slug}`, nome: j.name, marca: fabricante(j.manufacturer)?.name || '', img: j.images.main,
-  pesos: faixaPesos(pesos(j)), cores: j.colors?.length || 0, url: 'https://jigpedia.com' + urlJig(j),
+  pesos: faixaPesos(pesos(j)), lista: pesos(j), cores: j.colors?.length || 0, url: 'https://jigpedia.com' + urlJig(j),
 }));
 ---
 <Base title="Teste: compartilhar imagem (Stories)" description="Página de teste interna." noindex={true} cabecalhoMinimo={true} rodapeMinimo={true}>
@@ -16,6 +16,9 @@ const amostras = ESCOLHAS.map(id => jigs.find(j => `${j.manufacturer}/${j.slug}`
 
     <label class="ts-campo">Jig de exemplo
       <select id="ts-jig">{amostras.map(a => <option value={a.id}>{a.marca} {a.nome}</option>)}</select>
+    </label>
+    <label class="ts-campo">Layout do cartão
+      <select id="ts-layout"><option value="A">A · Pergunta: "Que jig é esse?"</option><option value="B">B · Ficha: "Todo jig do mundo num só lugar."</option><option value="C">C · Peso: "Qual peso você usa?"</option></select>
     </label>
     <label class="ts-campo ts-check"><input type="checkbox" id="ts-link" checked> Incluir o link na legenda (WhatsApp usa; o Instagram costuma ignorar)</label>
 
@@ -38,49 +41,69 @@ const amostras = ESCOLHAS.map(id => jigs.find(j => `${j.manufacturer}/${j.slug}`
   function retRedondo(c, x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
   function quebra(c, texto, larg, max) { const pal = texto.split(' '); const linhas = []; let l = ''; for (const p of pal) { const t = l ? l + ' ' + p : p; if (c.measureText(t).width > larg && l) { linhas.push(l); l = p; } else l = t; } if (l) linhas.push(l); return linhas.slice(0, max); }
 
-  // papel washi: creme com fibras e pontinhos (sorteio com semente fixa, para a imagem sair igual toda vez)
+  // papel branco com fibras bem leves (sorteio com semente fixa: a imagem sai igual toda vez)
   function sorteio(seed) { return () => { seed |= 0; seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
   function papel(c) {
-    c.fillStyle = '#f3ead6'; c.fillRect(0, 0, L, A);
-    const v = c.createRadialGradient(L / 2, A / 2, 300, L / 2, A / 2, 1250); v.addColorStop(0, 'rgba(255,250,235,0)'); v.addColorStop(1, 'rgba(190,160,110,.28)'); c.fillStyle = v; c.fillRect(0, 0, L, A);
-    const r = sorteio(7);
-    for (let i = 0; i < 16000; i++) { c.fillStyle = `rgba(120,90,50,${0.04 + r() * 0.08})`; const t = 1 + r() * 1.8; c.fillRect(r() * L, r() * A, t, t); }
+    c.fillStyle = '#fdfcf8'; c.fillRect(0, 0, L, A);
+    const r = sorteio(11);
+    for (let i = 0; i < 9000; i++) { c.fillStyle = `rgba(110,90,60,${0.025 + r() * 0.05})`; const t = 1 + r() * 1.6; c.fillRect(r() * L, r() * A, t, t); }
     c.lineWidth = 1;
-    for (let i = 0; i < 1100; i++) { const x = r() * L, y = r() * A, a = r() * Math.PI, n = 14 + r() * 46; c.strokeStyle = r() < .5 ? 'rgba(255,255,255,.28)' : 'rgba(130,100,60,.07)'; c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.cos(a) * n, y + Math.sin(a) * n); c.stroke(); }
+    for (let i = 0; i < 700; i++) { const x = r() * L, y = r() * A, a = r() * Math.PI, n = 14 + r() * 44; c.strokeStyle = r() < .5 ? 'rgba(120,100,70,.05)' : 'rgba(150,130,100,.035)'; c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.cos(a) * n, y + Math.sin(a) * n); c.stroke(); }
   }
-  // moldura de estampa (dois filetes, como nas gravuras)
-  function moldura(c) { c.strokeStyle = '#0f1f3d'; c.lineWidth = 7; c.strokeRect(34, 34, L - 68, A - 68); c.lineWidth = 2; c.strokeRect(52, 52, L - 104, A - 104); }
+  const IND = '#0f1f3d', VERM = '#d4432a', SERIF = '"Noto Serif JP", "Noto Serif CJK JP", serif', SANS = '"Noto Sans JP", system-ui, sans-serif';
+  function nome(c) { // Jigpedia grande (abaixo da barra do Story): "Jig" vermelhão e "pedia" índigo
+    c.font = `700 205px ${SERIF}`; c.textBaseline = 'alphabetic'; c.textAlign = 'left';
+    const w1 = c.measureText('Jig').width, w2 = c.measureText('pedia').width, x = (L - w1 - w2) / 2;
+    c.fillStyle = VERM; c.fillText('Jig', x, 468); c.fillStyle = IND; c.fillText('pedia', x + w1, 468);
+    c.font = `500 52px ${SANS}`; c.textAlign = 'center'; c.fillStyle = '#3c4a66'; c.fillText('jigs para curiosos', L / 2, 592);
+  }
+  function ondasPe(c, img) { const sx = 1040, sw = 840, sh = img.height, dh = Math.round(L * sh / sw); c.drawImage(img, sx, 0, sw, sh, 0, A - dh, L, dh); }
+  function foto(c, f, x, y, w, h, pad) { const k = Math.min((w - pad * 2) / f.width, (h - pad * 2) / f.height); const iw = f.width * k, ih = f.height * k; c.drawImage(f, x + (w - iw) / 2, y + (h - ih) / 2, iw, ih); }
+  function cartao(c, x, y, w, h, raio) { c.save(); c.shadowColor = 'rgba(40,30,10,.22)'; c.shadowBlur = 30; c.shadowOffsetY = 12; c.fillStyle = '#fff'; retRedondo(c, x, y, w, h, raio); c.fill(); c.restore(); c.strokeStyle = IND; c.lineWidth = 4; retRedondo(c, x, y, w, h, raio); c.stroke(); }
+  // a chamada reduz o tamanho sozinha até caber na largura (nunca é cortada na borda)
+  function chamada(c, linhas, x, y, tam, alinha, larg = 880) { do { c.font = `700 ${tam}px ${SERIF}`; if (Math.max(...linhas.map(t => c.measureText(t).width)) <= larg) break; tam -= 2; } while (tam > 40); c.fillStyle = IND; c.textAlign = alinha; c.textBaseline = 'alphabetic'; linhas.forEach((t, i) => c.fillText(t, x, y + i * tam * 1.1)); }
+  function linhaSerif(c, t, y, tam) { c.font = `700 ${tam}px ${SERIF}`; c.fillStyle = IND; c.textAlign = 'center'; c.fillText(t, L / 2, y); }
+  function dados(a) { return [a.marca, a.pesos, a.cores ? `${a.cores} cores` : ''].filter(Boolean).join(', '); }
+
+  const umaLinha = (c, t, larg, fonte) => { c.font = fonte; return quebra(c, t, larg, 1)[0]; }
+  // A: a pergunta gigante e a foto levemente inclinada, como foto colada
+  function layoutA(c, a, f) {
+    chamada(c, ['Que jig é esse?'], 110, 730, 118, 'left');
+    c.save(); c.translate(L / 2, 1120); c.rotate(-0.032); cartao(c, -430, -290, 860, 580, 20); foto(c, f, -430, -290, 860, 580, 46); c.restore();
+    linhaSerif(c, umaLinha(c, a.nome, 900, `700 74px ${SERIF}`), 1488, 74);
+    c.font = `500 42px ${SANS}`; c.fillStyle = '#3c4a66'; c.textAlign = 'center'; c.fillText(dados(a), L / 2, 1552);
+    c.font = `700 50px ${SANS}`; c.fillStyle = IND; c.fillText('Descubra tudo em jigpedia.com', L / 2, 1626);
+  }
+  // B: a foto presa a uma etiqueta de museu
+  function layoutB(c, a, f) {
+    chamada(c, ['Todo jig do mundo', 'num só lugar.'], L / 2, 690, 92, 'center', 940);
+    cartao(c, 110, 868, 860, 650, 20); foto(c, f, 110, 868, 860, 430, 36);
+    c.strokeStyle = IND; c.lineWidth = 3; c.beginPath(); c.moveTo(110, 1298); c.lineTo(970, 1298); c.stroke();
+    c.textAlign = 'left'; c.fillStyle = IND; c.font = `700 62px ${SERIF}`; c.fillText(umaLinha(c, a.nome, 780, `700 62px ${SERIF}`), 150, 1380);
+    c.font = `500 40px ${SANS}`; c.fillStyle = '#3c4a66'; c.fillText(dados(a), 150, 1446);
+    c.textAlign = 'center'; c.font = `700 52px ${SANS}`; c.fillStyle = IND; c.fillText('jigpedia.com', L / 2, 1604);
+  }
+  // C: os pesos do jig em fileira, como uma régua
+  function layoutC(c, a, f) {
+    chamada(c, ['Qual peso você usa?'], 110, 730, 100, 'left');
+    cartao(c, 110, 810, 860, 430, 20); foto(c, f, 110, 810, 860, 430, 40);
+    const ps = a.lista || [];
+    if (ps.length >= 2 && ps.length <= 6) {
+      const gap = 16, larg = Math.min(150, (860 - gap * (ps.length - 1)) / ps.length), tot = ps.length * larg + gap * (ps.length - 1); let x = (L - tot) / 2;
+      ps.forEach(pp => { c.fillStyle = '#fff'; c.strokeStyle = IND; c.lineWidth = 4; retRedondo(c, x, 1280, larg, 116, 18); c.fill(); c.stroke(); c.fillStyle = IND; c.textAlign = 'center'; c.font = `700 56px ${SERIF}`; c.fillText(String(pp).replace('.', ','), x + larg / 2, 1349); c.font = `500 28px ${SANS}`; c.fillText('gramas', x + larg / 2, 1382); x += larg + gap; });
+    } else { c.textAlign = 'center'; c.fillStyle = IND; c.font = `700 80px ${SERIF}`; c.fillText(a.pesos || '', L / 2, 1360); }
+    linhaSerif(c, umaLinha(c, a.nome, 900, `700 58px ${SERIF}`), 1488, 58);
+    c.font = `500 40px ${SANS}`; c.fillStyle = '#3c4a66'; c.textAlign = 'center'; c.fillText(a.marca, L / 2, 1544);
+    c.font = `700 46px ${SANS}`; c.fillStyle = IND; c.fillText('Veja pesos e cores em jigpedia.com', L / 2, 1620);
+  }
 
   async function montar(a) {
-    const [foto, ondasImg, icone] = await Promise.all([carrega(a.img), carrega('/images/ondas-rodape.webp'), carrega('/images/jig-icone.png')]);
-    try { await document.fonts.load('700 60px "Noto Sans JP"'); } catch (e) {}
+    const [f, ondasImg] = await Promise.all([carrega(a.img), carrega('/images/ondas-rodape.webp')]);
+    try { await Promise.all([document.fonts.load(`700 100px "Noto Serif JP"`), document.fonts.load(`500 40px "Noto Sans JP"`), document.fonts.load(`700 40px "Noto Sans JP"`)]); } catch (e) {}
     const cv = document.createElement('canvas'); cv.width = L; cv.height = A; const c = cv.getContext('2d');
-    papel(c);
-    // sol vermelho atrás, como nas gravuras (cor da marca)
-    c.fillStyle = 'rgba(212,67,42,.92)'; c.beginPath(); c.arc(870, 322, 108, 0, Math.PI * 2); c.fill();
-    const fam = '"Noto Sans JP", system-ui, sans-serif';
-    // topo: ícone do jig + nome (fora da faixa que o Instagram cobre)
-    c.drawImage(icone, 130, 262, 132, 132);
-    c.fillStyle = '#0f1f3d'; c.font = `700 92px ${fam}`; c.textBaseline = 'middle'; c.textAlign = 'left'; c.fillText('Jigpedia', 286, 332);
-    // cartão com a foto, com filete de estampa
-    const cx = 110, cy = 460, cw = 860, ch = 720;
-    c.save(); c.shadowColor = 'rgba(40,30,10,.28)'; c.shadowBlur = 34; c.shadowOffsetY = 12; c.fillStyle = '#fff'; retRedondo(c, cx, cy, cw, ch, 22); c.fill(); c.restore();
-    c.strokeStyle = '#0f1f3d'; c.lineWidth = 4; retRedondo(c, cx, cy, cw, ch, 22); c.stroke();
-    const pad = 54, mw = cw - pad * 2, mh = ch - pad * 2, k = Math.min(mw / foto.width, mh / foto.height);
-    const w = foto.width * k, h = foto.height * k; c.drawImage(foto, cx + (cw - w) / 2, cy + (ch - h) / 2, w, h);
-    // textos
-    c.textAlign = 'center'; c.textBaseline = 'alphabetic';
-    c.fillStyle = '#6a5d46'; c.font = `500 38px ${fam}`; c.fillText(a.marca.toUpperCase().split('').join('\u200A'), L / 2, 1262);
-    c.fillStyle = '#0f1f3d'; c.font = `700 80px ${fam}`; const linhas = quebra(c, a.nome, 900, 2); linhas.forEach((t, i) => c.fillText(t, L / 2, 1352 + i * 90));
-    const base = 1352 + (linhas.length - 1) * 90;
-    c.fillStyle = '#3c4a66'; c.font = `500 46px ${fam}`; c.fillText([a.pesos, a.cores ? `${a.cores} cores` : ''].filter(Boolean).join('  ·  '), L / 2, base + 78);
-    // endereço
-    c.fillStyle = '#d4432a'; retRedondo(c, 270, base + 126, 540, 92, 46); c.fill();
-    c.fillStyle = '#fff'; c.font = `700 50px ${fam}`; c.textBaseline = 'middle'; c.fillText('jigpedia.com', L / 2, base + 174);
-    // ondas azuis (arte do site) no pé da imagem: o trecho com o peixe e o jig
-    moldura(c);
-    const sx = 1040, sw = 840, sh = ondasImg.height, dh = Math.round(L * sh / sw);
-    c.drawImage(ondasImg, sx, 0, sw, sh, 0, A - dh, L, dh); // por cima da moldura, como nas estampas
+    papel(c); nome(c);
+    c.save(); c.translate(0, 26); ({ A: layoutA, B: layoutB, C: layoutC }[$('ts-layout').value] || layoutA)(c, a, f); c.restore();
+    ondasPe(c, ondasImg);
     return await new Promise(ok => cv.toBlob(ok, 'image/jpeg', 0.9));
   }
 
@@ -112,7 +135,7 @@ const amostras = ESCOLHAS.map(id => jigs.find(j => `${j.manufacturer}/${j.slug}`
     const ok = !!navigator.share, arq = (() => { try { return !!(navigator.canShare && navigator.canShare({ files: [new File(['x'], 'a.jpg', { type: 'image/jpeg' })] })); } catch (e) { return false; } })();
     $('ts-diag').textContent = [`navigator.share: ${ok ? 'sim' : 'não'}`, `compartilha arquivo de imagem: ${arq ? 'sim' : 'não'}`, `tela: ${innerWidth}×${innerHeight}`, `navegador: ${navigator.userAgent}`].join('\n');
   }
-  $('ts-jig').addEventListener('change', gerar); $('ts-botao').addEventListener('click', compartilhar);
+  $('ts-jig').addEventListener('change', gerar); $('ts-layout').addEventListener('change', gerar); $('ts-botao').addEventListener('click', compartilhar);
   diagnostico(); gerar();
 </script>
 

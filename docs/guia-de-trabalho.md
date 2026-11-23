@@ -32,7 +32,6 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e 
 - Repetir os prints de Desempenho (3 meses: Páginas, Consultas e Países) por volta de **14/12**, para comparar com o ponto de partida acima.
 - Rodar no ChatGPT os kits de tradução quando estiverem prontos e devolver o JSON.
 - Mandar os tempos de início dos 8 vídeos longos das Aulas.
-- Rodar o prompt da Maria (`docs/prompts-gpt/MARIA-01.md`) no ChatGPT e devolver o JSON.
 - Search Console: print de Desempenho → Consultas com o filtro País: Brasil.
 - Quando for fazer a Neap e a JLC: liberar no ambiente `neaptackle.com`, `www.neaptackle.com`, `jlclures.com` e `www.jlclures.com`.
 
@@ -87,7 +86,7 @@ Cores oficiais: Real Jig e Real Slow Jig: Jampuga; Sepia; Caballa; Doncella; Cal
 
 **BlueBlue (12 fichas, inglês e português).** O retorno do ChatGPT está salvo em `docs/retornos-gpt/blueblue-2026-11-23.json` (12 fichas, com `descricao_pt`, `descricao_en`, fonte e a observação do FALLTEN Medium). Pesos e comprimentos do retorno **batem 100%** com o catálogo. **Cuidado:** o japonês que o ChatGPT devolveu era um resumo escrito por ele, não o texto oficial; foi deixado de fora do arquivo e **não deve ir para `description.ja`**. Como importar (sessão nova, depois da renovação): gravar só `description.pt` e `description.en`, deixar `ja` em branco, não mudar pesos nem comprimentos, e usar em `source.note`: "Resumo em português e inglês elaborado a partir da página oficial da BlueBlue (DATA); o texto original em japonês não foi transcrito." O site da BlueBlue estava em manutenção em 23/11 (503, até as 5h de 24/11 no Japão); com ele no ar, **amostrar 3 afirmações** contra a página oficial: o teste do SeaRide Long "na região da Península de Boso", a diferença de resistência entre os pesos do Metal Shalldus (8 e 15 g contra 25 e 35 g) e o "peso gravado no corpo" do FALLTEN.
 
-**Maria (15 fichas).** O prompt está em `docs/prompts-gpt/MARIA-01.md`, já com a regra "copie o japonês literalmente ou escreva 'texto original não obtido'". Falta o dono rodar no ChatGPT e devolver o JSON; a importação segue as regras do mesmo arquivo. A Maria tem links oficiais em só 3 das 15 fichas, por isso o prompt pede para o ChatGPT achar as páginas em `yamaria.co.jp`.
+**Maria (15 fichas): resultado do ChatGPT em 23/11 e plano revisado.** O ChatGPT achou texto em só 2 fichas (Mar Amigo II e Meta-Fla; este último a partir de um artigo de blog da equipe, não da ficha do produto) e escreveu "não verificado" nas demais, sem inventar. Ele disse "página não encontrada" para o Shore Tricker, embora o catálogo tenha o link oficial (o prompt não incluía os links que já tínhamos). **O site da Maria só tem páginas oficiais de produto para poucos modelos antigos.** Plano: (1) uma sessão lê **diretamente** as 3 páginas oficiais que abrem (`https://yamaria.co.jp/cms/special/maria/maramigo2/concept.html`, `.../meta_fla/body.html` e `.../shoretricker/index.html`; usar o endereço sem `www`) e faz a tradução fiel do japonês para PT e EN, com nota de fonte, num PR pequeno; (2) os outros 12 modelos ficam **sem descrição**, com o inglês automático de pesos, medidas e cores, porque não há texto oficial (a Slice devolve 403; blogs e relatos de usuários não servem); (3) prioridade baixa (a página da marca teve 6 impressões em 5 dias). O prompt `docs/prompts-gpt/MARIA-01.md` já foi rodado e não precisa ser repetido.
 
 **Títulos e descrições em português (resultado do ChatGPT, avaliado em 23/11).** Os modelos de texto do ChatGPT são **piores** que o que o site já tem: as descrições atuais dos jigs trazem pesos, medidas em mm, número de cores, códigos JAN e país; os modelos dele perdem isso e põem enchimento. Aproveitar só: (1) número de cores no título de jig e quantidade de modelos no título de marca, por exemplo "Jigpara Short Major Craft: pesos e 37 cores" e "HAYABUSA: 18 jigs e 117 cores", **mantendo "medidas" quando a ficha tem comprimento**; (2) corrigir as descrições de marca que terminam cortadas em "…" (ex.: Jackall, "ANCHOVYMETAL…"); (3) manter as regras que ele listou (sem superlativos, não prometer foto, vídeo ou medida que a página não tem, não repetir descrições, não usar linguagem de loja). **Antes de aplicar:** o dono manda o print de Desempenho → Consultas com o filtro **País: Brasil** (para ver o que os brasileiros de fato pesquisam). Um PR curto, depois da renovação; comparar o resultado em 3 semanas. Prioridade baixa.
 
@@ -213,6 +212,14 @@ https://jigpedia.com/videos/xesta/
 
 As demais páginas (33 marcas em `/videos/<marca>/`, as numeradas `/videos/pagina/2/` em diante e as versões `/en/…`) o Google descobre pelo sitemap: em **Sitemaps**, confirmar que `https://jigpedia.com/sitemap.xml` foi lido de novo. Quando surgir a página `/jigs/pesca-vertical/`, pedir a indexação dela e das páginas de cada marca que mudar.
 
+### Leitura do Search Console, Brasil (3 meses, tela de 23/11/2026)
+
+Números: 1 clique, 79 impressões, CTR 1,3%, posição média 17,6 (2ª página). As impressões começaram a subir em 17/11 (de quase 0 a 24 por dia em 21/11), coerente com site recém-indexado; volume ainda baixo demais para decidir ajustes finos.
+
+Páginas que apareceram (impressões): `/jigs/jigging-pro/tungsten-jig/` (4, consulta "jig tungsteno"), `/fabricantes/taira/` (3), `/fabricantes/dtd/` (3), `/jigs/little-jack/exalis-01/`, `/jigs/daiwa/samurai-jig-r-ss/`, `/fabricantes/magbite/`, `/fabricantes/xesta/`, `/en/fabricantes/adusta/`, `/jigs/viviendo-la-pesca/blade-jig/`, `/en/fabricantes/mangrove-studio/` (1 cada); 14 páginas no total.
+
+Conclusões: (1) o Brasil chega principalmente por **páginas de marca** (taira, dtd, magbite, xesta) e por fichas de marca+modelo; "taira marca", "marca taira" e "d t d" são buscas pela marca em si. (2) Por isso o **título e a descrição das páginas de marca em PT** (número de modelos, tipo de jig, onde comprar/como escolher) são o ajuste de maior retorno para o público brasileiro; já estava na lista de títulos em PT. (3) "jig tungsteno" leva a uma ficha da Jigging Pro: avaliar uma página/filtro por material (tungstênio) como oportunidade. (4) Repetir a leitura em ~14/12 antes de mexer em títulos.
+
 ## 7. Domínios (situação em 23/11/2026)
 
 Todos os domínios do projeto estão liberados e testados: `www.deepliner.com`, `www.e-natureboys.com`, `cb-one.co.jp`, `www.mcworks.jp`, `www.bozles.com`, `yamaria.co.jp`, `breaden.net`, `www.bluebluefishing.com`, `seafloor-control.com`, `beat-jig.com`, `shout-net.com`, `urocolure.com`, `xesta.jp`, `seafalcon.jp`, `www.tailwalk.jp`, `www.jackall.co.jp`, `jackson.jp`, `www.megabass.co.jp`, `www.hayabusa.co.jp`, `www.nsiscas.com.br` e `www.youtube.com`.
@@ -227,6 +234,8 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 23/11/2026: Search Console Brasil lido (1 clique, 79 impressões, posição 17,6; entrada principal por páginas de marca). Registrado na seção 6.
+- 23/11/2026: retorno do ChatGPT para a Maria avaliado: só 2 fichas com texto, nenhuma com japonês literal. Plano revisado (3 fichas por leitura direta, 12 sem texto oficial). O item 1 (inglês urgente) fica concluído, exceto essas 3 fichas da Maria.
 - 23/11/2026: retorno do ChatGPT para a BlueBlue guardado (12 fichas; japonês do retorno descartado por ser resumo), prompt da Maria guardado e avaliação dos títulos em português registrada. Pendências na seção 3.
 - 23/11/2026: resultado do ChatGPT sobre Catup, Neap Tackle e JLC guardado como pendência (seção 3). Decidido: incluir todos os pesos oficiais de Neap e JLC. Descoberta: o CATUP já é modelo da MC Works no catálogo.
 - 23/11/2026: Bozles, 14 descrições em PT e EN traduzidas do japonês oficial do catálogo, com nota de fonte. Nenhum jig marcado como vertical (a marcação continua no passo 5 da marca).

@@ -152,13 +152,21 @@
     "main": "/images/jigs/marushin/jikiden-jig-kaibu/001.webp",
     "gallery": [
       "/images/jigs/marushin/jikiden-jig-kaibu/g01.webp",
-      "/images/jigs/marushin/jikiden-jig-kaibu/g02.webp"
+      "/images/jigs/marushin/jikiden-jig-kaibu/g02.webp",
+      "/images/jigs/marushin/jikiden-jig-kaibu/pkg-catalogo.webp",
+      "/images/jigs/marushin/jikiden-jig-kaibu/pkg-foto-002.webp",
+      "/images/jigs/marushin/jikiden-jig-kaibu/pkg-foto-003.webp",
+      "/images/jigs/marushin/jikiden-jig-kaibu/pkg-foto-004.webp",
+      "/images/jigs/marushin/jikiden-jig-kaibu/pkg-foto-005.webp",
+      "/images/jigs/marushin/jikiden-jig-kaibu/pkg-foto-006.webp"
     ]
   },
   "videos": [],
   "links": {
     "manufacturer": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/10229/",
-    "additional": [],
+    "additional": [
+      "https://www.mr-dragon.jp/cms/wp-content/uploads/marushin2025catalog.pdf#page=8"
+    ],
     "whereToBuy": []
   },
   "howToFish": {
@@ -170,6 +178,120 @@
     "reader": "novos/marushin",
     "url": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/10229/",
     "fetchedAt": "2026-11-08",
-    "reviewedAt": null
-  }
+    "reviewedAt": null,
+    "note": "Pesos, comprimentos e códigos JAN transcritos de fontes oficiais da Marushin (ficha oficial); fotos do site/catálogo oficial com a fonte registrada em imageCredits. Importado de pacote preparado em ChatGPT em 2026-11-23; conferência por amostragem pendente."
+  },
+  "imageCredits": {
+    "/images/jigs/marushin/jikiden-jig-kaibu/pkg-foto-001.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/10229/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/10229/dfd3fdc8f8fa5318403571895fda7d80.jpg"
+    },
+    "/images/jigs/marushin/jikiden-jig-kaibu/pkg-catalogo.webp": {
+      "tipo": "prancha de catálogo com tabela",
+      "fonte": "https://www.mr-dragon.jp/cms/wp-content/uploads/marushin2025catalog.pdf#page=8"
+    },
+    "/images/jigs/marushin/jikiden-jig-kaibu/pkg-foto-002.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/10229/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/10229/361a3270d4b0a9dab5eb8dd67683254e.jpg"
+    },
+    "/images/jigs/marushin/jikiden-jig-kaibu/pkg-foto-003.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/10229/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/10229/7c118d5ced14cbc41225685839c1ff9b.jpg"
+    },
+    "/images/jigs/marushin/jikiden-jig-kaibu/pkg-foto-004.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/10229/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/10229/c88fa3d5214f25f8559120e7a51547a8.jpg"
+    },
+    "/images/jigs/marushin/jikiden-jig-kaibu/pkg-foto-005.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/10229/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/10229/be90933ad3d6ae6e9793f18c87379375.png"
+    },
+    "/images/jigs/marushin/jikiden-jig-kaibu/pkg-foto-006.webp": {
+      "tipo": "galeria oficial",
+      "fonte": "https://www.mr-dragon.jp/products/sea-fishing/fishing-lure/10229/",
+      "urlImagem": "https://www.mr-dragon.jp/cms/wp-content/uploads/10229/ef9abf0b7b6d2e6121bfb8859123e27f.png"
+    }
+  },
+  "janRotulos": [
+    {
+      "jan": "4535090167648",
+      "rotuloJa": "直伝ジグ海舞 ブルー",
+      "weightG": 20
+    },
+    {
+      "jan": "4535090167655",
+      "rotuloJa": "直伝ジグ海舞 ブルー",
+      "weightG": 30
+    },
+    {
+      "jan": "4535090167662",
+      "rotuloJa": "直伝ジグ海舞 ブルー",
+      "weightG": 40
+    },
+    {
+      "jan": "4535090167679",
+      "rotuloJa": "直伝ジグ海舞 ブルーピンク",
+      "weightG": 20
+    },
+    {
+      "jan": "4535090167686",
+      "rotuloJa": "直伝ジグ海舞 ブルーピンク",
+      "weightG": 30
+    },
+    {
+      "jan": "4535090167693",
+      "rotuloJa": "直伝ジグ海舞 ブルーピンク",
+      "weightG": 40
+    },
+    {
+      "jan": "4535090167709",
+      "rotuloJa": "直伝ジグ海舞 ゼブラグロー",
+      "weightG": 20
+    },
+    {
+      "jan": "4535090167716",
+      "rotuloJa": "直伝ジグ海舞 ゼブラグロー",
+      "weightG": 30
+    },
+    {
+      "jan": "4535090167723",
+      "rotuloJa": "直伝ジグ海舞 ゼブラグロー",
+      "weightG": 40
+    },
+    {
+      "jan": "4535090167730",
+      "rotuloJa": "直伝ジグ海舞 レッドゴールド",
+      "weightG": 20
+    },
+    {
+      "jan": "4535090167747",
+      "rotuloJa": "直伝ジグ海舞 レッドゴールド",
+      "weightG": 30
+    },
+    {
+      "jan": "4535090167754",
+      "rotuloJa": "直伝ジグ海舞 レッドゴールド",
+      "weightG": 40
+    },
+    {
+      "jan": "4535090167761",
+      "rotuloJa": "直伝ジグ海舞 キャンディー",
+      "weightG": 20
+    },
+    {
+      "jan": "4535090167778",
+      "rotuloJa": "直伝ジグ海舞 キャンディー",
+      "weightG": 30
+    },
+    {
+      "jan": "4535090167785",
+      "rotuloJa": "直伝ジグ海舞 キャンディー",
+      "weightG": 40
+    }
+  ]
 }

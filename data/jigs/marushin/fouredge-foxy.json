@@ -1,0 +1,79 @@
+{
+  "id": "marushin/fouredge-foxy",
+  "slug": "fouredge-foxy",
+  "manufacturer": "marushin",
+  "name": "FourEdge Foxy",
+  "nameJa": "フォーエッジ フォクシー",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 15,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 20,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [],
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/marushin/fouredge-foxy/catalogo.webp",
+    "gallery": [
+      "/images/jigs/marushin/fouredge-foxy/detalhe-cor.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.mr-dragon.jp/cms/wp-content/uploads/marushin2026catalog.pdf",
+    "additional": [
+      "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=13"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": true,
+  "addedAt": "2026-11-23",
+  "source": {
+    "reader": "importacao/marushin-pacote-gpt",
+    "url": "https://www.mr-dragon.jp/cms/wp-content/uploads/marushin2026catalog.pdf",
+    "fetchedAt": "2026-11-23",
+    "reviewedAt": null,
+    "note": "Pesos, comprimentos e códigos JAN transcritos de fontes oficiais da Marushin (catálogo oficial); fotos do site/catálogo oficial com a fonte registrada em imageCredits. Importado de pacote preparado em ChatGPT em 2026-11-23; conferência por amostragem pendente. Situação informada: produção encerrada, estoque remanescente (catálogo 2026)."
+  },
+  "imageCredits": {
+    "/images/jigs/marushin/fouredge-foxy/catalogo.webp": {
+      "tipo": "prancha de catálogo com tabela",
+      "fonte": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=13"
+    },
+    "/images/jigs/marushin/fouredge-foxy/detalhe-cor.webp": {
+      "tipo": "detalhe do corpo, recorte do catálogo",
+      "fonte": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=13"
+    }
+  }
+}

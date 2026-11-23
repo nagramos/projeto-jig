@@ -1,0 +1,115 @@
+{
+  "id": "marushin/pentatonic",
+  "slug": "pentatonic",
+  "manufacturer": "marushin",
+  "name": "PENTATONIC",
+  "nameJa": "ペンタトニック",
+  "series": null,
+  "category": "metal-jig",
+  "status": "extracted",
+  "sizes": [
+    {
+      "weightG": 20,
+      "lengthMm": 55,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 30,
+      "lengthMm": 63,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 40,
+      "lengthMm": 70,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 60,
+      "lengthMm": 80,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": 90,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 95,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 130,
+      "lengthMm": 105,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 160,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 120,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 230,
+      "lengthMm": 125,
+      "widthMm": null,
+      "priceJpy": null
+    }
+  ],
+  "variants": [],
+  "colors": [],
+  "features": [],
+  "description": {
+    "ja": "",
+    "pt": ""
+  },
+  "images": {
+    "main": "/images/jigs/marushin/pentatonic/catalogo.webp",
+    "gallery": [
+      "/images/jigs/marushin/pentatonic/detalhe-cor.webp"
+    ]
+  },
+  "videos": [],
+  "links": {
+    "manufacturer": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf",
+    "additional": [
+      "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=17"
+    ],
+    "whereToBuy": []
+  },
+  "howToFish": {
+    "pt": ""
+  },
+  "discontinued": false,
+  "addedAt": "2026-11-23",
+  "source": {
+    "reader": "importacao/marushin-pacote-gpt",
+    "url": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf",
+    "fetchedAt": "2026-11-23",
+    "reviewedAt": null,
+    "note": "Pesos, comprimentos e códigos JAN transcritos de fontes oficiais da Marushin (catálogo oficial); fotos do site/catálogo oficial com a fonte registrada em imageCredits. Importado de pacote preparado em ChatGPT em 2026-11-23; conferência por amostragem pendente."
+  },
+  "imageCredits": {
+    "/images/jigs/marushin/pentatonic/catalogo.webp": {
+      "tipo": "prancha de catálogo com tabela",
+      "fonte": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=17"
+    },
+    "/images/jigs/marushin/pentatonic/detalhe-cor.webp": {
+      "tipo": "detalhe do corpo, recorte do catálogo",
+      "fonte": "https://www.mr-dragon.jp/cms/wp-content/uploads/catalog2023/catalog2023.pdf#page=17"
+    }
+  }
+}

@@ -26,14 +26,12 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e 
 
 **Prioridade atual: o público estrangeiro.** O Search Console (17 a 21/11, 5 dias) mostrou: 29 cliques, 806 impressões, CTR de 3,6%, posição média 9,2, 349 páginas e 124 consultas. O Google mostra sobretudo as páginas **em inglês** (8 das 10 mais vistas são `/en/`), de modelos de marcas pouco conhecidas; a ficha Little Jack Exalis-01 trouxe 15 dos 29 cliques. Os cliques vêm da Europa (Itália, Espanha, Alemanha, Bulgária, França, Grécia). O Brasil tem mais impressões (79), mas só 1 clique. Consultas típicas: "exalis-01", "little jack exalis", "bony hart", "hayabusa jack eye finder", "bozles tg", "bluing hearts"; marcas com impressão e sem clique: "catup" (48), "neap tackle" (25), "jlc lures" (10). As 5 fichas mais vistas **não têm descrição em inglês**; no catálogo, 1.110 de 1.676 fichas estão sem.
 
-**0. Ações do dono (sem custo de crédito)**
-- Abrir `http://jigpedia.com` no navegador e ver se vai sozinho para `https://` (o Google listou 2 endereços `http://`). Se não for, é um ajuste no Cloudflare ("Sempre usar HTTPS").
-- Search Console → Indexação → Páginas: o relatório estava "em processamento" em 23/11; mandar o print a partir de 24/11.
-- Repetir os prints de Desempenho (3 meses: Páginas, Consultas e Países) por volta de **14/12**, para comparar com o ponto de partida acima.
-- Rodar no ChatGPT os kits de tradução quando estiverem prontos e devolver o JSON.
-- Mandar os tempos de início dos 8 vídeos longos das Aulas.
-- Search Console: print de Desempenho → Consultas com o filtro País: Brasil.
-- Quando for fazer a Neap e a JLC: liberar no ambiente `neaptackle.com`, `www.neaptackle.com`, `jlclures.com` e `www.jlclures.com`.
+**0. Agenda do dono (sem custo de crédito), por data**
+- **Já feito:** `http://` leva para `https://` (confirmado em 23/11); print de Desempenho Brasil (Consultas e Páginas), recebido e lido em 23/11.
+- **24/11 (terça):** Search Console → Indexação → Páginas, print da tela (em 23/11 estava "em processamento"). Mostra quantas páginas estão indexadas e os motivos das não indexadas.
+- **25/11 (quarta, 21h): créditos renovam.** Abrir uma **sessão nova** do Claude e pedir para ler `docs/guia-de-trabalho.md` e seguir a fila. Nessa sessão, liberar os hosts `neaptackle.com`, `www.neaptackle.com`, `jlclures.com` e `www.jlclures.com` (para Neap/JLC) e pedir "merge" nos PRs.
+- **Por volta de 14/12:** repetir os prints de Desempenho com 3 meses (Páginas, Consultas e Países; e também Brasil, Consultas e Páginas), para comparar com 23/11. Só então decidir os títulos em PT e as páginas individuais de vídeo.
+- **Quando puder, sem data:** tempos de início dos 8 vídeos longos das Aulas (ids em "Pendências"); ChatGPT só se uma nova rodada for pedida (Maria não precisa).
 
 **1. URGENTE: inglês e apelo das páginas que o Google já mostra**
 1. **Descrição em inglês** nas fichas das marcas que já aparecem (cerca de 126): Jackall 29, Hayabusa 18, Maria 15, Bozles 14, Little Jack 13, BlueBlue 12, Hart 11, Fujin 6, Vega Fishing 4, JLC Lures 4. Ordem: primeiro os modelos já vistos no Google (Little Jack, Hart, Fujin, Vega, JLC), depois Maria, BlueBlue, Hayabusa, Bozles e Jackall. **Como:** kit GPT `TR-EN` (um prompt por marca, com o texto em português e o original em japonês lado a lado; o ChatGPT devolve um JSON; a sessão do Claude só valida e importa). Não é preciso traduzir no Claude.
@@ -234,6 +232,7 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 23/11/2026: agenda do dono reorganizada por data (24/11, 25/11, 14/12) na seção 3, item 0.
 - 23/11/2026: Search Console Brasil lido (1 clique, 79 impressões, posição 17,6; entrada principal por páginas de marca). Registrado na seção 6.
 - 23/11/2026: retorno do ChatGPT para a Maria avaliado: só 2 fichas com texto, nenhuma com japonês literal. Plano revisado (3 fichas por leitura direta, 12 sem texto oficial). O item 1 (inglês urgente) fica concluído, exceto essas 3 fichas da Maria.
 - 23/11/2026: retorno do ChatGPT para a BlueBlue guardado (12 fichas; japonês do retorno descartado por ser resumo), prompt da Maria guardado e avaliação dos títulos em português registrada. Pendências na seção 3.

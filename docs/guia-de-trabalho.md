@@ -120,7 +120,7 @@ Prompt e modelo do SEO-02: `docs/prompts-gpt/SEO-02.md` e `ferramentas/gerar-gpt
 
 | Marca | Jigs | Desc. PT | Desc. EN | Com vídeo | Comprimento | Antes do editorial |
 |---|---|---|---|---|---|---|
-| Jackall | 48 | 46 | 19 | 22 | 18 | traduzir 29 descrições EN |
+| Jackall | 48 | 46 | 46 | 22 | 18 | 2 do Bambluz sem texto (PT e EN) |
 | Jackson | 19 | 19 | 19 | 17 | 19 | nada |
 | Megabass | 18 | 18 | 18 | 10 | 4 | nada |
 | Hayabusa | 18 | 5 | 0 | 12 | 0 | traduzir 13 PT e 18 EN |
@@ -191,5 +191,6 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 ### Registro de andamento
 
 - 23/11/2026: Search Console lido pela primeira vez (ponto de partida). Prioridade passa a ser o público estrangeiro: descrições em inglês das marcas que já aparecem no Google (cerca de 126 fichas, via kit GPT) e títulos em português; projeto vertical logo depois. Guia ganhou o modo economia de créditos.
+- 23/11/2026: Jackall, 27 descrições em inglês traduzidas do japonês oficial (ou do resumo PT quando a página não tem texto). Faltam as 2 do Bambluz (Jig Long Blade e TG SLJ), sem texto de origem. Os resumos PT de várias fichas Bigbacker continuam curtos (não são tradução completa).
 - 23/11/2026: botão Compartilhar da ficha do jig passa a entregar, no celular, um cartão em imagem (formato de Stories, com o nome Jigpedia, o jig, amostras de cor e `jigpedia.com`); nos aparelhos sem suporte, continua o link. Testado no Instagram (oferece Stories). Ícone pequeno (favicon) trocado pelo desenho do jig.
 - 23/11/2026: descrições PT/EN de Deep Liner, CB ONE, Megabass e Seafloor Control concluídas (PRs 251 a 254); anotações internas de "decisão do dono" removidas do site (PRs 255 e 256). Guia criado (PR 257). Painel de andamento criado e guia reorganizado com a parte de SEO e o Search Console. Domínios todos liberados. Base técnica da categoria vertical pronta para aprovação. **Próximo passo:** Seafloor Control (conferir TG, Nova FFFF e MUU110, comprimentos e marcar os modelos que o fabricante classifica como vertical).

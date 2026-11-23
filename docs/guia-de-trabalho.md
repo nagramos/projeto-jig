@@ -13,24 +13,31 @@ Atualizado em 23/11/2026. Serve para qualquer sessão retomar o trabalho **na or
 
 ## Decisões já tomadas (não reabrir)
 - **Nova categoria do leitor: "vertical"** (pesca vertical / slow jig).
-- **Escopo do projeto:** só fabricantes especializados em pesca vertical, selecionados pelo dono. Não mapear jigs verticais de Shimano e Daiwa.
+- **Escopo do projeto:** só fabricantes especializados em pesca vertical, selecionados pelo dono (12 marcas, lista abaixo). Não mapear jigs verticais de Shimano e Daiwa.
 - **Fora do projeto:** Evergreen e Smith (generalistas).
 - **Critério de "vertical":** é o do **fabricante**. Se o fabricante não classifica o modelo, não classificamos nem inventamos. Marca-se por modelo, não por marca.
 - Varrer de novo o site oficial de cada marca do projeto para conferir se **todos** os modelos (inclusive descontinuados) estão no catálogo.
 
-## Marcas do projeto "vertical" (7)
+## Marcas do projeto "vertical" (12)
 
-| Ordem | Marca | Jigs hoje | Descrição PT/EN | Sem vídeo | Acesso ao site | O que falta |
+Números de 23/11/2026. "Sem descrição" conta fichas sem texto em português e inglês.
+
+| Ordem | Marca | Jigs hoje | Sem descrição PT/EN | Sem vídeo | Acesso ao site | O que falta |
 |---|---|---|---|---|---|---|
-| 1 | Seafloor Control | 21 | 19 | 11 | liberado | conferir TG, Nova FFFF e MUU110; comprimento (0/21); preços nas imagens |
-| 2 | &beat | 18 | 18 | 12 | liberado | varredura; comprimento (7/18) |
-| 3 | Shout! | 20 | 18 | 20 | liberado | varredura; 2 descrições; classificar por modelo (há jigs de tachiuo) |
-| 4 | Uroco | 34 | **0** | 34 | liberado | varredura; **34 descrições PT/EN** |
-| 5 | Deep Liner | 15 | 15 | 15 | **bloqueado** | varredura; comprimento (0/15) |
-| 6 | Nature Boys | 14 | **0** | 14 | **bloqueado** | varredura; **14 descrições PT/EN** |
-| 7 | CB ONE | 15 | 15 | 15 | **bloqueado** | varredura; classificar por modelo (há jigs de arremesso, como F1 e D3) |
+| 1 | Seafloor Control | 21 | 2 | 11 | liberado | conferir TG, Nova FFFF e MUU110; comprimento (0/21); preços nas imagens |
+| 2 | &beat | 18 | 0 | 12 | liberado | varredura; comprimento (7/18) |
+| 3 | Shout! | 20 | 2 | 20 | liberado | varredura; classificar por modelo (há jigs de tachiuo) |
+| 4 | Uroco | 34 | **34** | 34 | liberado | varredura; **34 descrições PT/EN** |
+| 5 | Xesta | 29 | 4 | 15 | liberado | varredura; comprimento (0/29); descrições faltantes |
+| 6 | Sea Falcon / Bluing Hearts | 29 | 1 | 28 | liberado | varredura; comprimento (1/29); vídeos |
+| 7 | Tailwalk | 5 | 4 | 5 | liberado | varredura; 4 descrições PT/EN |
+| 8 | Deep Liner | 15 | 0 | 15 | **bloqueado** | varredura; comprimento (0/15) |
+| 9 | Nature Boys | 14 | **14** | 14 | **bloqueado** | varredura; **14 descrições PT/EN** |
+| 10 | CB ONE | 15 | 0 | 15 | **bloqueado** | varredura; classificar por modelo (há jigs de arremesso, como F1 e D3) |
+| 11 | MC Works | 16 | 0 | 16 | **bloqueado** | varredura; comprimento (0/16); vídeos |
+| 12 | Bozles | 14 | **13** | 14 | **bloqueado** | varredura; **13 descrições PT/EN** |
 
-Candidatas extras, **só entram se o dono confirmar**: Xesta, MC Works, Bozles, Sea Falcon / Bluing Hearts, Tailwalk.
+Fora do projeto: Evergreen e Smith (generalistas), Shimano e Daiwa (só se mapeiam como hoje).
 
 ### Passo a passo por marca (um PR por marca)
 1. Ler o índice oficial de produtos e classificar: jig, vara, anzol, acessório.
@@ -54,11 +61,11 @@ Candidatas extras, **só entram se o dono confirmar**: Xesta, MC Works, Bozles, 
 - Mandar transcrição ou capítulos dos 8 vídeos longos das Aulas (tempos de início).
 - Confirmar as candidatas extras, se quiser.
 
-**1. Projeto vertical**: base técnica, depois as marcas na ordem da tabela. As acessíveis (1 a 4) não esperam os domínios.
+**1. Projeto vertical**: base técnica, depois as marcas na ordem da tabela. As acessíveis (1 a 7) não esperam os domínios.
 
 **2. Editorial (SEO-02) das marcas grandes fora do projeto vertical**, sem cards de família
 1. Jackall (48 jigs; descrição EN em 19) e Jackson (19 jigs): só meta, história, linha do tempo e perguntas.
-2. Megabass (18) e Xesta (29).
+2. Megabass (18). A Xesta já está no projeto vertical: o editorial dela sai no passo 6 da marca.
 3. Hayabusa (18 jigs, só 5 com descrição PT): traduzir antes do editorial.
 4. Maria, BlueBlue e Breaden: dependem dos domínios; Maria tem 1/15 e BlueBlue 0/12 de descrição PT.
 
@@ -76,7 +83,7 @@ Candidatas extras, **só entram se o dono confirmar**: Xesta, MC Works, Bozles, 
 
 ## Domínios a liberar no ambiente
 
-Projeto vertical (varredura):
+Projeto vertical (varredura; Deep Liner, Nature Boys, CB ONE, MC Works e Bozles; para a CB ONE vão os dois endereços, porque o cadastro e a lista do dono divergem):
 ```text
 www.deepliner.com
 deepliner.com
@@ -86,6 +93,10 @@ www.cbone.co.jp
 cbone.co.jp
 www.cb-one.co.jp
 cb-one.co.jp
+www.mcworks.jp
+mcworks.jp
+bozles.com
+www.bozles.com
 ```
 
 Editorial com fontes oficiais (Maria, BlueBlue, Breaden):
@@ -98,6 +109,4 @@ breaden.net
 www.breaden.net
 ```
 
-Só se o dono confirmar as extras: `bozles.com`, `www.bozles.com`.
-
-Já liberados e em uso: `seafloor-control.com`, `beat-jig.com`, `shout-net.com`, `urocolure.com`, `www.jackall.co.jp`, `jackson.jp`, `www.megabass.co.jp`, `www.hayabusa.co.jp`, `xesta.jp` e `www.youtube.com`.
+Já liberados e em uso: `seafloor-control.com`, `beat-jig.com`, `shout-net.com`, `urocolure.com`, `www.jackall.co.jp`, `jackson.jp`, `www.megabass.co.jp`, `www.hayabusa.co.jp`, `xesta.jp`, `seafalcon.jp`, `www.tailwalk.jp` e `www.youtube.com`.

@@ -4,7 +4,7 @@ import Favorito from '../components/Favorito.astro';
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
-import { nomePais, jigs, fabricante, urlFab, urlJig, pesos, textoPesos, atualizadoEm } from '../lib/dados.js';
+import { nomePais, jigs, fabricante, urlFab, urlJig, pesos, textoPesos, atualizadoEm, ehVertical } from '../lib/dados.js';
 import { artigosDoJig, urlArtigo, CATEGORIAS } from '../lib/artigos.js';
 import { tr, rota, SITE, numL, dataL } from '../lib/i18n.js';
 import { tituloJig, descricaoJig, janDaCor } from '../lib/seo.js';
@@ -76,6 +76,14 @@ const jsonLd = [
         <h1>{jig.name}{jig.discontinued && <span class="fora">{t('Fora de linha')}</span>}</h1>
         <div class="ja jp">{jig.nameJa || fab.name}{jig.series && ` · ${t('Série {s}', { s: jig.series })}`}</div>
         <OrigemMarca code={fab.country} lang={lang} />
+        {ehVertical(jig) && (
+          <p class="vert-nota">
+            <a class="tag-vertical" href={rota(lang, '/jigs/pesca-vertical/')}>{t('Pesca vertical')}</a>
+            <span>{t('Indicado pelo fabricante para pesca vertical.')}</span>
+            {jig.modalidadeFonte?.url && <a href={jig.modalidadeFonte.url} target="_blank" rel="noopener">{t('Fonte ↗')}</a>}
+            {jig.modalidadeFonte?.trecho && <q lang={jig.modalidadeFonte.idioma || 'ja'}>{jig.modalidadeFonte.trecho}</q>}
+          </p>
+        )}
 
         {comVersoes && (
           <>

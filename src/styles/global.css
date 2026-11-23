@@ -79,8 +79,8 @@ section{padding:60px 0}
 .card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s, box-shadow .15s}
 .card[hidden]{display:none}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(15,31,61,.45)}
-.card .img{aspect-ratio:1/1;display:grid;place-items:center;padding:14px;background:#fff}
-.card .img img{max-width:100%;max-height:100%;object-fit:contain}
+.card .img{aspect-ratio:1/1;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;padding:14px;background:#fff;overflow:hidden;min-height:0} /* fotos altas ou largas não esticam o quadrado */
+.card .img img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 .card .img.vazio{background:var(--paper) var(--jig-vazio) center/60% no-repeat}
 .card .body{padding:12px 14px 14px;border-top:1px solid var(--paper-2);flex:1}
 .card .mk{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
@@ -1217,3 +1217,13 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .fv [hidden]{display:none !important}
 .fv section{padding:0}
 .fv .fv-sec{margin-top:30px}
+
+/* Pesca vertical */
+.vert-nota{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:10px 0 0;font-size:14px;color:var(--muted)}
+.vert-nota a:not(.tag-vertical){color:var(--indigo);text-decoration:underline;text-underline-offset:3px}
+.vert-nota q{flex-basis:100%;font-size:13px;color:var(--muted)}
+.tag-vertical{display:inline-block;padding:4px 12px;border-radius:999px;background:var(--indigo);color:#fff;font-size:12px;font-weight:700;letter-spacing:.04em}
+.vert-sobre{max-width:720px}
+.vert-sobre h2{margin:0 0 8px;font-size:22px}
+.vert-sobre p{margin:0 0 10px;color:#3c3b44}
+.vert-sobre a{color:var(--indigo);font-weight:700}

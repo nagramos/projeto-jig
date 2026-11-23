@@ -71,6 +71,9 @@ export const paises = Object.values(Object.groupBy(fabricantes.filter(f => f.cou
   .sort((a, b) => b.marcas - a.marcas || a.nome.localeCompare(b.nome, 'pt'));
 
 export const fabricante = id => fabricantes.find(f => f.id === id);
+/** Pesca vertical: marcado jig a jig e só quando o FABRICANTE classifica o modelo assim (modalidade: 'vertical' + modalidadeFonte {url, trecho}). Sem classificação do fabricante, não marcamos. */
+export const ehVertical = j => j.modalidade === 'vertical';
+export const jigsVerticais = jigs.filter(ehVertical);
 /** Quantidade de modelos de uma marca como a página da marca mostra: inclui as marcas filhas (jigsGrupo), quando há. */
 export const totalJigsMarca = f => (f.jigsGrupo || f.jigs).length;
 export const urlJig = (j, lang = 'pt') => rota(lang, `/jigs/${j.manufacturer}/${j.slug}/`);

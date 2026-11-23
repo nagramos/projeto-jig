@@ -1,15 +1,35 @@
 ---
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
-import { jigs, fabricantes, FAIXAS, paises, nomePais, urlJig, pesos, faixaPesos, faixasDoJig, fabricante, totalJigsMarca } from '../lib/dados.js';
-import { tr, rota } from '../lib/i18n.js';
+import { jigs, jigsVerticais, fabricantes, FAIXAS, paises, nomePais, urlJig, pesos, faixaPesos, faixasDoJig, fabricante, totalJigsMarca } from '../lib/dados.js';
+import { tr, rota, SITE } from '../lib/i18n.js';
 import { norm, camposBusca } from '../lib/busca.js';
-const { lang = 'pt' } = Astro.props;
+const { lang = 'pt', soVertical = false } = Astro.props; // soVertical: página /jigs/pesca-vertical/ (só os jigs marcados pelo fabricante como pesca vertical)
 const t = tr(lang);
+const base = soVertical ? jigsVerticais : jigs;
+const marcasOpc = soVertical
+  ? fabricantes.map(f => ({ id: f.id, name: f.name, total: base.filter(j => j.manufacturer === f.id).length })).filter(f => f.total > 0)
+  : fabricantes.filter(f => totalJigsMarca(f) > 0).map(f => ({ id: f.id, name: f.name, total: totalJigsMarca(f) }));
+const paisesOpc = soVertical
+  ? Object.entries(Object.groupBy(base, j => fabricante(j.manufacturer)?.country || '')).filter(([c]) => c).map(([code, l]) => ({ code, jigs: l.length })).sort((a, b) => b.jigs - a.jigs)
+  : paises;
+const titulo = soVertical ? t('Jigs para pesca vertical (slow jig)') : t('Catálogo de jigs');
+const descricao = soVertical
+  ? t('{j} jigs de {m} marcas que o próprio fabricante indica para pesca vertical (slow jig). Filtre por marca, peso ou nome.', { j: base.length, m: marcasOpc.length })
+  : t('{j} jigs de {m} marcas. Filtre por marca, peso ou nome.', { j: jigs.length, m: fabricantes.length });
+const alternates = soVertical ? { pt: '/jigs/pesca-vertical/', en: '/en/jigs/pesca-vertical/' } : { pt: '/jigs/', en: '/en/jigs/' };
+const jsonLd = soVertical ? [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
+    { '@type': 'ListItem', position: 2, name: 'Jigs', item: SITE + rota(lang, '/jigs/') },
+    { '@type': 'ListItem', position: 3, name: t('Pesca vertical'), item: SITE + rota(lang, '/jigs/pesca-vertical/') }] },
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: titulo, description: descricao, url: SITE + rota(lang, '/jigs/pesca-vertical/'),
+    mainEntity: { '@type': 'ItemList', numberOfItems: base.length, itemListElement: base.slice(0, 60).map((j, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + urlJig(j, lang), name: `${fabricante(j.manufacturer)?.name || ''} ${j.name}`.trim() })) } },
+] : [];
 const PASSO = 60; // jigs por vez: a página abre leve e o "Carregar mais" mostra o resto
 const textosJs = { um: t('{n} jig', { n: '#' }), varios: t('{n} jigs', { n: '#' }), mais: t('Carregar mais'), restam: t('restam {n}', { n: '#' }), cor: t('cor'), cores: t('cores'), fora: t('Fora de linha'), passo: PASSO };
 // Dados compactos de todos os jigs (para filtrar e mostrar mais sem pôr 1.600 cartões na página)
-const itens = jigs.map(j => {
+const itens = base.map(j => {
   const fab = fabricante(j.manufacturer);
   return {
     d: j.id, u: urlJig(j, lang), n: j.name, m: fab?.name || '', f: j.manufacturer, g: [j.manufacturer, fab?.parent].filter(Boolean).join(' '), p: fab?.country || '',
@@ -18,11 +38,11 @@ const itens = jigs.map(j => {
   };
 });
 ---
-<Base title={t('Catálogo de jigs')} ativo="jigs" lang={lang} alternates={{ pt: '/jigs/', en: '/en/jigs/' }} description={t('{j} jigs de {m} marcas. Filtre por marca, peso ou nome.', { j: jigs.length, m: fabricantes.length })}>
+<Base title={titulo} ativo="jigs" lang={lang} alternates={alternates} description={descricao} jsonLd={jsonLd} noindex={soVertical && base.length === 0}>
   <div class="page-head" slot="head">
-    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › Jigs</div>
-    <h1>{t('Catálogo de jigs')}</h1>
-    <p>{t('{j} jigs de {m} marcas. Filtre por marca, peso ou nome.', { j: jigs.length, m: fabricantes.length })}</p>
+    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {soVertical ? <><a href={rota(lang, '/jigs/')}>Jigs</a> › {t('Pesca vertical')}</> : 'Jigs'}</div>
+    <h1>{titulo}</h1>
+    <p>{descricao}</p>
   </div>
 
   <main class="wrap">
@@ -30,25 +50,33 @@ const itens = jigs.map(j => {
       <form class="filtros" id="filtros" onsubmit="return false">
         <select name="fabricante" aria-label={t('Marca')}>
           <option value="">{t('Todas as marcas')}</option>
-          {fabricantes.filter(f => totalJigsMarca(f) > 0).map(f => <option value={f.id}>{f.name} ({totalJigsMarca(f)})</option>)}
+          {marcasOpc.map(f => <option value={f.id}>{f.name} ({f.total})</option>)}
         </select>
         <select name="pais" aria-label={t('País da marca')}>
           <option value="">{t('Todos os países')}</option>
-          {paises.map(p => <option value={p.code}>{nomePais(p.code, lang)} ({p.jigs})</option>)}
+          {paisesOpc.map(p => <option value={p.code}>{nomePais(p.code, lang)} ({p.jigs})</option>)}
         </select>
         <select name="peso" aria-label={t('Faixa de peso')}>
           <option value="">{t('Todos os pesos')}</option>
           {FAIXAS.map(f => <option value={f.id}>{t(f.label)}</option>)}
         </select>
         <input class="input" name="q" type="search" placeholder={t('Buscar jig ou fabricante…')} aria-label={t('Buscar jig ou fabricante')}>
-        <span class="contagem" id="contagem">{t('{n} jigs', { n: jigs.length })}</span>
+        <span class="contagem" id="contagem">{t('{n} jigs', { n: base.length })}</span>
       </form>
       <div class="grid-jigs" id="lista">
-        {jigs.slice(0, PASSO).map(j => <JigCard jig={j} lang={lang} />)}
+        {base.slice(0, PASSO).map(j => <JigCard jig={j} lang={lang} />)}
       </div>
       <div class="mais-box"><button type="button" class="vmais" id="mais" hidden></button></div>
       <div class="vazio-box" id="nada" hidden>{t('Nenhum jig encontrado com esses filtros.')}</div>
     </section>
+    {soVertical && (
+      <section class="vert-sobre" style="padding-top:0">
+        <h2>{t('Como esta lista é feita')}</h2>
+        <p>{t('Na pesca vertical (jigging), o jig é deixado afundar até a profundidade do peixe e trabalhado com a vara. O slow pitch é uma das técnicas dessa modalidade.')}</p>
+        <p>{t('Aparecem aqui só os modelos que o próprio fabricante indica para pesca vertical; cada ficha traz o trecho e o endereço da fonte. Quando o fabricante não classifica o modelo, a Jigpedia não o inclui. A lista cresce marca a marca.')}</p>
+        <p><a href={rota(lang, '/videos/')}>{t('Ver vídeos de metal jig')} →</a></p>
+      </section>
+    )}
   </main>
 </Base>
 

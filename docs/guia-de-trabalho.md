@@ -26,6 +26,23 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e 
 
 **Prioridade atual: o público estrangeiro.** O Search Console (17 a 21/11, 5 dias) mostrou: 29 cliques, 806 impressões, CTR de 3,6%, posição média 9,2, 349 páginas e 124 consultas. O Google mostra sobretudo as páginas **em inglês** (8 das 10 mais vistas são `/en/`), de modelos de marcas pouco conhecidas; a ficha Little Jack Exalis-01 trouxe 15 dos 29 cliques. Os cliques vêm da Europa (Itália, Espanha, Alemanha, Bulgária, França, Grécia). O Brasil tem mais impressões (79), mas só 1 clique. Consultas típicas: "exalis-01", "little jack exalis", "bony hart", "hayabusa jack eye finder", "bozles tg", "bluing hearts"; marcas com impressão e sem clique: "catup" (48), "neap tackle" (25), "jlc lures" (10). As 5 fichas mais vistas **não têm descrição em inglês**; no catálogo, 1.110 de 1.676 fichas estão sem.
 
+### Plano de retomada de quarta (25/11, 21h), por prioridade (atualizado em 24/11)
+
+**Onde estamos:** Marushin importada (23 jigs; faltam cores e descrições); Nature Boys com PT/EN; **18 jigs verticais marcados** (&beat 11, MC Works 3, CB ONE 2, Seafloor Control 1, Nature Boys 1), com vídeos oficiais da Seafloor Control e da MC Works; auditoria do Gemini guardada em `docs/auditorias/` (conferida). **Retornos do ChatGPT já salvos em `docs/retornos-gpt/`:** BlueBlue (a importar), Nature Boys, Seafloor Control, CB ONE, &beat (vídeos descartados por serem genéricos), MC Works.
+
+**Ordem de trabalho (uma tarefa por sessão curta, um PR por tarefa; modelo Sonnet médio):**
+1. **Inglês urgente (item 1 da fila):** importar a BlueBlue (regras no guia: só `description.pt/en`, `ja` vazio, amostrar 3 afirmações); as 3 fichas da Maria por leitura direta; Neap Tackle e JLC (liberar os 4 hosts).
+2. **Inglês estrutural (apontado pelo Gemini e confirmado):** o menu em `/en/` mostra `Learn (PT)`, `Glossary (PT)` e `Guides (PT)`. Planejar guias, glossário e aulas em inglês (começar pelos 3 guias mais úteis e pelo glossário), antes de qualquer outra coisa nova para o público estrangeiro.
+3. **Projeto vertical, continuação:** importar os retornos que o dono trouxer (Shout!, Xesta, Sea Falcon / Bluing Hearts, Tailwalk, Deep Liner, Bozles; método usado: conferir cada frase na página oficial antes de marcar); conferir o Abyss (Seafloor Control) no navegador; criar fichas novas com fotos (Swim TG, Cranky TG, scout, e as 8 da &beat: Diffuse R, Greatray, Zigray, A.I Long, &Thrust, &Rush, &Trigger, Bream); Uroco por PDF de pedidos (pesos, cores, preços e JAN; sem descrição, as páginas só têm imagens).
+4. **Editorial (SEO-02):** incluir Jackall, Jackson e Megabass em `MARCAS` de `ferramentas/gerar-gpt-seo02.js`; importar os retornos do ChatGPT por marca (Major Craft, Little Jack, Shimano, Daiwa, Palms, DUO já têm o kit).
+5. **Dados:** importar `COMP-01` (comprimentos de Daiwa, Jackall, Major Craft, Shimano) e `VID-01` (vídeos oficiais) quando o dono trouxer; conferir Daiwa Saltiga Blade Jig SS e Partir Jig Long (cm?); vídeo do Exalis-01 (se o ChatGPT achar); Marushin: cores e descrições (baixa prioridade, decisão do dono).
+6. **Títulos e descrições em PT** das páginas de marca: só depois dos dados de ~14/12. Idem comparador de pesos e medidas, quiz "qual jig usar", hubs (slow pitch, faixa de peso, tungstênio, conversão g/号/oz) e páginas individuais de vídeo (ideias do Gemini e do guia).
+7. **Decisão pendente do dono, sem urgência:** botão Compartilhar (hoje um só, cartão de imagem para todos os apps; alternativa: link como antes e "Stories" como segundo botão).
+
+**Para abrir a sessão de quarta (colar):** "Leia `docs/guia-de-trabalho.md`, seção 'Plano de retomada de quarta' e siga a ordem. Comece pelo item 1. Responda em português, mostre o que vai fazer antes de implementar e use um PR por tarefa."
+
+**Dono antes de quarta:** merge do PR 280 (se ainda aberto); print de Indexação → Páginas; seguir os prompts do ChatGPT (`*-VERT`, `COMP-01`, `VID-01`, PDF do Uroco, vídeo do Exalis-01) e guardar os retornos.
+
 **0. Agenda do dono (sem custo de crédito), por data**
 - **Já feito:** `http://` leva para `https://` (confirmado em 23/11); print de Desempenho Brasil (Consultas e Páginas), recebido e lido em 23/11.
 - **24/11 (terça):** Search Console → Indexação → Páginas, print da tela (em 23/11 estava "em processamento"). Mostra quantas páginas estão indexadas e os motivos das não indexadas.
@@ -245,6 +262,7 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 ### Registro de andamento
 
 - 23/11/2026: Marushin importada (23 jigs, PR 276; faltam cores e descrições). Plano de SEO até a renovação e prompts URO-01, NB-01 e MARU-01 registrados na seção 3.
+- 24/11/2026: plano de retomada de quarta (25/11) organizado por prioridade no topo da seção 3; 18 jigs verticais marcados; auditoria do Gemini conferida.
 - 23/11/2026: agenda do dono reorganizada por data (24/11, 25/11, 14/12) na seção 3, item 0.
 - 23/11/2026: Search Console Brasil lido (1 clique, 79 impressões, posição 17,6; entrada principal por páginas de marca). Registrado na seção 6.
 - 23/11/2026: retorno do ChatGPT para a Maria avaliado: só 2 fichas com texto, nenhuma com japonês literal. Plano revisado (3 fichas por leitura direta, 12 sem texto oficial). O item 1 (inglês urgente) fica concluído, exceto essas 3 fichas da Maria.

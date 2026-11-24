@@ -101,7 +101,16 @@
       "/images/jigs/deepliner/spy/g01.webp"
     ]
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "6unemPxkvV8",
+      "title": "「SPY 解説」ディープライナー",
+      "scope": "model",
+      "lang": "ja",
+      "channel": "DEEPLINER"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.deepliner.com/jig/spy.html",
     "additional": [],
@@ -144,5 +153,10 @@
     "ja": "ハイピッチ系ジグの味付けをしつつもスローピッチにおける釣果でも多くの実績を残しているジグ。ジャーク後のアクションは垂直落下を防ぎ魚の警戒心を和らげるとともにフォールアクションにより常に魚にアピールし続けます。ハイピッチでは飛びのアクションに加えその後のフォールバイトを誘発。スローピッチでは大型の根魚から遊泳力のある青物まで幅広く対応。迷った時のスーパーアイテムとなることでしょう。",
     "pt": "O SPY é um jig que, mesmo com o “tempero” da família high pitch, também acumulou muitos resultados no slow pitch. A ação após o jerk evita a queda vertical e suaviza a cautela do peixe, e a ação de queda continua apelando ao peixe o tempo todo. No high pitch, além da ação de voo, provoca a mordida na queda que vem depois. No slow pitch, atende de grandes peixes de fundo a pelágicos de grande poder de natação. Segundo a Deepliner, será o item supremo para quando você estiver em dúvida.",
     "en": "The SPY is a jig that, even with the “seasoning” of the high pitch family, has also built many results in slow pitch. The action after the jerk prevents a vertical drop and eases the fish's wariness, while the fall action keeps appealing to the fish all the time. In high pitch, besides the flying action, it triggers the bite on the fall that follows. In slow pitch it covers everything from big bottom fish to strongly swimming pelagics. According to Deepliner, it will be the super item for when you are in doubt."
+  },
+  "modalidade": "vertical",
+  "modalidadeFonte": {
+    "url": "https://www.deepliner.com/jig/spy.html",
+    "trecho": "スローピッチでは大型の根魚から遊泳力のある青物まで幅広く対応。"
   }
 }

@@ -203,7 +203,16 @@
       "/images/jigs/deepliner/slow-skip-vb/g01.webp"
     ]
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "mrlzfv21_KY",
+      "title": "「スロースキップVB 解説」ディープライナー",
+      "scope": "model",
+      "lang": "ja",
+      "channel": "DEEPLINER"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.deepliner.com/jig/slowskip_vb.html",
     "additional": [],
@@ -246,5 +255,10 @@
     "ja": "スロースタイルの非対称ジグとなっており、リーリング1/1から1/8までのスロージャークに対応し、少ないストロークでのジグの水平姿勢を簡単に演出できます。 また、ジャーク後の垂直落下を防ぎ、魚に与える警戒心を取り除きフォールアクションはまるで魚が気絶するかのように演出しバイトを誘発します。「スロースキップ」シリーズの中でも特にストップアクションを強調したモデルです。",
     "pt": "O Slow Skip VB é um jig assimétrico de estilo slow, compatível com jerks lentos de recolhimento de 1/1 a 1/8, e cria com facilidade a postura horizontal do jig com poucos movimentos de vara. Segundo a Deepliner, também evita a queda vertical após o jerk e tira a desconfiança do peixe; a ação de queda parece a de um peixe desacordado e provoca a mordida. Dentro da série Slow Skip, é o modelo que mais enfatiza a ação de parada.",
     "en": "The Slow Skip VB is a slow-style asymmetrical jig, compatible with slow jerks at reeling ratios from 1/1 to 1/8, and easily creates a horizontal jig posture with short strokes. According to Deepliner, it also prevents a vertical drop after the jerk and removes the fish's wariness; the fall action looks like a stunned fish and triggers the bite. Within the Slow Skip series, it is the model that most emphasizes the stop action."
+  },
+  "modalidade": "vertical",
+  "modalidadeFonte": {
+    "url": "https://www.deepliner.com/jig/slowskip_vb.html",
+    "trecho": "リーリング1/1から1/8までのスロージャークに対応し"
   }
 }

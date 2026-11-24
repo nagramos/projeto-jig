@@ -167,7 +167,16 @@
       "/images/jigs/deepliner/spy-v/g01.webp"
     ]
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "NXz5YmTlp4I",
+      "title": "「SPY-V 解説」ディープライナー",
+      "scope": "model",
+      "lang": "ja",
+      "channel": "DEEPLINER"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.deepliner.com/jig/spy-v.html",
     "additional": [],
@@ -205,5 +214,10 @@
     "ja": "きっかけは玄界灘のヒラマサでした。10m以上の誘い上げを続けた後にフォールで喰わせるというパターンに合わせるためチューニングしたSPY。テストを続けるにしたがい予想外なことに、スローピッチジャークやロングフォールジャークで、青物だけでなく底物にも効果がある事が判明、商品化に至りました。なかでも浅場で使う250gや、深場での600g前後などはビッグサイズ、モンスタークラスへのアプローチに心強いアイテムです。SPYとSPY-Vは似て非なるものであり、その性格の違いはスローピッチジャークへの理解が深い方ほど感じていただけると思います。でももちろん「誰でも楽に釣れる」というコンセプトだけはSPY-Vも変わりません。",
     "pt": "Tudo começou com o hiramasa de Genkai-nada. O SPY-V é o SPY ajustado para o padrão de continuar elevando o jig por mais de 10 m e depois fazer o peixe atacar na queda. Com os testes, descobriu-se, inesperadamente, que no slow pitch jerk e no long fall jerk ele funciona não só para peixes pelágicos (aomono), mas também para peixes de fundo, e foi levado à produção. Entre eles, o de 250 g para águas rasas e os de cerca de 600 g para águas fundas são, segundo a Deepliner, itens confiáveis para abordar peixes de grande porte, de classe monstro. O SPY e o SPY-V se parecem, mas não são iguais, e a diferença de caráter é sentida mais por quem entende bem o slow pitch jerk. Mas, claro, o conceito “qualquer um pesca com facilidade” é o mesmo no SPY-V.",
     "en": "It all began with hiramasa in Genkai-nada. The SPY-V is the SPY tuned to fit the pattern of keeping the jig rising for more than 10 m and then getting the fish to bite on the fall. As testing continued, it turned out, unexpectedly, that in slow pitch jerk and long fall jerk it works not only on pelagic fish (aomono) but also on bottom fish, and it was put into production. Among them, the 250 g for shallow water and the ones around 600 g for deep water are, according to Deepliner, reassuring items for approaching big, monster-class fish. The SPY and SPY-V look alike but are not the same, and the difference in character is felt more by those who understand slow pitch jerking well. But of course the concept of “anyone can catch easily” is the same in the SPY-V."
+  },
+  "modalidade": "vertical",
+  "modalidadeFonte": {
+    "url": "https://www.deepliner.com/jig/spy-v.html",
+    "trecho": "スローピッチジャークやロングフォールジャークで、青物だけでなく底物にも効果がある事が判明"
   }
 }

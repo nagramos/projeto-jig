@@ -203,7 +203,16 @@
       "/images/jigs/deepliner/slow-skip-cx/g01.webp"
     ]
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "3heA188zcf4",
+      "title": "「スロースキップCX 解説」ディープライナー",
+      "scope": "model",
+      "lang": "ja",
+      "channel": "DEEPLINER"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.deepliner.com/jig/slowskip_cx.html",
     "additional": [],

@@ -221,7 +221,16 @@
       "/images/jigs/deepliner/slow-skip-fb/g01.webp"
     ]
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "Clkdd6uPLbE",
+      "title": "「スロースキップFB 解説」ディープライナー",
+      "scope": "model",
+      "lang": "ja",
+      "channel": "DEEPLINER"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.deepliner.com/jig/slowskip_fb.html",
     "additional": [],

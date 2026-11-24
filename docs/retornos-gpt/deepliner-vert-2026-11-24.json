@@ -1,0 +1,4493 @@
+{
+  "marca": "deepliner",
+  "data_verificacao": "2026-11-23",
+  "catalogo": [
+    {
+      "nome": "CX Beta",
+      "nome_original": "CX-β",
+      "pagina_oficial": "https://www.deepliner.com/jig/cx-beta.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=21",
+      "pagina_pdf": 21
+    },
+    {
+      "nome": "Slow Skip CX",
+      "nome_original": "スロースキップCX",
+      "pagina_oficial": "https://www.deepliner.com/jig/slowskip_cx.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=7",
+      "pagina_pdf": 7
+    },
+    {
+      "nome": "Slow Skip FB",
+      "nome_original": "スロースキップFB（エフビー）",
+      "pagina_oficial": "https://www.deepliner.com/jig/slowskip_fb.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=8",
+      "pagina_pdf": 8
+    },
+    {
+      "nome": "Slow Skip Freq",
+      "nome_original": "スロースキップFreq（フレック）",
+      "pagina_oficial": "https://www.deepliner.com/jig/slowskip_freq.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=9",
+      "pagina_pdf": 9
+    },
+    {
+      "nome": "Slow Skip OVO",
+      "nome_original": "スロースキップOvo （オーヴォ）",
+      "pagina_oficial": "https://www.deepliner.com/jig/slowskip_ovo.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=11",
+      "pagina_pdf": 11
+    },
+    {
+      "nome": "Slow Skip VB",
+      "nome_original": "スロースキップVB",
+      "pagina_oficial": "https://www.deepliner.com/jig/slowskip_vb.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=6",
+      "pagina_pdf": 6
+    },
+    {
+      "nome": "Slow Skip VIB",
+      "nome_original": "スロースキップVib （ビブ）",
+      "pagina_oficial": "https://www.deepliner.com/jig/slowskip_vib.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=10",
+      "pagina_pdf": 10
+    },
+    {
+      "nome": "Spindle-N",
+      "nome_original": "スピンドルナロー",
+      "pagina_oficial": "https://www.deepliner.com/jig/spindle-n.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=18",
+      "pagina_pdf": 18
+    },
+    {
+      "nome": "Spindle",
+      "nome_original": "スピンドル",
+      "pagina_oficial": "https://www.deepliner.com/jig/spindle.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=17",
+      "pagina_pdf": 17
+    },
+    {
+      "nome": "SPY-C",
+      "nome_original": "SPY-C（スパイコブラ）",
+      "pagina_oficial": "https://www.deepliner.com/jig/spy-c.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=16",
+      "pagina_pdf": 16
+    },
+    {
+      "nome": "SPY-N",
+      "nome_original": "SPY-N（スパイナロー）",
+      "pagina_oficial": "https://www.deepliner.com/jig/spy-n.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=15",
+      "pagina_pdf": 15
+    },
+    {
+      "nome": "SPY-V",
+      "nome_original": "SPY-V （スパイファイブ）",
+      "pagina_oficial": "https://www.deepliner.com/jig/spy-v.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=14",
+      "pagina_pdf": 14
+    },
+    {
+      "nome": "SPY",
+      "nome_original": "SPY （スパイ）",
+      "pagina_oficial": "https://www.deepliner.com/jig/spy.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=13",
+      "pagina_pdf": 13
+    },
+    {
+      "nome": "Super Rocket",
+      "nome_original": "スーパーロケット",
+      "pagina_oficial": "https://www.deepliner.com/jig/super-rocket.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=12",
+      "pagina_pdf": 12
+    },
+    {
+      "nome": "VB Beta",
+      "nome_original": "VB-β",
+      "pagina_oficial": "https://www.deepliner.com/jig/vb-beta.html",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=20",
+      "pagina_pdf": 20
+    },
+    {
+      "nome": "Mega Spindle",
+      "nome_original": "メガスピンドル",
+      "pagina_oficial": "https://www.deepliner.com/doc/20260622151414.pdf#page=19",
+      "pagina_html": "página não encontrada",
+      "url_html_indicada_pelo_site": "https://www.deepliner.com/jig/mega_spindle.html",
+      "resultado_url_html": "redireciona para https://www.deepliner.com/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=19",
+      "pagina_pdf": 19
+    },
+    {
+      "nome": "FB Gamma",
+      "nome_original": "FB-Γ（エフビーガンマ）",
+      "pagina_oficial": "https://www.deepliner.com/doc/20260622151414.pdf#page=22",
+      "pagina_html": "página não encontrada",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=22",
+      "pagina_pdf": 22
+    }
+  ],
+  "faltam_no_jigpedia": [
+    {
+      "slug_sugerido": "mega-spindle",
+      "nome": "Mega Spindle",
+      "nome_original": "メガスピンドル",
+      "pagina_oficial": "https://www.deepliner.com/doc/20260622151414.pdf#page=19",
+      "pagina_html": "página não encontrada",
+      "url_html_indicada_pelo_site": "https://www.deepliner.com/jig/mega_spindle.html",
+      "resultado_url_html": "redireciona para https://www.deepliner.com/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=19",
+      "pagina_pdf": 19,
+      "pesos_g": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600
+      ],
+      "fonte_pesos": "https://www.deepliner.com/doc/20260622151414.pdf#page=19",
+      "comprimento_mm": "não verificado",
+      "videos": [
+        {
+          "id_youtube": "uNqXgw1FkLg",
+          "titulo": "DEEPLINERユーザー達とグァムトリップ！",
+          "url": "https://www.youtube.com/watch?v=uNqXgw1FkLg",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "SIkpR_z2PXk",
+          "titulo": "ミッチーのスローピッチジャーク（後編）",
+          "url": "https://www.youtube.com/watch?v=SIkpR_z2PXk",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "vj9HxRD7eSY",
+          "titulo": "ミッチーのスローピッチジャーク（前編）",
+          "url": "https://www.youtube.com/watch?v=vj9HxRD7eSY",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "47lh7V6CI_w",
+          "titulo": "土佐湾沖の近海ジギング（後編）",
+          "url": "https://www.youtube.com/watch?v=47lh7V6CI_w",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ]
+    },
+    {
+      "slug_sugerido": "fb-gamma",
+      "nome": "FB Gamma",
+      "nome_original": "FB-Γ（エフビーガンマ）",
+      "pagina_oficial": "https://www.deepliner.com/doc/20260622151414.pdf#page=22",
+      "pagina_html": "página não encontrada",
+      "situacao": "vigente",
+      "fonte_situacao": "https://www.deepliner.com/doc/20260622151414.pdf#page=22",
+      "pagina_pdf": 22,
+      "pesos_g": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900,
+        1000,
+        1300,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/doc/20260622151414.pdf#page=22",
+      "comprimento_mm": "não verificado",
+      "videos": [
+        {
+          "id_youtube": "DCiXz2-8uHI",
+          "titulo": "初のモルディブでスローピッチ『船長とのコミニケーションが大切』 前編",
+          "url": "https://www.youtube.com/watch?v=DCiXz2-8uHI",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "5yODkj2dNcU",
+          "titulo": "2026 6月 悪天候の足摺沖で釣れるのか！？『この魚1人で獲れるか！？』 後編",
+          "url": "https://www.youtube.com/watch?v=5yODkj2dNcU",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "uNqXgw1FkLg",
+          "titulo": "DEEPLINERユーザー達とグァムトリップ！",
+          "url": "https://www.youtube.com/watch?v=uNqXgw1FkLg",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "47lh7V6CI_w",
+          "titulo": "土佐湾沖の近海ジギング（後編）",
+          "url": "https://www.youtube.com/watch?v=47lh7V6CI_w",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ]
+    }
+  ],
+  "sem_pagina_oficial": [],
+  "modelos": [
+    {
+      "slug": "cx-beta",
+      "modalidade_oficial": "vertical",
+      "trecho": "しまなみエリア武士サムライでスーパーライトスローピッチ中編",
+      "url_modalidade": "https://www.youtube.com/watch?v=JgqxbbbCT_k",
+      "trecho_identificacao_modelo": "CX-β",
+      "contexto_identificacao_modelo": "O modelo aparece em 使用ジグ, a lista de jigs usados da descrição deste vídeo. O título oficial identifica a modalidade.",
+      "tipo_evidencia_modalidade": "título e lista de jigs usados no mesmo vídeo do canal oficial",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 1300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/cx-beta.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "JgqxbbbCT_k",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ中編",
+          "url": "https://www.youtube.com/watch?v=JgqxbbbCT_k",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900,
+        1000,
+        1300,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/cx-beta.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/cx-beta.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=21"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    },
+    {
+      "slug": "slow-skip-cx",
+      "modalidade_oficial": "vertical",
+      "trecho": "宮崎県新鋭丸でスローピッチジャーク（後編）",
+      "url_modalidade": "https://www.youtube.com/watch?v=bB0JBVjsX1w",
+      "trecho_identificacao_modelo": "CX",
+      "contexto_identificacao_modelo": "O modelo aparece em 使用ジグ, a lista de jigs usados da descrição deste vídeo. O título oficial identifica a modalidade.",
+      "tipo_evidencia_modalidade": "título e lista de jigs usados no mesmo vídeo do canal oficial",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 270,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 330,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 380,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 430,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 480,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 550,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 650,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 750,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 850,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 950,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_cx.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "3heA188zcf4",
+          "titulo": "「スロースキップCX 解説」ディープライナー",
+          "url": "https://www.youtube.com/watch?v=3heA188zcf4",
+          "canal": "DEEPLINER",
+          "canal_id": "UCfHK6khQcVPBxd12VjWWILg",
+          "fonte_oficialidade": "https://www.deepliner.com/movie/cx.html",
+          "vinculo_modelo": "vídeo explicativo do produto vinculado pelo fabricante",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "DCiXz2-8uHI",
+          "titulo": "初のモルディブでスローピッチ『船長とのコミニケーションが大切』 前編",
+          "url": "https://www.youtube.com/watch?v=DCiXz2-8uHI",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "5yODkj2dNcU",
+          "titulo": "2026 6月 悪天候の足摺沖で釣れるのか！？『この魚1人で獲れるか！？』 後編",
+          "url": "https://www.youtube.com/watch?v=5yODkj2dNcU",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "l97oietOab4",
+          "titulo": "2026 6月 悪天候の足摺沖で釣れるのか！？前編",
+          "url": "https://www.youtube.com/watch?v=l97oietOab4",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "ESG20TwR-xk",
+          "titulo": "『琵琶湖』ロジカルビットでビワマスチャレンジ後編",
+          "url": "https://www.youtube.com/watch?v=ESG20TwR-xk",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "HCAjHWTtRy8",
+          "titulo": "『琵琶湖』ロジカルビットでビワマスチャレンジ前編",
+          "url": "https://www.youtube.com/watch?v=HCAjHWTtRy8",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "bB0JBVjsX1w",
+          "titulo": "宮崎県新鋭丸でスローピッチジャーク（後編）",
+          "url": "https://www.youtube.com/watch?v=bB0JBVjsX1w",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Cd7CefGCg-k",
+          "titulo": "宮崎県新鋭丸でスローピッチジャーク（前編）",
+          "url": "https://www.youtube.com/watch?v=Cd7CefGCg-k",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "diLGgF_Yqzk",
+          "titulo": "長崎県和幸丸でジギング3/3",
+          "url": "https://www.youtube.com/watch?v=diLGgF_Yqzk",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "AesSqcDK5jE",
+          "titulo": "長崎県和幸丸でジギング2/3『イサギ狙いがとんでもないことに！？』",
+          "url": "https://www.youtube.com/watch?v=AesSqcDK5jE",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "3Gou7EmsoVc",
+          "titulo": "長崎県和幸丸でジギング1/3",
+          "url": "https://www.youtube.com/watch?v=3Gou7EmsoVc",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "VxlP4CCztgE",
+          "titulo": "徳島水天丸でＳＬＪ",
+          "url": "https://www.youtube.com/watch?v=VxlP4CCztgE",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "uNqXgw1FkLg",
+          "titulo": "DEEPLINERユーザー達とグァムトリップ！",
+          "url": "https://www.youtube.com/watch?v=uNqXgw1FkLg",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "gG02Gf45mHM",
+          "titulo": "スローピッチジャークのススメ2-3 (釣りビジョンVOD)",
+          "url": "https://www.youtube.com/watch?v=gG02Gf45mHM",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "9vDbRDpXz24",
+          "titulo": "はじめてのスローピッチジャーク第２弾（後編）",
+          "url": "https://www.youtube.com/watch?v=9vDbRDpXz24",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "U4Ta-fma5Dg",
+          "titulo": "はじめてのスローピッチジャーク第２弾（前編）",
+          "url": "https://www.youtube.com/watch?v=U4Ta-fma5Dg",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "xdUwnOH5t-A",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ後編",
+          "url": "https://www.youtube.com/watch?v=xdUwnOH5t-A",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "JgqxbbbCT_k",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ中編",
+          "url": "https://www.youtube.com/watch?v=JgqxbbbCT_k",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Le9aW86qQB0",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ前編",
+          "url": "https://www.youtube.com/watch?v=Le9aW86qQB0",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Trsd8AVeDxU",
+          "titulo": "POWER FIGHT　スローピッチジャーク 鹿児島県草垣群島",
+          "url": "https://www.youtube.com/watch?v=Trsd8AVeDxU",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "47lh7V6CI_w",
+          "titulo": "土佐湾沖の近海ジギング（後編）",
+          "url": "https://www.youtube.com/watch?v=47lh7V6CI_w",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "8w-YPmfmmjA",
+          "titulo": "土佐湾沖の近海ジギング（前編）",
+          "url": "https://www.youtube.com/watch?v=8w-YPmfmmjA",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "u20kyHgVJTE",
+          "titulo": "はじめてのスローピッチジャーク後編　スタッフ島田君に教えてみた",
+          "url": "https://www.youtube.com/watch?v=u20kyHgVJTE",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "aSH_BW4nLj0",
+          "titulo": "はじめてのスローピッチジャーク前編　スタッフ島田君に教えてみた",
+          "url": "https://www.youtube.com/watch?v=aSH_BW4nLj0",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        220,
+        250,
+        270,
+        300,
+        330,
+        350,
+        380,
+        400,
+        430,
+        450,
+        480,
+        500,
+        550,
+        600,
+        650,
+        700,
+        750,
+        800,
+        850,
+        900,
+        950,
+        1000,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/slowskip_cx.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/slowskip_cx.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=7"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    },
+    {
+      "slug": "slow-skip-fb",
+      "modalidade_oficial": "vertical",
+      "trecho": "宮崎県新鋭丸でスローピッチジャーク（前編）",
+      "url_modalidade": "https://www.youtube.com/watch?v=Cd7CefGCg-k",
+      "trecho_identificacao_modelo": "FB",
+      "contexto_identificacao_modelo": "O modelo aparece em 使用ジグ, a lista de jigs usados da descrição deste vídeo. O título oficial identifica a modalidade.",
+      "tipo_evidencia_modalidade": "título e lista de jigs usados no mesmo vídeo do canal oficial",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 70,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 270,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 330,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 380,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 430,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 480,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 530,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 550,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 630,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 650,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 730,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 750,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 830,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 850,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 930,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_fb.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "Clkdd6uPLbE",
+          "titulo": "「スロースキップFB 解説」ディープライナー",
+          "url": "https://www.youtube.com/watch?v=Clkdd6uPLbE",
+          "canal": "DEEPLINER",
+          "canal_id": "UCfHK6khQcVPBxd12VjWWILg",
+          "fonte_oficialidade": "https://www.deepliner.com/movie/fb.html",
+          "vinculo_modelo": "vídeo explicativo do produto vinculado pelo fabricante",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "DCiXz2-8uHI",
+          "titulo": "初のモルディブでスローピッチ『船長とのコミニケーションが大切』 前編",
+          "url": "https://www.youtube.com/watch?v=DCiXz2-8uHI",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "5yODkj2dNcU",
+          "titulo": "2026 6月 悪天候の足摺沖で釣れるのか！？『この魚1人で獲れるか！？』 後編",
+          "url": "https://www.youtube.com/watch?v=5yODkj2dNcU",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "l97oietOab4",
+          "titulo": "2026 6月 悪天候の足摺沖で釣れるのか！？前編",
+          "url": "https://www.youtube.com/watch?v=l97oietOab4",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "bB0JBVjsX1w",
+          "titulo": "宮崎県新鋭丸でスローピッチジャーク（後編）",
+          "url": "https://www.youtube.com/watch?v=bB0JBVjsX1w",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Cd7CefGCg-k",
+          "titulo": "宮崎県新鋭丸でスローピッチジャーク（前編）",
+          "url": "https://www.youtube.com/watch?v=Cd7CefGCg-k",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "diLGgF_Yqzk",
+          "titulo": "長崎県和幸丸でジギング3/3",
+          "url": "https://www.youtube.com/watch?v=diLGgF_Yqzk",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "AesSqcDK5jE",
+          "titulo": "長崎県和幸丸でジギング2/3『イサギ狙いがとんでもないことに！？』",
+          "url": "https://www.youtube.com/watch?v=AesSqcDK5jE",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "3Gou7EmsoVc",
+          "titulo": "長崎県和幸丸でジギング1/3",
+          "url": "https://www.youtube.com/watch?v=3Gou7EmsoVc",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "uNqXgw1FkLg",
+          "titulo": "DEEPLINERユーザー達とグァムトリップ！",
+          "url": "https://www.youtube.com/watch?v=uNqXgw1FkLg",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "gG02Gf45mHM",
+          "titulo": "スローピッチジャークのススメ2-3 (釣りビジョンVOD)",
+          "url": "https://www.youtube.com/watch?v=gG02Gf45mHM",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "9vDbRDpXz24",
+          "titulo": "はじめてのスローピッチジャーク第２弾（後編）",
+          "url": "https://www.youtube.com/watch?v=9vDbRDpXz24",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "U4Ta-fma5Dg",
+          "titulo": "はじめてのスローピッチジャーク第２弾（前編）",
+          "url": "https://www.youtube.com/watch?v=U4Ta-fma5Dg",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "SIkpR_z2PXk",
+          "titulo": "ミッチーのスローピッチジャーク（後編）",
+          "url": "https://www.youtube.com/watch?v=SIkpR_z2PXk",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "vj9HxRD7eSY",
+          "titulo": "ミッチーのスローピッチジャーク（前編）",
+          "url": "https://www.youtube.com/watch?v=vj9HxRD7eSY",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Trsd8AVeDxU",
+          "titulo": "POWER FIGHT　スローピッチジャーク 鹿児島県草垣群島",
+          "url": "https://www.youtube.com/watch?v=Trsd8AVeDxU",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "47lh7V6CI_w",
+          "titulo": "土佐湾沖の近海ジギング（後編）",
+          "url": "https://www.youtube.com/watch?v=47lh7V6CI_w",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "8w-YPmfmmjA",
+          "titulo": "土佐湾沖の近海ジギング（前編）",
+          "url": "https://www.youtube.com/watch?v=8w-YPmfmmjA",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "u20kyHgVJTE",
+          "titulo": "はじめてのスローピッチジャーク後編　スタッフ島田君に教えてみた",
+          "url": "https://www.youtube.com/watch?v=u20kyHgVJTE",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "aSH_BW4nLj0",
+          "titulo": "はじめてのスローピッチジャーク前編　スタッフ島田君に教えてみた",
+          "url": "https://www.youtube.com/watch?v=aSH_BW4nLj0",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        70,
+        100,
+        130,
+        150,
+        180,
+        200,
+        220,
+        250,
+        270,
+        300,
+        330,
+        350,
+        380,
+        400,
+        430,
+        450,
+        480,
+        500,
+        530,
+        550,
+        600,
+        630,
+        650,
+        700,
+        730,
+        750,
+        800,
+        830,
+        850,
+        900,
+        930,
+        1000,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/slowskip_fb.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/slowskip_fb.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=8"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    },
+    {
+      "slug": "slow-skip-freq",
+      "modalidade_oficial": "vertical",
+      "trecho": "ロングフォールジャークに最適なジグとして開発されたのが「スロースキップFreq」。",
+      "url_modalidade": "https://www.deepliner.com/jig/slowskip_freq.html",
+      "tipo_evidencia_modalidade": "descrição do produto publicada pelo fabricante",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 270,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 330,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 380,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 430,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 480,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 530,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 550,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 580,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 650,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 680,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 730,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 750,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 780,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 830,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 850,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 880,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 950,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_freq.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "vfnHsZ8IQx0",
+          "titulo": "「スロースキップFreq 解説」ディープライナー",
+          "url": "https://www.youtube.com/watch?v=vfnHsZ8IQx0",
+          "canal": "DEEPLINER",
+          "canal_id": "UCfHK6khQcVPBxd12VjWWILg",
+          "fonte_oficialidade": "https://www.deepliner.com/movie/freq.html",
+          "vinculo_modelo": "vídeo explicativo do produto vinculado pelo fabricante",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "DCiXz2-8uHI",
+          "titulo": "初のモルディブでスローピッチ『船長とのコミニケーションが大切』 前編",
+          "url": "https://www.youtube.com/watch?v=DCiXz2-8uHI",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "5yODkj2dNcU",
+          "titulo": "2026 6月 悪天候の足摺沖で釣れるのか！？『この魚1人で獲れるか！？』 後編",
+          "url": "https://www.youtube.com/watch?v=5yODkj2dNcU",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "l97oietOab4",
+          "titulo": "2026 6月 悪天候の足摺沖で釣れるのか！？前編",
+          "url": "https://www.youtube.com/watch?v=l97oietOab4",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "ESG20TwR-xk",
+          "titulo": "『琵琶湖』ロジカルビットでビワマスチャレンジ後編",
+          "url": "https://www.youtube.com/watch?v=ESG20TwR-xk",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "HCAjHWTtRy8",
+          "titulo": "『琵琶湖』ロジカルビットでビワマスチャレンジ前編",
+          "url": "https://www.youtube.com/watch?v=HCAjHWTtRy8",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "oqkiFvWgKek",
+          "titulo": "天草　竜宝丸でスローピッチジャーク（後編）",
+          "url": "https://www.youtube.com/watch?v=oqkiFvWgKek",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "VxlP4CCztgE",
+          "titulo": "徳島水天丸でＳＬＪ",
+          "url": "https://www.youtube.com/watch?v=VxlP4CCztgE",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "xdUwnOH5t-A",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ後編",
+          "url": "https://www.youtube.com/watch?v=xdUwnOH5t-A",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "JgqxbbbCT_k",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ中編",
+          "url": "https://www.youtube.com/watch?v=JgqxbbbCT_k",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Le9aW86qQB0",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ前編",
+          "url": "https://www.youtube.com/watch?v=Le9aW86qQB0",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "SIkpR_z2PXk",
+          "titulo": "ミッチーのスローピッチジャーク（後編）",
+          "url": "https://www.youtube.com/watch?v=SIkpR_z2PXk",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "vj9HxRD7eSY",
+          "titulo": "ミッチーのスローピッチジャーク（前編）",
+          "url": "https://www.youtube.com/watch?v=vj9HxRD7eSY",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        220,
+        250,
+        270,
+        300,
+        330,
+        350,
+        380,
+        430,
+        450,
+        480,
+        500,
+        530,
+        550,
+        580,
+        600,
+        650,
+        680,
+        700,
+        730,
+        750,
+        780,
+        800,
+        830,
+        850,
+        880,
+        900,
+        950,
+        1000,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/slowskip_freq.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/slowskip_freq.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=9"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos.",
+      "observacao_modalidade": "O texto oficial identifica long fall jerk; a associação a slow pitch também está documentada no vídeo oficial https://www.youtube.com/watch?v=oqkiFvWgKek, cujo título e lista de jigs usados foram consultados."
+    },
+    {
+      "slug": "slow-skip-ovo",
+      "modalidade_oficial": "vertical",
+      "trecho": "スローピッチの「静」の極致。",
+      "url_modalidade": "https://www.deepliner.com/doc/20260622151414.pdf#page=11",
+      "pagina_pdf_modalidade": 11,
+      "tipo_evidencia_modalidade": "descrição do produto no catálogo oficial Vol.10, junho de 2026",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 280,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 330,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 380,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 430,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 480,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 530,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 550,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 580,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 650,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 750,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 850,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 950,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_ovo.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "ESG20TwR-xk",
+          "titulo": "『琵琶湖』ロジカルビットでビワマスチャレンジ後編",
+          "url": "https://www.youtube.com/watch?v=ESG20TwR-xk",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "HCAjHWTtRy8",
+          "titulo": "『琵琶湖』ロジカルビットでビワマスチャレンジ前編",
+          "url": "https://www.youtube.com/watch?v=HCAjHWTtRy8",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "VxlP4CCztgE",
+          "titulo": "徳島水天丸でＳＬＪ",
+          "url": "https://www.youtube.com/watch?v=VxlP4CCztgE",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "xdUwnOH5t-A",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ後編",
+          "url": "https://www.youtube.com/watch?v=xdUwnOH5t-A",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "JgqxbbbCT_k",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ中編",
+          "url": "https://www.youtube.com/watch?v=JgqxbbbCT_k",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Le9aW86qQB0",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ前編",
+          "url": "https://www.youtube.com/watch?v=Le9aW86qQB0",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        220,
+        250,
+        280,
+        300,
+        330,
+        350,
+        380,
+        400,
+        430,
+        450,
+        480,
+        500,
+        530,
+        550,
+        580,
+        600,
+        650,
+        700,
+        750,
+        800,
+        850,
+        900,
+        950,
+        1000,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/slowskip_ovo.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/slowskip_ovo.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=11"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    },
+    {
+      "slug": "slow-skip-vb",
+      "modalidade_oficial": "vertical",
+      "trecho": "リーリング1/1から1/8までのスロージャークに対応し",
+      "url_modalidade": "https://www.deepliner.com/jig/slowskip_vb.html",
+      "tipo_evidencia_modalidade": "descrição do produto publicada pelo fabricante",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 270,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 330,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 380,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 430,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 480,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 550,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 650,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 750,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 850,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 950,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vb.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "mrlzfv21_KY",
+          "titulo": "「スロースキップVB 解説」ディープライナー",
+          "url": "https://www.youtube.com/watch?v=mrlzfv21_KY",
+          "canal": "DEEPLINER",
+          "canal_id": "UCfHK6khQcVPBxd12VjWWILg",
+          "fonte_oficialidade": "https://www.deepliner.com/movie/vb.html",
+          "vinculo_modelo": "vídeo explicativo do produto vinculado pelo fabricante",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "DCiXz2-8uHI",
+          "titulo": "初のモルディブでスローピッチ『船長とのコミニケーションが大切』 前編",
+          "url": "https://www.youtube.com/watch?v=DCiXz2-8uHI",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "5yODkj2dNcU",
+          "titulo": "2026 6月 悪天候の足摺沖で釣れるのか！？『この魚1人で獲れるか！？』 後編",
+          "url": "https://www.youtube.com/watch?v=5yODkj2dNcU",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "l97oietOab4",
+          "titulo": "2026 6月 悪天候の足摺沖で釣れるのか！？前編",
+          "url": "https://www.youtube.com/watch?v=l97oietOab4",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "ESG20TwR-xk",
+          "titulo": "『琵琶湖』ロジカルビットでビワマスチャレンジ後編",
+          "url": "https://www.youtube.com/watch?v=ESG20TwR-xk",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "HCAjHWTtRy8",
+          "titulo": "『琵琶湖』ロジカルビットでビワマスチャレンジ前編",
+          "url": "https://www.youtube.com/watch?v=HCAjHWTtRy8",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "bB0JBVjsX1w",
+          "titulo": "宮崎県新鋭丸でスローピッチジャーク（後編）",
+          "url": "https://www.youtube.com/watch?v=bB0JBVjsX1w",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Cd7CefGCg-k",
+          "titulo": "宮崎県新鋭丸でスローピッチジャーク（前編）",
+          "url": "https://www.youtube.com/watch?v=Cd7CefGCg-k",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "diLGgF_Yqzk",
+          "titulo": "長崎県和幸丸でジギング3/3",
+          "url": "https://www.youtube.com/watch?v=diLGgF_Yqzk",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "AesSqcDK5jE",
+          "titulo": "長崎県和幸丸でジギング2/3『イサギ狙いがとんでもないことに！？』",
+          "url": "https://www.youtube.com/watch?v=AesSqcDK5jE",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "3Gou7EmsoVc",
+          "titulo": "長崎県和幸丸でジギング1/3",
+          "url": "https://www.youtube.com/watch?v=3Gou7EmsoVc",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "VxlP4CCztgE",
+          "titulo": "徳島水天丸でＳＬＪ",
+          "url": "https://www.youtube.com/watch?v=VxlP4CCztgE",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "uNqXgw1FkLg",
+          "titulo": "DEEPLINERユーザー達とグァムトリップ！",
+          "url": "https://www.youtube.com/watch?v=uNqXgw1FkLg",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "gG02Gf45mHM",
+          "titulo": "スローピッチジャークのススメ2-3 (釣りビジョンVOD)",
+          "url": "https://www.youtube.com/watch?v=gG02Gf45mHM",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "9vDbRDpXz24",
+          "titulo": "はじめてのスローピッチジャーク第２弾（後編）",
+          "url": "https://www.youtube.com/watch?v=9vDbRDpXz24",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "U4Ta-fma5Dg",
+          "titulo": "はじめてのスローピッチジャーク第２弾（前編）",
+          "url": "https://www.youtube.com/watch?v=U4Ta-fma5Dg",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "xdUwnOH5t-A",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ後編",
+          "url": "https://www.youtube.com/watch?v=xdUwnOH5t-A",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "JgqxbbbCT_k",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ中編",
+          "url": "https://www.youtube.com/watch?v=JgqxbbbCT_k",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Le9aW86qQB0",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ前編",
+          "url": "https://www.youtube.com/watch?v=Le9aW86qQB0",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Trsd8AVeDxU",
+          "titulo": "POWER FIGHT　スローピッチジャーク 鹿児島県草垣群島",
+          "url": "https://www.youtube.com/watch?v=Trsd8AVeDxU",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "47lh7V6CI_w",
+          "titulo": "土佐湾沖の近海ジギング（後編）",
+          "url": "https://www.youtube.com/watch?v=47lh7V6CI_w",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "8w-YPmfmmjA",
+          "titulo": "土佐湾沖の近海ジギング（前編）",
+          "url": "https://www.youtube.com/watch?v=8w-YPmfmmjA",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "u20kyHgVJTE",
+          "titulo": "はじめてのスローピッチジャーク後編　スタッフ島田君に教えてみた",
+          "url": "https://www.youtube.com/watch?v=u20kyHgVJTE",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "aSH_BW4nLj0",
+          "titulo": "はじめてのスローピッチジャーク前編　スタッフ島田君に教えてみた",
+          "url": "https://www.youtube.com/watch?v=aSH_BW4nLj0",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        220,
+        250,
+        270,
+        300,
+        330,
+        350,
+        380,
+        400,
+        430,
+        450,
+        480,
+        500,
+        550,
+        600,
+        650,
+        700,
+        750,
+        800,
+        850,
+        900,
+        950,
+        1000,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/slowskip_vb.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/slowskip_vb.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=6"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    },
+    {
+      "slug": "slow-skip-vib",
+      "modalidade_oficial": "vertical",
+      "trecho": "ショートスローピッチ主体でスローピッチ、",
+      "url_modalidade": "https://www.deepliner.com/jig/slowskip_vib.html",
+      "tipo_evidencia_modalidade": "descrição do produto publicada pelo fabricante",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 55,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 75,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 95,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 210,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 280,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 330,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 380,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 430,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 480,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 540,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 570,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 650,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 750,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 850,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 950,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/slowskip_vib.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "z4Kt6A5bWQo",
+          "titulo": "「スロースキップVib 解説」ディープライナー",
+          "url": "https://www.youtube.com/watch?v=z4Kt6A5bWQo",
+          "canal": "DEEPLINER",
+          "canal_id": "UCfHK6khQcVPBxd12VjWWILg",
+          "fonte_oficialidade": "https://www.deepliner.com/movie/vib.html",
+          "vinculo_modelo": "vídeo explicativo do produto vinculado pelo fabricante",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "gG02Gf45mHM",
+          "titulo": "スローピッチジャークのススメ2-3 (釣りビジョンVOD)",
+          "url": "https://www.youtube.com/watch?v=gG02Gf45mHM",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        55,
+        75,
+        95,
+        130,
+        150,
+        180,
+        210,
+        250,
+        280,
+        300,
+        330,
+        350,
+        380,
+        400,
+        430,
+        450,
+        480,
+        500,
+        540,
+        570,
+        650,
+        700,
+        750,
+        800,
+        850,
+        900,
+        950,
+        1000,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/slowskip_vib.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/slowskip_vib.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=10"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    },
+    {
+      "slug": "spindle-n",
+      "modalidade_oficial": "vertical",
+      "trecho": "Spindle-N was designed to produce while “Soft” Slow Pitching",
+      "url_modalidade": "https://www.deepliner.com/en/jig/spindle-n_eng.html",
+      "tipo_evidencia_modalidade": "descrição do produto publicada pelo fabricante em inglês",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 210,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 270,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 330,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 380,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 550,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 650,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 750,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 850,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 950,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 1100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 1200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 1300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 1400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle-n.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "oqkiFvWgKek",
+          "titulo": "天草　竜宝丸でスローピッチジャーク（後編）",
+          "url": "https://www.youtube.com/watch?v=oqkiFvWgKek",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "6I8a6dhyL38",
+          "titulo": "天草 竜宝丸でスローピッチジャーク（前編）",
+          "url": "https://www.youtube.com/watch?v=6I8a6dhyL38",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        210,
+        250,
+        270,
+        300,
+        330,
+        350,
+        380,
+        400,
+        450,
+        500,
+        550,
+        600,
+        650,
+        700,
+        750,
+        800,
+        850,
+        900,
+        950,
+        1000,
+        1100,
+        1200,
+        1300,
+        1400,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/spindle-n.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/spindle-n.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=18"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    },
+    {
+      "slug": "spindle",
+      "modalidade_oficial": "vertical",
+      "trecho": "スローピッチジャークの万能選手。",
+      "url_modalidade": "https://www.deepliner.com/doc/20260622151414.pdf#page=17",
+      "pagina_pdf_modalidade": 17,
+      "tipo_evidencia_modalidade": "descrição do produto no catálogo oficial Vol.10, junho de 2026",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 210,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 270,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 330,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 380,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 550,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 650,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 750,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 850,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 950,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 1100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 1200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 1300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 1400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spindle.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "ESG20TwR-xk",
+          "titulo": "『琵琶湖』ロジカルビットでビワマスチャレンジ後編",
+          "url": "https://www.youtube.com/watch?v=ESG20TwR-xk",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "HCAjHWTtRy8",
+          "titulo": "『琵琶湖』ロジカルビットでビワマスチャレンジ前編",
+          "url": "https://www.youtube.com/watch?v=HCAjHWTtRy8",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "VxlP4CCztgE",
+          "titulo": "徳島水天丸でＳＬＪ",
+          "url": "https://www.youtube.com/watch?v=VxlP4CCztgE",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "uNqXgw1FkLg",
+          "titulo": "DEEPLINERユーザー達とグァムトリップ！",
+          "url": "https://www.youtube.com/watch?v=uNqXgw1FkLg",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "gG02Gf45mHM",
+          "titulo": "スローピッチジャークのススメ2-3 (釣りビジョンVOD)",
+          "url": "https://www.youtube.com/watch?v=gG02Gf45mHM",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "xdUwnOH5t-A",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ後編",
+          "url": "https://www.youtube.com/watch?v=xdUwnOH5t-A",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "JgqxbbbCT_k",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ中編",
+          "url": "https://www.youtube.com/watch?v=JgqxbbbCT_k",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Le9aW86qQB0",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ前編",
+          "url": "https://www.youtube.com/watch?v=Le9aW86qQB0",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Trsd8AVeDxU",
+          "titulo": "POWER FIGHT　スローピッチジャーク 鹿児島県草垣群島",
+          "url": "https://www.youtube.com/watch?v=Trsd8AVeDxU",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "47lh7V6CI_w",
+          "titulo": "土佐湾沖の近海ジギング（後編）",
+          "url": "https://www.youtube.com/watch?v=47lh7V6CI_w",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        210,
+        250,
+        270,
+        300,
+        330,
+        350,
+        380,
+        400,
+        450,
+        500,
+        550,
+        600,
+        650,
+        700,
+        750,
+        800,
+        850,
+        900,
+        950,
+        1000,
+        1100,
+        1200,
+        1300,
+        1400,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/spindle.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/spindle.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=17"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    },
+    {
+      "slug": "spy-c",
+      "modalidade_oficial": "vertical",
+      "trecho": "標準的なスローピッチジャークのアプローチをしづらい場面で活躍。",
+      "url_modalidade": "https://www.deepliner.com/jig/spy-c.html",
+      "tipo_evidencia_modalidade": "descrição do produto publicada pelo fabricante",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 270,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 1200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-c.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "DCiXz2-8uHI",
+          "titulo": "初のモルディブでスローピッチ『船長とのコミニケーションが大切』 前編",
+          "url": "https://www.youtube.com/watch?v=DCiXz2-8uHI",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "5yODkj2dNcU",
+          "titulo": "2026 6月 悪天候の足摺沖で釣れるのか！？『この魚1人で獲れるか！？』 後編",
+          "url": "https://www.youtube.com/watch?v=5yODkj2dNcU",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "l97oietOab4",
+          "titulo": "2026 6月 悪天候の足摺沖で釣れるのか！？前編",
+          "url": "https://www.youtube.com/watch?v=l97oietOab4",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "oqkiFvWgKek",
+          "titulo": "天草　竜宝丸でスローピッチジャーク（後編）",
+          "url": "https://www.youtube.com/watch?v=oqkiFvWgKek",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "6I8a6dhyL38",
+          "titulo": "天草 竜宝丸でスローピッチジャーク（前編）",
+          "url": "https://www.youtube.com/watch?v=6I8a6dhyL38",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "1gOJwfSDq5A",
+          "titulo": "ディープライナー  SPY-Cで大型カンパチGET！／Greater amberjack　DEEPLINER",
+          "url": "https://www.youtube.com/watch?v=1gOJwfSDq5A",
+          "canal": "DEEPLINER",
+          "canal_id": "UCfHK6khQcVPBxd12VjWWILg",
+          "fonte_oficialidade": "https://www.deepliner.com/movie/spy.html",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        220,
+        250,
+        270,
+        300,
+        350,
+        400,
+        450,
+        500,
+        600,
+        700,
+        800,
+        900,
+        1000,
+        1200,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/spy-c.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/spy-c.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=16"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    },
+    {
+      "slug": "spy-n",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://www.deepliner.com/jig/spy-n.html",
+      "observacao_modalidade": "Nas fontes consultadas não encontrei uma classificação explícita deste modelo como vertical ou slow pitch. A referência a testes em barco e as hashtags gerais do canal não foram usadas para criar essa classificação.",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 550,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 850,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 950,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-n.html"
+        }
+      ],
+      "videos": [],
+      "pesos_g_confirmados_pagina": [
+        30,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        220,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600,
+        700,
+        800,
+        850,
+        900,
+        950,
+        1000,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/spy-n.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/spy-n.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=15"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    },
+    {
+      "slug": "spy-v",
+      "modalidade_oficial": "vertical",
+      "trecho": "スローピッチジャークやロングフォールジャークで、青物だけでなく底物にも効果がある事が判明",
+      "url_modalidade": "https://www.deepliner.com/jig/spy-v.html",
+      "tipo_evidencia_modalidade": "descrição do produto publicada pelo fabricante",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 550,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 850,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 950,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy-v.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "NXz5YmTlp4I",
+          "titulo": "「SPY-V 解説」ディープライナー",
+          "url": "https://www.youtube.com/watch?v=NXz5YmTlp4I",
+          "canal": "DEEPLINER",
+          "canal_id": "UCfHK6khQcVPBxd12VjWWILg",
+          "fonte_oficialidade": "https://www.deepliner.com/movie/spyv.html",
+          "vinculo_modelo": "vídeo explicativo do produto vinculado pelo fabricante",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "uNqXgw1FkLg",
+          "titulo": "DEEPLINERユーザー達とグァムトリップ！",
+          "url": "https://www.youtube.com/watch?v=uNqXgw1FkLg",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "gG02Gf45mHM",
+          "titulo": "スローピッチジャークのススメ2-3 (釣りビジョンVOD)",
+          "url": "https://www.youtube.com/watch?v=gG02Gf45mHM",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Trsd8AVeDxU",
+          "titulo": "POWER FIGHT　スローピッチジャーク 鹿児島県草垣群島",
+          "url": "https://www.youtube.com/watch?v=Trsd8AVeDxU",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "47lh7V6CI_w",
+          "titulo": "土佐湾沖の近海ジギング（後編）",
+          "url": "https://www.youtube.com/watch?v=47lh7V6CI_w",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        220,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600,
+        700,
+        800,
+        850,
+        900,
+        950,
+        1000,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/spy-v.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/spy-v.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=14"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    },
+    {
+      "slug": "spy",
+      "modalidade_oficial": "vertical",
+      "trecho": "スローピッチでは大型の根魚から遊泳力のある青物まで幅広く対応。",
+      "url_modalidade": "https://www.deepliner.com/jig/spy.html",
+      "tipo_evidencia_modalidade": "descrição do produto publicada pelo fabricante",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 140,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/spy.html"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/doc/20260622151414.pdf#page=13",
+          "pagina_pdf": 13
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/doc/20260622151414.pdf#page=13",
+          "pagina_pdf": 13
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/doc/20260622151414.pdf#page=13",
+          "pagina_pdf": 13
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/doc/20260622151414.pdf#page=13",
+          "pagina_pdf": 13
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/doc/20260622151414.pdf#page=13",
+          "pagina_pdf": 13
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/doc/20260622151414.pdf#page=13",
+          "pagina_pdf": 13
+        },
+        {
+          "peso_g": 1300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/doc/20260622151414.pdf#page=13",
+          "pagina_pdf": 13
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/doc/20260622151414.pdf#page=13",
+          "pagina_pdf": 13
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "6unemPxkvV8",
+          "titulo": "「SPY 解説」ディープライナー",
+          "url": "https://www.youtube.com/watch?v=6unemPxkvV8",
+          "canal": "DEEPLINER",
+          "canal_id": "UCfHK6khQcVPBxd12VjWWILg",
+          "fonte_oficialidade": "https://www.deepliner.com/movie/spy.html",
+          "vinculo_modelo": "vídeo explicativo do produto vinculado pelo fabricante",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "DCiXz2-8uHI",
+          "titulo": "初のモルディブでスローピッチ『船長とのコミニケーションが大切』 前編",
+          "url": "https://www.youtube.com/watch?v=DCiXz2-8uHI",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "ESG20TwR-xk",
+          "titulo": "『琵琶湖』ロジカルビットでビワマスチャレンジ後編",
+          "url": "https://www.youtube.com/watch?v=ESG20TwR-xk",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "HCAjHWTtRy8",
+          "titulo": "『琵琶湖』ロジカルビットでビワマスチャレンジ前編",
+          "url": "https://www.youtube.com/watch?v=HCAjHWTtRy8",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "oqkiFvWgKek",
+          "titulo": "天草　竜宝丸でスローピッチジャーク（後編）",
+          "url": "https://www.youtube.com/watch?v=oqkiFvWgKek",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "VxlP4CCztgE",
+          "titulo": "徳島水天丸でＳＬＪ",
+          "url": "https://www.youtube.com/watch?v=VxlP4CCztgE",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "xdUwnOH5t-A",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ後編",
+          "url": "https://www.youtube.com/watch?v=xdUwnOH5t-A",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "JgqxbbbCT_k",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ中編",
+          "url": "https://www.youtube.com/watch?v=JgqxbbbCT_k",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "Le9aW86qQB0",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ前編",
+          "url": "https://www.youtube.com/watch?v=Le9aW86qQB0",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        80,
+        100,
+        140,
+        180,
+        250,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900,
+        1000
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/spy.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/spy.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=13"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos.",
+      "pesos_g_catalogo_2026": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900,
+        1000,
+        1300,
+        1500
+      ],
+      "fonte_pesos_catalogo_2026": "https://www.deepliner.com/doc/20260622151414.pdf#page=13",
+      "pagina_pdf_pesos": 13,
+      "divergencia_pesos": "A página HTML mantém 140 g; o catálogo de 2026 lista outros pesos adicionais e omite 140 g. Não interpretei a omissão como descontinuação e não removi nenhum peso fornecido."
+    },
+    {
+      "slug": "super-rocket",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://www.deepliner.com/jig/super-rocket.html",
+      "observacao_modalidade": "O fabricante o chama de modelo high pitch e publica demonstrações desse uso. Não converti automaticamente high pitch em vertical; a expressão sobre potência vertical descreve o movimento.",
+      "tecnica_expressa_pelo_fabricante": "ハイピッチ系モデル",
+      "fonte_tecnica": "https://www.deepliner.com/jig/super-rocket.html",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/super-rocket.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/super-rocket.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/super-rocket.html"
+        },
+        {
+          "peso_g": 140,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/super-rocket.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/super-rocket.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/super-rocket.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/super-rocket.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/super-rocket.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/super-rocket.html"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/super-rocket.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/super-rocket.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "kE84__9NGbg",
+          "titulo": "ジグ泳がすシャクリ合ってます！？",
+          "url": "https://www.youtube.com/watch?v=kE84__9NGbg",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        },
+        {
+          "id_youtube": "NC12Pd5GsSY",
+          "titulo": "ハイピッチという選択肢",
+          "url": "https://www.youtube.com/watch?v=NC12Pd5GsSY",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        80,
+        100,
+        140,
+        180,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/super-rocket.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/super-rocket.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=12"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    },
+    {
+      "slug": "vb-beta",
+      "modalidade_oficial": "vertical",
+      "trecho": "しまなみエリア武士サムライでスーパーライトスローピッチ中編",
+      "url_modalidade": "https://www.youtube.com/watch?v=JgqxbbbCT_k",
+      "trecho_identificacao_modelo": "VBｰβ",
+      "contexto_identificacao_modelo": "O modelo aparece em 使用ジグ, a lista de jigs usados da descrição deste vídeo. O título oficial identifica a modalidade.",
+      "tipo_evidencia_modalidade": "título e lista de jigs usados no mesmo vídeo do canal oficial",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 900,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 1300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        },
+        {
+          "peso_g": 1500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://www.deepliner.com/jig/vb-beta.html"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "JgqxbbbCT_k",
+          "titulo": "しまなみエリア武士サムライでスーパーライトスローピッチ中編",
+          "url": "https://www.youtube.com/watch?v=JgqxbbbCT_k",
+          "canal": "Fishing Guide DEEPLINER",
+          "canal_id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+          "fonte_oficialidade": "https://www.deepliner.com/index.htm",
+          "vinculo_modelo": "modelo identificado no título ou na lista de jigs usados da descrição do próprio canal",
+          "disponibilidade_verificada": "ativo; título, descrição e canal conferidos nos metadados do YouTube"
+        }
+      ],
+      "pesos_g_confirmados_pagina": [
+        30,
+        40,
+        60,
+        80,
+        100,
+        130,
+        150,
+        180,
+        200,
+        250,
+        300,
+        350,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900,
+        1000,
+        1300,
+        1500
+      ],
+      "fonte_pesos": "https://www.deepliner.com/jig/vb-beta.html",
+      "comprimento_inclui_olhal_anel": "não verificado",
+      "comprimento_inclui_assist_hook": "não verificado",
+      "fonte_criterio_medicao": [
+        "https://www.deepliner.com/jig/vb-beta.html",
+        "https://www.deepliner.com/doc/20260622151414.pdf#page=20"
+      ],
+      "observacao_comprimentos": "A página e a ficha no catálogo oficial informam pesos, mas não trazem comprimento numérico em milímetros. As imagens em tamanho real não foram medidas nem convertidas em comprimentos."
+    }
+  ],
+  "cobertura": {
+    "catalogo_atual": "17 modelos confirmados: 15 da lista enviada e 2 adicionais no catálogo oficial Vol.10 de junho de 2026.",
+    "catalogo_historico_descontinuados": "não verificado",
+    "descontinuados_confirmados": [],
+    "observacao_descontinuados": "Nenhum modelo foi identificado expressamente como descontinuado nas fontes oficiais consultadas. Isso não prova a inexistência de modelos históricos não recuperados.",
+    "paginas_dos_15_modelos": "Todas as 15 páginas oficiais fornecidas foram abertas e o conteúdo de produto foi conferido.",
+    "comprimentos": "Nenhum comprimento numérico em milímetros foi encontrado para os pesos verificados.",
+    "modalidade_vertical_com_evidencia": 13,
+    "sem_classificacao_oficial": [
+      "spy-n",
+      "super-rocket"
+    ],
+    "videos_unicos_associados_aos_15_modelos": 37,
+    "videos_consultados_metadados": 60,
+    "limite_verificacao_videos": "Foram conferidos títulos, descrições, identificadores de canal e disponibilidade no YouTube. Não houve revisão audiovisual integral nem transcrição de todos os vídeos; vídeos sem identificação documental do modelo foram excluídos. Hashtags genéricas com todos os modelos não contam como identificação de produto."
+  },
+  "fontes_gerais": {
+    "site": "https://www.deepliner.com/",
+    "entrada_fabricante": "https://www.deepliner.com/index.htm",
+    "lista_produtos": "https://www.deepliner.com/item.html",
+    "mapa_site": "https://www.deepliner.com/map.html",
+    "catalogo": {
+      "url": "https://www.deepliner.com/doc/20260622151414.pdf",
+      "titulo_verificado_visualmente": "ITEM COLLECTION Vol.10, June 2026",
+      "paginas_arquivo": 52,
+      "numeracao": "Páginas do arquivo PDF, começando em 1 pela capa. Fragmentos #page=N identificam a página.",
+      "sha256": "6cd14b75dc56d524f889a54a33911d0fddba6ad3a7996901ae2ba6ed576889ca"
+    },
+    "canal_atual": {
+      "id": "UCt6B5Zjcoa_gBzHyacpbyCQ",
+      "url": "https://www.youtube.com/channel/UCt6B5Zjcoa_gBzHyacpbyCQ",
+      "nome": "Fishing Guide DEEPLINER",
+      "fonte_oficialidade": "https://www.deepliner.com/index.htm"
+    },
+    "canal_anterior": {
+      "id": "UCfHK6khQcVPBxd12VjWWILg",
+      "url": "https://www.youtube.com/channel/UCfHK6khQcVPBxd12VjWWILg",
+      "nome": "DEEPLINER",
+      "fontes_oficialidade": [
+        "https://www.deepliner.com/movie/vb.html",
+        "https://www.deepliner.com/movie/cx.html",
+        "https://www.deepliner.com/movie/spy.html"
+      ],
+      "observacao": "Vídeos deste canal estão incorporados nas páginas oficiais acessadas pelos QR codes do catálogo."
+    }
+  },
+  "notas_de_verificacao": [
+    "Vigente significa que o modelo está apresentado no catálogo oficial atual. Não é uma afirmação de disponibilidade de estoque ou de todos os pesos.",
+    "Não criar fichas duplicadas para SPY FIVE/SPY-V, SPY NARROW/SPY-N ou SPINDLE NARROW/Spindle-N: são nomes encontrados em versões oficiais da mesma ficha.",
+    "Release Jig Spindle foi excluído dos modelos de isca: a página oficial https://www.deepliner.com/other/releasejig_spindle.html o apresenta como dispositivo de devolução de peixes à profundidade, e não como isca para capturá-los.",
+    "O PDF servido em https://www.deepliner.com/doc/20221128151414.pdf tem os mesmos bytes do catálogo Vol.10 de 2026 nesta consulta; seu nome de arquivo não foi considerado prova de uma edição histórica de 2022.",
+    "As páginas em inglês e algumas páginas antigas divergem das listas de pesos japonesas. Para os 15 modelos, os pesos informados pelo usuário foram confrontados com as páginas japonesas, que os confirmam. A divergência SPY versus catálogo de 2026 foi preservada no respectivo registro.",
+    "SPINDOL, SPINDOL-N e MEGASPINDOL são grafias usadas nas listas de equipamento do próprio canal. Nos vínculos de vídeos, correspondem a Spindle, Spindle-N e Mega Spindle, respectivamente; as descrições originais não foram corrigidas nem apresentadas como nomes oficiais novos.",
+    "Campos fonte em comprimentos com valor não verificado identificam a página consultada; não significam que a página publica uma medida.",
+    "Preservar comprimentos já confirmados na base. Valores não verificado não autorizam apagar dados existentes."
+  ],
+  "paginas_antigas_consultadas": [
+    {
+      "url": "https://www.deepliner.com/jig07.html",
+      "final_url": "https://www.deepliner.com/jig07.html",
+      "title": [
+        "メタルジグ｜ディープライナー　株式会社ディーパース・ファクトリー"
+      ]
+    },
+    {
+      "url": "https://www.deepliner.com/jig08.html",
+      "final_url": "https://www.deepliner.com/jig08.html",
+      "title": [
+        "メタルジグ｜ディープライナー　株式会社ディーパース・ファクトリー"
+      ]
+    },
+    {
+      "url": "https://www.deepliner.com/spy-c.html",
+      "final_url": "https://www.deepliner.com/",
+      "title": [
+        "ディープライナー　株式会社ディーパース・ファクトリー"
+      ]
+    },
+    {
+      "url": "https://www.deepliner.com/jig09.html",
+      "final_url": "https://www.deepliner.com/jig09.html",
+      "title": [
+        "メタルジグ｜ディープライナー　株式会社ディーパース・ファクトリー"
+      ]
+    },
+    {
+      "url": "https://www.deepliner.com/jig10.html",
+      "final_url": "https://www.deepliner.com/jig10.html",
+      "title": [
+        "メタルジグ｜ディープライナー　株式会社ディーパース・ファクトリー"
+      ]
+    },
+    {
+      "url": "https://www.deepliner.com/jig11.html",
+      "final_url": "https://www.deepliner.com/",
+      "title": [
+        "ディープライナー　株式会社ディーパース・ファクトリー"
+      ]
+    },
+    {
+      "url": "https://www.deepliner.com/jig12.html",
+      "final_url": "https://www.deepliner.com/",
+      "title": [
+        "ディープライナー　株式会社ディーパース・ファクトリー"
+      ]
+    },
+    {
+      "url": "https://www.deepliner.com/labs/qa.html",
+      "final_url": "https://www.deepliner.com/",
+      "title": [
+        "ディープライナー　株式会社ディーパース・ファクトリー"
+      ]
+    }
+  ],
+  "videos_paginas_sem_video_disponivel": [
+    {
+      "url": "https://www.deepliner.com/movie/vbbeta.html",
+      "resultado": "Página de explicação existente, mas exibe coming_soon.jpg, sem identificador de vídeo."
+    },
+    {
+      "url": "https://www.deepliner.com/movie/cxbeta.html",
+      "resultado": "Página de explicação existente, mas exibe coming_soon.jpg, sem identificador de vídeo."
+    },
+    {
+      "url": "https://www.deepliner.com/movie.html",
+      "id_youtube_indicado": "MfNLE8xPfTI",
+      "resultado": "O vídeo incorporado retorna indisponível no YouTube; excluído dos modelos."
+    }
+  ],
+  "nao_coberto": [
+    "Histórico integral de modelos descontinuados e páginas antigas removidas do site oficial.",
+    "Comprimentos numéricos por peso e critérios de inclusão do olhal/anel ou assist hook, não encontrados nas fontes oficiais consultadas.",
+    "Classificação explícita como vertical/slow pitch para SPY-N e Super Rocket, segundo o critério conservador descrito nos registros.",
+    "Conteúdo falado ou visual de vídeos que não identificam o modelo no título, na descrição ou em uma página de produto do fabricante."
+  ]
+}

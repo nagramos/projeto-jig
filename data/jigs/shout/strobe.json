@@ -238,7 +238,24 @@
     "main": "/images/jigs/shout/strobe/022.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "8lrCgLs6poI",
+      "title": "【巨大真鯛捕獲！】STROBE &FLASH 五目ジギングin島根沖 #２ 〜非対称&グローが効く〜",
+      "scope": "model",
+      "lang": "ja",
+      "channel": "Shout! STYLE"
+    },
+    {
+      "provider": "youtube",
+      "youtubeId": "KPhRfO2axz8",
+      "title": "【復刻版】STROBE &FLASH 五目ジギングin島根沖 #１〜フラッシングの違いがキモ〜",
+      "scope": "model",
+      "lang": "ja",
+      "channel": "Shout! STYLE"
+    }
+  ],
   "links": {
     "manufacturer": "https://shout-net.com/item/7028/",
     "additional": [],
@@ -279,5 +296,10 @@
       "image": "/images/jigs/shout/strobe/uso-3.webp",
       "source": "https://shout-net.com/wp-content/uploads/2025/02/171ST_size.jpg"
     }
-  ]
+  ],
+  "modalidade": "vertical",
+  "modalidadeFonte": {
+    "url": "https://shout-net.com/item/7028/",
+    "trecho": "スローピッチジャークやロングフォールジャークに適したセンターバランス設計の二つのジグ。"
+  }
 }

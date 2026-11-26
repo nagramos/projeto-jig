@@ -221,7 +221,16 @@
     "main": "/images/jigs/shout/splash-v-vertical/214.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "hs8yt1heh3U",
+      "title": "新作ジグ“SPLASH” –超極寒の羅臼でサクラマスを攻略せよ–",
+      "scope": "model",
+      "lang": "ja",
+      "channel": "Shout! STYLE"
+    }
+  ],
   "links": {
     "manufacturer": "https://shout-net.com/item/14538/",
     "additional": [],
@@ -262,5 +271,10 @@
       "image": "/images/jigs/shout/splash-v-vertical/uso-3.webp",
       "source": "https://shout-net.com/wp-content/uploads/2026/02/614SPv-4.jpg"
     }
-  ]
+  ],
+  "modalidade": "vertical",
+  "modalidadeFonte": {
+    "url": "https://shout-net.com/item/14538/",
+    "trecho": "スプラッシュV (バーティカル)"
+  }
 }

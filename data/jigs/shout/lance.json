@@ -394,7 +394,16 @@
     "main": "/images/jigs/shout/lance/018.webp",
     "gallery": []
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "MdkisQXbugE",
+      "title": "【全色リニューアル】ステイorランス使い分けロジック【和歌山ジギング】",
+      "scope": "model",
+      "lang": "ja",
+      "channel": "Shout! STYLE"
+    }
+  ],
   "links": {
     "manufacturer": "https://shout-net.com/item/234/",
     "additional": [],
@@ -435,5 +444,10 @@
       "image": "/images/jigs/shout/lance/uso-3.webp",
       "source": "https://shout-net.com/wp-content/uploads/2018/01/101LC-01.jpg"
     }
-  ]
+  ],
+  "modalidade": "vertical",
+  "modalidadeFonte": {
+    "url": "https://shout-net.com/item/234/",
+    "trecho": "スローピッチジャークでの誘惑のフォールアクション。"
+  }
 }

@@ -617,12 +617,12 @@ html.menu-aberto{overflow:hidden}
 .sobre-linha>summary::-webkit-details-marker{display:none}
 .sobre-linha>summary::after{content:'';flex:0 0 auto;margin-left:auto;align-self:center;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
 .sobre-linha[open]>summary::after{transform:rotate(-135deg)}
-.sl-t{font-weight:700;color:var(--ai);font-size:17px;flex:0 0 auto}
+.sl-t{font-weight:700;color:var(--ai);font-size:17px;flex:0 0 auto;margin:0;line-height:inherit}
 .sl-s{color:var(--muted);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .sl-corpo{padding:2px 18px 20px;max-width:800px}
 .fam-detalhe,.linha-tempo{max-width:760px;padding-top:6px}
 .fam-detalhe article{margin:0 0 18px}
-.fam-detalhe h4{margin:0 0 4px;font-size:16px;color:var(--ai)}
+.fam-detalhe h3{margin:0 0 4px;font-size:16px;color:var(--ai)}
 .fam-detalhe p{margin:0 0 8px;line-height:1.65}
 .fam-detalhe ul{margin:6px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.55}
 .linha-tempo ol{list-style:none;margin:0 0 0 8px;padding:0;border-left:2px solid var(--line)}
@@ -636,6 +636,13 @@ html.menu-aberto{overflow:hidden}
 .faq details{border-bottom:1px solid var(--line);padding:2px 0}
 .faq summary{cursor:pointer;font-weight:600;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
 .faq summary::-webkit-details-marker{display:none}
+.faq summary h3{margin:0;font:inherit}
+.abertura{max-width:760px;margin:22px 0 0;font-size:17px;line-height:1.65;color:var(--ink)}
+.editorial{max-width:760px;padding-top:24px}
+.maker-cat+.editorial{padding-top:0}
+.editorial>p{margin:0;line-height:1.65}
+.editorial .sec-head{margin-bottom:12px}
+.editorial.fam-detalhe,.editorial.linha-tempo{padding-top:24px}
 .faq summary::after{content:'+';color:var(--shu);font-size:20px;line-height:1}
 .faq details[open] summary::after{content:'–'}
 .faq details p{margin:0 0 14px;line-height:1.6;color:var(--ink,inherit)}

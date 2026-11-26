@@ -126,7 +126,7 @@ const EN = {
   '{n} jigs': '{n} jigs', '{n} jig': '{n} jig', 'Nenhum jig encontrado com esses filtros.': 'No jigs found with these filters.', 'Fora de linha': 'Discontinued',
   // fabricante
   'Sede': 'Headquarters', 'Fundação': 'Founded', 'Fabricação': 'Manufacturing', 'Site oficial': 'Official website',
-  'modelos': 'models', 'pesos': 'weights', 'cores cadastradas': 'colors listed', 'A marca': 'The brand', 'Sobre {n}': 'About {n}', 'Catálogo ': 'Catalog',
+  'modelos': 'models', 'pesos': 'weights', 'faixa de peso': 'weight range', 'cores cadastradas': 'colors listed', 'A marca': 'The brand', 'Sobre {n}': 'About {n}', 'Catálogo ': 'Catalog',
   'Todas as séries': 'All series', '{n} modelos': '{n} models', '{n} modelo': '{n} model',
   '{n}: {j} jigs com pesos, cores e medidas.': '{n}: {j} jigs with weights, colors and lengths.',
   // ficha

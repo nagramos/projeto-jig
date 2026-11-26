@@ -31,7 +31,7 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e 
 **Onde estamos:** Marushin importada (23 jigs; faltam cores e descrições); Nature Boys com PT/EN; **18 jigs verticais marcados** (&beat 11, MC Works 3, CB ONE 2, Seafloor Control 1, Nature Boys 1), com vídeos oficiais da Seafloor Control e da MC Works; auditoria do Gemini guardada em `docs/auditorias/` (conferida). **Retornos do ChatGPT já salvos em `docs/retornos-gpt/`:** BlueBlue (a importar), Nature Boys, Seafloor Control, CB ONE, &beat (vídeos descartados por serem genéricos), MC Works.
 
 **Ordem de trabalho (uma tarefa por sessão curta, um PR por tarefa; modelo Sonnet médio):**
-1. **Inglês urgente (item 1 da fila):** importar a BlueBlue (regras no guia: só `description.pt/en`, `ja` vazio, amostrar 3 afirmações); as 3 fichas da Maria por leitura direta; Neap Tackle e JLC (liberar os 4 hosts).
+1. **Inglês urgente (item 1 da fila):** importar a BlueBlue (regras no guia: só `description.pt/en`, `ja` vazio, amostrar 3 afirmações); as 3 fichas da Maria por leitura direta; ~~Neap Tackle~~ (feito em 26/11: 4 modelos novos + Lil Dweller 80 g; Chubee e Kaiten marcados como vertical) e JLC (hosts liberados).
 2. **Inglês estrutural (apontado pelo Gemini e confirmado):** o menu em `/en/` mostra `Learn (PT)`, `Glossary (PT)` e `Guides (PT)`. Planejar guias, glossário e aulas em inglês (começar pelos 3 guias mais úteis e pelo glossário), antes de qualquer outra coisa nova para o público estrangeiro.
 3. **Projeto vertical, continuação:** importar os retornos que o dono trouxer (Shout!, Xesta, Sea Falcon / Bluing Hearts, Tailwalk, Deep Liner, Bozles; método usado: conferir cada frase na página oficial antes de marcar); conferir o Abyss (Seafloor Control) no navegador; criar fichas novas com fotos (Swim TG, Cranky TG, scout, e as 8 da &beat: Diffuse R, Greatray, Zigray, A.I Long, &Thrust, &Rush, &Trigger, Bream); Uroco por PDF de pedidos (pesos, cores, preços e JAN; sem descrição, as páginas só têm imagens).
 4. **Editorial (SEO-02):** incluir Jackall, Jackson e Megabass em `MARCAS` de `ferramentas/gerar-gpt-seo02.js`; importar os retornos do ChatGPT por marca (Major Craft, Little Jack, Shimano, Daiwa, Palms, DUO já têm o kit).
@@ -75,6 +75,8 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e 
 ### Pendência guardada: Neap Tackle e JLC Lures (fazer depois da renovação, 25/11, 21h)
 
 Origem: pesquisa do ChatGPT em 23/11 nos sites oficiais (`neaptackle.com` e `jlclures.com`). **Tudo abaixo deve ser reconferido na página oficial antes de importar**; preços por peso ficaram "não verificados" e **não devem ser cadastrados**. Um PR por marca; descrição em português e inglês, com nota de fonte; seguir a decisão do teto de 60 g (seção 2).
+
+**Neap Tackle: FEITO em 26/11** (`ferramentas/novos/neap-tackle-completo.js`, loja Shopify oficial; tabela abaixo conferida 100%, mais a cor Electric Fusi do Kaiten e Orange/White do Chubee, que já estavam na tabela). Descrição EN = texto original da Neap; PT = tradução fiel. Chubee ("Ideal for super slow pitch jigging") e Kaiten ("Engineered for serious slow pitch and high-pitch jigging") marcados como vertical. Lil Dweller: fotos de cor corrigidas (as 4 cores mostravam a foto Rainbow). Sem preços. Tabela original:
 
 **Neap Tackle (Austrália, 1 jig no catálogo: Lil Dweller 60 g).** Faltam 4 modelos e 1 peso:
 | Modelo | Pesos | Cores |

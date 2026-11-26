@@ -13,6 +13,12 @@
       "lengthMm": null,
       "widthMm": null,
       "priceJpy": null
+    },
+    {
+      "weightG": 80,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
     }
   ],
   "variants": [],
@@ -25,7 +31,8 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        80
       ],
       "image": "/images/jigs/neap-tackle/lil-dweller/001.webp",
       "sourceImage": "https://cdn.shopify.com/s/files/1/0013/3811/4106/files/LilDwellerRainbow.jpg?v=1785730756",
@@ -39,10 +46,11 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        80
       ],
       "image": "/images/jigs/neap-tackle/lil-dweller/002.webp",
-      "sourceImage": "https://cdn.shopify.com/s/files/1/0013/3811/4106/files/LilDwellerRainbow.jpg?v=1785730756",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0013/3811/4106/files/Lil_Dweller_Pink.jpg?v=1785730768",
       "jan": []
     },
     {
@@ -53,10 +61,11 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        80
       ],
       "image": "/images/jigs/neap-tackle/lil-dweller/003.webp",
-      "sourceImage": "https://cdn.shopify.com/s/files/1/0013/3811/4106/files/LilDwellerRainbow.jpg?v=1785730756",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0013/3811/4106/files/Lil_Dweller_Blue.jpg?v=1785730776",
       "jan": []
     },
     {
@@ -67,26 +76,23 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        80
       ],
       "image": "/images/jigs/neap-tackle/lil-dweller/004.webp",
-      "sourceImage": "https://cdn.shopify.com/s/files/1/0013/3811/4106/files/LilDwellerRainbow.jpg?v=1785730756",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0013/3811/4106/files/Lil_Dweller_Green.jpg?v=1785730774",
       "jan": []
     }
   ],
   "features": [],
   "description": {
     "ja": "",
-    "en": "The Lil Dweller is the baby brother to our popular Bottom Dweller, developed alongside our girl Stevie to get the next generation of jiggers hooked. Designed to imitate small baitfish feeding near the bottom or moving through the water column, its compact profile, flash, and holographic finish make it irresistible to predatory fish. Bounce it along the bottom and it mimics a wounded baitfish. Work it through the water column and it darts like a fleeing one. Either way, it's built to trigger stri",
-    "pt": "Versão \"irmã mais nova\" do Bottom Dweller, para pescadores jovens. Cadastrado só no(s) peso(s) até 60 g: 60 g (a linha pode ter pesos maiores)."
+    "en": "The Lil Dweller is the baby brother to our popular Bottom Dweller, developed alongside our girl Stevie to get the next generation of jiggers hooked. Designed to imitate small baitfish feeding near the bottom or moving through the water column, its compact profile, flash, and holographic finish make it irresistible to predatory fish. Bounce it along the bottom and it mimics a wounded baitfish. Work it through the water column and it darts like a fleeing one. Either way, it's built to trigger strikes. The assist hooks and skirt add lifelike movement, creating that irresistible \"easy meal\" action predators can't ignore. Small Jig. Big bites.",
+    "pt": "O Lil Dweller é o \"irmão mais novo\" do conhecido Bottom Dweller, desenvolvido com a Stevie, filha do fundador, para fisgar a nova geração de pescadores de jig. Foi desenhado para imitar peixinhos que se alimentam perto do fundo ou se deslocam na coluna d'água; o perfil compacto, o brilho e o acabamento holográfico o tornam irresistível para os predadores. Quicado no fundo, imita uma isca ferida; trabalhado na coluna d'água, dispara como uma isca em fuga. De um jeito ou de outro, foi feito para provocar ataques. Os assist hooks e a saia acrescentam movimento natural, criando a ação de \"refeição fácil\" que os predadores não ignoram. Jig pequeno, ataques grandes."
   },
   "images": {
     "main": "/images/jigs/neap-tackle/lil-dweller/001.webp",
-    "gallery": [
-      "/images/jigs/neap-tackle/lil-dweller/g01.webp",
-      "/images/jigs/neap-tackle/lil-dweller/g02.webp",
-      "/images/jigs/neap-tackle/lil-dweller/g03.webp"
-    ]
+    "gallery": []
   },
   "videos": [],
   "links": {
@@ -99,10 +105,12 @@
   },
   "discontinued": false,
   "addedAt": "2026-11-12",
+  "addedTs": "2026-11-26T01:10:06.309Z",
   "source": {
     "reader": "novos/neap-tackle",
     "url": "https://neaptackle.com/products/lil-dweller",
-    "fetchedAt": "2026-11-12",
-    "reviewedAt": null
+    "fetchedAt": "2026-11-26",
+    "reviewedAt": null,
+    "note": "Pesos, cores e fotos da loja oficial da Neap Tackle (2026-11-26). Texto em inglês: original da página do produto, sem as listas de cores e pesos; português: tradução fiel. Preços não cadastrados (não verificados por peso)."
   }
 }

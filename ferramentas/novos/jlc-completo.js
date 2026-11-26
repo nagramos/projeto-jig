@@ -25,7 +25,7 @@ const M = {
     vertical: 'ofrece la posibilidad de realizar la práctica tanto de SLOW JIGGING o JIGGING, así como SPINNING, e incluso ROCK FISHING',
     pt: 'Segundo a JLC, o Slow Drop serve tanto para slow jigging ou jigging quanto para spinning e até rock fishing. Vem pronto para usar, montado com anzóis M&W com franjas refletivas coloridas: Selina S-1 nº 6 (5 e 10 g), S-1 nº 8 (20 g), S-2 nº 8 (35 g) e Ghost Blade GB-1 de 2/0 a 5/0 (50 a 150 g). Os oito pesos, de 5 a 150 g, explicam a versatilidade nessas modalidades. A JLC pode mudar as montagens sem aviso.',
     en: 'According to JLC, the Slow Drop can be used for slow jigging or jigging as well as spinning and even rock fishing. It comes ready to fish, rigged with M&W hooks with coloured reflective tinsel: Selina S-1 #6 (5 and 10 g), S-1 #8 (20 g), S-2 #8 (35 g) and Ghost Blade GB-1 from 2/0 to 5/0 (50 to 150 g). Its eight weights, from 5 to 150 g, explain its versatility across these techniques. JLC may change the rigging without notice.' },
-  'nautilus-1-0-tenya': { url: B + 'nautilus-jlc-1-0-tenya/',
+  'nautilus-1-0-tenya': { url: B + 'nautilus-jlc-1-0-tenya/', categoria: 'tai-rubber', // decisão do dono em 26/11 (categoria da própria JLC)
     pesos: [[60, null], [100, null], [150, null], [200, null]],
     cores: ['Rosa Glow', 'Amarillo Glow', 'Azul Glow', 'Naranja Glow', 'Negro Glow', 'Verde Glow', 'Rojo Brillos'],
     foto: 'https://www.jlclures.com/wp-content/uploads/2025/05/gama-color-tenya-nautilus-10-800x600-1.jpg',
@@ -47,6 +47,7 @@ for (const [slug, S] of Object.entries(M)) {
     fs.renameSync(dest + '.tmp', dest);
   }
   j.description = { ja: '', pt: S.pt, en: S.en };
+  if (S.categoria) j.category = S.categoria;
   j.links.manufacturer = S.url;
   j.source = { ...j.source, url: S.url, fetchedAt: HOJE, note: NOTA };
   if (S.vertical) { j.modalidade = 'vertical'; j.modalidadeFonte = { url: S.url, trecho: S.vertical }; }

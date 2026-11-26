@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
+import Compartilhar from '../components/Compartilhar.astro';
 import { fabricantes, FAIXAS, series, faixaTotal, totalCores, faixasDoJig, rotuloPais, nomePais, urlFab, urlJig, pesos, textoPesos } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 import { tituloFab, descricaoFab } from '../lib/seo.js';
@@ -89,11 +90,10 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
         <div><b>{cores || '—'}</b><span>{t('cores cadastradas')}</span></div>
       </div>
     </div>
-    {links.length > 0 && (
-      <div class="maker-links">
-        {links.map(l => <a class="mlink" href={l.url} target="_blank" rel="noopener" set:html={`<i>${l.icone}</i>${l.nome}`} />)}
-      </div>
-    )}
+    <div class="maker-links">
+      {links.map(l => <a class="mlink" href={l.url} target="_blank" rel="noopener" set:html={`<i>${l.icone}</i>${l.nome}`} />)}
+      <Compartilhar so="compartilhar" variante="mlink" lang={lang} />
+    </div>
   </div>
 
   <main class="wrap">

@@ -171,11 +171,13 @@ table.medidas td.anzol{font-size:13px;color:#3c3b44}
 .maker-hero h1{margin:2px 0 2px;font-size:42px;letter-spacing:0;line-height:1.05}
 .maker-hero .facts{grid-template-columns:repeat(4,auto);justify-content:start;margin:14px 0 0}
 .maker-hero .facts span{white-space:nowrap}
-.maker-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+.maker-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+@media(min-width:1200px){.maker-hero .maker-links{flex-wrap:nowrap}.maker-hero .mlink{padding-right:14px;white-space:nowrap}}
 .mlink{display:inline-flex;align-items:center;gap:10px;color:#fff;font-size:14px;font-weight:700;letter-spacing:.02em;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;padding:7px 18px 7px 8px;transition:background .15s,border-color .15s}
 .mlink i{width:30px;height:30px;border-radius:50%;background:#fff;color:var(--indigo);display:grid;place-items:center;transition:background .15s,color .15s}
 .mlink svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .mlink:hover{background:var(--shu);border-color:var(--shu)}
+button.mlink{background:transparent;cursor:pointer;font-family:inherit}
 .mlink:hover i{background:#fff;color:var(--shu)}
 .maker-cat{padding:26px 0 70px}
 .maker-cat .chips{gap:8px}

@@ -2,82 +2,85 @@
 import Compartilhar from '../components/Compartilhar.astro';
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
-import { urlArtigo, achar, CATEGORIAS } from '../lib/artigos.js';
+import { urlArtigo, urlLista, achar, parDoArtigo, CATEGORIAS } from '../lib/artigos.js';
 import { urlFab } from '../lib/dados.js';
 import { cortar } from '../lib/seo.js';
-// Página de um artigo (verbete do glossário ou guia). Texto só em português.
+import { tr, rota, HTML_LANG } from '../lib/i18n.js';
+// Página de um artigo (verbete do glossário ou guia), em português ou, quando houver tradução, em inglês.
 const { artigo: a } = Astro.props;
+const lang = a.lang, t = tr(lang);
 const ehGlossario = a.tipo === 'glossario';
-const secao = ehGlossario ? 'Glossário' : 'Guias';
-const url = urlArtigo(a);
+const secao = t(ehGlossario ? 'Glossário' : 'Guias');
+const url = urlArtigo(a), urlSecao = urlLista(a.tipo, lang), urlAprenda = lang === 'pt' ? '/aprenda/' : null // as aulas (/aprenda/) existem só em português: a trilha em inglês pula esse passo;
+const par = parDoArtigo(a);
+const alternates = par ? { [lang]: url, [par.lang]: urlArtigo(par) } : null;
 const Corpo = a.Content;
-const rel = a.relacionados.map(achar).filter(Boolean);
+const rel = a.relacionados.map(s => achar(s, lang)).filter(Boolean);
 const relGuias = rel.filter(r => r.tipo === 'guias');
 const relTermos = rel.filter(r => r.tipo === 'glossario');
-const data = new Date(a.revisado + 'T12:00:00').toLocaleDateString('pt-BR');
+const data = new Date(a.revisado + 'T12:00:00').toLocaleDateString(lang === 'en' ? 'en-GB' : 'pt-BR');
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+const S = 'https://jigpedia.com';
 const ld = [
   ehGlossario
-    ? { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: a.titulo, description: a.resumo, url: 'https://jigpedia.com' + url,
-        inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'Glossário do metal jig', url: 'https://jigpedia.com/aprenda/glossario/' } }
-    : { '@context': 'https://schema.org', '@type': 'Article', headline: a.titulo, description: a.resumo, inLanguage: 'pt-BR', dateModified: a.revisado,
-        mainEntityOfPage: 'https://jigpedia.com' + url, publisher: { '@type': 'Organization', name: 'Jigpedia', url: 'https://jigpedia.com' } },
+    ? { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: a.titulo, description: a.resumo, url: S + url, inLanguage: HTML_LANG[lang],
+        inDefinedTermSet: { '@type': 'DefinedTermSet', name: t('Glossário do metal jig'), url: S + urlSecao } }
+    : { '@context': 'https://schema.org', '@type': 'Article', headline: a.titulo, description: a.resumo, inLanguage: HTML_LANG[lang], dateModified: a.revisado,
+        mainEntityOfPage: S + url, publisher: { '@type': 'Organization', name: 'Jigpedia', url: S } },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://jigpedia.com/' },
-    { '@type': 'ListItem', position: 2, name: 'Aprenda', item: 'https://jigpedia.com/aprenda/' },
-    { '@type': 'ListItem', position: 3, name: secao, item: `https://jigpedia.com/aprenda/${a.tipo}/` },
-    { '@type': 'ListItem', position: 4, name: a.titulo, item: 'https://jigpedia.com' + url }] },
+    ...[[t('Início'), rota(lang, '/')], ...(urlAprenda ? [[t('Aprenda'), urlAprenda]] : []), [secao, urlSecao], [a.titulo, url]]
+      .map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: S + u }))] },
 ];
 ---
-<Base title={a.titulo} description={cortar(a.resumo, 155)} imagem={a.capa?.og} ativo={ehGlossario ? 'aprenda-glossario' : 'aprenda-guias'} jsonLd={ld} tipo="article">
+<Base title={a.titulo} description={cortar(a.resumo, 155)} imagem={a.capa?.og} ativo={ehGlossario ? 'aprenda-glossario' : 'aprenda-guias'} jsonLd={ld} tipo="article" lang={lang} alternates={alternates}>
   <div class="page-head" slot="head">
-    <div class="crumbs"><a href="/">Início</a> › <a href="/aprenda/">Aprenda</a> › <a href={`/aprenda/${a.tipo}/`}>{secao}</a> › {a.titulo}</div>
+    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> ›{urlAprenda && <Fragment> <a href={urlAprenda}>{t('Aprenda')}</a> ›</Fragment>} <a href={urlSecao}>{secao}</a> › {a.titulo}</div>
     <h1>{a.titulo}</h1>
     {a.termo && <p class="art-termo-cab">{a.termo}</p>}
   </div>
   <main class="wrap pag-artigo">
     <article class="art-corpo">
-      <p class="art-meta"><a class="art-tag" href={`/aprenda/${a.tipo}/`}>{CATEGORIAS[a.categoria]}</a><Compartilhar so="compartilhar" /></p>
+      <p class="art-meta"><a class="art-tag" href={urlSecao}>{t(CATEGORIAS[a.categoria])}</a><Compartilhar so="compartilhar" lang={lang} /></p>
       {a.capa && (
         <figure class="art-capa">
           <img src={a.capa.src} alt={a.capa.alt} width="1600" height="900" fetchpriority="high" decoding="async">
           {a.capa.legenda && <figcaption>{a.capa.legenda}</figcaption>}
         </figure>)}
       <p class="art-lead">{a.resumo}</p>
-      <details class="art-toc" id="art-toc" hidden><summary>Neste artigo</summary><ol></ol></details>
+      <details class="art-toc" id="art-toc" hidden><summary>{t('Neste artigo')}</summary><ol></ol></details>
       <div class="art-texto" id="art-texto"><Corpo /></div>
 
       {a.marcas.length > 0 && (
         <section class="art-bloco" aria-labelledby="t-marcas">
-          <h2 id="t-marcas">Marcas citadas</h2>
-          <p class="art-chips">{a.marcas.map(f => <a href={urlFab(f)}>{f.name}</a>)}</p>
+          <h2 id="t-marcas">{t('Marcas citadas')}</h2>
+          <p class="art-chips">{a.marcas.map(f => <a href={urlFab(f, lang)}>{f.name}</a>)}</p>
         </section>)}
 
       {a.jigs.length > 0 && (
         <section class="art-bloco" aria-labelledby="t-jigs">
-          <h2 id="t-jigs">Jigs citados</h2>
-          <div class="grid-jigs">{a.jigs.map(j => <JigCard jig={j} />)}</div>
+          <h2 id="t-jigs">{t('Jigs citados')}</h2>
+          <div class="grid-jigs">{a.jigs.map(j => <JigCard jig={j} lang={lang} />)}</div>
         </section>)}
 
       {relGuias.length > 0 && (
         <section class="art-bloco" aria-labelledby="t-rel-g">
-          <h2 id="t-rel-g">{ehGlossario ? 'Aprofunde nos guias' : 'Guias relacionados'}</h2>
+          <h2 id="t-rel-g">{t(ehGlossario ? 'Aprofunde nos guias' : 'Guias relacionados')}</h2>
           <ul class="art-rel">{relGuias.map(r => <li><a href={urlArtigo(r)}>{r.titulo}</a></li>)}</ul>
         </section>)}
 
       {relTermos.length > 0 && (
         <section class="art-bloco" aria-labelledby="t-rel-t">
-          <h2 id="t-rel-t">{ehGlossario ? 'Termos relacionados' : 'Termos do glossário'}</h2>
+          <h2 id="t-rel-t">{t(ehGlossario ? 'Termos relacionados' : 'Termos do glossário')}</h2>
           <ul class="art-rel">{relTermos.map(r => <li><a href={urlArtigo(r)}>{r.titulo}</a></li>)}</ul>
         </section>)}
 
       {a.fontes.length > 0 && (
         <section class="art-bloco" aria-labelledby="t-fontes">
-          <h2 id="t-fontes">Fontes</h2>
+          <h2 id="t-fontes">{t('Fontes')}</h2>
           <ul class="art-fontes">{a.fontes.map(f => <li><a href={f.url} target="_blank" rel="noopener">{f.rotulo || host(f.url)}</a> <small>{host(f.url)}</small></li>)}</ul>
         </section>)}
 
-      <p class="art-rev">Revisado em {data}. Trajetórias e esquemas deste site são ilustrações, não medições de um modelo. <Compartilhar so="erro" /></p>
+      <p class="art-rev">{t('Revisado em {d}. Trajetórias e esquemas deste site são ilustrações, não medições de um modelo.', { d: data })} {lang === 'en' && par && <a href={urlArtigo(par)} hreflang="pt-BR" lang="pt-BR">{t('Ler o original em português')}</a>} <Compartilhar so="erro" lang={lang} /></p>
     </article>
   </main>
   <script is:inline>

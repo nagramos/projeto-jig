@@ -11,7 +11,7 @@ import { tituloJig, descricaoJig, janDaCor } from '../lib/seo.js';
 
 const { jig, lang = 'pt' } = Astro.props;
 const t = tr(lang);
-const artigosJig = lang === 'pt' ? artigosDoJig(jig) : [];
+const artigosJig = artigosDoJig(jig, lang); // em inglês, só os artigos já traduzidos
 const fab = fabricante(jig.manufacturer);
 const lista = pesos(jig);
 const num = n => numL(n, lang);
@@ -258,11 +258,11 @@ const jsonLd = [
 
     {artigosJig.length > 0 && (
       <section style="padding-top:0" id="artigos-do-jig">
-        <div class="sec-head"><div><div class="kicker">Aprenda <span class="jp">学ぶ</span></div><h2>Guias e termos desta ficha</h2></div></div>
+        <div class="sec-head"><div><div class="kicker">{t('Aprenda')} <span class="jp">学ぶ</span></div><h2>{t('Guias e termos desta ficha')}</h2></div></div>
         <ul class="art-cards">{artigosJig.map(a => (
           <li><a href={urlArtigo(a)}>
             {a.capa && <img class="art-cartao-img" src={a.capa.sm} alt="" width="640" height="360" loading="lazy" decoding="async">}
-            <span class="art-tag">{a.tipo === 'guias' ? 'Guia' : 'Termo'} · {CATEGORIAS[a.categoria]}</span>
+            <span class="art-tag">{t(a.tipo === 'guias' ? 'Guia' : 'Termo')} · {t(CATEGORIAS[a.categoria])}</span>
             <b>{a.titulo}</b>
             <small>{a.resumo}</small>
           </a></li>))}</ul>

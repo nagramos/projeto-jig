@@ -1,0 +1,8 @@
+---
+// Artigo traduzido para o inglês (só existe a página quando há src/artigos/en/glossario/<slug>.md).
+import Artigo from '../../../../views/Artigo.astro';
+import { glossarioEn } from '../../../../lib/artigos.js';
+export const getStaticPaths = () => glossarioEn.map(a => ({ params: { slug: a.slug }, props: { artigo: a } }));
+const { artigo } = Astro.props;
+---
+<Artigo artigo={artigo} />

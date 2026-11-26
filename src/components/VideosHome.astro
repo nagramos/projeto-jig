@@ -1,8 +1,8 @@
 ---
 // Destaque da home: vídeos de metal jig por fabricante (um por marca, 12 por dia, ordem sorteada pela data de Brasília),
-// faixa de aulas em vídeo (só em português) e, no fim, o termo do glossário e o guia do dia em texto.
+// faixa de aulas em vídeo (só em português) e, no fim, o termo do glossário e o guia do dia em texto (em inglês, só quando há tradução).
 import { videosCatalogo, videosCadastrados, urlJig } from '../lib/dados.js';
-import { glossario, guias, urlArtigo } from '../lib/artigos.js';
+import { listaArtigos, urlArtigo } from '../lib/artigos.js';
 import { tr, rota } from '../lib/i18n.js';
 import { diaBrasilia, embaralha } from '../lib/sorteio.js';
 const { lang = 'pt' } = Astro.props;
@@ -27,8 +27,9 @@ const aulasHoje = pt ? embaralha(aulasTodas, dia, 99).slice(0, N_AULAS) : [];
 
 const resumo = a => ({ titulo: a.titulo, url: urlArtigo(a) });
 const doDia = lista => { const l = lista.map(resumo); return { lista: l, atual: embaralha(l, dia, 7)[0] }; };
-const termo = pt && glossario.length ? doDia(glossario) : null;
-const guia = pt && guias.length ? doDia(guias) : null;
+const glossario = listaArtigos('glossario', lang), guias = listaArtigos('guias', lang); // em inglês, só os traduzidos
+const termo = glossario.length ? doDia(glossario) : null;
+const guia = guias.length ? doDia(guias) : null;
 const dados = { marcas, aulas: aulasTodas, termo: termo?.lista || [], guia: guia?.lista || [], ler: { canal: t('Canal'), ver: t('Ver todos os vídeos'), busque: t('Busque por modelo ou marca'), videosUrl: rota(lang, '/videos/') } };
 ---
 <script type="application/json" id="hv-dados" set:html={JSON.stringify(dados)} />
@@ -75,10 +76,10 @@ const dados = { marcas, aulas: aulasTodas, termo: termo?.lista || [], guia: guia
 {termo && guia && (
   <section class="hv-saber" aria-labelledby="hv-saber-t">
     <div class="wrap">
-      <h2 id="hv-saber-t">Para entender os jigs</h2>
+      <h2 id="hv-saber-t">{t('Para entender os jigs')}</h2>
       <div class="hv-saber-grade">
-        <a href={termo.atual.url} data-dia="termo"><b>Glossário</b><strong>{termo.atual.titulo}</strong><i aria-hidden="true">→</i></a>
-        <a href={guia.atual.url} data-dia="guia"><b>Guias</b><strong>{guia.atual.titulo}</strong><i aria-hidden="true">→</i></a>
+        <a href={termo.atual.url} data-dia="termo"><b>{t('Glossário')}</b><strong>{termo.atual.titulo}</strong><i aria-hidden="true">→</i></a>
+        <a href={guia.atual.url} data-dia="guia"><b>{t('Guias')}</b><strong>{guia.atual.titulo}</strong><i aria-hidden="true">→</i></a>
       </div>
     </div>
   </section>

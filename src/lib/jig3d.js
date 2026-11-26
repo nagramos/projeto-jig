@@ -435,11 +435,14 @@ void main() {
       cor = cor * vec3(.14, .06, .23) + vec3(.38, .16, .83) * fluorescencia;
     }
 
+    // A textura é lida fora dos ifs: dentro deles a GPU erra o mipmap na
+    // borda do retângulo do texto e desenha traços finos em volta.
+    float xTexto = (t - .10) / .28;
+    float yTexto = vPaint.w / (.069 * comprimento) + .72;
+    float alfaTexto = texture2D(etiqueta, vec2(vPaint.z > 0.0 ? xTexto : 1.0 - xTexto, yTexto)).a;
     if (face > .04 && t > .10 && t < .38) {
-      float x = (t - .10) / .28;
-      float y = vPaint.w / (.069 * comprimento) + .72;
-      if (y > 0.0 && y < 1.0) {
-        float alfa = texture2D(etiqueta, vec2(vPaint.z > 0.0 ? x : 1.0 - x, y)).a;
+      if (yTexto > 0.0 && yTexto < 1.0) {
+        float alfa = alfaTexto;
         float brilhoDaTinta = tinta.r > .90 ? .96 : .64 + .23 * incidencia;
         vec3 corTinta = tinta * brilhoDaTinta;
         if (modoLuz != 0) corTinta *= .42;

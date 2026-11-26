@@ -1,0 +1,2435 @@
+{
+  "marca": "xesta",
+  "catalogo": [
+    {
+      "nome": "AFTER BURNER",
+      "slug": "after-burner",
+      "pagina_oficial": "https://xesta.jp/after-burner/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "AFTERBURNER MINI",
+      "slug": "afterburner-mini",
+      "pagina_oficial": "https://xesta.jp/after-burner-mini-2024/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "BABY FLARE SLJ",
+      "slug": "baby-flare-slj",
+      "pagina_oficial": "https://xesta.jp/baby-flare-slj/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "CASTING NITRO",
+      "slug": "casting-nitro",
+      "pagina_oficial": "https://xesta.jp/castingnitro/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-shore-jigging/"
+    },
+    {
+      "nome": "DOUGLAS SVILL",
+      "slug": "douglas-svill",
+      "pagina_oficial": "https://xesta.jp/douglas-svill/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-slow-jigging/"
+    },
+    {
+      "nome": "EBIRAN BG",
+      "slug": "ebiran-bg",
+      "pagina_oficial": "https://xesta.jp/ebiran-bg/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-style-2025-2026-concept-book/"
+    },
+    {
+      "nome": "EBIRAN BLADE",
+      "slug": "ebiran-blade",
+      "pagina_oficial": "https://xesta.jp/ebiran-blade/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "FLAP SLJ",
+      "slug": "flap-slj",
+      "pagina_oficial": "https://xesta.jp/flap-slj/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "MICRO BEE",
+      "slug": "micro-bee",
+      "pagina_oficial": "https://xesta.jp/micro-bee/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "NITRO LONG",
+      "slug": "nitro-long",
+      "pagina_oficial": "https://xesta.jp/nitor-long/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "Nitro Vertical",
+      "slug": "nitro-vertical",
+      "pagina_oficial": "https://xesta.jp/nitro-vertical/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-slow-jigging/"
+    },
+    {
+      "nome": "RUNWAY BLAZE",
+      "slug": "runway-blaze",
+      "pagina_oficial": "https://xesta.jp/runway-blaze-2/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "RUNWAY TURBO SLS TUNED",
+      "slug": "runway-turbo-sls-tuned",
+      "pagina_oficial": "https://xesta.jp/runway-turbo-sls-tuned-2/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "SCRAMBLE AGRAAM MAGURO JIGGING SP COLOR",
+      "slug": "scramble-agraam-maguro-jigging-sp-color",
+      "pagina_oficial": "https://xesta.jp/scramble-agraam-magurojigging-sp/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-style-2025-2026-concept-book/"
+    },
+    {
+      "nome": "scramble AGRAAM SAKURAMASU edition",
+      "slug": "scramble-agraam-sakuramasu-edition",
+      "pagina_oficial": "https://xesta.jp/scramble-agraam-sakuramasu-edition-2024/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "SCRAMBLE AGRAAM",
+      "slug": "scramble-agraam",
+      "pagina_oficial": "https://xesta.jp/scramble-agraam-2/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "SCRAMBLE turboLJ",
+      "slug": "scramble-turbolj",
+      "pagina_oficial": "https://xesta.jp/scramble-turbo-lj/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/scramble-turbo-lj/"
+    },
+    {
+      "nome": "SCRAMBLE turboSLJ",
+      "slug": "scramble-turboslj",
+      "pagina_oficial": "https://xesta.jp/scramble-turboslj/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "SLOW BEE SLJ",
+      "slug": "slow-bee-slj",
+      "pagina_oficial": "https://xesta.jp/metal-jig-slow-bee-slj/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "SLOW EMOTION CHAFF",
+      "slug": "slow-emotion-chaff",
+      "pagina_oficial": "https://xesta.jp/slowemotion-chaff-2024/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "SLOW EMOTION FLAP QR HEAVY",
+      "slug": "slow-emotion-flap-qr-heavy",
+      "pagina_oficial": "https://xesta.jp/flap-qr-heavy/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "SLOW EMOTION FLAP QR",
+      "slug": "slow-emotion-flap-qr",
+      "pagina_oficial": "https://xesta.jp/flapqr-2024/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "SLOW EMOTION FLARE HEAVY",
+      "slug": "slow-emotion-flare-heavy",
+      "pagina_oficial": "https://xesta.jp/slow-emotion-flare/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "SLOW EMOTION FLARE SLIM LONG",
+      "slug": "slow-emotion-flare-slim-long",
+      "pagina_oficial": "https://xesta.jp/slow-emotion-flare-slim-long/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "SLOW EMOTION FLARE SLIM SODANE",
+      "slug": "slow-emotion-flare-slim-sodane",
+      "pagina_oficial": "https://xesta.jp/slow-emotion-flare-slim-sodane/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-slow-jigging/"
+    },
+    {
+      "nome": "SLOW EMOTION FLARE SLIM",
+      "slug": "slow-emotion-flare-slim",
+      "pagina_oficial": "https://xesta.jp/slow-emotion-flare-slim/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "SLOW EMOTION FLARE TARA JIG",
+      "slug": "slow-emotion-flare-tara-jig",
+      "pagina_oficial": "https://xesta.jp/slow-emotion-flare-tara-jig/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "SLOW EMOTION SLIPPY",
+      "slug": "slow-emotion-slippy",
+      "pagina_oficial": "https://xesta.jp/slow-emotion-slippy/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-rig/"
+    },
+    {
+      "nome": "VILLA RICA",
+      "slug": "villa-rica",
+      "pagina_oficial": "https://xesta.jp/villa-rica/",
+      "situacao": "vigente",
+      "fonte_situacao": "https://xesta.jp/xesta-slow-jigging/"
+    },
+    {
+      "nome": "AFTER BURNER FULL ARMED",
+      "slug": "after-burner-full-armed",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2021-2022-concept-book/",
+      "observacao": "Edição histórica nomeada no catálogo. A ficha vigente usa AFTER BURNER após renovação de anzóis e cores. Conferir a relação entre as gerações antes de criar ficha separada.",
+      "url_legada": "https://xesta.jp/products/metaljig/after-burner-fullarmed/"
+    },
+    {
+      "nome": "AFTER BURNER SLOW TUNED",
+      "slug": "after-burner-slow-tuned",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2019conceptbookall/",
+      "observacao": "A edição aparece na seção SHORE METAL JIG do catálogo de 2019 e na seção METAL JIG do índice de 2020."
+    },
+    {
+      "nome": "AFTER BURNER HEAVY",
+      "slug": "after-burner-heavy",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/catalog2023/2023_part8metaljig.pdf",
+      "observacao": "Edição offshore no índice de 2019 e no PDF oficial de 2023. O link da antiga ficha retorna 404.",
+      "url_legada": "https://xesta.jp/products/metaljig/after-burner-heavy/"
+    },
+    {
+      "nome": "RUNWAY TURBO",
+      "slug": "runway-turbo",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/xesta-style-2020-concept-book/",
+      "observacao": "O índice de 2020 nomeia RUNWAY TURBO e RUNWAY TURBO SLS TUNED separadamente. O antigo endereço do TURBO abre a ficha do SLS TUNED.",
+      "url_legada": "https://xesta.jp/products/metaljig/runway-turbo/"
+    },
+    {
+      "nome": "SLOW BEE",
+      "slug": "slow-bee",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2021-2022-concept-book/",
+      "observacao": "O catálogo lista SLOW BEE e SLOW BEE SLJ separadamente. A ficha do SLJ também identifica o SLOW BEE original como shore slow."
+    },
+    {
+      "nome": "TACHIRAAM",
+      "slug": "tachiraam",
+      "pagina_oficial": "https://xesta.jp/tachiraam/",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2021-2022-concept-book/",
+      "observacao": "Ficha oficial acessível. O catálogo de 2019 o apresenta em OFFSHORE METAL JIG."
+    },
+    {
+      "nome": "NITRO",
+      "slug": "nitro",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2019conceptbookall/",
+      "observacao": "O modelo original aparece na seção OFFSHORE METAL JIG. Os modelos CASTING NITRO, NITRO LONG e NITRO VERTICAL têm fichas próprias."
+    },
+    {
+      "nome": "SLOW EMOTION FLAP",
+      "slug": "slow-emotion-flap",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2021-2022-concept-book/",
+      "observacao": "Modelo original listado no catálogo. A ficha do FLAP QR descreve uma reformulação da forma do FLAP."
+    },
+    {
+      "nome": "SLOW EMOTION FLAP TACHIUO SPEC",
+      "slug": "slow-emotion-flap-tachiuo-spec",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/xesta-slow-jigging/",
+      "observacao": "O índice oficial de slow jigging ainda lista a edição. O link da ficha retorna 404. Ela também consta no índice do catálogo de 2024.",
+      "url_legada": "https://xesta.jp/slow-emotion-flap-tachiuo-spec/"
+    },
+    {
+      "nome": "SLOW EMOTION FLARE",
+      "slug": "slow-emotion-flare",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2021-2022-concept-book/",
+      "observacao": "O catálogo histórico lista FLARE e FLARE SLIM. A ficha chamada SLOW EMOTION FLARE HEAVY cobre a versão de 500–1.200 g.",
+      "url_legada": "https://xesta.jp/products/metaljig/slow-emotion-flare/"
+    },
+    {
+      "nome": "AGRAAM (geração original)",
+      "slug": "agraam-original",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "descontinuado",
+      "fonte_situacao": "https://xesta.jp/scramble-agraam-2/",
+      "observacao": "A ficha do relançamento informa que a primeira geração encerrou seu ciclo em 2018.",
+      "trecho_situacao": "2018年よりその役目を終え惜しまれつつもアグラームの幕は一旦閉じた。"
+    }
+  ],
+  "faltam_no_jigpedia": [
+    {
+      "nome": "AFTER BURNER FULL ARMED",
+      "slug": "after-burner-full-armed",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2021-2022-concept-book/",
+      "observacao": "Edição histórica nomeada no catálogo. A ficha vigente usa AFTER BURNER após renovação de anzóis e cores. Conferir a relação entre as gerações antes de criar ficha separada.",
+      "url_legada": "https://xesta.jp/products/metaljig/after-burner-fullarmed/",
+      "fonte": "https://xesta.jp/2021-2022-concept-book/",
+      "origem_da_identificacao": "referência histórica no site oficial",
+      "videos_oficiais": [
+        {
+          "id_youtube": "2kDrDdH5hXo",
+          "titulo": "いまさら聞けない！？スーパーライトショアジギング　～2021newアイテムも登場！！～",
+          "url": "https://www.youtube.com/watch?v=2kDrDdH5hXo"
+        }
+      ]
+    },
+    {
+      "nome": "AFTER BURNER SLOW TUNED",
+      "slug": "after-burner-slow-tuned",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2019conceptbookall/",
+      "observacao": "A edição aparece na seção SHORE METAL JIG do catálogo de 2019 e na seção METAL JIG do índice de 2020.",
+      "fonte": "https://xesta.jp/2019conceptbookall/",
+      "origem_da_identificacao": "referência histórica no site oficial"
+    },
+    {
+      "nome": "AFTER BURNER HEAVY",
+      "slug": "after-burner-heavy",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/catalog2023/2023_part8metaljig.pdf",
+      "observacao": "Edição offshore no índice de 2019 e no PDF oficial de 2023. O link da antiga ficha retorna 404.",
+      "url_legada": "https://xesta.jp/products/metaljig/after-burner-heavy/",
+      "fonte": "https://xesta.jp/catalog2023/2023_part8metaljig.pdf",
+      "origem_da_identificacao": "referência histórica no site oficial",
+      "videos_oficiais": [
+        {
+          "id_youtube": "cGU6XfskXI0",
+          "titulo": "冬の駿河湾 タチウオゲーム",
+          "url": "https://www.youtube.com/watch?v=cGU6XfskXI0"
+        }
+      ]
+    },
+    {
+      "nome": "RUNWAY TURBO",
+      "slug": "runway-turbo",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/xesta-style-2020-concept-book/",
+      "observacao": "O índice de 2020 nomeia RUNWAY TURBO e RUNWAY TURBO SLS TUNED separadamente. O antigo endereço do TURBO abre a ficha do SLS TUNED.",
+      "url_legada": "https://xesta.jp/products/metaljig/runway-turbo/",
+      "fonte": "https://xesta.jp/xesta-style-2020-concept-book/",
+      "origem_da_identificacao": "referência histórica no site oficial",
+      "videos_oficiais": [
+        {
+          "id_youtube": "8jRMmFye9BY",
+          "titulo": "ショアジギングの新たな世界「SLS」～スーパーライトショアジギング～",
+          "url": "https://www.youtube.com/watch?v=8jRMmFye9BY"
+        }
+      ]
+    },
+    {
+      "nome": "SLOW BEE",
+      "slug": "slow-bee",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2021-2022-concept-book/",
+      "observacao": "O catálogo lista SLOW BEE e SLOW BEE SLJ separadamente. A ficha do SLJ também identifica o SLOW BEE original como shore slow.",
+      "fonte": "https://xesta.jp/2021-2022-concept-book/",
+      "origem_da_identificacao": "referência histórica no site oficial",
+      "videos_oficiais": [
+        {
+          "id_youtube": "8jRMmFye9BY",
+          "titulo": "ショアジギングの新たな世界「SLS」～スーパーライトショアジギング～",
+          "url": "https://www.youtube.com/watch?v=8jRMmFye9BY"
+        },
+        {
+          "id_youtube": "2kDrDdH5hXo",
+          "titulo": "いまさら聞けない！？スーパーライトショアジギング　～2021newアイテムも登場！！～",
+          "url": "https://www.youtube.com/watch?v=2kDrDdH5hXo"
+        }
+      ]
+    },
+    {
+      "nome": "TACHIRAAM",
+      "slug": "tachiraam",
+      "pagina_oficial": "https://xesta.jp/tachiraam/",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2021-2022-concept-book/",
+      "observacao": "Ficha oficial acessível. O catálogo de 2019 o apresenta em OFFSHORE METAL JIG.",
+      "fonte": "https://xesta.jp/2021-2022-concept-book/",
+      "videos_oficiais": [
+        {
+          "id_youtube": "cGU6XfskXI0",
+          "titulo": "冬の駿河湾 タチウオゲーム",
+          "url": "https://www.youtube.com/watch?v=cGU6XfskXI0"
+        }
+      ]
+    },
+    {
+      "nome": "NITRO",
+      "slug": "nitro",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2019conceptbookall/",
+      "observacao": "O modelo original aparece na seção OFFSHORE METAL JIG. Os modelos CASTING NITRO, NITRO LONG e NITRO VERTICAL têm fichas próprias.",
+      "fonte": "https://xesta.jp/2019conceptbookall/",
+      "origem_da_identificacao": "referência histórica no site oficial"
+    },
+    {
+      "nome": "SLOW EMOTION FLAP",
+      "slug": "slow-emotion-flap",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2021-2022-concept-book/",
+      "observacao": "Modelo original listado no catálogo. A ficha do FLAP QR descreve uma reformulação da forma do FLAP.",
+      "fonte": "https://xesta.jp/2021-2022-concept-book/",
+      "origem_da_identificacao": "referência histórica no site oficial",
+      "videos_oficiais": [
+        {
+          "id_youtube": "U-eeWdEnyqA",
+          "titulo": "XESTA TV　SlowEmotion フラップ、スリッピー、フレア",
+          "url": "https://www.youtube.com/watch?v=U-eeWdEnyqA"
+        },
+        {
+          "id_youtube": "3cdOmeSJLm0",
+          "titulo": "XESTA スローエモーション～ﾌﾗｯﾌﾟ・ｽﾘｯﾋﾟｰ・ﾌﾚｱ～",
+          "url": "https://www.youtube.com/watch?v=3cdOmeSJLm0"
+        },
+        {
+          "id_youtube": "UHBPIwjnNE8",
+          "titulo": "アッシー＆ミサのヒラメジギング in福島　～やっぱり持ってる女？？～",
+          "url": "https://www.youtube.com/watch?v=UHBPIwjnNE8"
+        }
+      ]
+    },
+    {
+      "nome": "SLOW EMOTION FLAP TACHIUO SPEC",
+      "slug": "slow-emotion-flap-tachiuo-spec",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/xesta-slow-jigging/",
+      "observacao": "O índice oficial de slow jigging ainda lista a edição. O link da ficha retorna 404. Ela também consta no índice do catálogo de 2024.",
+      "url_legada": "https://xesta.jp/slow-emotion-flap-tachiuo-spec/",
+      "fonte": "https://xesta.jp/xesta-slow-jigging/",
+      "origem_da_identificacao": "referência histórica no site oficial",
+      "videos_oficiais": [
+        {
+          "id_youtube": "ZYX8ze9HtaI",
+          "titulo": "今年のタチウオはスローに誘え！XESTA 2018 NEWモデル",
+          "url": "https://www.youtube.com/watch?v=ZYX8ze9HtaI"
+        }
+      ]
+    },
+    {
+      "nome": "SLOW EMOTION FLARE",
+      "slug": "slow-emotion-flare",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "não verificado",
+      "fonte_situacao": "https://xesta.jp/2021-2022-concept-book/",
+      "observacao": "O catálogo histórico lista FLARE e FLARE SLIM. A ficha chamada SLOW EMOTION FLARE HEAVY cobre a versão de 500–1.200 g.",
+      "url_legada": "https://xesta.jp/products/metaljig/slow-emotion-flare/",
+      "fonte": "https://xesta.jp/2021-2022-concept-book/",
+      "origem_da_identificacao": "referência histórica no site oficial",
+      "videos_oficiais": [
+        {
+          "id_youtube": "U-eeWdEnyqA",
+          "titulo": "XESTA TV　SlowEmotion フラップ、スリッピー、フレア",
+          "url": "https://www.youtube.com/watch?v=U-eeWdEnyqA"
+        },
+        {
+          "id_youtube": "3cdOmeSJLm0",
+          "titulo": "XESTA スローエモーション～ﾌﾗｯﾌﾟ・ｽﾘｯﾋﾟｰ・ﾌﾚｱ～",
+          "url": "https://www.youtube.com/watch?v=3cdOmeSJLm0"
+        },
+        {
+          "id_youtube": "Q0vx45tn3is",
+          "titulo": "XESTATV 中深海スロージギング",
+          "url": "https://www.youtube.com/watch?v=Q0vx45tn3is"
+        }
+      ]
+    },
+    {
+      "nome": "AGRAAM (geração original)",
+      "slug": "agraam-original",
+      "pagina_oficial": "página não encontrada",
+      "situacao": "descontinuado",
+      "fonte_situacao": "https://xesta.jp/scramble-agraam-2/",
+      "observacao": "A ficha do relançamento informa que a primeira geração encerrou seu ciclo em 2018.",
+      "trecho_situacao": "2018年よりその役目を終え惜しまれつつもアグラームの幕は一旦閉じた。",
+      "fonte": "https://xesta.jp/scramble-agraam-2/",
+      "origem_da_identificacao": "referência histórica no site oficial"
+    }
+  ],
+  "sem_pagina_oficial": [],
+  "modelos": [
+    {
+      "slug": "after-burner",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://xesta.jp/after-burner/",
+      "observacao_modalidade": "A ficha indica modalidade de arremesso a partir da costa.",
+      "comprimentos": [
+        {
+          "peso_g": 20,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/catalog2025/10_metaljig.pdf",
+          "pagina_pdf": 1,
+          "paginas_impressas": "061–062"
+        },
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/catalog2025/10_metaljig.pdf",
+          "pagina_pdf": 1,
+          "paginas_impressas": "061–062"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/catalog2025/10_metaljig.pdf",
+          "pagina_pdf": 1,
+          "paginas_impressas": "061–062"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/catalog2025/10_metaljig.pdf",
+          "pagina_pdf": 1,
+          "paginas_impressas": "061–062"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "OQZBV76e7hg",
+          "titulo": "激流ショアジギング ～岡山県下津井エリア秋のショアジギング～",
+          "url": "https://www.youtube.com/watch?v=OQZBV76e7hg"
+        }
+      ]
+    },
+    {
+      "slug": "afterburner-mini",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://xesta.jp/after-burner-mini-2024/",
+      "observacao_modalidade": "A ficha indica modalidade de arremesso a partir da costa.",
+      "comprimentos": [
+        {
+          "peso_g": 3,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/after-burner-mini-2024/"
+        },
+        {
+          "peso_g": 5,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/after-burner-mini-2024/"
+        },
+        {
+          "peso_g": 7,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/after-burner-mini-2024/"
+        },
+        {
+          "peso_g": 12,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/after-burner-mini-2024/"
+        },
+        {
+          "peso_g": 15,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/after-burner-mini-2024/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "8jRMmFye9BY",
+          "titulo": "ショアジギングの新たな世界「SLS」～スーパーライトショアジギング～",
+          "url": "https://www.youtube.com/watch?v=8jRMmFye9BY",
+          "observacao": "O vídeo demonstra a geração anterior à reformulação de 2024."
+        }
+      ]
+    },
+    {
+      "slug": "baby-flare-slj",
+      "modalidade_oficial": "vertical",
+      "trecho": "キャスティング＆スーパーライトジギングに最適。",
+      "url_modalidade": "https://xesta.jp/baby-flare-slj/",
+      "contexto_modalidade": "A ficha indica casting e SLJ. O índice oficial de offshore também lista o modelo.",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/baby-flare-slj/"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/baby-flare-slj/"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/baby-flare-slj/"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/baby-flare-slj/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "0GtQJLamqBE",
+          "titulo": "メタルジグ水中映像 驚愕のバイトシーン　～baby flare誕生！～",
+          "url": "https://www.youtube.com/watch?v=0GtQJLamqBE"
+        },
+        {
+          "id_youtube": "6YpvsAlbt8s",
+          "titulo": "SLJの聖地長崎で夏を満喫！！　～SCRAMBLE SLJシリーズ～",
+          "url": "https://www.youtube.com/watch?v=6YpvsAlbt8s"
+        },
+        {
+          "id_youtube": "8AJAdos1t2I",
+          "titulo": "スーパーライトジギング　イサキ　逆ドテラ流し爆釣法‼　～長崎県角力灘～",
+          "url": "https://www.youtube.com/watch?v=8AJAdos1t2I"
+        },
+        {
+          "id_youtube": "Ze0g9LUlPZo",
+          "titulo": "アツいぞ！！これがXESTAのSLJ ～大分県佐伯沖～",
+          "url": "https://www.youtube.com/watch?v=Ze0g9LUlPZo"
+        },
+        {
+          "id_youtube": "pqzDksSSeyk",
+          "titulo": "何魚種釣れるでしょうか？スーパーライトジギング　～長崎県角力灘～",
+          "url": "https://www.youtube.com/watch?v=pqzDksSSeyk"
+        },
+        {
+          "id_youtube": "uo_lqAROPUQ",
+          "titulo": "スーパーライトジギング　ナイトSLJ＆ワーム　狙いは「鯵」　　～長崎県角力灘～",
+          "url": "https://www.youtube.com/watch?v=uo_lqAROPUQ"
+        },
+        {
+          "id_youtube": "2L4zrqszYqk",
+          "titulo": "アツいぞ！！これがXESTAのSLJ ～大分県佐伯沖～　撮影裏話編",
+          "url": "https://www.youtube.com/watch?v=2L4zrqszYqk"
+        },
+        {
+          "id_youtube": "iL0gGpWCyb4",
+          "titulo": "最新タックルで挑む！逆ドテラ！？ SLJ　～in長崎五島列島編 ～",
+          "url": "https://www.youtube.com/watch?v=iL0gGpWCyb4"
+        },
+        {
+          "id_youtube": "YuQ0uZpHtkU",
+          "titulo": "XESTA的！！東北SLJ in宮城県女川沖　～スーパーライトジギングで五目達成！？～",
+          "url": "https://www.youtube.com/watch?v=YuQ0uZpHtkU"
+        },
+        {
+          "id_youtube": "q1HvKoUeWyw",
+          "titulo": "最新タックルで挑むスーパーライトジギング ～真鯛を狙え！～",
+          "url": "https://www.youtube.com/watch?v=q1HvKoUeWyw"
+        },
+        {
+          "id_youtube": "q0cI_Qta4yg",
+          "titulo": "タイラバ＆SLJで狙うマダイゲーム　in山形県庄内エリア",
+          "url": "https://www.youtube.com/watch?v=q0cI_Qta4yg"
+        },
+        {
+          "id_youtube": "di_oHGpWnww",
+          "titulo": "最新タックルで挑む！テクニカルSLJ　～in長崎五島列島編 ～",
+          "url": "https://www.youtube.com/watch?v=di_oHGpWnww"
+        }
+      ]
+    },
+    {
+      "slug": "casting-nitro",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://xesta.jp/castingnitro/",
+      "observacao_modalidade": "A ficha indica modalidade de arremesso a partir da costa.",
+      "comprimentos": [
+        {
+          "peso_g": 15,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/castingnitro/"
+        },
+        {
+          "peso_g": 20,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/castingnitro/"
+        },
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/castingnitro/"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/castingnitro/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "c3T_AnNfV2c",
+          "titulo": "NEWｷｬｽﾃｨﾝｸﾞメタルジグ「キャスティングニトロ」誕生！",
+          "url": "https://www.youtube.com/watch?v=c3T_AnNfV2c"
+        },
+        {
+          "id_youtube": "iHldRpE8K70",
+          "titulo": "(釣りビジョン)ソルトギャラリー スーパーライトショアジギング in Shizuoka",
+          "url": "https://www.youtube.com/watch?v=iHldRpE8K70"
+        },
+        {
+          "id_youtube": "MosYaa06m0c",
+          "titulo": "XESTAスタッフの日常　～SLS(スーパーライトショアジギング)編～",
+          "url": "https://www.youtube.com/watch?v=MosYaa06m0c"
+        },
+        {
+          "id_youtube": "E_mAi9ld5Kk",
+          "titulo": "「キャスティング NITRO」実釣解説編！",
+          "url": "https://www.youtube.com/watch?v=E_mAi9ld5Kk"
+        }
+      ]
+    },
+    {
+      "slug": "douglas-svill",
+      "modalidade_oficial": "vertical",
+      "trecho": "スロージギング激戦区！宮崎で生まれた新形状メタルジグ",
+      "url_modalidade": "https://xesta.jp/douglas-svill/",
+      "comprimentos": [
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/douglas-svill/"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/douglas-svill/"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/douglas-svill/"
+        },
+        {
+          "peso_g": 270,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/douglas-svill/"
+        },
+        {
+          "peso_g": 320,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/douglas-svill/"
+        },
+        {
+          "peso_g": 380,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/catalog2026/19-20Douglas_Villa_assithook_compressed.pdf",
+          "pagina_pdf": 1,
+          "pagina_impressa": "19",
+          "observacao": "Peso publicado no PDF da Xesta. A ficha web consultada apresenta pesos até 320 g."
+        }
+      ],
+      "videos": []
+    },
+    {
+      "slug": "ebiran-bg",
+      "modalidade_oficial": "vertical",
+      "trecho": "スーパーライトジギング",
+      "url_modalidade": "https://xesta.jp/xesta-rig/",
+      "contexto_modalidade": "O EBIRAN BG está na seção de metal jigs para super light jigging. A ficha e o canal também apresentam aplicações de casting.",
+      "comprimentos": [
+        {
+          "peso_g": 50,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/ebiran-bg/"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/ebiran-bg/"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/ebiran-bg/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "yQcyCpOA5nw",
+          "titulo": "エビらないブレードジグに「エビランBG」新登場 ～東京湾ブレードジギング～",
+          "url": "https://www.youtube.com/watch?v=yQcyCpOA5nw"
+        },
+        {
+          "id_youtube": "udrY4DeMy3A",
+          "titulo": "ボートキャスティングゲーム  ～鳥取県美保湾～",
+          "url": "https://www.youtube.com/watch?v=udrY4DeMy3A"
+        }
+      ]
+    },
+    {
+      "slug": "ebiran-blade",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://xesta.jp/ebiran-blade/",
+      "observacao_modalidade": "O índice principal o agrupa em ショアキャスティング. A ficha também menciona pesca offshore leve em termos gerais.",
+      "comprimentos": [
+        {
+          "peso_g": 20,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/ebiran-blade/"
+        },
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/ebiran-blade/"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/ebiran-blade/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "pynHRdmIwbk",
+          "titulo": "エビらない！！だから「エビラン」 #shorts  #ショアジギング #ブレードジグ",
+          "url": "https://www.youtube.com/watch?v=pynHRdmIwbk"
+        },
+        {
+          "id_youtube": "uVpbOvyyg8s",
+          "titulo": "ブレードジグの欠点を克服！？　～エビランブレード誕生！～",
+          "url": "https://www.youtube.com/watch?v=uVpbOvyyg8s"
+        },
+        {
+          "id_youtube": "hxqNj3ICxNY",
+          "titulo": "XESTAスタッフの日常 #4　～西伊豆 田子漁港 SLS編～",
+          "url": "https://www.youtube.com/watch?v=hxqNj3ICxNY"
+        },
+        {
+          "id_youtube": "udrY4DeMy3A",
+          "titulo": "ボートキャスティングゲーム  ～鳥取県美保湾～",
+          "url": "https://www.youtube.com/watch?v=udrY4DeMy3A"
+        },
+        {
+          "id_youtube": "Mi4FoMiQGgQ",
+          "titulo": "エビらないブレードジグでブレードジギング！　～ブレードジギングin東京湾～",
+          "url": "https://www.youtube.com/watch?v=Mi4FoMiQGgQ"
+        },
+        {
+          "id_youtube": "bQGEZRHvnrg",
+          "titulo": "エビランブレードはやっぱりエビらん！！　#shorts #ショアジギング  #ブレードジグ",
+          "url": "https://www.youtube.com/watch?v=bQGEZRHvnrg"
+        }
+      ]
+    },
+    {
+      "slug": "flap-slj",
+      "modalidade_oficial": "vertical",
+      "trecho": "フラップのスーパーライトジギング(SLJ)仕様。",
+      "url_modalidade": "https://xesta.jp/flap-slj/",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flap-slj/"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flap-slj/"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flap-slj/"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flap-slj/"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flap-slj/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "RQI9NjIRaTE",
+          "titulo": "ついにあの男が帰ってきた！！テスター享保凱旋釣行　～宮崎県日南沖でSLJ＆スロージギング～",
+          "url": "https://www.youtube.com/watch?v=RQI9NjIRaTE"
+        },
+        {
+          "id_youtube": "6YpvsAlbt8s",
+          "titulo": "SLJの聖地長崎で夏を満喫！！　～SCRAMBLE SLJシリーズ～",
+          "url": "https://www.youtube.com/watch?v=6YpvsAlbt8s"
+        },
+        {
+          "id_youtube": "8AJAdos1t2I",
+          "titulo": "スーパーライトジギング　イサキ　逆ドテラ流し爆釣法‼　～長崎県角力灘～",
+          "url": "https://www.youtube.com/watch?v=8AJAdos1t2I"
+        },
+        {
+          "id_youtube": "Ze0g9LUlPZo",
+          "titulo": "アツいぞ！！これがXESTAのSLJ ～大分県佐伯沖～",
+          "url": "https://www.youtube.com/watch?v=Ze0g9LUlPZo"
+        },
+        {
+          "id_youtube": "pqzDksSSeyk",
+          "titulo": "何魚種釣れるでしょうか？スーパーライトジギング　～長崎県角力灘～",
+          "url": "https://www.youtube.com/watch?v=pqzDksSSeyk"
+        },
+        {
+          "id_youtube": "uo_lqAROPUQ",
+          "titulo": "スーパーライトジギング　ナイトSLJ＆ワーム　狙いは「鯵」　　～長崎県角力灘～",
+          "url": "https://www.youtube.com/watch?v=uo_lqAROPUQ"
+        },
+        {
+          "id_youtube": "2L4zrqszYqk",
+          "titulo": "アツいぞ！！これがXESTAのSLJ ～大分県佐伯沖～　撮影裏話編",
+          "url": "https://www.youtube.com/watch?v=2L4zrqszYqk"
+        },
+        {
+          "id_youtube": "iL0gGpWCyb4",
+          "titulo": "最新タックルで挑む！逆ドテラ！？ SLJ　～in長崎五島列島編 ～",
+          "url": "https://www.youtube.com/watch?v=iL0gGpWCyb4"
+        },
+        {
+          "id_youtube": "YuQ0uZpHtkU",
+          "titulo": "XESTA的！！東北SLJ in宮城県女川沖　～スーパーライトジギングで五目達成！？～",
+          "url": "https://www.youtube.com/watch?v=YuQ0uZpHtkU"
+        },
+        {
+          "id_youtube": "q1HvKoUeWyw",
+          "titulo": "最新タックルで挑むスーパーライトジギング ～真鯛を狙え！～",
+          "url": "https://www.youtube.com/watch?v=q1HvKoUeWyw"
+        },
+        {
+          "id_youtube": "q0cI_Qta4yg",
+          "titulo": "タイラバ＆SLJで狙うマダイゲーム　in山形県庄内エリア",
+          "url": "https://www.youtube.com/watch?v=q0cI_Qta4yg"
+        },
+        {
+          "id_youtube": "di_oHGpWnww",
+          "titulo": "最新タックルで挑む！テクニカルSLJ　～in長崎五島列島編 ～",
+          "url": "https://www.youtube.com/watch?v=di_oHGpWnww"
+        }
+      ]
+    },
+    {
+      "slug": "micro-bee",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://xesta.jp/micro-bee/",
+      "observacao_modalidade": "A ficha indica modalidade de arremesso a partir da costa.",
+      "comprimentos": [
+        {
+          "peso_g": 5,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/micro-bee/"
+        },
+        {
+          "peso_g": 7,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/micro-bee/"
+        },
+        {
+          "peso_g": 12,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/micro-bee/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "iI-e2YYEXs8",
+          "titulo": "【アジング】東京湾ボートアジング完全攻略！～東京湾ボートアジング #2～",
+          "url": "https://www.youtube.com/watch?v=iI-e2YYEXs8"
+        },
+        {
+          "id_youtube": "gkB-dAvOeQ4",
+          "titulo": "ジグ単で！アジギングで！！尺は当たり前？？出るかテラアジ！？～東京湾ボートアジング～",
+          "url": "https://www.youtube.com/watch?v=gkB-dAvOeQ4"
+        }
+      ]
+    },
+    {
+      "slug": "nitro-long",
+      "modalidade_oficial": "vertical",
+      "trecho": "オフショアジギング",
+      "url_modalidade": "https://xesta.jp/xesta-rig/",
+      "contexto_modalidade": "O Nitro Long está na seção de metal jigs para offshore jigging. A ficha também descreve deriva e condução horizontal.",
+      "comprimentos": [
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitor-long/"
+        },
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitor-long/"
+        },
+        {
+          "peso_g": 120,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitor-long/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitor-long/"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitor-long/"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitor-long/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "gEsMo2ClrGM",
+          "titulo": "XESTA的ヒラマサジギング　～山口県 響灘 角島沖編～",
+          "url": "https://www.youtube.com/watch?v=gEsMo2ClrGM"
+        },
+        {
+          "id_youtube": "IvgasPFs0Bo",
+          "titulo": "ロックショアでもニトロロング #ロックショア #ショアジギング # #fishing #shorts",
+          "url": "https://www.youtube.com/watch?v=IvgasPFs0Bo"
+        },
+        {
+          "id_youtube": "XFNhGoTYlVQ",
+          "titulo": "ヒラマサジギング　山口県　響灘　角島沖　（予告編）",
+          "url": "https://www.youtube.com/watch?v=XFNhGoTYlVQ"
+        },
+        {
+          "id_youtube": "eyjhtoqV1wg",
+          "titulo": "春マサを狙う！　～新潟県佐渡島 ロックショア遠征～",
+          "url": "https://www.youtube.com/watch?v=eyjhtoqV1wg"
+        },
+        {
+          "id_youtube": "gaUIlxl8UKw",
+          "titulo": "NITROLONG水中動画！ #short #メタルジグ #水中動画 #ヒラマサジギング",
+          "url": "https://www.youtube.com/watch?v=gaUIlxl8UKw"
+        }
+      ]
+    },
+    {
+      "slug": "nitro-vertical",
+      "modalidade_oficial": "vertical",
+      "trecho": "リアフックを装着することでスローピッチにも対応し",
+      "url_modalidade": "https://xesta.jp/nitro-vertical/",
+      "comprimentos": [
+        {
+          "peso_g": 155,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitro-vertical/"
+        },
+        {
+          "peso_g": 185,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitro-vertical/"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitro-vertical/"
+        },
+        {
+          "peso_g": 260,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitro-vertical/"
+        },
+        {
+          "peso_g": 320,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitro-vertical/"
+        },
+        {
+          "peso_g": 380,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitro-vertical/"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/nitro-vertical/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "B3nQ47-piQM",
+          "titulo": "XESTAカンパチジギング2024 day.1 ～吐噶喇列島 口之島編～",
+          "url": "https://www.youtube.com/watch?v=B3nQ47-piQM",
+          "fonte_vinculo_produto": "https://xesta.jp/nitro-vertical/",
+          "observacao": "A Xesta incorpora esta pescaria na ficha do Nitro Vertical. A descrição apresenta a viagem como teste de produtos."
+        },
+        {
+          "id_youtube": "kcvFPLaulc0",
+          "titulo": "宮崎の海で多彩な魚種を狙う！　～後編～",
+          "url": "https://www.youtube.com/watch?v=kcvFPLaulc0"
+        },
+        {
+          "id_youtube": "kLzazVWFMxI",
+          "titulo": "2025カンパチジギング第3弾 深海の巨大カンパチに挑む！　～沖縄県与那国島遠征 #1～",
+          "url": "https://www.youtube.com/watch?v=kLzazVWFMxI"
+        },
+        {
+          "id_youtube": "wWOzl-kUeCk",
+          "titulo": "2025カンパチジギング第3弾 深海の巨大カンパチに挑む！　～沖縄県与那国島遠征 #2～",
+          "url": "https://www.youtube.com/watch?v=wWOzl-kUeCk"
+        },
+        {
+          "id_youtube": "kMM1vGtYwIQ",
+          "titulo": "2025カンパチジギング第3弾 深海の巨大カンパチに挑む！　～沖縄県与那国島遠征 #5～",
+          "url": "https://www.youtube.com/watch?v=kMM1vGtYwIQ"
+        },
+        {
+          "id_youtube": "UrwU5WAeSsk",
+          "titulo": "2025カンパチジギング第3弾 深海の巨大カンパチに挑む！　～沖縄県与那国島遠征 最終話～",
+          "url": "https://www.youtube.com/watch?v=UrwU5WAeSsk"
+        },
+        {
+          "id_youtube": "Hg5wAw5lBkI",
+          "titulo": "2025カンパチジギング第3弾 深海の巨大カンパチに挑む！　～沖縄県与那国島遠征 #3～",
+          "url": "https://www.youtube.com/watch?v=Hg5wAw5lBkI"
+        },
+        {
+          "id_youtube": "L4vLD-9VStw",
+          "titulo": "2025カンパチジギング第3弾 深海の巨大カンパチに挑む！　～沖縄県与那国島遠征 #4～",
+          "url": "https://www.youtube.com/watch?v=L4vLD-9VStw"
+        },
+        {
+          "id_youtube": "U3be2zQSBzA",
+          "titulo": "2025遠征ツアー第一弾！八丈島遠征編 day.1-3最終話　～生まれ変わったPPJシリーズ！～",
+          "url": "https://www.youtube.com/watch?v=U3be2zQSBzA"
+        },
+        {
+          "id_youtube": "pX4WPU64Vi4",
+          "titulo": "2025遠征ツアー第一弾！八丈島遠征編 day.1-2　～生まれ変わったPPJシリーズ！～",
+          "url": "https://www.youtube.com/watch?v=pX4WPU64Vi4"
+        },
+        {
+          "id_youtube": "1gKmjM99S9Q",
+          "titulo": "2025遠征ツアー第一弾！八丈島遠征編 day.1　～生まれ変わったPPJシリーズ！～",
+          "url": "https://www.youtube.com/watch?v=1gKmjM99S9Q"
+        },
+        {
+          "id_youtube": "fRlgK9J6UtE",
+          "titulo": "宮崎の海で多彩な魚種を狙う！　～前編～",
+          "url": "https://www.youtube.com/watch?v=fRlgK9J6UtE"
+        }
+      ]
+    },
+    {
+      "slug": "runway-blaze",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://xesta.jp/runway-blaze-2/",
+      "observacao_modalidade": "A ficha indica modalidade de arremesso a partir da costa.",
+      "comprimentos": [
+        {
+          "peso_g": 45,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/runway-blaze-2/"
+        },
+        {
+          "peso_g": 65,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/runway-blaze-2/"
+        },
+        {
+          "peso_g": 85,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/runway-blaze-2/"
+        },
+        {
+          "peso_g": 105,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/runway-blaze-2/"
+        },
+        {
+          "peso_g": 120,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/runway-blaze-2/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "eyjhtoqV1wg",
+          "titulo": "春マサを狙う！　～新潟県佐渡島 ロックショア遠征～",
+          "url": "https://www.youtube.com/watch?v=eyjhtoqV1wg"
+        },
+        {
+          "id_youtube": "6Z3gW2w5sBw",
+          "titulo": "Runwayロックショアモデル 商品紹介",
+          "url": "https://www.youtube.com/watch?v=6Z3gW2w5sBw"
+        },
+        {
+          "id_youtube": "EXNM5kcxxag",
+          "titulo": "ロックショアで狙うヒラマサ ～対馬遠征編～",
+          "url": "https://www.youtube.com/watch?v=EXNM5kcxxag"
+        },
+        {
+          "id_youtube": "r15afOSSnbI",
+          "titulo": "XESTA Runway ロックショア遠征　～五島列島編～",
+          "url": "https://www.youtube.com/watch?v=r15afOSSnbI"
+        }
+      ]
+    },
+    {
+      "slug": "runway-turbo-sls-tuned",
+      "modalidade_oficial": "sem classificação oficial",
+      "trecho": "não verificado",
+      "url_modalidade": "https://xesta.jp/runway-turbo-sls-tuned-2/",
+      "observacao_modalidade": "A ficha indica modalidade de arremesso a partir da costa.",
+      "comprimentos": [
+        {
+          "peso_g": 15,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/runway-turbo-sls-tuned-2/"
+        },
+        {
+          "peso_g": 20,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/runway-turbo-sls-tuned-2/"
+        },
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/runway-turbo-sls-tuned-2/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "F_2LuJRc0KU",
+          "titulo": "仙台でエリアでもSLSが魚を呼ぶ！？　RunwaySRF 実釣編 #3　～仙台湾サーフゲーム～",
+          "url": "https://www.youtube.com/watch?v=F_2LuJRc0KU"
+        },
+        {
+          "id_youtube": "RX93YjvQbDg",
+          "titulo": "ヒラメ・マゴチ！怒涛の3連発！！　RunwaySRF 実釣編 #1　～仙台湾サーフゲーム～",
+          "url": "https://www.youtube.com/watch?v=RX93YjvQbDg"
+        },
+        {
+          "id_youtube": "iHldRpE8K70",
+          "titulo": "(釣りビジョン)ソルトギャラリー スーパーライトショアジギング in Shizuoka",
+          "url": "https://www.youtube.com/watch?v=iHldRpE8K70"
+        },
+        {
+          "id_youtube": "2kDrDdH5hXo",
+          "titulo": "いまさら聞けない！？スーパーライトショアジギング　～2021newアイテムも登場！！～",
+          "url": "https://www.youtube.com/watch?v=2kDrDdH5hXo"
+        },
+        {
+          "id_youtube": "NBbVuxlpnwY",
+          "titulo": "アウェイの洗礼…か？RunwaySRF 実釣編 #2　～仙台湾サーフゲーム",
+          "url": "https://www.youtube.com/watch?v=NBbVuxlpnwY"
+        }
+      ]
+    },
+    {
+      "slug": "scramble-agraam-maguro-jigging-sp-color",
+      "modalidade_oficial": "vertical",
+      "trecho": "マグロジギングに特化した新たな切り札！",
+      "url_modalidade": "https://xesta.jp/scramble-agraam-magurojigging-sp/",
+      "contexto_modalidade": "A Xesta também o lista em オフショアジギング no índice de jigs metálicos.",
+      "comprimentos": [
+        {
+          "peso_g": 240,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-agraam-magurojigging-sp/"
+        },
+        {
+          "peso_g": 280,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-agraam-magurojigging-sp/"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "slug": "scramble-agraam-sakuramasu-edition",
+      "modalidade_oficial": "vertical",
+      "trecho": "一定層を狙うサクラマスジギング",
+      "url_modalidade": "https://xesta.jp/scramble-agraam-sakuramasu-edition-2024/",
+      "contexto_modalidade": "A ficha descreve trabalho ascendente em camadas específicas. A Xesta também lista o modelo em オフショアジギング.",
+      "comprimentos": [
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-agraam-sakuramasu-edition-2024/"
+        },
+        {
+          "peso_g": 160,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-agraam-sakuramasu-edition-2024/"
+        },
+        {
+          "peso_g": 185,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-agraam-sakuramasu-edition-2024/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "8l0ahkPZgu0",
+          "titulo": "北海道サクラマスジギング　～オホーツク海 常呂沖～",
+          "url": "https://www.youtube.com/watch?v=8l0ahkPZgu0"
+        }
+      ],
+      "variante_na_ficha": {
+        "nome": "HIRAME JIGGING SP COLOR",
+        "fonte": "https://xesta.jp/scramble-agraam-sakuramasu-edition-2024/",
+        "fonte_catalogo": "https://xesta.jp/catalog2026/17-18sakura&nitoro_compressed.pdf",
+        "pagina_pdf": 1,
+        "pagina_impressa": "17",
+        "observacao": "A Xesta apresenta as cores Hirame SP dentro da seção da Sakuramasu Edition."
+      }
+    },
+    {
+      "slug": "scramble-agraam",
+      "modalidade_oficial": "vertical",
+      "trecho": "タチウオジギング専用メタルジグ",
+      "url_modalidade": "https://xesta.jp/scramble-agraam-2/",
+      "contexto_modalidade": "O índice de jigs da marca o lista em オフショアジギング.",
+      "comprimentos": [
+        {
+          "peso_g": 90,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-agraam-2/"
+        },
+        {
+          "peso_g": 110,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-agraam-2/"
+        },
+        {
+          "peso_g": 130,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-agraam-2/"
+        },
+        {
+          "peso_g": 160,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-agraam-2/"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-agraam-2/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "jfCD5M625tk",
+          "titulo": "激戦区！真夏の東京湾タチウオジギング　～マシーン流東京湾攻略～",
+          "url": "https://www.youtube.com/watch?v=jfCD5M625tk"
+        }
+      ],
+      "observacao_videos": "Há um vídeo incorporado cuja descrição identifica FLARE SLIM, FLARE SLIM SODANE e CHAFF. O vídeo cadastrado aqui identifica SCRAMBLE AGRAAM."
+    },
+    {
+      "slug": "scramble-turbolj",
+      "modalidade_oficial": "vertical",
+      "trecho": "SCRAMBLE turboに”LJ”(ライトジギング)シリーズが新登場！",
+      "url_modalidade": "https://xesta.jp/scramble-turbo-lj/",
+      "contexto_modalidade": "A ficha apresenta a série de light jigging para pargos, peixe-espada e situações mais profundas ou de corrente forte.",
+      "comprimentos": [
+        {
+          "peso_g": 100,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-turbo-lj/"
+        },
+        {
+          "peso_g": 120,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-turbo-lj/"
+        }
+      ],
+      "videos": [],
+      "observacao_videos": "Os dois vídeos incorporados na ficha identificam o SCRAMBLE turboSLJ nas descrições oficiais. A presença do turboLJ neles ficou sem confirmação."
+    },
+    {
+      "slug": "scramble-turboslj",
+      "modalidade_oficial": "vertical",
+      "trecho": "ニュータイプのSLJ専用メタルジグ",
+      "url_modalidade": "https://xesta.jp/scramble-turboslj/",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-turboslj/"
+        },
+        {
+          "peso_g": 45,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-turboslj/"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-turboslj/"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/scramble-turboslj/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "BGehuBHIvWU",
+          "titulo": "夏の東京湾タチウオジギングのマストアイテム　#shorts #タチウオジギング #東京湾",
+          "url": "https://www.youtube.com/watch?v=BGehuBHIvWU",
+          "observacao": "A descrição identifica a edição de cores para peixe-espada."
+        },
+        {
+          "id_youtube": "6YpvsAlbt8s",
+          "titulo": "SLJの聖地長崎で夏を満喫！！　～SCRAMBLE SLJシリーズ～",
+          "url": "https://www.youtube.com/watch?v=6YpvsAlbt8s"
+        },
+        {
+          "id_youtube": "iL0gGpWCyb4",
+          "titulo": "最新タックルで挑む！逆ドテラ！？ SLJ　～in長崎五島列島編 ～",
+          "url": "https://www.youtube.com/watch?v=iL0gGpWCyb4"
+        },
+        {
+          "id_youtube": "jfCD5M625tk",
+          "titulo": "激戦区！真夏の東京湾タチウオジギング　～マシーン流東京湾攻略～",
+          "url": "https://www.youtube.com/watch?v=jfCD5M625tk"
+        },
+        {
+          "id_youtube": "P3ugYv8Ng7I",
+          "titulo": "【2024NEWアイテム！！】～SCRAMBLE turboSLJ 水中映像～",
+          "url": "https://www.youtube.com/watch?v=P3ugYv8Ng7I"
+        },
+        {
+          "id_youtube": "qlChrCXyArY",
+          "titulo": "真夏の東京湾でタチウオラッシュ！～新色カラーで入れ食い祭り～完成2",
+          "url": "https://www.youtube.com/watch?v=qlChrCXyArY",
+          "observacao": "A descrição identifica a edição de cores para peixe-espada."
+        },
+        {
+          "id_youtube": "q1HvKoUeWyw",
+          "titulo": "最新タックルで挑むスーパーライトジギング ～真鯛を狙え！～",
+          "url": "https://www.youtube.com/watch?v=q1HvKoUeWyw"
+        },
+        {
+          "id_youtube": "di_oHGpWnww",
+          "titulo": "最新タックルで挑む！テクニカルSLJ　～in長崎五島列島編 ～",
+          "url": "https://www.youtube.com/watch?v=di_oHGpWnww"
+        }
+      ]
+    },
+    {
+      "slug": "slow-bee-slj",
+      "modalidade_oficial": "vertical",
+      "trecho": "オフショアのスーパーライトジギング(SLJ)にも対応",
+      "url_modalidade": "https://xesta.jp/metal-jig-slow-bee-slj/",
+      "comprimentos": [
+        {
+          "peso_g": 30,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/metal-jig-slow-bee-slj/"
+        },
+        {
+          "peso_g": 40,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/metal-jig-slow-bee-slj/"
+        },
+        {
+          "peso_g": 60,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/metal-jig-slow-bee-slj/"
+        },
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/metal-jig-slow-bee-slj/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "8AJAdos1t2I",
+          "titulo": "スーパーライトジギング　イサキ　逆ドテラ流し爆釣法‼　～長崎県角力灘～",
+          "url": "https://www.youtube.com/watch?v=8AJAdos1t2I"
+        },
+        {
+          "id_youtube": "Ze0g9LUlPZo",
+          "titulo": "アツいぞ！！これがXESTAのSLJ ～大分県佐伯沖～",
+          "url": "https://www.youtube.com/watch?v=Ze0g9LUlPZo"
+        },
+        {
+          "id_youtube": "pqzDksSSeyk",
+          "titulo": "何魚種釣れるでしょうか？スーパーライトジギング　～長崎県角力灘～",
+          "url": "https://www.youtube.com/watch?v=pqzDksSSeyk"
+        },
+        {
+          "id_youtube": "uo_lqAROPUQ",
+          "titulo": "スーパーライトジギング　ナイトSLJ＆ワーム　狙いは「鯵」　　～長崎県角力灘～",
+          "url": "https://www.youtube.com/watch?v=uo_lqAROPUQ"
+        },
+        {
+          "id_youtube": "2L4zrqszYqk",
+          "titulo": "アツいぞ！！これがXESTAのSLJ ～大分県佐伯沖～　撮影裏話編",
+          "url": "https://www.youtube.com/watch?v=2L4zrqszYqk"
+        },
+        {
+          "id_youtube": "iL0gGpWCyb4",
+          "titulo": "最新タックルで挑む！逆ドテラ！？ SLJ　～in長崎五島列島編 ～",
+          "url": "https://www.youtube.com/watch?v=iL0gGpWCyb4"
+        },
+        {
+          "id_youtube": "q1HvKoUeWyw",
+          "titulo": "最新タックルで挑むスーパーライトジギング ～真鯛を狙え！～",
+          "url": "https://www.youtube.com/watch?v=q1HvKoUeWyw"
+        },
+        {
+          "id_youtube": "q0cI_Qta4yg",
+          "titulo": "タイラバ＆SLJで狙うマダイゲーム　in山形県庄内エリア",
+          "url": "https://www.youtube.com/watch?v=q0cI_Qta4yg"
+        },
+        {
+          "id_youtube": "di_oHGpWnww",
+          "titulo": "最新タックルで挑む！テクニカルSLJ　～in長崎五島列島編 ～",
+          "url": "https://www.youtube.com/watch?v=di_oHGpWnww"
+        }
+      ]
+    },
+    {
+      "slug": "slow-emotion-chaff",
+      "modalidade_oficial": "vertical",
+      "trecho": "スロージギング",
+      "url_modalidade": "https://xesta.jp/xesta-slow-jigging/",
+      "contexto_modalidade": "O CHAFF aparece entre os jigs metálicos desta categoria oficial.",
+      "comprimentos": [
+        {
+          "peso_g": 80,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slowemotion-chaff-2024/"
+        },
+        {
+          "peso_g": 120,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slowemotion-chaff-2024/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slowemotion-chaff-2024/"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slowemotion-chaff-2024/"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slowemotion-chaff-2024/"
+        },
+        {
+          "peso_g": 270,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slowemotion-chaff-2024/"
+        },
+        {
+          "peso_g": 320,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slowemotion-chaff-2024/"
+        },
+        {
+          "peso_g": 360,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slowemotion-chaff-2024/"
+        },
+        {
+          "peso_g": 420,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slowemotion-chaff-2024/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "6DjF3cCp964",
+          "titulo": "XESTA的　タチウオジギング入門 #1新商品紹介！！（鹿児島県錦江湾）",
+          "url": "https://www.youtube.com/watch?v=6DjF3cCp964"
+        },
+        {
+          "id_youtube": "iU3QpkbdjtU",
+          "titulo": "今回はゆる～く番外編です！　2020XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　番外編",
+          "url": "https://www.youtube.com/watch?v=iU3QpkbdjtU"
+        },
+        {
+          "id_youtube": "AF8cKRlGOiw",
+          "titulo": "チャフ炸裂！！　東北タチウオゲーム　～追波湾周辺～",
+          "url": "https://www.youtube.com/watch?v=AF8cKRlGOiw"
+        },
+        {
+          "id_youtube": "TDVddtW2o0Y",
+          "titulo": "【XESTA TV】2020XESTA newconcept  metal jig 「CHAFF」　～新型ﾒﾀﾙｼﾞｸﾞついに完成～",
+          "url": "https://www.youtube.com/watch?v=TDVddtW2o0Y"
+        },
+        {
+          "id_youtube": "qIT7SX9-4xQ",
+          "titulo": "はじめてのカンパチジギング　(種子島後編)",
+          "url": "https://www.youtube.com/watch?v=qIT7SX9-4xQ"
+        },
+        {
+          "id_youtube": "0jW4XocMvOg",
+          "titulo": "2020XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#1",
+          "url": "https://www.youtube.com/watch?v=0jW4XocMvOg"
+        },
+        {
+          "id_youtube": "zvBJoowDWSo",
+          "titulo": "2021XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#3",
+          "url": "https://www.youtube.com/watch?v=zvBJoowDWSo"
+        },
+        {
+          "id_youtube": "jVVYHy3_z-Y",
+          "titulo": "いよいよ最終日！出るか！！BIGカンパチ！？2020XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　＃７",
+          "url": "https://www.youtube.com/watch?v=jVVYHy3_z-Y"
+        },
+        {
+          "id_youtube": "l_sDfEtHBh4",
+          "titulo": "XESTAカンパチジギング2024 day.2 ～プロスタッフが魅せる～",
+          "url": "https://www.youtube.com/watch?v=l_sDfEtHBh4"
+        },
+        {
+          "id_youtube": "XVu2jtUxMqA",
+          "titulo": "2021XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#5",
+          "url": "https://www.youtube.com/watch?v=XVu2jtUxMqA"
+        },
+        {
+          "id_youtube": "RUStq9hr42E",
+          "titulo": "2021XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#6",
+          "url": "https://www.youtube.com/watch?v=RUStq9hr42E"
+        },
+        {
+          "id_youtube": "xGrBfKhF6D4",
+          "titulo": "第2話カンパチジギング驚愕の57Kg　モンスターカンパチVSアングラーKEIKOの死闘編",
+          "url": "https://www.youtube.com/watch?v=xGrBfKhF6D4"
+        },
+        {
+          "id_youtube": "3eWFkby_jQc",
+          "titulo": "トカラ列島ジギング遠征2025　day3-3 ～3日目最終話～",
+          "url": "https://www.youtube.com/watch?v=3eWFkby_jQc"
+        },
+        {
+          "id_youtube": "GRPg2NwhNog",
+          "titulo": "2021XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#2",
+          "url": "https://www.youtube.com/watch?v=GRPg2NwhNog"
+        },
+        {
+          "id_youtube": "8l0ahkPZgu0",
+          "titulo": "北海道サクラマスジギング　～オホーツク海 常呂沖～",
+          "url": "https://www.youtube.com/watch?v=8l0ahkPZgu0"
+        },
+        {
+          "id_youtube": "aN8ipr7S9sU",
+          "titulo": "ついに出た！！BIGFish！　2020XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#5",
+          "url": "https://www.youtube.com/watch?v=aN8ipr7S9sU"
+        },
+        {
+          "id_youtube": "EozpfqDsDck",
+          "titulo": "いよいよ本命ポイントへ出るかBIGFish！？　2020XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#3",
+          "url": "https://www.youtube.com/watch?v=EozpfqDsDck"
+        },
+        {
+          "id_youtube": "kiPxA1LaVkU",
+          "titulo": "2026与那国島遠征 ～第三話～",
+          "url": "https://www.youtube.com/watch?v=kiPxA1LaVkU"
+        },
+        {
+          "id_youtube": "LRfq1quIfOk",
+          "titulo": "2020XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#2",
+          "url": "https://www.youtube.com/watch?v=LRfq1quIfOk"
+        },
+        {
+          "id_youtube": "zRrFaFqxVZY",
+          "titulo": "トカラ列島ジギング遠征2025　最終日  ＃2",
+          "url": "https://www.youtube.com/watch?v=zRrFaFqxVZY"
+        },
+        {
+          "id_youtube": "c8OvRqYFVSs",
+          "titulo": "2021XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#1",
+          "url": "https://www.youtube.com/watch?v=c8OvRqYFVSs"
+        },
+        {
+          "id_youtube": "r0cdAksQAaA",
+          "titulo": "2026与那国島遠征 ～第四話～",
+          "url": "https://www.youtube.com/watch?v=r0cdAksQAaA"
+        },
+        {
+          "id_youtube": "VP37RvyBIQY",
+          "titulo": "2026与那国島遠征 ～第二話～",
+          "url": "https://www.youtube.com/watch?v=VP37RvyBIQY"
+        },
+        {
+          "id_youtube": "UlCt6p9hbjM",
+          "titulo": "トカラ列島ジギング遠征2025　day3-1",
+          "url": "https://www.youtube.com/watch?v=UlCt6p9hbjM"
+        },
+        {
+          "id_youtube": "Dg6F-6oxbV0",
+          "titulo": "2026与那国島遠征　～最終話～",
+          "url": "https://www.youtube.com/watch?v=Dg6F-6oxbV0"
+        },
+        {
+          "id_youtube": "R3-zl5neu-w",
+          "titulo": "2025遠征ツアー第二弾！種子島遠征編 ＃１",
+          "url": "https://www.youtube.com/watch?v=R3-zl5neu-w"
+        },
+        {
+          "id_youtube": "Ple9VgyT2uY",
+          "titulo": "【XESTA TV】ｽﾛｰｼﾞｷﾞﾝｸﾞの新たな武器となるロッドここに完成！ ～Slow emotion for SpinSlow～",
+          "url": "https://www.youtube.com/watch?v=Ple9VgyT2uY"
+        },
+        {
+          "id_youtube": "PHwvRsURXRo",
+          "titulo": "トカラ列島ジギング遠征2025　day.2",
+          "url": "https://www.youtube.com/watch?v=PHwvRsURXRo"
+        },
+        {
+          "id_youtube": "VT67hVdaeao",
+          "titulo": "2026与那国島遠征 ～第一話～",
+          "url": "https://www.youtube.com/watch?v=VT67hVdaeao"
+        },
+        {
+          "id_youtube": "cFfw1-TL03U",
+          "titulo": "2021XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#4",
+          "url": "https://www.youtube.com/watch?v=cFfw1-TL03U"
+        },
+        {
+          "id_youtube": "ipDpC2LV65E",
+          "titulo": "はじめてのカンパチジギング（種子島前編）",
+          "url": "https://www.youtube.com/watch?v=ipDpC2LV65E"
+        },
+        {
+          "id_youtube": "Bc9qM7debb4",
+          "titulo": "カンパチ連発！！　2020XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　＃6",
+          "url": "https://www.youtube.com/watch?v=Bc9qM7debb4"
+        },
+        {
+          "id_youtube": "Zf5P3cncMkA",
+          "titulo": "トカラ列島ジギング遠征2025　day3-2",
+          "url": "https://www.youtube.com/watch?v=Zf5P3cncMkA"
+        },
+        {
+          "id_youtube": "Jp5ynNoWCoM",
+          "titulo": "トカラ列島ジギング遠征2025　day.1",
+          "url": "https://www.youtube.com/watch?v=Jp5ynNoWCoM"
+        },
+        {
+          "id_youtube": "xXugHM8RfUY",
+          "titulo": "いよいよ最後の最後！振り続けた先には…！？2020XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　＃８",
+          "url": "https://www.youtube.com/watch?v=xXugHM8RfUY"
+        },
+        {
+          "id_youtube": "3o1pxJHfWsQ",
+          "titulo": "XESTAカンパチジギング2024 day.3 ～圧巻の35kg～",
+          "url": "https://www.youtube.com/watch?v=3o1pxJHfWsQ"
+        },
+        {
+          "id_youtube": "rHvjc_oTihI",
+          "titulo": "2025遠征ツアー第二弾！種子島遠征編 ＃2",
+          "url": "https://www.youtube.com/watch?v=rHvjc_oTihI"
+        },
+        {
+          "id_youtube": "-7rdLJqP6AQ",
+          "titulo": "XESTA的　ナイトタチウオジギング入門 #2（鹿児島県錦江湾）",
+          "url": "https://www.youtube.com/watch?v=-7rdLJqP6AQ"
+        },
+        {
+          "id_youtube": "gySgEf-_RR8",
+          "titulo": "トカラ列島ジギング遠征2025　最終日  ＃1",
+          "url": "https://www.youtube.com/watch?v=gySgEf-_RR8"
+        },
+        {
+          "id_youtube": "gnIwAwwqwdM",
+          "titulo": "信じた先に出た答えは…？？　2020XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#4",
+          "url": "https://www.youtube.com/watch?v=gnIwAwwqwdM"
+        },
+        {
+          "id_youtube": "UHBPIwjnNE8",
+          "titulo": "アッシー＆ミサのヒラメジギング in福島　～やっぱり持ってる女？？～",
+          "url": "https://www.youtube.com/watch?v=UHBPIwjnNE8"
+        }
+      ]
+    },
+    {
+      "slug": "slow-emotion-flap-qr-heavy",
+      "modalidade_oficial": "vertical",
+      "trecho": "スロージギング",
+      "url_modalidade": "https://xesta.jp/xesta-slow-jigging/",
+      "contexto_modalidade": "O FLAP QR HEAVY aparece entre os jigs metálicos desta categoria oficial.",
+      "comprimentos": [
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flap-qr-heavy/"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flap-qr-heavy/"
+        },
+        {
+          "peso_g": 450,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flap-qr-heavy/"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flap-qr-heavy/"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flap-qr-heavy/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "Jm-cR73gpuA",
+          "titulo": "2026与那国島遠征#6summit、monsterロッド解説",
+          "url": "https://www.youtube.com/watch?v=Jm-cR73gpuA"
+        },
+        {
+          "id_youtube": "mSBVti4iC1c",
+          "titulo": "カンパチを確実に釣り上げるためのタックルはこれだ！～UPDATEされたPPJシリーズ～",
+          "url": "https://www.youtube.com/watch?v=mSBVti4iC1c"
+        },
+        {
+          "id_youtube": "LSZYYmJHMDM",
+          "titulo": "沖縄県与那国島に巨大カンパチを追う　～FINAL～",
+          "url": "https://www.youtube.com/watch?v=LSZYYmJHMDM"
+        },
+        {
+          "id_youtube": "U3be2zQSBzA",
+          "titulo": "2025遠征ツアー第一弾！八丈島遠征編 day.1-3最終話　～生まれ変わったPPJシリーズ！～",
+          "url": "https://www.youtube.com/watch?v=U3be2zQSBzA"
+        },
+        {
+          "id_youtube": "pX4WPU64Vi4",
+          "titulo": "2025遠征ツアー第一弾！八丈島遠征編 day.1-2　～生まれ変わったPPJシリーズ！～",
+          "url": "https://www.youtube.com/watch?v=pX4WPU64Vi4"
+        },
+        {
+          "id_youtube": "1gKmjM99S9Q",
+          "titulo": "2025遠征ツアー第一弾！八丈島遠征編 day.1　～生まれ変わったPPJシリーズ！～",
+          "url": "https://www.youtube.com/watch?v=1gKmjM99S9Q"
+        }
+      ]
+    },
+    {
+      "slug": "slow-emotion-flap-qr",
+      "modalidade_oficial": "vertical",
+      "trecho": "スロージギングの基本形ジグ「FLAP QR」",
+      "url_modalidade": "https://xesta.jp/flapqr-2024/",
+      "comprimentos": [
+        {
+          "peso_g": 120,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flapqr-2024/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flapqr-2024/"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flapqr-2024/"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flapqr-2024/"
+        },
+        {
+          "peso_g": 260,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flapqr-2024/"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/flapqr-2024/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "RQI9NjIRaTE",
+          "titulo": "ついにあの男が帰ってきた！！テスター享保凱旋釣行　～宮崎県日南沖でSLJ＆スロージギング～",
+          "url": "https://www.youtube.com/watch?v=RQI9NjIRaTE"
+        },
+        {
+          "id_youtube": "qIT7SX9-4xQ",
+          "titulo": "はじめてのカンパチジギング　(種子島後編)",
+          "url": "https://www.youtube.com/watch?v=qIT7SX9-4xQ"
+        },
+        {
+          "id_youtube": "1jhYr0DCDz8",
+          "titulo": "ヒラメジギング #2　～福島いわき沖～",
+          "url": "https://www.youtube.com/watch?v=1jhYr0DCDz8"
+        },
+        {
+          "id_youtube": "D7sKeJPILus",
+          "titulo": "カンパチジギング for POWER PITCH JERK　～与那国島編 後半～",
+          "url": "https://www.youtube.com/watch?v=D7sKeJPILus"
+        },
+        {
+          "id_youtube": "xGrBfKhF6D4",
+          "titulo": "第2話カンパチジギング驚愕の57Kg　モンスターカンパチVSアングラーKEIKOの死闘編",
+          "url": "https://www.youtube.com/watch?v=xGrBfKhF6D4"
+        },
+        {
+          "id_youtube": "kZjhNfcQ0hM",
+          "titulo": "カンパチジギング for POWER PITCH JERK　～与那国島編～",
+          "url": "https://www.youtube.com/watch?v=kZjhNfcQ0hM"
+        },
+        {
+          "id_youtube": "zRrFaFqxVZY",
+          "titulo": "トカラ列島ジギング遠征2025　最終日  ＃2",
+          "url": "https://www.youtube.com/watch?v=zRrFaFqxVZY"
+        },
+        {
+          "id_youtube": "R3-zl5neu-w",
+          "titulo": "2025遠征ツアー第二弾！種子島遠征編 ＃１",
+          "url": "https://www.youtube.com/watch?v=R3-zl5neu-w"
+        },
+        {
+          "id_youtube": "ipDpC2LV65E",
+          "titulo": "はじめてのカンパチジギング（種子島前編）",
+          "url": "https://www.youtube.com/watch?v=ipDpC2LV65E"
+        },
+        {
+          "id_youtube": "rHvjc_oTihI",
+          "titulo": "2025遠征ツアー第二弾！種子島遠征編 ＃2",
+          "url": "https://www.youtube.com/watch?v=rHvjc_oTihI"
+        },
+        {
+          "id_youtube": "ewv0xU4n-ig",
+          "titulo": "ヒラメジギング　～福島いわき沖～",
+          "url": "https://www.youtube.com/watch?v=ewv0xU4n-ig"
+        },
+        {
+          "id_youtube": "gySgEf-_RR8",
+          "titulo": "トカラ列島ジギング遠征2025　最終日  ＃1",
+          "url": "https://www.youtube.com/watch?v=gySgEf-_RR8"
+        }
+      ]
+    },
+    {
+      "slug": "slow-emotion-flare-heavy",
+      "modalidade_oficial": "vertical",
+      "trecho": "深海でのジギング",
+      "url_modalidade": "https://xesta.jp/slow-emotion-flare/",
+      "comprimentos": [
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare/"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare/"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare/"
+        },
+        {
+          "peso_g": 800,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare/"
+        },
+        {
+          "peso_g": 1000,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare/"
+        },
+        {
+          "peso_g": 1200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "D7sKeJPILus",
+          "titulo": "カンパチジギング for POWER PITCH JERK　～与那国島編 後半～",
+          "url": "https://www.youtube.com/watch?v=D7sKeJPILus"
+        },
+        {
+          "id_youtube": "kZjhNfcQ0hM",
+          "titulo": "カンパチジギング for POWER PITCH JERK　～与那国島編～",
+          "url": "https://www.youtube.com/watch?v=kZjhNfcQ0hM"
+        },
+        {
+          "id_youtube": "UrwU5WAeSsk",
+          "titulo": "2025カンパチジギング第3弾 深海の巨大カンパチに挑む！　～沖縄県与那国島遠征 最終話～",
+          "url": "https://www.youtube.com/watch?v=UrwU5WAeSsk"
+        }
+      ]
+    },
+    {
+      "slug": "slow-emotion-flare-slim-long",
+      "modalidade_oficial": "vertical",
+      "trecho": "スローピッチではジャーク、フォールの間をしっかりと確保",
+      "url_modalidade": "https://xesta.jp/slow-emotion-flare-slim-long/",
+      "comprimentos": [
+        {
+          "peso_g": 350,
+          "comprimento_mm": 250,
+          "fonte": "https://xesta.jp/slow-emotion-flare-slim-long/",
+          "trecho_comprimento": "250㎜のロングボディ。",
+          "escopo_medida": "corpo",
+          "inclui_olhal_anel": "não verificado",
+          "inclui_assist_hook": "não verificado",
+          "fonte_catalogo": "https://xesta.jp/catalog2024/7_metaljig.pdf",
+          "pagina_pdf": 6,
+          "pagina_impressa": "076"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "D7sKeJPILus",
+          "titulo": "カンパチジギング for POWER PITCH JERK　～与那国島編 後半～",
+          "url": "https://www.youtube.com/watch?v=D7sKeJPILus"
+        },
+        {
+          "id_youtube": "kZjhNfcQ0hM",
+          "titulo": "カンパチジギング for POWER PITCH JERK　～与那国島編～",
+          "url": "https://www.youtube.com/watch?v=kZjhNfcQ0hM"
+        }
+      ]
+    },
+    {
+      "slug": "slow-emotion-flare-slim-sodane",
+      "modalidade_oficial": "vertical",
+      "trecho": "スロージギング",
+      "url_modalidade": "https://xesta.jp/xesta-slow-jigging/",
+      "contexto_modalidade": "O FLARE SLIM SODANE aparece entre os jigs metálicos desta categoria oficial.",
+      "comprimentos": [
+        {
+          "peso_g": 155,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-slim-sodane/"
+        },
+        {
+          "peso_g": 175,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-slim-sodane/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "6DjF3cCp964",
+          "titulo": "XESTA的　タチウオジギング入門 #1新商品紹介！！（鹿児島県錦江湾）",
+          "url": "https://www.youtube.com/watch?v=6DjF3cCp964"
+        },
+        {
+          "id_youtube": "1jhYr0DCDz8",
+          "titulo": "ヒラメジギング #2　～福島いわき沖～",
+          "url": "https://www.youtube.com/watch?v=1jhYr0DCDz8"
+        },
+        {
+          "id_youtube": "8l0ahkPZgu0",
+          "titulo": "北海道サクラマスジギング　～オホーツク海 常呂沖～",
+          "url": "https://www.youtube.com/watch?v=8l0ahkPZgu0"
+        },
+        {
+          "id_youtube": "-7rdLJqP6AQ",
+          "titulo": "XESTA的　ナイトタチウオジギング入門 #2（鹿児島県錦江湾）",
+          "url": "https://www.youtube.com/watch?v=-7rdLJqP6AQ"
+        },
+        {
+          "id_youtube": "ewv0xU4n-ig",
+          "titulo": "ヒラメジギング　～福島いわき沖～",
+          "url": "https://www.youtube.com/watch?v=ewv0xU4n-ig"
+        }
+      ]
+    },
+    {
+      "slug": "slow-emotion-flare-slim",
+      "modalidade_oficial": "vertical",
+      "trecho": "スロー、ハイピッチ共に",
+      "url_modalidade": "https://xesta.jp/slow-emotion-flare-slim/",
+      "contexto_modalidade": "A ficha menciona slow e high pitch. O índice oficial inclui o modelo em スロージギング.",
+      "comprimentos": [
+        {
+          "peso_g": 120,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-slim/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-slim/"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-slim/"
+        },
+        {
+          "peso_g": 210,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-slim/"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-slim/"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-slim/"
+        },
+        {
+          "peso_g": 350,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-slim/"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-slim/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "6DjF3cCp964",
+          "titulo": "XESTA的　タチウオジギング入門 #1新商品紹介！！（鹿児島県錦江湾）",
+          "url": "https://www.youtube.com/watch?v=6DjF3cCp964"
+        },
+        {
+          "id_youtube": "RQI9NjIRaTE",
+          "titulo": "ついにあの男が帰ってきた！！テスター享保凱旋釣行　～宮崎県日南沖でSLJ＆スロージギング～",
+          "url": "https://www.youtube.com/watch?v=RQI9NjIRaTE"
+        },
+        {
+          "id_youtube": "gEsMo2ClrGM",
+          "titulo": "XESTA的ヒラマサジギング　～山口県 響灘 角島沖編～",
+          "url": "https://www.youtube.com/watch?v=gEsMo2ClrGM"
+        },
+        {
+          "id_youtube": "qIT7SX9-4xQ",
+          "titulo": "はじめてのカンパチジギング　(種子島後編)",
+          "url": "https://www.youtube.com/watch?v=qIT7SX9-4xQ"
+        },
+        {
+          "id_youtube": "1jhYr0DCDz8",
+          "titulo": "ヒラメジギング #2　～福島いわき沖～",
+          "url": "https://www.youtube.com/watch?v=1jhYr0DCDz8"
+        },
+        {
+          "id_youtube": "D7sKeJPILus",
+          "titulo": "カンパチジギング for POWER PITCH JERK　～与那国島編 後半～",
+          "url": "https://www.youtube.com/watch?v=D7sKeJPILus"
+        },
+        {
+          "id_youtube": "XFNhGoTYlVQ",
+          "titulo": "ヒラマサジギング　山口県　響灘　角島沖　（予告編）",
+          "url": "https://www.youtube.com/watch?v=XFNhGoTYlVQ"
+        },
+        {
+          "id_youtube": "xGrBfKhF6D4",
+          "titulo": "第2話カンパチジギング驚愕の57Kg　モンスターカンパチVSアングラーKEIKOの死闘編",
+          "url": "https://www.youtube.com/watch?v=xGrBfKhF6D4"
+        },
+        {
+          "id_youtube": "kZjhNfcQ0hM",
+          "titulo": "カンパチジギング for POWER PITCH JERK　～与那国島編～",
+          "url": "https://www.youtube.com/watch?v=kZjhNfcQ0hM"
+        },
+        {
+          "id_youtube": "Ple9VgyT2uY",
+          "titulo": "【XESTA TV】ｽﾛｰｼﾞｷﾞﾝｸﾞの新たな武器となるロッドここに完成！ ～Slow emotion for SpinSlow～",
+          "url": "https://www.youtube.com/watch?v=Ple9VgyT2uY"
+        },
+        {
+          "id_youtube": "00eUeyGJpPg",
+          "titulo": "大分県 青物ジギングゲーム #1",
+          "url": "https://www.youtube.com/watch?v=00eUeyGJpPg"
+        },
+        {
+          "id_youtube": "ipDpC2LV65E",
+          "titulo": "はじめてのカンパチジギング（種子島前編）",
+          "url": "https://www.youtube.com/watch?v=ipDpC2LV65E"
+        },
+        {
+          "id_youtube": "-7rdLJqP6AQ",
+          "titulo": "XESTA的　ナイトタチウオジギング入門 #2（鹿児島県錦江湾）",
+          "url": "https://www.youtube.com/watch?v=-7rdLJqP6AQ"
+        },
+        {
+          "id_youtube": "ewv0xU4n-ig",
+          "titulo": "ヒラメジギング　～福島いわき沖～",
+          "url": "https://www.youtube.com/watch?v=ewv0xU4n-ig"
+        }
+      ]
+    },
+    {
+      "slug": "slow-emotion-flare-tara-jig",
+      "modalidade_oficial": "vertical",
+      "trecho": "スロージギング",
+      "url_modalidade": "https://xesta.jp/xesta-slow-jigging/",
+      "contexto_modalidade": "O FLARE TARAJIG aparece entre os jigs metálicos desta categoria oficial.",
+      "comprimentos": [
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-tara-jig/"
+        },
+        {
+          "peso_g": 600,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-tara-jig/"
+        },
+        {
+          "peso_g": 700,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-flare-tara-jig/"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "slug": "slow-emotion-slippy",
+      "modalidade_oficial": "vertical",
+      "trecho": "スロージギングに対応したフォール専用形状。",
+      "url_modalidade": "https://xesta.jp/slow-emotion-slippy/",
+      "comprimentos": [
+        {
+          "peso_g": 120,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-slippy/"
+        },
+        {
+          "peso_g": 150,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-slippy/"
+        },
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-slippy/"
+        },
+        {
+          "peso_g": 200,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-slippy/"
+        },
+        {
+          "peso_g": 250,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-slippy/"
+        },
+        {
+          "peso_g": 300,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-slippy/"
+        },
+        {
+          "peso_g": 400,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-slippy/"
+        },
+        {
+          "peso_g": 500,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/slow-emotion-slippy/"
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "XVu2jtUxMqA",
+          "titulo": "2021XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#5",
+          "url": "https://www.youtube.com/watch?v=XVu2jtUxMqA"
+        },
+        {
+          "id_youtube": "RUStq9hr42E",
+          "titulo": "2021XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#6",
+          "url": "https://www.youtube.com/watch?v=RUStq9hr42E"
+        },
+        {
+          "id_youtube": "Q0vx45tn3is",
+          "titulo": "XESTATV 中深海スロージギング",
+          "url": "https://www.youtube.com/watch?v=Q0vx45tn3is"
+        },
+        {
+          "id_youtube": "cFfw1-TL03U",
+          "titulo": "2021XESTA　PPJツアー 日本最西端の海への挑戦　与那国島遠征　#4",
+          "url": "https://www.youtube.com/watch?v=cFfw1-TL03U"
+        },
+        {
+          "id_youtube": "3cdOmeSJLm0",
+          "titulo": "XESTA スローエモーション～ﾌﾗｯﾌﾟ・ｽﾘｯﾋﾟｰ・ﾌﾚｱ～",
+          "url": "https://www.youtube.com/watch?v=3cdOmeSJLm0"
+        },
+        {
+          "id_youtube": "U-eeWdEnyqA",
+          "titulo": "XESTA TV　SlowEmotion フラップ、スリッピー、フレア",
+          "url": "https://www.youtube.com/watch?v=U-eeWdEnyqA"
+        }
+      ]
+    },
+    {
+      "slug": "villa-rica",
+      "modalidade_oficial": "vertical",
+      "trecho": "スロージギング激戦区！宮崎で生まれた新形状メタルジグ",
+      "url_modalidade": "https://xesta.jp/villa-rica/",
+      "comprimentos": [
+        {
+          "peso_g": 180,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/villa-rica/"
+        },
+        {
+          "peso_g": 220,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/villa-rica/"
+        },
+        {
+          "peso_g": 270,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/villa-rica/"
+        },
+        {
+          "peso_g": 320,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/villa-rica/"
+        },
+        {
+          "peso_g": 380,
+          "comprimento_mm": "não verificado",
+          "fonte": "https://xesta.jp/catalog2026/19-20Douglas_Villa_assithook_compressed.pdf",
+          "pagina_pdf": 1,
+          "pagina_impressa": "19",
+          "observacao": "Peso publicado no PDF da Xesta. A ficha web consultada apresenta pesos até 320 g."
+        }
+      ],
+      "videos": [
+        {
+          "id_youtube": "3eWFkby_jQc",
+          "titulo": "トカラ列島ジギング遠征2025　day3-3 ～3日目最終話～",
+          "url": "https://www.youtube.com/watch?v=3eWFkby_jQc"
+        },
+        {
+          "id_youtube": "zRrFaFqxVZY",
+          "titulo": "トカラ列島ジギング遠征2025　最終日  ＃2",
+          "url": "https://www.youtube.com/watch?v=zRrFaFqxVZY"
+        },
+        {
+          "id_youtube": "UlCt6p9hbjM",
+          "titulo": "トカラ列島ジギング遠征2025　day3-1",
+          "url": "https://www.youtube.com/watch?v=UlCt6p9hbjM"
+        },
+        {
+          "id_youtube": "PHwvRsURXRo",
+          "titulo": "トカラ列島ジギング遠征2025　day.2",
+          "url": "https://www.youtube.com/watch?v=PHwvRsURXRo"
+        },
+        {
+          "id_youtube": "Zf5P3cncMkA",
+          "titulo": "トカラ列島ジギング遠征2025　day3-2",
+          "url": "https://www.youtube.com/watch?v=Zf5P3cncMkA"
+        },
+        {
+          "id_youtube": "Jp5ynNoWCoM",
+          "titulo": "トカラ列島ジギング遠征2025　day.1",
+          "url": "https://www.youtube.com/watch?v=Jp5ynNoWCoM"
+        },
+        {
+          "id_youtube": "gySgEf-_RR8",
+          "titulo": "トカラ列島ジギング遠征2025　最終日  ＃1",
+          "url": "https://www.youtube.com/watch?v=gySgEf-_RR8"
+        }
+      ]
+    }
+  ],
+  "canal_oficial": {
+    "nome": "XESTATV",
+    "url": "https://www.youtube.com/@XESTATV",
+    "id_canal": "UCfultl_WElA_TCXHMS_KCMg",
+    "fonte": "https://xesta.jp/"
+  },
+  "fontes_catalogo": {
+    "indice_atual_jigs": "https://xesta.jp/xesta-rig/",
+    "shore": "https://xesta.jp/xesta-shore-jigging/",
+    "offshore_light_jigging": "https://xesta.jp/xesta-offshore-jigging/",
+    "slow_jigging": "https://xesta.jp/xesta-slow-jigging/",
+    "indice_concept_book_2025_2026": "https://xesta.jp/xesta-style-2025-2026-concept-book/",
+    "indice_concept_book_2019": "https://xesta.jp/2019conceptbookall/",
+    "indice_concept_book_2020": "https://xesta.jp/xesta-style-2020-concept-book/",
+    "indice_concept_book_2021_2022": "https://xesta.jp/2021-2022-concept-book/",
+    "pdf_historico_2021_2022_indexado": "https://xesta.jp/catalog2021_2022/2021_2022_xesta_conceptbook_total.pdf",
+    "pdf_metal_jigs_2023": "https://xesta.jp/catalog2023/2023_part8metaljig.pdf",
+    "pdf_metal_jigs_2024": "https://xesta.jp/catalog2024/7_metaljig.pdf",
+    "pdf_metal_jigs_2025": "https://xesta.jp/catalog2025/10_metaljig.pdf",
+    "pdf_2026_turbo_sl_j_e_ebiran": "https://xesta.jp/catalog2026/15-16ebiran_ebiranBG&SCRAMBLESLJ_compressed.pdf",
+    "pdf_2026_agraam_e_nitro_vertical": "https://xesta.jp/catalog2026/17-18sakura&nitoro_compressed.pdf",
+    "pdf_2026_douglas_e_villa_rica": "https://xesta.jp/catalog2026/19-20Douglas_Villa_assithook_compressed.pdf"
+  },
+  "criterios": {
+    "situacao": "Vigente indica presença em índice ou material de linha atual da Xesta. A existência de uma página histórica sozinha deixa a situação comercial não verificada.",
+    "modalidade": "Inclui enquadramento explícito do produto em slow jigging, slow pitch, jigging offshore ou SLJ offshore. O trecho é literal da ficha ou da seção oficial em que o modelo aparece.",
+    "comprimentos": "Quando o comprimento consta como não verificado, a URL indicada é a fonte do peso. As pranchas em escala da Xesta foram consultadas sem converter os desenhos em medidas para importação.",
+    "videos": "Inclui apresentações, testes e pescarias em que o modelo é identificado pelo título, pela descrição da XESTATV ou por vínculo específico na ficha oficial. Uma lista vazia indica que nenhum vídeo pôde ser atribuído com segurança.",
+    "limite_catalogo": "A Xesta identifica o SCRAMBLE EGG como tairaba. Séries de cores na mesma ficha, jig heads, spoons e acessórios ficaram fora do catálogo de modelos de metal jig."
+  },
+  "nao_consegui_cobrir": "Comprimentos numéricos da maioria das variantes, inclusão de olhal, anel e assist hook na medida de 250 mm, situação comercial de dez itens históricos e eventuais modelos ou vídeos sem registro público localizável. Parte dos links legados e dos PDFs antigos retorna 404."
+}

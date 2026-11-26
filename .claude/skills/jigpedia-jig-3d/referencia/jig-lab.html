@@ -1,0 +1,311 @@
+<title>Jig 3D da Jigpedia</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap">
+<style>
+/* Layout: bancada de prova do jig. Faixa índigo com o palco 3D e os controles; abaixo, a cor escolhida ao lado das fotos reais. */
+:root{--indigo:#0f1f3d;--shu:#d4432a;--ai:#2b7a8a;--sea:#6fb3bf;--paper:#edf0f3;--ink:#121722;--muted:#5f6b80;--line:#d5dbe4;--foco:#f6a463;--fb:'Noto Sans JP',Meiryo,Verdana,sans-serif;
+--seigaiha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40'%3E%3Cdefs%3E%3Cg id='w'%3E%3Ccircle r='38' fill='%230f1f3d' stroke='%23ffffff' stroke-opacity='.06' stroke-width='1.4'/%3E%3Ccircle r='28' fill='none' stroke='%23ffffff' stroke-opacity='.06' stroke-width='1.4'/%3E%3Ccircle r='18' fill='none' stroke='%23ffffff' stroke-opacity='.06' stroke-width='1.4'/%3E%3Ccircle r='8' fill='none' stroke='%23ffffff' stroke-opacity='.06' stroke-width='1.4'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23w' x='40' y='-20'/%3E%3Cuse href='%23w' x='0' y='0'/%3E%3Cuse href='%23w' x='80' y='0'/%3E%3Cuse href='%23w' x='40' y='20'/%3E%3Cuse href='%23w' x='0' y='40'/%3E%3Cuse href='%23w' x='80' y='40'/%3E%3C/svg%3E")}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 var(--fb)}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button{font:inherit}:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+.banda{background:var(--indigo) var(--seigaiha);color:#fff;padding-block:20px 16px}
+.cab{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.cab h1{margin:0;font-size:clamp(22px,3vw,30px);line-height:1.2}
+.etapas{display:flex;gap:6px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.etapas li{font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.25);color:#9fb0cc}
+.etapas li.feita{color:#fff;border-color:rgba(255,255,255,.5)}
+.etapas li.agora{background:var(--shu);border-color:var(--shu);color:#fff}
+.palco{position:relative;aspect-ratio:21/9;max-height:420px;min-height:170px;width:100%;margin-top:6px;background:radial-gradient(ellipse 60% 60% at 50% 52%,rgba(111,179,191,.18),transparent 72%)}
+@media (max-width:700px){.palco{aspect-ratio:2/1}}
+.palco canvas{width:100%!important;height:100%!important;display:block;cursor:grab;touch-action:pan-y}
+.linha{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.seg{display:inline-flex;border:1px solid rgba(255,255,255,.3);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:transparent;color:#c9d2e3;font-size:12.5px;font-weight:700;padding:6px 12px;min-height:34px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:#fff;color:var(--indigo)}
+.luz{border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:700;cursor:pointer;min-height:34px}
+.luz[aria-pressed="true"]{background:#e9ffe6;color:var(--indigo);border-color:#e9ffe6}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 0 4px;scroll-snap-type:x proximity}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;scroll-snap-align:start;border:1px solid rgba(255,255,255,.25);background:transparent;color:#c9d2e3;border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:700;cursor:pointer;min-height:36px;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--shu);border-color:var(--shu);color:#fff}
+.comp{padding-block:18px 8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:18px;align-items:start}
+@media (max-width:760px){.comp{grid-template-columns:minmax(0,1fr)}}
+.comp h2{margin:0;font-size:30px;line-height:1.1}.comp .ja{color:var(--ai);font-size:18px;margin-left:8px}
+.comp p{margin:6px 0 0;color:var(--muted)}
+.reais{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.reais figure{margin:0}.reais img{width:100%;aspect-ratio:2/1;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px}
+.reais figcaption{font-size:12px;line-height:1.35;color:var(--muted);margin-top:4px}.reais figcaption b{color:var(--ink);display:block}.reais figcaption span{display:block;font-size:11.5px}
+.notas{padding-block:8px 34px}.notas h2{font-size:18px;margin:10px 0 6px}.notas ul{margin:0;padding-left:20px;max-width:72ch}.notas li{margin-bottom:5px}
+.aviso{font-size:12px;color:var(--muted);margin-top:12px}
+</style>
+
+<section class="banda">
+  <div class="wrap">
+    <div class="cab"><h1>Jig 3D da Jigpedia</h1>
+      <ol class="etapas" aria-label="Etapas"><li class="feita">1. Formas</li><li class="feita">2. Cores</li><li class="agora">3. Luz</li></ol></div>
+    <div class="palco" id="palco"></div>
+    <div class="linha">
+      <div class="seg" role="group" aria-label="Molde"><button type="button" data-m="longo" aria-pressed="true">Longo</button><button type="button" data-m="curto" aria-pressed="false">Curto</button></div>
+      <div class="seg" role="group" aria-label="Estúdio"><button type="button" data-luz="antes" aria-pressed="false">Luz anterior</button><button type="button" data-luz="novo" aria-pressed="true">Luz nova</button></div>
+      <button class="luz" id="luz" type="button" aria-pressed="false" hidden>Apagar a luz</button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Cor"></div>
+  </div>
+</section>
+<div class="wrap">
+  <div class="comp" aria-live="polite">
+    <div><h2><span id="nome"></span><span class="ja" id="ja"></span></h2><p id="txt"></p></div>
+    <div class="reais" id="reais"></div>
+  </div>
+  <div class="notas">
+    <h2>Etapa 3: luz</h2>
+    <ul>
+      <li><b>Estúdio novo:</b> fundo mais escuro, faixas de luz longas e finas que desenham riscos no metal, softbox quente na frente e luz fria nos dois lados de trás, como em foto de produto. O botão "Luz anterior / Luz nova" compara as duas.</li>
+      <li><b>Cores mais fiéis:</b> o tratamento de luz anterior lavava as cores fortes. Com o novo, chartreuse, pink, iwashi e akakin ficam saturados como nas fotos reais.</li>
+      <li><b>Metais:</b> gold, silver e mirror refletem as faixas do estúdio; o gold ficou mais amarelo.</li>
+      <li><b>Glow e keimura:</b> mantêm a aura com a luz acesa; ao apagar a luz, a aura some e o jig brilha.</li>
+      <li><b>Corpo liso:</b> sem relevo de escamas. Cada cor é só pintura: pigmento, degradê do dorso ao ventre, pó metálico fino e película iridescente onde a cor tem.</li>
+      <li><b>Texto "Jigpedia 26g":</b> meia altura de letra mais baixo, longe do centro. Na iwashi, as pintas começam depois dele.</li>
+    </ul>
+    <p class="aviso">Ilustração da Jigpedia, não um produto. As fotos ao lado são de jigs reais.</p>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script>
+const PERFIS = __PERFIS__;
+const D = __DATA__;
+const ORDEM=['glow','iwashi','gold','pink','zebra','silver','akakin','blue-pink','green-gold','keimura','chartreuse','holo','purple','candy','back','katakuchi','aji','flash','kibinago','red-head','mirror','saba'];
+D.sort((x,y)=>ORDEM.indexOf(x.slug)-ORDEM.indexOf(y.slug));
+(function(){
+  const palco=document.getElementById('palco');
+  if(!window.THREE){palco.insertAdjacentHTML('beforeend','<p style="padding:40px;color:#c9d2e3">O 3D não carregou neste navegador.</p>');return;}
+  const reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+  renderer.setPixelRatio(Math.min(2,devicePixelRatio||1));renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;
+  palco.prepend(renderer.domElement);
+  const cena=new THREE.Scene(),cam=new THREE.PerspectiveCamera(22,2,.1,100);
+  // ---------- luz: estúdio anterior (etapa 2) e estúdio novo (etapa 3) ----------
+  function estudio(caixas,base){const est=new THREE.Scene();
+    const fundo=new THREE.Mesh(new THREE.SphereGeometry(20,32,16),new THREE.MeshBasicMaterial({side:THREE.BackSide,vertexColors:true}));
+    {const g=fundo.geometry,p=g.attributes.position,c=[];for(let i=0;i<p.count;i++){const y=p.getY(i)/20,k=base[0]+base[1]*Math.max(0,y);c.push(k*.8,k*.88,k);}g.setAttribute('color',new THREE.Float32BufferAttribute(c,3));}
+    est.add(fundo);
+    caixas.forEach(([x,y,z,w,h,k,cor])=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:new THREE.Color(cor||0xffffff).multiplyScalar(k*3),side:THREE.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);est.add(m);});
+    return new THREE.PMREMGenerator(renderer).fromScene(est,.02).texture;}
+  const ENV={
+    antes:estudio([[0,9,3,18,4,1],[-10,2,3,4,12,.8],[10,2,-3,4,12,.75],[0,3,-10,16,4,.7],[6,-3,8,6,4,.5],[0,-9,0,14,3,.2]],[.1,.45]),
+    // novo: fundo escuro, faixas longas e finas (riscos de luz no metal), softbox quente na frente e luz fria por trás
+    novo:estudio([[0,8,2,22,1.2,1.6],[0,6.5,5,22,.6,1.2],[-11,1,4,1,14,1.3,0xdbe9ff],[11,1,-2,1,14,1.2,0xdbe9ff],[6,4,9,7,5,1.1,0xfff1dc],[-3,4,-10,18,2,1.0,0xa9d4ff],[0,-9,2,16,2,.3],[0,.5,12,16,6,.5],[0,-2,-12,18,5,.3,0xcfe3ff]],[.07,.3]),
+  };
+  const hemi=new THREE.HemisphereLight(0xdfe8ff,0x1a2f57,.5);cena.add(hemi);
+  const k1=new THREE.DirectionalLight(0xffffff,1.6);k1.position.set(3,5,6);cena.add(k1);
+  const k2=new THREE.DirectionalLight(0xcfe3ff,1.2);k2.position.set(-4,3,-6);cena.add(k2);
+  const k3=new THREE.DirectionalLight(0x9fd0ff,0);k3.position.set(5,2,-6);cena.add(k3);   // segundo contorno, só no estúdio novo
+  const k4=new THREE.DirectionalLight(0xdfe8ff,0);k4.position.set(-5,1,4);cena.add(k4);   // preenchimento baixo
+  // intensidades base de cada estúdio (multiplicadas pelo "apagar a luz")
+  const LUZES={antes:{hemi:.5,k1:3.2,k2:2.4,k3:0,k4:0,tom:THREE.ACESFilmicToneMapping,exp:1.1,k1c:0xffffff},
+               novo:{hemi:.22,k1:3.0,k2:2.2,k3:1.6,k4:.7,tom:THREE.LinearToneMapping,exp:.92,k1c:0xfff2e0}};
+  let modoLuz='novo';
+  function aplicaLuz(m){modoLuz=m;const z=LUZES[m];cena.environment=ENV[m];renderer.toneMapping=z.tom;k1.color.set(z.k1c);
+    document.querySelectorAll('[data-luz]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.luz===m)));
+    if(typeof mat!=='undefined')mat.needsUpdate=true;}
+  document.querySelectorAll('[data-luz]').forEach(b=>b.onclick=()=>aplicaLuz(b.dataset.luz));
+
+  // ---------- perfil -> geometria ----------
+  const amostra=(arr,u)=>{const x=u*(arr.length-1),i=Math.min(arr.length-2,Math.floor(x)),f=x-i;return arr[i]*(1-f)+arr[i+1]*f;};
+  const suav=(arr,r)=>arr.map((_,i)=>{let s=0,n=0;for(let k=-r;k<=r;k++){const j=Math.max(0,Math.min(arr.length-1,i+k));s+=arr[j];n++;}return s/n;});
+  const ss=(a,b,x)=>{const t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t)};
+  function geoMolde(p,comp){
+    const top=suav(p.top,2),bot=suav(p.bot,2);
+    const N=220,M=120,pos=[],uv=[],idx=[];
+    for(let i=0;i<=N;i++){
+      const t=i/N; // 0 = cauda, 1 = cabeça
+      const pt=amostra(top,t),pb=amostra(bot,t);
+      // pontas afinam até a argola
+      const e1=.045,e2=.035;const ponta=t<e1?Math.sqrt(Math.max(0,1-Math.pow(1-t/e1,2)))*.82+.18:(t>1-e2?Math.sqrt(Math.max(0,1-Math.pow(1-(1-t)/e2,2)))*.82+.18:1);
+      const c=(pt+pb)/2,hh=(pt-pb)/2*ponta,hw=(pt-pb)*.15*ponta;
+      for(let j=0;j<=M;j++){
+        const ph=j/M*Math.PI*2,cy=-Math.cos(ph),sz=Math.sin(ph);
+        const y=c+hh*Math.sign(cy)*Math.pow(Math.abs(cy),.85),z=hw*Math.sign(sz)*Math.pow(Math.abs(sz),.45);
+        pos.push((t-.5)*comp,y*comp,z*comp);uv.push(j/M,t);
+      }
+    }
+    for(let i=0;i<N;i++)for(let j=0;j<M;j++){const a=i*(M+1)+j,b=a+M+1;idx.push(a,b,a+1,b,b+1,a+1);}
+    const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(idx);g.computeVertexNormals();
+    // dados para posicionar olho e argolas
+    const info=t=>{const pt=amostra(top,t),pb=amostra(bot,t);return{c:(pt+pb)/2*comp,hh:(pt-pb)/2*comp,hw:(pt-pb)*.15*comp};};
+    return {g,info,comp};
+  }
+
+  // ---------- texturas: mapa de relevo das escamas e cor de prova ----------
+  const W=1024,H=512;
+  function canvas(){const c=document.createElement('canvas');c.width=W;c.height=H;return c;}
+  // altura das escamas (meia-lua em fileiras), só nos flancos
+  const alt=new Float32Array(W*H);
+  for(let py=0;py<H;py++){const t=1-py/H;for(let px=0;px<W;px++){const s=-Math.cos(px/W*Math.PI*2);
+    const a=t*26,b=s*5.2,row=Math.floor(b),off=(row%2)*.5,fx=((a+off)%1+1)%1,fy=((b%1)+1)%1;
+    const d=Math.hypot(fx-.5,(fy-.1)*1.25);let h=d<.5?Math.cos(d*Math.PI)*.5+.5:0;
+    alt[py*W+px]=h*(1-ss(.55,.8,Math.abs(s)))*(t>.86?0:1);}}
+  const nc=canvas(),nx=nc.getContext('2d'),nd=nx.createImageData(W,H);
+  for(let py=0;py<H;py++)for(let px=0;px<W;px++){const i=py*W+px,l=alt[py*W+(px+W-1)%W],r=alt[py*W+(px+1)%W],u=alt[Math.max(0,py-1)*W+px],dn=alt[Math.min(H-1,py+1)*W+px];
+    let x=(l-r)*1.6,y=(dn-u)*1.6,z=1,n=Math.hypot(x,y,z);const k=i*4;nd.data[k]=(x/n*.5+.5)*255;nd.data[k+1]=(y/n*.5+.5)*255;nd.data[k+2]=(z/n*.5+.5)*255;nd.data[k+3]=255;}
+  nx.putImageData(nd,0,0);const ntex=new THREE.CanvasTexture(nc);
+  // cor de prova: prata com dorso azulado escuro, para ver a forma
+  const cc=canvas(),cx=cc.getContext('2d'),cd=cx.createImageData(W,H);
+  for(let py=0;py<H;py++){const t=1-py/H;for(let px=0;px<W;px++){const s=-Math.cos(px/W*Math.PI*2);const k=(py*W+px)*4;
+    const dor=ss(.35,.85,s);const v=.86-.5*dor;cd.data[k]=v*230*(1-dor*.25);cd.data[k+1]=v*236;cd.data[k+2]=v*245+dor*30;cd.data[k+3]=255;}}
+  cx.putImageData(cd,0,0);const ctex=new THREE.CanvasTexture(cc);ctex.encoding=THREE.sRGBEncoding;
+  ntex.anisotropy=ctex.anisotropy=8;
+
+
+  // ---------- pintura por cor (ilustrativa, calibrada pelas fotos reais) ----------
+  const C=(r,g,b)=>[r,g,b],mix=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t],cl=v=>Math.max(0,Math.min(1,v));
+  const PRATA=C(.83,.86,.9),OURO=C(.86,.68,.24),OURO2=C(.93,.84,.45);
+  function hsl(h,s,l){h=((h%1)+1)%1;const a=s*Math.min(l,1-l),f=n=>{const k=(n+h*12)%12;return l-a*Math.max(-1,Math.min(k-3,9-k,1))};return[f(0),f(8),f(4)];}
+  function noise(x,y){const s=Math.sin(x*127.1+y*311.7)*43758.5453;return s-Math.floor(s);}
+  const tres=(B,F,Y,s,lim=.3)=>s>lim?mix(F,B,ss(lim,.8,s)):(s>-.45?F:mix(F,Y,ss(-.45,-.85,s)));
+  function pintas(t,s){const i=Math.floor(t*15);const ti=(t*15)%1;const r=noise(i,7);if(t<.42||t>.82||r<.12)return 0;const cy=.2+(noise(i,3)-.5)*.08,rad=.16+r*.14;return Math.hypot((ti-.5)*1.1,(s-cy)*4.2)<rad?1:0;}
+  // m = metal, r = rugosidade, ir = película holográfica, rel = relevo das escamas
+  // degradê do dorso (s=+1) ao ventre (s=-1): pares [s, cor], de cima para baixo, com transição suave
+  function grad(s,p){if(s>=p[0][0])return p[0][1];for(let k=1;k<p.length;k++){if(s>=p[k][0]){const a=p[k-1],b=p[k];return mix(b[1],a[1],ss(b[0],a[0],s));}}return p[p.length-1][1];}
+  // pinturas lisas: pigmento + degradê; "fl" = pó metálico (brilho fino na cor), "ir" = película iridescente, "m" = metal, "r" = rugosidade
+  const P={
+    glow:{m:0,r:.42,ir:0,fl:0,glow:1,ex:.62,aura:0xb8ffc8,f:(t,s)=>grad(s,[[.9,C(.66,.8,.6)],[.2,C(.74,.86,.7)],[-.7,C(.82,.92,.78)]]),gl:(t,s)=>s<-.1?1:.6},
+    iwashi:{m:.85,r:.18,ir:.45,fl:.12,f:(t,s)=>{let c=grad(s,[[.85,C(.04,.26,.52)],[.5,C(.1,.48,.7)],[.28,C(.42,.7,.8)],[.05,C(.8,.86,.9)],[-.6,C(.95,.96,.97)]]);if(Math.abs(s-.04)<.012)c=mix(c,C(.2,.32,.5),.55);if(pintas(t,s))c=C(.06,.07,.1);return c}},
+    gold:{m:1,r:.16,ir:.25,fl:.18,f:(t,s)=>grad(s,[[.85,C(.78,.52,.12)],[.3,C(.97,.78,.28)],[-.6,C(1,.9,.56)]])},
+    pink:{m:.45,r:.2,ir:.35,fl:.1,f:(t,s)=>grad(s,[[.8,C(.9,.1,.46)],[.2,C(.98,.42,.66)],[-.5,C(.99,.86,.91)]])},
+    zebra:{m:.05,r:.4,ir:0,fl:0,glow:1,ex:.75,aura:0x9dffb0,f:(t,s)=>Math.sin(t*44+s*1.6)>.15?C(.12,.13,.18):C(.84,.94,.82),gl:()=>1},
+    silver:{m:1,r:.13,ir:.3,fl:.16,f:(t,s)=>grad(s,[[.85,C(.56,.62,.7)],[.3,C(.86,.89,.93)],[-.6,C(.97,.97,.98)]])},
+    akakin:{m:.9,r:.17,ir:.3,fl:.16,f:(t,s)=>grad(s,[[.85,C(.7,.06,.05)],[.5,C(.86,.24,.08)],[.2,C(.95,.6,.2)],[-.3,C(.98,.78,.3)],[-.8,C(1,.88,.52)]])},
+    'blue-pink':{m:.75,r:.18,ir:.4,fl:.12,f:(t,s)=>grad(s,[[.8,C(.04,.32,.8)],[.4,C(.3,.6,.9)],[.05,C(.84,.88,.93)],[-.4,C(.96,.6,.76)],[-.8,C(.94,.3,.56)]])},
+    'green-gold':{m:.85,r:.17,ir:.35,fl:.16,f:(t,s)=>grad(s,[[.85,C(.03,.3,.12)],[.45,C(.25,.5,.12)],[.1,C(.88,.68,.22)],[-.7,C(1,.86,.48)]])},
+    keimura:{m:.12,r:.2,ir:.45,fl:0,uv:1,ex:.8,aura:0xb59bff,f:(t,s)=>{const onda=-.04+.08*Math.sin(t*22)+.03*Math.sin(t*61);let c=s>onda?C(.84,.88,.98):C(.4,.4,.8);if(s>.55)c=mix(c,C(.58,.63,.93),ss(.55,.9,s));c=mix(c,C(.7,.72,.95),ss(.05,0,Math.abs(s-onda))*.5);return c}},
+    chartreuse:{m:.05,r:.35,ir:0,fl:0,f:(t,s)=>grad(s,[[.85,C(.36,.62,0)],[.3,C(.74,.95,.03)],[-.7,C(.92,1,.48)]])},
+    holo:{m:.95,r:.1,ir:1,fl:.2,f:(t,s)=>hsl(t*1.3+s*.35,.6,.64)},
+    purple:{m:.6,r:.18,ir:.5,fl:.12,f:(t,s)=>grad(s,[[.85,C(.26,.06,.5)],[.35,C(.55,.32,.82)],[-.6,C(.9,.86,.97)]])},
+    candy:{m:.15,r:.3,ir:.2,fl:0,f:(t,s)=>{const x=(t*6+s*.5);const k=((Math.floor(x)%3)+3)%3,f=ss(.75,1,x%1);const P3=[C(.97,.48,.74),C(.42,.72,.97),C(.98,.9,.46)];return mix(P3[k],P3[(k+1)%3],f)}},
+    back:{m:.8,r:.17,ir:.35,fl:.14,f:(t,s)=>grad(s,[[.8,C(.94,.14,.52)],[.35,C(.97,.5,.72)],[.1,C(.86,.89,.93)],[-.6,C(.97,.97,.98)]])},
+    katakuchi:{m:.85,r:.17,ir:.35,fl:.14,f:(t,s)=>{let c=grad(s,[[.85,C(.04,.1,.22)],[.35,C(.16,.26,.42)],[.12,C(.68,.72,.78)],[-.6,C(.95,.96,.97)]]);if(Math.abs(s-.14)<.025)c=C(.26,.46,.86);return c}},
+    aji:{m:.75,r:.18,ir:.3,fl:.12,f:(t,s)=>{let c=grad(s,[[.85,C(.36,.32,.12)],[.35,C(.6,.58,.36)],[.15,C(.8,.82,.74)],[-.6,C(.95,.95,.92)]]);if(Math.abs(s-.08+.05*Math.sin(t*6))<.03)c=C(.97,.8,.2);return c}},
+    flash:{m:1,r:.07,ir:.25,fl:.25,f:(t,s)=>mix(grad(s,[[.8,C(.7,.74,.82)],[-.6,C(.95,.96,.98)]]),C(1,1,1),ss(.35,.5,Math.sin(t*18+s*3)*.5+.5)*.25)},
+    kibinago:{m:.9,r:.15,ir:.35,fl:.16,f:(t,s)=>{let c=grad(s,[[.85,C(.5,.56,.64)],[.3,C(.86,.89,.93)],[-.6,C(.97,.97,.98)]]);c=mix(c,C(.1,.4,.92),ss(.09,.04,Math.abs(s-.12)));return c}},
+    'red-head':{m:.85,r:.15,ir:.3,fl:.14,f:(t,s)=>mix(grad(s,[[.8,C(.8,.84,.9)],[-.6,C(.97,.97,.98)]]),C(.84,.06,.05),ss(.78,.84,t))},
+    mirror:{m:1,r:.03,ir:0,fl:0,f:()=>C(.95,.96,.98)},
+    saba:{m:.75,r:.18,ir:.3,fl:.12,f:(t,s)=>{let c=grad(s,[[.85,C(.12,.3,.38)],[.3,C(.42,.52,.58)],[-.6,C(.92,.93,.94)]]);if(s>.22&&Math.sin(t*46+Math.sin(s*9)*2.4)>.35)c=C(.05,.1,.14);return c}},
+  };
+  const cor=canvas(),cxx=cor.getContext('2d'),emi=canvas(),exx=emi.getContext('2d');
+  const tcor=new THREE.CanvasTexture(cor);tcor.encoding=THREE.sRGBEncoding;tcor.anisotropy=8;
+  const temi=new THREE.CanvasTexture(emi);temi.encoding=THREE.sRGBEncoding;
+  const mat=new THREE.MeshPhysicalMaterial({map:tcor,emissiveMap:temi,emissive:new THREE.Color(0xffffff),emissiveIntensity:0,
+    metalness:.8,roughness:.2,clearcoat:1,clearcoatRoughness:.04,iridescence:.5,iridescenceIOR:1.6,iridescenceThicknessRange:[180,620],envMapIntensity:1.4});
+  let pal=P.glow;
+  function pinta(slug){
+    pal=P[slug]||P.silver;
+    const a=cxx.createImageData(W,H),b=exx.createImageData(W,H);
+    for(let py=0;py<H;py++){const t=1-py/H;for(let px=0;px<W;px++){const s=-Math.cos(px/W*Math.PI*2),n=noise(px,py);let c=pal.f(t,s,n);if(pal.fl){const g=1+(n-.5)*pal.fl;c=[c[0]*g,c[1]*g,c[2]*g];}const k=(py*W+px)*4;
+      a.data[k]=cl(c[0])*255;a.data[k+1]=cl(c[1])*255;a.data[k+2]=cl(c[2])*255;a.data[k+3]=255;
+      if(pal.glow){const g=((c[0]+c[1]+c[2])/3>.6?1:0)*(pal.gl?pal.gl(t,s):1);b.data[k]=150*g;b.data[k+1]=255*g;b.data[k+2]=170*g;}
+      else if(pal.uv){const g=.7+.3*Math.sin(t*7+s*3);b.data[k]=150*g;b.data[k+1]=110*g;b.data[k+2]=255*g;}
+      b.data[k+3]=255;}}
+    cxx.putImageData(a,0,0);exx.putImageData(b,0,0);tcor.needsUpdate=true;temi.needsUpdate=true;
+    if(pal.aura)auraMat.uniforms.cor.value.set(pal.aura);
+    tmat.map=texto(corTexto(slug,pal));tmat.needsUpdate=true;
+    mat.metalness=pal.m;mat.roughness=pal.r;mat.iridescence=pal.ir;mat.clearcoatRoughness=pal.m>.5?.03:.08;
+    const luz=document.getElementById('luz');luz.hidden=!(pal.glow||pal.uv);escuro((pal.glow||pal.uv)&&luz.getAttribute('aria-pressed')==='true');
+  }
+  let alvoE=0,alvoL=1,luzF=1;
+  function escuro(on){const b=document.getElementById('luz');b.setAttribute('aria-pressed',String(on));b.textContent=on?'Voltar à luz normal':(pal.uv?'Simular luz UV':'Apagar a luz');
+    alvoE=on?(pal.uv?.7:1.15):0;alvoL=on?(pal.uv?.22:.07):1;const uv=on&&pal.uv;hemi.color.set(uv?0x7a5cff:0xdfe8ff);k1.color.set(uv?0x8f6bff:LUZES[modoLuz].k1c);k2.color.set(uv?0x6b4dff:0xcfe3ff);k3.color.set(uv?0x6b4dff:0x9fd0ff);k4.color.set(uv?0x7a5cff:0xdfe8ff);}
+  document.getElementById('luz').onclick=e=>escuro(e.currentTarget.getAttribute('aria-pressed')!=='true');
+
+  // olho: preto com ponto branco grande voltado para trás
+  const oc=document.createElement('canvas');oc.width=oc.height=256;{const o=oc.getContext('2d');
+    let g=o.createRadialGradient(128,128,40,128,128,128);g.addColorStop(0,'#08080b');g.addColorStop(.8,'#0c0c10');g.addColorStop(1,'#2b2d36');o.fillStyle=g;o.beginPath();o.arc(128,128,126,0,7);o.fill();
+    o.fillStyle='#ffffff';o.beginPath();o.arc(88,106,36,0,7);o.fill();o.fillStyle='rgba(255,255,255,.5)';o.beginPath();o.arc(168,170,12,0,7);o.fill();}
+  const otex=new THREE.CanvasTexture(oc);otex.encoding=THREE.sRGBEncoding;
+  const omat=new THREE.MeshPhysicalMaterial({map:otex,metalness:0,roughness:.35,clearcoat:.6,envMapIntensity:.4,side:THREE.DoubleSide});
+  const lente=new THREE.MeshPhysicalMaterial({color:0xffffff,metalness:0,roughness:0,clearcoat:1,transparent:true,opacity:.07,envMapIntensity:1.6});
+  const aco=new THREE.MeshStandardMaterial({color:0xdfe3ea,metalness:1,roughness:.15});
+
+
+  // aura: um brilho de borda que acompanha o contorno do jig (glow e keimura com a luz acesa)
+  const auraMat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,side:THREE.BackSide,
+    uniforms:{cor:{value:new THREE.Color(0xb8ffc8)},forca:{value:0}},
+    vertexShader:'varying vec3 vN;varying vec3 vV;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);vN=normalize(normalMatrix*normal);vV=normalize(-mv.xyz);gl_Position=projectionMatrix*mv;}',
+    fragmentShader:'uniform vec3 cor;uniform float forca;varying vec3 vN;varying vec3 vV;void main(){float f=pow(clamp(-dot(vN,vV),0.,1.),1.6)*.55;gl_FragColor=vec4(cor*f*forca,f*forca);}'});
+  // texto da etiqueta: tinta escura com contorno claro, impressa perto da cauda
+  // texto da etiqueta, sem borda: preto em jig claro, branco em jig escuro, vermelho do site na zebra
+  const TEXTO={glow:'preto',iwashi:'preto',pink:'preto','green-gold':'preto',keimura:'preto',chartreuse:'preto',purple:'preto',
+    gold:'branco',silver:'branco',akakin:'branco',holo:'branco',zebra:'vermelho'};
+  const CORES_TEXTO={preto:'#121722',branco:'#ffffff',vermelho:'#d4432a'};
+  const texTexto={};
+  function texto(nome){if(texTexto[nome])return texTexto[nome];const c=document.createElement('canvas');c.width=1024;c.height=160;const o=c.getContext('2d');
+    o.font='900 112px "Noto Sans JP",Verdana,sans-serif';o.textAlign='center';o.textBaseline='middle';o.fillStyle=CORES_TEXTO[nome];o.fillText('Jigpedia 26g',512,84);
+    const tx=new THREE.CanvasTexture(c);tx.encoding=THREE.sRGBEncoding;tx.anisotropy=8;return texTexto[nome]=tx;}
+  // cores sem regra fixa: decide pela claridade da pintura perto da cauda
+  function corTexto(slug,p){if(TEXTO[slug])return TEXTO[slug];const c=p.f(.24,0,.5);const l=.2126*c[0]+.7152*c[1]+.0722*c[2];return l>.55?'preto':'branco';}
+  const ttex=texto('preto');
+  const tmat=new THREE.MeshStandardMaterial({map:ttex,transparent:true,metalness:0,roughness:.45,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,side:THREE.DoubleSide});
+  function etiqueta(info,comp,lado){ // faixa curva que segue a lateral entre t=.1 e t=.38
+    const t0=.1,t1=.38,N=40,pos=[],uv=[],idx=[];
+    for(let i=0;i<=N;i++){const tt=t0+(t1-t0)*i/N,io=info(tt),x=(tt-.5)*comp,alt=Math.min(io.hh*.62,(t1-t0)*comp/7.2);
+      for(const v of [0,1]){pos.push(x,io.c-alt*.8+alt*v,lado*(io.hw+.004));uv.push(lado>0?i/N:1-i/N,v);}}
+    for(let i=0;i<N;i++){const a=i*2;idx.push(a,a+2,a+1,a+1,a+2,a+3);}
+    const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(idx);g.computeVertexNormals();
+    return new THREE.Mesh(g,tmat);}
+  const COMP={longo:3.4,curto:2.0};
+  const jigs={};
+  for(const k of ['longo','curto']){
+    const {g,info,comp}=geoMolde(PERFIS[k],COMP[k]);
+    const grp=new THREE.Group();grp.add(new THREE.Mesh(g,mat));
+    const au=new THREE.Mesh(g,auraMat);au.scale.set(1.08,1.7,3.2);au.renderOrder=-1;grp.add(au);
+    grp.add(etiqueta(info,comp,1),etiqueta(info,comp,-1));
+    const tO=.86,io=info(tO),r=Math.min(.17,io.hh*.5),x=(tO-.5)*comp,y=io.c+io.hh*.12;
+    [1,-1].forEach(s=>{const e=io.hw+.003;const o=new THREE.Mesh(new THREE.CircleGeometry(r,64),omat);o.position.set(x,y,s*e);if(s<0){o.rotation.y=Math.PI;o.scale.x=-1;}
+      const l=new THREE.Mesh(new THREE.SphereGeometry(r*1.03,40,20,0,Math.PI*2,0,Math.PI/2),lente);l.scale.set(1,.45,1);l.rotation.x=s>0?Math.PI/2:-Math.PI/2;l.position.copy(o.position);grp.add(o,l);});
+    const a1=new THREE.Mesh(new THREE.TorusGeometry(.085,.02,16,48),aco);a1.position.set(comp/2+.07,info(1).c,0);
+    const a2=new THREE.Mesh(new THREE.TorusGeometry(.075,.018,16,48),aco);a2.position.set(-comp/2-.06,info(0).c,0);
+    grp.add(a1,a2);grp.visible=k==='longo';cena.add(grp);jigs[k]=grp;
+  }
+  let molde='longo';
+  function redim(){const r=palco.getBoundingClientRect();if(!r.width)return;renderer.setSize(r.width,r.height,false);cam.aspect=r.width/r.height;
+    const meiaL=COMP.longo/2+.35,meiaA=.6,vf=cam.fov*Math.PI/180,hf=2*Math.atan(Math.tan(vf/2)*cam.aspect);
+    const d=Math.max(meiaL/Math.tan(hf/2),meiaA/Math.tan(vf/2))+.6;cam.position.set(0,.15,d);cam.lookAt(0,0,0);cam.updateProjectionMatrix();}
+  addEventListener('resize',redim);if(window.ResizeObserver)new ResizeObserver(redim).observe(palco);redim();
+
+  // troca com meia volta
+  let rot=-.45,giro=0,pend=null,pendM=null,arr=false,lx=0,vel=0,auto=!reduz;
+  window.trocaCor=slug=>{if(reduz)pinta(slug);else{pend=slug;giro=1;}};
+  document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));if(reduz){molde=b.dataset.m;for(const k in jigs)jigs[k].visible=k===molde;}else{pendM=b.dataset.m;giro=1;}});
+  const el=renderer.domElement;
+  el.addEventListener('pointerdown',e=>{arr=true;lx=e.clientX;el.setPointerCapture(e.pointerId);auto=false;});
+  el.addEventListener('pointermove',e=>{if(!arr)return;const dx=e.clientX-lx;lx=e.clientX;rot+=dx*.012;vel=dx*.012;});
+  el.addEventListener('pointerup',()=>arr=false);
+  let ult=performance.now();
+  function quadro(agora){const dt=Math.min(.05,(agora-ult)/1000);ult=agora;
+    if(giro>0){const antes=giro;giro=Math.max(0,giro-dt*2.2);rot+=dt*Math.PI*3.5*Math.sin(Math.PI*(1-giro));
+      if(antes>.5&&giro<=.5){if(pend){pinta(pend);pend=null;}if(pendM){molde=pendM;for(const k in jigs)jigs[k].visible=k===molde;pendM=null;}}}
+    else if(!arr){if(auto)rot+=dt*.32;else{rot+=vel;vel*=.92;}}
+    for(const k in jigs)jigs[k].rotation.set(.08,rot,-.03);
+    mat.emissiveIntensity+=(alvoE-mat.emissiveIntensity)*Math.min(1,dt*4);
+    const alvoA=(pal.aura&&alvoE===0)?(.9+.15*Math.sin(agora/700)):0;auraMat.uniforms.forca.value+=(alvoA-auraMat.uniforms.forca.value)*Math.min(1,dt*3);
+    luzF+=(alvoL-luzF)*Math.min(1,dt*4);const z=LUZES[modoLuz];hemi.intensity=z.hemi*(alvoL<1&&pal.uv?.5:1)*luzF+ (alvoL<1?.02:0);k1.intensity=z.k1*luzF;k2.intensity=z.k2*luzF;k3.intensity=z.k3*luzF;k4.intensity=z.k4*luzF;renderer.toneMappingExposure=z.exp*(modoLuz==='novo'?(pal.ex||1):1)*(.25+.75*luzF);
+    renderer.render(cena,cam);requestAnimationFrame(quadro);}
+  aplicaLuz('novo');pinta('glow');requestAnimationFrame(quadro);
+})();
+
+// ---------- escolha da cor ----------
+const chips=document.getElementById('chips');
+chips.innerHTML=D.map((t,i)=>`<button type="button" class="chip" data-i="${i}" aria-pressed="${i===0}">${t.nome}</button>`).join('');
+function mostra(i,girar){const t=D[i];
+  document.getElementById('nome').textContent=t.nome;document.getElementById('ja').textContent=t.ja;
+  document.getElementById('txt').textContent=t.pt+' '+t.cores.toLocaleString('pt-BR')+' cores no catálogo.';
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  document.getElementById('reais').innerHTML=t.f.map((b,k)=>{const l=t.leg[k];return `<figure><img src="data:image/webp;base64,${b}" alt="${esc(l.m+' '+l.n)}, cor ${esc(l.c)}"><figcaption><b>${esc(l.m)}</b> ${esc(l.n)}<span lang="ja">${esc(l.c)}</span></figcaption></figure>`}).join('');
+  [...chips.children].forEach((c,k)=>c.setAttribute('aria-pressed',String(k===i)));
+  if(girar&&window.trocaCor)window.trocaCor(t.slug);
+  try{history.replaceState(null,'','#'+t.slug)}catch(e){}}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)mostra(+b.dataset.i,true)});
+const ini=Math.max(0,D.findIndex(t=>t.slug===location.hash.slice(1)));mostra(ini,ini>0);
+</script>

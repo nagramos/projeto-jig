@@ -13,47 +13,142 @@
       "lengthMm": null,
       "widthMm": null,
       "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": null,
+      "widthMm": null,
+      "priceJpy": null
     }
   ],
   "variants": [],
   "colors": [
     {
-      "code": "01",
+      "code": "1",
       "nameJa": null,
-      "name": "Pink",
+      "name": "Rosa Glow",
       "nameReviewed": false,
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        100,
+        150,
+        200
       ],
       "image": null,
       "sourceImage": null,
       "jan": []
     },
     {
-      "code": "02",
+      "code": "2",
       "nameJa": null,
-      "name": "Green",
+      "name": "Amarillo Glow",
       "nameReviewed": false,
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        100,
+        150,
+        200
       ],
       "image": null,
       "sourceImage": null,
       "jan": []
     },
     {
-      "code": "03",
+      "code": "3",
       "nameJa": null,
-      "name": "Red Shiny",
+      "name": "Azul Glow",
       "nameReviewed": false,
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        100,
+        150,
+        200
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "4",
+      "nameJa": null,
+      "name": "Naranja Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        100,
+        150,
+        200
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "5",
+      "nameJa": null,
+      "name": "Negro Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        100,
+        150,
+        200
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "6",
+      "nameJa": null,
+      "name": "Verde Glow",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        100,
+        150,
+        200
+      ],
+      "image": null,
+      "sourceImage": null,
+      "jan": []
+    },
+    {
+      "code": "7",
+      "nameJa": null,
+      "name": "Rojo Brillos",
+      "nameReviewed": false,
+      "tags": [],
+      "isNew": false,
+      "weightsG": [
+        60,
+        100,
+        150,
+        200
       ],
       "image": null,
       "sourceImage": null,
@@ -63,8 +158,8 @@
   "features": [],
   "description": {
     "ja": "",
-    "pt": "Tenya da linha Nautilus 1.0, da JLC. Peso de 60 g, em três cores. Dados e foto vêm de uma loja europeia, porque a página oficial não foi encontrada.",
-    "en": "A tenya from JLC's Nautilus 1.0 line. Weight 60 g, in three colors. Data and photo come from a European shop because the official page could not be found."
+    "pt": "Segundo a JLC, o Nautilus 1.0 Tenya foi desenhado para pesca vertical com isca natural. Com a montagem Tenya da JLC, permite pescar com camarão ou tiras de choco como isca e atrair predadores de fundo. A técnica, tradicional no Japão, é muito eficaz para esparídeos (sargos, douradas, dentões, pargos e bicas). Usos: jigging, light jigging e pesca vertical com isca natural. Montagem tenya com assist hook duplo e efeito glow (menos a cor nº 7, Rojo Brillos). Como pescar: descer até o fundo e trabalhar devagar e com controle (levantar, deixar cair, segurar), mantendo contato com o fundo. Pela própria JLC, o Nautilus fica na categoria \"Tai Rubber\", não na seção de jigs.",
+    "en": "According to JLC, the Nautilus 1.0 Tenya is designed for vertical fishing with natural bait. With JLC's Tenya rig, it lets anglers fish with prawns or strips of cuttlefish as bait and attract bottom predators. The technique, traditional in Japan, is very effective for sea breams (white bream, gilthead bream, dentex, red porgy and pandora). Uses: jigging, light jigging and vertical fishing with natural bait. Tenya rig with double assist hook and glow effect (except colour #7, Rojo Brillos). How to fish it: drop it to the bottom and work it slowly and under control (lift, let fall, hold), keeping contact with the bottom. JLC itself lists the Nautilus under \"Tai Rubber\", not in its jig section."
   },
   "images": {
     "main": "/images/jigs/jlc-lures/nautilus-1-0-tenya/g01.webp",
@@ -72,7 +167,7 @@
   },
   "videos": [],
   "links": {
-    "manufacturer": "https://www.monster-bite.com/en/jlc-nautilus-1-0-tenya-60g-2/",
+    "manufacturer": "https://www.jlclures.com/tienda-de-pesca/nautilus-jlc-1-0-tenya/",
     "additional": [],
     "whereToBuy": []
   },
@@ -84,9 +179,14 @@
   "addedTs": "2026-11-15T12:57:17.446Z",
   "source": {
     "reader": "novos/jlc-lures",
-    "url": "https://www.monster-bite.com/en/jlc-nautilus-1-0-tenya-60g-2/",
-    "fetchedAt": "2026-11-15",
+    "url": "https://www.jlclures.com/tienda-de-pesca/nautilus-jlc-1-0-tenya/",
+    "fetchedAt": "2026-11-26",
     "reviewedAt": null,
-    "note": "Descrição em inglês traduzida do resumo em português (23/11/2026)."
+    "note": "Pesos, comprimentos e cores conferidos na página oficial da JLC Lures (2026-11-26); descrição em português e inglês traduzida do texto oficial em espanhol. Nomes das cores em espanhol, como na loja da JLC. Preços não cadastrados."
+  },
+  "modalidade": "vertical",
+  "modalidadeFonte": {
+    "url": "https://www.jlclures.com/tienda-de-pesca/nautilus-jlc-1-0-tenya/",
+    "trecho": "Diseñado para pesca vertical con cebo natural"
   }
 }

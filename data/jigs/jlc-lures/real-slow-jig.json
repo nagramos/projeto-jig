@@ -10,7 +10,25 @@
   "sizes": [
     {
       "weightG": 60,
-      "lengthMm": null,
+      "lengthMm": 80,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 95,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 110,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 120,
       "widthMm": null,
       "priceJpy": null
     }
@@ -25,7 +43,10 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        100,
+        150,
+        200
       ],
       "image": null,
       "sourceImage": null,
@@ -39,7 +60,10 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        100,
+        150,
+        200
       ],
       "image": null,
       "sourceImage": null,
@@ -53,7 +77,10 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        100,
+        150,
+        200
       ],
       "image": null,
       "sourceImage": null,
@@ -67,7 +94,10 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        100,
+        150,
+        200
       ],
       "image": null,
       "sourceImage": null,
@@ -81,7 +111,10 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        100,
+        150,
+        200
       ],
       "image": null,
       "sourceImage": null,
@@ -95,7 +128,10 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        100,
+        150,
+        200
       ],
       "image": null,
       "sourceImage": null,
@@ -109,7 +145,10 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        100,
+        150,
+        200
       ],
       "image": null,
       "sourceImage": null,
@@ -123,7 +162,10 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        100,
+        150,
+        200
       ],
       "image": null,
       "sourceImage": null,
@@ -137,7 +179,10 @@
       "tags": [],
       "isNew": false,
       "weightsG": [
-        60
+        60,
+        100,
+        150,
+        200
       ],
       "image": null,
       "sourceImage": null,
@@ -147,8 +192,8 @@
   "features": [],
   "description": {
     "ja": "",
-    "en": "Real Slow Jig JLC: 60 g, in 9 colors (color names in Spanish, as in the JLC shop). The page also offers 100, 150 and 200 g and the single, double and inchiku assemblies, which were not registered. Data and photo come from the JLC Lures page.",
-    "pt": "Real Slow Jig JLC: 60 g, em 9 cores (nomes em espanhol, como na loja da JLC). A página oferece também 100, 150 e 200 g e as montagens simples, dupla e inchiku, que não foram cadastrados. Dados e foto da página da JLC Lures."
+    "pt": "Segundo a JLC, o Real Slow Jig segue os padrões de qualidade e realismo da marca. Pode ser comprado só o jig ou com uma de três montagens, com anzóis muito afiados e resistentes: anzol simples em cima (M&W Ghost Blade GB-1), anzol duplo em cima e embaixo (M&W Ghost Blade GB-1) ou tipo inchiku (polvinho glow). Todas as cores têm reflexos holográficos e barriga glow. Comprimentos: 60 g, 8 cm; 100 g, 9,5 cm; 150 g, 11 cm; 200 g, 12 cm.",
+    "en": "According to JLC, the Real Slow Jig follows the brand's standards of quality and realism. It can be bought as the jig alone or with one of three rigs using very sharp, strong hooks: a single top hook (M&W Ghost Blade GB-1), double hooks top and bottom (M&W Ghost Blade GB-1) or an inchiku-style rig (glow octopus skirt). All colours have holographic flashes and a glow belly. Lengths: 60 g, 8 cm; 100 g, 9.5 cm; 150 g, 11 cm; 200 g, 12 cm."
   },
   "images": {
     "main": "/images/jigs/jlc-lures/real-slow-jig/g01.webp",
@@ -172,8 +217,8 @@
   "source": {
     "reader": "novos/jlc-lures",
     "url": "https://www.jlclures.com/tienda-de-pesca/real-slow-jig-jlc/",
-    "fetchedAt": "2026-11-11",
+    "fetchedAt": "2026-11-26",
     "reviewedAt": null,
-    "note": "Descrição em inglês traduzida do resumo em português (23/11/2026)."
+    "note": "Pesos, comprimentos e cores conferidos na página oficial da JLC Lures (2026-11-26); descrição em português e inglês traduzida do texto oficial em espanhol. Nomes das cores em espanhol, como na loja da JLC. Preços não cadastrados."
   }
 }

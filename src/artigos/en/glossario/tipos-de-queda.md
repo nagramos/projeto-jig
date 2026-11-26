@@ -21,7 +21,7 @@ fontes:
     url: "https://fp-org.com/slow_blatt_cast_long/"
 ---
 
-![Diagram of a metal jig's fall trajectories](/images/aprenda/esquemas/02-queda.svg "Jigpedia illustrative diagram, not a measurement of any model.")
+![Diagram of a metal jig's fall trajectories](/images/aprenda/esquemas/en/02-queda.svg "Jigpedia illustrative diagram, not a measurement of any model.")
 
 ## What it is and how it works
 

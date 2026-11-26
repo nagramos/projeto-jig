@@ -15,7 +15,7 @@ fontes:
     url: "https://www.daiwa.com/jp/product/huz2stf"
 ---
 
-![Diagram of assist and hook rigs](/images/aprenda/esquemas/04-montagens.svg "Jigpedia illustrative diagram, not a measurement of any model.")
+![Diagram of assist and hook rigs](/images/aprenda/esquemas/en/04-montagens.svg "Jigpedia illustrative diagram, not a measurement of any model.")
 
 ## What it is and how it works
 

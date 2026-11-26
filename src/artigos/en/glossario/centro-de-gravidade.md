@@ -19,7 +19,7 @@ fontes:
     url: "https://www.lurenewsr.com/?p=223339"
 ---
 
-![Three positions of the center of gravity: front, center and rear](/images/aprenda/esquemas/03-centro-de-gravidade.svg "Jigpedia illustrative diagram, not a measurement of any model.")
+![Three positions of the center of gravity: front, center and rear](/images/aprenda/esquemas/en/03-centro-de-gravidade.svg "Jigpedia illustrative diagram, not a measurement of any model.")
 
 ## What it is and how it works
 

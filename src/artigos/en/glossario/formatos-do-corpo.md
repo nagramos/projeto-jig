@@ -17,7 +17,7 @@ fontes:
     url: "https://www.evergreen-fishing.com/goods_list/CapriceNeo.html"
 ---
 
-![Diagram of metal jig body profiles](/images/aprenda/esquemas/01-perfis.svg "Jigpedia illustrative diagram, not a measurement of any model.")
+![Diagram of metal jig body profiles](/images/aprenda/esquemas/en/01-perfis.svg "Jigpedia illustrative diagram, not a measurement of any model.")
 
 ## What it is and how it works
 

@@ -219,7 +219,16 @@
       "/images/jigs/tailwalk/yummy-jig-tg/g02.webp"
     ]
   },
-  "videos": [],
+  "videos": [
+    {
+      "provider": "youtube",
+      "youtubeId": "47Rj9dt0ocE",
+      "title": "【SLJ】新型タングステンジグ「YUMMY JIG TG」でスーパーライトジギング！【五ヶ所湾】",
+      "scope": "model",
+      "lang": "ja",
+      "channel": "tailwalk テイルウォーク"
+    }
+  ],
   "links": {
     "manufacturer": "https://www.tailwalk.jp/product/yummy-jig-tg/",
     "additional": [],
@@ -235,5 +244,10 @@
     "url": "https://www.tailwalk.jp/product/yummy-jig-tg/",
     "fetchedAt": "2026-11-08",
     "reviewedAt": null
+  },
+  "modalidade": "vertical",
+  "modalidadeFonte": {
+    "url": "https://www.tailwalk.jp/product/yummy-jig-tg/",
+    "trecho": "「YUMMY JIG TG」でスーパーライトジギング！"
   }
 }

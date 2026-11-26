@@ -1291,13 +1291,16 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .prov-molde button[aria-pressed="true"]{background:#fff;color:var(--indigo)}
 .prov-dial{position:relative;margin-top:2px}
 .prov-dial::before{content:"";position:absolute;left:50%;top:-2px;transform:translateX(-50%);border:7px solid transparent;border-top-color:var(--shu);z-index:2}
-.prov-trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:calc(50% - 60px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
+.prov-trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:calc(50% - 46px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .prov-trilho::-webkit-scrollbar{display:none}
-.prov-dente{flex:0 0 120px;scroll-snap-align:center;display:grid;justify-items:center;padding:12px 2px 4px;border:0;color:#7f8fac;background:linear-gradient(90deg,rgba(255,255,255,.28) 1px,transparent 1px) 0 0/12px 8px repeat-x}
-.prov-dente b{font-size:16px;white-space:nowrap}.prov-dente span{font-size:11px}
+.prov-dente{flex:0 0 92px;scroll-snap-align:center;display:grid;justify-items:center;padding:12px 2px 4px;border:0;color:#7f8fac;background:linear-gradient(90deg,rgba(255,255,255,.28) 1px,transparent 1px) 0 0/12px 8px repeat-x}
+.prov-dente b{font-size:15px;white-space:nowrap}.prov-dente span{font-size:11px}
+.prov-dente:not([aria-selected="true"]) b{color:#aab6cc}
 .prov-dente[aria-selected="true"]{color:#fff}
-.prov-setas{display:flex;justify-content:center;gap:var(--e3);margin-top:2px}
-.prov-setas button{width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:18px}
+.prov-setas{display:flex;justify-content:center;gap:var(--e4);margin-top:var(--e1)}
+.prov-setas button{width:42px;height:42px;border-radius:50%;border:2px solid #fff;background:#fff;color:var(--indigo);font-size:22px;font-weight:700;line-height:1;box-shadow:0 6px 16px -8px rgba(0,0,0,.6);transition:border-color .15s,transform .15s}
+.prov-setas button:hover{border-color:var(--shu)}
+.prov-setas button:active{transform:scale(.94)}
 .prov-nome{display:flex;align-items:baseline;gap:var(--e3);flex-wrap:wrap;margin:0}
 .prov-nome b{font-size:clamp(36px,5vw,58px);font-weight:900;line-height:1}
 .prov-nome .jp{font-size:20px;color:var(--sea)}

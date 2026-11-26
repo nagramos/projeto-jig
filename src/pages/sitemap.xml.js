@@ -5,6 +5,7 @@ import { jigs, jigsVerticais, fabricantes, urlJig, urlFab, atualizadoEm, noticia
 import { SITE, rota } from '../lib/i18n.js';
 import { glossario, guias, urlArtigo, urlLista, parDoArtigo, listaArtigos } from '../lib/artigos.js';
 import { hubsPeso, hubsPais } from '../lib/hubs.js';
+import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
 
 const dia = ms => new Date(ms || Date.now()).toISOString().slice(0, 10);
 const hoje = dia();
@@ -26,6 +27,8 @@ export function GET() {
   for (const id of new Set(videosCatalogo().filter(v => v.fab).map(v => v.fab.id))) comPar(`/videos/${id}/`);
   for (let n = 2; n <= totalPaginas(); n++) comPar(`/videos/pagina/${n}/`);
   for (const f of marcasComVideo()) for (let n = 2; n <= totalPaginas(f.id); n++) comPar(`/videos/${f.id}/pagina/${n}/`);
+  comPar(urlCores(), ultimoJig);
+  for (const t of termosCor.filter(x => x.fotos.length)) comPar(urlTermoCor(t), ultimoJig);
   for (const h of hubsPeso) comPar(`/peso/${h.id}/`);
   for (const h of hubsPais) comPar(`/pais/${h.slug}/`);
   for (const f of fabricantes) itens.push({ pt: urlFab(f), en: urlFab(f, 'en'), lastmod: dia(Math.max(0, ...f.jigs.map(atualizadoEm))) });

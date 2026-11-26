@@ -1301,17 +1301,17 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .prov-setas button{width:42px;height:42px;border-radius:50%;border:2px solid #fff;background:#fff;color:var(--indigo);font-size:22px;font-weight:700;line-height:1;box-shadow:0 6px 16px -8px rgba(0,0,0,.6);transition:border-color .15s,transform .15s}
 .prov-setas button:hover{border-color:var(--shu)}
 .prov-setas button:active{transform:scale(.94)}
-.prov-nome{display:flex;align-items:baseline;gap:var(--e3);flex-wrap:wrap;margin:0}
+.prov-nome{display:flex;align-items:baseline;gap:var(--e3);flex-wrap:nowrap;margin:0;white-space:nowrap;overflow:hidden}
 .prov-nome b{font-size:clamp(36px,5vw,58px);font-weight:900;line-height:1}
 .prov-nome .jp{font-size:20px;color:var(--sea)}
-.prov-txt{margin:var(--e2) 0 var(--e1);color:#d5d9e5;max-width:42ch}
-.prov-num{margin:0 0 var(--e3);font-size:14px;color:#9fb0cc}
+.prov-txt{margin:var(--e2) 0 var(--e1);color:#d5d9e5;max-width:42ch;line-height:1.5;height:3em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.prov-num{margin:0 0 var(--e3);font-size:14px;color:#9fb0cc;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prov-info #prov-cta{white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .prov-reais{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--e2);margin-bottom:var(--e4)}
 .prov-reais a{display:grid;gap:4px;min-width:0}
 .prov-reais img{width:100%;aspect-ratio:2/1;object-fit:contain;background:#fff;border-radius:var(--r-sm);padding:5px}
 .prov-reais span{font-size:11.5px;line-height:1.3;color:#aeb9d1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .prov-reais span b{display:block;color:#fff;font-size:12px;overflow:hidden;text-overflow:ellipsis}
-.prov-aviso{margin:var(--e3) 0 0;font-size:12px;color:#9fb0cc}
 .prov :focus-visible{outline:3px solid var(--foco);outline-offset:2px}
 @media (max-width:860px){.prov-grade{grid-template-columns:minmax(0,1fr)}.prov-palco{aspect-ratio:2.3/1}.prov-cab h2{white-space:normal}}
 

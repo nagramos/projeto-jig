@@ -45,7 +45,6 @@ const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m:
           {ini.f.map(f => <a href={f.u}><img src={f.src} alt={`${f.m} ${f.n}, ${t('cor')} ${f.c}`} loading="lazy" decoding="async"><span><b>{f.m}</b>{f.n}</span></a>)}
         </div>
         <a class="btn" id="prov-cta" href={ini.u}>{t('Ver as {n} cores {c}', { n: fmt(ini.n), c: ini.nome })}</a>
-        <p class="prov-aviso">{t('O jig que gira é uma ilustração da Jigpedia, não um produto. As fotos são de jigs reais.')}</p>
       </div>
     </div>
   </div>

@@ -22,7 +22,7 @@ const M = {
   'the-fornicator': { slug: 'fornicator', name: 'The Fornicator',
     en: 'The Fornicator is a life-like jig modelled off the humble pilchard (Mullie). They have a rear-weighted body design, which has amazing stability when free-falling. Taper the main line on the fall, and they sink like a rocket. Short, sharp lifts and twitches bring the jig into action, falling side to side. This action simulates a dying Pilchard, a pelagic and demersal fish, which finds them irresistible. Armed with our custom assist hardware, these jigs are a must have in the tackle bag.',
     pt: 'O Fornicator é um jig realista inspirado na sardinha australiana (pilchard, conhecida localmente como "Mullie"). O corpo tem o peso concentrado na traseira, o que dá grande estabilidade na queda livre. Controlando a linha na descida, ele afunda como um foguete. Levantadas curtas e secas e toques de ponta de vara colocam o jig em ação, caindo de um lado para o outro. Essa ação imita uma sardinha morrendo, que peixes pelágicos e de fundo acham irresistível. Vem armado com os assist hooks próprios da marca.' },
-  'bottom-dweller': { name: 'Bottom Dweller',
+  'bottom-dweller': { name: 'Bottom Dweller', categoria: 'jig-hibrido', // decisão do dono em 26/11: a Neap o chama de "custom hybrid jig"
     en: 'The Bottom Dweller is our custom hybrid jig designed after our favourite bait fish, the Rosy Threadfin Bream. With its curved wide base and high tow point, the BD free falls eyes up and sits on the sea floor upright. We believe this helps the triple snelled hooks from getting caught up on any structure. Our assist hooks are made by BKK, tied with Japanese Kevlar, quality Japanese terminals and colour matched squid skirts. All with custom silver scales, and ULTRA bright lumo paint to match the colour of the BD head.',
     pt: 'O Bottom Dweller é o jig híbrido próprio da Neap, desenhado a partir da isca preferida da marca, o rosy threadfin bream (Nemipterus). Com a base larga e curva e o ponto de tração alto, o BD cai em queda livre com os olhos para cima e assenta de pé no fundo; segundo a marca, isso ajuda a evitar que os três anzóis encastoados enrosquem na estrutura. Os assist hooks são da BKK, amarrados com kevlar japonês, com terminais japoneses de qualidade e saias de lula na cor do jig. Todos têm escamas prateadas e tinta luminosa ("lumo") muito forte na cor da cabeça.' },
   'chubee': { name: 'Chubee',
@@ -59,6 +59,7 @@ for (const [handle, S] of Object.entries(M)) {
   await gravarModelo({ fab: FAB, slug, name: S.name, url, urls: [], sizes: pesos.map(weightG => ({ weightG })), colors, galeria, description: '', features: [] });
   const a = path.join(DATA, 'jigs', FAB, slug + '.json'); const j = lerJson(a);
   j.description = { ja: '', en: S.en, pt: S.pt };
+  if (S.categoria) j.category = S.categoria;
   j.source.note = `Pesos, cores e fotos da loja oficial da Neap Tackle (${HOJE}). Texto em inglês: original da página do produto, sem as listas de cores e pesos; português: tradução fiel. Preços não cadastrados (não verificados por peso).`;
   if (S.vertical) { j.modalidade = 'vertical'; j.modalidadeFonte = { url, trecho: S.vertical }; }
   gravarJson(a, j); await pausa(300);

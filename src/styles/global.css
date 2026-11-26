@@ -1321,7 +1321,8 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .vert-home{padding:var(--secao-y) 0 0}
 .vert-home-txt{margin:calc(-1 * var(--e2)) 0 var(--e4);color:var(--muted);max-width:68ch}
 .vert-home-grade{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
-@media (max-width:860px){.vert-home-grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* celular e tablet: os jigs ficam numa linha só, que rola para o lado */
+@media (max-width:860px){.vert-home-grade{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(150px,42%);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y;padding-bottom:4px}.vert-home-grade::-webkit-scrollbar{display:none}.vert-home-grade .card{scroll-snap-align:start}}
 
 /* aprenda */
 .apr-home{padding:var(--secao-y) 0 0}
@@ -1349,7 +1350,6 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
   .jg-corpo p{font-size:13px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .jg-corpo .btn{min-height:38px;padding:0 14px;font-size:13px}
 }
-@media (max-width:860px){.vert-home-grade .card:nth-child(n+5){display:none}}
 
 /* ---------- Explore os jigs: uma linha por categoria (título à esquerda, conteúdo à direita) ---------- */
 .explore .sh{margin-bottom:var(--e2)}

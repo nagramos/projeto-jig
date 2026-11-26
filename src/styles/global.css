@@ -1417,3 +1417,12 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .apr-vis.cor-pilha img{object-fit:contain}
 .apr-resumo{font-size:14px;line-height:1.5;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .apr-card strong{font-size:17px}
+
+/* celular: título da seção sozinho numa linha; o link "ver mais" desce para baixo dele */
+@media (max-width:560px){
+  .sh{flex-direction:column;align-items:flex-start;gap:2px}
+  .sh h2{white-space:nowrap}
+  .sh-mais{min-height:0;font-size:13.5px}
+  .prov-cab{flex-direction:column;align-items:flex-start;gap:2px}
+  .hv .hv-cab{flex-direction:column;align-items:flex-start;gap:2px}
+}

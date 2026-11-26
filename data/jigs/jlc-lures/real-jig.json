@@ -16,25 +16,55 @@
     },
     {
       "weightG": 7,
-      "lengthMm": null,
+      "lengthMm": 54,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 15,
-      "lengthMm": null,
+      "lengthMm": 69,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 30,
-      "lengthMm": null,
+      "lengthMm": 87,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 60,
-      "lengthMm": null,
+      "lengthMm": 109,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 90,
+      "lengthMm": 124,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 120,
+      "lengthMm": 136,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 160,
+      "lengthMm": 145,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 200,
+      "lengthMm": 158,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 250,
+      "lengthMm": 173,
       "widthMm": null,
       "priceJpy": null
     }
@@ -53,7 +83,12 @@
         7,
         15,
         30,
-        60
+        60,
+        90,
+        120,
+        160,
+        200,
+        250
       ],
       "image": null,
       "sourceImage": null,
@@ -71,7 +106,12 @@
         7,
         15,
         30,
-        60
+        60,
+        90,
+        120,
+        160,
+        200,
+        250
       ],
       "image": null,
       "sourceImage": null,
@@ -89,7 +129,12 @@
         7,
         15,
         30,
-        60
+        60,
+        90,
+        120,
+        160,
+        200,
+        250
       ],
       "image": null,
       "sourceImage": null,
@@ -107,7 +152,12 @@
         7,
         15,
         30,
-        60
+        60,
+        90,
+        120,
+        160,
+        200,
+        250
       ],
       "image": null,
       "sourceImage": null,
@@ -125,7 +175,12 @@
         7,
         15,
         30,
-        60
+        60,
+        90,
+        120,
+        160,
+        200,
+        250
       ],
       "image": null,
       "sourceImage": null,
@@ -143,7 +198,12 @@
         7,
         15,
         30,
-        60
+        60,
+        90,
+        120,
+        160,
+        200,
+        250
       ],
       "image": null,
       "sourceImage": null,
@@ -161,7 +221,12 @@
         7,
         15,
         30,
-        60
+        60,
+        90,
+        120,
+        160,
+        200,
+        250
       ],
       "image": null,
       "sourceImage": null,
@@ -179,7 +244,12 @@
         7,
         15,
         30,
-        60
+        60,
+        90,
+        120,
+        160,
+        200,
+        250
       ],
       "image": null,
       "sourceImage": null,
@@ -197,7 +267,12 @@
         7,
         15,
         30,
-        60
+        60,
+        90,
+        120,
+        160,
+        200,
+        250
       ],
       "image": null,
       "sourceImage": null,
@@ -215,7 +290,12 @@
         7,
         15,
         30,
-        60
+        60,
+        90,
+        120,
+        160,
+        200,
+        250
       ],
       "image": null,
       "sourceImage": null,
@@ -225,8 +305,8 @@
   "features": [],
   "description": {
     "ja": "",
-    "en": "Real Jig JLC: 3, 7, 15, 30, 60 g, in 10 colors (color names in Spanish, as in the JLC shop). The 3 to 30 g sizes are sold assembled (with an assist hook) and the 60 g without assembly; the 90 to 250 g sizes were not registered. Data and photo come from the JLC Lures page.",
-    "pt": "Real Jig JLC: 3, 7, 15, 30, 60 g, em 10 cores (nomes em espanhol, como na loja da JLC). Os tamanhos de 3 a 30 g são vendidos montados (com assist hook) e o de 60 g sem montar; os de 90 a 250 g não foram cadastrados. Dados e foto da página da JLC Lures."
+    "pt": "Segundo a JLC, o Real Jig é o novo jig da marca para slow jigging, de alto rendimento e versátil, para águas rasas ou profundas. A silhueta é estilizada e afilada; ao ser solto, o jig desce em posição vertical, o que facilita o ataque; no recolhimento, nada com vigor e com movimento irregular. Vem com um assist simples na frente e um anzol simples BKK atrás, e tem um terceiro ponto de engate na barriga para um acessório (anzol extra ou palheta de colher). Todas as cores têm reflexos holográficos e barriga glow. Os pesos de 3, 7, 15 e 30 g vêm montados; de 60 a 250 g, sem montagem. O comprimento do peso de 3 g (novidade) não é informado.",
+    "en": "According to JLC, the Real Jig is the brand's new slow jigging jig: high-performance and versatile, for shallow or deep water. Its silhouette is slim and sharp; when dropped, the jig falls in a vertical position, making it easier for fish to strike, and on the retrieve it swims vigorously with an erratic movement. It comes with a single front assist and a single BKK rear hook, plus a third attachment point on the belly for an accessory (an extra hook or a spoon blade). All colours have holographic flashes and a glow belly. The 3, 7, 15 and 30 g sizes come rigged; 60 to 250 g come unrigged. The length of the new 3 g size is not stated."
   },
   "images": {
     "main": "/images/jigs/jlc-lures/real-jig/g01.webp",
@@ -250,8 +330,13 @@
   "source": {
     "reader": "novos/jlc-lures",
     "url": "https://www.jlclures.com/tienda-de-pesca/real-jig-jlc/",
-    "fetchedAt": "2026-11-11",
+    "fetchedAt": "2026-11-26",
     "reviewedAt": null,
-    "note": "Descrição em inglês traduzida do resumo em português (23/11/2026)."
+    "note": "Pesos, comprimentos e cores conferidos na página oficial da JLC Lures (2026-11-26); descrição em português e inglês traduzida do texto oficial em espanhol. Nomes das cores em espanhol, como na loja da JLC. Preços não cadastrados."
+  },
+  "modalidade": "vertical",
+  "modalidadeFonte": {
+    "url": "https://www.jlclures.com/tienda-de-pesca/real-jig-jlc/",
+    "trecho": "Real Jig JLC: El nuevo jig de JLC para slow jigging es otro nivel"
   }
 }

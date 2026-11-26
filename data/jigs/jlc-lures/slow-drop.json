@@ -10,31 +10,49 @@
   "sizes": [
     {
       "weightG": 5,
-      "lengthMm": null,
+      "lengthMm": 28.1,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 10,
-      "lengthMm": null,
+      "lengthMm": 35.4,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 20,
-      "lengthMm": null,
+      "lengthMm": 44.3,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 35,
-      "lengthMm": null,
+      "lengthMm": 53.6,
       "widthMm": null,
       "priceJpy": null
     },
     {
       "weightG": 50,
-      "lengthMm": null,
+      "lengthMm": 60.5,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 70,
+      "lengthMm": 67.5,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 100,
+      "lengthMm": 77,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
+      "weightG": 150,
+      "lengthMm": 87,
       "widthMm": null,
       "priceJpy": null
     }
@@ -53,7 +71,10 @@
         10,
         20,
         35,
-        50
+        50,
+        70,
+        100,
+        150
       ],
       "image": null,
       "sourceImage": null,
@@ -71,7 +92,10 @@
         10,
         20,
         35,
-        50
+        50,
+        70,
+        100,
+        150
       ],
       "image": null,
       "sourceImage": null,
@@ -89,7 +113,10 @@
         10,
         20,
         35,
-        50
+        50,
+        70,
+        100,
+        150
       ],
       "image": null,
       "sourceImage": null,
@@ -107,7 +134,10 @@
         10,
         20,
         35,
-        50
+        50,
+        70,
+        100,
+        150
       ],
       "image": null,
       "sourceImage": null,
@@ -125,7 +155,10 @@
         10,
         20,
         35,
-        50
+        50,
+        70,
+        100,
+        150
       ],
       "image": null,
       "sourceImage": null,
@@ -143,7 +176,10 @@
         10,
         20,
         35,
-        50
+        50,
+        70,
+        100,
+        150
       ],
       "image": null,
       "sourceImage": null,
@@ -153,8 +189,8 @@
   "features": [],
   "description": {
     "ja": "",
-    "en": "Slow Drop JLC: 5, 10, 20, 35, 50 g, in 6 colors (color names in Spanish, as in the JLC shop). The page also offers 70, 100 and 150 g, which were not registered. Data and photo come from the JLC Lures page.",
-    "pt": "Slow Drop JLC: 5, 10, 20, 35, 50 g, em 6 cores (nomes em espanhol, como na loja da JLC). A página oferece também 70, 100 e 150 g, que não foram cadastrados. Dados e foto da página da JLC Lures."
+    "pt": "Segundo a JLC, o Slow Drop serve tanto para slow jigging ou jigging quanto para spinning e até rock fishing. Vem pronto para usar, montado com anzóis M&W com franjas refletivas coloridas: Selina S-1 nº 6 (5 e 10 g), S-1 nº 8 (20 g), S-2 nº 8 (35 g) e Ghost Blade GB-1 de 2/0 a 5/0 (50 a 150 g). Os oito pesos, de 5 a 150 g, explicam a versatilidade nessas modalidades. A JLC pode mudar as montagens sem aviso.",
+    "en": "According to JLC, the Slow Drop can be used for slow jigging or jigging as well as spinning and even rock fishing. It comes ready to fish, rigged with M&W hooks with coloured reflective tinsel: Selina S-1 #6 (5 and 10 g), S-1 #8 (20 g), S-2 #8 (35 g) and Ghost Blade GB-1 from 2/0 to 5/0 (50 to 150 g). Its eight weights, from 5 to 150 g, explain its versatility across these techniques. JLC may change the rigging without notice."
   },
   "images": {
     "main": "/images/jigs/jlc-lures/slow-drop/g01.webp",
@@ -178,8 +214,13 @@
   "source": {
     "reader": "novos/jlc-lures",
     "url": "https://www.jlclures.com/tienda-de-pesca/slow-drop-montaje-jlc/",
-    "fetchedAt": "2026-11-11",
+    "fetchedAt": "2026-11-26",
     "reviewedAt": null,
-    "note": "Descrição em inglês traduzida do resumo em português (23/11/2026)."
+    "note": "Pesos, comprimentos e cores conferidos na página oficial da JLC Lures (2026-11-26); descrição em português e inglês traduzida do texto oficial em espanhol. Nomes das cores em espanhol, como na loja da JLC. Preços não cadastrados."
+  },
+  "modalidade": "vertical",
+  "modalidadeFonte": {
+    "url": "https://www.jlclures.com/tienda-de-pesca/slow-drop-montaje-jlc/",
+    "trecho": "ofrece la posibilidad de realizar la práctica tanto de SLOW JIGGING o JIGGING, así como SPINNING, e incluso ROCK FISHING"
   }
 }

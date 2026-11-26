@@ -1428,3 +1428,19 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
   .prov-cab{flex-direction:column;align-items:flex-start;gap:2px}
   .hv .hv-cab{flex-direction:column;align-items:flex-start;gap:2px}
 }
+
+/* cabeçalho em celular estreito: logo, idioma e os três ícones cabem sem rolar para o lado */
+@media (max-width:400px){
+  nav.main{gap:6px}
+  nav.main .logo{font-size:18px;gap:8px}
+  nav.main .logo .marca{width:32px;height:32px}
+  nav.main .lang{margin-left:0;min-width:34px;padding:0 8px}
+  nav.main .ib{width:40px;height:40px}
+}
+@media (max-width:340px){
+  nav.main{gap:4px}
+  nav.main .logo{font-size:16px;gap:6px}
+  nav.main .logo .marca{width:28px;height:28px}
+  nav.main .ib{width:36px;height:36px}
+  nav.main .ib svg{width:20px;height:20px}
+}

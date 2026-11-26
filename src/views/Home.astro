@@ -5,6 +5,10 @@ import LinhaDescobrir from '../components/LinhaDescobrir.astro';
 import Noticias from '../components/Noticias.astro';
 import SecaoCab from '../components/SecaoCab.astro';
 import VideosHome from '../components/VideosHome.astro';
+import ProvadorCores from '../components/ProvadorCores.astro';
+import VerticalHome from '../components/VerticalHome.astro';
+import AprendaHome from '../components/AprendaHome.astro';
+import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
 import { temHubPeso, urlPeso, mapaPaisHub } from '../lib/hubs.js';
 import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, paises, nomePais } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
@@ -18,6 +22,9 @@ const topPaises = paises.slice(0, 5);
 const continentes = Object.entries(Object.groupBy(paises, p => p.continente));
 const textosJs = { marca: t('marca'), marcas: t('marcas'), ver: t('Ver os jigs →'), limpar: t('Limpar'), video: t('Vídeo'), jigsUrl: rota(lang, '/jigs/'), paisHub: mapaPaisHub(lang) };
 const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
+// linha "Escolha pela cor": 8 termos do dicionário, cada um com as 3 fotos reais escolhidas
+const LINHA_COR = ['glow', 'iwashi', 'akakin', 'blue-pink', 'zebra', 'keimura', 'chartreuse', 'holo'];
+const coresLinha = LINHA_COR.map(s => termosCor.find(x => x.slug === s)).filter(x => x?.quadro?.length === 3);
 
 // ilustração do topo: 3 cores da Jigpara Short
 const short = jigs.find(j => j.id === 'major-craft/jigpara-short');
@@ -89,14 +96,34 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
           {FAIXAS.map(f => <a class="faixa" href={temHubPeso(f.id) ? urlPeso(f.id, lang) : rota(lang, `/jigs/?peso=${f.id}`)}>{t(f.label)}</a>)}
         </div>
       </div>
+      {coresLinha.length > 0 && (
+        <div class="cor-linha">
+          <div class="cor-linha-cab"><h3>{t('Escolha pela cor')}</h3><a href={urlCores(lang)}>{t('Todas as cores')} →</a></div>
+          <div class="cor-linha-trilho rolavel">
+            {coresLinha.map(x => (
+              <a class="cor-quadro" href={urlTermoCor(x, lang)}>
+                <span class="cor-pilha">{x.quadro.map(src => <img src={src} alt="" loading="lazy" decoding="async">)}</span>
+                <span class="cor-nome">{x.nome}</span>
+                <span class="cor-sub"><span class="jp">{x.ja}</span></span>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   </div>
 
+  <ProvadorCores lang={lang} />
+
   <LinhaDescobrir lang={lang} />
+
+  <VerticalHome lang={lang} />
 
   <Noticias lang={lang} />
 
   <VideosHome lang={lang} />
+
+  <AprendaHome lang={lang} />
 
   <section class="jogos" aria-labelledby="jogos-titulo">
     <div class="wrap">
@@ -104,7 +131,6 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
       <div class="jg-grade">
         <a class="jg-card" href={rota(lang, '/jogos/jiglab/')}>
           <picture>
-            <source media="(max-width: 700px)" srcset="/images/home/jiglab-card-4x3.webp" width="900" height="675">
             <img src="/images/home/jiglab-card-16x9.webp" width="1200" height="675" alt={t('Capturas do jogo Jiglab: a tela de escolha do jig e uma pescaria em andamento')} loading="lazy">
           </picture>
           <div class="jg-corpo">
@@ -115,7 +141,6 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
         </a>
         <a class="jg-card" href={rota(lang, '/app/bora/')}>
           <picture>
-            <source media="(max-width: 700px)" srcset="/images/home/bora-card-4x3.webp" width="900" height="675">
             <img src="/images/home/bora-card-16x9.webp" width="1200" height="675" alt={t('Ícone do Bora: um pampo saltando sobre ondas, com o sol vermelho ao fundo')} loading="lazy">
           </picture>
           <div class="jg-corpo">

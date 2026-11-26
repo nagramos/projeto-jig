@@ -1,0 +1,38 @@
+---
+// Home: Aprenda. Três portas: o termo do glossário do dia, o guia do dia e o dicionário de cores.
+// Termo e guia: sorteio pelo dia de Brasília (o script atualiza para o dia de quem abre a página). Em inglês, só os traduzidos.
+import { listaArtigos, urlArtigo, urlLista } from '../lib/artigos.js';
+import { termosCor, urlCores } from '../lib/cores.js';
+import { tr, rota } from '../lib/i18n.js';
+import { diaBrasilia, embaralha } from '../lib/sorteio.js';
+import SecaoCab from './SecaoCab.astro';
+const { lang = 'pt' } = Astro.props;
+const t = tr(lang), pt = lang === 'pt';
+const dia = diaBrasilia();
+const resumo = a => ({ titulo: a.titulo, url: urlArtigo(a) });
+const glossario = listaArtigos('glossario', lang).map(resumo), guias = listaArtigos('guias', lang).map(resumo);
+const termo = glossario.length ? embaralha(glossario, dia, 7)[0] : null;
+const guia = guias.length ? embaralha(guias, dia, 7)[0] : null;
+const cor = termosCor.find(x => x.slug === 'akakin') || termosCor.find(x => x.quadro?.length);
+const nCores = termosCor.filter(x => x.fotos.length).length;
+---
+<section class="apr-home" aria-labelledby="apr-titulo" data-dia={dia}>
+  <div class="wrap">
+    <SecaoCab rotulo={t('Aprenda')} titulo={t('Para entender os jigs')} href={pt ? '/aprenda/' : null} link={pt ? t('Aulas em vídeo') : null} id="apr-titulo" />
+    <div class="apr-grade">
+      {termo && <a class="apr-card" href={termo.url} data-dia="termo"><span class="apr-rot">{t('Glossário')} · {t('termo do dia')}</span><strong>{termo.titulo}</strong><span class="apr-mais">{t('Ler o verbete')}</span></a>}
+      {guia && <a class="apr-card" href={guia.url} data-dia="guia"><span class="apr-rot">{t('Guias')} · {t('guia do dia')}</span><strong>{guia.titulo}</strong><span class="apr-mais">{t('Ler o guia')}</span></a>}
+      {cor && <a class="apr-card apr-cor" href={urlCores(lang)}><span class="apr-rot">{t('Cores de jig')}</span><span class="cor-pilha" aria-hidden="true">{cor.quadro.map(src => <img src={src} alt="" loading="lazy" decoding="async">)}</span><strong>{t('O que significam akakin, iwashi, keimura e mais {n} nomes de cor', { n: nCores - 3 })}</strong><span class="apr-mais">{t('Ver as cores')}</span></a>}
+    </div>
+    <p class="apr-links"><a href={urlLista('glossario', glossario.length ? lang : 'pt')}>{t('Glossário completo')}</a><a href={urlLista('guias', guias.length ? lang : 'pt')}>{t('Todos os guias')}</a><a href={urlCores(lang)}>{t('Todas as cores')}</a></p>
+  </div>
+</section>
+<script type="application/json" id="apr-dados" set:html={JSON.stringify({ termo: glossario, guia: guias })}></script>
+<script>
+  import { diaBrasilia, embaralha } from '../lib/sorteio.js';
+  const sec = document.querySelector('.apr-home'), D = JSON.parse(document.getElementById('apr-dados').textContent), dia = diaBrasilia();
+  if (sec && Number(sec.dataset.dia) !== dia) for (const [k, lista] of [['termo', D.termo], ['guia', D.guia]]) {
+    const a = sec.querySelector(`[data-dia="${k}"]`); if (!a || !lista.length) continue;
+    const x = embaralha(lista, dia, 7)[0]; a.href = x.url; a.querySelector('strong').textContent = x.titulo;
+  }
+</script>

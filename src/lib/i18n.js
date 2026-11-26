@@ -11,6 +11,15 @@ export const OUTRO = { pt: 'en', en: 'pt' };
 export const rota = (lang, caminho) => (lang === 'en' && caminho.startsWith('/') && !caminho.startsWith('//') ? '/en' + caminho : caminho);
 
 const EN = {
+  // home revisada
+  'Gire e veja a cor': 'Spin it and see the color', 'Arraste para girar': 'Drag to spin', 'Formato do jig': 'Jig shape', 'Longo': 'Long', 'Curto': 'Short', 'Escolha a cor': 'Choose the color',
+  'Cor anterior': 'Previous color', 'Próxima cor': 'Next color', '{n} cores no catálogo, de {m} marcas': '{n} colors in the catalog, from {m} brands', 'Ver as {n} cores {c}': 'See the {n} {c} colors',
+  'Apagar a luz': 'Turn off the light', 'Voltar à luz normal': 'Back to normal light', 'Simular luz UV': 'Simulate UV light',
+  'O jig que gira é uma ilustração da Jigpedia, não um produto. As fotos são de jigs reais.': 'The spinning jig is a Jigpedia illustration, not a product. The photos show real jigs.',
+  'Escolha pela cor': 'Choose by color', 'Todas as cores': 'All colors', 'Jigs para pesca vertical': 'Jigs for vertical jigging', 'Ver os {n} jigs': 'See the {n} jigs',
+  '{n} jigs de {m} marcas que o próprio fabricante indica para pesca vertical (slow jig). Cada ficha traz a frase e o link da fonte.': '{n} jigs from {m} brands that the maker itself recommends for vertical jigging (slow jig). Each page shows the quote and the source link.',
+  'termo do dia': 'term of the day', 'guia do dia': 'guide of the day', 'Ver as cores': 'See the colors', 'O que significam akakin, iwashi, keimura e mais {n} nomes de cor': 'What akakin, iwashi, keimura and {n} more color names mean',
+  'Vídeos': 'Videos', 'Vídeos de metal jig': 'Metal jig videos', 'Jigs em ação': 'Jigs in action', 'Aulas': 'Lessons', 'Ver todas as aulas': 'See all lessons', 'Tipo de vídeo': 'Video type',
   // dicionário de cores (/aprenda/cores/)
   'Cores de jig': 'Jig colors', 'O que significam os nomes de cor dos jigs japoneses, como akakin, iwashi, keimura e glow, com fotos de jigs reais de cada cor.': 'What Japanese jig color names such as akakin, iwashi, keimura and glow mean, with photos of real jigs in each color.',
   'Cada quadro mostra a cor em jigs reais de três marcas. Toque para ver todos os jigs dessa cor.': 'Each tile shows the color on real jigs from three brands. Tap to see every jig in that color.',

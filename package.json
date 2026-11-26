@@ -17,7 +17,8 @@
     "jiglab:build": "node ferramentas/novos/jiglab-minificar.js"
   },
   "dependencies": {
-    "astro": "7.4.1"
+    "astro": "7.4.1",
+    "three": "0.149.0"
   },
   "devDependencies": {
     "fflate": "0.8.3",

@@ -1,8 +1,7 @@
 ---
 // Destaque da home: vídeos de metal jig por fabricante (um por marca, 12 por dia, ordem sorteada pela data de Brasília),
-// faixa de aulas em vídeo (só em português) e, no fim, o termo do glossário e o guia do dia em texto (em inglês, só quando há tradução).
+// com abas "Jigs em ação" e "Aulas" (aulas só em português). O termo e o guia do dia ficam no bloco Aprenda (AprendaHome).
 import { videosCatalogo, videosCadastrados, urlJig } from '../lib/dados.js';
-import { listaArtigos, urlArtigo } from '../lib/artigos.js';
 import { tr, rota } from '../lib/i18n.js';
 import { diaBrasilia, embaralha } from '../lib/sorteio.js';
 const { lang = 'pt' } = Astro.props;
@@ -25,23 +24,25 @@ const hoje = escolha(dia);
 const aulasTodas = videosCadastrados.filter(x => x.colecao === 'aprenda' && x.youtubeId).map(x => [x.youtubeId, x.titulo, x.canal || '']);
 const aulasHoje = pt ? embaralha(aulasTodas, dia, 99).slice(0, N_AULAS) : [];
 
-const resumo = a => ({ titulo: a.titulo, url: urlArtigo(a) });
-const doDia = lista => { const l = lista.map(resumo); return { lista: l, atual: embaralha(l, dia, 7)[0] }; };
-const glossario = listaArtigos('glossario', lang), guias = listaArtigos('guias', lang); // em inglês, só os traduzidos
-const termo = glossario.length ? doDia(glossario) : null;
-const guia = guias.length ? doDia(guias) : null;
-const dados = { marcas, aulas: aulasTodas, termo: termo?.lista || [], guia: guia?.lista || [], ler: { canal: t('Canal'), ver: t('Ver todos os vídeos'), busque: t('Busque por modelo ou marca'), videosUrl: rota(lang, '/videos/') } };
+const dados = { marcas, aulas: aulasTodas, ler: { canal: t('Canal'), ver: t('Ver todos os vídeos'), busque: t('Busque por modelo ou marca'), videosUrl: rota(lang, '/videos/') } };
 ---
 <script type="application/json" id="hv-dados" set:html={JSON.stringify(dados)} />
 <section class="action hv" id="videos" aria-labelledby="hv-titulo" data-dia={dia}>
   <div class="wrap">
     <div class="hv-cab">
-      <div><h2 id="hv-titulo">{t('Vídeos de Metal Jig')}</h2><p>{t('Por fabricante e modelo')}</p></div>
+      <div><span class="sh-rot">{t('Vídeos')}</span><h2 id="hv-titulo">{t('Vídeos de metal jig')}</h2></div>
       <div class="hv-ctrl">
         <div class="hv-setas"><button type="button" data-seta="-1" aria-label={t('Anterior')}>‹</button><button type="button" data-seta="1" aria-label={t('Próximo')}>›</button></div>
         <a class="hv-mais" href={rota(lang, '/videos/')}>{t('Ver todos os vídeos')} →</a>
       </div>
     </div>
+    {pt && aulasHoje.length > 0 && (
+      <div class="hv-abas" role="tablist" aria-label={t('Tipo de vídeo')}>
+        <button type="button" role="tab" id="hv-aba-acao" aria-selected="true" aria-controls="hv-painel-acao">{t('Jigs em ação')}</button>
+        <button type="button" role="tab" id="hv-aba-aulas" aria-selected="false" aria-controls="hv-painel-aulas">{t('Aulas')}</button>
+      </div>
+    )}
+    <div id="hv-painel-acao" role="tabpanel" aria-labelledby="hv-aba-acao">
     <div class="hv-rail" id="hv-rail" tabindex="-1">
       {hoje.map(({ marca, v }) => (
         <div class="hv-card">
@@ -55,10 +56,10 @@ const dados = { marcas, aulas: aulasTodas, termo: termo?.lista || [], guia: guia
       <a class="hv-fim" href={rota(lang, '/videos/')}><b>{t('Ver todos os vídeos')}</b><span>{t('Busque por modelo ou marca')}</span></a>
     </div>
     <div class="hv-barra" aria-hidden="true"><i id="hv-barra"></i></div>
+    </div>
 
     {pt && aulasHoje.length > 0 && (
-      <div class="hv-aulas">
-        <div class="hv-cab hv-cab-peq"><h2>{t('Aulas em vídeo')}</h2><a class="hv-mais" href="/aprenda/">{t('Ver todas as aulas')} →</a></div>
+      <div class="hv-aulas" id="hv-painel-aulas" role="tabpanel" aria-labelledby="hv-aba-aulas" hidden>
         <div class="hv-rail hv-rail-peq" id="hv-aulas">
           {aulasHoje.map(([id, titulo, canal]) => (
             <div class="hv-card hv-peq">
@@ -69,21 +70,11 @@ const dados = { marcas, aulas: aulasTodas, termo: termo?.lista || [], guia: guia
             </div>
           ))}
         </div>
+        <p class="hv-aulas-mais"><a class="hv-mais" href="/aprenda/">{t('Ver todas as aulas')} →</a></p>
       </div>
     )}
   </div>
 </section>
-{termo && guia && (
-  <section class="hv-saber" aria-labelledby="hv-saber-t">
-    <div class="wrap">
-      <h2 id="hv-saber-t">{t('Para entender os jigs')}</h2>
-      <div class="hv-saber-grade">
-        <a href={termo.atual.url} data-dia="termo"><b>{t('Glossário')}</b><strong>{termo.atual.titulo}</strong><i aria-hidden="true">→</i></a>
-        <a href={guia.atual.url} data-dia="guia"><b>{t('Guias')}</b><strong>{guia.atual.titulo}</strong><i aria-hidden="true">→</i></a>
-      </div>
-    </div>
-  </section>
-)}
 
 <script>
   import { diaBrasilia, embaralha } from '../lib/sorteio.js';
@@ -102,16 +93,15 @@ const dados = { marcas, aulas: aulasTodas, termo: termo?.lista || [], guia: guia
     if (ra && D.aulas.length) {
       ra.innerHTML = embaralha(D.aulas, dia, 99).slice(0, 8).map(([id, titulo, canal]) => `<div class="hv-card hv-peq"><div class="hv-th video"><button class="facade" type="button" data-id="${esc(id)}" data-t="${esc(titulo)}" aria-label="${esc(titulo)}"><img src="https://i.ytimg.com/vi/${esc(id)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button></div><h3>${esc(titulo)}</h3>${canal ? `<p class="hv-c">${esc(canal)}</p>` : ''}</div>`).join('');
     }
-    for (const [chave, lista] of [['termo', D.termo], ['guia', D.guia]]) {
-      const a = document.querySelector(`[data-dia="${chave}"]`); if (!a || !lista.length) continue;
-      const x = embaralha(lista, dia, 7)[0]; a.href = x.url; a.querySelector('strong').textContent = x.titulo;
-    }
   }
   // setas e barra de progresso do carrossel
   const rail = document.getElementById('hv-rail'), barra = document.getElementById('hv-barra');
   document.querySelectorAll('[data-seta]').forEach(b => b.addEventListener('click', () => rail.scrollBy({ left: Number(b.dataset.seta) * Math.min(rail.clientWidth * 0.8, 640), behavior: 'smooth' })));
   const mover = () => { barra.style.marginLeft = (rail.scrollLeft / Math.max(1, rail.scrollWidth - rail.clientWidth)) * 70 + '%'; };
   rail.addEventListener('scroll', mover, { passive: true });
+  // abas: jigs em ação / aulas
+  const abas = [...document.querySelectorAll('.hv-abas [role=tab]')];
+  abas.forEach(a => a.addEventListener('click', () => { abas.forEach(x => { const on = x === a; x.setAttribute('aria-selected', String(on)); document.getElementById(x.getAttribute('aria-controls')).hidden = !on; }); document.querySelector('.hv-ctrl .hv-setas').style.visibility = a.id === 'hv-aba-acao' ? '' : 'hidden'; }));
   // o YouTube só carrega ao tocar na miniatura
   sec.addEventListener('click', e => {
     const f = e.target.closest('.facade'); if (!f) return;

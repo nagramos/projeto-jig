@@ -1,0 +1,21 @@
+---
+// Home: pesca vertical. Seis jigs que o próprio fabricante indica para pesca vertical (um por marca) e o link para a lista completa.
+import { jigsVerticais, fabricante } from '../lib/dados.js';
+import { tr, rota } from '../lib/i18n.js';
+import JigCard from './JigCard.astro';
+import SecaoCab from './SecaoCab.astro';
+const { lang = 'pt' } = Astro.props;
+const t = tr(lang);
+const vistos = new Set();
+const lista = jigsVerticais.filter(j => j.images?.main && !vistos.has(j.manufacturer) && vistos.add(j.manufacturer)).slice(0, 6);
+const marcas = new Set(jigsVerticais.map(j => j.manufacturer)).size;
+---
+{lista.length > 0 && (
+  <section class="vert-home" aria-labelledby="vert-titulo">
+    <div class="wrap">
+      <SecaoCab rotulo={t('Pesca vertical')} titulo={t('Jigs para pesca vertical')} href={rota(lang, '/jigs/pesca-vertical/')} link={t('Ver os {n} jigs', { n: jigsVerticais.length })} id="vert-titulo" />
+      <p class="vert-home-txt">{t('{n} jigs de {m} marcas que o próprio fabricante indica para pesca vertical (slow jig). Cada ficha traz a frase e o link da fonte.', { n: jigsVerticais.length, m: marcas })}</p>
+      <div class="grid-jigs vert-home-grade">{lista.map(j => <JigCard jig={j} lang={lang} favorito={false} />)}</div>
+    </div>
+  </section>
+)}

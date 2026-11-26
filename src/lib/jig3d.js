@@ -1,185 +1,757 @@
-// Jig 3D ilustrativo do provador de cores (home). Manual: .claude/skills/jigpedia-jig-3d/SKILL.md.
-// É ilustração, não produto: a página sempre mostra o aviso e as fotos reais da cor ao lado.
-// Uso: const j = montarJig(THREE, palco, { aoGirar }); j.pinta('akakin'); j.molde('curto'); j.escuro(true)
+// Provador de cores da Jigpedia. Compatível com three.js r149.
 import PERFIS from './jig3d-perfis.json';
 
-const C = (r, g, b) => [r, g, b];
-const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
-const cl = v => Math.max(0, Math.min(1, v));
-const ss = (a, b, x) => { const t = cl((x - a) / (b - a)); return t * t * (3 - 2 * t); };
-const hsl = (h, s, l) => { h = ((h % 1) + 1) % 1; const a = s * Math.min(l, 1 - l), f = n => { const k = (n + h * 12) % 12; return l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1)); }; return [f(0), f(8), f(4)]; };
-const noise = (x, y) => { const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return s - Math.floor(s); };
-// degradê do dorso (s=+1) ao ventre (s=-1)
-function grad(s, p) { if (s >= p[0][0]) return p[0][1]; for (let k = 1; k < p.length; k++) { if (s >= p[k][0]) { const a = p[k - 1], b = p[k]; return mix(b[1], a[1], ss(b[0], a[0], s)); } } return p[p.length - 1][1]; }
-function pintas(t, s) { const i = Math.floor(t * 15), ti = (t * 15) % 1, r = noise(i, 7); if (t < .42 || t > .82 || r < .12) return 0; const cy = .2 + (noise(i, 3) - .5) * .08, rad = .16 + r * .14; return Math.hypot((ti - .5) * 1.1, (s - cy) * 4.2) < rad ? 1 : 0; }
-
-// receitas: m = metal, r = rugosidade, ir = iridescência, fl = pó metálico, ex = exposição, aura = cor da aura
-export const PINTURAS = {
-  glow: { m: 0, r: .42, ir: 0, fl: 0, glow: 1, ex: .62, aura: 0xb8ffc8, f: (t, s) => grad(s, [[.9, C(.66, .8, .6)], [.2, C(.74, .86, .7)], [-.7, C(.82, .92, .78)]]), gl: (t, s) => s < -.1 ? 1 : .6 },
-  iwashi: { m: .85, r: .18, ir: .45, fl: .12, f: (t, s) => { let c = grad(s, [[.85, C(.04, .26, .52)], [.5, C(.1, .48, .7)], [.28, C(.42, .7, .8)], [.05, C(.8, .86, .9)], [-.6, C(.95, .96, .97)]]); if (Math.abs(s - .04) < .012) c = mix(c, C(.2, .32, .5), .55); if (pintas(t, s)) c = C(.06, .07, .1); return c; } },
-  gold: { m: 1, r: .16, ir: .25, fl: .18, f: (t, s) => grad(s, [[.85, C(.86, .64, .2)], [.3, C(.98, .8, .3)], [-.6, C(1, .9, .55)]]) },
-  pink: { m: .45, r: .2, ir: .35, fl: .1, f: (t, s) => grad(s, [[.8, C(.9, .1, .46)], [.2, C(.98, .42, .66)], [-.5, C(.99, .86, .91)]]) },
-  zebra: { m: .05, r: .4, ir: 0, fl: 0, glow: 1, ex: .75, aura: 0x9dffb0, f: (t, s) => Math.sin(t * 44 + s * 1.6) > .15 ? C(.12, .13, .18) : C(.84, .94, .82), gl: () => 1 },
-  silver: { m: 1, r: .13, ir: .3, fl: .16, f: (t, s) => grad(s, [[.85, C(.56, .62, .7)], [.3, C(.86, .89, .93)], [-.6, C(.97, .97, .98)]]) },
-  akakin: { m: .9, r: .17, ir: .3, fl: .16, f: (t, s) => grad(s, [[.85, C(.7, .06, .05)], [.5, C(.86, .24, .08)], [.2, C(.95, .6, .2)], [-.3, C(.98, .78, .3)], [-.8, C(1, .88, .52)]]) },
-  'blue-pink': { m: .75, r: .18, ir: .4, fl: .12, f: (t, s) => grad(s, [[.8, C(.04, .32, .8)], [.4, C(.3, .6, .9)], [.05, C(.84, .88, .93)], [-.4, C(.96, .6, .76)], [-.8, C(.94, .3, .56)]]) },
-  'green-gold': { m: .85, r: .17, ir: .35, fl: .16, f: (t, s) => grad(s, [[.85, C(.03, .3, .12)], [.45, C(.25, .5, .12)], [.1, C(.88, .68, .22)], [-.7, C(1, .86, .48)]]) },
-  keimura: { m: .12, r: .2, ir: .45, fl: 0, uv: 1, ex: .8, aura: 0xb59bff, f: (t, s) => { const onda = -.04 + .08 * Math.sin(t * 22) + .03 * Math.sin(t * 61); let c = s > onda ? C(.84, .88, .98) : C(.4, .4, .8); if (s > .55) c = mix(c, C(.58, .63, .93), ss(.55, .9, s)); return mix(c, C(.7, .72, .95), ss(.05, 0, Math.abs(s - onda)) * .5); } },
-  chartreuse: { m: .05, r: .35, ir: 0, fl: 0, f: (t, s) => grad(s, [[.85, C(.36, .62, 0)], [.3, C(.74, .95, .03)], [-.7, C(.92, 1, .48)]]) },
-  holo: { m: .95, r: .1, ir: 1, fl: .2, f: (t, s) => hsl(t * 1.3 + s * .35, .6, .64) },
-  purple: { m: .6, r: .18, ir: .5, fl: .12, f: (t, s) => grad(s, [[.85, C(.26, .06, .5)], [.35, C(.55, .32, .82)], [-.6, C(.9, .86, .97)]]) },
-  candy: { m: .15, r: .3, ir: .2, fl: 0, f: (t, s) => { const x = t * 6 + s * .5, k = ((Math.floor(x) % 3) + 3) % 3, f = ss(.75, 1, x % 1), P3 = [C(.97, .48, .74), C(.42, .72, .97), C(.98, .9, .46)]; return mix(P3[k], P3[(k + 1) % 3], f); } },
-  back: { m: .8, r: .17, ir: .35, fl: .14, f: (t, s) => grad(s, [[.8, C(.94, .14, .52)], [.35, C(.97, .5, .72)], [.1, C(.86, .89, .93)], [-.6, C(.97, .97, .98)]]) },
-  katakuchi: { m: .85, r: .17, ir: .35, fl: .14, f: (t, s) => { let c = grad(s, [[.85, C(.04, .1, .22)], [.35, C(.16, .26, .42)], [.12, C(.68, .72, .78)], [-.6, C(.95, .96, .97)]]); if (Math.abs(s - .14) < .025) c = C(.26, .46, .86); return c; } },
-  aji: { m: .75, r: .18, ir: .3, fl: .12, f: (t, s) => { let c = grad(s, [[.85, C(.36, .32, .12)], [.35, C(.6, .58, .36)], [.15, C(.8, .82, .74)], [-.6, C(.95, .95, .92)]]); if (Math.abs(s - .08 + .05 * Math.sin(t * 6)) < .03) c = C(.97, .8, .2); return c; } },
-  flash: { m: 1, r: .07, ir: .25, fl: .25, f: (t, s) => mix(grad(s, [[.8, C(.7, .74, .82)], [-.6, C(.95, .96, .98)]]), C(1, 1, 1), ss(.35, .5, Math.sin(t * 18 + s * 3) * .5 + .5) * .25) },
-  kibinago: { m: .9, r: .15, ir: .35, fl: .16, f: (t, s) => mix(grad(s, [[.85, C(.5, .56, .64)], [.3, C(.86, .89, .93)], [-.6, C(.97, .97, .98)]]), C(.1, .4, .92), ss(.09, .04, Math.abs(s - .12))) },
-  'red-head': { m: .85, r: .15, ir: .3, fl: .14, f: (t, s) => mix(grad(s, [[.8, C(.8, .84, .9)], [-.6, C(.97, .97, .98)]]), C(.84, .06, .05), ss(.78, .84, t)) },
-  mirror: { m: 1, r: .03, ir: 0, fl: 0, f: () => C(.95, .96, .98) },
-  saba: { m: .75, r: .18, ir: .3, fl: .12, f: (t, s) => { let c = grad(s, [[.85, C(.12, .3, .38)], [.3, C(.42, .52, .58)], [-.6, C(.92, .93, .94)]]); if (s > .22 && Math.sin(t * 46 + Math.sin(s * 9) * 2.4) > .35) c = C(.05, .1, .14); return c; } },
+const PADRAO = {
+  liso: 0, iwashi: 1, zebra: 2, keimura: 3, candy: 4, katakuchi: 5,
+  aji: 6, kibinago: 7, cabeca: 8, saba: 9, glow: 10,
 };
-// texto "Jigpedia 26g": cores fixadas pelo dono; nas demais, preto em pintura clara e branco em escura
-const TEXTO = { glow: 'preto', iwashi: 'preto', pink: 'preto', 'green-gold': 'preto', keimura: 'preto', chartreuse: 'preto', purple: 'preto', gold: 'branco', silver: 'branco', akakin: 'branco', holo: 'branco', zebra: 'vermelho' };
-const CORES_TEXTO = { preto: '#121722', branco: '#ffffff', vermelho: '#d4432a' };
-const corTexto = (slug, p) => { if (TEXTO[slug]) return TEXTO[slug]; const c = p.f(.24, 0, .5); return (.2126 * c[0] + .7152 * c[1] + .0722 * c[2]) > .55 ? 'preto' : 'branco'; };
+
+// Pigmentos em sRGB, na ordem dorso, ombro, flanco e ventre.
+// A película e o pó atuam apenas na resposta à luz.
+function receita(cores, metal, rugosidade, pelicula, po, extras = {}) {
+  return { cores, metal, rugosidade, pelicula, po, ...extras };
+}
+
+export const PINTURAS = {
+  glow: receita(['849189', 'b5c29e', 'd3dbc3', 'e4e9d4'], .03, .36, 0, 0,
+    { padrao: PADRAO.glow, luz: 'glow', aura: 'b9edab', tinta: '161a21', exposicao: .85 }),
+  iwashi: receita(['073e69', '087fa6', '84bfce', 'ebedf0'], .66, .21, .34, .28,
+    { padrao: PADRAO.iwashi, tinta: '161a21' }),
+  gold: receita(['875213', 'c28724', 'dfaa37', 'eccc6e'], .98, .090, .68, .48,
+    { tinta: 'ffffff', reflexoMetalico: 1 }),
+  pink: receita(['a70b52', 'eb1679', 'f54c9d', 'f2bace'], .32, .23, .20, .20,
+    { tinta: '161a21' }),
+  zebra: receita(['a5b4a2', 'c3ceba', 'd8e0d2', 'e3ebd9'], .52, .24, .35, .12,
+    { padrao: PADRAO.zebra, luz: 'glow', aura: 'a6eea7', tinta: 'd4432a', exposicao: .91 }),
+  silver: receita(['647486', 'a9b7c3', 'd3dce4', 'e6ecf0'], .99, .072, .77, .51,
+    { tinta: 'ffffff', reflexoMetalico: 1.12 }),
+  akakin: receita(['811b16', 'c23220', 'd99427', 'ecc45f'], .85, .18, .25, .37,
+    { tinta: 'ffffff' }),
+  'blue-pink': receita(['12387d', '1275be', 'adcadb', 'e64f91'], .66, .20, .33, .26),
+  'green-gold': receita(['134b2e', '27864e', 'c59927', 'e3b44e'], .82, .18, .27, .32,
+    { tinta: '161a21' }),
+  keimura: receita(['53529d', '8d9ed9', 'cddbf1', '6864b8'], .24, .27, .20, .10,
+    { padrao: PADRAO.keimura, luz: 'uv', aura: 'ad98fb', tinta: '161a21', exposicao: .89 }),
+  chartreuse: receita(['7b9c0c', 'b0d310', 'daeb26', 'e9f05f'], .12, .29, .52, .09,
+    { tinta: '161a21', exposicao: .93 }),
+  holo: receita(['536779', '8f9eac', 'bcc7d0', 'e0e6ea'], .89, .15, 1, .24,
+    { tinta: 'ffffff' }),
+  purple: receita(['30136e', '5925a7', '8750cd', 'a488d7'], .45, .22, .26, .23,
+    { tinta: '161a21' }),
+  candy: receita(['df4b82', 'ecadbf', 'eedec4', 'e9ce78'], .42, .23, .44, .22,
+    { padrao: PADRAO.candy }),
+  back: receita(['b62964', 'df6495', 'c7c4cb', 'ebebed'], .60, .21, .18, .24),
+  katakuchi: receita(['171d32', '394b69', 'a8afba', 'e0e3e8'], .79, .17, .39, .23,
+    { padrao: PADRAO.katakuchi }),
+  aji: receita(['4f4826', '817c3d', 'b1ad78', 'e4e1cb'], .73, .21, .23, .32,
+    { padrao: PADRAO.aji }),
+  flash: receita(['718294', 'a3b3c2', 'd2dce5', 'e9edf2'], .94, .10, .54, .49),
+  kibinago: receita(['1b2c40', '44617a', '98b9cb', 'eaeeed'], .81, .17, .35, .24,
+    { padrao: PADRAO.kibinago }),
+  'red-head': receita(['8794a5', 'b8c6cf', 'e7edf2', 'f3f4ee'], .70, .20, .63, .24,
+    { padrao: PADRAO.cabeca }),
+  mirror: receita(['9aa4af', 'cbd2db', 'e3e7ec', 'e2e6ed'], 1, .035, 0, 0),
+  saba: receita(['102a3b', '35777e', '9bb8bf', 'e5e9ed'], .72, .20, .27, .26,
+    { padrao: PADRAO.saba }),
+};
+
+const COMPRIMENTOS = { longo: 3.4, curto: 2.0 };
+const PERFIL_LATERAL = [
+  [-1, 0], [-.985, .35], [-.94, .62], [-.85, .85], [-.73, .960],
+  [-.50, .986], [-.25, .997], [0, 1], [.25, .997], [.50, .986], [.73, .960],
+  [.85, .85], [.94, .62], [.985, .35], [1, 0],
+];
+const SECAO = PERFIL_LATERAL.concat(
+  PERFIL_LATERAL.slice(1, -1).reverse().map(([altura, flanco]) => [altura, -flanco]),
+);
+const ANEIS_DA_PONTA = [.0015, .0045, .009, .016, .026, .036];
+const ANEIS = [
+  ...ANEIS_DA_PONTA,
+  ...Array.from({ length: 63 }, (_, i) => .05 + .90 * i / 62),
+  ...ANEIS_DA_PONTA.map(t => 1 - t).reverse(),
+];
+const VOLTA = Math.PI * 2;
+const MEIA_VOLTA_MS = 470;
+const limitar = (valor, min, max) => Math.max(min, Math.min(max, valor));
+const interpolar = (a, b, f) => a + (b - a) * f;
+const suavizar = f => f * f * (3 - 2 * f);
+
+function componenteSRGB(hex, offset) {
+  return parseInt(hex.slice(offset, offset + 2), 16) / 255;
+}
+
+function corLinearDaReceita(hex) {
+  return [0, 2, 4].map(offset => {
+    const valor = componenteSRGB(hex, offset);
+    return valor <= .04045 ? valor / 12.92 : ((valor + .055) / 1.055) ** 2.4;
+  });
+}
+
+function corLinear(THREE, hex) {
+  return new THREE.Vector3(...corLinearDaReceita(hex));
+}
+
+function corDaTinta(pintura) {
+  if (pintura.tinta) return pintura.tinta;
+  // Usa o gradiente no flanco como referência de contraste (s=0).
+  // As faixas claras da Candy mantêm a mesma escolha de tinta nesse ponto.
+  const f = suavizar(.12 / .47);
+  const cor0 = corLinearDaReceita(pintura.cores[2]);
+  const cor1 = corLinearDaReceita(pintura.cores[1]);
+  const canais = cor0.map((valor, i) => {
+    const linear = interpolar(valor, cor1[i], f);
+    return linear <= .0031308 ? 12.92 * linear : 1.055 * linear ** (1 / 2.4) - .055;
+  });
+  const luminancia = canais[0] * .2126 + canais[1] * .7152 + canais[2] * .0722;
+  return luminancia > .55 ? '161a21' : 'ffffff';
+}
+
+function amostrar(v, t) {
+  const i = t * (v.length - 1);
+  const k = Math.min(Math.floor(i), v.length - 2);
+  return interpolar(v[k], v[k + 1], i - k);
+}
+
+function criarCorpo(THREE, perfil, comprimento) {
+  function medidas(t) {
+    const dorso = amostrar(perfil.top, t);
+    const ventre = amostrar(perfil.bot, t);
+    const altura = (dorso - ventre) * comprimento;
+    const centro = (dorso + ventre) * .5 * comprimento;
+    // Fecha as pontas dentro das curvas medidas. Preserva as alturas do
+    // arquivo ao longo do corpo e o raio de espessura de 15% da altura.
+    const borda = Math.min(1, t / .036, (1 - t) / .029);
+    const ponta = Math.sqrt(1 - (1 - borda) ** 2);
+    const ombroCabeca = suavizar(limitar((t - .79) / .18, 0, 1));
+    return { centro, meiaAltura: altura * .5 * ponta,
+      meiaEspessura: altura * .15 * ponta * (1 - .14 * ombroCabeca) };
+  }
+
+  const vertices = [];
+  const coordenadas = [];
+  const indices = [];
+  const lados = SECAO.length;
+  function vertice(t, altura, flanco, dimensoes) {
+    const y = altura * dimensoes.meiaAltura;
+    vertices.push((t - .5) * comprimento, dimensoes.centro + y, flanco * dimensoes.meiaEspessura);
+    coordenadas.push(t, altura, flanco, y);
+  }
+
+  vertice(0, 0, 0, medidas(0));
+  for (const t of ANEIS) {
+    const dimensoes = medidas(t);
+    for (const [altura, flanco] of SECAO) vertice(t, altura, flanco, dimensoes);
+  }
+  const pontaCabeca = vertices.length / 3;
+  vertice(1, 0, 0, medidas(1));
+
+  const ultimoAnel = 1 + (ANEIS.length - 1) * lados;
+  for (let j = 0; j < lados; j++) {
+    const proximo = (j + 1) % lados;
+    indices.push(0, 1 + j, 1 + proximo);
+    for (let i = 0; i < ANEIS.length - 1; i++) {
+      const a = 1 + i * lados;
+      const b = a + lados;
+      indices.push(a + j, b + j, a + proximo, b + j, b + proximo, a + proximo);
+    }
+    indices.push(ultimoAnel + j, pontaCabeca, ultimoAnel + proximo);
+  }
+
+  const geometria = new THREE.BufferGeometry();
+  geometria.setAttribute('position', new THREE.Float32BufferAttribute(vertices, 3));
+  geometria.setAttribute('paintCoord', new THREE.Float32BufferAttribute(coordenadas, 4));
+  geometria.setIndex(indices);
+  geometria.computeVertexNormals();
+  return { geometria, medidas };
+}
+
+function criarArgola(THREE, raio, arame) {
+  const geometria = new THREE.TorusGeometry(raio, arame, 8, 28);
+  const coordenadas = new Float32Array(geometria.attributes.position.count * 4);
+  for (let i = 0; i < coordenadas.length; i += 4) coordenadas[i] = -2;
+  geometria.setAttribute('paintCoord', new THREE.BufferAttribute(coordenadas, 4));
+  return geometria;
+}
+
+function mascaraDoTexto(THREE) {
+  const tela = document.createElement('canvas');
+  tela.width = 384;
+  tela.height = 96;
+  const ctx = tela.getContext('2d');
+  ctx.font = '900 68px Verdana, Arial, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillStyle = '#fff';
+  // Mantém a mesma ancoragem ao reduzir a inscrição nos dois eixos.
+  ctx.translate(192, 49);
+  ctx.scale(.75, .75);
+  ctx.fillText('Jigpedia 26g', 0, 0, 372);
+  const textura = new THREE.CanvasTexture(tela);
+  textura.anisotropy = 2;
+  return textura;
+}
+
+const VERTICE = /* glsl */ `
+attribute vec4 paintCoord; // comprimento, altura normalizada, lado, altura local
+varying vec4 vPaint;
+varying vec3 vNormalMundo;
+varying vec3 vPosicaoMundo;
+void main() {
+  vec4 posicao = modelMatrix * vec4(position, 1.0);
+  vPaint = paintCoord;
+  vNormalMundo = mat3(modelMatrix) * normal;
+  vPosicaoMundo = posicao.xyz;
+  gl_Position = projectionMatrix * viewMatrix * posicao;
+}
+`;
+
+const FRAGMENTO = /* glsl */ `
+uniform vec3 pigmentos[4];
+uniform vec4 acabamento;
+uniform float reflexoMetalico;
+uniform vec3 tinta;
+uniform vec3 olho; // posição x no corpo, desvio vertical e raio
+uniform float comprimento;
+uniform float exposicao;
+uniform int padrao;
+uniform int modoLuz; // 0 estúdio, 1 glow, 2 UV
+uniform sampler2D etiqueta;
+varying vec4 vPaint;
+varying vec3 vNormalMundo;
+varying vec3 vPosicaoMundo;
+
+float faixa(float x, float meio, float raio, float borda) {
+  return 1.0 - smoothstep(raio, raio + borda, abs(x - meio));
+}
+
+float aleatorio(vec2 p) {
+  vec3 q = fract(vec3(p.xyx) * vec3(.1031, .1030, .0973));
+  q += dot(q, q.yzx + 33.33);
+  return fract((q.x + q.y) * q.z);
+}
+
+vec3 espectro(float fase) {
+  return .49 + .45 * cos(6.2831853 * (fase + vec3(0.0, .66667, .33333)));
+}
+
+vec3 estudio(vec3 r, float rugosidade) {
+  float desfoque = .032 + .34 * rugosidade;
+  float frente = smoothstep(.15, .64, abs(r.z));
+  float teto = faixa(r.y, .32, .020, desfoque) * faixa(r.x, -.13, .70, .16);
+  float regua = faixa(r.y, -.32, .016, desfoque) * faixa(r.x, .03, .76, .17);
+  float painel = faixa(r.y, .085, .085, .12 + desfoque) * faixa(r.x, -.29, .31, .26);
+  float painelFrio = faixa(r.y, .06, .22, .15) * faixa(r.x, .49, .19, .35);
+  float contornoA = faixa(r.x, -.88, .032, .065 + desfoque) * faixa(r.y, .10, .52, .19);
+  float contornoB = faixa(r.x, .88, .032, .065 + desfoque) * faixa(r.y, .10, .52, .19);
+  return vec3(.10, .125, .16) + frente * (
+    teto * vec3(1.35, 1.29, 1.20) + regua * vec3(.73, .83, .92) +
+    painel * vec3(.78, .73, .64) + painelFrio * vec3(.48, .56, .67)) +
+    contornoA * vec3(.66, .81, 1.03) + contornoB * vec3(.76, .88, 1.05);
+}
+
+vec3 verniz(vec3 pigmento, vec3 reflexo, float metal, float incidencia, float po, float rugosidade) {
+  // Preserva a cor do pigmento nas altas luzes e mantém as faixas neutras
+  // do verniz visíveis no dourado e em tintas saturadas.
+  vec3 difuso = pigmento * (.60 + .42 * incidencia);
+  vec3 refletido = pigmento * (.39 + reflexo * (1.02 + po));
+  float intensidade = max(max(reflexo.r, reflexo.g), reflexo.b);
+  float lustre = smoothstep(.58, 1.52, intensidade) * (.25 - rugosidade * .27);
+  return mix(difuso, refletido, metal) + lustre * mix(vec3(.77, .86, 1.0), pigmento, .35);
+}
+
+vec3 acabamentoClaro(vec3 cor) {
+  // Compressão suave só nas altas luzes, com escala comum para RGB.
+  float pico = max(max(cor.r, cor.g), cor.b);
+  float excesso = max(pico - .63, 0.0);
+  return pico <= .63 ? cor : cor * ((.63 + excesso / (1.0 + 2.0 * excesso)) / pico);
+}
+
+void main() {
+  vec3 n = normalize(vNormalMundo);
+  vec3 v = normalize(cameraPosition - vPosicaoMundo);
+  float incidencia = .33 + .67 * max(0.0, dot(n, normalize(vec3(.12, .78, .57) * vec3(1.0, 1.0, sign(n.z)))));
+  vec3 r = reflect(-v, n);
+
+  if (vPaint.x < -1.0) {
+    vec3 aco = mix(vec3(.17, .21, .25), estudio(r, .095) * vec3(.74, .81, .88), .76);
+    float luz = modoLuz == 0 ? 1.0 : .20;
+    gl_FragColor = vec4(acabamentoClaro(aco * luz), 1.0);
+  } else {
+    float t = vPaint.x;
+    float s = vPaint.y;
+    float face = smoothstep(.65, .97, abs(vPaint.z));
+    float listras = 0.0;
+    float mascararFoil = 1.0;
+    float metal = acabamento.x;
+    float rugosidade = acabamento.y;
+    vec3 c = mix(pigmentos[3], pigmentos[2], smoothstep(-.96, -.12, s));
+    c = mix(c, pigmentos[1], smoothstep(-.12, .35, s));
+    c = mix(c, pigmentos[0], smoothstep(.35, .94, s));
+
+    if (padrao == 1) {
+      c = mix(c, vec3(.10, .24, .32), .43 * faixa(s, .11, .008, .025));
+      float celula = floor(t * 16.0);
+      float a = aleatorio(vec2(celula, 8.0));
+      float b = aleatorio(vec2(celula, 6.0));
+      vec2 p = vec2((fract(t * 16.0) - .49 + .20 * (a - .5)) * 1.2,
+                    (s - .15 - .14 * b) * (2.5 + b));
+      float mancha = (1.0 - smoothstep(.095 + .10 * a, .143 + .12 * a, length(p) + p.x * p.y))
+        * smoothstep(.42, .44, t) * (1.0 - smoothstep(.81, .84, t));
+      c = mix(c, vec3(.008, .014, .020), mancha);
+      mascararFoil = 1.0 - mancha;
+    } else if (padrao == 2) {
+      listras = smoothstep(.12, .27, sin(45.0 * t + .80 * s + .27 * s * s + .20));
+      vec3 faixaEscura = mix(vec3(.073, .082, .091), vec3(.17, .20, .21), smoothstep(.45, .98, s));
+      c = mix(c, faixaEscura, listras);
+      metal = mix(.04, metal, listras);
+      mascararFoil = listras;
+      rugosidade = mix(.34, rugosidade, listras);
+    } else if (padrao == 3) {
+      float limite = -.07 + .068 * sin(t * 22.0) + .029 * sin(t * 60.0);
+      vec3 meio = mix(pigmentos[2], pigmentos[1], smoothstep(.28, .77, s));
+      meio = mix(meio, pigmentos[0], smoothstep(.72, .98, s));
+      c = mix(pigmentos[3] * (1.0 + .13 * (limite - s)), meio, smoothstep(limite - .021, limite + .025, s));
+    } else if (padrao == 4) {
+      float posicao = t * 6.0 + .23 * s + .09;
+      vec3 faixas = vec3(.80, .14, .37) * faixa(mod(posicao + 1.5, 3.0), 1.5, .17, .57);
+      faixas += vec3(.06, .56, .81) * faixa(mod(posicao + .5, 3.0), 1.5, .17, .57);
+      faixas += vec3(.84, .65, .12) * faixa(mod(posicao - .5, 3.0), 1.5, .17, .57);
+      c = mix(faixas + vec3(.10), c, smoothstep(.40, .93, abs(s)) * .69 + .17);
+    } else if (padrao == 5) {
+      c = mix(c, vec3(.043, .145, .29), .52 * faixa(s, .22, .021, .047));
+    } else if (padrao == 6) {
+      c = mix(c, vec3(.78, .48, .055), .76 * faixa(s, .09 + .038 * sin(t * 6.0), .018, .037));
+    } else if (padrao == 7) {
+      // Kibinago: linha azul fina sobre o flanco prateado.
+      float ondulacao = .016 * sin(t * 10.0) + .010 * sin(t * 23.0);
+      float continuidade = .70 + .30 * faixa(t, .49, .34, .14);
+      float ombro = faixa(s, .41 + ondulacao, .075, .13);
+      float azul = faixa(s, .13 + ondulacao, .039, .047) * continuidade;
+      float dourado = faixa(s, .23 + ondulacao, .012, .019) * continuidade;
+      c = mix(c, vec3(.026, .090, .168), ombro * .48);
+      c = mix(c, vec3(.018, .23, .50), azul * .94);
+      c = mix(c, vec3(.60, .43, .12), dourado * .81);
+    } else if (padrao == 8) {
+      float limite = t + .030 * s + .008 * sin(s * 4.0);
+      float cabeca = smoothstep(.705, .855, limite);
+      vec3 vermelho = mix(vec3(.61, .020, .032), vec3(.32, .010, .018), smoothstep(.1, 1.0, s));
+      c = mix(c, vermelho, cabeca);
+      metal = mix(metal, .25, cabeca);
+      mascararFoil = 1.0 - smoothstep(.70, .83, limite);
+    } else if (padrao == 9) {
+      // Barras de cavala com espaçamento e comprimento irregulares.
+      float ondas = t * 13.7 + .34 * sin(t * 18.0) + .11 * sin(t * 56.0);
+      ondas += .35 * sin(s * 7.2 + .85 * sin(t * 13.0)) + .24 * s;
+      float terminos = .255 + .12 * sin(t * 41.0) + .06 * sin(t * 85.0);
+      float largura = .20 + .05 * sin(t * 29.0);
+      float borda = clamp(fwidth(ondas), .025, .16);
+      float barras = (1.0 - smoothstep(largura, largura + borda, abs(fract(ondas) - .5)))
+        * smoothstep(terminos, terminos + .11, s)
+        * smoothstep(.02, .11, t) * (1.0 - smoothstep(.88, .98, t));
+      c = mix(c, vec3(.005, .023, .040), barras * .92);
+      mascararFoil = 1.0 - barras * .86;
+    }
+
+    vec3 bsdf = estudio(r, rugosidade);
+    float brilhoPo = 0.0;
+    if (acabamento.w > 0.0 && modoLuz == 0) {
+      vec2 grao = vec2(t * comprimento * 218.0, s * 74.0);
+      float cobertura = 1.0 - smoothstep(.65, 1.8, max(fwidth(grao.x), fwidth(grao.y)));
+      float amostra = aleatorio(floor(grao));
+      brilhoPo = cobertura * acabamento.w * (smoothstep(.81, .99, amostra) * .47 - .042);
+    }
+    vec3 cor = verniz(c, bsdf, metal, incidencia, brilhoPo, rugosidade);
+
+    if (reflexoMetalico > 0.0 && modoLuz == 0) {
+      // As duas fitas de estúdio deslizam sobre o metal conforme o ângulo.
+      // Entre elas, um recorte escuro separa o reflexo do pigmento de base.
+      float encontro = r.y + .24 * r.x + .20 * (t - .5);
+      float principal = faixa(encontro, -.205, .024, .067);
+      float secundaria = faixa(encontro, .26, .030, .083);
+      float recorte = faixa(encontro, .10, .049, .065);
+      float reflexoFaixa = principal * .84 + secundaria * .66;
+      vec3 brilho = mix(c, vec3(.96, .98, 1.0), .30);
+      cor = cor * (1.0 - .47 * recorte) + brilho * reflexoFaixa * reflexoMetalico;
+
+      // Pontos de luz largos o bastante para aparecer no celular.
+      vec2 grao = vec2(t * 127.0, s * 37.0);
+      float contraste = 1.0 - smoothstep(.68, 1.5, max(fwidth(grao.x), fwidth(grao.y)));
+      float sorte = aleatorio(floor(grao));
+      float pontos = smoothstep(.90, .99, sorte) * contraste;
+      cor += brilho * pontos * (.07 + reflexoFaixa * .31) * reflexoMetalico;
+    }
+
+    if (acabamento.z > 0.0 && modoLuz == 0) {
+      // Película lisa. A direção refletida desloca o espectro de uma trama
+      // óptica fina; a trama não muda o normal, a espessura nem o contorno.
+      float forca = pow(acabamento.z, 1.72) * mascararFoil * (.40 + .60 * face);
+      float altura = s * 4.5;
+      float trilha = t * 32.0 + s * 1.8 + .39 * sin(altura * 2.7 + t * 11.0);
+      float detalhe = 1.0 - smoothstep(.54, 1.3, max(fwidth(trilha), fwidth(altura)));
+      vec2 celula = vec2(floor(trilha), floor(altura));
+      float deslocamento = aleatorio(celula);
+      float angulo = .75 * r.x + .53 * r.y;
+      float fase = angulo + .48 * t + .11 * s;
+      float abertura = .48 + .52 * cos(6.28318 * (angulo * .71 + .13 * deslocamento + t * .73));
+      vec3 difracao = espectro(fase + detalhe * (.21 * deslocamento + .22 * fract(trilha)));
+      float luzFoil = smoothstep(.28, 1.04, max(bsdf.r, max(bsdf.g, bsdf.b)));
+      float holo = smoothstep(.71, .98, acabamento.z);
+      float leitura = forca * mix(.32 + .68 * luzFoil, .58 + .42 * luzFoil, holo)
+        * mix(.44 + .56 * abertura, .64 + .36 * abertura, holo);
+      // Os pigmentos do dourado e do prateado continuam visíveis sob a película.
+      // No Holo, a saturação e a intensidade ficam inteiramente com a película.
+      leitura *= 1.0 + reflexoMetalico * .36;
+      vec3 pelicula = cor * (.58 + .86 * difracao) + difracao * mix(.30, .52, holo);
+      cor = mix(cor, pelicula, clamp(leitura * (1.0 + .46 * holo), 0.0, .94));
+    }
+
+    // A versão espelhada mantém um recorte escuro entre os painéis.
+    float espelho = (1.0 - smoothstep(.038, .085, rugosidade)) * metal;
+    float recorte = faixa(r.y, .085 - r.x * .13, .060, .033) * (.48 + .52 * smoothstep(-.93, .18, r.x));
+    cor *= 1.0 - .70 * espelho * recorte;
+    if (tinta.r > .90) cor *= mix(.58, 1.0, smoothstep(.10, .67, t));
+
+    if (modoLuz == 0 && padrao == 10) {
+      // Fosforescência perceptível à luz normal, com reforço no ventre.
+      float fosforoVisivel = 1.0 - smoothstep(-.62, .62, s);
+      cor += mix(vec3(.018, .056, .023), vec3(.090, .215, .065), fosforoVisivel);
+    }
+    if (modoLuz == 1) {
+      float fosforo = padrao == 2 ? (1.0 - listras) * .85 : mix(.25, .92, 1.0 - smoothstep(-.62, .38, s));
+      cor = cor * .056 + vec3(.13, .82, .29) * fosforo;
+    } else if (modoLuz == 2) {
+      float fluorescencia = .43 + .36 * smoothstep(.36, .95, abs(s))
+        + .12 * sin(t * 6.0 + s * 3.0);
+      cor = cor * vec3(.14, .06, .23) + vec3(.38, .16, .83) * fluorescencia;
+    }
+
+    if (face > .04 && t > .10 && t < .38) {
+      float x = (t - .10) / .28;
+      float y = vPaint.w / (.069 * comprimento) + .72;
+      if (y > 0.0 && y < 1.0) {
+        float alfa = texture2D(etiqueta, vec2(vPaint.z > 0.0 ? x : 1.0 - x, y)).a;
+        float brilhoDaTinta = tinta.r > .90 ? .96 : .64 + .23 * incidencia;
+        vec3 corTinta = tinta * brilhoDaTinta;
+        if (modoLuz != 0) corTinta *= .42;
+        cor = mix(cor, corTinta, alfa * face);
+      }
+    }
+
+    vec2 e = vec2((t - olho.x) * comprimento, vPaint.w - olho.y) / olho.z;
+    float distancia = length(e);
+    if (distancia < 1.05 && face > .05) {
+      float borda = max(.017, fwidth(distancia));
+      float mascara = (1.0 - smoothstep(1.0 - borda, 1.0 + borda, distancia)) * face;
+      float ponto = 1.0 - smoothstep(.23, .27, length(e - vec2(-.30, .24)));
+      float pontoMenor = 1.0 - smoothstep(.067, .10, length(e - vec2(.32, -.30)));
+      vec3 preto = mix(vec3(.005, .006, .010), vec3(.023, .030, .041), smoothstep(.68, 1.0, distancia));
+      vec3 pupila = mix(preto, vec3(.89, .92, .97), max(ponto, pontoMenor * .38));
+      // Lente convexa de verniz sobre a íris, calculada só dentro do olho.
+      vec3 lente = normalize(n + vec3(e.x * .26, e.y * .26, 0.0));
+      vec3 brilho = estudio(reflect(-v, lente), .055);
+      pupila += brilho * .039 * faixa(distancia, .68, .14, .15);
+      if (modoLuz != 0) pupila *= .41;
+      cor = mix(cor, pupila, mascara);
+    }
+
+    gl_FragColor = vec4(acabamentoClaro(cor * exposicao), 1.0);
+  }
+  #include <encodings_fragment>
+}
+`;
+
+function criarAura(THREE) {
+  const material = new THREE.ShaderMaterial({
+    uniforms: { cor: { value: new THREE.Vector3() }, forca: { value: 0 } },
+    transparent: true,
+    depthWrite: false,
+    vertexShader: /* glsl */ `
+      varying vec2 ponto;
+      void main() {
+        ponto = uv * 2.0 - 1.0;
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+      }
+    `,
+    fragmentShader: /* glsl */ `
+      varying vec2 ponto;
+      uniform vec3 cor;
+      uniform float forca;
+      void main() {
+        float raio = length(vec2(ponto.x * .94, ponto.y));
+        float luz = (1.0 - smoothstep(0.04, 1.0, raio)) * forca;
+        gl_FragColor = vec4(cor, luz * luz);
+        #include <encodings_fragment>
+      }
+    `,
+  });
+  return new THREE.Mesh(new THREE.PlaneGeometry(1, 1), material);
+}
 
 export function montarJig(THREE, palco, { reduz = false } = {}) {
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-  renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
-  renderer.outputEncoding = THREE.sRGBEncoding; renderer.toneMapping = THREE.LinearToneMapping; renderer.toneMappingExposure = .92;
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  renderer.setSize(1, 1, false);
+  renderer.domElement.setAttribute('aria-hidden', 'true');
+  renderer.domElement.style.touchAction = 'pan-y';
   palco.prepend(renderer.domElement);
-  const cena = new THREE.Scene(), cam = new THREE.PerspectiveCamera(22, 2, .1, 100);
 
-  // estúdio: fundo escuro, faixas longas (riscos no metal), luz quente na frente e fria atrás
-  const est = new THREE.Scene();
-  const fundo = new THREE.Mesh(new THREE.SphereGeometry(20, 32, 16), new THREE.MeshBasicMaterial({ side: THREE.BackSide, vertexColors: true }));
-  { const g = fundo.geometry, p = g.attributes.position, c = []; for (let i = 0; i < p.count; i++) { const y = p.getY(i) / 20, k = .07 + .3 * Math.max(0, y); c.push(k * .8, k * .88, k); } g.setAttribute('color', new THREE.Float32BufferAttribute(c, 3)); }
-  est.add(fundo);
-  [[0, 8, 2, 22, 1.2, 1.6], [0, 6.5, 5, 22, .6, 1.2], [-11, 1, 4, 1, 14, 1.3, 0xdbe9ff], [11, 1, -2, 1, 14, 1.2, 0xdbe9ff], [6, 4, 9, 7, 5, 1.1, 0xfff1dc], [-3, 4, -10, 18, 2, 1, 0xa9d4ff], [0, -9, 2, 16, 2, .3], [0, .5, 12, 16, 6, .5], [0, -2, -12, 18, 5, .3, 0xcfe3ff]]
-    .forEach(([x, y, z, w, h, k, cor]) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(cor || 0xffffff).multiplyScalar(k * 3), side: THREE.DoubleSide })); m.position.set(x, y, z); m.lookAt(0, 0, 0); est.add(m); });
-  const pmrem = new THREE.PMREMGenerator(renderer); cena.environment = pmrem.fromScene(est, .02).texture; pmrem.dispose();
-  const hemi = new THREE.HemisphereLight(0xdfe8ff, 0x1a2f57, .22); cena.add(hemi);
-  const luz = (cor, x, y, z) => { const l = new THREE.DirectionalLight(cor, 1); l.position.set(x, y, z); cena.add(l); return l; };
-  const k1 = luz(0xfff2e0, 3, 5, 6), k2 = luz(0xcfe3ff, -4, 3, -6), k3 = luz(0x9fd0ff, 5, 2, -6), k4 = luz(0xdfe8ff, -5, 1, 4);
-  const BASE = { hemi: .22, k1: 3, k2: 2.2, k3: 1.6, k4: .7 };
+  const cena = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(22, 2, .1, 100);
+  const movimento = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const uniforms = {
+    pigmentos: { value: [] },
+    acabamento: { value: new THREE.Vector4() },
+    reflexoMetalico: { value: 0 },
+    tinta: { value: new THREE.Vector3() },
+    olho: { value: new THREE.Vector3() },
+    comprimento: { value: COMPRIMENTOS.longo },
+    exposicao: { value: 1 },
+    padrao: { value: 0 },
+    modoLuz: { value: 0 },
+    etiqueta: { value: mascaraDoTexto(THREE) },
+  };
+  const material = new THREE.ShaderMaterial({
+    uniforms, vertexShader: VERTICE, fragmentShader: FRAGMENTO, toneMapped: false,
+    extensions: { derivatives: true },
+  });
+  const argolaCabeca = criarArgola(THREE, .085, .019);
+  const argolaCauda = criarArgola(THREE, .075, .016);
+  const modelos = Object.create(null);
+  const aura = criarAura(THREE);
+  const noite = new THREE.Color(0x080e19);
+  const ultravioleta = new THREE.Color(0x1d1441);
+  aura.position.z = -.49;
+  cena.add(aura);
 
-  // geometria a partir do perfil medido (0 = cauda, 1 = cabeça)
-  const amostra = (arr, u) => { const x = u * (arr.length - 1), i = Math.min(arr.length - 2, Math.floor(x)), f = x - i; return arr[i] * (1 - f) + arr[i + 1] * f; };
-  const suav = (arr, r) => arr.map((_, i) => { let s = 0, n = 0; for (let k = -r; k <= r; k++) { s += arr[Math.max(0, Math.min(arr.length - 1, i + k))]; n++; } return s / n; });
-  function geoMolde(p, comp) {
-    const top = suav(p.top, 2), bot = suav(p.bot, 2), N = 200, M = 112, pos = [], uv = [], idx = [];
-    for (let i = 0; i <= N; i++) {
-      const t = i / N, pt = amostra(top, t), pb = amostra(bot, t), e1 = .045, e2 = .035;
-      const ponta = t < e1 ? Math.sqrt(Math.max(0, 1 - (1 - t / e1) ** 2)) * .82 + .18 : (t > 1 - e2 ? Math.sqrt(Math.max(0, 1 - (1 - (1 - t) / e2) ** 2)) * .82 + .18 : 1);
-      const c = (pt + pb) / 2, hh = (pt - pb) / 2 * ponta, hw = (pt - pb) * .15 * ponta;
-      for (let j = 0; j <= M; j++) { const ph = j / M * Math.PI * 2, cy = -Math.cos(ph), sz = Math.sin(ph); pos.push((t - .5) * comp, (c + hh * Math.sign(cy) * Math.abs(cy) ** .85) * comp, hw * Math.sign(sz) * Math.abs(sz) ** .45 * comp); uv.push(j / M, t); }
+  function modelo(nome) {
+    if (modelos[nome]) return modelos[nome];
+    const comprimento = COMPRIMENTOS[nome];
+    const { geometria, medidas } = criarCorpo(THREE, PERFIS[nome], comprimento);
+    const grupo = new THREE.Group();
+    const cabeca = new THREE.Mesh(argolaCabeca, material);
+    const cauda = new THREE.Mesh(argolaCauda, material);
+    cabeca.position.set(comprimento / 2 + .062, medidas(1).centro, 0);
+    cauda.position.set(-comprimento / 2 - .055, medidas(0).centro, 0);
+    grupo.add(new THREE.Mesh(geometria, material), cabeca, cauda);
+    const localDoOlho = medidas(.86);
+    const olho = new THREE.Vector3(.86, localDoOlho.meiaAltura * .12, localDoOlho.meiaAltura * .49);
+    modelos[nome] = { grupo, comprimento, olho };
+    return modelos[nome];
+  }
+
+  const paletas = new Map(Object.entries(PINTURAS).map(([slug, p]) => [slug, {
+    cores: p.cores.map(c => corLinear(THREE, c)),
+    tinta: corLinear(THREE, corDaTinta(p)),
+    acabamento: new THREE.Vector4(p.metal, p.rugosidade, p.pelicula, p.po),
+    aura: p.aura ? corLinear(THREE, p.aura) : null,
+  }]));
+
+  let corAtual = 'glow';
+  let corPedida = corAtual;
+  let formaAtual = 'longo';
+  let formaPedida = formaAtual;
+  let ativo = modelo(formaAtual);
+  let escurecer = corPedida === 'glow';
+  let luzApagadaAtual = escurecer;
+  let angulo = -.26;
+  let transicao = null;
+  let telaVisivel = !('IntersectionObserver' in window);
+  let temArea = false;
+  let quadro = null;
+  let anterior;
+  let arrasto = null;
+  let contextoDisponivel = true;
+  let rotacaoAutomatica = true;
+
+  const semMovimento = () => reduz || movimento.matches;
+  const precisaTrocar = () => corAtual !== corPedida || formaAtual !== formaPedida;
+  const podeRenderizar = () => telaVisivel && temArea && !document.hidden && contextoDisponivel;
+  cena.add(ativo.grupo);
+  uniforms.olho.value.copy(ativo.olho);
+  aplicarPintura();
+
+  function aplicarPintura() {
+    const pintura = PINTURAS[corAtual];
+    const paleta = paletas.get(corAtual);
+    uniforms.pigmentos.value = paleta.cores;
+    uniforms.tinta.value.copy(paleta.tinta);
+    uniforms.acabamento.value.copy(paleta.acabamento);
+    uniforms.reflexoMetalico.value = pintura.reflexoMetalico ?? 0;
+    uniforms.exposicao.value = pintura.exposicao ?? 1;
+    uniforms.padrao.value = pintura.padrao ?? PADRAO.liso;
+    if (paleta.aura) aura.material.uniforms.cor.value.copy(paleta.aura);
+  }
+
+  function aplicarPedida() {
+    if (corAtual !== corPedida) {
+      corAtual = corPedida;
+      luzApagadaAtual = escurecer;
+      aplicarPintura();
     }
-    for (let i = 0; i < N; i++) for (let j = 0; j < M; j++) { const a = i * (M + 1) + j, b = a + M + 1; idx.push(a, b, a + 1, b, b + 1, a + 1); }
-    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals();
-    const info = t => { const pt = amostra(top, t), pb = amostra(bot, t); return { c: (pt + pb) / 2 * comp, hh: (pt - pb) / 2 * comp, hw: (pt - pb) * .15 * comp }; };
-    return { g, info, comp };
+    if (formaAtual !== formaPedida) {
+      cena.remove(ativo.grupo);
+      formaAtual = formaPedida;
+      ativo = modelo(formaAtual);
+      uniforms.olho.value.copy(ativo.olho);
+      uniforms.comprimento.value = ativo.comprimento;
+      cena.add(ativo.grupo);
+    }
   }
 
-  // pintura em canvas (x = volta do corpo, y = comprimento)
-  const W = 1024, H = 512, canvas = () => { const c = document.createElement('canvas'); c.width = W; c.height = H; return c; };
-  const cor = canvas(), emi = canvas(), cx = cor.getContext('2d'), ex = emi.getContext('2d');
-  const tcor = new THREE.CanvasTexture(cor); tcor.encoding = THREE.sRGBEncoding; tcor.anisotropy = 8;
-  const temi = new THREE.CanvasTexture(emi); temi.encoding = THREE.sRGBEncoding;
-  const mat = new THREE.MeshPhysicalMaterial({ map: tcor, emissiveMap: temi, emissive: new THREE.Color(0xffffff), emissiveIntensity: 0, metalness: .8, roughness: .2, clearcoat: 1, clearcoatRoughness: .04, iridescence: .5, iridescenceIOR: 1.6, iridescenceThicknessRange: [180, 620], envMapIntensity: 1.4 });
-
-  // aura (glow, zebra e keimura com a luz acesa)
-  const aura = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.BackSide, uniforms: { cor: { value: new THREE.Color(0xb8ffc8) }, forca: { value: 0 } },
-    vertexShader: 'varying vec3 vN;varying vec3 vV;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);vN=normalize(normalMatrix*normal);vV=normalize(-mv.xyz);gl_Position=projectionMatrix*mv;}',
-    fragmentShader: 'uniform vec3 cor;uniform float forca;varying vec3 vN;varying vec3 vV;void main(){float f=pow(clamp(-dot(vN,vV),0.,1.),1.6)*.55;gl_FragColor=vec4(cor*f*forca,f*forca);}' });
-
-  // olho: preto com ponto branco grande voltado para a cauda
-  const oc = document.createElement('canvas'); oc.width = oc.height = 256;
-  { const o = oc.getContext('2d'), g = o.createRadialGradient(128, 128, 40, 128, 128, 128); g.addColorStop(0, '#08080b'); g.addColorStop(.8, '#0c0c10'); g.addColorStop(1, '#2b2d36'); o.fillStyle = g; o.beginPath(); o.arc(128, 128, 126, 0, 7); o.fill(); o.fillStyle = '#fff'; o.beginPath(); o.arc(88, 106, 36, 0, 7); o.fill(); o.fillStyle = 'rgba(255,255,255,.5)'; o.beginPath(); o.arc(168, 170, 12, 0, 7); o.fill(); }
-  const otex = new THREE.CanvasTexture(oc); otex.encoding = THREE.sRGBEncoding;
-  const omat = new THREE.MeshPhysicalMaterial({ map: otex, metalness: 0, roughness: .35, clearcoat: .6, envMapIntensity: .4, side: THREE.DoubleSide });
-  const lente = new THREE.MeshPhysicalMaterial({ color: 0xffffff, metalness: 0, roughness: 0, clearcoat: 1, transparent: true, opacity: .07, envMapIntensity: 1.6 });
-  const aco = new THREE.MeshStandardMaterial({ color: 0xdfe3ea, metalness: 1, roughness: .15 });
-
-  // texto "Jigpedia 26g" (sem borda), numa faixa que segue a lateral perto da cauda
-  const texTexto = {};
-  const texto = nome => { if (texTexto[nome]) return texTexto[nome]; const c = document.createElement('canvas'); c.width = 1024; c.height = 160; const o = c.getContext('2d'); o.font = '900 112px Meiryo, Verdana, "Noto Sans JP", sans-serif'; o.textAlign = 'center'; o.textBaseline = 'middle'; o.fillStyle = CORES_TEXTO[nome]; o.fillText('Jigpedia 26g', 512, 84); const tx = new THREE.CanvasTexture(c); tx.encoding = THREE.sRGBEncoding; tx.anisotropy = 8; return (texTexto[nome] = tx); };
-  const tmat = new THREE.MeshStandardMaterial({ map: texto('preto'), transparent: true, metalness: 0, roughness: .45, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, side: THREE.DoubleSide });
-  function etiqueta(info, comp, lado) {
-    const t0 = .1, t1 = .38, N = 40, pos = [], uv = [], idx = [];
-    for (let i = 0; i <= N; i++) { const tt = t0 + (t1 - t0) * i / N, io = info(tt), x = (tt - .5) * comp, alt = Math.min(io.hh * .62, (t1 - t0) * comp / 7.2); for (const v of [0, 1]) { pos.push(x, io.c - alt * .8 + alt * v, lado * (io.hw + .004)); uv.push(lado > 0 ? i / N : 1 - i / N, v); } }
-    for (let i = 0; i < N; i++) { const a = i * 2; idx.push(a, a + 2, a + 1, a + 1, a + 2, a + 3); }
-    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals();
-    return new THREE.Mesh(g, tmat);
+  function estadoDaLuz() {
+    const pintura = PINTURAS[corAtual];
+    const tipo = luzApagadaAtual ? pintura.luz : '';
+    uniforms.modoLuz.value = tipo === 'uv' ? 2 : tipo === 'glow' ? 1 : 0;
+    cena.background = tipo === 'uv' ? ultravioleta : tipo === 'glow' ? noite : null;
+    aura.visible = Boolean(pintura.aura && !tipo);
   }
 
-  // moldes: longo (proporção Yo-Zuri Blanka Special) e curto (proporção Major Craft Jigpara Short)
-  const COMP = { longo: 3.4, curto: 2.0 }, jigs = {};
-  for (const k of Object.keys(COMP)) {
-    const { g, info, comp } = geoMolde(PERFIS[k], COMP[k]), grp = new THREE.Group();
-    grp.add(new THREE.Mesh(g, mat));
-    const au = new THREE.Mesh(g, aura); au.scale.set(1.08, 1.7, 3.2); au.renderOrder = -1; grp.add(au);
-    grp.add(etiqueta(info, comp, 1), etiqueta(info, comp, -1));
-    const tO = .86, io = info(tO), r = Math.min(.17, io.hh * .5), x = (tO - .5) * comp, y = io.c + io.hh * .12;
-    for (const s of [1, -1]) { const o = new THREE.Mesh(new THREE.CircleGeometry(r, 64), omat); o.position.set(x, y, s * (io.hw + .003)); if (s < 0) { o.rotation.y = Math.PI; o.scale.x = -1; } const l = new THREE.Mesh(new THREE.SphereGeometry(r * 1.03, 40, 20, 0, Math.PI * 2, 0, Math.PI / 2), lente); l.scale.set(1, .45, 1); l.rotation.x = s > 0 ? Math.PI / 2 : -Math.PI / 2; l.position.copy(o.position); grp.add(o, l); }
-    const a1 = new THREE.Mesh(new THREE.TorusGeometry(.085, .02, 16, 48), aco); a1.position.set(comp / 2 + .07, info(1).c, 0);
-    const a2 = new THREE.Mesh(new THREE.TorusGeometry(.075, .018, 16, 48), aco); a2.position.set(-comp / 2 - .06, info(0).c, 0);
-    grp.add(a1, a2); grp.visible = k === 'longo'; cena.add(grp); jigs[k] = grp;
+  function agenda() {
+    if (quadro === null && podeRenderizar()) quadro = requestAnimationFrame(renderizar);
   }
 
-  let pal = PINTURAS.glow, slugAtual = 'glow', alvoE = 0, alvoL = 1, luzF = 1, uv = false;
-  function pintaAgora(slug) {
-    slugAtual = slug; pal = PINTURAS[slug] || PINTURAS.silver;
-    const a = cx.createImageData(W, H), b = ex.createImageData(W, H);
-    for (let py = 0; py < H; py++) { const t = 1 - py / H; for (let px = 0; px < W; px++) {
-      const s = -Math.cos(px / W * Math.PI * 2), n = noise(px, py); let c = pal.f(t, s, n);
-      if (pal.fl) { const g = 1 + (n - .5) * pal.fl; c = [c[0] * g, c[1] * g, c[2] * g]; }
-      const k = (py * W + px) * 4; a.data[k] = cl(c[0]) * 255; a.data[k + 1] = cl(c[1]) * 255; a.data[k + 2] = cl(c[2]) * 255; a.data[k + 3] = 255;
-      if (pal.glow) { const g = ((c[0] + c[1] + c[2]) / 3 > .6 ? 1 : 0) * (pal.gl ? pal.gl(t, s) : 1); b.data[k] = 150 * g; b.data[k + 1] = 255 * g; b.data[k + 2] = 170 * g; }
-      else if (pal.uv) { const g = .7 + .3 * Math.sin(t * 7 + s * 3); b.data[k] = 150 * g; b.data[k + 1] = 110 * g; b.data[k + 2] = 255 * g; }
-      b.data[k + 3] = 255; } }
-    cx.putImageData(a, 0, 0); ex.putImageData(b, 0, 0); tcor.needsUpdate = true; temi.needsUpdate = true;
-    if (pal.aura) aura.uniforms.cor.value.set(pal.aura);
-    tmat.map = texto(corTexto(slug, pal)); tmat.needsUpdate = true;
-    mat.metalness = pal.m; mat.roughness = pal.r; mat.iridescence = pal.ir; mat.clearcoatRoughness = pal.m > .5 ? .03 : .08;
-    if (!pal.glow && !pal.uv) escuro(false);
-  }
-  function escuro(on) {
-    alvoE = on ? (pal.uv ? .7 : 1.15) : 0; alvoL = on ? (pal.uv ? .22 : .07) : 1; uv = on && !!pal.uv;
-    hemi.color.set(uv ? 0x7a5cff : 0xdfe8ff); k1.color.set(uv ? 0x8f6bff : 0xfff2e0); k2.color.set(uv ? 0x6b4dff : 0xcfe3ff); k3.color.set(uv ? 0x6b4dff : 0x9fd0ff); k4.color.set(uv ? 0x7a5cff : 0xdfe8ff);
+  function pausar() {
+    if (quadro !== null) cancelAnimationFrame(quadro);
+    quadro = null;
+    anterior = undefined;
   }
 
-  function redim() { const r = palco.getBoundingClientRect(); if (!r.width) return; renderer.setSize(r.width, r.height, false); cam.aspect = r.width / r.height;
-    const meiaL = COMP.longo / 2 + .35, meiaA = .6, vf = cam.fov * Math.PI / 180, hf = 2 * Math.atan(Math.tan(vf / 2) * cam.aspect);
-    const d = Math.max(meiaL / Math.tan(hf / 2), meiaA / Math.tan(vf / 2)) + .6; cam.position.set(0, .15, d); cam.lookAt(0, 0, 0); cam.updateProjectionMatrix(); }
-  addEventListener('resize', redim); if (window.ResizeObserver) new ResizeObserver(redim).observe(palco); redim();
-
-  // giro só no eixo vertical; troca de cor ou molde com meia volta
-  let rot = -.45, giro = 0, pend = null, pendM = null, arr = false, lx = 0, vel = 0, auto = !reduz, visivel = true, ult = performance.now();
-  const el = renderer.domElement;
-  el.addEventListener('pointerdown', e => { arr = true; lx = e.clientX; el.setPointerCapture(e.pointerId); auto = false; });
-  el.addEventListener('pointermove', e => { if (!arr) return; const dx = e.clientX - lx; lx = e.clientX; rot += dx * .012; vel = dx * .012; });
-  el.addEventListener('pointerup', () => { arr = false; });
-  if (window.IntersectionObserver) new IntersectionObserver(es => { visivel = es[0].isIntersecting; if (visivel) { ult = performance.now(); requestAnimationFrame(quadro); } }).observe(palco);
-  function quadro(agora) {
-    if (!visivel) return; // pausa fora da tela
-    const dt = Math.min(.05, (agora - ult) / 1000); ult = agora;
-    if (giro > 0) { const antes = giro; giro = Math.max(0, giro - dt * 2.2); rot += dt * Math.PI * 3.5 * Math.sin(Math.PI * (1 - giro));
-      if (antes > .5 && giro <= .5) { if (pend) { pintaAgora(pend); pend = null; } if (pendM) { for (const k in jigs) jigs[k].visible = k === pendM; pendM = null; } } }
-    else if (!arr) { if (auto) rot += dt * .32; else { rot += vel; vel *= .92; } }
-    for (const k in jigs) jigs[k].rotation.set(.08, rot, -.03);
-    mat.emissiveIntensity += (alvoE - mat.emissiveIntensity) * Math.min(1, dt * 4);
-    const alvoA = pal.aura && alvoE === 0 ? .9 + .15 * Math.sin(agora / 700) : 0; aura.uniforms.forca.value += (alvoA - aura.uniforms.forca.value) * Math.min(1, dt * 3);
-    luzF += (alvoL - luzF) * Math.min(1, dt * 4);
-    hemi.intensity = BASE.hemi * luzF + (alvoL < 1 ? .02 : 0); k1.intensity = BASE.k1 * luzF; k2.intensity = BASE.k2 * luzF; k3.intensity = BASE.k3 * luzF; k4.intensity = BASE.k4 * luzF;
-    renderer.toneMappingExposure = .92 * (pal.ex || 1) * (.25 + .75 * luzF);
-    renderer.render(cena, cam); requestAnimationFrame(quadro);
+  function atualizar() {
+    if (semMovimento() || !podeRenderizar()) {
+      transicao = null;
+      aplicarPedida();
+    } else if (!transicao && precisaTrocar()) {
+      transicao = { base: angulo, tempo: 0 };
+    }
+    agenda();
   }
-  pintaAgora('glow'); requestAnimationFrame(quadro);
+
+  function renderizar(agora) {
+    quadro = null;
+    if (!podeRenderizar()) return;
+    const dt = anterior === undefined ? 0 : Math.min(50, agora - anterior);
+    anterior = agora;
+
+    if (transicao) {
+      const antiga = transicao.tempo;
+      transicao.tempo = Math.min(MEIA_VOLTA_MS, antiga + dt);
+      const progresso = transicao.tempo / MEIA_VOLTA_MS;
+      angulo = transicao.base + Math.PI * suavizar(progresso);
+      if (antiga < MEIA_VOLTA_MS / 2 && progresso >= .5) aplicarPedida();
+      if (progresso === 1) {
+        angulo %= VOLTA;
+        transicao = precisaTrocar() ? { base: angulo, tempo: 0 } : null;
+      }
+    } else if (!semMovimento() && rotacaoAutomatica && !arrasto) {
+      angulo = (angulo + dt * .00030) % VOLTA;
+    }
+
+    ativo.grupo.rotation.y = angulo;
+    estadoDaLuz();
+    if (aura.visible) {
+      aura.scale.set(ativo.comprimento * Math.max(.17, Math.abs(Math.cos(angulo))) + .52,
+        ativo.comprimento * .24 + .22, 1);
+      const forcaAura = corAtual === 'glow' ? .53 : .42;
+      aura.material.uniforms.forca.value = forcaAura + (semMovimento() ? 0 : .042 * Math.sin(agora / 730));
+    }
+    renderer.render(cena, camera);
+
+    if (!semMovimento() && (transicao || (rotacaoAutomatica && !arrasto) || aura.visible)) agenda();
+    else anterior = undefined;
+  }
+
+  function tamanho() {
+    const { width, height } = palco.getBoundingClientRect();
+    temArea = width > 0 && height > 0;
+    if (!temArea) {
+      pausar();
+      return;
+    }
+    // Limite de preenchimento para telas de alta densidade. A geometria é
+    // enquadrada pela largura, sempre com espaço para as duas argolas.
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.5, Math.sqrt(380000 / (width * height)));
+    renderer.setPixelRatio(dpr);
+    renderer.setSize(width, height, false);
+    camera.aspect = width / height;
+    const semiCampo = Math.tan(camera.fov * Math.PI / 360);
+    const distancia = Math.max(2.08 / (semiCampo * camera.aspect), .48 / semiCampo) + .25;
+    camera.position.set(0, distancia * .115, distancia);
+    camera.lookAt(0, 0, 0);
+    camera.updateProjectionMatrix();
+    agenda();
+  }
+
+  if ('ResizeObserver' in window) new ResizeObserver(tamanho).observe(palco);
+  else window.addEventListener('resize', tamanho);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entrada]) => {
+      telaVisivel = entrada.isIntersecting;
+      if (telaVisivel) agenda();
+      else pausar();
+    }).observe(palco);
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) pausar();
+    else agenda();
+  });
+  movimento.addEventListener?.('change', atualizar);
+
+  const canvas = renderer.domElement;
+  canvas.addEventListener('webglcontextlost', e => {
+    e.preventDefault();
+    contextoDisponivel = false;
+    pausar();
+  });
+  canvas.addEventListener('webglcontextrestored', () => {
+    contextoDisponivel = true;
+    agenda();
+  });
+  canvas.addEventListener('pointerdown', e => {
+    if (semMovimento() || arrasto || e.button !== 0) return;
+    arrasto = { id: e.pointerId, x: e.clientX };
+    rotacaoAutomatica = false;
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener('pointermove', e => {
+    if (!arrasto || e.pointerId !== arrasto.id || semMovimento()) return;
+    const delta = (e.clientX - arrasto.x) * .012;
+    arrasto.x = e.clientX;
+    if (transicao) transicao.base += delta;
+    angulo = (angulo + delta) % VOLTA;
+    agenda();
+  });
+  function soltar(e) {
+    if (arrasto?.id === e.pointerId) arrasto = null;
+  }
+  for (const evento of ['pointerup', 'pointercancel', 'lostpointercapture']) {
+    canvas.addEventListener(evento, soltar);
+  }
+  tamanho();
 
   return {
-    pinta: slug => { if (reduz) pintaAgora(slug); else { pend = slug; giro = 1; } },
-    molde: m => { if (reduz) { for (const k in jigs) jigs[k].visible = k === m; } else { pendM = m; giro = 1; } },
-    escuro,
-    temLuz: slug => { const p = PINTURAS[slug]; return p?.glow ? 'glow' : p?.uv ? 'uv' : ''; },
+    pinta(slug) {
+      const proxima = paletas.has(slug) ? slug : 'silver';
+      if (corPedida === proxima) return;
+      corPedida = proxima;
+      escurecer = proxima === 'glow';
+      if (corAtual === proxima) luzApagadaAtual = escurecer;
+      atualizar();
+    },
+    molde(nome) {
+      if (!Object.hasOwn(COMPRIMENTOS, nome) || formaPedida === nome) return;
+      formaPedida = nome;
+      atualizar();
+    },
+    escuro(on) {
+      escurecer = Boolean(on) && Boolean(PINTURAS[corPedida].luz);
+      if (corAtual === corPedida) luzApagadaAtual = escurecer;
+      agenda();
+    },
+    luzApagada() {
+      return escurecer;
+    },
+    temLuz(slug) {
+      return paletas.has(slug) ? PINTURAS[slug].luz ?? '' : '';
+    },
   };
 }

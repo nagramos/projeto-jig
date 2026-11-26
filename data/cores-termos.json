@@ -1,0 +1,394 @@
+{
+  "_sobre": "Dicionário de cores (/aprenda/cores/). Cada termo casa com as cores cujo nome japonês contém um dos 'sinonimos' e nenhum dos 'excluir'. 'nome' é o nome comum mostrado primeiro no card (revisado pelo dono em 26/11/2026). 'fotos' são 3 cores escolhidas pelo dono, no formato fabricante/modelo#código. 'pt' e 'en' são traduções do termo, sem indicação de uso.",
+  "termos": [
+    {
+      "slug": "glow",
+      "nome": "Glow",
+      "ja": "グロー",
+      "grupo": "efeito",
+      "sinonimos": [
+        "グロー",
+        "夜光",
+        "蓄光"
+      ],
+      "excluir": [],
+      "pt": "Pintura que acumula luz e brilha no escuro.",
+      "en": "Paint that stores light and glows in the dark.",
+      "fotos": [
+        "duo/drag-metal-cast#PXA1035",
+        "rise-japan/rise-jig-blade-hunger#RBH07",
+        "jackall/sabull-swim-metal#09"
+      ]
+    },
+    {
+      "slug": "keimura",
+      "nome": "Keimura",
+      "ja": "ケイムラ",
+      "grupo": "efeito",
+      "sinonimos": [
+        "ケイムラ"
+      ],
+      "excluir": [],
+      "pt": "Acabamento que reflete a luz ultravioleta (UV); não brilha no escuro.",
+      "en": "Finish that reflects ultraviolet (UV) light; it does not glow in the dark.",
+      "fotos": [
+        "crazy-ocean/ocean-flash-tg#10",
+        "daiwa/real-blade-tg#04",
+        "jackson/tachijig#KSV"
+      ]
+    },
+    {
+      "slug": "holo",
+      "nome": "Holo",
+      "ja": "ホロ",
+      "grupo": "efeito",
+      "sinonimos": [
+        "ホロ"
+      ],
+      "excluir": [],
+      "pt": "Acabamento holográfico, com reflexo de arco-íris.",
+      "en": "Holographic finish with a rainbow reflection.",
+      "fotos": [
+        "osp/alici#MJ06",
+        "arukazik/shoreglider-jr#03",
+        "jackall/tg-bambluz-jig-bump#05"
+      ]
+    },
+    {
+      "slug": "flash",
+      "nome": "Flash",
+      "ja": "フラッシュ",
+      "grupo": "efeito",
+      "sinonimos": [
+        "フラッシュ"
+      ],
+      "excluir": [],
+      "pt": "Acabamento de reflexo forte, que pisca com o movimento.",
+      "en": "Strongly reflective finish that flashes as the jig moves.",
+      "fotos": [
+        "shimano/soare-rise-shot-blade-24g-31g#017",
+        "jackson/metal-effect-long-cast#FLS",
+        "magbite/iwashi-jig-maki-special#14"
+      ]
+    },
+    {
+      "slug": "mirror",
+      "nome": "Mirror",
+      "ja": "ミラー",
+      "grupo": "efeito",
+      "sinonimos": [
+        "ミラー"
+      ],
+      "excluir": [
+        "ミラージュ"
+      ],
+      "pt": "Acabamento espelhado.",
+      "en": "Mirror finish.",
+      "fotos": [
+        "jackall/cian-metal-vib#03",
+        "shimano/ocea-stinger-butterfly-easy-pebble#012",
+        "daiwa/tg-bait-tachiuo#07"
+      ]
+    },
+    {
+      "slug": "akakin",
+      "nome": "Akakin",
+      "ja": "アカキン",
+      "grupo": "cor",
+      "sinonimos": [
+        "アカキン",
+        "赤金",
+        "レッドゴールド"
+      ],
+      "excluir": [],
+      "pt": "Vermelho e dourado: de 赤 (aka, vermelho) e 金 (kin, ouro).",
+      "en": "Red and gold: from 赤 (aka, red) and 金 (kin, gold).",
+      "fotos": [
+        "zero-nana-hook/dotera-maru#06",
+        "niko-design-office/mamesaya-jig#04",
+        "jackall/bigbacker-e-blade#06"
+      ]
+    },
+    {
+      "slug": "blue-pink",
+      "nome": "Blue pink",
+      "ja": "ブルピン",
+      "grupo": "cor",
+      "sinonimos": [
+        "ブルピン",
+        "ブルーピンク"
+      ],
+      "excluir": [],
+      "pt": "Azul e rosa (ブルピン é a forma curta de ブルーピンク).",
+      "en": "Blue and pink (ブルピン is short for ブルーピンク).",
+      "fotos": [
+        "halcyon-system/spinleaf#No.6",
+        "duo/drag-metal-tg-madai#PBA0520",
+        "jackson/gallop-assist-fall-edition#SBP"
+      ]
+    },
+    {
+      "slug": "chartreuse",
+      "nome": "Chartreuse",
+      "ja": "チャート",
+      "grupo": "cor",
+      "sinonimos": [
+        "チャート"
+      ],
+      "excluir": [],
+      "pt": "Chartreuse, o verde-limão (チャート é a forma curta).",
+      "en": "Chartreuse, a lime green (チャート is the short form).",
+      "fotos": [
+        "rise-japan/rise-jig-blade#RB08",
+        "jackall/nanodrop#06",
+        "azzurro/presto-blade#14"
+      ]
+    },
+    {
+      "slug": "green-gold",
+      "nome": "Green gold",
+      "ja": "グリーンゴールド",
+      "grupo": "cor",
+      "sinonimos": [
+        "グリーンゴールド",
+        "ゴールドグリーン",
+        "グリキン",
+        "緑金",
+        "ミドキン"
+      ],
+      "excluir": [],
+      "pt": "Verde e dourado (também グリキン, 緑金 e ミドキン).",
+      "en": "Green and gold (also written グリキン, 緑金 and ミドキン).",
+      "fotos": [
+        "jazz/bakucho-jig-f-1-midship#04",
+        "bozles/yukimura#04",
+        "osp/bonneville#MJ02"
+      ]
+    },
+    {
+      "slug": "pink",
+      "nome": "Pink",
+      "ja": "ピンク",
+      "grupo": "cor",
+      "sinonimos": [
+        "ピンク"
+      ],
+      "excluir": [],
+      "pt": "Rosa.",
+      "en": "Pink.",
+      "fotos": [
+        "halcyon-system/spinleaf#No.7",
+        "azzurro/kozakana-real-color#06",
+        "tsurugiya/ittetsu-jig-200g#02"
+      ]
+    },
+    {
+      "slug": "silver",
+      "nome": "Silver",
+      "ja": "シルバー",
+      "grupo": "cor",
+      "sinonimos": [
+        "シルバー"
+      ],
+      "excluir": [],
+      "pt": "Prata.",
+      "en": "Silver.",
+      "fotos": [
+        "boostup/susbone-mam#10",
+        "jigginger-z/dangun#02",
+        "lamblebait/swimming-haoli#08"
+      ]
+    },
+    {
+      "slug": "gold",
+      "nome": "Gold",
+      "ja": "ゴールド",
+      "grupo": "cor",
+      "sinonimos": [
+        "ゴールド"
+      ],
+      "excluir": [],
+      "pt": "Dourado.",
+      "en": "Gold.",
+      "fotos": [
+        "tict/spinbowy#09",
+        "halcyon-system/spinleaf#H-2",
+        "jazz/bakucho-jig-f-1-midship#08"
+      ]
+    },
+    {
+      "slug": "purple",
+      "nome": "Purple",
+      "ja": "パープル",
+      "grupo": "cor",
+      "sinonimos": [
+        "パープル"
+      ],
+      "excluir": [],
+      "pt": "Roxo.",
+      "en": "Purple.",
+      "fotos": [
+        "bozles/tg-tokichiro#08",
+        "jackson/tachijig#DPU",
+        "shimano/ocea-sixside#007"
+      ]
+    },
+    {
+      "slug": "candy",
+      "nome": "Candy",
+      "ja": "キャンディ",
+      "grupo": "cor",
+      "sinonimos": [
+        "キャンディ"
+      ],
+      "excluir": [],
+      "pt": "Candy: combinação de cores vivas, em geral rosa e azul (コットンキャンディ, algodão-doce).",
+      "en": "Candy: a mix of bright colors, usually pink and blue (コットンキャンディ, cotton candy).",
+      "fotos": [
+        "buddy-works/slimpeas#PCD",
+        "daiwa/samurai-jig-r-spin-double-hook#01",
+        "coreman/zettai#023"
+      ]
+    },
+    {
+      "slug": "zebra",
+      "nome": "Zebra",
+      "ja": "ゼブラ",
+      "grupo": "padrao",
+      "sinonimos": [
+        "ゼブラ"
+      ],
+      "excluir": [],
+      "pt": "Listras transversais no corpo.",
+      "en": "Cross stripes on the body.",
+      "fotos": [
+        "eclipse/howeruler-namigoe-jig#09",
+        "azzurro/potejig-sawara-tune#10",
+        "arukazik/shoreglider-jr#04"
+      ]
+    },
+    {
+      "slug": "back",
+      "nome": "Back",
+      "ja": "バック",
+      "grupo": "padrao",
+      "sinonimos": [
+        "バック"
+      ],
+      "excluir": [
+        "バックファイヤー"
+      ],
+      "pt": "Dorso (as costas do jig) de outra cor, como em ピンクバック (dorso rosa).",
+      "en": "A back (top of the jig) in another color, as in ピンクバック (pink back).",
+      "fotos": [
+        "daiwa/gleam-jig-semilong#04",
+        "boostup/dai-vib#11",
+        "shimano/ocea-tungman-h-40g-50g#007"
+      ]
+    },
+    {
+      "slug": "red-head",
+      "nome": "Red head",
+      "ja": "レッドヘッド",
+      "grupo": "padrao",
+      "sinonimos": [
+        "レッドヘッド"
+      ],
+      "excluir": [],
+      "pt": "Cabeça vermelha.",
+      "en": "Red head.",
+      "fotos": [
+        "start/tg-runner#07",
+        "duo/metal-garage-plate-vib#PHA0001",
+        "shimano/exsence-salvage-blade-hi-appeal-13g-25g#003"
+      ]
+    },
+    {
+      "slug": "iwashi",
+      "nome": "Iwashi",
+      "ja": "イワシ",
+      "grupo": "isca",
+      "sinonimos": [
+        "イワシ",
+        "いわし",
+        "鰯"
+      ],
+      "excluir": [],
+      "pt": "Imita a sardinha.",
+      "en": "Imitates the sardine.",
+      "fotos": [
+        "halcyon-system/spinleaf#No.1",
+        "jackson/tobisugi-daniel-1g#UIW",
+        "tailwalk/yummy-jig-tg#01"
+      ]
+    },
+    {
+      "slug": "katakuchi",
+      "nome": "Katakuchi",
+      "ja": "カタクチ",
+      "grupo": "isca",
+      "sinonimos": [
+        "カタクチ"
+      ],
+      "excluir": [],
+      "pt": "Imita a anchova japonesa (カタクチイワシ).",
+      "en": "Imitates the Japanese anchovy (カタクチイワシ).",
+      "fotos": [
+        "arukazik/shoreglider#03",
+        "jackson/plunge-100g120g150g#WKI",
+        "daiwa/tg-bait#01"
+      ]
+    },
+    {
+      "slug": "aji",
+      "nome": "Aji",
+      "ja": "アジ",
+      "grupo": "isca",
+      "sinonimos": [
+        "アジ"
+      ],
+      "excluir": [],
+      "pt": "Imita o xixarro (carapau).",
+      "en": "Imitates the horse mackerel.",
+      "fotos": [
+        "zero-nana-hook/dotera-maru#04",
+        "little-jack/metal-adict-type01#18",
+        "jackall/nanodrop#04"
+      ]
+    },
+    {
+      "slug": "saba",
+      "nome": "Saba",
+      "ja": "サバ",
+      "grupo": "isca",
+      "sinonimos": [
+        "サバ"
+      ],
+      "excluir": [],
+      "pt": "Imita a cavala.",
+      "en": "Imitates the mackerel.",
+      "fotos": [
+        "predge/tg-shouhashi#07",
+        "shimano/ocea-stinger-butterfly-tg-gatling#010",
+        "little-jack/morekeen-01#07"
+      ]
+    },
+    {
+      "slug": "kibinago",
+      "nome": "Kibinago",
+      "ja": "キビナゴ",
+      "grupo": "isca",
+      "sinonimos": [
+        "キビナゴ"
+      ],
+      "excluir": [],
+      "pt": "Imita a キビナゴ, peixe pequeno prateado (sardinha-de-listra-azul).",
+      "en": "Imitates the kibinago, a small silver baitfish (blue-striped herring).",
+      "fotos": [
+        "daiwa/amber-jig#05",
+        "osp/bonneville#MJ47",
+        "little-jack/metal-adict-type01#16"
+      ]
+    }
+  ]
+}

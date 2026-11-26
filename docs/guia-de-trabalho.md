@@ -20,6 +20,8 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e 
 - **Critério de "vertical":** é o do **fabricante**. Se o fabricante não classifica o modelo, não classificamos nem inventamos. Marca-se por modelo, não por marca.
 - Varrer de novo o site oficial de cada marca do projeto para conferir se **todos** os modelos (inclusive descontinuados) estão no catálogo.
 - **Teto de 60 g suspenso para Neap Tackle e JLC Lures (decisão de 23/11):** entram todos os pesos oficiais dessas duas marcas, não só até 60 g. Nas demais marcas pequenas, o teto antigo continua até nova decisão.
+- **NS Iscas Artificiais removida (decisão de 26/11):** saiu do catálogo para o site caber no limite de 20.000 arquivos por versão do Cloudflare (o build tinha 20.039). Os endereços antigos redirecionam (`public/_redirects`); os dados brutos ficam em `ferramentas/brutos/ns-iscas/` e no histórico do git.
+- **Limite de arquivos do Cloudflare:** 20.000 por versão no plano atual. Com a NS fora, o build tem 19.157. Toda importação grande deve conferir `find dist -type f | wc -l` antes do PR.
 - **Vídeos nas fichas verticais:** entram os vídeos **do produto** em qualquer situação de uso, inclusive de barco com slow pitch. A restrição de tirar vídeos de barco vale **só** para a página Aulas em vídeo (`/aprenda/`), não para as fichas.
 
 ## 3. Fila geral, em ordem (reordenada em 23/11/2026 com os dados do Search Console)
@@ -58,7 +60,7 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e 
 
 **2. Projeto vertical** (seção 4). Reforçado pelo Search Console: Bozles e Sea Falcon já aparecem nas consultas.
 
-**3. Editorial (SEO-02) das demais marcas grandes** (seção 5), sem cards de família: Jackson, Megabass, Hayabusa (depois do inglês), Breaden e NS Iscas (marca brasileira, 37 jigs, só 9 com descrição).
+**3. Editorial (SEO-02) das demais marcas grandes** (seção 5), sem cards de família: Jackson, Megabass, Hayabusa (depois do inglês), Breaden. (NS Iscas saiu do catálogo em 26/11.)
 
 **4. Vídeos por marca**
 1. Daiwa: 51 de 70 fichas sem vídeo; incluir Jigpara Vertical TG, ENDer TG e Ika-Jig.
@@ -198,7 +200,6 @@ Prompt e modelo do SEO-02: `docs/prompts-gpt/SEO-02.md` e `ferramentas/gerar-gpt
 | Maria | 15 | 1 | 0 | 0 | 12 | traduzir 14 PT e 15 EN |
 | BlueBlue | 12 | 0 | 0 | 11 | 3 | traduzir 12 PT e 12 EN |
 | Breaden | 2 | 1 | 0 | 0 | 2 | editorial mínimo |
-| NS Iscas (Brasil) | 37 | 9 | – | 0 | 0 | completar 28 PT e todas as EN |
 
 As 12 marcas do projeto vertical recebem o editorial no passo 6 de cada marca, depois da varredura.
 

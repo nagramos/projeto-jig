@@ -1,0 +1,143 @@
+---
+// Página de um termo de cor (ex.: /aprenda/cores/akakin/): todas as cores do catálogo com esse termo, em fotos.
+import Base from '../layouts/Base.astro';
+import { termosCor, GRUPOS_COR, urlCores, urlTermoCor, termosJuntos, outrosTermos, faixasDaCor, pesosDaCor, linkCor } from '../lib/cores.js';
+import { fabricante, faixaPesos, FAIXAS, ehVertical } from '../lib/dados.js';
+import { tr, rota, SITE, HTML_LANG } from '../lib/i18n.js';
+const { termo, lang = 'pt' } = Astro.props;
+const t = tr(lang), en = lang === 'en';
+const txt = en ? termo.en : termo.pt;
+const grupo = GRUPOS_COR.find(g => g.id === termo.grupo);
+const titulo = en ? `${termo.nome} (${termo.ja}) jig color` : `Cor de jig ${termo.nome} (${termo.ja})`;
+const resumo = t('{c} cores em {j} jigs de {m} marcas.', { c: termo.nCores, j: termo.nJigs, m: termo.nMarcas });
+const desc = `${termo.nome} (${termo.ja}): ${txt} ${resumo}`;
+const alternates = { pt: urlTermoCor(termo, 'pt'), en: urlTermoCor(termo, 'en') };
+const juntos = termosJuntos(termo, 6);
+// as 3 fotos escolhidas abrem a parede; depois, as demais cores com foto, por marca
+const escolhidas = new Set(termo.fotos);
+const resto = termo.itens.filter(x => x.cor.image && !escolhidas.has(x))
+  .sort((a, b) => (fabricante(a.jig.manufacturer)?.name || '').localeCompare(fabricante(b.jig.manufacturer)?.name || '', 'en', { sensitivity: 'base' }) || a.jig.name.localeCompare(b.jig.name));
+const parede = [...termo.fotos, ...resto];
+const itens = parede.map(x => {
+  const fab = fabricante(x.jig.manufacturer);
+  return { u: linkCor(x, lang), i: x.cor.image, m: fab?.name || '', f: x.jig.manufacturer, n: x.jig.name, c: x.cor.nameJa || '', w: faixaPesos(pesosDaCor(x), lang), x: faixasDaCor(x).join(' '), t: outrosTermos(termo, x.cor.nameJa).join(' '), v: ehVertical(x.jig) ? 1 : 0 };
+});
+const marcas = Object.entries(Object.groupBy(itens, i => i.f)).map(([id, l]) => ({ id, nome: l[0].m, total: l.length })).sort((a, b) => a.nome.localeCompare(b.nome, 'en', { sensitivity: 'base' }));
+const faixas = FAIXAS.map(f => ({ ...f, total: itens.filter(i => i.x.split(' ').includes(f.id)).length })).filter(f => f.total);
+const nVert = itens.filter(i => i.v).length;
+const PASSO = 60;
+const textosJs = { um: t('{n} foto', { n: '#' }), varios: t('{n} fotos', { n: '#' }), mais: t('Carregar mais'), restam: t('restam {n}', { n: '#' }), passo: PASSO };
+const outros = termosCor.filter(o => o.grupo === termo.grupo && o.slug !== termo.slug && o.fotos.length);
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    ...[[t('Início'), rota(lang, '/')], ...(en ? [] : [[t('Aprenda'), '/aprenda/']]), [t('Cores de jig'), urlCores(lang)], [termo.nome, urlTermoCor(termo, lang)]]
+      .map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + u }))] },
+  { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: termo.nome, alternateName: [...new Set([termo.ja, ...termo.sinonimos])], description: txt,
+    url: SITE + urlTermoCor(termo, lang), inLanguage: HTML_LANG[lang], inDefinedTermSet: { '@type': 'DefinedTermSet', name: t('Cores de jig'), url: SITE + urlCores(lang) } },
+];
+---
+<Base title={titulo} description={desc} ativo="aprenda-cores" lang={lang} alternates={alternates} jsonLd={jsonLd} imagem={termo.fotos[0]?.cor.image}>
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> ›{!en && <Fragment> <a href="/aprenda/">{t('Aprenda')}</a> ›</Fragment>} <a href={urlCores(lang)}>{t('Cores de jig')}</a> › {termo.nome}</div>
+    <h1>{termo.nome} <span class="jp cor-h1-ja">{termo.ja}</span></h1>
+    <p>{txt} {resumo}</p>
+  </div>
+  <main class="wrap">
+    <section style="padding-top:28px">
+      {termo.sinonimos.length > 1 && <p class="cor-grafias">{t('Também escrito')} {termo.sinonimos.filter(s => s !== termo.ja).map((s, k) => <Fragment>{k > 0 && ', '}<span class="jp">{s}</span></Fragment>)}.</p>}
+      <form class="filtros" id="filtros-cor" onsubmit="return false">
+        <select name="peso" aria-label={t('Faixa de peso')}>
+          <option value="">{t('Todos os pesos')}</option>
+          {faixas.map(f => <option value={f.id}>{t(f.label)} ({f.total})</option>)}
+        </select>
+        <select name="marca" aria-label={t('Marca')}>
+          <option value="">{t('Todas as marcas')}</option>
+          {marcas.map(m => <option value={m.id}>{m.nome} ({m.total})</option>)}
+        </select>
+        <span class="contagem" id="contagem-cor">{t('{n} fotos', { n: itens.length })}</span>
+      </form>
+      {(juntos.length > 0 || nVert > 0) && (
+        <div class="art-chips-h cor-chips" role="group" aria-label={t('Combinar com outro termo')}>
+          {juntos.map(j => <button type="button" data-com={j.termo.slug} aria-pressed="false">+ {j.termo.nome} <small>{j.total}</small></button>)}
+          {nVert > 0 && <button type="button" data-vert="1" aria-pressed="false">{t('Pesca vertical')} <small>{nVert}</small></button>}
+        </div>
+      )}
+      <div class="grid-jigs cor-parede" id="parede-cor">
+        {itens.slice(0, PASSO).map(i => (
+          <a class="card" href={i.u}>
+            <div class="img"><img src={i.i} alt={`${i.m} ${i.n}, ${t('cor')} ${i.c}`} loading="lazy" decoding="async"></div>
+            <div class="body"><div class="mk">{i.m}</div><h3><span class="nm">{i.n}</span></h3><div class="cn jp">{i.c}</div><div class="w"><span class="p">{i.w}</span></div></div>
+          </a>
+        ))}
+      </div>
+      <div class="mais-box"><button type="button" class="vmais" id="mais-cor" hidden></button></div>
+      <div class="vazio-box" id="nada-cor" hidden>{t('Nenhuma cor com esses filtros. Tire um filtro para ver mais.')}</div>
+    </section>
+    {outros.length > 0 && (
+      <section style="padding-top:0">
+        <div class="sec-head"><div><h2>{t('Outros termos')}: {en ? grupo.en : grupo.pt}</h2></div><a class="more" href={urlCores(lang)}>{t('Todas as cores')}</a></div>
+        <div class="cores-quadros">
+          {outros.map(x => (
+            <a class="cor-quadro" href={urlTermoCor(x, lang)}>
+              <span class="cor-pilha">{x.quadro.map(src => <img src={src} alt="" loading="lazy" decoding="async">)}</span>
+              <span class="cor-nome">{x.nome}</span>
+              <span class="cor-sub"><span class="jp">{x.ja}</span></span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+  </main>
+</Base>
+
+<script type="application/json" id="i18n-cor" set:html={JSON.stringify(textosJs)}></script>
+<script type="application/json" id="dados-cor" set:html={JSON.stringify(itens)}></script>
+<script>
+  const T = JSON.parse(document.getElementById('i18n-cor').textContent);
+  const TODOS = JSON.parse(document.getElementById('dados-cor').textContent);
+  const form = document.getElementById('filtros-cor');
+  const parede = document.getElementById('parede-cor');
+  const contagem = document.getElementById('contagem-cor');
+  const nada = document.getElementById('nada-cor');
+  const mais = document.getElementById('mais-cor');
+  const chips = [...document.querySelectorAll('.cor-chips button')];
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const cartao = i => `<a class="card" href="${esc(i.u)}"><div class="img"><img src="${esc(i.i)}" alt="${esc(i.m + ' ' + i.n + ', ' + i.c)}" loading="lazy" decoding="async"></div><div class="body"><div class="mk">${esc(i.m)}</div><h3><span class="nm">${esc(i.n)}</span></h3><div class="cn jp">${esc(i.c)}</div><div class="w"><span class="p">${esc(i.w)}</span></div></div></a>`;
+  const params = new URLSearchParams(location.search);
+  if (params.get('peso')) form.elements.peso.value = params.get('peso');
+  if (params.get('marca')) form.elements.marca.value = params.get('marca');
+  const com = (params.get('com') || '').split(',').filter(Boolean);
+  for (const b of chips) if ((b.dataset.com && com.includes(b.dataset.com)) || (b.dataset.vert && params.get('vertical') === '1')) b.setAttribute('aria-pressed', 'true');
+  let filtrados = TODOS, mostrados = 0, primeiro = true;
+  function pintar(reiniciar) {
+    if (reiniciar) { parede.innerHTML = ''; mostrados = 0; }
+    const fim = Math.min(mostrados + T.passo, filtrados.length);
+    parede.insertAdjacentHTML('beforeend', filtrados.slice(mostrados, fim).map(cartao).join(''));
+    mostrados = fim;
+    const resta = filtrados.length - mostrados;
+    mais.hidden = resta <= 0;
+    mais.textContent = `${T.mais} (${T.restam.replace('#', String(resta))})`;
+  }
+  function aplicar() {
+    const peso = form.elements.peso.value, marca = form.elements.marca.value;
+    const ligados = chips.filter(b => b.getAttribute('aria-pressed') === 'true');
+    const termos = ligados.filter(b => b.dataset.com).map(b => b.dataset.com), vert = ligados.some(b => b.dataset.vert);
+    filtrados = TODOS.filter(i => (!peso || i.x.split(' ').includes(peso)) && (!marca || i.f === marca) && (!vert || i.v) && termos.every(s => i.t.split(' ').includes(s)));
+    const n = filtrados.length;
+    contagem.textContent = (n === 1 ? T.um : T.varios).replace('#', String(n));
+    nada.hidden = n > 0;
+    if (primeiro && n === TODOS.length) { mostrados = parede.children.length; const resta = n - mostrados; mais.hidden = resta <= 0; mais.textContent = `${T.mais} (${T.restam.replace('#', String(resta))})`; }
+    else pintar(true);
+    primeiro = false;
+    const u = new URL(location.href);
+    peso ? u.searchParams.set('peso', peso) : u.searchParams.delete('peso');
+    marca ? u.searchParams.set('marca', marca) : u.searchParams.delete('marca');
+    termos.length ? u.searchParams.set('com', termos.join(',')) : u.searchParams.delete('com');
+    vert ? u.searchParams.set('vertical', '1') : u.searchParams.delete('vertical');
+    history.replaceState(null, '', u);
+  }
+  form.addEventListener('input', aplicar);
+  for (const b of chips) b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); aplicar(); });
+  mais.addEventListener('click', () => pintar(false));
+  aplicar();
+</script>

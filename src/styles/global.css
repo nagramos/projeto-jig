@@ -1227,3 +1227,26 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .vert-sobre h2{margin:0 0 8px;font-size:22px}
 .vert-sobre p{margin:0 0 10px;color:#3c3b44}
 .vert-sobre a{color:var(--indigo);font-weight:700}
+/* Dicionário de cores (/aprenda/cores/): a foto manda, o nome vem embaixo e menor */
+.cores-idx{padding-top:28px}
+.cores-grupo{padding-bottom:var(--e6)}
+.cores-grupo h2{margin:0 0 var(--e3);font-size:22px}
+.cores-quadros{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:var(--e4)}
+.cor-quadro{display:flex;flex-direction:column;color:var(--ink)}
+.cor-pilha{display:grid;grid-template-rows:repeat(3,minmax(0,1fr));gap:6px;aspect-ratio:1;min-height:0;overflow:hidden;padding:10px;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);transition:box-shadow .15s,border-color .15s}
+.cor-pilha img{width:100%;height:100%;min-height:0;object-fit:contain}
+.cor-quadro:hover .cor-pilha{border-color:var(--ai);box-shadow:var(--sombra-hover)}
+.cor-quadro:focus-visible{outline:none}.cor-quadro:focus-visible .cor-pilha{outline:3px solid var(--foco);outline-offset:2px}
+.cor-nome{margin-top:8px;font-size:16px;font-weight:700;line-height:1.25}
+.cor-sub{font-size:13px;color:var(--muted)}
+.cores-nota{max-width:640px;font-size:13px;color:var(--muted);margin:0 0 var(--e6)}
+.cor-h1-ja{font-size:.55em;font-weight:400;opacity:.75;margin-left:10px}
+.cor-grafias{margin:0 0 var(--e4);font-size:14px;color:var(--muted)}
+.cor-chips{margin-bottom:var(--e4)}
+.cor-chips button small{font-weight:400;opacity:.7;margin-left:4px;font-variant-numeric:tabular-nums}
+.cor-chips button[aria-pressed="true"]{background:var(--ai);border-color:var(--ai);color:#fff}
+.cor-parede .card .cn{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cor-termos{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:6px}
+.cor-termos a{font-size:11px;font-weight:600;color:var(--ai);border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+.cor-termos a:hover{border-color:var(--ai)}
+@media (max-width:640px){.cores-quadros{grid-template-columns:repeat(2,1fr);gap:10px}}

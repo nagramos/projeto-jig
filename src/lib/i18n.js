@@ -11,6 +11,12 @@ export const OUTRO = { pt: 'en', en: 'pt' };
 export const rota = (lang, caminho) => (lang === 'en' && caminho.startsWith('/') && !caminho.startsWith('//') ? '/en' + caminho : caminho);
 
 const EN = {
+  // dicionário de cores (/aprenda/cores/)
+  'Cores de jig': 'Jig colors', 'O que significam os nomes de cor dos jigs japoneses, como akakin, iwashi, keimura e glow, com fotos de jigs reais de cada cor.': 'What Japanese jig color names such as akakin, iwashi, keimura and glow mean, with photos of real jigs in each color.',
+  'Cada quadro mostra a cor em jigs reais de três marcas. Toque para ver todos os jigs dessa cor.': 'Each tile shows the color on real jigs from three brands. Tap to see every jig in that color.',
+  'Os nomes vêm das cores oficiais de cada fabricante. A Jigpedia traduz o termo; indicação de uso só entra quando o fabricante a faz.': "Names come from each maker's official colors. Jigpedia translates the term; advice on when to use it appears only when the maker gives it.",
+  '{c} cores em {j} jigs de {m} marcas.': '{c} colors on {j} jigs from {m} brands.', 'Também escrito': 'Also written', '{n} foto': '{n} photo', '{n} fotos': '{n} photos',
+  'Combinar com outro termo': 'Combine with another term', 'Nenhuma cor com esses filtros. Tire um filtro para ver mais.': 'No colors match these filters. Remove one to see more.', 'Outros termos': 'Other terms',
   'Jigs {m} por família': '{m} jigs by family', 'Todos os jigs': 'All jigs',
   'desde {a}': 'since {a}',
   'Como a linha se organiza': 'How the line is organized', 'Cada família em detalhe': 'Each family in detail', 'Linha do tempo': 'Timeline', 'História': 'History', 'Fontes dos textos': 'Sources for the texts',

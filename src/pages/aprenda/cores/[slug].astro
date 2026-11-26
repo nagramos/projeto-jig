@@ -1,0 +1,6 @@
+---
+import V from '../../../views/CorTermo.astro';
+import { termosCor } from '../../../lib/cores.js';
+export const getStaticPaths = () => termosCor.filter(t => t.fotos.length).map(t => ({ params: { slug: t.slug }, props: { termo: t } }));
+---
+<V termo={Astro.props.termo} lang="pt" />

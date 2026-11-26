@@ -22,6 +22,7 @@ export const MENU = [
     { id: 'aprenda', nome: 'Aulas em vídeo', href: '/aprenda/', soPt: true },
     { id: 'aprenda-glossario', nome: 'Glossário', href: '/aprenda/glossario/', soPt: !glossarioEn.length },
     { id: 'aprenda-guias', nome: 'Guias', href: '/aprenda/guias/', soPt: !guiasEn.length },
+    { id: 'aprenda-cores', nome: 'Cores de jig', href: '/aprenda/cores/' },
   ] },
   { id: 'sobre', nome: 'Sobre', itens: [
     { id: 'projeto', nome: 'O projeto', href: '/projeto/' },

@@ -1,5 +1,6 @@
 ---
 import Compartilhar from '../components/Compartilhar.astro';
+import { termosDaCor, urlTermoCor } from '../lib/cores.js';
 import Favorito from '../components/Favorito.astro';
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
@@ -155,6 +156,7 @@ const jsonLd = [
                       <b>#{c.code}{c.isNew && <span class="novo">{t('NOVA')}</span>}</b>
                       <div class="n">{c.name}</div>
                       <div class="ja jp">{c.nameJa}</div>
+                      {termosDaCor(c.nameJa).length > 0 && <div class="cor-termos">{termosDaCor(c.nameJa).map(x => <a href={urlTermoCor(x, lang)}>{x.nome}</a>)}</div>}
                       <div class="p">{(c.weightsG || []).map(num).join(' · ')} g</div>
                     </div>
                   ))}

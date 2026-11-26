@@ -12,7 +12,7 @@ const termos = termosCor.filter(x => x.fotos.length === 3 && ORDEM.includes(x.sl
     f: x.fotos.map((f, i) => ({ src: x.quadro[i], m: fabricante(f.jig.manufacturer)?.name || '', n: f.jig.name, c: f.cor.nameJa || '', u: urlJig(f.jig, lang) })) }));
 const ini = termos[0];
 const fmt = n => n.toLocaleString(en ? 'en-US' : 'pt-BR');
-const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m: '#m' }), ver: t('Ver as {n} cores {c}', { n: '#n', c: '#c' }), apagar: t('Apagar a luz'), acender: t('Voltar à luz normal'), uv: t('Simular luz UV'), lang };
+const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m: '#m' }), ver: t('Ver as {n} cores {c}', { n: '#n', c: '#c' }), apagar: t('Apagar a luz'), acender: t('Voltar à luz normal'), ligar: t('Acender a luz'), uv: t('Simular luz UV'), lang };
 ---
 {ini && (
 <section class="prov" id="cores-provador" aria-labelledby="prov-titulo">
@@ -60,6 +60,15 @@ const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m:
     const dial = document.getElementById('prov-dial'), dentes = [...dial.children], luzBtn = document.getElementById('prov-luz');
     const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
     let atual = 0, jig = null, escuro = false;
+    function atualizarBotaoLuz() {
+      const tipo = jig?.temLuz(D.termos[atual].slug) || '';
+      luzBtn.hidden = !tipo;
+      document.getElementById('prov-palco').classList.toggle('escuro', escuro && !!tipo);
+      luzBtn.setAttribute('aria-pressed', String(escuro));
+      luzBtn.textContent = tipo === 'uv'
+        ? (escuro ? T.acender : T.uv)
+        : (escuro ? T.ligar : T.apagar);
+    }
     function info(i) {
       const x = D.termos[i];
       document.getElementById('prov-nome').textContent = x.nome;
@@ -69,16 +78,17 @@ const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m:
       document.getElementById('prov-reais').innerHTML = x.f.map(f => `<a href="${esc(f.u)}"><img src="${esc(f.src)}" alt="${esc(f.m + ' ' + f.n + ', ' + f.c)}" decoding="async"><span><b>${esc(f.m)}</b>${esc(f.n)}</span></a>`).join('');
       const cta = document.getElementById('prov-cta'); cta.href = x.u; cta.textContent = T.ver.replace('#n', fmt(x.n)).replace('#c', x.nome);
       dentes.forEach((d, k) => d.setAttribute('aria-selected', String(k === i)));
-      const tipo = jig?.temLuz(x.slug) || ''; luzBtn.hidden = !tipo; escuro = false; luzBtn.setAttribute('aria-pressed', 'false'); luzBtn.textContent = tipo === 'uv' ? T.uv : T.apagar;
+      escuro = jig?.luzApagada() ?? false;
+      atualizarBotaoLuz();
     }
     const centro = (i, suave) => { const d = dentes[i]; dial.scrollTo({ left: d.offsetLeft - dial.clientWidth / 2 + d.offsetWidth / 2, behavior: suave && !reduz ? 'smooth' : 'auto' }); };
-    function escolhe(i, suave = true) { i = Math.max(0, Math.min(D.termos.length - 1, i)); if (i === atual) return; atual = i; info(i); jig?.pinta(D.termos[i].slug); centro(i, suave); }
+    function escolhe(i, suave = true) { i = Math.max(0, Math.min(D.termos.length - 1, i)); if (i === atual) return; atual = i; jig?.pinta(D.termos[i].slug); info(i); centro(i, suave); }
     dentes.forEach(d => d.addEventListener('click', () => escolhe(+d.dataset.i)));
     document.getElementById('prov-ant').onclick = () => escolhe(atual - 1);
     document.getElementById('prov-prox').onclick = () => escolhe(atual + 1);
     dial.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); escolhe(atual + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); escolhe(atual - 1); } });
-    let tm; dial.addEventListener('scroll', () => { clearTimeout(tm); tm = setTimeout(() => { const c = dial.scrollLeft + dial.clientWidth / 2; let m = 0, md = 1e9; dentes.forEach((d, k) => { const x = Math.abs(d.offsetLeft + d.offsetWidth / 2 - c); if (x < md) { md = x; m = k; } }); if (m !== atual) { atual = m; info(m); jig?.pinta(D.termos[m].slug); } }, 140); }, { passive: true });
-    luzBtn.addEventListener('click', () => { escuro = !escuro; jig?.escuro(escuro); luzBtn.setAttribute('aria-pressed', String(escuro)); luzBtn.textContent = escuro ? T.acender : (jig?.temLuz(D.termos[atual].slug) === 'uv' ? T.uv : T.apagar); });
+    let tm; dial.addEventListener('scroll', () => { clearTimeout(tm); tm = setTimeout(() => { const c = dial.scrollLeft + dial.clientWidth / 2; let m = 0, md = 1e9; dentes.forEach((d, k) => { const x = Math.abs(d.offsetLeft + d.offsetWidth / 2 - c); if (x < md) { md = x; m = k; } }); if (m !== atual) { atual = m; jig?.pinta(D.termos[m].slug); info(m); } }, 140); }, { passive: true });
+    luzBtn.addEventListener('click', () => { escuro = !escuro; jig?.escuro(escuro); atualizarBotaoLuz(); });
     sec.querySelectorAll('.prov-molde button').forEach(b => b.addEventListener('click', () => { sec.querySelectorAll('.prov-molde button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); jig?.molde(b.dataset.m); }));
     // o 3D só carrega quando a faixa chega perto da tela
     const palco = document.getElementById('prov-palco');

@@ -63,6 +63,7 @@ const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m:
     function atualizarBotaoLuz() {
       const tipo = jig?.temLuz(D.termos[atual].slug) || '';
       luzBtn.hidden = !tipo;
+      document.getElementById('prov-palco').classList.toggle('escuro', escuro && !!tipo);
       luzBtn.setAttribute('aria-pressed', String(escuro));
       luzBtn.textContent = tipo === 'uv'
         ? (escuro ? T.acender : T.uv)

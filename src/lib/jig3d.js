@@ -551,7 +551,7 @@ export function montarJig(THREE, palco, { reduz = false } = {}) {
   let formaAtual = 'longo';
   let formaPedida = formaAtual;
   let ativo = modelo(formaAtual);
-  let escurecer = corPedida === 'glow';
+  let escurecer = corPedida === 'keimura';
   let luzApagadaAtual = escurecer;
   let angulo = -.26;
   let transicao = null;
@@ -733,7 +733,7 @@ export function montarJig(THREE, palco, { reduz = false } = {}) {
       const proxima = paletas.has(slug) ? slug : 'silver';
       if (corPedida === proxima) return;
       corPedida = proxima;
-      escurecer = proxima === 'glow';
+      escurecer = proxima === 'keimura';
       if (corAtual === proxima) luzApagadaAtual = escurecer;
       atualizar();
     },

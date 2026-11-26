@@ -1329,7 +1329,7 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .apr-rot{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ai)}
 .apr-card strong{font-size:19px;line-height:1.3;color:var(--ink)}
 .apr-mais{margin-top:auto;font-size:14px;font-weight:600;color:var(--shu)}
-.apr-cor .cor-pilha{aspect-ratio:2.4/1;padding:6px 10px;border:0;background:var(--paper)}
+
 .apr-links{display:flex;flex-wrap:wrap;gap:var(--e2) var(--e5);margin:var(--e4) 0 0;font-size:14px;font-weight:600}
 .apr-links a{color:var(--ai)}
 @media (max-width:860px){.apr-grade{grid-template-columns:minmax(0,1fr)}}
@@ -1348,3 +1348,72 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
   .jg-corpo .btn{min-height:38px;padding:0 14px;font-size:13px}
 }
 @media (max-width:860px){.vert-home-grade .card:nth-child(n+5){display:none}}
+
+/* ---------- Explore os jigs: uma linha por categoria (título à esquerda, conteúdo à direita) ---------- */
+.explore .sh{margin-bottom:var(--e2)}
+.ex-linha{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--e3);padding:var(--e5) 0;border-bottom:1px solid var(--line)}
+.ex-linha:last-child{border-bottom:0;padding-bottom:0}
+.ex-linha>*{min-width:0}
+.ex-linha.pais{padding:var(--e5) 0}
+.ex-rot{display:flex;align-items:baseline;justify-content:space-between;gap:var(--e3)}
+.explore .ex-rot h3{margin:0;padding:0;font-size:17px;line-height:1.2;letter-spacing:0;text-transform:none;color:var(--indigo)}
+.ex-rot .n{margin-left:8px;font-size:13px;font-weight:400;color:var(--muted)}
+.ex-acao{font-size:14px;font-weight:600;color:var(--shu);white-space:nowrap}
+.ex-rot .arrows button{width:34px;height:34px;border-radius:50%;font-size:15px}
+@media (min-width:900px){
+  .ex-linha{grid-template-columns:190px minmax(0,1fr);gap:var(--e6);align-items:center;padding:var(--e6) 0}
+  .ex-rot{flex-direction:column;align-items:flex-start;justify-content:center;gap:4px}
+  .ex-rot .n{display:block;margin:0}
+  .ex-rot .arrows{margin-top:var(--e2)}
+}
+/* marca: índice discreto, cartões mais baixos, "Todos" em índigo */
+.explore .letters{margin:0 0 var(--e2);padding-bottom:0}
+.explore .letters button{min-width:28px;height:30px;font-size:12.5px;color:var(--muted)}
+.explore .letters button:hover{background:var(--paper);color:var(--indigo)}
+.explore .tile{height:84px}
+.explore .tile img{max-height:44px}
+.explore .brand .cap{font-size:11.5px;margin-top:5px}
+.explore .brand.all .tile{background:var(--indigo);border-color:var(--indigo);place-items:center;padding:8px;text-align:center}
+.explore .brand.all:hover .tile{background:var(--indigo-2);border-color:var(--indigo-2)}
+.explore .brand.all .wm{color:#fff;text-align:center}
+.explore .brand.all .wm b{font-size:15px;letter-spacing:0;margin:0}
+.explore .brand.all .wm small{font-size:11px;color:#aeb9d1}
+.explore .brand.all .cap{color:#3c3b44;font-weight:400}
+.explore #brands .brand{flex:0 0 104px;max-width:104px}
+.explore #brands .tile{height:84px;aspect-ratio:auto}
+.explore #brands .tile img{max-height:44px;max-width:88%}
+.explore #brands .brand.all .tile{padding:8px;place-items:center}
+.explore #brands .brand.all .wm b{font-size:15px;letter-spacing:0}
+.explore #brands .brand.all .wm small{font-size:11px}
+@media (min-width:861px){.explore #brands .brand{flex-basis:108px;max-width:108px}}
+/* país: chip com sigla; o escolhido fica índigo */
+.chip-pais{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 14px 0 6px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap}
+.chip-pais .sig{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--paper);font-size:11px;font-weight:800;letter-spacing:.04em;color:var(--indigo)}
+.chip-pais small{font-weight:400;color:var(--muted)}
+.chip-pais:hover{border-color:var(--indigo)}
+.chip-pais[aria-pressed="true"]{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.chip-pais[aria-pressed="true"] .sig{background:rgba(255,255,255,.16);color:#fff}
+.chip-pais[aria-pressed="true"] small{color:#aeb9d1}
+.chip-pais.todos,.chip-pais.mais{padding-left:16px}
+.chip-pais.mais{border-style:dashed}
+#pais-chips{display:flex;gap:var(--e2);overflow-x:auto;scrollbar-width:none}
+#pais-chips::-webkit-scrollbar{display:none}
+/* peso: régua contínua com quantos jigs há em cada faixa */
+.regua-wrap{overflow-x:auto;scrollbar-width:none}
+.regua-wrap::-webkit-scrollbar{display:none}
+.regua{display:flex;min-width:max-content;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.regua a{position:relative;flex:1 0 auto;display:grid;justify-items:center;gap:2px;min-width:86px;padding:10px 12px 12px;font-size:14px;font-weight:700;color:var(--ink);white-space:nowrap}
+.regua a+a{border-left:1px solid var(--line)}
+.regua a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 10px)}
+.regua a span{font-size:11px;font-weight:400;color:var(--muted)}
+.regua a:hover{background:var(--paper);color:var(--indigo)}
+@media (min-width:1100px){.regua{min-width:0}}
+
+/* aprenda: todos os cards com faixa visual e resumo (sem espaço vazio) */
+.apr-vis{display:grid;place-items:center;aspect-ratio:2.4/1;border-radius:var(--r-sm);background:var(--paper);overflow:hidden}
+.apr-vis img{width:100%;height:100%;object-fit:cover}
+.apr-vis b{padding:0 var(--e4);font-size:clamp(22px,2.4vw,30px);line-height:1.15;color:var(--indigo);text-align:center}
+.apr-vis.cor-pilha{display:grid;grid-template-rows:repeat(3,minmax(0,1fr));place-items:stretch;padding:6px 10px;border:0}
+.apr-vis.cor-pilha img{object-fit:contain}
+.apr-resumo{font-size:14px;line-height:1.5;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.apr-card strong{font-size:17px}

@@ -10,7 +10,7 @@ import VerticalHome from '../components/VerticalHome.astro';
 import AprendaHome from '../components/AprendaHome.astro';
 import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
 import { temHubPeso, urlPeso, mapaPaisHub } from '../lib/hubs.js';
-import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, paises, nomePais } from '../lib/dados.js';
+import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, faixasDoJig, paises, nomePais } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 
 const { lang = 'pt' } = Astro.props;
@@ -25,6 +25,9 @@ const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
 // linha "Escolha pela cor": 8 termos do dicionário, cada um com as 3 fotos reais escolhidas
 const LINHA_COR = ['glow', 'iwashi', 'akakin', 'blue-pink', 'zebra', 'keimura', 'chartreuse', 'holo'];
 const coresLinha = LINHA_COR.map(s => termosCor.find(x => x.slug === s)).filter(x => x?.quadro?.length === 3);
+const nTermosCor = termosCor.filter(x => x.fotos.length).length;
+// quantos jigs há em cada faixa de peso (para a régua)
+const porFaixa = Object.fromEntries(FAIXAS.map(f => [f.id, jigs.filter(j => faixasDoJig(j).includes(f.id)).length]));
 
 // ilustração do topo: 3 cores da Jigpara Short
 const short = jigs.find(j => j.id === 'major-craft/jigpara-short');
@@ -61,45 +64,55 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
 
   <div class="explore" id="fabricantes">
     <div class="wrap">
-      <SecaoCab rotulo={t('Catálogo')} titulo={t('Explore os jigs')} href={rota(lang, '/fabricantes/')} link={t('Ver todas as marcas')} id="explore-titulo" />
-      <div class="explore-head">
-        <h3>{t('Marcas')} <small>A–Z</small></h3>
-        <div class="arrows"><button id="prev" aria-label={t('Anterior')}>‹</button><button id="next" aria-label={t('Próximo')}>›</button></div>
-      </div>
-      <div class="letters" id="letters">
-        {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => <button type="button" data-l={l} disabled={!letras.has(l)} aria-label={t('Marcas com {l}', { l })}>{l}</button>)}
-      </div>
-      <div class="brands rolavel" id="brands">
-        <a class="brand all" href={rota(lang, '/jigs/')}><div class="tile"><div class="wm"><small>{t('Ver')}</small><b>{t('TODOS')}</b><small>{t('os Jigs')}</small></div></div><div class="cap"><span>{t('Todos')}</span><span>{total}</span></div></a>
-        {fabricantes.map(f => <BrandTile fab={f} lang={lang} />)}
-      </div>
-      <div class="pais" id="pais">
-        <h3>{t('Escolha pelo país')}</h3>
-        <div class="faixas rolavel" id="pais-chips">
-          <button type="button" class="faixa chip todos" id="pais-todos" aria-pressed="true">{t('Todos')}</button>
-          {topPaises.map(p => <button type="button" class="faixa chip" data-pais={p.code} aria-pressed="false">{nomeP(p)} <small>{p.marcas}</small></button>)}
-          {paises.length > topPaises.length && <button type="button" class="faixa chip outros" id="pais-abrir" aria-expanded="false" aria-controls="pais-painel">{t('Outros países')} <small>{paises.length - topPaises.length}</small> ▾</button>}
-        </div>
-        <div class="pais-painel" id="pais-painel" hidden>
-          <input class="input" id="pais-busca" type="search" placeholder={t('Buscar país…')} aria-label={t('Buscar país')}>
-          {continentes.map(([c, lista]) => (
-            <div class="pais-grupo"><h3>{t(c)}</h3>
-              <div class="pais-lista">{lista.map(p => <button type="button" class="chip-p" data-pais={p.code} data-nome={nomeP(p).toLowerCase()}>{nomeP(p)} <small>{p.marcas}</small></button>)}</div>
-            </div>
-          ))}
-        </div>
-        <p class="pais-info" id="pais-info" hidden></p>
-      </div>
-      <div class="peso" id="peso">
-        <h3>{t('Escolha pelo peso')}</h3>
-        <div class="faixas rolavel">
-          {FAIXAS.map(f => <a class="faixa" href={temHubPeso(f.id) ? urlPeso(f.id, lang) : rota(lang, `/jigs/?peso=${f.id}`)}>{t(f.label)}</a>)}
+      <SecaoCab rotulo={t('Catálogo')} titulo={t('Explore os jigs')} href={rota(lang, '/jigs/')} link={t('Ver o catálogo')} id="explore-titulo" />
+
+      <div class="ex-linha">
+        <div class="ex-rot"><h3>{t('Marca')}<span class="n">{t('{n} marcas, de A a Z', { n: fabricantes.length })}</span></h3>
+          <div class="arrows"><button id="prev" aria-label={t('Anterior')}>‹</button><button id="next" aria-label={t('Próximo')}>›</button></div></div>
+        <div class="ex-cont">
+          <div class="letters" id="letters">
+            {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => <button type="button" data-l={l} disabled={!letras.has(l)} aria-label={t('Marcas com {l}', { l })}>{l}</button>)}
+          </div>
+          <div class="brands rolavel" id="brands">
+            <a class="brand all" href={rota(lang, '/jigs/')}><div class="tile"><div class="wm"><b>{t('Todos')}</b><small>{t('{n} jigs', { n: total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR') })}</small></div></div><div class="cap"><span>{t('Catálogo')}</span><span></span></div></a>
+            {fabricantes.map(f => <BrandTile fab={f} lang={lang} />)}
+          </div>
         </div>
       </div>
+
+      <div class="ex-linha pais" id="pais">
+        <div class="ex-rot"><h3>{t('País')}<span class="n">{t('{n} países', { n: paises.length })}</span></h3></div>
+        <div class="ex-cont">
+          <div class="faixas rolavel" id="pais-chips">
+            <button type="button" class="chip-pais todos" id="pais-todos" aria-pressed="true">{t('Todos')}</button>
+            {topPaises.map(p => <button type="button" class="chip-pais" data-pais={p.code} aria-pressed="false"><span class="sig" aria-hidden="true">{p.code}</span>{nomeP(p)} <small>{p.marcas}</small></button>)}
+            {paises.length > topPaises.length && <button type="button" class="chip-pais mais" id="pais-abrir" aria-expanded="false" aria-controls="pais-painel">{t('Outros {n} países', { n: paises.length - topPaises.length })} ▾</button>}
+          </div>
+          <div class="pais-painel" id="pais-painel" hidden>
+            <input class="input" id="pais-busca" type="search" placeholder={t('Buscar país…')} aria-label={t('Buscar país')}>
+            {continentes.map(([c, lista]) => (
+              <div class="pais-grupo"><h3>{t(c)}</h3>
+                <div class="pais-lista">{lista.map(p => <button type="button" class="chip-p" data-pais={p.code} data-nome={nomeP(p).toLowerCase()}>{nomeP(p)} <small>{p.marcas}</small></button>)}</div>
+              </div>
+            ))}
+          </div>
+          <p class="pais-info" id="pais-info" hidden></p>
+        </div>
+      </div>
+
+      <div class="ex-linha" id="peso">
+        <div class="ex-rot"><h3>{t('Peso')}<span class="n">{t('de 6 g a mais de 120 g')}</span></h3></div>
+        <div class="ex-cont regua-wrap">
+          <div class="regua">
+            {FAIXAS.map(f => <a href={temHubPeso(f.id) ? urlPeso(f.id, lang) : rota(lang, `/jigs/?peso=${f.id}`)}>{t(f.label)}<span>{t('{n} jigs', { n: porFaixa[f.id] || 0 })}</span></a>)}
+          </div>
+        </div>
+      </div>
+
       {coresLinha.length > 0 && (
-        <div class="cor-linha">
-          <div class="cor-linha-cab"><h3>{t('Escolha pela cor')}</h3><a href={urlCores(lang)}>{t('Todas as cores')} →</a></div>
-          <div class="cor-linha-trilho rolavel">
+        <div class="ex-linha">
+          <div class="ex-rot"><h3>{t('Cor')}<span class="n">{t('{n} cores explicadas', { n: nTermosCor })}</span></h3><a class="ex-acao" href={urlCores(lang)}>{t('Todas')} →</a></div>
+          <div class="ex-cont cor-linha-trilho rolavel">
             {coresLinha.map(x => (
               <a class="cor-quadro" href={urlTermoCor(x, lang)}>
                 <span class="cor-pilha">{x.quadro.map(src => <img src={src} alt="" loading="lazy" decoding="async">)}</span>

@@ -11,6 +11,8 @@ export const OUTRO = { pt: 'en', en: 'pt' };
 export const rota = (lang, caminho) => (lang === 'en' && caminho.startsWith('/') && !caminho.startsWith('//') ? '/en' + caminho : caminho);
 
 const EN = {
+  'Conheça': 'Discover', 'A cor do seu Jig': 'The color of your jig', 'Slow Jig e Speed Jig': 'Slow jig and speed jig', 'A Jigpedia está cadastrando todos os modelos do Japão.': 'Jigpedia is adding every model from Japan.',
+  'País': 'Country', 'Peso': 'Weight', '{n} marcas, de A a Z': '{n} brands, A to Z', '{n} países': '{n} countries', 'de 6 g a mais de 120 g': 'from 6 g to over 120 g', '{n} cores explicadas': '{n} colors explained', 'Todas': 'All', 'Outros {n} países': '{n} more countries',
   'Cores dos jigs': 'Jig colors', 'Conheça cada cor': 'Get to know each color', 'Metal jig em ação': 'Metal jigs in action', 'Vídeos para cada modelo': 'Videos for each model', 'Por modelo': 'By model',
   'Dois celulares com o Bora aberto: mapa do ponto de pesca com vento, maré e ondas': 'Two phones showing Bora: a fishing spot map with wind, tide and waves',
   'Tela do Bora no celular: mapa do ponto de pesca com vento, maré e ondas, e a régua de horário embaixo': 'Bora on a phone: a fishing spot map with wind, tide and waves, and the time slider below',

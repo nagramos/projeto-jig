@@ -9,7 +9,7 @@ import SecaoCab from './SecaoCab.astro';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang), pt = lang === 'pt';
 const dia = diaBrasilia();
-const resumo = a => ({ titulo: a.titulo, url: urlArtigo(a) });
+const resumo = a => ({ titulo: a.titulo, url: urlArtigo(a), resumo: a.resumo || '', capa: a.capa?.sm || a.capa?.src || '', termo: a.termo || a.titulo });
 const glossario = listaArtigos('glossario', lang).map(resumo), guias = listaArtigos('guias', lang).map(resumo);
 const termo = glossario.length ? embaralha(glossario, dia, 7)[0] : null;
 const guia = guias.length ? embaralha(guias, dia, 7)[0] : null;
@@ -20,9 +20,9 @@ const nCores = termosCor.filter(x => x.fotos.length).length;
   <div class="wrap">
     <SecaoCab rotulo={t('Aprenda')} titulo={t('Para entender os jigs')} href={pt ? '/aprenda/' : null} link={pt ? t('Aulas em vídeo') : null} id="apr-titulo" />
     <div class="apr-grade">
-      {termo && <a class="apr-card" href={termo.url} data-dia="termo"><span class="apr-rot">{t('Glossário')} · {t('termo do dia')}</span><strong>{termo.titulo}</strong><span class="apr-mais">{t('Ler o verbete')}</span></a>}
-      {guia && <a class="apr-card" href={guia.url} data-dia="guia"><span class="apr-rot">{t('Guias')} · {t('guia do dia')}</span><strong>{guia.titulo}</strong><span class="apr-mais">{t('Ler o guia')}</span></a>}
-      {cor && <a class="apr-card apr-cor" href={urlCores(lang)}><span class="apr-rot">{t('Cores de jig')}</span><span class="cor-pilha" aria-hidden="true">{cor.quadro.map(src => <img src={src} alt="" loading="lazy" decoding="async">)}</span><strong>{t('O que significam akakin, iwashi, keimura e mais {n} nomes de cor', { n: nCores - 3 })}</strong><span class="apr-mais">{t('Ver as cores')}</span></a>}
+      {termo && <a class="apr-card" href={termo.url} data-dia="termo"><span class="apr-rot">{t('Glossário')} · {t('termo do dia')}</span><span class="apr-vis apr-termo" aria-hidden="true">{termo.capa ? <img src={termo.capa} alt="" loading="lazy" decoding="async"> : <b>{termo.termo}</b>}</span><strong>{termo.titulo}</strong><span class="apr-resumo">{termo.resumo}</span><span class="apr-mais">{t('Ler o verbete')}</span></a>}
+      {guia && <a class="apr-card" href={guia.url} data-dia="guia"><span class="apr-rot">{t('Guias')} · {t('guia do dia')}</span><span class="apr-vis" aria-hidden="true">{guia.capa ? <img src={guia.capa} alt="" loading="lazy" decoding="async"> : <b>{guia.titulo}</b>}</span><strong>{guia.titulo}</strong><span class="apr-resumo">{guia.resumo}</span><span class="apr-mais">{t('Ler o guia')}</span></a>}
+      {cor && <a class="apr-card apr-cor" href={urlCores(lang)}><span class="apr-rot">{t('Cores de jig')}</span><span class="apr-vis cor-pilha" aria-hidden="true">{cor.quadro.map(src => <img src={src} alt="" loading="lazy" decoding="async">)}</span><strong>{t('Cores de jig')}</strong><span class="apr-resumo">{t('O que significam akakin, iwashi, keimura e mais {n} nomes de cor', { n: nCores - 3 })}</span><span class="apr-mais">{t('Ver as cores')}</span></a>}
     </div>
     <p class="apr-links"><a href={urlLista('glossario', glossario.length ? lang : 'pt')}>{t('Glossário completo')}</a><a href={urlLista('guias', guias.length ? lang : 'pt')}>{t('Todos os guias')}</a><a href={urlCores(lang)}>{t('Todas as cores')}</a></p>
   </div>
@@ -33,6 +33,7 @@ const nCores = termosCor.filter(x => x.fotos.length).length;
   const sec = document.querySelector('.apr-home'), D = JSON.parse(document.getElementById('apr-dados').textContent), dia = diaBrasilia();
   if (sec && Number(sec.dataset.dia) !== dia) for (const [k, lista] of [['termo', D.termo], ['guia', D.guia]]) {
     const a = sec.querySelector(`[data-dia="${k}"]`); if (!a || !lista.length) continue;
-    const x = embaralha(lista, dia, 7)[0]; a.href = x.url; a.querySelector('strong').textContent = x.titulo;
+    const x = embaralha(lista, dia, 7)[0]; a.href = x.url; a.querySelector('strong').textContent = x.titulo; a.querySelector('.apr-resumo').textContent = x.resumo;
+    const v = a.querySelector('.apr-vis'); v.innerHTML = x.capa ? `<img src="${x.capa}" alt="" loading="lazy">` : `<b></b>`; if (!x.capa) v.querySelector('b').textContent = k === 'termo' ? x.termo : x.titulo;
   }
 </script>

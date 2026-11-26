@@ -56,6 +56,14 @@ export const PINTURAS = {
 };
 
 const COMPRIMENTOS = { longo: 3.4, curto: 2.0 };
+// Forma de cada molde além do perfil lateral. "lente": os flancos fecham numa
+// quina arredondada no dorso e no ventre (medido nas vistas de cima e em
+// ângulo); "reto": seção quase retangular. olho = [posição t, desvio vertical].
+const MOLDES = {
+  longo: { corte: 'lente', espessura: .13, olho: [.90, .22] },
+  curto: { corte: 'reto', espessura: .15, olho: [.86, .12] },
+};
+const lente = altura => Math.pow(1 - Math.pow(Math.abs(altura), 3), .7);
 const PERFIL_LATERAL = [
   [-1, 0], [-.985, .35], [-.94, .62], [-.85, .85], [-.73, .960],
   [-.50, .986], [-.25, .997], [0, 1], [.25, .997], [.50, .986], [.73, .960],
@@ -112,7 +120,7 @@ function amostrar(v, t) {
   return interpolar(v[k], v[k + 1], i - k);
 }
 
-function criarCorpo(THREE, perfil, comprimento) {
+function criarCorpo(THREE, perfil, comprimento, forma) {
   function medidas(t) {
     const dorso = amostrar(perfil.top, t);
     const ventre = amostrar(perfil.bot, t);
@@ -124,7 +132,7 @@ function criarCorpo(THREE, perfil, comprimento) {
     const ponta = Math.sqrt(1 - (1 - borda) ** 2);
     const ombroCabeca = suavizar(limitar((t - .79) / .18, 0, 1));
     return { centro, meiaAltura: altura * .5 * ponta,
-      meiaEspessura: altura * .15 * ponta * (1 - .14 * ombroCabeca) };
+      meiaEspessura: altura * forma.espessura * ponta * (1 - .14 * ombroCabeca) };
   }
 
   const vertices = [];
@@ -133,7 +141,9 @@ function criarCorpo(THREE, perfil, comprimento) {
   const lados = SECAO.length;
   function vertice(t, altura, flanco, dimensoes) {
     const y = altura * dimensoes.meiaAltura;
-    vertices.push((t - .5) * comprimento, dimensoes.centro + y, flanco * dimensoes.meiaEspessura);
+    // A pintura usa o flanco da seção de referência; a geometria pode afinar.
+    const lado = forma.corte === 'lente' ? Math.sign(flanco) * Math.min(Math.abs(flanco), lente(altura)) : flanco;
+    vertices.push((t - .5) * comprimento, dimensoes.centro + y, lado * dimensoes.meiaEspessura);
     coordenadas.push(t, altura, flanco, y);
   }
 
@@ -526,15 +536,16 @@ export function montarJig(THREE, palco, { reduz = false } = {}) {
   function modelo(nome) {
     if (modelos[nome]) return modelos[nome];
     const comprimento = COMPRIMENTOS[nome];
-    const { geometria, medidas } = criarCorpo(THREE, PERFIS[nome], comprimento);
+    const { geometria, medidas } = criarCorpo(THREE, PERFIS[nome], comprimento, MOLDES[nome]);
     const grupo = new THREE.Group();
     const cabeca = new THREE.Mesh(argolaCabeca, material);
     const cauda = new THREE.Mesh(argolaCauda, material);
     cabeca.position.set(comprimento / 2 + .062, medidas(1).centro, 0);
     cauda.position.set(-comprimento / 2 - .055, medidas(0).centro, 0);
     grupo.add(new THREE.Mesh(geometria, material), cabeca, cauda);
-    const localDoOlho = medidas(.86);
-    const olho = new THREE.Vector3(.86, localDoOlho.meiaAltura * .12, localDoOlho.meiaAltura * .49);
+    const [tOlho, desvioOlho] = MOLDES[nome].olho;
+    const localDoOlho = medidas(tOlho);
+    const olho = new THREE.Vector3(tOlho, localDoOlho.meiaAltura * desvioOlho, localDoOlho.meiaAltura * .49);
     modelos[nome] = { grupo, comprimento, olho };
     return modelos[nome];
   }
@@ -752,6 +763,11 @@ export function montarJig(THREE, palco, { reduz = false } = {}) {
     },
     temLuz(slug) {
       return paletas.has(slug) ? PINTURAS[slug].luz ?? '' : '';
+    },
+    // Põe o jig num ângulo fixo (radianos); usado nas capturas de teste.
+    girar(radianos) {
+      angulo = radianos % VOLTA;
+      agenda();
     },
   };
 }

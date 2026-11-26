@@ -5,7 +5,7 @@ description: Manual do jig 3D ilustrativo do Jigpedia — moldes (longo e curto)
 
 # Jig 3D do Jigpedia
 
-Um jig **fictício**, desenhado em código, que mostra as cores do dicionário (`data/cores-termos.json`) girando. Ele não é produto nem cópia de modelo: é ilustração, e por isso sempre aparece com **aviso** ("ilustração da Jigpedia, não um produto") e com **as 3 fotos reais** da cor ao lado, legendadas com fabricante, modelo e cor. Siga também a skill `jigpedia-ui` (tokens, celular primeiro).
+Um jig **fictício**, desenhado em código, que mostra as cores do dicionário (`data/cores-termos.json`) girando. Ele não é produto nem cópia de modelo: é ilustração. **Não usar aviso de "ilustração"** na página (decisão do dono, 26/11/2026): o que mostra o que é real são **as 3 fotos reais** da cor, sempre ao lado do jig, legendadas com fabricante, modelo e cor. Siga também a skill `jigpedia-ui` (tokens, celular primeiro).
 
 Implementação de referência, aprovada pelo dono em 26/11/2026: `referencia/jig-lab.html` (os marcadores `__PERFIS__` e `__DATA__` recebem `referencia/perfis.json` e a lista de termos com fotos).
 

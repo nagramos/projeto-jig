@@ -5,7 +5,7 @@ Atualizado em 23/11/2026. Serve para qualquer sessão retomar o trabalho **na or
 Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e o modo economia) · 4. Projeto vertical · 5. SEO das marcas · 6. Search Console · 7. Domínios · 8. Como acompanhar e registro.
 
 ## 1. Regras permanentes
-- Responder em português. O dono aprova cada merge dizendo "merge"; "merge e siga" autoriza continuar; só "siga" é continuar sem merge.
+- Responder em português. **Merge sem perguntar quando não há risco** (decisão do dono, 26/11/2026): build do Cloudflare verde, validações passando, nada apagado e nenhuma mudança que o visitante veja sem prévia aprovada (ex.: documentação, skills, correções pequenas). Com risco (apagar dados ou marcas, mudança de layout ainda não aprovada, build falhando), o dono aprova dizendo "merge"; "merge e siga" autoriza continuar; só "siga" é continuar sem merge.
 - Discutir e mostrar prévia antes de mudar layout. **Cards por família não são padrão**: consultar o dono antes de usar em qualquer marca. Em marcas com poucos jigs o editorial vai sem famílias.
 - Validar todos os `data/**/*.json`, rodar `node ferramentas/validar-vertical.js` e `ferramentas/auditar-seo.js` antes de cada PR. Um JSON quebrado já derrubou o `main`.
 - Nunca mostrar e-mail no site. Instagram (@MacroJig) pode.

@@ -11,6 +11,9 @@ export const OUTRO = { pt: 'en', en: 'pt' };
 export const rota = (lang, caminho) => (lang === 'en' && caminho.startsWith('/') && !caminho.startsWith('//') ? '/en' + caminho : caminho);
 
 const EN = {
+  'Cores dos jigs': 'Jig colors', 'Conheça cada cor': 'Get to know each color', 'Metal jig em ação': 'Metal jigs in action', 'Vídeos para cada modelo': 'Videos for each model', 'Por modelo': 'By model',
+  'Dois celulares com o Bora aberto: mapa do ponto de pesca com vento, maré e ondas': 'Two phones showing Bora: a fishing spot map with wind, tide and waves',
+  'Tela do Bora no celular: mapa do ponto de pesca com vento, maré e ondas, e a régua de horário embaixo': 'Bora on a phone: a fishing spot map with wind, tide and waves, and the time slider below',
   // home revisada
   'Gire e veja a cor': 'Spin it and see the color', 'Arraste para girar': 'Drag to spin', 'Formato do jig': 'Jig shape', 'Longo': 'Long', 'Curto': 'Short', 'Escolha a cor': 'Choose the color',
   'Cor anterior': 'Previous color', 'Próxima cor': 'Next color', '{n} cores no catálogo, de {m} marcas': '{n} colors in the catalog, from {m} brands', 'Ver as {n} cores {c}': 'See the {n} {c} colors',

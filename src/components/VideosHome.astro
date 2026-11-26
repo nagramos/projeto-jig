@@ -30,7 +30,7 @@ const dados = { marcas, aulas: aulasTodas, ler: { canal: t('Canal'), ver: t('Ver
 <section class="action hv" id="videos" aria-labelledby="hv-titulo" data-dia={dia}>
   <div class="wrap">
     <div class="hv-cab">
-      <div><span class="sh-rot">{t('Vídeos')}</span><h2 id="hv-titulo">{t('Vídeos de metal jig')}</h2></div>
+      <div><h2 id="hv-titulo">{t('Metal jig em ação')}</h2><p>{t('Vídeos para cada modelo')}</p></div>
       <div class="hv-ctrl">
         <div class="hv-setas"><button type="button" data-seta="-1" aria-label={t('Anterior')}>‹</button><button type="button" data-seta="1" aria-label={t('Próximo')}>›</button></div>
         <a class="hv-mais" href={rota(lang, '/videos/')}>{t('Ver todos os vídeos')} →</a>
@@ -38,7 +38,7 @@ const dados = { marcas, aulas: aulasTodas, ler: { canal: t('Canal'), ver: t('Ver
     </div>
     {pt && aulasHoje.length > 0 && (
       <div class="hv-abas" role="tablist" aria-label={t('Tipo de vídeo')}>
-        <button type="button" role="tab" id="hv-aba-acao" aria-selected="true" aria-controls="hv-painel-acao">{t('Jigs em ação')}</button>
+        <button type="button" role="tab" id="hv-aba-acao" aria-selected="true" aria-controls="hv-painel-acao">{t('Por modelo')}</button>
         <button type="button" role="tab" id="hv-aba-aulas" aria-selected="false" aria-controls="hv-painel-aulas">{t('Aulas')}</button>
       </div>
     )}

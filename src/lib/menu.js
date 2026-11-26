@@ -3,9 +3,10 @@
 //   id       identifica a página ativa (o mesmo valor que as páginas passam em <Base ativo="...">)
 //   href     endereço; sem href (ou emBreve: true) o item aparece apagado, marcado "em breve"
 //   externo  abre em outra aba
-//   soPt     a página existe só em português (no inglês o endereço não ganha o prefixo /en)
+//   soPt     a página existe só em português (no inglês o endereço não ganha o prefixo /en e o nome ganha "(PT)")
 // Um grupo pode ser link direto: { id, nome, href } (sem "itens"); o id do grupo é o valor de <Base ativo="...">.
 import { jigsVerticais } from './dados.js';
+import { glossarioEn, guiasEn } from './artigos.js';
 export const MAX_GRUPOS = 5;
 export const MENU = [
   { id: 'catalogo', nome: 'Catálogo', itens: [
@@ -17,10 +18,10 @@ export const MENU = [
   // grupo com "href" e sem "itens" = link direto, sem submenu
   { id: 'videos', nome: 'Vídeos', href: '/videos/' },
   { id: 'noticias', nome: 'Notícias', href: '/noticias/' },
-  { id: 'aprenda', nome: 'Aprenda', itens: [ // a seção Aprenda existe só em português
+  { id: 'aprenda', nome: 'Aprenda', itens: [ // aulas só em português; glossário e guias ganham /en/ quando há ao menos uma tradução
     { id: 'aprenda', nome: 'Aulas em vídeo', href: '/aprenda/', soPt: true },
-    { id: 'aprenda-glossario', nome: 'Glossário', href: '/aprenda/glossario/', soPt: true },
-    { id: 'aprenda-guias', nome: 'Guias', href: '/aprenda/guias/', soPt: true },
+    { id: 'aprenda-glossario', nome: 'Glossário', href: '/aprenda/glossario/', soPt: !glossarioEn.length },
+    { id: 'aprenda-guias', nome: 'Guias', href: '/aprenda/guias/', soPt: !guiasEn.length },
   ] },
   { id: 'sobre', nome: 'Sobre', itens: [
     { id: 'projeto', nome: 'O projeto', href: '/projeto/' },

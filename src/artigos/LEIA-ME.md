@@ -61,3 +61,12 @@ Cada artigo pode ter uma capa 16:9. Coloque `public/images/aprenda/capas/<nome-d
 ## Rascunhos
 
 Textos ainda não aprovados ficam em `docs/artigos/pacote-v3/` (fora do site). Só entram em `src/artigos/` depois de revisados.
+
+## Traduções em inglês
+
+A tradução de um artigo fica em `src/artigos/en/glossario/<nome>.md` ou `src/artigos/en/guias/<nome>.md`, **com o mesmo nome de arquivo do original em português**. Ela vira a página `/en/aprenda/glossario/<nome>/` (ou `/en/aprenda/guias/<nome>/`), ligada ao original pelo botão PT/EN e pelo `hreflang`.
+
+- Cabeçalho obrigatório: `titulo`, `resumo` e `revisado`. Opcionais: `termo`, `capaAlt` e `capaLegenda` (texto da capa em inglês) e `fontes` (para traduzir os rótulos). Categoria, ordem, jigs, marcas e relacionados vêm do original.
+- Só ganha página em inglês o artigo traduzido. Nos "relacionados", aparecem só os que já têm tradução; a lista em inglês avisa quantos faltam e aponta para a lista em português.
+- Links internos no texto em inglês: para outro artigo **já traduzido**, use `/en/aprenda/...`; para um ainda sem tradução, use o endereço em português (`/aprenda/...`). O build para e avisa se um link `/en/aprenda/...` apontar para tradução que não existe. Fichas de jig e de marca: `/en/jigs/...` e `/en/fabricantes/...`.
+- O menu em inglês tira o "(PT)" do Glossário e dos Guias assim que houver ao menos uma tradução. As aulas em vídeo (`/aprenda/`) continuam só em português.

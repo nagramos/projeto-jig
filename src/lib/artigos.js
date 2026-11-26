@@ -61,7 +61,10 @@ function carregarEn(arquivos, tipo, originais) {
     if (!pt) throw new Error(`Artigo en/${tipo}/${slug}: não existe o original em português (src/artigos/${tipo}/${slug}.md).`);
     const f = m.frontmatter || {};
     for (const c of CAMPOS_EN) if (!f[c]) throw new Error(`Artigo en/${tipo}/${slug}: falta o campo "${c}" no cabeçalho.`);
-    const capaEn = pt.capa && { ...pt.capa, alt: f.capaAlt || pt.capa.alt, legenda: f.capaLegenda || pt.capa.legenda };
+    // capa com texto em inglês, se houver: public/images/aprenda/capas/en/<slug>.webp (+ -sm.webp e .jpg); senão, a mesma do português
+    const baseEn = `/images/aprenda/capas/en/${slug}`;
+    const arqEn = existsSync(join(process.cwd(), 'public', 'images', 'aprenda', 'capas', 'en', `${slug}.webp`)) ? { src: `${baseEn}.webp`, sm: `${baseEn}-sm.webp`, og: `${baseEn}.jpg` } : {};
+    const capaEn = pt.capa && { ...pt.capa, ...arqEn, alt: f.capaAlt || pt.capa.alt, legenda: f.capaLegenda || pt.capa.legenda };
     return {
       ...pt, lang: 'en', capa: capaEn,
       titulo: f.titulo, termo: f.termo ?? pt.termo, resumo: f.resumo,

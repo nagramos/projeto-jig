@@ -12,8 +12,8 @@ O Jigpedia é uma enciclopédia de metal jigs, sem loja. O visual tem de parecer
 - **Cards por família** não são padrão; só com autorização do dono.
 - **Sem coração (favorito) nos cards da home.**
 - **Nunca mostrar e-mail** no site. Contato é pelo Instagram @MacroJig.
-- **Não inventar.** Texto descritivo é tradução fiel ou atribuído ao fabricante, com fonte. Ilustração (como o jig 3D) é sempre marcada como ilustração, com foto real ao lado.
-- **Um PR por tema**, build verde, validações do guia (`docs/guia-de-trabalho.md`, seção 1) antes do PR; o dono diz "merge".
+- **Não inventar.** Texto descritivo é tradução fiel ou atribuído ao fabricante, com fonte. Ilustração (como o jig 3D) aparece sempre com foto real ao lado; o jig 3D não leva aviso de "ilustração" (decisão do dono).
+- **Um PR por tema**, build verde, validações do guia (`docs/guia-de-trabalho.md`, seção 1) antes do PR. Merge sem perguntar quando não há risco (ver o guia, seção 1).
 
 ## 2. Tokens (fonte: `src/styles/global.css`)
 Paleta "Tetsukon": azul de mar fundo, vermelhão como acento, branco e cinzas frios, ondas seigaiha. O site é **claro**; faixas escuras são índigo com seigaiha.

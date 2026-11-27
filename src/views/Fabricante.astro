@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
+import Compartilhar from '../components/Compartilhar.astro';
 import { fabricantes, FAIXAS, series, faixaTotal, totalCores, faixasDoJig, rotuloPais, nomePais, urlFab, urlJig, pesos, textoPesos } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 import { tituloFab, descricaoFab } from '../lib/seo.js';
@@ -85,18 +86,18 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
       <OrigemMarca code={fab.country} claro lang={lang} />
       <div class="facts">
         <div><b>{jigsFab.length}</b><span>{t('modelos')}</span></div>
-        <div><b>{faixaTotal(jigsFab, lang) || '—'}</b><span>{t('pesos')}</span></div>
+        <div><b>{faixaTotal(jigsFab, lang) || '—'}</b><span>{t('faixa de peso')}</span></div>
         <div><b>{cores || '—'}</b><span>{t('cores cadastradas')}</span></div>
       </div>
     </div>
-    {links.length > 0 && (
-      <div class="maker-links">
-        {links.map(l => <a class="mlink" href={l.url} target="_blank" rel="noopener" set:html={`<i>${l.icone}</i>${l.nome}`} />)}
-      </div>
-    )}
+    <div class="maker-links">
+      {links.map(l => <a class="mlink" href={l.url} target="_blank" rel="noopener" set:html={`<i>${l.icone}</i>${l.nome}`} />)}
+      <Compartilhar so="compartilhar" variante="mlink" lang={lang} />
+    </div>
   </div>
 
   <main class="wrap">
+    {ed?.abertura && <p class="abertura">{L(ed.abertura)}</p>}
     {famDados.length >= 2 && (
       <section class="familias" aria-labelledby="familias-t">
         <div class="sec-head"><h2 id="familias-t">{t('Jigs {m} por família', { m: fab.name })}</h2></div>
@@ -148,9 +149,38 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
       </div>
     </section>
 
+    {ed?.organizacao && (
+      <section class="editorial" aria-labelledby="org-t">
+        <div class="sec-head"><h2 id="org-t">{t('Como a linha se organiza')}</h2></div>
+        <p>{L(ed.organizacao)}</p>
+      </section>
+    )}
+
+    {ed?.familias && (
+      <section class="editorial fam-detalhe" aria-labelledby="famd-t">
+        <div class="sec-head"><h2 id="famd-t">{t('Cada família em detalhe')}</h2></div>
+        {famDados.filter(s => s.chave !== '__outros' && ed.familias[s.nome]).map(s => <article data-fam={s.chave}><h3>{s.nome}</h3><p>{L(ed.familias[s.nome])}</p></article>)}
+        {ed.outros && <article data-fam="__outros"><h3>{t('Outros modelos')}</h3><p>{L(ed.outros)}</p><ul>{ed.outros.modelos.map(x => <li><b>{x.nome}</b>: {L(x)}</li>)}</ul></article>}
+      </section>
+    )}
+
+    {ed?.linhaDoTempo?.length > 0 && (
+      <section class="editorial linha-tempo" aria-labelledby="lt-t">
+        <div class="sec-head"><h2 id="lt-t">{t('Linha do tempo')}</h2></div>
+        <ol>{ed.linhaDoTempo.map(x => <li><b>{x.ano}</b><span>{L(x)}</span></li>)}</ol>
+      </section>
+    )}
+
+    {faq.length > 0 && (
+      <section class="faq" aria-labelledby="faq-t">
+        <div class="sec-head"><h2 id="faq-t">{t('Perguntas frequentes sobre {m}', { m: fab.name })}</h2></div>
+        {faq.map(([q, a]) => <details><summary><h3>{q}</h3></summary><p>{a}</p></details>)}
+      </section>
+    )}
+
     {(resumo || historia || dados.length > 0 || fab.filhas || fab.marcaMae) && (
       <details class="sobre-linha" id="sobre">
-        <summary><span class="sl-t">{t('Sobre {n}', { n: fab.name })}</span><span class="sl-s">{[paisNome, fab.founded ? t('desde {a}', { a: fab.founded }) : ''].filter(Boolean).join(', ')}</span></summary>
+        <summary><h2 class="sl-t">{t('Sobre {n}', { n: fab.name })}</h2><span class="sl-s">{[paisNome, fab.founded ? t('desde {a}', { a: fab.founded }) : ''].filter(Boolean).join(', ')}</span></summary>
         <div class="sl-corpo sobre-marca">
           {dados.length > 0 && <dl class="dados-marca">{dados.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
           {resumo && <p>{resumo}</p>}
@@ -159,25 +189,8 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
           {fab.filhas && <p>{t('Marcas do grupo')}: {fab.filhas.map((x, i) => <>{i > 0 && ', '}<a href={urlFab(x, lang)}>{x.name}</a></>)}</p>}
           {fab.marcaMae && <p>{t('Parte do grupo')} <a href={urlFab(fab.marcaMae, lang)}>{fab.marcaMae.name}</a>.</p>}
           {historia && historia.split('\n\n').map(p => <p>{p}</p>)}
-          {ed?.organizacao && <><h3 class="sub-marca">{t('Como a linha se organiza')}</h3><p>{L(ed.organizacao)}</p></>}
-          {ed?.familias && <div class="fam-detalhe">
-            <h3 class="sub-marca">{t('Cada família em detalhe')}</h3>
-            {famDados.filter(s => s.chave !== '__outros' && ed.familias[s.nome]).map(s => <article data-fam={s.chave}><h4>{s.nome}</h4><p>{L(ed.familias[s.nome])}</p></article>)}
-            {ed.outros && <article data-fam="__outros"><h4>{t('Outros modelos')}</h4><p>{L(ed.outros)}</p><ul>{ed.outros.modelos.map(x => <li><b>{x.nome}</b>: {L(x)}</li>)}</ul></article>}
-          </div>}
-          {ed?.linhaDoTempo?.length > 0 && <div class="linha-tempo">
-            <h3 class="sub-marca">{t('Linha do tempo')}</h3>
-            <ol>{ed.linhaDoTempo.map(x => <li><b>{x.ano}</b><span>{L(x)}</span></li>)}</ol>
-          </div>}
         </div>
       </details>
-    )}
-
-    {faq.length > 0 && (
-      <section class="faq" aria-labelledby="faq-t">
-        <div class="sec-head"><h2 id="faq-t">{t('Perguntas frequentes sobre {m}', { m: fab.name })}</h2></div>
-        {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
-      </section>
     )}
 
     <aside class="nota-indep">
@@ -206,7 +219,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
     if (painel) {
       const art = serie && document.querySelector(`article[data-fam="${CSS.escape(serie)}"]`);
       if (art) {
-        document.getElementById('fp-t').textContent = art.querySelector('h4').textContent;
+        document.getElementById('fp-t').textContent = art.querySelector('h3').textContent;
         const fp = document.getElementById('fp-p'); fp.textContent = art.querySelector('p').textContent; fp.hidden = true;
         document.getElementById('fp-mais').setAttribute('aria-expanded', 'false'); painel.classList.remove('aberto');
         painel.hidden = false;

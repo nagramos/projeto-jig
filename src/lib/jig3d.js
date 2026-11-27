@@ -753,5 +753,10 @@ export function montarJig(THREE, palco, { reduz = false } = {}) {
     temLuz(slug) {
       return paletas.has(slug) ? PINTURAS[slug].luz ?? '' : '';
     },
+    // Põe o jig num ângulo fixo (radianos); usado nas capturas de teste.
+    girar(radianos) {
+      angulo = radianos % VOLTA;
+      agenda();
+    },
   };
 }

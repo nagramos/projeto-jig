@@ -14,7 +14,8 @@
     "ler:versoes": "node ferramentas/ler-versoes-navegador.cjs",
     "importar:fotos": "node ferramentas/importar-fotos.js",
     "auditoria": "node ferramentas/auditoria.js",
-    "jiglab:build": "node ferramentas/novos/jiglab-minificar.js"
+    "jiglab:build": "node ferramentas/novos/jiglab-minificar.js",
+    "importar:pacote": "node ferramentas/importar-pacote.js"
   },
   "dependencies": {
     "astro": "7.4.1",

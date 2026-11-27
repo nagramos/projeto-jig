@@ -150,10 +150,10 @@ const jsonLd = [
             {(v.colors || []).length > 0 && (
               <div class="cores">
                   {v.colors.map(c => (
-                    <div class:list={['cor', { ilustrativa: !c.image }]} data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={`#${c.code} ${c.name}`}>
+                    <div class:list={['cor', { ilustrativa: !c.image }]} data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={c.code != null && c.code !== '' ? `#${c.code} ${c.name}` : c.name}>
                       {(c.image || (!jig.semFotoIlustrativa && (v.image || jig.images?.main))) && <img src={c.image || v.image || jig.images.main} alt={c.image ? `${jig.name} ${fab.name} · ${c.name}` : t('{j} (foto ilustrativa)', { j: jig.name })} loading="lazy" decoding="async">}
                       {!c.image && !jig.semFotoIlustrativa && (v.image || jig.images?.main) && <span class="ilus">{t('Foto ilustrativa')}</span>}
-                      <b>#{c.code}{c.isNew && <span class="novo">{t('NOVA')}</span>}</b>
+                      <b>{c.code != null && c.code !== '' && `#${c.code}`}{c.isNew && <span class="novo">{t('NOVA')}</span>}</b>
                       <div class="n">{c.name}</div>
                       <div class="ja jp">{c.nameJa}</div>
                       {termosDaCor(c.nameJa).length > 0 && <div class="cor-termos">{termosDaCor(c.nameJa).map(x => <a href={urlTermoCor(x, lang)}>{x.nome}</a>)}</div>}
@@ -169,7 +169,7 @@ const jsonLd = [
                   <thead><tr><th>{t('Cor')}</th><th>{t('Código JAN por peso')}</th></tr></thead>
                   <tbody>
                     {v.colors.filter(c => c.jan?.length).map(c => (
-                      <tr><th scope="row">#{c.code} {c.name}</th><td>{janDaCor(c, lang).map(j => <span class="jan-cod">{j.peso != null && <small>{num(j.peso)} g</small>}{j.codigo}</span>)}</td></tr>
+                      <tr><th scope="row">{c.code != null && c.code !== '' && `#${c.code} `}{c.name}</th><td>{janDaCor(c, lang).map(j => <span class="jan-cod">{j.peso != null && <small>{num(j.peso)} g</small>}{j.codigo}</span>)}</td></tr>
                     ))}
                   </tbody>
                 </table></div>

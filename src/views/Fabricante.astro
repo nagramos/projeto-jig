@@ -6,6 +6,7 @@ import Compartilhar from '../components/Compartilhar.astro';
 import { fabricantes, FAIXAS, series, faixaTotal, totalCores, faixasDoJig, rotuloPais, nomePais, urlFab, urlJig, pesos, textoPesos } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 import { tituloFab, descricaoFab } from '../lib/seo.js';
+import SILHUETAS from '../../data/familias-silhuetas.json';
 
 const { fab, lang = 'pt' } = Astro.props;
 const t = tr(lang);
@@ -99,24 +100,51 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
   <main class="wrap">
     {ed?.abertura && <p class="abertura">{L(ed.abertura)}</p>}
     {famDados.length >= 2 && (
-      <section class="familias" aria-labelledby="familias-t">
-        <div class="sec-head"><h2 id="familias-t">{t('Jigs {m} por família', { m: fab.name })}</h2></div>
-        <div class="fam-grade">
-          {famDados.map(s => {
-            const c = ed?.cartoes?.[s.chave];
-            return (
-              <a class="fam" href={`?serie=${encodeURIComponent(s.chave)}#modelos`} data-s={s.chave}>
-                <span class="fam-img">{s.foto ? <img src={s.foto} alt={`${fab.name} ${s.nome}`} loading="lazy" decoding="async"> : null}</span>
-                <span class="fam-txt">
-                  <b>{s.nome}</b>
-                  {c && <span class="fam-curta">{L(c.curta)}</span>}
-                  <span class="fam-n">{s.quantidade === 1 ? t('{n} modelo', { n: s.quantidade }) : t('{n} modelos', { n: s.quantidade })}</span>
-                  <small>{[s.faixa, s.cores ? t('{n} cores', { n: s.cores }) : ''].filter(Boolean).join(', ')}</small>
-                </span>
-              </a>
-            );
-          })}
-        </div>
+      <section class={ed?.cartoes ? 'familias fam-indice' : 'familias'} aria-labelledby="familias-t">
+        {ed?.cartoes ? (
+          // cartão de linha (índice editorial com silhuetas): só nas marcas com SEO-02; nunca usado para jigs
+          <div class="fi-corpo">
+            <div class="fi-intro">
+              <h2 id="familias-t">{t('Jigs {m} por família', { m: fab.name })}</h2>
+              <p>{t('{f} famílias e {k} modelos. Toque numa família para ver só os modelos dela.', { f: famDados.filter(s => s.chave !== '__outros').length, k: jigsFab.length })}</p>
+            </div>
+            <div class="fam-lista">
+              {famDados.map(s => {
+                const c = ed.cartoes[s.chave];
+                const sil = (SILHUETAS[fab.id]?.[s.chave]?.silhuetas || []).slice(0, 3);
+                return (
+                  <a class="fam" href={`?serie=${encodeURIComponent(s.chave)}#modelos`} data-s={s.chave}>
+                    <span class="fam-txt">
+                      <b>{s.nome}</b>
+                      <span class="fam-n">{[c?.uso ? L(c.uso) : '', s.quantidade === 1 ? t('{n} modelo', { n: s.quantidade }) : t('{n} modelos', { n: s.quantidade })].filter(Boolean).join(' · ')}</span>
+                    </span>
+                    {sil.length > 0 && <span class={`fam-emb n${sil.length}`} aria-hidden="true">{sil.map(x => <svg viewBox={x.viewBox} preserveAspectRatio="xMidYMid meet" fill="currentColor"><path d={x.d} /></svg>)}</span>}
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+        ) : (
+          <>
+            <div class="sec-head"><h2 id="familias-t">{t('Jigs {m} por família', { m: fab.name })}</h2></div>
+            <div class="fam-grade">
+              {famDados.map(s => {
+                const c = ed?.cartoes?.[s.chave];
+                return (
+                  <a class="fam" href={`?serie=${encodeURIComponent(s.chave)}#modelos`} data-s={s.chave}>
+                    <span class="fam-img">{s.foto ? <img src={s.foto} alt={`${fab.name} ${s.nome}`} loading="lazy" decoding="async"> : null}</span>
+                    <span class="fam-txt">
+                      <b>{s.nome}</b>
+                      {c && <span class="fam-curta">{L(c.curta)}</span>}
+                      <span class="fam-n">{s.quantidade === 1 ? t('{n} modelo', { n: s.quantidade }) : t('{n} modelos', { n: s.quantidade })}</span>
+                      <small>{[s.faixa, s.cores ? t('{n} cores', { n: s.cores }) : ''].filter(Boolean).join(', ')}</small>
+                    </span>
+                  </a>
+                );
+              })}
+            </div>
+          </>
+        )}
         <div class="fam-painel" id="fam-painel" hidden>
           <div class="fp-top">
             <h3 id="fp-t"></h3>

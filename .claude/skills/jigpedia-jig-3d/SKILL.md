@@ -8,11 +8,12 @@ description: Manual do jig 3D ilustrativo do Jigpedia — moldes (longo e curto)
 Um jig **fictício**, desenhado em código, que mostra as cores do dicionário (`data/cores-termos.json`) girando. Ele não é produto nem cópia de modelo: é ilustração. **Não usar aviso de "ilustração"** na página (decisão do dono, 26/11/2026): o que mostra o que é real são **as 3 fotos reais** da cor, sempre ao lado do jig, legendadas com fabricante, modelo e cor. Siga também a skill `jigpedia-ui` (tokens, celular primeiro).
 
 ## 0. Onde está o código (versão no ar desde 26/11/2026: JIG3D-03, feita no GPT e ajustada aqui)
-- `src/lib/jig3d.js`: o módulo inteiro (geometria, as 22 receitas em `PINTURAS`, shader GLSL de pintura e luz, olho, texto, aura). Interface: `montarJig(THREE, palco, { reduz })` devolve `{ pinta(slug), molde('longo'|'curto'), escuro(bool), temLuz(slug), luzApagada() }`.
+- `src/lib/jig3d.js`: o módulo inteiro (geometria, as 22 receitas em `PINTURAS`, shader GLSL de pintura e luz, olho, texto, aura). Interface: `montarJig(THREE, palco, { reduz })` devolve `{ pinta(slug), molde('longo'|'curto'), escuro(bool), temLuz(slug), luzApagada(), girar(radianos) }` (`girar` fixa o ângulo; serve para as capturas de teste).
 - `src/lib/jig3d-perfis.json`: perfis medidos dos dois moldes.
 - `src/components/ProvadorCores.astro`: dial, botões, fotos reais e carga preguiçosa (`import('three')` só quando o palco aparece).
 - `src/styles/global.css`, regras `.prov-*` (inclui o esfumado das bordas no modo escuro: `.prov-palco.escuro canvas`).
 - `referencia/LEIA-PRIMEIRO-JIG3D-03.md`: notas do GPT (o que mudou, medições, tabela das 22 cores).
+- `previa/`: prévia e capturas de teste (seção 9). `referencia/molde-longo-samurai/`: as 4 fotos de forma do molde longo novo.
 - Histórico: `referencia/jig-lab.html` é a versão anterior (textura pintada em canvas), mantida só para consulta; **não** é mais o que está no site.
 
 Para mudar o jig: editar `src/lib/jig3d.js`, `npm run build`, testar como na seção 9, PR e merge (guia de trabalho).
@@ -23,10 +24,12 @@ Para mudar o jig: editar `src/lib/jig3d.js`, `npm run build`, testar como na se�
 - No site o three.js 0.149 vem do npm (`import('three')`), não do CDN.
 
 ## 2. Moldes (etapa 1, aprovada)
-- **Dois moldes, em escala:** **longo** (comprimento 3.4, proporção do Yo-Zuri Blanka Special) e **curto** (2.0, proporção do Major Craft Jigpara Short). O médio (Zeake R-Sardine) foi descartado pelo dono.
+- **Dois moldes, em escala:** **longo** (comprimento 3.4; ver "Molde longo novo" abaixo, a proporção antiga era a do Yo-Zuri Blanka Special e está em `referencia/perfis.json`) e **curto** (2.0, proporção do Major Craft Jigpara Short). O médio (Zeake R-Sardine) foi descartado pelo dono.
 - O perfil vem de `referencia/extrair-perfil.py`, que mede a proporção na foto oficial (dorso e ventre ao longo do comprimento) e suaviza. É só proporção: nada de marca, texto ou detalhe do modelo.
 - **Geometria** (`geoMolde`): anéis ao longo do comprimento; seção quase retangular (laterais planas: expoente .45 na espessura, .85 na altura); espessura = 15% da altura local; pontas arredondadas com o fator `ponta`; argolas sólidas (toro) nas duas pontas; cabeça em +x.
 - **UV:** `u` = volta em torno do corpo (dorso em u=.5), `v` = comprimento (0 cauda, 1 cabeça). Na pintura: `t` = comprimento, `s = -cos(2πu)` = +1 no dorso, -1 no ventre.
+- **Forma de cada molde** em `MOLDES` (`jig3d.js`): `corte` (`'reto'` = seção quase retangular; `'lente'` = flancos planos que fecham numa quina arredondada no dorso e no ventre, `lente(a) = (1-|a|^3)^.7`), `espessura` (meia espessura ÷ altura local) e `olho` ([t, desvio vertical ÷ meia altura]). A pintura usa o flanco da seção de referência (`face` do shader), então afinar a geometria não apaga texto nem olho.
+- **Molde longo novo (27/11/2026, em teste, ainda não aprovado pelo dono):** proporção do Daiwa Samurai Jig R, medida na foto rosa de lado (`referencia/molde-longo-samurai/vista-1.webp`) com `referencia/medir-contorno-colunas.py` + `referencia/perfil-de-colunas.py`. Correções à mão: na cabeça (x < 121 na foto) o anel e a linha do assist foram trocados por reta do nariz (81,337) ao dorso; na barriga (x < 110) idem; na cauda (x > 500) a peça do olhal foi trocada por reta até a ponta (527,339). Altura máxima 20% do comprimento, a 60% da cauda (a foto azul deu o mesmo). Corte `'lente'`, espessura .13 e olho em t=.90, desvio .22. A espessura é **estimada** (a foto de cima é oblíqua); falta uma foto de frente para medir.
 - **Corpo liso.** Relevo de escamas foi testado e **rejeitado** (cria forma que não existe no jig). Não usar normal map de escamas.
 
 ## 3. Olho
@@ -70,7 +73,19 @@ Cada cor é só pintura, em camadas:
 3. Definir `m`, `r`, `ir`, `fl` e a cor do texto. Conferir ao lado das fotos reais.
 
 ## 9. Roteiro de teste (antes de mostrar ao dono)
+**Ferramentas prontas (`previa/`):**
+- `bash .claude/skills/jigpedia-jig-3d/previa/montar.sh <pasta>`: empacota `src/lib/jig3d.js` numa página sozinha (`<pasta>/index.html?cor=iwashi&molde=longo&parado`), sem precisar do build do site.
+- `node previa/capturar.cjs <pasta> <prefixo> <cor> <molde> -0.26,0,-0.8,-1.3`: capturas em ângulos fixos (-0.26 é a posição de abertura do site; 0 é de lado).
+- `node previa/capturar.cjs <pasta> <pasta-quadros> <cor> <molde> volta:120` e depois `ffmpeg -framerate 24 -i <pasta-quadros>/%03d.png -vf "scale=1280:-2,format=yuv420p" -c:v libx264 -crf 18 volta.mp4`: vídeo de uma volta inteira.
+- O Playwright precisa rodar de uma pasta fora do repositório (copie `capturar.cjs` para lá).
+
 Capturas com Playwright e WebGL por software (ver `jigpedia-ui`, seção 6), com `reducedMotion:'reduce'` para o jig ficar parado na mesma posição:
 - desktop 1280: iwashi, akakin, gold, holo, mirror, chartreuse, pink, zebra; glow com e sem luz; keimura com e sem UV; molde curto;
 - celular 390: o módulo cabe numa tela e não há rolagem lateral;
 - comparar cada cor com as 3 fotos reais.
+
+## 10. Trabalho em andamento (atualize ao retomar)
+- **Branch:** `claude/confident-dijkstra-lo5mi0` (sem PR em 27/11/2026). Tem o molde longo novo, a correção do texto (a textura do texto é lida fora do `if`; dentro dele a GPU errava o mipmap e desenhava traços finos em volta) e `girar()`. Para retomar num chat novo: `git fetch origin claude/confident-dijkstra-lo5mi0` e trabalhar a partir dele.
+- **Esperando o dono:** aprovar o molde longo novo (vídeo da volta e closes já enviados em iwashi).
+- **Pendências do molde novo:** (1) nariz mais anguloso e alto, como no jig real; (2) cauda terminando em ponta fina na linha do dorso (hoje fecha no centro); (3) espessura medida numa foto de frente; (4) conferir as 22 cores, sobretudo **gold**, que ganhou reflexos rosados em "V" fortes com os flancos curvos; (5) celular 390.
+- **JIG3D-04 (GPT):** `docs/prompts-gpt/JIG3D-04.md` + `docs/prompts-gpt/anexos/pacote-jig3d-04.zip` pedem ao GPT para trocar o corpo do molde longo pelo modelo 3D dele, mantendo pintura, luz e efeitos. O contrato da malha (atributo `paintCoord` = t, s, flanco, y local; eixos; escala; `medidas(t)`) está em `CONTRATO-MALHA.md` dentro do ZIP. Quando o ZIP voltar: testar com `previa/`, comparar com o molde atual e com as fotos, revisar o `SKILL-atualizacao.md` dele antes de mexer nesta skill.

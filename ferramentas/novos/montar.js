@@ -1,17 +1,22 @@
 // Monta o cadastro completo de um modelo a partir de dados já extraídos (usado para
 // fabricantes cujos sites são lidos uma vez, sem leitor automático).
 //   import { gravarModelo, gravarFabricante } from './montar.js';
-// As fotos são baixadas e convertidas para WebP 800 px em public/images/jigs/<fab>/<modelo>/.
+// As fotos são baixadas e convertidas para WebP 800 px. Foto que já existe em public/images/jigs/<fab>/<modelo>/ continua lá;
+// foto nova vai para o R2 (https://fotos.jigpedia.com/jigs/<fab>/<modelo>/), que não conta no limite de 20.000 arquivos
+// do site (decisão de 28/11/2026). FOTOS_LOCAL=1 grava em public/ como antes. Rodar com NODE_USE_ENV_PROXY=1.
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 import { DATA, PUBLIC, lerJson, gravarJson, hoje, baixar, pausa } from '../lib/comum.js';
+import { enviarR2 } from '../lib/r2.js';
 
+// devolve o endereço da foto para a ficha: /images/... (já no site) ou https://fotos.jigpedia.com/... (R2)
 async function salvarImagem(url, destino, aparar = false) {
-  if (fs.existsSync(destino)) return true;
+  const local = '/' + path.relative(PUBLIC, destino).split(path.sep).join('/');
+  if (fs.existsSync(destino)) return local;
   // caminho local (ex.: recorte de uma tabela de cores) ou endereço na internet
   const buf = url.startsWith('/') ? fs.readFileSync(url) : await baixar(url, { binario: true });
-  fs.mkdirSync(path.dirname(destino), { recursive: true });
+  if (process.env.FOTOS_LOCAL) fs.mkdirSync(path.dirname(destino), { recursive: true });
   let img = sharp(buf);
   if (aparar) {
     // fotos de estúdio em fundo claro: corta a margem em volta do jig e deixa 5% de respiro, para ele preencher o cartão
@@ -19,8 +24,9 @@ async function salvarImagem(url, destino, aparar = false) {
     const pad = Math.round(Math.max(info.width, info.height) * 0.05);
     img = sharp(data).extend({ top: pad, bottom: pad, left: pad, right: pad, background: '#ffffff' });
   }
-  await img.resize({ width: 800, height: 800, fit: 'inside', withoutEnlargement: true }).webp({ quality: 84 }).toFile(destino);
-  return true;
+  img = img.resize({ width: 800, height: 800, fit: 'inside', withoutEnlargement: true }).webp({ quality: 84 });
+  if (process.env.FOTOS_LOCAL) { await img.toFile(destino); return local; }
+  return enviarR2(local.replace(/^\/images\//, ''), await img.toBuffer());
 }
 
 export function gravarFabricante(f) {
@@ -50,7 +56,7 @@ export async function gravarModelo(m) {
     const nomeArq = code.replace(/[^\w-]/g, '_').padStart(3, '0') + '.webp';
     let image = null;
     if (c.image) {
-      try { await salvarImagem(c.image, path.join(pastaImg, nomeArq), !!m.aparar); image = `/images/jigs/${m.fab}/${m.slug}/${nomeArq}`; }
+      try { image = await salvarImagem(c.image, path.join(pastaImg, nomeArq), !!m.aparar); }
       catch (e) { console.log(`   ! foto ${m.slug} ${code}: ${e.message}`); }
       await pausa(120);
     }
@@ -60,7 +66,7 @@ export async function gravarModelo(m) {
   const galeria = [];
   for (const [i, src] of (m.galeria || []).entries()) {
     const nome = `g${String(i + 1).padStart(2, '0')}.webp`;
-    try { await salvarImagem(src, path.join(pastaImg, nome)); galeria.push(`/images/jigs/${m.fab}/${m.slug}/${nome}`); }
+    try { galeria.push(await salvarImagem(src, path.join(pastaImg, nome))); }
     catch (e) { console.log(`   ! galeria ${m.slug} ${nome}: ${e.message}`); }
     await pausa(120);
   }

@@ -15,7 +15,7 @@ Jigpedia (https://jigpedia.com): enciclopédia dos jigs (iscas metálicas) de to
 
 ## Onde está cada coisa
 - Dados: `data/manufacturers/`, `data/jigs/<marca>/`, notícias em `data/noticias*.json`.
-- Importadores: `ferramentas/novos/` (idempotentes); brutos em `ferramentas/brutos/`.
+- Importadores: `ferramentas/novos/` (idempotentes); brutos em `ferramentas/brutos/`. Fotos de importações novas vão para o R2 (`https://fotos.jigpedia.com`, ver `ferramentas/lib/r2.js`); rodar com `NODE_USE_ENV_PROXY=1`.
 - Prompts e pacotes para o GPT: `docs/prompts-gpt/` (JP-01 a JP-22, BR-01, AM-01), `docs/instagram/` (carrossel PT e EN).
 - Pendências do catálogo: `docs/Pendencias-importacao.md`. Ideias e planos: `docs/Melhorias-do-projeto.md`, `docs/Idiomas-e-SEO.md`.
 - Artigos: `src/artigos/` (glossário e guias), fontes em `docs/artigos/FONTES.md`; painel de edição em `/admin`.

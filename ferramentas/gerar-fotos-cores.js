@@ -25,7 +25,7 @@ for (const t of termos) {
     const cores = [...(j?.colors || []), ...(j?.versions || []).flatMap(v => v.colors || [])];
     const cor = cores.find(c => String(c.code) === codigo);
     if (!cor?.image) { console.warn(`sem foto: ${t.slug} ${id}`); continue; }
-    await sharp(path.join(raiz, 'public', cor.image))
+    await sharp(/^https?:/.test(cor.image) ? Buffer.from(await (await fetch(cor.image)).arrayBuffer()) : path.join(raiz, 'public', cor.image)) // foto no R2 ou no site
       .flatten({ background: '#ffffff' })
       .trim({ background: '#ffffff', threshold: 20 })
       .extend({ top: 6, bottom: 6, left: 6, right: 6, background: '#ffffff' })

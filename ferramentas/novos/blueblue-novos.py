@@ -3,7 +3,8 @@
 TRACY (vibration de chapa metálica) e os jigs com corpo de shad liberados pelo dono ("jigs com shad"): JOLTY, JOLTY mini,
 JOLTY 45・55 (jig head com soft shad e, no 45/55, lâmina) e JOL MOORE (jig head com soft, sistema Dual Hold).
 Fora do escopo: a LEPTIS (130/150 g, família nova acima de 60 g; aguarda o dono), as jig heads e os softs vendidos avulsos
-(peças de reposição) e a NINJARI (jig head com soft reto para wind, aguarda o dono).
+(peças de reposição).
+NINJARI Set (jig head com soft reto para wind) liberado pelo dono em 28/11/2026.
 
 Uso: blueblue-novos.py PASTA_HTML PASTA_FOTOS
   PASTA_HTML: páginas salvas como d_<slug>.html. PASTA_FOTOS: recebe <slug>/<código>.webp (fundo branco, recorte justo),
@@ -22,7 +23,10 @@ MODELOS = {
     'jolty-mini':  ('002827', 'JOLTY mini', 'ジョルティmini', 'jig-hibrido'),
     'jolty-45-55': ('005424', 'JOLTY 45・55', 'ジョルティ45・55', 'jig-hibrido'),
     'jolmoore':    ('006052', 'JOL MOORE', 'ジョルムーア', 'jig-hibrido'),
+    'ninjari':     ('003170', 'NINJARI Set', 'ニンジャリセット', 'jig-hibrido'),   # liberado pelo dono em 28/11/2026
 }
+# a página do conjunto Ninjari dá só os tamanhos S/M/L; os pesos (com o soft) estão na página da jig head (item 000772)
+PESOS = {'ninjari': [13.0, 20.0, 32.0]}
 TEXTOS = json.load(open(f'{RAIZ}/ferramentas/brutos/blueblue/textos-2026-11-28.json'))
 pasta_html, pasta_fotos = sys.argv[1], sys.argv[2]
 
@@ -49,8 +53,10 @@ for slug, (iid, nome, nome_ja, cat) in MODELOS.items():
     assert len(imgs) == len(nomes), (slug, len(imgs), len(nomes))
     imgs, nomes = imgs[:-1], nomes[:-1]          # o último é o logo e o nome da série
     L = linhas(h)
-    pesos_txt = next(l for l in L if re.search(r'重さ|ジグヘッド重量', l))
-    pesos = [float(x) for x in re.findall(r'(\d+(?:\.\d+)?)', pesos_txt.split('：')[-1].split(']')[-1])]
+    if slug in PESOS: pesos = PESOS[slug]
+    else:
+        pesos_txt = next(l for l in L if re.search(r'重さ|ジグヘッド重量', l))
+        pesos = [float(x) for x in re.findall(r'(\d+(?:\.\d+)?)', pesos_txt.split('：')[-1].split(']')[-1])]
     disp = {}
     for l in L:
         m = re.match(r'^(.+?)\s*×\s*(\d+(?:\.\d+)?)\s*[gｇ]', l)

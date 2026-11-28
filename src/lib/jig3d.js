@@ -487,7 +487,7 @@ function criarAura(THREE) {
   return new THREE.Mesh(new THREE.PlaneGeometry(1, 1), material);
 }
 
-export function montarJig(THREE, palco, { reduz = false } = {}) {
+export function montarJig(THREE, palco, { reduz = false, aoMudarLuz } = {}) {
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
   renderer.outputEncoding = THREE.sRGBEncoding;
   renderer.setSize(1, 1, false);
@@ -562,6 +562,7 @@ export function montarJig(THREE, palco, { reduz = false } = {}) {
   let arrasto = null;
   let contextoDisponivel = true;
   let rotacaoAutomatica = true;
+  let tipoDaLuz = '';
 
   const semMovimento = () => reduz || movimento.matches;
   const precisaTrocar = () => corAtual !== corPedida || formaAtual !== formaPedida;
@@ -601,6 +602,11 @@ export function montarJig(THREE, palco, { reduz = false } = {}) {
   function estadoDaLuz() {
     const pintura = PINTURAS[corAtual];
     const tipo = luzApagadaAtual ? pintura.luz : '';
+    // Avisa a página no mesmo quadro em que a cena escurece (a cor troca no meio do giro).
+    if (tipo !== tipoDaLuz) {
+      tipoDaLuz = tipo;
+      aoMudarLuz?.(tipo);
+    }
     uniforms.modoLuz.value = tipo === 'uv' ? 2 : tipo === 'glow' ? 1 : 0;
     cena.background = tipo === 'uv' ? ultravioleta : tipo === 'glow' ? noite : null;
     aura.visible = Boolean(pintura.aura && !tipo);

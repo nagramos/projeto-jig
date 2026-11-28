@@ -11,7 +11,7 @@ Um jig **fictício**, desenhado em código, que mostra as cores do dicionário (
 - `src/lib/jig3d.js`: o módulo inteiro (geometria, as 22 receitas em `PINTURAS`, shader GLSL de pintura e luz, olho, texto, aura). Interface: `montarJig(THREE, palco, { reduz })` devolve `{ pinta(slug), molde('longo'|'curto'), escuro(bool), temLuz(slug), luzApagada() }`.
 - `src/lib/jig3d-perfis.json`: perfis medidos dos dois moldes.
 - `src/components/ProvadorCores.astro`: dial, botões, fotos reais e carga preguiçosa (`import('three')` só quando o palco aparece).
-- `src/styles/global.css`, regras `.prov-*` (inclui o esfumado das bordas no modo escuro: `.prov-palco.escuro canvas`).
+- `src/styles/global.css`, regras `.prov-*` (inclui o fundo do modo escuro: `.prov-palco.escuro::before`, e `.uv` para a keimura).
 - `referencia/LEIA-PRIMEIRO-JIG3D-03.md`: notas do GPT (o que mudou, medições, tabela das 22 cores).
 - Histórico: `referencia/jig-lab.html` é a versão anterior (textura pintada em canvas), mantida só para consulta; **não** é mais o que está no site.
 
@@ -19,7 +19,7 @@ Para mudar o jig: editar `src/lib/jig3d.js`, `npm run build`, testar como na se�
 
 ## 1. Tecnologia
 - **three.js r149**, `https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js` (última versão com build global e com `iridescence` no `MeshPhysicalMaterial`). No site, carregar só quando o módulo entra na tela; sem WebGL, o módulo mostra nome, fotos reais e botão, sem o jig.
-- Tudo é gerado em código, sem arquivo de modelo. **A pintura é feita na GPU** (shader GLSL com uniforms por cor: pigmentos do dorso ao ventre, pó metálico, película, verniz e o padrão da cor em `PADRAO`). Trocar de cor só muda parâmetros; o texto usa uma máscara de 384×96. Cerca de 4.200 triângulos por molde.
+- Tudo é gerado em código, sem arquivo de modelo. **A pintura é feita na GPU** (shader GLSL com uniforms por cor: pigmentos do dorso ao ventre, pó metálico, película, verniz e o padrão da cor em `PADRAO`). Trocar de cor só muda parâmetros; o texto usa uma máscara de 1024×256 (anisotropia 8), lida fora de `if` no shader para o mipmap não desenhar um traço na borda da faixa. Cerca de 4.200 triângulos por molde.
 - No site o three.js 0.149 vem do npm (`import('three')`), não do CDN.
 
 ## 2. Moldes (etapa 1, aprovada)
@@ -37,14 +37,15 @@ Preto, com **um ponto branco grande voltado para a cauda** e um ponto pequeno do
 - **Nunca com borda.** Cor: preto em jig claro, branco em jig escuro. Fixos pelo dono:
   - preto: glow, iwashi, pink, green gold, keimura, chartreuse, purple;
   - branco: gold, silver, akakin, holo;
-  - zebra: vermelho do site (`--shu` #d4432a).
+  - zebra: vermelho do site (`--shu` #d4432a). Sob o texto a listra escura fica mais rala (62%) para a letra ler.
+  - Com a luz apagada (glow e zebra), a letra fica quase preta: a serigrafia bloqueia o fósforo, como no jig real.
   - Os demais: preto se a pintura perto da cauda for clara (luminância > .55), senão branco.
 
 ## 5. Pintura (etapa 2, aprovada; hoje feita no shader, receitas em `PINTURAS`)
 Cada cor é só pintura, em camadas:
 1. **Pigmento e degradê** do dorso ao ventre (`grad(s, [[s, cor], ...])`), calibrados pelas 3 fotos reais escolhidas (`public/images/cores/<termo>-<n>.webp`).
 2. **Pó metálico** (`fl`): variação fina de brilho na cor dos metálicos.
-3. **Película iridescente** (`ir`): forte na holo (1), leve nas cores com papel holográfico (.25 a .5), zero nas tintas.
+3. **Película iridescente** (`ir`): forte na holo (1), leve nas cores com papel holográfico (.25 a .5), zero nas tintas (a chartreuse estava com .52 e foi zerada em 28/11/2026).
 4. **Metal/rugosidade** (`m`, `r`): metais 1/.13–.17; tintas 0–.15/.35–.45; mirror 1/.03.
 5. **Padrões de cor** (não relevo): pintas irregulares da iwashi (só depois do texto, t > .42), linha lateral, faixa azul da kibinago, barras onduladas da saba, listras da zebra **até a barriga**, faixas pastel da candy, cabeça vermelha da red head.
 - **Keimura com luz normal:** cores medidas na foto real 1 (dorso azul-lavanda, meio claro, metade de baixo violeta com divisa ondulada).
@@ -56,7 +57,8 @@ Cada cor é só pintura, em camadas:
 - **Glow e zebra glow:** abrem **com a luz acesa** (decisão do dono, 26/11/2026). "Apagar a luz" escurece a cena e liga o brilho, com a barriga da glow mais forte; aí o botão vira "Acender a luz".
 - **Keimura:** abre **já em luz UV** (decisão do dono). Botão "Voltar à luz normal" / "Simular luz UV" (não "como o peixe vê", que exigiria fonte): cena violeta e brilho lilás.
 - A cor que abre no escuro é definida em `jig3d.js` (`escurecer = ... === 'keimura'`, em dois lugares). O botão lê `jig.luzApagada()` depois de `pinta()`.
-- **Modo escuro:** o fundo da cena esfuma nas bordas (máscara CSS no canvas quando o palco tem a classe `escuro`), nunca um retângulo duro.
+- **Modo escuro:** o canvas é sempre transparente; o escuro é um degradê radial em CSS atrás do jig (`.prov-palco.escuro::before`, tom violeta com `.uv`), que entra em .3 s. Nunca um retângulo duro.
+- **Luz lateral:** quando o jig gira perto de 45°, o reflexo aponta para o lado e as luzes da frente somem; um painel largo e uma régua fina laterais (`lateral` em `estudio`) entram só nesse intervalo, sem mudar a vista de frente.
 - **Aura:** com a luz acesa, glow, zebra e keimura têm um brilho suave em volta (casca maior com shader aditivo, forte no centro e esmaecendo para fora, pulsando devagar). Ao apagar a luz, a aura some e o jig brilha.
 
 ## 7. Interação

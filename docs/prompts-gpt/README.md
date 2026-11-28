@@ -1,3 +1,5 @@
+> **Regra atualizada em 28/11/2026:** site próprio deixou de ser obrigatório. Entram marcas com loja oficial em marketplace, só com Instagram ou, na falta disso, vendidas por uma loja. Nos prompts abaixo, os trechos "NÃO entram: Shopee, Instagram..." e "Marcas só em marketplace ou rede social não entram" não valem mais; ajuste ao reutilizar.
+
 # Prompts de pesquisa para o GPT (Jigpedia)
 
 Como usar: abra o arquivo do prompt, copie o bloco, anexe a lista de marcas já cadastradas (peça ao Claude para gerar uma lista atual) e rode no GPT. Depois mande o ZIP de volta para o Claude analisar antes de importar.

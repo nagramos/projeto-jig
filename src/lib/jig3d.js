@@ -55,7 +55,8 @@ export const PINTURAS = {
     { padrao: PADRAO.saba }),
 };
 
-const COMPRIMENTOS = { longo: 3.4, curto: 2.0 };
+// O curto fica um pouco maior que a escala exata para não sumir no palco; as argolas não mudam.
+const COMPRIMENTOS = { longo: 3.4, curto: 2.4 };
 const PERFIL_LATERAL = [
   [-1, 0], [-.985, .35], [-.94, .62], [-.85, .85], [-.73, .960],
   [-.50, .986], [-.25, .997], [0, 1], [.25, .997], [.50, .986], [.73, .960],
@@ -72,6 +73,11 @@ const ANEIS = [
 ];
 const VOLTA = Math.PI * 2;
 const MEIA_VOLTA_MS = 470;
+const GIRO_AUTOMATICO = .00030; // rad/ms (uma volta em ~21 s)
+const VOLTA_DO_GIRO_MS = 3500; // parado esse tempo depois do toque, o giro automático volta
+const RAMPA_DO_GIRO_MS = 1200;
+const INCLINACAO_MAX = 30 * Math.PI / 180;
+const INCLINACAO_POR_PX = INCLINACAO_MAX / 130;
 const limitar = (valor, min, max) => Math.max(min, Math.min(max, valor));
 const interpolar = (a, b, f) => a + (b - a) * f;
 const suavizar = f => f * f * (3 - 2 * f);
@@ -528,6 +534,8 @@ export function montarJig(THREE, palco, { reduz = false, aoMudarLuz } = {}) {
     const comprimento = COMPRIMENTOS[nome];
     const { geometria, medidas } = criarCorpo(THREE, PERFIS[nome], comprimento);
     const grupo = new THREE.Group();
+    // Primeiro inclina em torno do próprio comprimento (mostra dorso ou ventre), depois gira na vertical.
+    grupo.rotation.order = 'YXZ';
     const cabeca = new THREE.Mesh(argolaCabeca, material);
     const cauda = new THREE.Mesh(argolaCauda, material);
     cabeca.position.set(comprimento / 2 + .062, medidas(1).centro, 0);
@@ -561,7 +569,10 @@ export function montarJig(THREE, palco, { reduz = false, aoMudarLuz } = {}) {
   let anterior;
   let arrasto = null;
   let contextoDisponivel = true;
-  let rotacaoAutomatica = true;
+  let ultimoToque = -Infinity;
+  let velocidade = 0; // rad/ms, inércia depois de soltar
+  let inclinacao = 0;
+  let inclinacaoAlvo = 0;
   let tipoDaLuz = '';
 
   const semMovimento = () => reduz || movimento.matches;
@@ -648,10 +659,21 @@ export function montarJig(THREE, palco, { reduz = false, aoMudarLuz } = {}) {
         angulo %= VOLTA;
         transicao = precisaTrocar() ? { base: angulo, tempo: 0 } : null;
       }
-    } else if (!semMovimento() && rotacaoAutomatica && !arrasto) {
-      angulo = (angulo + dt * .00030) % VOLTA;
+    } else if (!semMovimento() && !arrasto) {
+      // Inércia do arrasto e, depois de um tempo parado, o giro automático volta devagar.
+      const espera = (agora - ultimoToque - VOLTA_DO_GIRO_MS) / RAMPA_DO_GIRO_MS;
+      angulo = (angulo + dt * (velocidade + GIRO_AUTOMATICO * suavizar(limitar(espera, 0, 1)))) % VOLTA;
     }
+    if (!arrasto && velocidade) {
+      if (transicao) transicao.base += velocidade * dt;
+      velocidade *= Math.exp(-dt / 320);
+      if (Math.abs(velocidade) < 2e-6) velocidade = 0;
+    }
+    // Inclinação só enquanto arrasta; ao soltar, volta para a vertical como uma mola macia.
+    inclinacao += (inclinacaoAlvo - inclinacao) * (1 - Math.exp(-dt / (arrasto ? 70 : 150)));
+    if (Math.abs(inclinacao) < 1e-4 && !inclinacaoAlvo) inclinacao = 0;
 
+    ativo.grupo.rotation.x = inclinacao;
     ativo.grupo.rotation.y = angulo;
     estadoDaLuz();
     if (aura.visible) {
@@ -662,7 +684,7 @@ export function montarJig(THREE, palco, { reduz = false, aoMudarLuz } = {}) {
     }
     renderer.render(cena, camera);
 
-    if (!semMovimento() && (transicao || (rotacaoAutomatica && !arrasto) || aura.visible)) agenda();
+    if (!semMovimento()) agenda();
     else anterior = undefined;
   }
 
@@ -714,20 +736,30 @@ export function montarJig(THREE, palco, { reduz = false, aoMudarLuz } = {}) {
   });
   canvas.addEventListener('pointerdown', e => {
     if (semMovimento() || arrasto || e.button !== 0) return;
-    arrasto = { id: e.pointerId, x: e.clientX };
-    rotacaoAutomatica = false;
+    arrasto = { id: e.pointerId, x: e.clientX, y0: e.clientY, t: e.timeStamp };
+    velocidade = 0;
     canvas.setPointerCapture(e.pointerId);
   });
   canvas.addEventListener('pointermove', e => {
     if (!arrasto || e.pointerId !== arrasto.id || semMovimento()) return;
     const delta = (e.clientX - arrasto.x) * .012;
+    const passo = Math.max(1, e.timeStamp - arrasto.t);
     arrasto.x = e.clientX;
+    arrasto.t = e.timeStamp;
+    velocidade = interpolar(velocidade, limitar(delta / passo, -.02, .02), .5);
+    inclinacaoAlvo = limitar((e.clientY - arrasto.y0) * INCLINACAO_POR_PX, -INCLINACAO_MAX, INCLINACAO_MAX);
     if (transicao) transicao.base += delta;
     angulo = (angulo + delta) % VOLTA;
+    ultimoToque = performance.now();
     agenda();
   });
   function soltar(e) {
-    if (arrasto?.id === e.pointerId) arrasto = null;
+    if (arrasto?.id !== e.pointerId) return;
+    // Soltou parado: sem inércia. Toque sem arrasto (ou rolagem da página) não pausa o giro.
+    if (e.timeStamp - arrasto.t > 80) velocidade = 0;
+    arrasto = null;
+    inclinacaoAlvo = 0;
+    agenda();
   }
   for (const evento of ['pointerup', 'pointercancel', 'lostpointercapture']) {
     canvas.addEventListener(evento, soltar);

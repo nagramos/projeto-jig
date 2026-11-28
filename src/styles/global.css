@@ -1331,6 +1331,9 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .prov-dial::before{content:"";position:absolute;left:50%;top:-2px;transform:translateX(-50%);border:7px solid transparent;border-top-color:var(--shu);z-index:2}
 .prov-trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:calc(50% - 46px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .prov-trilho::-webkit-scrollbar{display:none}
+.prov-trilho:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+@media (hover:hover) and (pointer:fine){.prov-trilho{cursor:grab}}
+.prov-trilho.puxando{cursor:grabbing;scroll-snap-type:none;user-select:none}
 .prov-dente{flex:0 0 92px;scroll-snap-align:center;display:grid;justify-items:center;padding:12px 2px 4px;border:0;color:#7f8fac;background:linear-gradient(90deg,rgba(255,255,255,.28) 1px,transparent 1px) 0 0/12px 8px repeat-x}
 .prov-dente b{font-size:15px;white-space:nowrap}.prov-dente span{font-size:11px}
 .prov-dente:not([aria-selected="true"]) b{color:#aab6cc}

@@ -175,7 +175,7 @@ Números de 23/11/2026. "Sem descrição" conta fichas a que falta o texto em po
 ## 5. SEO das marcas
 
 ### O que já está feito
-O tratamento completo (texto editorial, o **SEO-02**) existe em **9 marcas**: Shimano, Daiwa, Major Craft, DUO, Palms, Little Jack, Jackall e Jackson (com cartões de família) e Zeake (esta sem texto por família). Cada uma tem, em PT e EN:
+O tratamento completo (texto editorial, o **SEO-02**) existe em **10 marcas**: Shimano, Daiwa, Major Craft, DUO, Palms, Little Jack, Jackall, Jackson e Megabass (com cartões de família) e Zeake (esta sem texto por família). Cada uma tem, em PT e EN:
 - **Título e descrição próprios para o Google:** título curto (até 60 caracteres) com o diferencial; descrição (até 155) com números reais do catálogo.
 - **História da marca**, com fundação e marcos com ano.
 - **Como a linha se organiza**, em texto corrido.
@@ -272,6 +272,7 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 28/11/2026: SEO-02 da Megabass escrito nesta sessão, com cartões de família: Makippa 6 (com Sokoppa e Makinotane, que o site põe na série), Metal-X 3, Maki Jig 2, Slash Beat 2, X-Blazar 2, Okashira 2 e o X-Crew em Outros (`ferramentas/novos/megabass-familias.py`, que grava também a sede, Hamamatsu). História pelo perfil, conceito e prêmios de design oficiais; 4 marcos; 5 perguntas; ~1.570 palavras. Lacuna: ano de fundação (não aparece nas páginas oficiais lidas).
 - 28/11/2026: SEO-02 da Jackson escrito nesta sessão, com cartões de família: Metal Effect 7, Tobisugi Daniel 7, Gallop 2, Plunge 2 e o Tachijig em Outros (`ferramentas/novos/jackson-familias.py`, que grava também fundação 1975 e sede Shizuoka). História e 8 marcos de jackson.jp/company; 5 perguntas; ~1.500 palavras na página. A silhueta do Gallop fica irregular porque as fotos oficiais mostram o assist hook pendurado.
 - 28/11/2026: SEO-02 da Jackall escrito nesta sessão (sem o GPT), com cartões de família no padrão da Major Craft: 8 linhas pelos nomes oficiais (BamBluz 11, Big Backer 15, Anchovy Metal 4, Flag Trap 4, Raspateen, Sabull, CiAN e Cut Backer 2 cada; 6 em Outros), gravadas no campo `series` por `ferramentas/novos/jackall-familias.py`. O site da Jackall agrupa por peixe-alvo, mas usa "BIG BACKERシリーズ" e a categoria "ロックショア (CiAN)". História e 8 marcos da página HISTORY oficial; 5 perguntas; ~2.070 palavras na página. Visto no site: ANCHOVY MISSILE TURBO NORTH SP (novo, ainda fora do catálogo).
 - 28/11/2026: SEO-02 da Zeake escrito nesta sessão (sem o GPT), com 16 fontes oficiais de zeake.jp: título e descrição PT/EN, história, como a linha se organiza, linha do tempo (4 marcos) e 5 perguntas frequentes; sem texto por família. A página da marca passou a ~1.170 palavras. Lacunas: ano de lançamento de cada modelo e país de fabricação (o site não informa). Arquivo: `ferramentas/brutos/zeake/editorial.json`.

@@ -20,6 +20,8 @@ const EN = {
   // home revisada
   'Gire e veja a cor': 'Spin it and see the color', 'Arraste para girar': 'Drag to spin', 'Formato do jig': 'Jig shape', 'Longo': 'Long', 'Curto': 'Short', 'Escolha a cor': 'Choose the color',
   'Cor anterior': 'Previous color', 'Próxima cor': 'Next color', '{n} cores no catálogo, de {m} marcas': '{n} colors in the catalog, from {m} brands', 'Ver as {n} cores {c}': 'See the {n} {c} colors',
+  // ficha do jig: inspetor da cor
+  'Cor selecionada': 'Selected color', 'Fechar': 'Close', 'Ver no topo': 'See at the top', 'Mostrar a cor {c} na foto': 'Show color {c} in the photo',
   'Apagar a luz': 'Turn off the light', 'Voltar à luz normal': 'Back to normal light', 'Simular luz UV': 'Simulate UV light',
   'O jig que gira é uma ilustração da Jigpedia, não um produto. As fotos são de jigs reais.': 'The spinning jig is a Jigpedia illustration, not a product. The photos show real jigs.',
   'Escolha pela cor': 'Choose by color', 'Todas as cores': 'All colors', 'Jigs para pesca vertical': 'Jigs for vertical jigging', 'Ver os {n} jigs': 'See the {n} jigs',

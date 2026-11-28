@@ -140,6 +140,16 @@ const jsonLd = [
     </div>
 
     {versoes.some(v => v.colors?.length) && (
+      <div class="cor-insp" id="cor-insp" role="dialog" aria-label={t('Cor selecionada')} hidden>
+        <div class="ci-foto"><img id="ci-img" alt=""></div>
+        <div class="ci-txt"><b id="ci-nome"></b><span class="jp" id="ci-ja"></span><span id="ci-pesos"></span></div>
+        <div class="ci-acoes">
+          <button type="button" id="ci-ant" aria-label={t('Cor anterior')}>‹</button>
+          <button type="button" id="ci-prox" aria-label={t('Próxima cor')}>›</button>
+          <button type="button" id="ci-topo">{t('Ver no topo')} ↑</button>
+          <button type="button" id="ci-fechar" aria-label={t('Fechar')}>×</button>
+        </div>
+      </div>
       <section style="padding-top:10px" id="secao-cores">
         {versoes.map((v, k) => (
           <div class="painel-versao" data-v={v.id} hidden={k > 0}>
@@ -151,7 +161,9 @@ const jsonLd = [
               <div class="cores">
                   {v.colors.map(c => (
                     <div class:list={['cor', { ilustrativa: !c.image }]} data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={c.code != null && c.code !== '' ? `#${c.code} ${c.name}` : c.name}>
-                      {(c.image || (!jig.semFotoIlustrativa && (v.image || jig.images?.main))) && <img src={c.image || v.image || jig.images.main} alt={c.image ? `${jig.name} ${fab.name} · ${c.name}` : t('{j} (foto ilustrativa)', { j: jig.name })} loading="lazy" decoding="async">}
+                      {c.image
+                        ? <button type="button" class="cor-ver" aria-label={t('Mostrar a cor {c} na foto', { c: c.code != null && c.code !== '' ? `#${c.code} ${c.name}` : c.name })} aria-pressed="false"><img src={c.image} alt={`${jig.name} ${fab.name} · ${c.name}`} loading="lazy" decoding="async"></button>
+                        : (!jig.semFotoIlustrativa && (v.image || jig.images?.main)) && <img src={v.image || jig.images.main} alt={t('{j} (foto ilustrativa)', { j: jig.name })} loading="lazy" decoding="async">}
                       {!c.image && !jig.semFotoIlustrativa && (v.image || jig.images?.main) && <span class="ilus">{t('Foto ilustrativa')}</span>}
                       <b>{c.code != null && c.code !== '' && `#${c.code}`}{c.isNew && <span class="novo">{t('NOVA')}</span>}</b>
                       <div class="n">{c.name}</div>
@@ -325,16 +337,42 @@ const jsonLd = [
     }));
   });
 
+  // Tocar numa cor: troca a foto principal sem tirar o visitante do lugar.
+  // Se a foto principal estiver fora da tela, a cor aparece num painel flutuante.
+  const insp = document.getElementById('cor-insp');
+  const fotoCaixa = document.getElementById('foto');
+  let ativa = null;
+  const visiveis = () => [...document.querySelectorAll('#secao-cores .painel-versao:not([hidden]) .cor:not([hidden])')].filter(c => c.dataset.img);
+  const fotoNaTela = () => { const r = fotoCaixa.getBoundingClientRect(); return r.bottom > 60 && r.top < innerHeight - 60; };
+  function escolherCor(c, abrir) {
+    if (!c || !foto) return;
+    ativa?.classList.remove('ativa'); ativa?.querySelector('.cor-ver')?.setAttribute('aria-pressed', 'false');
+    ativa = c; c.classList.add('ativa'); c.querySelector('.cor-ver')?.setAttribute('aria-pressed', 'true');
+    foto.src = c.dataset.img;
+    legenda.textContent = c.dataset.nome;
+    if (abrir && !insp.hidden || abrir && !fotoNaTela()) {
+      document.getElementById('ci-img').src = c.dataset.img;
+      document.getElementById('ci-img').alt = c.querySelector('img')?.alt || '';
+      document.getElementById('ci-nome').textContent = c.dataset.nome;
+      document.getElementById('ci-ja').textContent = c.querySelector('.ja')?.textContent || '';
+      document.getElementById('ci-pesos').textContent = c.querySelector('.p')?.textContent || '';
+      insp.hidden = false;
+    }
+  }
+  function passo(d) { const l = visiveis(); const i = l.indexOf(ativa); const c = l[(i + d + l.length) % l.length]; escolherCor(c, true); c?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+  function fechar() { insp.hidden = true; ativa?.querySelector('.cor-ver')?.focus({ preventScroll: true }); }
   document.querySelectorAll('.cor').forEach(c => {
     if (!c.dataset.img) return;
     c.style.cursor = 'pointer';
-    c.addEventListener('click', () => {
-      if (!foto) return;
-      foto.src = c.dataset.img;
-      legenda.textContent = c.dataset.nome;
-      document.getElementById('foto').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    });
+    c.addEventListener('click', e => { if (!e.target.closest('a')) escolherCor(c, true); });
   });
+  document.getElementById('ci-ant').onclick = () => passo(-1);
+  document.getElementById('ci-prox').onclick = () => passo(1);
+  document.getElementById('ci-fechar').onclick = fechar;
+  document.getElementById('ci-topo').onclick = () => { insp.hidden = true; fotoCaixa.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+  insp.addEventListener('keydown', e => { if (e.key === 'Escape') fechar(); if (e.key === 'ArrowLeft') passo(-1); if (e.key === 'ArrowRight') passo(1); });
+  // Voltando para a foto principal, o painel sai sozinho.
+  if ('IntersectionObserver' in window) new IntersectionObserver(([x]) => { if (x.isIntersecting && x.intersectionRatio > .6) insp.hidden = true; }, { threshold: [.6] }).observe(fotoCaixa);
 </script>
 
 <script>

@@ -69,6 +69,14 @@ async function logo(id, url) {
   if (!fs.existsSync(dest)) { fs.mkdirSync(path.dirname(dest), { recursive: true }); fs.writeFileSync(dest, await sharp(await baixar(url, { binario: true })).png().toBuffer()); }
   return `/images/manufacturers/${id}/logo.png`;
 }
+// A Mongkalo não publica logo à parte: recorta o emblema do canto da arte oficial do Slowjix (1024 x 1024 px).
+async function logoMongkalo() {
+  const dest = path.join(PUBLIC, 'images/manufacturers/mongkalo/logo.png');
+  if (!fs.existsSync(dest)) { fs.mkdirSync(path.dirname(dest), { recursive: true });
+    const arte = await baixar('https://down-id.img.susercontent.com/file/id-11134207-822ws-mp4w249xys5q5d', { binario: true });
+    await sharp(arte).extract({ left: 28, top: 52, width: 140, height: 140 }).resize(280, 280, { kernel: 'lanczos3' }).png().toFile(dest); }
+  return '/images/manufacturers/mongkalo/logo.png';
+}
 const fabricante = async (f, extra) => { gravarFabricante(f); const a = path.join(DATA, 'manufacturers', f.id + '.json'); const d = lerJson(a);
   Object.assign(d, { country: 'ID', countrySource: 'declarada', manufacturingCountry: null, ...extra, links: { website: f.website } }); gravarJson(a, d); };
 await fabricante({ id: 'skyviu', name: 'Skyviu', website: SITE + '/',
@@ -76,7 +84,8 @@ await fabricante({ id: 'skyviu', name: 'Skyviu', website: SITE + '/',
   { headquarters: 'Plered, Cirebon (Java Ocidental), Indonésia', logo: await logo('skyviu', SITE + '/skyviu-logo.png'), logoBg: 'dark', logoSource: 'Site oficial da marca' });
 await fabricante({ id: 'mongkalo', name: 'Mongkalo', website: SITE + '/',
   summary: 'Linha indonésia de jigs de timah vendida na loja oficial da Skyviu (skyviu.co.id, Plered, Cirebon), além de lojas próprias no Tokopedia e na Lazada. A Mongkalo não tem site próprio. O Mekayo (só 80 a 200 g) ficou de fora.' },
-  { headquarters: 'Plered, Cirebon (Java Ocidental), Indonésia', logo: null, logoBg: 'light', logoSource: null,
+  { headquarters: 'Plered, Cirebon (Java Ocidental), Indonésia', logo: await logoMongkalo(), logoBg: 'dark',
+    logoSource: 'Recorte da arte oficial do Slowjix na loja skyviu.co.id (a marca não tem site próprio; exceção aprovada pelo dono em 28/11/2026)',
     links: { website: SITE + '/', tokopedia: 'https://www.tokopedia.com/mongkalo', lazada: 'https://www.lazada.co.id/mongkalo-124496864/' } });
 { const a = path.join(DATA, 'manufacturers/mongkalo.json'); const d = lerJson(a);
   d.links = { website: SITE + '/', tokopedia: 'https://www.tokopedia.com/mongkalo', lazada: 'https://www.lazada.co.id/mongkalo-124496864/' }; gravarJson(a, d); }

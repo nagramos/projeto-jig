@@ -84,3 +84,9 @@ Riptide (7 modelos) e Palampa Fishing (Fishtron Jig) entraram no PR #334, com pr
 - Riptide: nomes das cores de Nezula, Dexter JX-25, Aegis JX-24 e Kobalt JX-26; comprimento do Orca; logo.
 - Palampa: nomes das 4 cores e comprimento do Fishtron; linha geral "UV Glow" (10 a 100 g), que não tem foto; logo.
 - Faixa 3 da pesquisa (Tridentech, Kebajig, Hooked Jig, Firelock, Fish Hunter Bali): só aparecem em revendedores do Shopee, Tokopedia e Lazada; precisam de prints como os da Riptide.
+
+## BlueBlue (varredura de 28/11/2026)
+Entraram TRACY (vibration de chapa, 15/25 g) e os jigs com corpo de shad liberados pelo dono: JOLTY, JOLTY mini, JOLTY 45・55 e JOL MOORE (fotos no R2). Aguardam decisão do dono:
+- **LEPTIS** (レプティス, https://www.bluebluefishing.com/item/detail/002803/): metal jig semilong de light jigging, só 130 e 150 g (família nova acima de 60 g), 12 cores.
+- **NINJARI set** (ニンジャリセット, https://www.bluebluefishing.com/item/detail/003170/): jig head com soft reto para wind (darting), tamanhos S/M/L, 6 cores; não é shad.
+Fora do escopo: jig heads e softs vendidos avulsos (ジョルティジグヘッド, 交換用パワーワーム, 尺ヘッド, クリルン), plugs, minnows, pencils, poppers e a ZEN BAIT (varas).

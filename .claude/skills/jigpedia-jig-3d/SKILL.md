@@ -23,7 +23,7 @@ Para mudar o jig: editar `src/lib/jig3d.js`, `npm run build`, testar como na se�
 - No site o three.js 0.149 vem do npm (`import('three')`), não do CDN.
 
 ## 2. Moldes (etapa 1, aprovada)
-- **Dois moldes, em escala:** **longo** (comprimento 3.4, proporção do Yo-Zuri Blanka Special) e **curto** (2.0, proporção do Major Craft Jigpara Short). O médio (Zeake R-Sardine) foi descartado pelo dono.
+- **Dois moldes:** **longo** (comprimento 3.4, proporção do Yo-Zuri Blanka Special) e **curto** (2.4, proporção do Major Craft Jigpara Short). O curto era 2.0 (escala exata) e ficou 20% maior por decisão do dono (28/11/2026), porque sumia no palco; **as argolas continuam do mesmo tamanho** nos dois moldes. O médio (Zeake R-Sardine) foi descartado pelo dono.
 - O perfil vem de `referencia/extrair-perfil.py`, que mede a proporção na foto oficial (dorso e ventre ao longo do comprimento) e suaviza. É só proporção: nada de marca, texto ou detalhe do modelo.
 - **Geometria** (`geoMolde`): anéis ao longo do comprimento; seção quase retangular (laterais planas: expoente .45 na espessura, .85 na altura); espessura = 15% da altura local; pontas arredondadas com o fator `ponta`; argolas sólidas (toro) nas duas pontas; cabeça em +x.
 - **UV:** `u` = volta em torno do corpo (dorso em u=.5), `v` = comprimento (0 cauda, 1 cabeça). Na pintura: `t` = comprimento, `s = -cos(2πu)` = +1 no dorso, -1 no ventre.
@@ -60,7 +60,10 @@ Cada cor é só pintura, em camadas:
 - **Aura:** com a luz acesa, glow, zebra e keimura têm um brilho suave em volta (casca maior com shader aditivo, forte no centro e esmaecendo para fora, pulsando devagar). Ao apagar a luz, a aura some e o jig brilha.
 
 ## 7. Interação
-- Giro **só no eixo vertical**; arrastar gira; giro automático lento; troca de cor ou molde com meia volta (a pintura troca no meio do giro). Com `prefers-reduced-motion`, nada gira e a troca é instantânea.
+- Giro **no eixo vertical**; arrastar gira; giro automático lento; troca de cor ou molde com meia volta (a pintura troca no meio do giro). Com `prefers-reduced-motion`, nada gira e a troca é instantânea.
+- **Inclinação (decisão do dono, 28/11/2026):** só durante o arrasto, subir ou descer o dedo inclina o jig **até 30° em torno do próprio comprimento** (mostra dorso ou ventre e faz os reflexos correrem); ao soltar, volta para a vertical como uma mola macia. Ordem dos eixos `YXZ` (inclinar no eixo da tela tirava o jig do quadro quando ele estava de frente). No celular o arrasto começa para o lado; começar para cima ou para baixo rola a página (`touch-action: pan-y`).
+- **Inércia e retorno do giro:** soltar com velocidade deixa o jig girando e parando aos poucos; depois de 3,5 s sem arrastar, o giro automático volta acelerando em 1,2 s. Toque sem arrastar (ou rolagem da página) não pausa o giro.
+- A página sabe quando a cena escurece pelo `aoMudarLuz(tipo)` de `montarJig` (a classe `.escuro` do palco vira no meio do giro, junto com a cor).
 - Enquadramento calculado para o molde longo caber inteiro na largura, com folga para as argolas.
 - Link direto: `#<termo>` abre o provador naquela cor.
 

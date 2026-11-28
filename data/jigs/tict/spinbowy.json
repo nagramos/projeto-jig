@@ -6,19 +6,25 @@
   "nameJa": "スピンボウイ",
   "series": null,
   "category": "metal-jig",
-  "status": "extracted",
+  "status": "reviewed",
   "sizes": [
     {
       "weightG": 4,
-      "lengthMm": null,
+      "lengthMm": 38,
       "widthMm": null,
-      "priceJpy": 750
+      "priceJpy": 825,
+      "priceIncludesTax": true,
+      "hook": "Garateia #18",
+      "sourceUrl": "https://tict-net.com/product/spinbowy.html"
     },
     {
       "weightG": 7,
-      "lengthMm": null,
+      "lengthMm": 45,
       "widthMm": null,
-      "priceJpy": 800
+      "priceJpy": 880,
+      "priceIncludesTax": true,
+      "hook": "Garateia #14",
+      "sourceUrl": "https://tict-net.com/product/spinbowy.html"
     }
   ],
   "variants": [],
@@ -28,7 +34,9 @@
       "nameJa": "UVイワシブルー",
       "name": "UV Sardine Blue",
       "nameReviewed": false,
-      "tags": [],
+      "tags": [
+        "uv"
+      ],
       "isNew": false,
       "weightsG": [
         4,
@@ -36,14 +44,25 @@
       ],
       "image": "/images/jigs/tict/spinbowy/001.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/spinbowy4g_01_l.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 4,
+          "code": "4988540221009"
+        },
+        {
+          "weightG": 7,
+          "code": "4988540221078"
+        }
+      ]
     },
     {
       "code": "03",
       "nameJa": "ゼブラグローシラス",
       "name": "Zebra Glow Whitebait",
       "nameReviewed": false,
-      "tags": [],
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
       "weightsG": [
         4,
@@ -51,14 +70,25 @@
       ],
       "image": "/images/jigs/tict/spinbowy/003.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/spinbowy4g_03_l.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 4,
+          "code": "4988540221016"
+        },
+        {
+          "weightG": 7,
+          "code": "4988540221085"
+        }
+      ]
     },
     {
       "code": "06",
       "nameJa": "UVベイビーメバル",
       "name": "UV Baby Rockfish",
       "nameReviewed": false,
-      "tags": [],
+      "tags": [
+        "uv"
+      ],
       "isNew": false,
       "weightsG": [
         4,
@@ -66,7 +96,16 @@
       ],
       "image": "/images/jigs/tict/spinbowy/006.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/spinbowy4g_06_l.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 4,
+          "code": "4988540221023"
+        },
+        {
+          "weightG": 7,
+          "code": "4988540221092"
+        }
+      ]
     },
     {
       "code": "07",
@@ -81,14 +120,25 @@
       ],
       "image": "/images/jigs/tict/spinbowy/007.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/spinbowy4g_07_l.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 4,
+          "code": "4988540221030"
+        },
+        {
+          "weightG": 7,
+          "code": "4988540221108"
+        }
+      ]
     },
     {
       "code": "08",
       "nameJa": "UVピンクタイガー",
       "name": "UV Pink Tiger",
       "nameReviewed": false,
-      "tags": [],
+      "tags": [
+        "uv"
+      ],
       "isNew": false,
       "weightsG": [
         4,
@@ -96,7 +146,16 @@
       ],
       "image": "/images/jigs/tict/spinbowy/008.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/spinbowy4g_08_l.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 4,
+          "code": "4988540221047"
+        },
+        {
+          "weightG": 7,
+          "code": "4988540221115"
+        }
+      ]
     },
     {
       "code": "09",
@@ -111,7 +170,16 @@
       ],
       "image": "/images/jigs/tict/spinbowy/009.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/spinbowy4g_09_l.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 4,
+          "code": "4988540221054"
+        },
+        {
+          "weightG": 7,
+          "code": "4988540221122"
+        }
+      ]
     },
     {
       "code": "10",
@@ -126,13 +194,23 @@
       ],
       "image": "/images/jigs/tict/spinbowy/010.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/spinbowy4g_10_l.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 4,
+          "code": "4988540221061"
+        },
+        {
+          "weightG": 7,
+          "code": "4988540221139"
+        }
+      ]
     }
   ],
   "features": [],
   "description": {
     "ja": "小粒でも威力バツグン！　ただ巻きだけで、ブレードのフラッシングと水流かくはん、またボディを小刻みに震わせるウォブリングにより、 圧倒的アピール力でバイトを誘発します。 スピンの初動（泳ぎだしの速さ）にもこだわりました。",
-    "pt": ""
+    "pt": "Spinner compacto com lâmina giratória. Segundo a TICT, basta o recolhimento simples: o brilho da lâmina, o movimento da água e o wobbling curto do corpo dão grande poder de atração e provocam ataques. A marca também trabalhou para a lâmina começar a girar logo no início do recolhimento.",
+    "en": "A compact spinner jig with a rotating blade. According to TICT, a straight retrieve is enough: the blade flash, the water disturbance and the body's tight wobble create strong appeal and trigger bites. The brand also tuned the blade to start spinning right at the beginning of the retrieve."
   },
   "images": {
     "main": "/images/jigs/tict/spinbowy/001.webp",
@@ -152,7 +230,8 @@
   "source": {
     "reader": "novos/tict",
     "url": "https://tict-net.com/product/spinbowy.html",
-    "fetchedAt": "2026-11-08",
-    "reviewedAt": null
+    "fetchedAt": "2026-11-28",
+    "reviewedAt": "2026-11-28",
+    "note": "Tabela oficial conferida em 28/11/2026: preços com imposto e JAN por peso e cor. Comprimento aproximado com a lâmina (約38/45mm) e anzóis lidos na foto do produto. Ícones ケイムラ = uv, 夜光 = glow. Descrição JA literal; resumos PT/EN próprios."
   }
 }

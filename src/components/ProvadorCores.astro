@@ -27,9 +27,9 @@ const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m:
     <div class="prov-grade">
       <div class="prov-esq">
         <div class="prov-palco" id="prov-palco" data-ini={ini.slug}>
+          <span class="prov-dica" id="prov-dica">{t('Arraste para girar')}</span>
           <div class="prov-rodape">
             <button class="prov-luz" id="prov-luz" type="button" aria-pressed={String(iniEscuro)} hidden={!ini.luz}>{ini.luz === 'uv' ? (iniEscuro ? t('Voltar à luz normal') : t('Simular luz UV')) : t('Apagar a luz')}</button>
-            <span class="prov-dica" id="prov-dica">{t('Arraste para girar')}</span>
             <span class="prov-molde" role="group" aria-label={t('Formato do jig')}><button type="button" data-m="longo" aria-pressed="true">{t('Longo')}</button><button type="button" data-m="curto" aria-pressed="false">{t('Curto')}</button></span>
           </div>
         </div>
@@ -143,7 +143,7 @@ const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m:
       } catch (e) { sem3d = true; palco.classList.add('sem-3d'); dica.hidden = true; atualizarBotaoLuz(); }
     };
     if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); carregar(); } }, { rootMargin: '300px' }); io.observe(palco); } else carregar();
-    palco.addEventListener('pointerdown', () => { dica.hidden = true; }, { once: true });
+    palco.addEventListener('pointerdown', () => { dica.classList.add('fora'); }, { once: true });
     requestAnimationFrame(() => centro(atual, false));
   }
 </script>

@@ -4,7 +4,7 @@
 const L = 1080, A = 1920;
 const IND = '#0f1f3d', VERM = '#d4432a', SERIF = '"Noto Serif JP", "Noto Serif CJK JP", serif', SANS = '"Noto Sans JP", system-ui, sans-serif';
 
-const carrega = src => new Promise((ok, erro) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => erro(new Error('imagem não carregou: ' + src)); i.src = src; });
+const carrega = src => new Promise((ok, erro) => { const i = new Image(); if (/^https?:/.test(src)) i.crossOrigin = 'anonymous'; i.onload = () => ok(i); i.onerror = () => erro(new Error('imagem não carregou: ' + src)); i.src = src; });
 function retRedondo(c, x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
 
 // papel branco com fibras bem leves (sorteio com semente fixa: o cartão sai igual toda vez)

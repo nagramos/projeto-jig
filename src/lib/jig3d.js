@@ -323,7 +323,11 @@ void main() {
       float limite = -.07 + .068 * sin(t * 22.0) + .029 * sin(t * 60.0);
       vec3 meio = mix(pigmentos[2], pigmentos[1], smoothstep(.28, .77, s));
       meio = mix(meio, pigmentos[0], smoothstep(.72, .98, s));
-      c = mix(pigmentos[3] * (1.0 + .13 * (limite - s)), meio, smoothstep(limite - .021, limite + .025, s));
+      float claro = smoothstep(limite - .021, limite + .025, s);
+      c = mix(pigmentos[3] * (1.0 + .13 * (limite - s)), meio, claro);
+      // Verniz UV sobre base prateada: a metade clara é metálica, a violeta fica tinta.
+      metal = mix(metal, .72, claro);
+      rugosidade = mix(rugosidade, .16, claro);
     } else if (padrao == 4) {
       float posicao = t * 6.0 + .23 * s + .09;
       vec3 faixas = vec3(.80, .14, .37) * faixa(mod(posicao + 1.5, 3.0), 1.5, .17, .57);
@@ -374,6 +378,10 @@ void main() {
       brilhoPo = cobertura * acabamento.w * (smoothstep(.81, .99, amostra) * .47 - .042);
     }
     vec3 cor = verniz(c, bsdf, metal, incidencia, brilhoPo, rugosidade);
+    if (padrao == 3 && modoLuz == 0) {
+      // O verniz UV acende violeta nas bordas, onde a superfície foge da câmera.
+      cor += pow(1.0 - max(0.0, dot(n, v)), 2.6) * vec3(.32, .18, .75) * .95;
+    }
 
     if (reflexoMetalico > 0.0 && modoLuz == 0) {
       // As duas fitas de estúdio deslizam sobre o metal conforme o ângulo.
@@ -407,8 +415,24 @@ void main() {
       float fase = angulo + .48 * t + .11 * s;
       float abertura = .48 + .52 * cos(6.28318 * (angulo * .71 + .13 * deslocamento + t * .73));
       vec3 difracao = espectro(fase + detalhe * (.21 * deslocamento + .22 * fract(trilha)));
-      float luzFoil = smoothstep(.28, 1.04, max(bsdf.r, max(bsdf.g, bsdf.b)));
       float holo = smoothstep(.71, .98, acabamento.z);
+      if (holo > 0.0) {
+        // Holo: facetas em losango, cada uma um espelhinho com inclinação própria.
+        vec2 q = vec2(t * comprimento, vPaint.w) * 34.0;
+        vec2 d = vec2(q.x + q.y, q.x - q.y) * .7071;
+        vec2 celulaF = floor(d);
+        float sorteF = aleatorio(celulaF + 3.0);
+        float sorteG = aleatorio(celulaF + 11.0);
+        float nitidez = 1.0 - smoothstep(.30, .85, max(fwidth(d.x), fwidth(d.y)));
+        // Vizinhas com tons próximos que correm juntos com o ângulo, como chapa prismática.
+        vec3 difracaoF = espectro(fase + .38 * (sorteF - .5) + .55 * angulo * sorteG);
+        float aberturaF = .45 + .55 * pow(.5 + .5 * cos(6.28318 * (angulo * 1.1 + 1.7 * sorteF)), 2.0);
+        vec2 f = abs(fract(d) - .5);
+        float aresta = smoothstep(.43, .5, max(f.x, f.y)) * nitidez;
+        difracao = mix(difracao, mix(espectro(fase), difracaoF, nitidez), holo);
+        abertura = mix(abertura, mix(.7, aberturaF, nitidez) * (1.0 - .35 * aresta), holo);
+      }
+      float luzFoil = smoothstep(.28, 1.04, max(bsdf.r, max(bsdf.g, bsdf.b)));
       float leitura = forca * mix(.32 + .68 * luzFoil, .58 + .42 * luzFoil, holo)
         * mix(.44 + .56 * abertura, .64 + .36 * abertura, holo);
       // Os pigmentos do dourado e do prateado continuam visíveis sob a película.
@@ -464,7 +488,7 @@ void main() {
       // Lente convexa de verniz sobre a íris, calculada só dentro do olho.
       vec3 lente = normalize(n + vec3(e.x * .26, e.y * .26, 0.0));
       vec3 brilho = estudio(reflect(-v, lente), .055);
-      pupila += brilho * .039 * faixa(distancia, .68, .14, .15);
+      pupila += brilho * .085 * faixa(distancia, .68, .14, .15);
       if (modoLuz != 0) pupila *= .41;
       cor = mix(cor, pupila, mascara);
     }

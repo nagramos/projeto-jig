@@ -30,7 +30,7 @@ Para mudar o jig: editar `src/lib/jig3d.js`, `npm run build`, testar como na se�
 - **Corpo liso.** Relevo de escamas foi testado e **rejeitado** (cria forma que não existe no jig). Não usar normal map de escamas.
 
 ## 3. Olho
-Preto, com **um ponto branco grande voltado para a cauda** e um ponto pequeno do outro lado; lente de verniz quase transparente por cima (opacidade ~.07). Diâmetro ≈ metade da altura local, em t=.86.
+Preto, com **um ponto branco grande voltado para a cauda** e um ponto pequeno do outro lado; lente de verniz quase transparente por cima (opacidade ~.07), com o reflexo do estúdio na borda da íris (força .085) para o olho ter volume de resina. Diâmetro ≈ metade da altura local, em t=.86.
 
 ## 4. Texto "Jigpedia 26g"
 - Em todos os jigs, perto da cauda (t de .1 a .38), nos dois lados, numa faixa que segue a curva da lateral, **meia altura de letra abaixo do centro**.
@@ -48,7 +48,8 @@ Cada cor é só pintura, em camadas:
 3. **Película iridescente** (`ir`): forte na holo (1), leve nas cores com papel holográfico (.25 a .5), zero nas tintas (a chartreuse estava com .52 e foi zerada em 28/11/2026).
 4. **Metal/rugosidade** (`m`, `r`): metais 1/.13–.17; tintas 0–.15/.35–.45; mirror 1/.03.
 5. **Padrões de cor** (não relevo): pintas irregulares da iwashi (só depois do texto, t > .42), linha lateral, faixa azul da kibinago, barras onduladas da saba, listras da zebra **até a barriga**, faixas pastel da candy, cabeça vermelha da red head.
-- **Keimura com luz normal:** cores medidas na foto real 1 (dorso azul-lavanda, meio claro, metade de baixo violeta com divisa ondulada).
+- **Keimura com luz normal:** cores medidas na foto real 1 (dorso azul-lavanda, meio claro, metade de baixo violeta com divisa ondulada). Desde 28/11/2026 a metade clara é metálica (verniz UV sobre base prateada: metal .72, rugosidade .16) e as bordas acendem violeta (Fresnel), a metade violeta continua tinta.
+- **Holo:** película em facetas de losango (34 por unidade de comprimento), cada uma um espelhinho com inclinação própria; vizinhas têm tons próximos que correm juntos com o ângulo (chapa prismática). Só na holo (película ≥ ~.9); as cores com película leve mantêm a trama antiga.
 - **Ordem do dial:** glow, iwashi, gold, depois do termo com mais cores para o com menos (pink, zebra, silver, akakin, blue pink, green gold, keimura, chartreuse, holo, purple, candy, back, katakuchi, aji, flash, kibinago, red head, mirror, saba).
 
 ## 6. Luz (etapa 3, aprovada)

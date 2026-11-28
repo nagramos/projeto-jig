@@ -36,6 +36,10 @@ const dadosCat = (nome, chave, js) => ({ nome, chave, quantidade: js.length, fai
 const famDados = lista.filter(s => nomesFam.has(s.nome)).map(s => dadosCat(s.nome, s.nome, jigsFab.filter(j => j.series === s.nome)));
 const jigsOutros = jigsFab.filter(j => !nomesFam.has(j.series));
 if (famDados.length >= 2 && jigsOutros.length) famDados.push(dadosCat(t('Outros modelos'), '__outros', jigsOutros));
+// marcas com cartões de família: a grade "Todos os jigs" segue a ordem das famílias (Outros por último); dentro de cada família, a ordem alfabética de sempre
+const ordemFam = new Map(famDados.map((s, i) => [s.chave, i]));
+const posFam = j => ordemFam.get(nomesFam.has(j.series) ? j.series : '__outros') ?? famDados.length;
+const jigsGrade = ed?.cartoes && famDados.length >= 2 ? [...jigsFab].sort((a, b) => posFam(a) - posFam(b)) : jigsFab;
 const nomeModelo = j => j.name;
 const comPeso = jigsFab.map(j => ({ j, p: pesos(j) })).filter(x => x.p.length);
 const leve = comPeso.length ? comPeso.reduce((a, b) => (Math.min(...b.p) < Math.min(...a.p) ? b : a)) : null;
@@ -173,7 +177,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
         <button type="button" class="limpar-cat" id="limpar-cat" hidden>{t('Mostrar todos os modelos')}</button>
       </div>
       <div class="grid-jigs" id="lista">
-        {jigsFab.map(j => <div class="item" data-serie={j.series || ''} data-outros={nomesFam.has(j.series) ? '0' : '1'}><JigCard jig={j} comFabricante={!!fab.jigsGrupo} etiqueta lang={lang} /></div>)}
+        {jigsGrade.map(j => <div class="item" data-serie={j.series || ''} data-outros={nomesFam.has(j.series) ? '0' : '1'}><JigCard jig={j} comFabricante={!!fab.jigsGrupo} etiqueta lang={lang} /></div>)}
       </div>
     </section>
 

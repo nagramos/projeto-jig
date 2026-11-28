@@ -14,4 +14,4 @@ if (ed.resumo) m.summary = { pt: ed.resumo.pt, en: ed.resumo.en };
 const { _revisao, historia, resumo, ...resto } = ed;
 m.editorial = resto;
 gravarJson(arq, m);
-console.log(`ok ${id}: ${Object.keys(ed.familias).length} famílias, ${ed.faq.length} perguntas, ${ed.linhaDoTempo.length} marcos`);
+console.log(`ok ${id}: ${Object.keys(ed.familias || {}).length} famílias, ${ed.faq.length} perguntas, ${ed.linhaDoTempo.length} marcos`);

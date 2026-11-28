@@ -175,7 +175,7 @@ Números de 23/11/2026. "Sem descrição" conta fichas a que falta o texto em po
 ## 5. SEO das marcas
 
 ### O que já está feito
-O tratamento completo (texto editorial, o **SEO-02**) existe em **6 marcas**: Shimano, Daiwa, Major Craft, DUO, Palms e Little Jack. Cada uma tem, em PT e EN:
+O tratamento completo (texto editorial, o **SEO-02**) existe em **7 marcas**: Shimano, Daiwa, Major Craft, DUO, Palms, Little Jack e Zeake (esta sem texto por família). Cada uma tem, em PT e EN:
 - **Título e descrição próprios para o Google:** título curto (até 60 caracteres) com o diferencial; descrição (até 155) com números reais do catálogo.
 - **História da marca**, com fundação e marcos com ano.
 - **Como a linha se organiza**, em texto corrido.
@@ -272,6 +272,7 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 28/11/2026: SEO-02 da Zeake escrito nesta sessão (sem o GPT), com 16 fontes oficiais de zeake.jp: título e descrição PT/EN, história, como a linha se organiza, linha do tempo (4 marcos) e 5 perguntas frequentes; sem texto por família. A página da marca passou a ~1.170 palavras. Lacunas: ano de lançamento de cada modelo e país de fabricação (o site não informa). Arquivo: `ferramentas/brutos/zeake/editorial.json`.
 - 28/11/2026: Zeake revista de novo (varredura de zeake.jp/product/: 51 páginas). Sem jig novo nem cor nova desde 20/11; preços já seguem o reajuste de 01/09/2026. Entrou o S-GRAVITYYHEAD (cabeça de plug com corpo de soft, 14/21/28 g, 9 cores; liberado pelo dono como "jig com corpo soft"; fotos no R2). Fotos das 123 cores refeitas dos originais de 1700 px (fundo branco, anzóis e lâminas inteiros, recorte justo), cor do cartão diferente por modelo, descrições PT/EN de todos os 14 modelos. SEO-02 da Zeake ainda não feito: kit gerado em `/gpt/seo-02/zeake.txt`. Fora: RS-SUPER-LONG e RS-LONG 300–400 g (acima de 60 g), KAMUIドリフト (isca de salmão), IKキャスト (jig de lula com kanna), SQUID HUG (ika-metal anunciado, ainda sem página), F-CHANGE HEAD (só jig head), S-GRAVITYWORM (só o soft), minnows, pencils, sabiki, varas e acessórios.
 - 23/11/2026: Marushin importada (23 jigs, PR 276; faltam cores e descrições). Plano de SEO até a renovação e prompts URO-01, NB-01 e MARU-01 registrados na seção 3.
 - 24/11/2026: plano de retomada de quarta (25/11) organizado por prioridade no topo da seção 3; 18 jigs verticais marcados; auditoria do Gemini conferida.

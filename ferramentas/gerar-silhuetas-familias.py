@@ -21,8 +21,17 @@ RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SAIDA = os.path.join(RAIZ, 'data/familias-silhuetas.json')
 
 
+def abrir(path):
+    """Foto local de public/ ou, nas importações novas, foto no R2 (https://fotos.jigpedia.com/...)."""
+    if '://' in path:
+        import io, urllib.request
+        url = path[path.index('http'):]
+        return Image.open(io.BytesIO(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60).read()))
+    return Image.open(path)
+
+
 def mascara(path, alvo=240):
-    im = Image.open(path).convert('RGBA')
+    im = abrir(path).convert('RGBA')
     a = np.array(im)
     if (a[..., 3] < 250).mean() > 0.05:
         m = a[..., 3] > 110

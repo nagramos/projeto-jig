@@ -177,7 +177,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
         <button type="button" class="limpar-cat" id="limpar-cat" hidden>{t('Mostrar todos os modelos')}</button>
       </div>
       <div class="grid-jigs" id="lista">
-        {jigsGrade.map(j => <div class="item" data-serie={j.series || ''} data-outros={nomesFam.has(j.series) ? '0' : '1'}><JigCard jig={j} comFabricante={!!fab.jigsGrupo} etiqueta lang={lang} /></div>)}
+        {jigsGrade.map((j, i) => <div class="item" data-serie={j.series || ''} data-outros={nomesFam.has(j.series) ? '0' : '1'}><JigCard jig={j} comFabricante={!!fab.jigsGrupo} etiqueta lang={lang} prioridade={i < 8} /></div>)}
       </div>
     </section>
 

@@ -66,7 +66,7 @@ const EN = {
   // menu e estrutura
   'Catálogo': 'Catalog', 'Jigs': 'Jigs', 'Marcas': 'Brands', 'Por peso': 'By weight', 'Jigs em ação': 'Jigs in action', 'Aprenda': 'Learn', 'Glossário': 'Glossary', 'Guias': 'Guides', 'Sobre': 'About',
   'O projeto': 'The project', 'Contato': 'Contact', 'em breve': 'soon', 'Em breve': 'Coming soon',
-  'Buscar jig ou fabricante…': 'Search jigs or brands…', 'Buscar jig ou fabricante': 'Search jigs or brands', 'Buscar': 'Search', 'Abrir menu': 'Open menu', 'Fechar menu': 'Close menu', 'Menu': 'Menu',
+  'Buscar jig ou fabricante…': 'Search jigs or brands…', 'Buscar jig ou marca…': 'Search jig or brand…', 'Buscar jig ou fabricante': 'Search jigs or brands', 'Buscar': 'Search', 'Abrir menu': 'Open menu', 'Fechar menu': 'Close menu', 'Menu': 'Menu',
   'Jigpedia — ir para a página inicial': 'Jigpedia — go to the home page',
   'Atualizado em {d}': 'Updated on {d}', 'Imagens e marcas © de cada fabricante': 'Images and brands © their respective manufacturers',
   'Jigpedia — a enciclopédia dos jigs': 'Jigpedia — the jig encyclopedia',

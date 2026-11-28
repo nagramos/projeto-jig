@@ -50,7 +50,7 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
   <link rel="icon" href="/favicon-16.png?v=2" type="image/png" sizes="16x16">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.webmanifest">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#0f1f3d">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet">
@@ -73,7 +73,7 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
           ))}
         </ul>}
         {!cabecalhoMinimo && <form class="search" action={rota(lang, '/jigs/')} method="get" role="search">
-          <input name="q" type="search" placeholder={t('Buscar jig ou fabricante…')} aria-label={t('Buscar')}>
+          <input name="q" type="search" placeholder={t('Buscar jig ou marca…')} aria-label={t('Buscar')}>
           <button type="submit" aria-label={t('Buscar')}>⌕</button>
         </form>}
         <a class="lang" href={hrefOutro} hreflang={HTML_LANG[outroLang]} lang={HTML_LANG[outroLang]} title={lang === 'pt' ? 'Switch to English' : 'Mudar para português'}>{outroLang === 'en' ? 'EN' : 'PT'}</a>
@@ -90,7 +90,7 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
       <button type="button" class="ib" id="fechar-menu" aria-label={t('Fechar menu')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
     <form class="painel-busca" action={rota(lang, '/jigs/')} method="get" role="search">
-      <input id="busca-painel" name="q" type="search" placeholder={t('Buscar jig ou fabricante…')} aria-label={t('Buscar')}>
+      <input id="busca-painel" name="q" type="search" placeholder={t('Buscar jig ou marca…')} aria-label={t('Buscar')}>
       <button type="submit" aria-label={t('Buscar')}>⌕</button>
     </form>
     <div class="sanfona">
@@ -171,7 +171,18 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
     burger.addEventListener('click', function () { abrir(false); });
     document.getElementById('abrir-busca').addEventListener('click', function () { abrir(true); });
     document.getElementById('fechar-menu').addEventListener('click', fechar);
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !painel.hidden) fechar(); });
+    document.addEventListener('keydown', function (e) {
+      if (painel.hidden) return;
+      if (e.key === 'Escape') fechar();
+      // Tab fica dentro do menu aberto (não vai para a página escondida atrás)
+      if (e.key === 'Tab') {
+        var f = [].filter.call(painel.querySelectorAll('a[href],button,input,select,textarea,[tabindex]:not([tabindex="-1"])'), function (x) { return !x.disabled && x.offsetParent !== null; });
+        if (!f.length) return;
+        var primeiro = f[0], ultimo = f[f.length - 1];
+        if (e.shiftKey && (document.activeElement === primeiro || !painel.contains(document.activeElement))) { e.preventDefault(); ultimo.focus(); }
+        else if (!e.shiftKey && (document.activeElement === ultimo || !painel.contains(document.activeElement))) { e.preventDefault(); primeiro.focus(); }
+      }
+    });
     painel.addEventListener('click', function (e) { var a = e.target.closest('a'); if (a && !a.target) { painel.hidden = true; document.documentElement.classList.remove('menu-aberto'); } });
     // sanfona: só um grupo aberto por vez
     var grupos = painel.querySelectorAll('.sf-grupo');

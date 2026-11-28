@@ -2,7 +2,7 @@
 import { urlJig, pesos, faixaPesos, faixasDoJig, fabricante } from '../lib/dados.js';
 import { tr } from '../lib/i18n.js';
 import Favorito from './Favorito.astro';
-const { jig, comFabricante = true, etiqueta = false, lang = 'pt', favorito = true } = Astro.props; // favorito=false: sem coração (cards da home)
+const { jig, comFabricante = true, etiqueta = false, lang = 'pt', favorito = true, prioridade = false } = Astro.props; // favorito=false: sem coração (cards da home)
 const t = tr(lang);
 const fab = fabricante(jig.manufacturer);
 const lista = pesos(jig);
@@ -12,7 +12,7 @@ const busca = [jig.name, jig.nameJa, fab?.name, jig.series].filter(Boolean).join
 <a class:list={['card', { tag: etiqueta }]} href={urlJig(jig, lang)}
    data-fab={jig.manufacturer} data-pais={fab?.country || ''} data-faixas={faixasDoJig(jig).join(' ')} data-busca={busca}>
   {jig.images?.main
-    ? <div class="img"><img src={jig.images.main} alt={`${fab?.name ? fab.name + ' ' : ''}${jig.name}`} loading="lazy" decoding="async">{favorito && <Favorito id={`jig:${jig.id}`} lang={lang} link />}</div>
+    ? <div class="img"><img src={jig.images.main} alt={`${fab?.name ? fab.name + ' ' : ''}${jig.name}`} loading={prioridade ? undefined : 'lazy'} decoding="async">{favorito && <Favorito id={`jig:${jig.id}`} lang={lang} link />}</div>
     : <div class="img vazio">{favorito && <Favorito id={`jig:${jig.id}`} lang={lang} link />}</div>}
   <div class="body">
     {comFabricante && <div class="mk">{fab?.name}</div>}

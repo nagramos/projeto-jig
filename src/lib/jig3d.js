@@ -32,7 +32,7 @@ export const PINTURAS = {
     { tinta: '161a21' }),
   keimura: receita(['53529d', '8d9ed9', 'cddbf1', '6864b8'], .24, .27, .20, .10,
     { padrao: PADRAO.keimura, luz: 'uv', aura: 'ad98fb', tinta: '161a21', exposicao: .89 }),
-  chartreuse: receita(['7b9c0c', 'b0d310', 'daeb26', 'e9f05f'], .12, .29, .52, .09,
+  chartreuse: receita(['7b9c0c', 'b0d310', 'daeb26', 'e9f05f'], .12, .29, 0, .09,
     { tinta: '161a21', exposicao: .93 }),
   holo: receita(['536779', '8f9eac', 'bcc7d0', 'e0e6ea'], .89, .15, 1, .24,
     { tinta: 'ffffff' }),
@@ -181,19 +181,19 @@ function criarArgola(THREE, raio, arame) {
 
 function mascaraDoTexto(THREE) {
   const tela = document.createElement('canvas');
-  tela.width = 384;
-  tela.height = 96;
+  tela.width = 1024;
+  tela.height = 256;
   const ctx = tela.getContext('2d');
-  ctx.font = '900 68px Verdana, Arial, sans-serif';
+  ctx.font = '900 181px Verdana, Arial, sans-serif';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   ctx.fillStyle = '#fff';
   // Mantém a mesma ancoragem ao reduzir a inscrição nos dois eixos.
-  ctx.translate(192, 49);
+  ctx.translate(512, 131);
   ctx.scale(.75, .75);
-  ctx.fillText('Jigpedia 26g', 0, 0, 372);
+  ctx.fillText('Jigpedia 26g', 0, 0, 992);
   const textura = new THREE.CanvasTexture(tela);
-  textura.anisotropy = 2;
+  textura.anisotropy = 8; // three limita ao máximo da placa
   return textura;
 }
 
@@ -249,7 +249,11 @@ vec3 estudio(vec3 r, float rugosidade) {
   float painelFrio = faixa(r.y, .06, .22, .15) * faixa(r.x, .49, .19, .35);
   float contornoA = faixa(r.x, -.88, .032, .065 + desfoque) * faixa(r.y, .10, .52, .19);
   float contornoB = faixa(r.x, .88, .032, .065 + desfoque) * faixa(r.y, .10, .52, .19);
-  return vec3(.10, .125, .16) + frente * (
+  // Painéis laterais: quando o jig gira perto de 45°, o reflexo aponta para o lado
+  // e as luzes da frente somem; aqui um painel largo e uma régua fina assumem.
+  float lado = (1.0 - frente) * smoothstep(.50, .92, abs(r.x));
+  float lateral = lado * (faixa(r.y, .10, .17, .16 + desfoque) * .78 + faixa(r.y, -.27, .018, desfoque) * .95);
+  return vec3(.10, .125, .16) + lateral * vec3(.96, .95, .92) + frente * (
     teto * vec3(1.35, 1.29, 1.20) + regua * vec3(.73, .83, .92) +
     painel * vec3(.78, .73, .64) + painelFrio * vec3(.48, .56, .67)) +
     contornoA * vec3(.66, .81, 1.03) + contornoB * vec3(.76, .88, 1.05);
@@ -307,6 +311,9 @@ void main() {
       mascararFoil = 1.0 - mancha;
     } else if (padrao == 2) {
       listras = smoothstep(.12, .27, sin(45.0 * t + .80 * s + .27 * s * s + .20));
+      // Onde passa o texto vermelho a listra escura fica mais rala, para a letra ler.
+      float sobTexto = faixa(t, .24, .13, .05) * faixa(vPaint.w / comprimento, -.015, .036, .022);
+      listras *= 1.0 - .62 * sobTexto;
       vec3 faixaEscura = mix(vec3(.073, .082, .091), vec3(.17, .20, .21), smoothstep(.45, .98, s));
       c = mix(c, faixaEscura, listras);
       metal = mix(.04, metal, listras);
@@ -431,16 +438,18 @@ void main() {
       cor = cor * vec3(.14, .06, .23) + vec3(.38, .16, .83) * fluorescencia;
     }
 
-    if (face > .04 && t > .10 && t < .38) {
+    {
+      // A textura é lida sempre (fora de if) para o mipmap não errar na borda da faixa.
       float x = (t - .10) / .28;
       float y = vPaint.w / (.069 * comprimento) + .72;
-      if (y > 0.0 && y < 1.0) {
-        float alfa = texture2D(etiqueta, vec2(vPaint.z > 0.0 ? x : 1.0 - x, y)).a;
-        float brilhoDaTinta = tinta.r > .90 ? .96 : .64 + .23 * incidencia;
-        vec3 corTinta = tinta * brilhoDaTinta;
-        if (modoLuz != 0) corTinta *= .42;
-        cor = mix(cor, corTinta, alfa * face);
-      }
+      float dentro = step(.10, t) * step(t, .38) * step(0.0, y) * step(y, 1.0) * step(.04, face);
+      float alfa = texture2D(etiqueta, vec2(vPaint.z > 0.0 ? x : 1.0 - x, clamp(y, 0.0, 1.0))).a * dentro;
+      float brilhoDaTinta = tinta.r > .90 ? .96 : .64 + .23 * incidencia;
+      vec3 corTinta = tinta * brilhoDaTinta;
+      // No escuro a serigrafia bloqueia o fósforo: letra escura sobre a luz.
+      if (modoLuz == 1) corTinta = vec3(.020, .024, .030);
+      else if (modoLuz != 0) corTinta *= .42;
+      cor = mix(cor, corTinta, alfa * face);
     }
 
     vec2 e = vec2((t - olho.x) * comprimento, vPaint.w - olho.y) / olho.z;
@@ -524,8 +533,6 @@ export function montarJig(THREE, palco, { reduz = false, aoMudarLuz } = {}) {
   const argolaCauda = criarArgola(THREE, .075, .016);
   const modelos = Object.create(null);
   const aura = criarAura(THREE);
-  const noite = new THREE.Color(0x080e19);
-  const ultravioleta = new THREE.Color(0x1d1441);
   aura.position.z = -.49;
   cena.add(aura);
 
@@ -619,7 +626,6 @@ export function montarJig(THREE, palco, { reduz = false, aoMudarLuz } = {}) {
       aoMudarLuz?.(tipo);
     }
     uniforms.modoLuz.value = tipo === 'uv' ? 2 : tipo === 'glow' ? 1 : 0;
-    cena.background = tipo === 'uv' ? ultravioleta : tipo === 'glow' ? noite : null;
     aura.visible = Boolean(pintura.aura && !tipo);
   }
 

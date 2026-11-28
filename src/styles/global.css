@@ -1317,7 +1317,10 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .prov-palco{position:relative;aspect-ratio:21/9;max-height:340px;min-height:150px;background:radial-gradient(ellipse 55% 60% at 50% 55%,rgba(111,179,191,.2),transparent 72%)}
 .prov-palco canvas{width:100%!important;height:100%!important;display:block;cursor:grab;touch-action:pan-y}
 /* modo escuro (glow sem luz, keimura em UV): o fundo da cena esfuma nas bordas em vez de virar um retângulo */
-.prov-palco.escuro canvas{-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(180deg,transparent,#000 16%,#000 84%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(180deg,transparent,#000 16%,#000 84%,transparent);mask-composite:intersect}
+.prov-palco::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s ease;background:radial-gradient(ellipse 58% 62% at 50% 48%,#070d18 30%,rgba(7,13,24,.72) 58%,transparent 92%)}
+.prov-palco.uv::before{background:radial-gradient(ellipse 58% 62% at 50% 48%,#1b113e 30%,rgba(27,17,62,.72) 58%,transparent 92%)}
+.prov-palco.escuro::before{opacity:1}
+.prov-palco canvas{position:relative}
 .prov-palco.sem-3d{aspect-ratio:auto;min-height:0;height:0}
 .prov-rodape{position:absolute;left:0;right:0;bottom:4px;display:flex;align-items:center;justify-content:space-between;gap:var(--e2);pointer-events:none}
 .prov-rodape>*{pointer-events:auto}

@@ -136,7 +136,7 @@ const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m:
     const carregar = async () => {
       try {
         const [THREE, { montarJig }] = await Promise.all([import('three'), import('../lib/jig3d.js')]);
-        jig = montarJig(THREE, palco, { reduz, aoMudarLuz: tipo => palco.classList.toggle('escuro', Boolean(tipo)) });
+        jig = montarJig(THREE, palco, { reduz, aoMudarLuz: tipo => { palco.classList.toggle('escuro', Boolean(tipo)); palco.classList.toggle('uv', tipo === 'uv'); } });
         jig.pinta(D.termos[atual].slug);
         if (jig.luzApagada() !== escuro) jig.escuro(escuro); // o visitante pode ter mexido na luz antes do 3D chegar
         info(atual);

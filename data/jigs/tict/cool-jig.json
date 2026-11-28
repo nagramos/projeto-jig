@@ -6,31 +6,43 @@
   "nameJa": "クールジグ",
   "series": null,
   "category": "metal-jig",
-  "status": "extracted",
+  "status": "reviewed",
   "sizes": [
     {
       "weightG": 3,
       "lengthMm": 35,
       "widthMm": null,
-      "priceJpy": 500
+      "priceJpy": 550,
+      "priceIncludesTax": true,
+      "hook": "Garateia #16",
+      "sourceUrl": "https://tict-net.com/product/cooljig.html"
     },
     {
       "weightG": 6.5,
       "lengthMm": 45,
       "widthMm": null,
-      "priceJpy": 500
+      "priceJpy": 550,
+      "priceIncludesTax": true,
+      "hook": "Garateia #14",
+      "sourceUrl": "https://tict-net.com/product/cooljig.html"
     },
     {
       "weightG": 11,
       "lengthMm": 55,
       "widthMm": null,
-      "priceJpy": 600
+      "priceJpy": 660,
+      "priceIncludesTax": true,
+      "hook": "Garateia #8",
+      "sourceUrl": "https://tict-net.com/product/cooljig.html"
     },
     {
       "weightG": 17,
       "lengthMm": 65,
       "widthMm": null,
-      "priceJpy": 600
+      "priceJpy": 660,
+      "priceIncludesTax": true,
+      "hook": "Garateia #8",
+      "sourceUrl": "https://tict-net.com/product/cooljig.html"
     }
   ],
   "variants": [],
@@ -40,7 +52,9 @@
       "nameJa": "UVイワシブルー",
       "name": "UV Sardine Blue",
       "nameReviewed": false,
-      "tags": [],
+      "tags": [
+        "uv"
+      ],
       "isNew": false,
       "weightsG": [
         3,
@@ -50,14 +64,33 @@
       ],
       "image": "/images/jigs/tict/cool-jig/CJ-01.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/cooljig_cj01_2.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 3,
+          "code": "4988540220804"
+        },
+        {
+          "weightG": 6.5,
+          "code": "4988540220859"
+        },
+        {
+          "weightG": 11,
+          "code": "4988540220903"
+        },
+        {
+          "weightG": 17,
+          "code": "4988540220958"
+        }
+      ]
     },
     {
       "code": "CJ-02",
       "nameJa": "UVアカキン",
       "name": "UV Red-Gold",
       "nameReviewed": false,
-      "tags": [],
+      "tags": [
+        "uv"
+      ],
       "isNew": false,
       "weightsG": [
         3,
@@ -67,14 +100,33 @@
       ],
       "image": "/images/jigs/tict/cool-jig/CJ-02.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/cooljig_cj02_2.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 3,
+          "code": "4988540220811"
+        },
+        {
+          "weightG": 6.5,
+          "code": "4988540220866"
+        },
+        {
+          "weightG": 11,
+          "code": "4988540220910"
+        },
+        {
+          "weightG": 17,
+          "code": "4988540220965"
+        }
+      ]
     },
     {
       "code": "CJ-03",
       "nameJa": "ゼブラグローシラス",
       "name": "Zebra Glow Whitebait",
       "nameReviewed": false,
-      "tags": [],
+      "tags": [
+        "glow"
+      ],
       "isNew": false,
       "weightsG": [
         3,
@@ -84,14 +136,33 @@
       ],
       "image": "/images/jigs/tict/cool-jig/CJ-03.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/cooljig_cj03_2.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 3,
+          "code": "4988540220828"
+        },
+        {
+          "weightG": 6.5,
+          "code": "4988540220873"
+        },
+        {
+          "weightG": 11,
+          "code": "4988540220927"
+        },
+        {
+          "weightG": 17,
+          "code": "4988540220972"
+        }
+      ]
     },
     {
       "code": "CJ-04",
       "nameJa": "UVピンクパールBMG",
       "name": "UV Pink Pearl BMG",
       "nameReviewed": false,
-      "tags": [],
+      "tags": [
+        "uv"
+      ],
       "isNew": false,
       "weightsG": [
         3,
@@ -101,14 +172,33 @@
       ],
       "image": "/images/jigs/tict/cool-jig/CJ-04.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/cooljig_cj04_2.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 3,
+          "code": "4988540220835"
+        },
+        {
+          "weightG": 6.5,
+          "code": "4988540220880"
+        },
+        {
+          "weightG": 11,
+          "code": "4988540220934"
+        },
+        {
+          "weightG": 17,
+          "code": "4988540220989"
+        }
+      ]
     },
     {
       "code": "CJ-05",
       "nameJa": "UV鯵神スターリーナイトBMG",
       "name": "UV Ajigami Starry Night BMG",
       "nameReviewed": false,
-      "tags": [],
+      "tags": [
+        "uv"
+      ],
       "isNew": false,
       "weightsG": [
         3,
@@ -118,7 +208,24 @@
       ],
       "image": "/images/jigs/tict/cool-jig/CJ-05.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/cooljig_cj05_2.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 3,
+          "code": "4988540220842"
+        },
+        {
+          "weightG": 6.5,
+          "code": "4988540220897"
+        },
+        {
+          "weightG": 11,
+          "code": "4988540220941"
+        },
+        {
+          "weightG": 17,
+          "code": "4988540220996"
+        }
+      ]
     },
     {
       "code": "CJ-09",
@@ -135,7 +242,24 @@
       ],
       "image": "/images/jigs/tict/cool-jig/CJ-09.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/cooljig_cj09_2.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 3,
+          "code": "4988540221146"
+        },
+        {
+          "weightG": 6.5,
+          "code": "4988540221160"
+        },
+        {
+          "weightG": 11,
+          "code": "4988540221184"
+        },
+        {
+          "weightG": 17,
+          "code": "4988540221207"
+        }
+      ]
     },
     {
       "code": "CJ-10",
@@ -152,13 +276,31 @@
       ],
       "image": "/images/jigs/tict/cool-jig/CJ-10.webp",
       "sourceImage": "https://tict-net.com/product/hardlure/cooljig_cj10_2.jpg",
-      "jan": []
+      "jan": [
+        {
+          "weightG": 3,
+          "code": "4988540221153"
+        },
+        {
+          "weightG": 6.5,
+          "code": "4988540221177"
+        },
+        {
+          "weightG": 11,
+          "code": "4988540221191"
+        },
+        {
+          "weightG": 17,
+          "code": "4988540221214"
+        }
+      ]
     }
   ],
   "features": [],
   "description": {
     "ja": "細身のシルエットで、イワシやキビナゴといったベイトフィッシュ（小魚）のフォルムとサイズ感を表現。 抜群の飛距離に加え、ライトメタルアクションの定番とも言える軽いトゥイッチや一定リズムのリフト＆フォールをスマートに操作可能。 少し泳いでは落ち、また少し泳いでは落ちる。 弱りながらも生きながらえようとする瀕死の小魚を演出し、思わず口を使わせることの出来るクールなアクションジグ。",
-    "pt": ""
+    "pt": "Jig fino que imita a forma e o tamanho de sardinhas e manjubas. Segundo a TICT, une bom arremesso a toques leves e lift & fall em ritmo constante: nada um pouco e cai, nada um pouco e cai de novo, imitando um peixinho debilitado. Vem com garateias de haste grossa no tamanho de cada peso.",
+    "en": "A slim jig that mimics the shape and size of sardines and silver-stripe round herring. According to TICT, it combines long casts with light twitches and steady lift & fall: it swims a little and falls, swims a little and falls again, imitating a weakened baitfish. Each size comes with a heavy-wire treble hook matched to its weight."
   },
   "images": {
     "main": "/images/jigs/tict/cool-jig/CJ-01.webp",
@@ -178,7 +320,8 @@
   "source": {
     "reader": "novos/tict",
     "url": "https://tict-net.com/product/cooljig.html",
-    "fetchedAt": "2026-11-08",
-    "reviewedAt": null
+    "fetchedAt": "2026-11-28",
+    "reviewedAt": "2026-11-28",
+    "note": "Tabela oficial conferida em 28/11/2026: preços com imposto, JAN por peso e cor, anzóis da foto do produto. Descrição JA literal; resumos PT/EN próprios."
   }
 }

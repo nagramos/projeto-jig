@@ -77,3 +77,12 @@ Decisão do dono: manter, tirar do catálogo ou reclassificar. Nada foi alterado
 - O servidor de fotos (`dassets2.shimano.com`) mostra a foto no navegador, mas recusa pedido automático (403) até com script no Chrome do dono; só dá para salvar uma a uma (botão direito, salvar imagem). Quando houver as `SKU_*.jpg` numa pasta: `node ferramentas/novos/shimano-fotos.js <pasta>`.
 - **三型投式 30g** (jig de surf, 30 g, ¥1.300, 10 cores) foi importado em 22/11/2026 sem foto; o nome em inglês não consta na página, então o nome é o da própria Shimano, em japonês.
 - Rodada: páginas salvas pelo navegador do dono com `ferramentas/console-paginas-shimano.js` e importadas com `ferramentas/novos/shimano-revisao.js`.
+
+## Indonésia, rodada 3 (28/11/2026): bloqueadas por Shopee e Tokopedia
+
+Com a regra nova (site próprio não é obrigatório), estas marcas passam a poder entrar. Os dados estão em `docs/pesquisas/2026-11-28-indonesia-rodada-3.md`, mas a leitura automática não funcionou: o Tokopedia recusa a conexão (502 do servidor deles) e a Shopee só devolve a página de verificação anti-robô, sem dados. As fotos da Shopee abrem (`down-id.img.susercontent.com`), então um pacote com nomes, pesos, cores e o código de cada foto basta para importar.
+
+| Marca | Modelos ≤ 60 g | Loja oficial | Falta |
+|---|---|---|---|
+| Riptide (Victory Tackle, Surabaya) | Orca 7/10/15/20 g; Mars 20/40/60/80 g; Nezula 40/60/80 g; Majestic 60/80/100 g | tokopedia.com/victorytackleofficial; Shopee "Victory Tackle Official" | fotos por cor, comprimentos, logo; confirmar se é marca própria ou rebrand |
+| Palampa Fishing (Kota Palu) | Metal Jig UV Glow 10/20/40/60/80/100 g; Fishtron Jig 60/80 g | shopee.co.id/palampa_fishing; tokopedia.com/palampa-fishing | fotos por cor, comprimentos, logo |

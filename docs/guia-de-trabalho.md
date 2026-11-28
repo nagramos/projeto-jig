@@ -272,6 +272,7 @@ Observações: `cbone.co.jp` e `www.cbone.co.jp` não existem (erro 502); o ende
 
 ### Registro de andamento
 
+- 28/11/2026: Zeake revista de novo (varredura de zeake.jp/product/: 51 páginas). Sem jig novo nem cor nova desde 20/11; preços já seguem o reajuste de 01/09/2026. Entrou o S-GRAVITYYHEAD (cabeça de plug com corpo de soft, 14/21/28 g, 9 cores; liberado pelo dono como "jig com corpo soft"; fotos no R2). Fotos das 123 cores refeitas dos originais de 1700 px (fundo branco, anzóis e lâminas inteiros, recorte justo), cor do cartão diferente por modelo, descrições PT/EN de todos os 14 modelos. SEO-02 da Zeake ainda não feito: kit gerado em `/gpt/seo-02/zeake.txt`. Fora: RS-SUPER-LONG e RS-LONG 300–400 g (acima de 60 g), KAMUIドリフト (isca de salmão), IKキャスト (jig de lula com kanna), SQUID HUG (ika-metal anunciado, ainda sem página), F-CHANGE HEAD (só jig head), S-GRAVITYWORM (só o soft), minnows, pencils, sabiki, varas e acessórios.
 - 23/11/2026: Marushin importada (23 jigs, PR 276; faltam cores e descrições). Plano de SEO até a renovação e prompts URO-01, NB-01 e MARU-01 registrados na seção 3.
 - 24/11/2026: plano de retomada de quarta (25/11) organizado por prioridade no topo da seção 3; 18 jigs verticais marcados; auditoria do Gemini conferida.
 - 23/11/2026: agenda do dono reorganizada por data (24/11, 25/11, 14/12) na seção 3, item 0.

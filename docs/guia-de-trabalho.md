@@ -14,6 +14,7 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e 
 - Sem coração (favoritos) nos cards da home.
 
 ## 2. Decisões já tomadas (não reabrir)
+- **Site próprio não é obrigatório (decisão de 28/11/2026).** Basta a marca ter presença própria verificável: site, loja oficial em marketplace (Shopee, Tokopedia, Lazada, Mercado Livre etc.) ou Instagram. Se não tiver nenhum desses, vale a loja que comercializa os jigs dela. Todas as outras regras continuam: só metal jig e afins, até 60 g para famílias novas, foto oficial (da marca ou da loja), link para a página de onde os dados vieram e logo. Prompts antigos em `docs/prompts-gpt/` que excluem "marcas só em marketplace ou Instagram" estão superados nesse ponto.
 - **Nova categoria do leitor: "vertical"** (pesca vertical / slow jig).
 - **Escopo do projeto vertical:** só fabricantes especializados em pesca vertical, selecionados pelo dono (12 marcas, seção 4). Não mapear jigs verticais de Shimano e Daiwa.
 - **Fora do projeto:** Evergreen e Smith (generalistas).

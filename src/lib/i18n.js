@@ -20,6 +20,8 @@ const EN = {
   // home revisada
   'Gire e veja a cor': 'Spin it and see the color', 'Arraste para girar': 'Drag to spin', 'Formato do jig': 'Jig shape', 'Longo': 'Long', 'Curto': 'Short', 'Escolha a cor': 'Choose the color',
   'Cor anterior': 'Previous color', 'Próxima cor': 'Next color', '{n} cores no catálogo, de {m} marcas': '{n} colors in the catalog, from {m} brands', 'Ver as {n} cores {c}': 'See the {n} {c} colors',
+  // jiglab no celular
+  'Jogue com o celular deitado': 'Play with your phone sideways', 'No celular, o Jiglab abre na tela toda. Gire o aparelho para jogar.': 'On a phone, Jiglab opens full screen. Turn your phone sideways to play.', 'Jogar em tela cheia': 'Play full screen',
   // ficha do jig: inspetor da cor
   'Cor selecionada': 'Selected color', 'Fechar': 'Close', 'Ver no topo': 'See at the top', 'Mostrar a cor {c} na foto': 'Show color {c} in the photo',
   'Apagar a luz': 'Turn off the light', 'Voltar à luz normal': 'Back to normal light', 'Simular luz UV': 'Simulate UV light',

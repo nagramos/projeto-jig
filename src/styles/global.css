@@ -1598,3 +1598,15 @@ footer.site .ig:hover{color:#fff;text-decoration:underline}
   .video .play{width:56px;height:56px;box-shadow:0 0 0 8px rgba(212,67,42,.22)}
   .video .play::after{border-left-width:17px;border-top-width:10px;border-bottom-width:10px;margin-left:4px}
 }
+
+/* UI fase 5 (nova UI): home — hero escuro mantido (decisão do dono); faixa "Explore os jigs" com A–Z de 44 px, setas 44 px e tiles de marca nos tokens novos */
+.explore{border-bottom-color:#d8d3c8}
+.explore .letters button{min-width:36px;height:44px;border-radius:6px}
+.explore .letters button:hover,.explore .letters button:active{background:#ece8df;color:var(--indigo)}
+.explore .arrows button{width:44px;height:44px;border-radius:999px;border-color:#d8d3c8}
+.explore .chip-pais{min-height:44px}
+.tile{border-color:#d8d3c8;box-shadow:0 2px 8px rgba(15,31,61,.04)}
+.brand:hover .tile{box-shadow:0 12px 24px -16px rgba(15,31,61,.28)}
+@media (min-width:861px){
+  .explore .letters button{min-width:30px;height:44px;padding:0 4px}
+}

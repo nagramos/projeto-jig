@@ -20,7 +20,7 @@ const PADRAO = {
 // cores: [dorso, ombro, flanco, ventre] em sRGB hex (6 dígitos)
 // metal: 0..1 | rugosidade: 0.02..0.5 | pelicula: 0..1 | po: 0..1
 // extras: padrao, luz ('glow'|'uv'), aura (hex), tinta (hex), exposicao, reflexoMetalico,
-//         verniz (força do clearcoat 0..1), tramaHolo (0=lente vertical, 1=facetas losango)
+//         verniz (força do clearcoat 0..1), tramaHolo (0=lente vertical, 1=escamas holográficas, 2=flash mirror-ball)
 function receita(cores, metal, rugosidade, pelicula, po, extras = {}) {
   return { cores, metal, rugosidade, pelicula, po, ...extras };
 }
@@ -36,20 +36,20 @@ export const PINTURAS = {
     { tinta: '161a21', exposicao: .98, verniz: .95 }),
   zebra: receita(['b9c7b4', 'd1dcc9', 'e2ead9', 'eef4e6'], .74, .16, .40, .18,
     { padrao: PADRAO.zebra, luz: 'glow', aura: 'a8f0a8', tinta: 'd4432a', exposicao: .96, verniz: .92 }),
-  silver: receita(['758391', 'b5c2ce', 'dce4ec', 'f1f5f8'], .99, .068, .55, .36,
-    { tinta: 'ffffff', reflexoMetalico: 1.02, exposicao: 1.02, verniz: .96 }),
+  silver: receita(['72808e', 'b3c0cc', 'dbe3ec', 'f1f5f8'], .99, .062, .50, .30,
+    { tinta: 'ffffff', tramaHolo: 1, reflexoMetalico: .96, exposicao: 1.02, verniz: .96 }),
   akakin: receita(['82070c', 'd61b12', 'e39a16', 'f7cf54'], .91, .12, .30, .40,
     { tinta: 'ffffff', reflexoMetalico: .45, exposicao: 1.04, verniz: .96 }),
   'blue-pink': receita(['093486', '0b80d4', 'c6dbe8', 'f03686'], .84, .13, .34, .28,
     { exposicao: 1.02, verniz: .95 }),
-  'green-gold': receita(['09421e', '158c3e', 'd69d14', 'f0c646'], .90, .12, .30, .38,
-    { tinta: '161a21', reflexoMetalico: .42, exposicao: 1.04, verniz: .96 }),
+  'green-gold': receita(['073e1b', '12863a', 'd89c10', 'f2c642'], .92, .105, .52, .34,
+    { tinta: '161a21', tramaHolo: 1, reflexoMetalico: .44, exposicao: 1.04, verniz: .96 }),
   keimura: receita(['5d64c2', 'a4b9f2', 'e0ecff', '6b62c6'], .22, .24, .22, .12,
     { padrao: PADRAO.keimura, luz: 'uv', aura: 'ae96ff', tinta: '161a21', exposicao: .96, verniz: .98 }),
-  chartreuse: receita(['82ab08', 'c2e610', 'e2f422', 'f2f968'], .10, .24, 0, .08,
-    { tinta: '161a21', exposicao: .95, verniz: .95 }),
-  holo: receita(['4a5868', '7e8d9c', 'a5b2be', 'ccd5de'], .96, .082, 1.0, .22,
-    { tinta: 'ffffff', tramaHolo: 1, reflexoMetalico: .55, exposicao: .94, verniz: .98 }),
+  chartreuse: receita(['7da808', 'c0e60e', 'e0f420', 'f2f966'], .38, .17, .52, .14,
+    { tinta: '161a21', tramaHolo: 1, exposicao: .96, verniz: .96 }),
+  holo: receita(['506070', '8897a6', 'b4c0cc', 'd8e0e8'], .96, .072, 1.0, .18,
+    { tinta: 'ffffff', tramaHolo: 1, reflexoMetalico: .48, exposicao: .98, verniz: .98 }),
   purple: receita(['1e074e', '4c16a2', '7a34ca', 'b496df'], .72, .14, .32, .30,
     { tinta: '161a21', exposicao: 1.04, verniz: .96 }),
   candy: receita(['e43c7e', 'f2a8c2', 'efe0c6', 'ebd074'], .74, .14, .44, .26,
@@ -60,14 +60,14 @@ export const PINTURAS = {
     { padrao: PADRAO.katakuchi, exposicao: 1.03, verniz: .96 }),
   aji: receita(['4a431d', '7d7933', 'bcb988', 'ebe9d6'], .86, .13, .28, .34,
     { padrao: PADRAO.aji, exposicao: 1.02, verniz: .95 }),
-  flash: receita(['758596', 'b0bfc9', 'dae2ec', 'f2f5fa'], .98, .065, .52, .72,
-    { reflexoMetalico: .80, tramaHolo: .42, exposicao: .98, verniz: .98 }),
+  flash: receita(['7e8ea0', 'bcc8d4', 'e3eaf2', 'f5f8fc'], .99, .048, .34, .88,
+    { reflexoMetalico: 1.35, tramaHolo: 2, exposicao: 1.02, verniz: .98 }),
   kibinago: receita(['1a2d44', '466582', 'b6ccd9', 'edf2f4'], .90, .11, .34, .26,
     { padrao: PADRAO.kibinago, exposicao: 1.03, verniz: .96 }),
   'red-head': receita(['9ba7b4', 'cad5df', 'e9eff4', 'f7f8f5'], .76, .15, .48, .22,
     { padrao: PADRAO.cabeca, exposicao: 1.01, verniz: .98 }),
-  mirror: receita(['c2cbd4', 'dde4ec', 'eef2f7', 'e8edf4'], 1.0, .022, 0, 0,
-    { reflexoMetalico: .45, exposicao: 1.02, verniz: .85 }),
+  mirror: receita(['c2cbd4', 'dde4ec', 'eef2f7', 'e8edf4'], 1.0, .024, .26, 0,
+    { reflexoMetalico: .45, tramaHolo: 1, exposicao: 1.02, verniz: .88 }),
   saba: receita(['0c2b40', '1e798c', 'b8ccd6', 'edf2f6'], .86, .12, .30, .28,
     { padrao: PADRAO.saba, exposicao: 1.02, verniz: .96 }),
 };
@@ -575,66 +575,126 @@ void main() {
     float fita1 = faixa(eixo, -.17, .018, .048 + rugosidade * .25);
     float fita2 = faixa(eixo, .27, .022, .062 + rugosidade * .25);
     float recorte = faixa(eixo, .05, .048, .055);
-    vec3 tomFita = mix(c, vec3(1.0, .99, .97), .22);
-    cor = cor * (1.0 - .34 * recorte * reflexoMetalico) + tomFita * (fita1 * .56 + fita2 * .40) * reflexoMetalico;
+    vec3 tomFita = mix(c, vec3(1.0, .99, .97), tramaHolo > 1.5 ? .55 : .22);
+    cor = cor * (1.0 - .34 * recorte * min(reflexoMetalico, 1.15))
+      + tomFita * (fita1 * .56 + fita2 * .40) * reflexoMetalico;
   }
 
-  // ---------- Trama Holográfica Procedural (Prismática em Facetas ou Lente Vertical) ----------
+  // ---------- Trama Holográfica Procedural (0=Lente Vertical, 1=Escamas Holográficas, 2=Flash) ----------
   if (pelicula > 0.0 && modoLuz == 0) {
-    float forcaFoil = pow(pelicula, 1.38) * mascararFoil * (.35 + .65 * face);
     float angulo = .85 * r.x + .62 * r.y + .20 * (NdotV - .5);
 
-    // 1) Trama contínua de lente vertical / fita holográfica (sem degrau horizontal)
-    float coluna = posFisica.x * 19.0 + .35 * s;
-    float aaL = 1.0 - smoothstep(.45, 1.35, fwidth(coluna));
-    float fracL = fract(coluna) - .5;
-    float idL = floor(coluna);
-    float rndL = hash21(vec2(idL, 3.7));
-    vec3 nLente = normalize(n + T * (fracL * .28 * aaL) + B * ((rndL - .5) * .05 * aaL));
-    vec3 rLente = reflect(-v, nLente);
-    vec3 envLente = estudioHDR(rLente, max(.065, rugosidade * .85));
-    float faseL = angulo * 1.15 + .35 * t + .24 * fracL + .22 * rndL;
-    vec3 arcoLente = espectro(faseL);
-    // Nas cores pigmentadas (ouro, azul, vermelho, verde), a película é filtrada pelo pigmento translúcido
-    vec3 tintFoil = mix(vec3(1.0), normalize(max(c, vec3(.08))) * 1.25, (1.0 - tramaHolo) * .62);
-    vec3 foilLente = envLente * mix(c, arcoLente * tintFoil, .48);
+    if (tramaHolo > 1.5) {
+      // MODO 2 — FLASH: prata cromada de reflexo forte e concentrado ("piscada") + micro-espelhos mirror-ball
+      // e iridescência discreta (claramente distinto das escamas arco-íris do Holo).
+      vec2 gf = posFisica * 34.0;
+      float aaFl = 1.0 - smoothstep(.38, 1.15, max(fwidth(gf.x), fwidth(gf.y)));
+      vec2 celFl = floor(gf);
+      vec2 fFl = fract(gf) - .5;
+      vec2 rFl = hash22(celFl + 9.3);
+      float rFl2 = hash21(celFl + 31.7);
+      // Micro-espelhos quadrados/facetados estilo "Flash Mirror Ball" (foto real 2)
+      vec2 tiltFl = (rFl - .5) * .62 * aaFl;
+      vec3 nFl = normalize(n + T * tiltFl.x + B * tiltFl.y);
+      vec3 envFl = estudioHDR(reflect(-v, nFl), .032);
+      float lumFl = dot(envFl, vec3(.299, .587, .114));
+      float picoFl = smoothstep(.78, 2.05, lumFl) * smoothstep(.42, .96, rFl2);
+      float bordaFl = smoothstep(.42, .50, max(abs(fFl.x), abs(fFl.y))) * aaFl;
+      // Iridescência discreta apenas nos halos de luz (prata fria dominante!)
+      vec3 iridDiscreta = mix(vec3(.88, .94, 1.0), espectro(angulo * 1.1 + .35 * t + .18 * rFl.x), .38);
+      vec3 corFlash = cor * (.86 + .20 * (1.0 - bordaFl))
+        + envFl * iridDiscreta * (.28 + .62 * picoFl) * (.42 + .58 * face) * aaFl;
+      // Clarão especular concentrado extra que varre o flanco conforme o giro
+      float strobe = faixa(r.y + .18 * r.x, .16, .016, .055) + faixa(r.y - .15 * r.x, -.24, .014, .048) * .7;
+      corFlash += vec3(.95, .98, 1.0) * strobe * .48 * face;
+      cor = mix(cor, corFlash, clamp(pelicula * 1.85, 0.0, .90) * mascararFoil);
+    } else if (tramaHolo > .5) {
+      // MODO 1 — ESCAMAS HOLOGRÁFICAS (Scale Holo / Uroko Holo)
+      // Escamas semicirculares sobrepostas da cabeça (+x) para a cauda (-x), puramente na película óptica
+      // (corpo permanece 100% liso, sem relevo geométrico).
+      vec2 pEsc = posFisica * vec2(12.0, 17.0);
+      float aaEsc = 1.0 - smoothstep(.35, 1.15, max(fwidth(pEsc.x), fwidth(pEsc.y)));
+      float col0 = floor(pEsc.x * 2.0);
+      vec2 bestLocal = vec2(0.0);
+      float bestD = 2.0;
+      vec2 bestId = vec2(0.0);
 
-    vec3 corFoil = foilLente;
+      // Testa 3 colunas da cabeça para a cauda; a primeira que cobre o ponto é a escama da frente.
+      for (int k = 0; k < 3; k++) {
+        float col = col0 + 1.0 - float(k);
+        float cx = (col + .5) * .5;
+        float offY = mod(abs(col), 2.0) * .5;
+        float row = floor(pEsc.y - offY + .5);
+        float cy = row + offY;
+        vec2 loc = (pEsc - vec2(cx, cy)) / vec2(.58, .56);
+        float d = length(loc);
+        if (d < 1.0 && bestD > 1.5) {
+          bestLocal = loc;
+          bestD = d;
+          bestId = vec2(col, row);
+        }
+      }
+      bestD = clamp(bestD, 0.0, 1.0);
+      float rndEsc = hash21(bestId + 7.3);
+      float rndEsc2 = hash21(bestId + 23.1);
 
-    // 2) Trama Prismática em Facetas de Losango (Holo e Flash)
-    if (tramaHolo > .01) {
-      vec2 q = posFisica * 31.0;
-      vec2 d = vec2(q.x + q.y, q.x - q.y) * .7071068;
-      vec2 celF = floor(d);
-      vec2 fracF = fract(d) - .5;
-      float tri = step(0.0, fracF.x + fracF.y);
-      vec2 idF = celF + vec2(tri * .37, tri * .71);
-      vec2 rndF = hash22(idF + 3.1);
-      float rndF2 = hash21(idF + 17.7);
-      float aaF = 1.0 - smoothstep(.35, 1.05, max(fwidth(d.x), fwidth(d.y)));
+      // Micro-curvatura óptica suave dentro de cada escama + contorno fino do arco
+      vec2 tiltEsc = (bestLocal * .26 + (vec2(rndEsc, rndEsc2) - .5) * .12) * aaEsc;
+      vec3 nEsc = normalize(n + T * tiltEsc.x + B * tiltEsc.y);
+      vec3 rEsc = reflect(-v, nEsc);
+      vec3 envEsc = estudioHDR(rEsc, max(.042, rugosidade * .62));
+      float lumEsc = dot(envEsc, vec3(.299, .587, .114));
 
-      // Cada faceta tem sua própria inclinação óptica (espelhinho prismático real)
-      vec2 tilt = (rndF - .5) * .76 * aaF;
-      vec3 nFac = normalize(n + T * tilt.x + B * tilt.y);
-      vec3 rFac = reflect(-v, nFac);
-      vec3 envFac = estudioHDR(rFac, .045);
+      // Iridescência típica coerente (ondas suaves de arco-íris fluindo entre escamas vizinhas)
+      float faseEsc = angulo * 1.42 + .52 * t + .24 * s + .22 * bestLocal.x + .14 * bestLocal.y + .16 * (rndEsc - .5);
+      vec3 arcoEsc = pow(espectro(faseEsc), vec3(1.25)) * 1.26;
 
-      // Contraste real por faceta: facetas apontando para a luz acendem em arco-íris saturado;
-      // facetas apontando para o escuro ficam prata-grafite profundo (dá leitura e profundidade!)
-      float lumFac = dot(envFac, vec3(.299, .587, .114));
-      float faseFac = angulo * 1.55 + .60 * t + .48 * (rndF.x - .5) + .90 * (rFac.x * .5 + rFac.y * .5) + .30 * rndF2;
-      vec3 arcoFac = pow(espectro(faseFac), vec3(1.38)) * 1.32;
-      float aresta = smoothstep(.43, .50, max(abs(fracF.x), abs(fracF.y))) * aaF;
-      vec3 sombraFac = envFac * vec3(.42, .48, .56);
-      vec3 brilhoFac = (.22 + envFac * .72) * arcoFac;
-      vec3 facetaPrismo = mix(sombraFac, brilhoFac, smoothstep(.14, 1.10, lumFac) * .88 + .12);
-      facetaPrismo *= (1.0 - .36 * aresta);
+      // Arco de borda de cada escama (fio escuro sutil + filete especular interno em meia-lua)
+      float arcoLinha = smoothstep(.82, .96, bestD) * (1.0 - smoothstep(.96, 1.0, bestD)) * aaEsc;
+      float meiaLua = smoothstep(.42, .84, bestD) * (1.0 - smoothstep(.84, .98, bestD))
+        * smoothstep(-.45, .55, -bestLocal.x) * aaEsc;
 
-      corFoil = mix(foilLente, facetaPrismo, tramaHolo);
+      float ehHolo = smoothstep(.82, .98, pelicula);
+      float ehMirror = (1.0 - smoothstep(.026, .045, rugosidade)) * metal;
+
+      // Nas cores pigmentadas (green-gold, chartreuse, silver), a película respeita o pigmento base
+      // mantendo a iridescência típica claramente visível nas escamas sem invadir com magenta excessivo!
+      vec3 pigmentoNorm = normalize(max(c, vec3(.06))) * 1.18;
+      vec3 tintEsc = mix(pigmentoNorm, vec3(1.0), ehHolo * .90 + ehMirror * .85);
+      vec3 corIridescente = mix(arcoEsc * tintEsc, arcoEsc, .24 + .68 * ehHolo + .18 * ehMirror);
+
+      // Contraste claro/escuro de película metálica em cada escama (limpo e legível!)
+      vec3 baseEsc = mix(c * (.32 + .68 * envEsc), envEsc * mix(c, vec3(.78, .84, .92), ehHolo), .55);
+      vec3 escamaFinal = mix(baseEsc, (.16 + .76 * envEsc) * corIridescente, .38 + .52 * smoothstep(.18, 1.25, lumEsc));
+      escamaFinal += corIridescente * meiaLua * (.26 + .32 * ehHolo) * (.45 + .55 * smoothstep(.15, 1.1, lumEsc));
+      escamaFinal *= (1.0 - (.26 + .10 * ehHolo) * arcoLinha * (1.0 - .55 * ehMirror));
+
+      // Em Mirror (pelicula baixa ~0.26), o efeito holográfico é suave e aparece nas zonas iluminadas do cromo
+      float forcaEsc = pow(pelicula, mix(1.15, .95, ehHolo)) * mascararFoil * (.36 + .64 * face);
+      if (ehMirror > .5) {
+        float luzMirror = smoothstep(.16, 1.35, dot(envBase, vec3(.299, .587, .114)));
+        forcaEsc *= (.42 + .78 * luzMirror);
+      }
+      // Em Chartreuse (metal menor ~0.38), mistura preserva o amarelo-limão vivo com escamas iridescentes nítidas
+      float pesoEsc = clamp(forcaEsc * mix(.76, .94, ehHolo), 0.0, .94);
+      cor = mix(cor, escamaFinal, pesoEsc);
+    } else {
+      // MODO 0 — Lente vertical / fita holográfica contínua (demais cores metálicas)
+      float forcaFoil = pow(pelicula, 1.38) * mascararFoil * (.35 + .65 * face);
+      float coluna = posFisica.x * 19.0 + .35 * s;
+      float aaL = 1.0 - smoothstep(.45, 1.35, fwidth(coluna));
+      float fracL = fract(coluna) - .5;
+      float idL = floor(coluna);
+      float rndL = hash21(vec2(idL, 3.7));
+      vec3 nLente = normalize(n + T * (fracL * .28 * aaL) + B * ((rndL - .5) * .05 * aaL));
+      vec3 rLente = reflect(-v, nLente);
+      vec3 envLente = estudioHDR(rLente, max(.065, rugosidade * .85));
+      float faseL = angulo * 1.15 + .35 * t + .24 * fracL + .22 * rndL;
+      vec3 arcoLente = espectro(faseL);
+      vec3 tintFoil = mix(vec3(1.0), normalize(max(c, vec3(.08))) * 1.25, .62);
+      vec3 foilLente = envLente * mix(c, arcoLente * tintFoil, .48);
+      cor = mix(cor, foilLente, clamp(forcaFoil * .46, 0.0, .88));
     }
-
-    float pesoMix = clamp(forcaFoil * mix(.46, .92, tramaHolo), 0.0, .93);
-    cor = mix(cor, corFoil, pesoMix);
   }
 
   // Keimura (luz normal): brilho violeta UV nas bordas (Fresnel) + clareamento perolado na metade superior

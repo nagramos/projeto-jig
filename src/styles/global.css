@@ -1523,3 +1523,31 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
   nav.main .ib{width:36px;height:36px}
   nav.main .ib svg{width:20px;height:20px}
 }
+
+/* UI fase 2 (nova UI): cabeçalho claro em papel washi, fixo no topo; título da página numa faixa com as ondas; rodapé índigo profundo com fio shu.
+   Valores da tabela de tokens escritos direto aqui, porque --washi/--line ainda apontam para os valores antigos (fase 1). */
+html{scroll-padding-top:76px}
+header.top{position:sticky;top:0;z-index:55;background:#f7f5f0;color:var(--indigo);border-bottom:1px solid #d8d3c8}
+header.top .logo{color:var(--indigo)}
+header.top :focus-visible{outline-color:var(--indigo)}
+.faixa-topo{background-color:#0c1a4a;background-image:linear-gradient(90deg,rgba(10,20,48,.74) 0%,rgba(10,20,48,.48) 45%,rgba(10,20,48,.1) 100%),url(/images/ondas-cabecalho.webp);background-size:cover;background-position:center;color:#f3eee3}
+.faixa-topo :focus-visible{outline-color:var(--foco)}
+nav.main .search{background:#fff;border-color:#d8d3c8}
+nav.main .search input{color:var(--ink)}
+nav.main .search input::placeholder{color:#5f6b80}
+nav.main .search button{color:var(--indigo)}
+header.top .ib{border-color:#d8d3c8;background:#fff;color:var(--indigo)}
+header.top .ib:active{background:#ece8df}
+nav.main .lang{border-color:#d8d3c8;color:var(--indigo)}
+nav.main .lang:hover{background:#ece8df;color:var(--indigo)}
+@media (min-width:861px){.jig-photo{top:84px}}
+@media (min-width:861px){
+  .g-btn{color:var(--indigo);opacity:1;font-weight:600;min-height:44px;padding:0 14px;border-radius:999px}
+  .grupo:hover .g-btn,.grupo:focus-within .g-btn{background:#ece8df}
+  .grupo.ativo .g-btn{box-shadow:none;background:#ece8df}
+  .ib.fav-top:hover{background:#ece8df}
+}
+footer.site{background:#0a152b;color:#c2cce0;border-top:3px solid var(--shu);padding:32px 0;margin-top:0}
+footer.site .logo{color:var(--indigo);background:#f7f5f0;padding:6px 16px 6px 8px;border-radius:999px;min-height:44px}
+footer.site .ig{color:#f4f1ea}
+footer.site .ig:hover{color:#fff;text-decoration:underline}

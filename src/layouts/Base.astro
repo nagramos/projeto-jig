@@ -81,9 +81,9 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
         {!cabecalhoMinimo && <button type="button" class="ib lupa" id="abrir-busca" aria-label={t('Buscar')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>}
         {!cabecalhoMinimo && <button type="button" class="ib burger" id="abrir-menu" aria-label={t('Abrir menu')} aria-expanded="false" aria-controls="painel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>}
       </nav>
-      <slot name="head" />
     </div>
   </header>
+  {Astro.slots.has('head') && <div class="faixa-topo"><div class="wrap"><slot name="head" /></div></div>}
   {!cabecalhoMinimo && <div class="painel" id="painel" role="dialog" aria-modal="true" aria-label="Menu" hidden>
     <div class="painel-topo">
       <a class="logo" href={rota(lang, '/')} aria-label={t('Jigpedia — ir para a página inicial')}><Fragment set:html={marca} />Jigpedia</a>

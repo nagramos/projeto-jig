@@ -139,6 +139,7 @@ const jsonLd = [
           {jig.links?.manufacturer && <a class="btn" href={jig.links.manufacturer} target="_blank" rel="noopener">{t('Ver no fabricante ↗')}</a>}
           {comprar.map(l => <a class="btn ghost" href={l.url || l} target="_blank" rel="noopener">{t('Onde comprar')}{l.store ? `: ${l.store}` : ''} ↗</a>)}
           <Compartilhar lang={lang} cartao={cartao} />
+          <a class="btn ghost" href={`${rota(lang, '/comparar/')}?a=${jig.id}`} rel="nofollow">{t('Comparar')}</a>
         </div>
         {jig.status === 'basic' && <div class="aviso">{t('Cadastro básico: nome, pesos e link do fabricante.')}</div>}
       </div>

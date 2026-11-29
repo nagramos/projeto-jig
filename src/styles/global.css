@@ -1636,3 +1636,43 @@ button.mlink{background:rgba(255,255,255,.1)}
   .maker-hero h1{font-family:var(--font-serif)}
   .maker-hero .facts b{font-family:var(--font-serif)}
 }
+
+/* UI fase 7 (nova UI): comparador de 2 jigs (/comparar/?a=&b=), noindex e fora do sitemap */
+.cmp{padding-top:24px;padding-bottom:64px}
+.cmp-grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cmp-col{min-width:0}
+.cmp-busca{position:relative}
+.cmp-busca input{width:100%;min-height:44px;border:1px solid #d8d3c8;border-radius:var(--r-pill);padding:0 16px;font:inherit;font-size:15px;background:#fff;color:var(--ink)}
+.cmp-busca input:focus{outline:2px solid var(--indigo);outline-offset:1px}
+.cmp-res{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:#fff;border:1px solid #d8d3c8;border-radius:var(--r-md);box-shadow:0 16px 32px -18px rgba(15,31,61,.45);max-height:360px;overflow:auto}
+.cmp-res button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:48px minmax(0,1fr);gap:10px;align-items:center;padding:6px 8px;min-height:44px;border-radius:var(--r-sm);cursor:pointer}
+.cmp-res button:hover,.cmp-res button:focus-visible{background:#f3efe6}
+.cmp-res img,.cmp-res button>span:first-child{width:48px;height:36px;object-fit:contain}
+.cmp-res b{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cmp-res small{display:block;font-size:12px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cmp-nada{padding:10px;color:var(--muted);font-size:14px}
+.cmp-jig{margin-top:12px;background:#fff;border:1px solid #d8d3c8;border-radius:var(--r-lg);padding:14px;min-height:150px;display:flex;flex-direction:column;box-shadow:0 2px 8px rgba(15,31,61,.04)}
+.cmp-vazio{margin:auto;color:var(--muted);font-size:14px;text-align:center}
+.cmp-foto{display:grid;place-items:center;height:200px;background:#f7f5f0;border-radius:var(--r-md);margin-bottom:10px}
+.cmp-foto img{max-width:90%;max-height:90%;object-fit:contain}
+.cmp-m{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.cmp-n{font-size:18px;font-weight:700;line-height:1.2;color:var(--indigo);margin:2px 0 8px}
+.cmp-ficha{margin-top:auto;font-size:14px;font-weight:700;color:var(--shu)}
+.cmp-nota{margin:20px 0 8px;font-size:13px;color:var(--muted)}
+.cmp-tab{margin-top:20px;background:#fff;border:1px solid #d8d3c8;border-radius:var(--r-lg);overflow:hidden}
+.cmp-nota:not([hidden])+.cmp-tab{margin-top:0}
+.cmp-linha{display:grid;grid-template-columns:200px repeat(2,minmax(0,1fr));gap:16px;padding:12px 18px;border-top:1px solid #ece8df;font-size:15px}
+.cmp-linha:first-child{border-top:0}
+.cmp-r{color:var(--muted);font-size:13px;font-weight:600}
+.cmp-v{font-variant-numeric:tabular-nums}
+.cmp-linha.dif{background:#fbf3ef;box-shadow:inset 3px 0 0 var(--shu)}
+@media (max-width:860px){
+  .cmp-grade{gap:10px}
+  .cmp-busca input{font-size:16px;padding:0 12px}
+  .cmp-res{position:fixed;left:16px;right:16px;top:auto;max-height:50vh}
+  .cmp-jig{padding:10px;min-height:120px}
+  .cmp-foto{height:110px}
+  .cmp-n{font-size:15px}
+  .cmp-linha{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;padding:10px 12px;font-size:14px}
+  .cmp-r{grid-column:1/-1}
+}

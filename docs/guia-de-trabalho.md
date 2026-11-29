@@ -143,7 +143,9 @@ Referência: protótipo `testejigpedia.html` e tabela de tokens (enviados pelo d
 - Fase 3 (filtros do catálogo em painel, card de jig): PR #355, no ar. Decisões: nome do jig **sem serifa**; **5 colunas** no desktop.
 - Fase 4 (ficha: tabela de medidas que vira resumo "40 g · 92 mm", pesos 44 px, vídeos em trilho no celular): PR #356, no ar. Decisões: corte de 10 cores **só no celular**; sem comprimento, **não mostrar aviso**.
 - Fase 5 (home: A–Z, setas e chips de país 44 px; tiles de marca): PR #357. Decisão: **hero escuro de ondas mantido**.
-- **Falta:** fase 6 (página de fabricante e páginas internas: vídeos, aprenda, notícias, favoritos). Cards de família só com aprovação. Comparador de 2 jigs (`/comparar/?a=&b=`) é fase 7, só se o dono aprovar (cria URLs novas).
+- Fase 6 (fabricante: logo 112 px, números em serifa sem caixa, botões ghost-dark 44 px; no celular fica o topo compacto que já existia; chips e vídeos das páginas internas nos tokens): PR #358, no ar. Cards de família **não mudaram** (só com aprovação).
+- Fase 7 (comparador de 2 jigs `/comparar/?a=&b=` e `/en/comparar/`, noindex e fora do sitemap, dados em `/comparar/jigs.json`): PR #359, aguarda "merge" do dono. Decisão: o comparador entra **só pelo botão "Comparar" da ficha** (nada na home nem no menu).
+- **Falta:** só os cards de família no estilo do protótipo, se o dono aprovar.
 - Cuidado: o `global.css` tem regras antigas mais específicas (ex.: `.explore .letters button`, `.ex-rot .arrows button`); conferir com grep antes de sobrescrever, para não precisar de mais de uma build.
 
 ## 4. Projeto "vertical" (12 marcas)

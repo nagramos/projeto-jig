@@ -49,7 +49,8 @@ const paginas = [];
 const urlDe = p => '/' + path.relative(DIST, path.dirname(p)).replace(/\\/g, '/') + '/'; // '/' vira '//' abaixo
 const norm = u => { u = u.replace(SITE, '').split('#')[0].split('?')[0]; if (!u.startsWith('/')) return null; if (!/\.[a-z0-9]+$/i.test(u) && !u.endsWith('/')) u += '/'; return u.replace(/^\/\/$/, '/'); };
 const existentes = new Set(paginas.map(p => (urlDe(p) === '//' ? '/' : urlDe(p))));
-const existePagina = u => existentes.has(u) || fs.existsSync(path.join(DIST, u, 'index.html'));
+// o Cloudflare também serve /caminho a partir de caminho.html (ex.: /jogos/jiglab/jogo)
+const existePagina = u => existentes.has(u) || fs.existsSync(path.join(DIST, u, 'index.html')) || fs.existsSync(path.join(DIST, u.replace(/\/$/, '') + '.html'));
 const sitemap = new Set(); const smf = path.join(DIST, 'sitemap.xml');
 if (fs.existsSync(smf)) for (const m of fs.readFileSync(smf, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)) sitemap.add(norm(m[1]));
 

@@ -43,13 +43,13 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
       <form class="hero-busca" action={rota(lang, '/jigs/')} method="get" role="search">
         <label class="sr-only" for="busca-hero">{t('Buscar')}</label>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-        <input id="busca-hero" name="q" type="search" placeholder={t('Buscar jig ou fabricante…')} autocomplete="off" enterkeyhint="search">
+        <input id="busca-hero" name="q" type="search" placeholder={t('Digite marca ou modelo')} autocomplete="off" enterkeyhint="search">
         <button class="btn" type="submit">{t('Buscar')} <i aria-hidden="true">→</i></button>
       </form>
       <div class="stats">
         <div><b>{fabricantes.length}</b><span>{t('marcas')}</span></div>
         <div class="slash">/</div>
-        <div><b>{total}</b><span>{t('jigs')}</span></div>
+        <div><b>{total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR')}</b><span>{t('jigs')}</span></div>
         <div class="slash">/</div>
         <div><b>{paises.length}</b><span>{t('países')}</span></div>
       </div>
@@ -75,7 +75,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
           </div>
           <div class="brands rolavel" id="brands">
             <a class="brand all" href={rota(lang, '/jigs/')}><div class="tile"><div class="wm"><b>{t('Todos')}</b><small>{t('{n} jigs', { n: total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR') })}</small></div></div><div class="cap"><span>{t('Catálogo')}</span><span></span></div></a>
-            {fabricantes.map(f => <BrandTile fab={f} lang={lang} />)}
+            {fabricantes.map((f, i) => <BrandTile fab={f} lang={lang} prioridade={i < 8} />)}
           </div>
         </div>
       </div>
@@ -169,6 +169,16 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
 
 <script type="application/json" id="i18n-home" set:html={JSON.stringify(textosJs)}></script>
 <script>
+  // Faixas que rolam para o lado: esfuma a borda enquanto houver itens daquele lado.
+  document.querySelectorAll('#letters, .rolavel').forEach(el => {
+    const ver = () => {
+      const sobra = el.scrollWidth - el.clientWidth;
+      el.classList.toggle('esfuma-d', sobra > 4 && el.scrollLeft < sobra - 4);
+      el.classList.toggle('esfuma-e', sobra > 4 && el.scrollLeft > 4);
+    };
+    el.addEventListener('scroll', ver, { passive: true });
+    if ('ResizeObserver' in window) new ResizeObserver(ver).observe(el); else ver();
+  });
   const T = JSON.parse(document.getElementById('i18n-home').textContent);
   // fabricantes: setas (só no computador) e letras levam ao primeiro fabricante da letra
   const box = document.getElementById('brands');

@@ -15,8 +15,8 @@ const paisesOpc = soVertical
   : paises;
 const titulo = soVertical ? t('Jigs para pesca vertical (slow jig)') : t('Catálogo de jigs');
 const descricao = soVertical
-  ? t('{j} jigs de {m} marcas que o próprio fabricante indica para pesca vertical (slow jig). Filtre por marca, peso ou nome.', { j: base.length, m: marcasOpc.length })
-  : t('{j} jigs de {m} marcas. Filtre por marca, peso ou nome.', { j: jigs.length, m: fabricantes.length });
+  ? t('{j} jigs de {m} marcas que o próprio fabricante indica para pesca vertical (slow jig). Filtre por marca, peso ou nome.', { j: base.length.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR'), m: marcasOpc.length })
+  : t('{j} jigs de {m} marcas. Filtre por marca, peso ou nome.', { j: jigs.length.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR'), m: fabricantes.length });
 const alternates = soVertical ? { pt: '/jigs/pesca-vertical/', en: '/en/jigs/pesca-vertical/' } : { pt: '/jigs/', en: '/en/jigs/' };
 const jsonLd = soVertical ? [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -60,11 +60,11 @@ const itens = base.map(j => {
           <option value="">{t('Todos os pesos')}</option>
           {FAIXAS.map(f => <option value={f.id}>{t(f.label)}</option>)}
         </select>
-        <input class="input" name="q" type="search" placeholder={t('Buscar jig ou fabricante…')} aria-label={t('Buscar jig ou fabricante')}>
+        <input class="input" name="q" type="search" placeholder={t('Digite marca ou modelo')} aria-label={t('Buscar jig ou fabricante')}>
         <span class="contagem" id="contagem">{t('{n} jigs', { n: base.length })}</span>
       </form>
       <div class="grid-jigs" id="lista">
-        {base.slice(0, PASSO).map(j => <JigCard jig={j} lang={lang} />)}
+        {base.slice(0, PASSO).map((j, i) => <JigCard jig={j} lang={lang} prioridade={i < 8} />)}
       </div>
       <div class="mais-box"><button type="button" class="vmais" id="mais" hidden></button></div>
       <div class="vazio-box" id="nada" hidden>{t('Nenhum jig encontrado com esses filtros.')}</div>

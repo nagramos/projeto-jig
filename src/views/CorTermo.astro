@@ -63,9 +63,9 @@ const jsonLd = [
         </div>
       )}
       <div class="grid-jigs cor-parede" id="parede-cor">
-        {itens.slice(0, PASSO).map(i => (
+        {itens.slice(0, PASSO).map((i, k) => (
           <a class="card" href={i.u}>
-            <div class="img"><img src={i.i} alt={`${i.m} ${i.n}, ${t('cor')} ${i.c}`} loading="lazy" decoding="async"></div>
+            <div class="img"><img src={i.i} alt={`${i.m} ${i.n}, ${t('cor')} ${i.c}`} loading={k < 8 ? undefined : 'lazy'} decoding="async"></div>
             <div class="body"><div class="mk">{i.m}</div><h3><span class="nm">{i.n}</span></h3><div class="cn jp">{i.c}</div><div class="w"><span class="p">{i.w}</span></div></div>
           </a>
         ))}

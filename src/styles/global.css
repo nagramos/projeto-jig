@@ -11,6 +11,24 @@
   --paper:#edf0f3; --paper-2:#dde2e9; --white:#ffffff;
   --ink:#121722; --muted:#5f6b80; --shu:#d4432a; --shu-soft:#f6e1dc; --line:#d5dbe4;
   --seigaiha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40'%3E%3Cdefs%3E%3Cg id='w'%3E%3Ccircle r='38' fill='%230f1f3d' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.4'/%3E%3Ccircle r='28' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.4'/%3E%3Ccircle r='18' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.4'/%3E%3Ccircle r='8' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.4'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23w' x='40' y='-20'/%3E%3Cuse href='%23w' x='0' y='0'/%3E%3Cuse href='%23w' x='80' y='0'/%3E%3Cuse href='%23w' x='40' y='20'/%3E%3Cuse href='%23w' x='0' y='40'/%3E%3Cuse href='%23w' x='80' y='40'/%3E%3C/svg%3E");
+  /* Fase 1 da nova UI: nomes da tabela de tokens (docs). Onde já há token, o nome novo aponta para o valor atual
+     (aparência igual); o valor da tabela fica no comentário e entra na fase que trocar cada componente. */
+  --washi:var(--paper);          /* tabela: #f7f5f0 */
+  --washi-2:var(--paper-2);      /* tabela: #ece8df */
+  --surface:var(--white);
+  --indigo-deep:#0a152b;
+  --shu-text:#b8321b;
+  --on-dark:#f4f1ea; --on-dark-muted:#c2cce0;
+  --focus-dark:var(--foco);
+  --font-sans:var(--fb);         /* tabela: -apple-system, BlinkMacSystemFont, 'Segoe UI', Meiryo, 'Noto Sans JP', sans-serif */
+  --font-serif:'Iowan Old Style','Palatino Linotype','Book Antiqua',Georgia,'Noto Serif JP',serif;
+  --s-1:var(--e1); --s-2:var(--e2); --s-3:var(--e3); --s-4:var(--e4); --s-5:var(--e5); --s-6:var(--e6); --s-7:var(--e7); --s-8:64px;
+  --container:1200px;
+  --target:var(--alvo);
+  --r-pill:999px;                /* --r-sm e --r-md ficam 10/14 px; tabela: 6/12 px */
+  --shadow-card:var(--sombra-cartao);  /* tabela: 0 2px 8px rgba(15,31,61,.04) */
+  --shadow-hover:var(--sombra-hover);  /* tabela: 0 12px 24px -16px rgba(15,31,61,.28) */
+  /* também mudam nas próximas fases: --line #d8d3c8, --muted #4a5568, --ai #1d5b69, --sea #86c5d0, --shu-soft #f9e8e4 */
   --jig-vazio:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M38 150 C70 110 120 60 160 42 C150 70 110 125 52 160 Z' fill='%23d0d4dc'/%3E%3Ccircle cx='160' cy='42' r='6' fill='none' stroke='%23b9bfcb' stroke-width='3'/%3E%3Ccircle cx='40' cy='158' r='6' fill='none' stroke='%23b9bfcb' stroke-width='3'/%3E%3C/svg%3E");
 }
 *{box-sizing:border-box}

@@ -1,51 +1,150 @@
 ---
-// Home: provador de cores. Jig 3D ilustrativo (src/lib/jig3d.js) que troca de cor num dial, com as 3 fotos reais da cor ao lado.
-// O three.js só é baixado quando a faixa chega perto da tela; sem WebGL, ficam o nome, as fotos reais e o botão.
+// Home: provador de cores 3D redesenhado (compatível com src/lib/jig3d.js).
+// O three.js só carrega quando a faixa chega perto da tela; sem WebGL, mantém dial, nome, 3 fotos reais legendadas e CTA.
 import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
 import { fabricante, urlJig } from '../lib/dados.js';
 import { tr } from '../lib/i18n.js';
 import { PINTURAS } from '../lib/jig3d.js';
+
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang), en = lang === 'en';
-const ORDEM = ['glow', 'iwashi', 'gold', 'pink', 'zebra', 'silver', 'akakin', 'blue-pink', 'green-gold', 'keimura', 'chartreuse', 'holo', 'purple', 'candy', 'back', 'katakuchi', 'aji', 'flash', 'kibinago', 'red-head', 'mirror', 'saba'];
-const termos = termosCor.filter(x => x.fotos.length === 3 && ORDEM.includes(x.slug)).sort((a, b) => ORDEM.indexOf(a.slug) - ORDEM.indexOf(b.slug))
-  .map(x => ({ slug: x.slug, luz: PINTURAS[x.slug]?.luz || '', nome: x.nome, ja: x.ja, txt: en ? x.en : x.pt, n: x.nCores, m: x.nMarcas, u: urlTermoCor(x, lang),
-    f: x.fotos.map((f, i) => ({ src: x.quadro[i], m: fabricante(f.jig.manufacturer)?.name || '', n: f.jig.name, c: f.cor.nameJa || '', u: urlJig(f.jig, lang) })) }));
+const ORDEM = [
+  'glow', 'iwashi', 'gold', 'pink', 'zebra', 'silver', 'akakin',
+  'blue-pink', 'green-gold', 'keimura', 'chartreuse', 'holo', 'purple',
+  'candy', 'back', 'katakuchi', 'aji', 'flash', 'kibinago', 'red-head',
+  'mirror', 'saba',
+];
+
+function swatchCSS(slug) {
+  const p = PINTURAS[slug];
+  if (!p) return 'linear-gradient(180deg,#9fb0cc,#fff)';
+  const [c0, c1, c2, c3] = p.cores.map(c => '#' + c);
+  if (slug === 'holo') return 'linear-gradient(125deg,#5bc8ff,#d86dff 38%,#ffe066 68%,#4be8a8)';
+  if (slug === 'zebra') return `repeating-linear-gradient(90deg,#252c36 0 4px,${c2} 4px 8px)`;
+  if (slug === 'candy') return 'linear-gradient(90deg,#f04686,#2ec2f2,#f6c938,#f04686)';
+  if (slug === 'red-head') return 'linear-gradient(90deg,#eef2f6 0 65%,#d81b28 72% 100%)';
+  if (slug === 'mirror') return 'linear-gradient(160deg,#f8fafc 0%,#7f8d9c 46%,#ffffff 56%,#9aa6b4 100%)';
+  return `linear-gradient(180deg,${c0} 0%,${c1} 36%,${c2} 72%,${c3} 100%)`;
+}
+
+const termos = termosCor
+  .filter(x => x.fotos.length === 3 && ORDEM.includes(x.slug))
+  .sort((a, b) => ORDEM.indexOf(a.slug) - ORDEM.indexOf(b.slug))
+  .map(x => ({
+    slug: x.slug,
+    luz: PINTURAS[x.slug]?.luz || '',
+    sw: swatchCSS(x.slug),
+    nome: x.nome,
+    ja: x.ja,
+    txt: en ? x.en : x.pt,
+    n: x.nCores,
+    m: x.nMarcas,
+    u: urlTermoCor(x, lang),
+    f: x.fotos.map((f, i) => ({
+      src: x.quadro[i],
+      m: fabricante(f.jig.manufacturer)?.name || '',
+      n: f.jig.name,
+      c: f.cor.nameJa || '',
+      u: urlJig(f.jig, lang),
+    })),
+  }));
+
 const ini = termos[0];
-// O botão de luz já sai no HTML quando a cor inicial tem luz (glow, zebra, keimura); keimura abre em UV.
 const iniEscuro = ini?.luz === 'uv';
 const fmt = n => n.toLocaleString(en ? 'en-US' : 'pt-BR');
-const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m: '#m' }), ver: t('Ver as {n} cores {c}', { n: '#n', c: '#c' }), apagar: t('Apagar a luz'), acender: t('Voltar à luz normal'), ligar: t('Acender a luz'), uv: t('Simular luz UV'), lang };
+const textos = {
+  cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m: '#m' }),
+  ver: t('Ver as {n} cores {c}', { n: '#n', c: '#c' }),
+  apagar: t('Apagar a luz'),
+  acender: t('Voltar à luz normal'),
+  ligar: t('Acender a luz'),
+  uv: t('Simular luz UV'),
+  corRot: t('cor'),
+  lang,
+};
 ---
 {ini && (
 <section class="prov" id="cores-provador" aria-labelledby="prov-titulo">
   <div class="wrap">
     <div class="prov-cab">
-      <div><span class="sh-rot">{t('Conheça')} <span class="jp">カラー</span></span><h2 id="prov-titulo">{t('A cor do seu Jig')}</h2></div>
+      <div>
+        <span class="sh-rot">{t('Conheça')} <span class="jp">カラー</span></span>
+        <h2 id="prov-titulo">{t('A cor do seu Jig')}</h2>
+      </div>
       <a class="hv-mais" href={urlCores(lang)}>{t('Todas as cores')} →</a>
     </div>
+
     <div class="prov-grade">
       <div class="prov-esq">
         <div class="prov-palco" id="prov-palco" data-ini={ini.slug}>
           <span class="prov-dica" id="prov-dica">{t('Arraste para girar')}</span>
-          <div class="prov-rodape">
-            <button class="prov-luz" id="prov-luz" type="button" aria-pressed={String(iniEscuro)} hidden={!ini.luz}>{ini.luz === 'uv' ? (iniEscuro ? t('Voltar à luz normal') : t('Simular luz UV')) : t('Apagar a luz')}</button>
-            <span class="prov-molde" role="group" aria-label={t('Formato do jig')}><button type="button" data-m="longo" aria-pressed="true">{t('Longo')}</button><button type="button" data-m="curto" aria-pressed="false">{t('Curto')}</button></span>
-          </div>
+          <p class="prov-sem3d-msg" id="prov-sem3d-msg">{en ? '3D preview unavailable in this browser — see the real photos beside.' : 'Prévia 3D indisponível neste navegador — veja as fotos reais ao lado.'}</p>
         </div>
-        <div class="prov-dial">
-          <div class="prov-trilho" id="prov-dial" role="listbox" aria-label={t('Escolha a cor')} tabindex="0" aria-activedescendant="prov-d-0">
-            {termos.map((x, i) => <button type="button" class="prov-dente" role="option" id={`prov-d-${i}`} tabindex="-1" data-i={i} aria-selected={i === 0 ? 'true' : 'false'}><b>{x.nome}</b><span class="jp">{x.ja}</span></button>)}
+
+        <div class="prov-controles">
+          <button
+            class="prov-luz"
+            id="prov-luz"
+            type="button"
+            data-tipo={ini.luz}
+            aria-pressed={String(iniEscuro)}
+            hidden={!ini.luz}
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+            <span id="prov-luz-txt">{ini.luz === 'uv' ? (iniEscuro ? t('Voltar à luz normal') : t('Simular luz UV')) : t('Apagar a luz')}</span>
+          </button>
+
+          <span class="prov-molde" role="group" aria-label={t('Formato do jig')}>
+            <button type="button" data-m="longo" aria-pressed="true">{t('Longo')}</button>
+            <button type="button" data-m="curto" aria-pressed="false">{t('Curto')}</button>
+          </span>
+        </div>
+
+        <div class="prov-dial-wrap">
+          <button type="button" class="prov-seta" id="prov-ant" aria-label={t('Cor anterior')}>‹</button>
+          <div class="prov-dial">
+            <div class="prov-trilho" id="prov-dial" role="listbox" aria-label={t('Escolha a cor')} tabindex="0" aria-activedescendant="prov-d-0">
+              {termos.map((x, i) => (
+                <button
+                  type="button"
+                  class="prov-dente"
+                  role="option"
+                  id={`prov-d-${i}`}
+                  tabindex="-1"
+                  data-i={i}
+                  aria-selected={i === 0 ? 'true' : 'false'}
+                  style={`--sw:${x.sw}`}
+                >
+                  <i class="prov-sw" aria-hidden="true"></i>
+                  <b>{x.nome}</b>
+                  <span class="jp">{x.ja}</span>
+                </button>
+              ))}
+            </div>
           </div>
-          <div class="prov-setas"><button type="button" id="prov-ant" aria-label={t('Cor anterior')}>‹</button><button type="button" id="prov-prox" aria-label={t('Próxima cor')}>›</button></div>
+          <button type="button" class="prov-seta" id="prov-prox" aria-label={t('Próxima cor')}>›</button>
         </div>
       </div>
+
       <div class="prov-info" aria-live="polite">
         <p class="prov-nome"><b id="prov-nome">{ini.nome}</b><span class="jp" id="prov-ja">{ini.ja}</span></p>
         <p class="prov-txt" id="prov-txt">{ini.txt}</p>
         <p class="prov-num" id="prov-num">{t('{n} cores no catálogo, de {m} marcas', { n: fmt(ini.n), m: ini.m })}</p>
         <div class="prov-reais" id="prov-reais">
-          {ini.f.map(f => <a href={f.u}><img src={f.src} alt={`${f.m} ${f.n}, ${t('cor')} ${f.c}`} loading="lazy" decoding="async"><span><b>{f.m}</b>{f.n}</span></a>)}
+          {ini.f.map(f => (
+            <a href={f.u}>
+              <span class="prov-foto-box">
+                <img src={f.src} alt={`${f.m} ${f.n}, ${t('cor')} ${f.c}`} loading="lazy" decoding="async" />
+              </span>
+              <span class="prov-leg">
+                <b>{f.m}</b>
+                <span class="prov-mod">{f.n}</span>
+                {f.c && <span class="prov-cor jp">{f.c}</span>}
+              </span>
+            </a>
+          ))}
         </div>
         <a class="btn" id="prov-cta" href={ini.u}>{t('Ver as {n} cores {c}', { n: fmt(ini.n), c: ini.nome })}</a>
       </div>
@@ -60,53 +159,91 @@ const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m:
   if (D && sec) {
     const T = D.textos, fmt = n => n.toLocaleString(T.lang === 'en' ? 'en-US' : 'pt-BR');
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-    const dial = document.getElementById('prov-dial'), dentes = [...dial.children], luzBtn = document.getElementById('prov-luz');
+    const dial = document.getElementById('prov-dial'), dentes = [...dial.children];
+    const luzBtn = document.getElementById('prov-luz'), luzTxt = document.getElementById('prov-luz-txt');
+    const antBtn = document.getElementById('prov-ant'), proxBtn = document.getElementById('prov-prox');
     const palco = document.getElementById('prov-palco'), dica = document.getElementById('prov-dica');
     const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    // escuro = o que o visitante pediu para a cor escolhida; o palco só escurece quando o 3D escurece de fato (aoMudarLuz).
     let atual = 0, jig = null, escuro = D.termos[0].luz === 'uv', sem3d = false;
+
     function atualizarBotaoLuz() {
       const tipo = D.termos[atual].luz;
       luzBtn.hidden = !tipo || sem3d;
+      luzBtn.dataset.tipo = tipo;
       luzBtn.setAttribute('aria-pressed', String(escuro));
-      luzBtn.textContent = tipo === 'uv'
+      luzTxt.textContent = tipo === 'uv'
         ? (escuro ? T.acender : T.uv)
         : (escuro ? T.ligar : T.apagar);
     }
+
     function info(i) {
       const x = D.termos[i];
       document.getElementById('prov-nome').textContent = x.nome;
       document.getElementById('prov-ja').textContent = x.ja;
       document.getElementById('prov-txt').textContent = x.txt;
       document.getElementById('prov-num').textContent = T.cores.replace('#n', fmt(x.n)).replace('#m', x.m);
-      document.getElementById('prov-reais').innerHTML = x.f.map(f => `<a href="${esc(f.u)}"><img src="${esc(f.src)}" alt="${esc(f.m + ' ' + f.n + ', ' + f.c)}" decoding="async"><span><b>${esc(f.m)}</b>${esc(f.n)}</span></a>`).join('');
-      const cta = document.getElementById('prov-cta'); cta.href = x.u; cta.textContent = T.ver.replace('#n', fmt(x.n)).replace('#c', x.nome);
+      document.getElementById('prov-reais').innerHTML = x.f.map(f =>
+        `<a href="${esc(f.u)}"><span class="prov-foto-box"><img src="${esc(f.src)}" alt="${esc(f.m + ' ' + f.n + ', ' + T.corRot + ' ' + f.c)}" decoding="async"></span><span class="prov-leg"><b>${esc(f.m)}</b><span class="prov-mod">${esc(f.n)}</span>${f.c ? `<span class="prov-cor jp">${esc(f.c)}</span>` : ''}</span></a>`
+      ).join('');
+      const cta = document.getElementById('prov-cta');
+      cta.href = x.u;
+      cta.textContent = T.ver.replace('#n', fmt(x.n)).replace('#c', x.nome);
       dentes.forEach((d, k) => d.setAttribute('aria-selected', String(k === i)));
       dial.setAttribute('aria-activedescendant', dentes[i].id);
+      antBtn.disabled = i === 0;
+      proxBtn.disabled = i === D.termos.length - 1;
       escuro = jig ? jig.luzApagada() : x.luz === 'uv';
       atualizarBotaoLuz();
     }
-    // Rolagens feitas pelo código (setas, clique, teclado) não escolhem cor pelo meio do caminho.
+
     let rolagemDoCodigo = 0;
     const centro = (i, suave) => {
       const d = dentes[i], liso = suave && !reduz;
       rolagemDoCodigo = performance.now() + (liso ? 700 : 120);
       dial.scrollTo({ left: d.offsetLeft - dial.clientWidth / 2 + d.offsetWidth / 2, behavior: liso ? 'smooth' : 'auto' });
     };
-    function escolhe(i, suave = true) { i = Math.max(0, Math.min(D.termos.length - 1, i)); if (i === atual) return; atual = i; jig?.pinta(D.termos[i].slug); info(i); centro(i, suave); }
+    function escolhe(i, suave = true) {
+      i = Math.max(0, Math.min(D.termos.length - 1, i));
+      if (i === atual) return;
+      atual = i;
+      jig?.pinta(D.termos[i].slug);
+      info(i);
+      centro(i, suave);
+    }
+
     let semClique = false;
     dentes.forEach(d => d.addEventListener('click', () => { if (!semClique) escolhe(+d.dataset.i); }));
-    document.getElementById('prov-ant').onclick = () => escolhe(atual - 1);
-    document.getElementById('prov-prox').onclick = () => escolhe(atual + 1);
+    antBtn.onclick = () => escolhe(atual - 1);
+    proxBtn.onclick = () => escolhe(atual + 1);
     dial.addEventListener('keydown', e => {
       const alvo = { ArrowRight: atual + 1, ArrowLeft: atual - 1, Home: 0, End: D.termos.length - 1 }[e.key];
       if (alvo === undefined) return;
-      e.preventDefault(); escolhe(alvo);
+      e.preventDefault();
+      escolhe(alvo);
     });
-    let tm; dial.addEventListener('scroll', () => { clearTimeout(tm); tm = setTimeout(() => { if (performance.now() < rolagemDoCodigo || puxando) return; const c = dial.scrollLeft + dial.clientWidth / 2; let m = 0, md = 1e9; dentes.forEach((d, k) => { const x = Math.abs(d.offsetLeft + d.offsetWidth / 2 - c); if (x < md) { md = x; m = k; } }); if (m !== atual) { atual = m; jig?.pinta(D.termos[m].slug); info(m); } }, 140); }, { passive: true });
-    // Mouse: clicar e arrastar o dial para os lados (no toque, a rolagem já é nativa).
+    let tm;
+    dial.addEventListener('scroll', () => {
+      clearTimeout(tm);
+      tm = setTimeout(() => {
+        if (performance.now() < rolagemDoCodigo || puxando) return;
+        const c = dial.scrollLeft + dial.clientWidth / 2;
+        let m = 0, md = 1e9;
+        dentes.forEach((d, k) => {
+          const x = Math.abs(d.offsetLeft + d.offsetWidth / 2 - c);
+          if (x < md) { md = x; m = k; }
+        });
+        if (m !== atual) {
+          atual = m;
+          jig?.pinta(D.termos[m].slug);
+          info(m);
+        }
+      }, 140);
+    }, { passive: true });
+
     let puxando = null;
-    dial.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse' && e.button === 0) puxando = { x: e.clientX, s: dial.scrollLeft, mov: false }; });
+    dial.addEventListener('pointerdown', e => {
+      if (e.pointerType === 'mouse' && e.button === 0) puxando = { x: e.clientX, s: dial.scrollLeft, mov: false };
+    });
     addEventListener('pointermove', e => {
       if (!puxando) return;
       const dx = e.clientX - puxando.x;
@@ -115,14 +252,24 @@ const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m:
     });
     addEventListener('pointerup', () => {
       if (!puxando) return;
-      const mexeu = puxando.mov; puxando = null;
+      const mexeu = puxando.mov;
+      puxando = null;
       if (!mexeu) return;
-      dial.classList.remove('puxando'); // devolve o encaixe; a rolagem que segue escolhe a cor do meio
-      semClique = true; setTimeout(() => { semClique = false; }, 0);
+      dial.classList.remove('puxando');
+      semClique = true;
+      setTimeout(() => { semClique = false; }, 0);
     });
-    luzBtn.addEventListener('click', () => { escuro = !escuro; jig?.escuro(escuro); atualizarBotaoLuz(); });
-    sec.querySelectorAll('.prov-molde button').forEach(b => b.addEventListener('click', () => { sec.querySelectorAll('.prov-molde button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); jig?.molde(b.dataset.m); }));
-    // Link direto: jigpedia.com/#holo (ou #cor-holo) abre o provador nessa cor.
+
+    luzBtn.addEventListener('click', () => {
+      escuro = !escuro;
+      jig?.escuro(escuro);
+      atualizarBotaoLuz();
+    });
+    sec.querySelectorAll('.prov-molde button').forEach(b => b.addEventListener('click', () => {
+      sec.querySelectorAll('.prov-molde button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      jig?.molde(b.dataset.m);
+    }));
+
     function lerEndereco(rolar) {
       const h = decodeURIComponent(location.hash.slice(1)).toLowerCase().replace(/^cor-/, '');
       const i = h ? D.termos.findIndex(x => x.slug === h) : -1;
@@ -132,18 +279,37 @@ const textos = { cores: t('{n} cores no catálogo, de {m} marcas', { n: '#n', m:
     }
     lerEndereco(true);
     addEventListener('hashchange', () => lerEndereco(true));
-    // o 3D só carrega quando a faixa chega perto da tela
+
     const carregar = async () => {
       try {
         const [THREE, { montarJig }] = await Promise.all([import('three'), import('../lib/jig3d.js')]);
-        jig = montarJig(THREE, palco, { reduz, aoMudarLuz: tipo => { palco.classList.toggle('escuro', Boolean(tipo)); palco.classList.toggle('uv', tipo === 'uv'); } });
+        jig = montarJig(THREE, palco, {
+          reduz,
+          aoMudarLuz: tipo => {
+            palco.classList.toggle('escuro', Boolean(tipo));
+            palco.classList.toggle('uv', tipo === 'uv');
+          },
+        });
         jig.pinta(D.termos[atual].slug);
-        if (jig.luzApagada() !== escuro) jig.escuro(escuro); // o visitante pode ter mexido na luz antes do 3D chegar
+        if (jig.luzApagada() !== escuro) jig.escuro(escuro);
         info(atual);
-      } catch (e) { sem3d = true; palco.classList.add('sem-3d'); dica.hidden = true; atualizarBotaoLuz(); }
+      } catch (e) {
+        sem3d = true;
+        palco.classList.add('sem-3d');
+        dica.hidden = true;
+        sec.querySelector('.prov-molde')?.setAttribute('hidden', '');
+        atualizarBotaoLuz();
+      }
     };
-    if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); carregar(); } }, { rootMargin: '300px' }); io.observe(palco); } else carregar();
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(es => {
+        if (es[0].isIntersecting) { io.disconnect(); carregar(); }
+      }, { rootMargin: '300px' });
+      io.observe(palco);
+    } else carregar();
+
     palco.addEventListener('pointerdown', () => { dica.classList.add('fora'); }, { once: true });
+    info(atual);
     requestAnimationFrame(() => centro(atual, false));
   }
 </script>

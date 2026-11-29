@@ -1572,3 +1572,29 @@ footer.site .ig:hover{color:#fff;text-decoration:underline}
 .card .w span+span::before{content:none}
 .card .w .c{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#1d5b69}
 .card .w .c i{width:11px;height:11px;border-radius:50%;background:conic-gradient(var(--shu) 0 25%,#86c5d0 0 50%,#1d5b69 0 75%,var(--indigo) 0)}
+
+/* UI fase 4 (nova UI): ficha do jig — botões de peso, cartão de medidas, corte de cores no celular e trilho de vídeos */
+.pesos button{min-height:44px;padding:0 16px;border-color:#d8d3c8;border-radius:6px;font-weight:700;color:var(--indigo)}
+.pesos button.on{color:#fff}
+.medidas{margin-top:12px;background:#fff;border:1px solid #d8d3c8;border-radius:12px;padding:6px 16px;max-width:420px}
+.tab-med{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.tab-med th,.tab-med td{text-align:left;padding:8px 4px;border-bottom:1px solid #ece8df}
+.tab-med th{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#4a5568}
+.tab-med td:first-child{font-weight:700;color:var(--indigo)}
+.tab-med tr:last-child td{border-bottom:0}
+.med-resumo{margin:0;padding:8px 0;font-size:20px;font-weight:700;color:var(--indigo);font-variant-numeric:tabular-nums}
+.ver-todas{display:none}
+@media (max-width:860px){
+  .pesos{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding-bottom:4px}
+  .pesos::-webkit-scrollbar{display:none}
+  .pesos button{flex:none;scroll-snap-align:start}
+  .painel-versao:not(.abertas) .cor.extra{display:none}
+  .ver-todas{display:flex;width:100%;justify-content:center;min-height:44px;margin-top:12px}
+  .ver-todas[hidden]{display:none}
+  .videos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:12px}
+  .videos::-webkit-scrollbar{display:none}
+  .videos>.vfig{flex:0 0 84%;scroll-snap-align:start;min-width:0}
+  .videos>.vfig:only-child{flex-basis:100%}
+  .video .play{width:56px;height:56px;box-shadow:0 0 0 8px rgba(212,67,42,.22)}
+  .video .play::after{border-left-width:17px;border-top-width:10px;border-bottom-width:10px;margin-left:4px}
+}

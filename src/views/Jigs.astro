@@ -60,7 +60,7 @@ const itens = base.map(j => {
           <option value="">{t('Todos os pesos')}</option>
           {FAIXAS.map(f => <option value={f.id}>{t(f.label)}</option>)}
         </select>
-        <input class="input" name="q" type="search" placeholder={t('Buscar jig ou marca…')} aria-label={t('Buscar jig ou fabricante')}>
+        <input class="input" name="q" type="search" placeholder={t('Digite marca ou modelo')} aria-label={t('Buscar jig ou fabricante')}>
         <span class="contagem" id="contagem">{t('{n} jigs', { n: base.length })}</span>
       </form>
       <div class="grid-jigs" id="lista">

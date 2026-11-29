@@ -43,7 +43,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
       <form class="hero-busca" action={rota(lang, '/jigs/')} method="get" role="search">
         <label class="sr-only" for="busca-hero">{t('Buscar')}</label>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-        <input id="busca-hero" name="q" type="search" placeholder={t('Buscar jig ou marca…')} autocomplete="off" enterkeyhint="search">
+        <input id="busca-hero" name="q" type="search" placeholder={t('Digite marca ou modelo')} autocomplete="off" enterkeyhint="search">
         <button class="btn" type="submit">{t('Buscar')} <i aria-hidden="true">→</i></button>
       </form>
       <div class="stats">

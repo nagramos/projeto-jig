@@ -121,7 +121,12 @@ const jsonLd = [
                   </div>
 
                   {comprimento && (
-                    <p class="medidas-linha"><span>{t('Comprimento')}</span>{v.sizes.filter(s => s.lengthMm).map(s => <span class="item-med"><b>{num(s.weightG)} g</b> {num(s.lengthMm)} mm</span>)}</p>
+                    <div class="medidas">
+                      <table class="tab-med"><thead><tr><th scope="col">{t('Peso')}</th><th scope="col">{t('Comprimento')}</th></tr></thead>
+                        <tbody>{v.sizes.filter(s => s.lengthMm).map(s => <tr data-p={s.weightG} data-r={`${num(s.weightG)} g · ${num(s.lengthMm)} mm`}><td>{num(s.weightG)} g</td><td>{num(s.lengthMm)} mm</td></tr>)}</tbody>
+                      </table>
+                      <p class="med-resumo" aria-live="polite" hidden></p>
+                    </div>
                   )}
                 </>
               )}
@@ -159,8 +164,8 @@ const jsonLd = [
             </div>
             {(v.colors || []).length > 0 && (
               <div class="cores">
-                  {v.colors.map(c => (
-                    <div class:list={['cor', { ilustrativa: !c.image }]} data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={c.code != null && c.code !== '' ? `#${c.code} ${c.name}` : c.name}>
+                  {v.colors.map((c, ci) => (
+                    <div class:list={['cor', { ilustrativa: !c.image, extra: ci >= 10 }]} data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={c.code != null && c.code !== '' ? `#${c.code} ${c.name}` : c.name}>
                       {c.image
                         ? <button type="button" class="cor-ver" aria-label={t('Mostrar a cor {c} na foto', { c: c.code != null && c.code !== '' ? `#${c.code} ${c.name}` : c.name })} aria-pressed="false"><img src={c.image} alt={`${jig.name} ${fab.name} · ${c.name}`} loading="lazy" decoding="async"></button>
                         : (!jig.semFotoIlustrativa && (v.image || jig.images?.main)) && <img src={v.image || jig.images.main} alt={t('{j} (foto ilustrativa)', { j: jig.name })} loading="lazy" decoding="async">}
@@ -174,6 +179,7 @@ const jsonLd = [
                   ))}
               </div>
             )}
+            {(v.colors || []).length > 10 && <button type="button" class="btn ghost ver-todas" data-txt={t('Ver todas as {n} cores')}>{t('Ver todas as {n} cores', { n: v.colors.length })}</button>}
             {(v.colors || []).some(c => c.jan?.length) && (
               <details class="jan-bloco">
                 <summary>{t('Códigos JAN ({n} cores)', { n: v.colors.filter(c => c.jan?.length).length })}</summary>
@@ -334,8 +340,23 @@ const jsonLd = [
       alvo.querySelectorAll('.cor').forEach(c => { const ok = !pv || c.dataset.pesos.split(' ').includes(pv); c.hidden = !ok; if (ok) n++; });
       alvo.querySelector('.n-cores').textContent = `(${n})`;
       alvo.querySelector('.filtro-txt').textContent = pv ? T.em.replace('#', pv.replace('.', T.dec)) : T.todas;
+      // corte de 10 cores no celular: recalcula sobre as cores visíveis
+      let k = 0;
+      alvo.querySelectorAll('.cor').forEach(c => c.classList.toggle('extra', !c.hidden && ++k > 10));
+      const vt = alvo.querySelector('.ver-todas');
+      if (vt) { vt.hidden = n <= 10 || alvo.classList.contains('abertas'); vt.textContent = vt.dataset.txt.replace('{n}', n); }
+      // medidas: com um peso escolhido, a tabela vira o resumo "40 g · 92 mm"
+      const med = p.querySelector('.medidas');
+      if (med) {
+        const linha = pv && [...med.querySelectorAll('tr[data-p]')].find(r => r.dataset.p === pv);
+        const res = med.querySelector('.med-resumo');
+        med.querySelector('.tab-med').hidden = !!linha;
+        res.hidden = !linha; res.textContent = linha ? linha.dataset.r : '';
+      }
     }));
   });
+
+  document.querySelectorAll('#secao-cores .ver-todas').forEach(b => b.addEventListener('click', () => { b.closest('.painel-versao').classList.add('abertas'); b.hidden = true; }));
 
   // Tocar numa cor: troca a foto principal sem tirar o visitante do lugar.
   // Se a foto principal estiver fora da tela, a cor aparece num painel flutuante.

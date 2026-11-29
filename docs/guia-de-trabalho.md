@@ -136,6 +136,16 @@ Não deu para conferir nada contra a fonte, então nada foi importado: (1) as p�
 - **Esforço baixo** nas tarefas mecânicas (importar, validar, conferir); médio só para design e análise.
 - Antes de gastar crédito, peça o painel: "status do projeto" (`node ferramentas/progresso-projeto.js`).
 
+### Nova UI (proposta do Gemini), em fases, um PR por fase (iniciada em 29/11/2026)
+Referência: protótipo `testejigpedia.html` e tabela de tokens (enviados pelo dono no chat; não estão no repositório). Os tokens da tabela estão no `:root` de `src/styles/global.css` (fase 1). Cada fase acrescenta um bloco comentado "UI fase N" no fim do `global.css`. Antes de cada fase: plano de até 8 linhas + "ok" do dono; depois build (uma vez), capturas em 1280 e 390 só da página alterada, PR e prévia em `https://claude-affectionate-cray-80wbou-projeto-jig.nikollas-ramos.workers.dev` (o endereço é o nome do ramo + `-projeto-jig.nikollas-ramos.workers.dev`; também aparece no check "Workers Builds" do PR, em "Preview Alias URL").
+- Fase 1 (tokens, sem mudança visual): PR #353, no ar.
+- Fase 2 (cabeçalho washi fixo, título em `.faixa-topo` com a foto de ondas, rodapé índigo profundo com fio shu): PR #354, no ar. Decisões: palavra "Jigpedia" toda índigo; as duas imagens de ondas ficam.
+- Fase 3 (filtros do catálogo em painel, card de jig): PR #355, no ar. Decisões: nome do jig **sem serifa**; **5 colunas** no desktop.
+- Fase 4 (ficha: tabela de medidas que vira resumo "40 g · 92 mm", pesos 44 px, vídeos em trilho no celular): PR #356, no ar. Decisões: corte de 10 cores **só no celular**; sem comprimento, **não mostrar aviso**.
+- Fase 5 (home: A–Z, setas e chips de país 44 px; tiles de marca): PR #357. Decisão: **hero escuro de ondas mantido**.
+- **Falta:** fase 6 (página de fabricante e páginas internas: vídeos, aprenda, notícias, favoritos). Cards de família só com aprovação. Comparador de 2 jigs (`/comparar/?a=&b=`) é fase 7, só se o dono aprovar (cria URLs novas).
+- Cuidado: o `global.css` tem regras antigas mais específicas (ex.: `.explore .letters button`, `.ex-rot .arrows button`); conferir com grep antes de sobrescrever, para não precisar de mais de uma build.
+
 ## 4. Projeto "vertical" (12 marcas)
 
 Números de 23/11/2026. "Sem descrição" conta fichas a que falta o texto em português ou em inglês.

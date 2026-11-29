@@ -27,7 +27,7 @@ Para mudar o jig: editar `src/lib/jig3d.js`, `npm run build`, testar como na se�
 - O perfil vem de `referencia/extrair-perfil.py`, que mede a proporção na foto oficial (dorso e ventre ao longo do comprimento) e suaviza. É só proporção: nada de marca, texto ou detalhe do modelo.
 - **Geometria** (`geoMolde`): anéis ao longo do comprimento; seção quase retangular (laterais planas: expoente .45 na espessura, .85 na altura); espessura = 15% da altura local; pontas arredondadas com o fator `ponta`; argolas sólidas (toro) nas duas pontas; cabeça em +x.
 - **UV:** `u` = volta em torno do corpo (dorso em u=.5), `v` = comprimento (0 cauda, 1 cabeça). Na pintura: `t` = comprimento, `s = -cos(2πu)` = +1 no dorso, -1 no ventre.
-- **Corpo liso.** Relevo de escamas foi testado e **rejeitado** (cria forma que não existe no jig). Não usar normal map de escamas.
+- **Corpo liso.** Relevo de escamas foi testado e **rejeitado** (cria forma que não existe no jig). Não usar normal map de escamas no corpo. Escama **só como efeito óptico da película da holo** (aprovado pelo dono em 29/11/2026, ver seção 5).
 
 ## 3. Olho
 Preto, com **um ponto branco grande voltado para a cauda** e um ponto pequeno do outro lado; lente de verniz quase transparente por cima (opacidade ~.07), com o reflexo do estúdio na borda da íris (força .085) para o olho ter volume de resina. Diâmetro ≈ metade da altura local, em t=.86.
@@ -49,7 +49,9 @@ Cada cor é só pintura, em camadas:
 4. **Metal/rugosidade** (`m`, `r`): metais 1/.13–.17; tintas 0–.15/.35–.45; mirror 1/.03.
 5. **Padrões de cor** (não relevo): pintas irregulares da iwashi (só depois do texto, t > .42), linha lateral, faixa azul da kibinago, barras onduladas da saba, listras da zebra **até a barriga**, faixas pastel da candy, cabeça vermelha da red head.
 - **Keimura com luz normal:** cores medidas na foto real 1 (dorso azul-lavanda, meio claro, metade de baixo violeta com divisa ondulada). Desde 28/11/2026 a metade clara é metálica (verniz UV sobre base prateada: metal .72, rugosidade .16) e as bordas acendem violeta (Fresnel), a metade violeta continua tinta.
-- **Holo:** película em facetas de losango (34 por unidade de comprimento), cada uma um espelhinho com inclinação própria; vizinhas têm tons próximos que correm juntos com o ângulo (chapa prismática). Só na holo (película ≥ ~.9); as cores com película leve mantêm a trama antiga.
+- **Holo (desde 29/11/2026, V2 do Antigravity):** `tramaHolo: 1`, escamas holográficas organizadas na película, sob o verniz, com ondas coerentes de arco-íris; o corpo continua liso e o texto continua legível. **Só na holo** (decisão do dono, 29/11/2026): a V2 também pôs escamas em silver, green gold, chartreuse e mirror, e foi revertido porque as cinco ficaram parecidas no dial.
+- **Flash (desde 29/11/2026):** `tramaHolo: 2`, modo próprio, distinto da holo: prata fria de rugosidade baixíssima, micro-espelhos quadrados (mirror-ball) que piscam ao girar e iridescência fria discreta.
+- **Silver, green gold, mirror e as demais metálicas:** `tramaHolo: 0` (fita/lente vertical leve). **Chartreuse continua sem película** (zerada em 28/11/2026, mantido em 29/11/2026).
 - **Ordem do dial:** glow, iwashi, gold, depois do termo com mais cores para o com menos (pink, zebra, silver, akakin, blue pink, green gold, keimura, chartreuse, holo, purple, candy, back, katakuchi, aji, flash, kibinago, red head, mirror, saba).
 
 ## 6. Luz (etapa 3, aprovada)

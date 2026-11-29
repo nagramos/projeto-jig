@@ -1439,14 +1439,15 @@ nav.main .lang:hover{background:rgba(255,255,255,.14);color:#fff}
 .prov-palco::before {
   content: "";
   position: absolute;
-  inset: -6px;
+  inset: 0;
   pointer-events: none;
   opacity: 0;
   transition: opacity .32s ease;
-  background: radial-gradient(ellipse 60% 64% at 50% 48%, #050a14 34%, rgba(5, 10, 20, .78) 62%, transparent 94%);
+  /* a elipse termina (transparente) dentro do palco: nenhuma borda reta aparece */
+  background: radial-gradient(ellipse 50% 50% at 50% 50%, #050a14 30%, rgba(5, 10, 20, .7) 62%, transparent 100%);
 }
 .prov-palco.uv::before {
-  background: radial-gradient(ellipse 60% 64% at 50% 48%, #160c38 34%, rgba(22, 12, 56, .78) 62%, transparent 94%);
+  background: radial-gradient(ellipse 50% 50% at 50% 50%, #160c38 30%, rgba(22, 12, 56, .7) 62%, transparent 100%);
 }
 .prov-palco.escuro::before {
   opacity: 1;

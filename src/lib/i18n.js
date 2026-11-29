@@ -136,7 +136,7 @@ const EN = {
   // ficha
   'Foto ainda não cadastrada': 'Photo not available yet', 'Ver todos os jigs {n}': 'See all {n} jigs', 'Série {s}': 'Series {s}', 'Versões': 'Versions',
   '({n}) · escolha uma para ver pesos, medidas e cores': '({n}) · choose one to see weights, lengths and colors',
-  'Pesos disponíveis': 'Available weights', 'Ver todas as {n} cores': 'See all {n} colors', 'Comprimento': 'Length', 'Ver no fabricante ↗': 'See at the manufacturer ↗', 'Onde comprar': 'Where to buy',
+  'Pesos disponíveis': 'Available weights', 'Ver todas as {n} cores': 'See all {n} colors', 'Comprimento': 'Length', 'Ver no fabricante ↗': 'See at the manufacturer ↗', 'Comparar': 'Compare', 'Onde comprar': 'Where to buy',
   'Cadastro básico: nome, pesos e link do fabricante.': 'Basic listing: name, weights and manufacturer link.', 'Cores': 'Colors', 'Todas as cores': 'All colors',
   'Cores disponíveis em {p} g': 'Colors available in {p} g', 'Foto ilustrativa': 'Illustrative photo', '{j} (foto ilustrativa)': '{j} (illustrative photo)', 'NOVA': 'NEW',
   'Do fabricante': 'From the manufacturer', 'Características': 'Features', 'Fotos das cores': 'Color photos', 'Mais fotos': 'More photos', '{j}, foto do fabricante': '{j}, manufacturer photo',

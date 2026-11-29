@@ -1551,3 +1551,24 @@ footer.site{background:#0a152b;color:#c2cce0;border-top:3px solid var(--shu);pad
 footer.site .logo{color:var(--indigo);background:#f7f5f0;padding:6px 16px 6px 8px;border-radius:999px;min-height:44px}
 footer.site .ig{color:#f4f1ea}
 footer.site .ig:hover{color:#fff;text-decoration:underline}
+
+/* UI fase 3 (nova UI): filtros do catálogo num painel branco e card de jig com acabamento da tabela de tokens.
+   Nome sem serifa e 5 colunas no desktop (decisões do dono). */
+.filtros{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center;background:#fff;border:1px solid #d8d3c8;border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(15,31,61,.04)}
+.filtros select,.filtros .input{width:100%;min-width:0;min-height:44px;padding:0 14px;border:1px solid #d8d3c8;border-radius:6px;background:#f7f5f0;color:var(--ink);font-size:15px}
+.filtros select[name=fabricante],.filtros .input{grid-column:1/-1}
+.filtros .contagem{grid-column:1/-1;margin:0;font-size:13px;font-weight:700;color:#4a5568;white-space:nowrap}
+@media (min-width:861px){
+  .filtros{grid-template-columns:1fr 1fr 1fr 1.3fr auto;gap:12px}
+  .filtros select[name=fabricante],.filtros .input,.filtros .contagem{grid-column:auto}
+}
+.card{border-color:#d8d3c8;border-radius:12px;box-shadow:0 2px 8px rgba(15,31,61,.04);transition:border-color .15s,box-shadow .15s}
+.card:hover{transform:none;border-color:var(--indigo);box-shadow:0 12px 24px -16px rgba(15,31,61,.28)}
+.card .img{aspect-ratio:4/3}
+.card .body{border-top-color:#ece8df}
+.card h3{color:var(--indigo)}
+.card .w{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px}
+.card .w .p{font-weight:600;color:var(--ink)}
+.card .w span+span::before{content:none}
+.card .w .c{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#1d5b69}
+.card .w .c i{width:11px;height:11px;border-radius:50%;background:conic-gradient(var(--shu) 0 25%,#86c5d0 0 50%,#1d5b69 0 75%,var(--indigo) 0)}

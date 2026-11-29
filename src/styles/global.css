@@ -1610,3 +1610,29 @@ footer.site .ig:hover{color:#fff;text-decoration:underline}
 @media (min-width:861px){
   .explore .letters button{min-width:30px;height:44px;padding:0 4px}
 }
+
+/* UI fase 6 (nova UI): página de fabricante (logo 112 px, números sem caixa em serifa, botões ghost-dark de 44 px) e páginas internas (vídeos, aprenda, notícias, favoritos) nos tokens novos. No celular fica o topo compacto que já existia. Cards de família sem mudança (aguardam aprovação do dono). */
+.maker-hero .tile{border:0;box-shadow:0 8px 22px -14px rgba(0,0,0,.55)}
+.mlink{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.45)}
+button.mlink{background:rgba(255,255,255,.1)}
+.mlink:hover,button.mlink:hover{background:var(--shu);border-color:var(--shu)}
+.mlink:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.maker-hero .mlink{min-height:44px;min-width:44px;justify-content:center}
+.au .chip,.noti-filtros .chip,.fv .chip,.maker-cat .chip{min-height:40px;border-color:#d8d3c8}
+.vcard .video{box-shadow:0 2px 8px rgba(15,31,61,.06)}
+.vcard:hover .video{box-shadow:0 12px 24px -16px rgba(15,31,61,.35)}
+@media (min-width:861px){
+  .maker-hero .tile{width:150px;height:112px}
+  .maker-hero .tile img{max-height:72px}
+  .maker-hero h1{font-family:var(--font-serif);font-size:clamp(2rem,4vw,2.85rem);line-height:1.04}
+  .maker-hero .facts{display:flex;flex-wrap:wrap;gap:12px 32px;margin:16px 0 0}
+  .maker-hero .facts div{background:none;border-radius:0;padding:0;display:flex;flex-direction:column}
+  .maker-hero .facts b{font-family:var(--font-serif);font-size:22px;line-height:1.1;color:#fff}
+  .maker-hero .facts span{font-size:12px;color:rgba(255,255,255,.72)}
+  .maker-hero .origem-pill.claro{margin-top:10px;padding:6px 14px 6px 12px;font-size:13px}
+  .maker-hero .mlink{padding:6px 18px 6px 7px}
+}
+@media (max-width:860px){
+  .maker-hero h1{font-family:var(--font-serif)}
+  .maker-hero .facts b{font-family:var(--font-serif)}
+}

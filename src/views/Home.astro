@@ -7,6 +7,7 @@ import SecaoCab from '../components/SecaoCab.astro';
 import VideosHome from '../components/VideosHome.astro';
 import ProvadorCores from '../components/ProvadorCores.astro';
 import AprendaHome from '../components/AprendaHome.astro';
+import GarimpoHome from '../components/GarimpoHome.astro';
 import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
 import { temHubPeso, urlPeso, mapaPaisHub } from '../lib/hubs.js';
 import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, faixasDoJig, paises, nomePais } from '../lib/dados.js';
@@ -133,6 +134,8 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
   <VideosHome lang={lang} />
 
   <AprendaHome lang={lang} />
+
+  <GarimpoHome lang={lang} />
 
   <section class="jogos" aria-labelledby="jogos-titulo">
     <div class="wrap">

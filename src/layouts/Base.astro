@@ -73,6 +73,7 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
             </li>
           ))}
         </ul>}
+        {!cabecalhoMinimo && <a class="cta-venda" href={rota(lang, '/jigs-a-venda/')} aria-current={ativo === 'a-venda' ? 'page' : undefined}>{t('À venda')}</a>}
         {!cabecalhoMinimo && <form class="search" action={rota(lang, '/jigs/')} method="get" role="search">
           <input name="q" type="search" placeholder={t('Digite marca ou modelo')} aria-label={t('Buscar')}>
           <button type="submit" aria-label={t('Buscar')}>⌕</button>
@@ -94,6 +95,7 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
       <input id="busca-painel" name="q" type="search" placeholder={t('Digite marca ou modelo')} aria-label={t('Buscar')}>
       <button type="submit" aria-label={t('Buscar')}>⌕</button>
     </form>
+    <a class="cta-venda cta-painel" href={rota(lang, '/jigs-a-venda/')} aria-current={ativo === 'a-venda' ? 'page' : undefined}>{t('Jigs à venda')} <small>{t('no Japão')}</small></a>
     <div class="sanfona">
       {MENU.map(g => g.href ? (
         <a class="sf-direto" href={hrefItem(g)} aria-current={g.id === ativo ? 'page' : undefined}>{t(g.nome)}</a>
@@ -117,7 +119,7 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
       <a class="ig" href="https://www.instagram.com/macrojig/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6"/></svg><span>@macrojig</span></a>
       {rodapeMinimo
         ? (rodapeNota && <span>{rodapeNota}</span>)
-        : (<Fragment><span>{t('Atualizado em {d}', { d: atualizado })}</span><span>{t('Imagens e marcas © de cada fabricante')}</span></Fragment>)}
+        : (<Fragment><a class="rod-venda" href={rota(lang, '/jigs-a-venda/')}>{t('Jigs à venda')}</a><span>{t('Atualizado em {d}', { d: atualizado })}</span><span>{t('Imagens e marcas © de cada fabricante')}</span></Fragment>)}
     </div>
   </footer>
 <script is:inline>

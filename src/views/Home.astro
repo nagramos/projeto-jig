@@ -56,12 +56,13 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
     </div>
     <div class="art" aria-hidden="true">
       <div class="sun"></div>
-      {arte[0] && <img class="j3" src={arte[0]} alt="">}
-      {arte[1] && <img class="j1" src={arte[1]} alt="">}
-      {arte[2] && <img class="j2" src={arte[2]} alt="">}
+      {arte[0] && <img class="j3" src={arte[0]} alt="" width="800" height="800" fetchpriority="high" decoding="async">}
+      {arte[1] && <img class="j1" src={arte[1]} alt="" width="800" height="800" fetchpriority="high" decoding="async">}
+      {arte[2] && <img class="j2" src={arte[2]} alt="" width="800" height="800" decoding="async">}
     </div>
   </div>
 
+  <main id="conteudo">
   <div class="explore" id="fabricantes">
     <div class="wrap">
       <SecaoCab rotulo={t('Catálogo')} titulo={t('Explore os jigs')} href={rota(lang, '/jigs/')} link={t('Ver o catálogo')} id="explore-titulo" />
@@ -75,7 +76,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
           </div>
           <div class="brands rolavel" id="brands">
             <a class="brand all" href={rota(lang, '/jigs/')}><div class="tile"><div class="wm"><b>{t('Todos')}</b><small>{t('{n} jigs', { n: total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR') })}</small></div></div><div class="cap"><span>{t('Catálogo')}</span><span></span></div></a>
-            {fabricantes.map((f, i) => <BrandTile fab={f} lang={lang} prioridade={i < 8} />)}
+            {fabricantes.map((f, i) => <BrandTile fab={f} lang={lang} prioridade={i < 3} />)}
           </div>
         </div>
       </div>
@@ -165,6 +166,7 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
       </div>
     </div>
   </section>
+  </main>
 </Base>
 
 <script type="application/json" id="i18n-home" set:html={JSON.stringify(textosJs)}></script>

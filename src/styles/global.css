@@ -694,7 +694,7 @@ html.menu-aberto{overflow:hidden}
 .medidas-linha .item-med b{color:var(--ink,inherit);font-weight:600}
 
 /* ---------- home: Descubra hoje (3 cartões) ---------- */
-.desc{padding:var(--secao-y) 0 0}
+.desc{padding:var(--secao-y) 0}
 .dc-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .dc{display:grid;grid-template-rows:auto 208px auto auto;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;padding-bottom:18px;transition:transform .15s,box-shadow .15s}
 .dc:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(15,31,61,.45)}

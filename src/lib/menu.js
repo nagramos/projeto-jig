@@ -14,6 +14,7 @@ export const MENU = [
     ...(jigsVerticais.length ? [{ id: 'vertical', nome: 'Pesca vertical', href: '/jigs/pesca-vertical/' }] : []), // só aparece quando há jigs marcados
     { id: 'fabricantes', nome: 'Marcas', href: '/fabricantes/' },
     { id: 'peso', nome: 'Por peso', href: '/#peso' },
+    { id: 'a-venda', nome: 'Jigs à venda', href: '/jigs-a-venda/' }, // busca de anúncios no Japão (PT e EN)
   ] },
   // grupo com "href" e sem "itens" = link direto, sem submenu
   { id: 'videos', nome: 'Vídeos', href: '/videos/' },

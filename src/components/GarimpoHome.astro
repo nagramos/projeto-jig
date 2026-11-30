@@ -1,0 +1,32 @@
+---
+// Home: porta para a busca de jigs à venda no Japão (/jigs-a-venda/). Os atalhos só abrem a página com a marca escolhida; nada é consultado até o visitante tocar em "Buscar".
+import { fabricantes } from '../lib/dados.js';
+import { rota } from '../lib/i18n.js';
+import SecaoCab from './SecaoCab.astro';
+const { lang = 'pt' } = Astro.props;
+const en = lang === 'en';
+const L = (pt, e) => (en ? e : pt);
+const destaque = ['daiwa', 'jackall', 'shimano', 'uroco', 'xesta', 'palms'].map(id => fabricantes.find(f => f.id === id)).filter(Boolean);
+const base = rota(lang, '/jigs-a-venda/');
+---
+<section class="gh" aria-labelledby="gh-titulo">
+  <div class="wrap">
+    <SecaoCab rotulo={L('Japão', 'Japan')} titulo={L('Jigs à venda no Japão', 'Metal jigs for sale in Japan')} href={base} link={L('Abrir a busca', 'Open the search')} id="gh-titulo" />
+    <div class="gh-caixa">
+      <p>{L('Escolha um fabricante japonês e veja anúncios de lojas e leilões do Japão, com foto, preço em ienes e em reais e o preço por jig nos lotes. O Jigpedia não vende: o anúncio abre no site do vendedor.', 'Pick a Japanese maker and see listings from shops and auctions in Japan, with photos, prices in yen and reais and the price per jig in lots. Jigpedia does not sell: the listing opens on the seller site.')}</p>
+      <div class="gh-chips">
+        {destaque.map(f => <a class="chip" href={`${base}?fab=${f.id}`}>{f.name}{f.nameJa ? <span class="jp"> {f.nameJa}</span> : null}</a>)}
+        <a class="chip on" href={base}>{L('Ver todas as marcas', 'See all brands')}</a>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+.gh{padding:var(--secao-y,36px) 0}
+.gh-caixa{display:grid;gap:var(--e4);padding:var(--e5);border:1px solid var(--line);border-radius:var(--r-lg);background:var(--white)}
+.gh-caixa p{margin:0;max-width:62ch;color:var(--ink);line-height:1.55}
+.gh-chips{display:flex;flex-wrap:wrap;gap:var(--e2)}
+.gh-chips .chip{min-height:40px;display:inline-flex;align-items:center}
+.gh-chips .jp{margin-left:6px;font-size:12px;color:var(--muted)}
+.gh-chips .chip.on .jp{color:#cfd5e4}
+</style>

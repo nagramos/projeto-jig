@@ -1,6 +1,11 @@
 # Prompt para o Antigravity: marcas novas de jig
 
-Como usar: copie o bloco abaixo, troque o FOCO da rodada (região ou tema) e cole no Antigravity. Ele lê o resto no repositório.
+Como usar: no Antigravity, cole só a mensagem curta abaixo, trocando o FOCO. Ele abre este arquivo e segue as instruções do bloco.
+
+```
+Leia e execute as instruções do arquivo docs/antigravity/PROMPT-MARCAS-NOVAS.md do repositório github.com/nagramos/projeto-jig (branch main).
+FOCO DESTA RODADA: Coreia do Sul e Taiwan
+```
 
 Sugestões de FOCO, uma por rodada: Coreia do Sul e Taiwan · Brasil (Gênesis, Real Jigs, Cromer, Jumelo, Albatroz, Sumax, DW Fishing) · Europa (Savage Gear, Kinetic, SPRO, Kolpo, Jaxon, Illex) · EUA e Austrália (Hopkins, Point Jude, TT Lures, Gillies) · Sudeste Asiático (Tridentech, Kebajig, Hooked Jig, Firelock, Fish Hunter Bali) · China e Malásia (Ecooda, Exori, Pro-Hunter).
 
@@ -11,7 +16,7 @@ Você vai pesquisar NOVAS marcas de jig para o Jigpedia (https://jigpedia.com), 
 
 Repositório: github.com/nagramos/projeto-jig (branch main).
 
-FOCO DESTA RODADA: <ex.: Coreia do Sul e Taiwan>
+FOCO DESTA RODADA: o que veio na mensagem que pediu para ler este arquivo. Se não veio nenhum, pergunte antes de começar.
 
 PASSO 1 — Leia no repositório, nesta ordem, antes de qualquer busca:
 1. docs/antigravity/COMO-IMPORTAR.md  → regras do catálogo, formato de entrega e o que você pode e não pode fazer. Siga-o à risca.

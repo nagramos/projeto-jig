@@ -21,3 +21,9 @@
 
 /en/favoritos/jigs.json
   X-Robots-Tag: noindex
+
+/app/garimpo/*
+  X-Robots-Tag: noindex
+
+/api/*
+  X-Robots-Tag: noindex

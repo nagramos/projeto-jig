@@ -4,7 +4,8 @@ import { jigs, fabricantes, urlJig, urlFab } from '../lib/dados.js';
 import { SITE } from '../lib/i18n.js';
 
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const abs = p => (p ? (p.startsWith('http') ? p : SITE + p) : null);
+// Nomes de arquivo com caracteres fora do ASCII (ex.: japonês) vão com %XX: sem isso o Google corta o endereço (404 em .../chirimen-jig/_).
+const abs = p => (p ? (p.startsWith('http') ? p : SITE + encodeURI(p)) : null);
 const unicas = l => [...new Set(l.map(abs).filter(Boolean))].slice(0, 1000);
 
 export function GET() {

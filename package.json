@@ -17,7 +17,9 @@
     "jiglab:build": "node ferramentas/novos/jiglab-minificar.js"
   },
   "dependencies": {
+    "@astrojs/markdown-satteri": "0.4.4",
     "astro": "7.4.1",
+    "satteri": "0.10.5",
     "three": "0.149.0"
   },
   "devDependencies": {

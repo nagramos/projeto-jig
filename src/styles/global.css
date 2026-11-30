@@ -314,7 +314,7 @@ footer.site .ig:hover{color:var(--indigo)}
 .stats .slash{font-size:24px;color:var(--shu);font-weight:300}
 .art{position:absolute;right:-24vw;top:44%;width:60vw;max-width:340px;aspect-ratio:1;transform:translateY(-52%)}
 .art .sun{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 40% 35%,#e0563c,var(--shu) 60%,#b8381f)}
-.art img{position:absolute;width:72%;filter:drop-shadow(0 12px 12px rgba(0,0,0,.35))}
+.art img{position:absolute;width:72%;height:auto;aspect-ratio:1;filter:drop-shadow(0 12px 12px rgba(0,0,0,.35))}
 .art .j3{left:-19%;top:0}
 .art .j1{left:0;top:20%}
 .art .j2{left:19%;top:40%}
@@ -694,7 +694,7 @@ html.menu-aberto{overflow:hidden}
 .medidas-linha .item-med b{color:var(--ink,inherit);font-weight:600}
 
 /* ---------- home: Descubra hoje (3 cartões) ---------- */
-.desc{padding:var(--secao-y) 0 0}
+.desc{padding:var(--secao-y) 0}
 .dc-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .dc{display:grid;grid-template-rows:auto 208px auto auto;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;padding-bottom:18px;transition:transform .15s,box-shadow .15s}
 .dc:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(15,31,61,.45)}

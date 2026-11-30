@@ -6,7 +6,6 @@ import Noticias from '../components/Noticias.astro';
 import SecaoCab from '../components/SecaoCab.astro';
 import VideosHome from '../components/VideosHome.astro';
 import ProvadorCores from '../components/ProvadorCores.astro';
-import VerticalHome from '../components/VerticalHome.astro';
 import AprendaHome from '../components/AprendaHome.astro';
 import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
 import { temHubPeso, urlPeso, mapaPaisHub } from '../lib/hubs.js';
@@ -131,10 +130,6 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
 
   <LinhaDescobrir lang={lang} />
 
-  <VerticalHome lang={lang} />
-
-  <Noticias lang={lang} />
-
   <VideosHome lang={lang} />
 
   <AprendaHome lang={lang} />
@@ -166,6 +161,8 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
       </div>
     </div>
   </section>
+
+  <Noticias lang={lang} />
   </main>
 </Base>
 

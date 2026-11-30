@@ -4,12 +4,15 @@
 // O "name" precisa ser igual ao nome do Worker no painel do Cloudflare.
 {
   "name": "projeto-jig",
+  "main": "src/worker.js",
   "compatibility_date": "2026-10-01",
   "build": {
     "command": "npm run build"
   },
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
   }
 }

@@ -20,8 +20,28 @@ const linksExternosEmNovaAba = defineHastPlugin({
   },
 });
 
+import { executarBuscaGarimpo } from './src/lib/garimpo-core.js';
+
+const apiGarimpoLocal = {
+  name: 'api-garimpo-local',
+  configureServer(server) {
+    server.middlewares.use('/api/garimpo', async (req, res) => {
+      try {
+        const u = new URL(req.url || '', 'http://localhost');
+        const dados = await executarBuscaGarimpo(u.searchParams);
+        res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
+        res.end(JSON.stringify(dados));
+      } catch (err) {
+        res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8' });
+        res.end(JSON.stringify({ erro: err?.message || 'Erro local', itens: [], total: 0 }));
+      }
+    });
+  },
+};
+
 export default defineConfig({
   markdown: { processor: satteri({ hastPlugins: [linksExternosEmNovaAba] }) },
+  vite: { plugins: [apiGarimpoLocal] },
   site: 'https://jigpedia.com',
   output: 'static',
   trailingSlash: 'ignore',

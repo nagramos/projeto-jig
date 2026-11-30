@@ -11,7 +11,7 @@ Leia este arquivo inteiro antes de pesquisar. Ele diz o que o catálogo aceita, 
 | Conferir amostras, baixar fotos, converter, enviar ao R2, gravar `data/`, build, PR | **Claude Code** | sessão do Claude, depois da aprovação do Nik |
 | Aprovar e fazer merge | **Nik (dono)** | GitHub |
 
-O Antigravity **não** grava em `data/`, `public/`, `src/` nem `ferramentas/`, **não** roda importadores e **não** faz merge. Motivos: as fotos novas vão para o bucket R2 (`https://fotos.jigpedia.com`), cuja credencial só existe no ambiente do Claude; o site tem limite de 20.000 arquivos por versão no Cloudflare (foto gravada em `public/` derruba o deploy); e um JSON quebrado em `data/` já derrubou o `main` uma vez.
+O Antigravity **não** grava em `data/`, `public/`, `src/` nem `ferramentas/`, **não** roda importadores e **não** faz merge. Motivos: as fotos novas vão para o bucket R2 (`https://fotos.jigpedia.com`), que resolve o limite de 20.000 arquivos do Cloudflare, mas o envio usa um token que **não está no GitHub**: ele fica no ambiente do Claude e é injetado pelo proxy da sessão (`ferramentas/lib/r2.js`). Fora desse ambiente o envio falha e `gravarModelo` grava a ficha **sem foto** (e com `FOTOS_LOCAL=1` as fotos iriam para `public/`, voltando a contar no limite). Além disso, um JSON quebrado em `data/` já derrubou o `main` uma vez.
 
 ## 2. Regras do catálogo (decididas pelo dono, não reabrir)
 

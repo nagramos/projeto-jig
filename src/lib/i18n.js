@@ -12,6 +12,7 @@ export const rota = (lang, caminho) => (lang === 'en' && caminho.startsWith('/')
 
 const EN = {
   'Jigs à venda': 'Jigs for sale',
+  'À venda': 'For sale', 'no Japão': 'in Japan',
   'Acender a luz': 'Turn the light on',
   'Conheça': 'Discover', 'A cor do seu Jig': 'The color of your jig', 'Slow Jig e Speed Jig': 'Slow jig and speed jig', 'A Jigpedia está cadastrando todos os modelos do Japão.': 'Jigpedia is adding every model from Japan.',
   'País': 'Country', 'Peso': 'Weight', '{n} marcas, de A a Z': '{n} brands, A to Z', '{n} países': '{n} countries', 'de 6 g a mais de 120 g': 'from 6 g to over 120 g', '{n} cores explicadas': '{n} colors explained', 'Todas': 'All', 'Outros {n} países': '{n} more countries',

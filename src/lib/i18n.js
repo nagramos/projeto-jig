@@ -100,6 +100,8 @@ const EN = {
   'Troque o Cenário, ajuste o som ou o modo Economia no menu (☰), e jogue em Tela cheia (⛶) se quiser.': 'Switch the Cenário (Scenery), adjust the sound or the Economia (battery-saver) mode in the menu (☰), and play in Tela cheia (⛶, full screen) if you like.',
   'Protótipo educativo do Jigpedia: as regras são simplificadas e a profundidade do desenho é exagerada, para ensinar os conceitos. Os quatro jigs do jogo (F-SARDINE, R-SARDINE, Z-SARDINE e S-BIT) são uma homenagem de fã à linha da Zeake, sem vínculo oficial com o fabricante.': 'An educational prototype by Jigpedia: the rules are simplified and the drawn depth is exaggerated, to teach the concepts. The game’s four jigs (F-SARDINE, R-SARDINE, Z-SARDINE and S-BIT) are a fan tribute to the Zeake line, with no official link to the manufacturer.',
   // página do app Bora
+  'Bora 2.0: tábua de marés, vento e ondas grátis': 'Bora 2.0: free tide table, wind and waves',
+  'Abrir em tela cheia': 'Open full screen',
   'Bora: vento, maré, ondas e Lua no seu ponto de pesca. Grátis, para Android e iPhone.': 'Bora: wind, tide, waves and Moon at your fishing spot. Free, for Android and iPhone.',
   'Bora: tábua de marés, vento e ondas grátis': 'Bora: free tide table, wind and waves',
   'Bora é um app grátis com tábua de marés (preamar e baixa-mar), vento, ondas e Lua no seu ponto de pesca, para Android e iPhone.': 'Bora is a free app with a tide table (high and low tide), wind, waves and Moon at your fishing spot, for Android and iPhone.',

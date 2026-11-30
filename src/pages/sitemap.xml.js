@@ -15,7 +15,7 @@ export function GET() {
   const comPar = (caminho, lastmod = hoje) => itens.push({ pt: caminho, en: rota('en', caminho), lastmod });
   comPar('/'); comPar('/fabricantes/'); comPar('/jigs/'); comPar('/videos/');
   if (jigsVerticais.length) comPar('/jigs/pesca-vertical/', dia(Math.max(...jigsVerticais.map(atualizadoEm)))); // só entra no mapa quando há jigs marcados
-  comPar('/projeto/'); comPar('/contato/'); comPar('/jogos/jiglab/'); comPar('/app/bora/');
+  comPar('/projeto/'); comPar('/contato/'); comPar('/jogos/jiglab/'); comPar('/bora/');
   const ultimoJig = dia(Math.max(...jigs.map(atualizadoEm)));
   comPar('/ultimos/', ultimoJig);
   comPar('/noticias/', noticias[0]?.data || hoje);

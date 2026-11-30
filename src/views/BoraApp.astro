@@ -1,0 +1,55 @@
+---
+// Bora 2.0 dentro do Jigpedia: o app (repositório separado, bora-v2) aberto num iframe que ocupa a tela
+// toda abaixo do cabeçalho. O endereço vem da variável de ambiente BORA_URL, lida no build
+// (Cloudflare: Settings > Build > Variables). Para mudar para um subdomínio, troque a variável e publique de novo.
+// A página antiga (Bora 1) foi guardada em src/pages/app/_bora-v1.astro e src/views/Bora.astro.
+import Base from '../layouts/Base.astro';
+import { tr, rota, SITE } from '../lib/i18n.js';
+const { lang = 'pt' } = Astro.props;
+const t = tr(lang);
+const PADRAO = 'https://bora-v2.nikollas-ramos.workers.dev';
+const bruto = String(process.env.BORA_URL || import.meta.env.BORA_URL || PADRAO).trim();
+const BORA_URL = /^https:\/\/[^\s"'<>]+$/.test(bruto) ? bruto : PADRAO; // só https; qualquer outra coisa volta ao padrão
+const caminho = lang === 'en' ? '/en/bora/' : '/bora/';
+const descricao = t('Bora é um app grátis com tábua de marés (preamar e baixa-mar), vento, ondas e Lua no seu ponto de pesca, para Android e iPhone.');
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Bora 2.0', url: SITE + caminho,
+  description: descricao, applicationCategory: 'WeatherApplication', operatingSystem: 'Android, iOS, Web',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' },
+  inLanguage: lang === 'en' ? 'en' : 'pt-BR', publisher: { '@type': 'Organization', name: 'Jigpedia', url: SITE },
+}];
+---
+<Base
+  title={t('Bora 2.0: tábua de marés, vento e ondas grátis')}
+  ativo=""
+  lang={lang}
+  alternates={{ pt: '/bora/', en: '/en/bora/' }}
+  description={descricao}
+  jsonLd={jsonLd}
+  rodapeMinimo
+>
+  <main class="bora-app">
+    <h1 class="bora-sr">Bora 2.0</h1>
+    <p class="bora-sr">{descricao}</p>
+    <div class="bora-barra">
+      <span class="bora-nome"><img src="/images/home/bora-icone.webp" width="22" height="22" alt="">Bora 2.0</span>
+      <a class="bora-abrir" href={BORA_URL} target="_blank" rel="noopener">{t('Abrir em tela cheia')} <span aria-hidden="true">⛶</span></a>
+    </div>
+    <iframe class="bora-quadro" src={BORA_URL} title="Bora 2.0" allow="geolocation" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <noscript><p class="bora-sr"><a href={BORA_URL}>{t('Abrir o Bora')}</a></p></noscript>
+  </main>
+</Base>
+
+<style is:global>
+  /* a página é só o app: sem rodapé nem ondas, para não haver segunda barra de rolagem */
+  body:has(.bora-app) footer.site, body:has(.bora-app) .ondas-rodape{display:none}
+  .bora-app{--topo:69px;display:flex;flex-direction:column;height:calc(100vh - var(--topo));height:calc(100dvh - var(--topo));background:var(--paper)}
+  .bora-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .bora-barra{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:40px;padding:0 var(--e3);border-bottom:1px solid var(--line);background:var(--white)}
+  .bora-nome{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--indigo)}
+  .bora-nome img{border-radius:6px}
+  .bora-abrir{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;font-size:13px;font-weight:700;color:var(--muted);text-decoration:none}
+  .bora-abrir:hover{color:var(--shu)}
+  .bora-abrir:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+  .bora-quadro{flex:1 1 auto;min-height:0;width:100%;border:0;display:block;background:var(--paper)}
+</style>

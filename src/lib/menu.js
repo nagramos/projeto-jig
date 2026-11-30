@@ -23,6 +23,7 @@ export const MENU = [
     { id: 'aprenda-glossario', nome: 'Glossário', href: '/aprenda/glossario/', soPt: !glossarioEn.length },
     { id: 'aprenda-guias', nome: 'Guias', href: '/aprenda/guias/', soPt: !guiasEn.length },
     { id: 'aprenda-cores', nome: 'Cores de jig', href: '/aprenda/cores/' },
+    { id: 'aprenda-tg', nome: 'Jigs de TG', href: '/aprenda/guias/jigs-de-tungstenio/' }, // guia de jigs de tungstênio (TG), PT e EN
   ] },
   { id: 'sobre', nome: 'Sobre', itens: [
     { id: 'projeto', nome: 'O projeto', href: '/projeto/' },

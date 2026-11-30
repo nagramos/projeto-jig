@@ -4,7 +4,7 @@ const { fab, lang = 'pt', prioridade = false } = Astro.props; // prioridade: pri
 ---
 <a class="brand" href={urlFab(fab, lang)} data-l={fab.name[0].toUpperCase()} data-pais={fab.country || ''} title={fab.name}>
   <div class:list={['tile', { dark: fab.logoBg === 'dark' }]}>
-    {fab.logo ? <img src={fab.logo} alt={fab.name} loading={prioridade ? undefined : 'lazy'}> : <div class="wm">{fab.name}</div>}
+    {fab.logo ? <img src={fab.logo} alt={fab.name} loading={prioridade ? undefined : 'lazy'} decoding="async"> : <div class="wm">{fab.name}</div>}
   </div>
   <div class="cap"><span>{fab.name}</span><span>{totalJigsMarca(fab)}</span></div>
 </a>

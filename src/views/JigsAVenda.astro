@@ -59,7 +59,7 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
 
   <main class="wrap gv">
     <section aria-labelledby="gv-t1">
-      <div class="sec-head"><div><span class="kicker">{L('Passo 1', 'Step 1')} <span class="jp">メーカー</span></span><h2 id="gv-t1">{L('Escolha o fabricante', 'Pick the maker')}</h2></div></div>
+      <div class="sec-head"><div><span class="kicker">{L('Passo 1', 'Step 1')}</span><h2 id="gv-t1">{L('Escolha o fabricante', 'Pick the maker')}</h2></div></div>
       <div class="gv-marcas" id="gv-marcas" role="group" aria-label={L('Fabricantes japoneses', 'Japanese makers')}>
         <button type="button" class="gv-marca" data-fab="" aria-pressed="false"><span class="gv-logo gv-todas">JP</span><span class="gv-nome"><b>{L('Todas', 'All')}</b><small>メタルジグ</small></span></button>
         {top20.map((f, i) => (
@@ -77,7 +77,7 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
     </section>
 
     <section aria-labelledby="gv-t2">
-      <div class="sec-head"><div><span class="kicker">{L('Passo 2', 'Step 2')} <span class="jp">絞り込み</span></span><h2 id="gv-t2">{L('Refine a busca', 'Refine the search')}</h2></div></div>
+      <div class="sec-head"><div><span class="kicker">{L('Passo 2', 'Step 2')}</span><h2 id="gv-t2">{L('Refine a busca', 'Refine the search')}</h2></div></div>
       <form class="gv-form" id="gv-form">
         <div class="art-chips-h gv-modos" id="gv-modos" role="group" aria-label={L('Modo de busca', 'Search mode')}>
           <button type="button" data-modo="lotes" aria-pressed="true">{L('Ofertas em lote', 'Lots')}</button>
@@ -102,13 +102,13 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
     </section>
 
     <section aria-labelledby="gv-t3">
-      <div class="sec-head"><div><span class="kicker">{L('Outras lojas', 'Other shops')} <span class="jp">ショップ</span></span><h2 id="gv-t3">{L('A mesma busca em outros sites do Japão', 'The same search on other Japanese sites')}</h2></div></div>
+      <div class="sec-head"><div><span class="kicker">{L('Outras lojas', 'Other shops')}</span><h2 id="gv-t3">{L('A mesma busca em outros sites do Japão', 'The same search on other Japanese sites')}</h2></div></div>
       <p class="gv-nota">{L('Um toque abre a busca pronta, em japonês, na categoria de metal jigs.', 'One tap opens the ready-made search, in Japanese, in the metal jigs category.')}</p>
       <div class="gv-atalhos" id="gv-atalhos"></div>
     </section>
 
     <section aria-labelledby="gv-res-titulo" class="gv-res">
-      <div class="sec-head"><div><span class="kicker">{L('Anúncios', 'Listings')} <span class="jp">出品</span></span><h2 id="gv-res-titulo">{L('Toque em "Buscar" para ver os anúncios', 'Tap "Search" to see the listings')}</h2></div></div>
+      <div class="sec-head"><div><span class="kicker">{L('Anúncios', 'Listings')}</span><h2 id="gv-res-titulo">{L('Toque em "Buscar" para ver os anúncios', 'Tap "Search" to see the listings')}</h2></div></div>
       <p class="gv-nota" id="gv-res-sub">{L('A busca com foto consulta lojas e leilões do Japão na hora e leva cerca de 10 segundos.', 'The photo search checks shops and auctions in Japan live and takes about 10 seconds.')}</p>
       <div class="art-chips-h gv-fontes" id="gv-fontes" role="group" aria-label={L('Filtrar por loja', 'Filter by shop')}>
         <button type="button" data-fonte="todas" aria-pressed="true">{tx.todasLojas}</button>
@@ -223,7 +223,7 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
         ['ZenMarket', g.proxy, `https://zenmarket.jp/${T.locale === 'pt-BR' ? 'pt' : 'en'}/yahoo.aspx?c=2084005229&q=${e(completa)}`],
         ['FromJapan', g.multi, `https://www.fromjapan.co.jp/japan/en/item/search/${e(completa)}/-/auc_all/`],
       ];
-      elAtalhos.innerHTML = links.map(([n, tag, url]) => `<a class="chip gv-ext" href="${url}" target="_blank" rel="noopener noreferrer"><b>${n}</b> <span>${tag}</span></a>`).join('');
+      elAtalhos.innerHTML = links.map(([n, tag, url]) => `<a class="chip gv-ext" href="${url}" target="_blank" rel="noopener noreferrer"><b>${n} ↗</b> <span>${tag}</span></a>`).join('');
     }
 
     const yen = v => '¥' + Math.round(Number(v) || 0).toLocaleString(T.locale);

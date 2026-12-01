@@ -1,13 +1,13 @@
 ---
 // Página do app Bora dentro do Jigpedia: apresentação, botão para abrir o app e tutorial de instalação
 // (Android e iPhone), já que o próprio Bora ainda não mostra essa instrução na primeira visita.
-// O endereço do app abaixo (pesca.nikollas-ramos.workers.dev) é o atual; passa para bora.jigpedia.com
+// O endereço do app abaixo (bora-v2.nikollas-ramos.workers.dev) é o Bora V2 atual; passa para bora.jigpedia.com
 // quando o subdomínio for configurado.
 import Base from '../layouts/Base.astro';
 import { tr, rota, SITE } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
-const BORA_URL = 'https://pesca.nikollas-ramos.workers.dev/';
+const BORA_URL = 'https://bora-v2.nikollas-ramos.workers.dev/';
 const caminho = lang === 'en' ? '/en/app/bora/' : '/app/bora/';
 const jsonLd = [{
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Bora', url: SITE + caminho,

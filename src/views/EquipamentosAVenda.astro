@@ -1,0 +1,790 @@
+---
+// Molinetes, carretilhas e caniços à venda no Japão (/app/equipamentos/): busca ao vivo em lojas e leilões japoneses.
+// Endereço oculto (noindex) para validação antes de ir ao menu principal.
+import Base from '../layouts/Base.astro';
+import { obterCatalogoEquipamentos } from '../lib/equipamentos-dados.js';
+import { rota } from '../lib/i18n.js';
+
+const { lang = 'pt' } = Astro.props;
+const en = lang === 'en';
+const L = (pt, e) => (en ? e : pt);
+
+const catalogo = obterCatalogoEquipamentos();
+
+const titulo = L('Molinetes, carretilhas e caniços no Japão', 'Spinning reels, baitcasters and rods in Japan');
+const descricao = L(
+  'Pesquise molinetes, carretilhas e caniços em lojas e leilões do Japão, com foto real, estado de conservação e preço em ienes e reais.',
+  'Search spinning reels, baitcasters and rods across Japanese shops and auctions, with photos, condition grades and prices in yen and USD.',
+);
+
+const tx = {
+  todasMarcas: L('Todas', 'All'),
+  outrasMarcas: L('Outras {n} marcas JP', '{n} more JP brands'),
+  modalTit: L('Fabricantes desta categoria', 'Makers in this category'),
+  todosModelos: L('Todas as séries da marca', 'All series of the brand'),
+  buscando: L('Buscando...', 'Searching...'),
+  buscar: L('Buscar anúncios com foto', 'Search listings with photos'),
+  titBuscando: L('Buscando fotos e preços no Japão...', 'Looking for photos and prices in Japan...'),
+  carregando: L('Consultando Yahoo! Auctions, Yahoo!フリマ, Tackle Berry e Yellowfish...', 'Checking Yahoo! Auctions, Yahoo! Flea Market, Tackle Berry and Yellowfish...'),
+  anuncio: L('anúncio', 'listing'),
+  anuncios: L('anúncios', 'listings'),
+  comFoto: L('com foto', 'with photo'),
+  dicaCard: L('Toque em um anúncio para abrir a página original do vendedor no Japão', 'Tap a listing to open the seller page in Japan'),
+  ocultados: L(' · {n} peças avulsas/sucatas ocultadas', ' · {n} spare parts/junk listings hidden'),
+  vazioTit: L('Nenhum anúncio com foto para esta combinação.', 'No listings with photos for this combination.'),
+  vazioDica: L('Experimente escolher "Todas as séries", aliviar o filtro lateral ou abrir as outras lojas abaixo.', 'Try "All series", relax the side filter or check the other Japanese shops below.'),
+  falhaTit: L('Não foi possível consultar agora', 'Could not check right now'),
+  falhaDica: L('Os atalhos diretos para as outras lojas japonesas, abaixo, continuam funcionando.', 'The direct links to the other Japanese shops below still work.'),
+  titFalha: L('Falha temporária na busca', 'Temporary search failure'),
+  compreJa: L('Compre já', 'Buy now'),
+  fixo: L('Preço fixo', 'Fixed price'),
+  lance: L('lance', 'bid'),
+  lances: L('lances', 'bids'),
+  freteGratis: L('Frete no Japão grátis', 'Free shipping in Japan'),
+  freteJp: L('frete no Japão', 'shipping in Japan'),
+  olhando: L('olhando', 'watching'),
+  ver: L('Ver anúncio', 'View listing'),
+  proxyTit: L('Abrir pelo redirecionador de compras (envio ao Brasil)', 'Open through a forwarding service (shipping abroad)'),
+  encerrado: L('Encerrado', 'Ended'),
+  atualizado: L('Atualizado às', 'Updated at'),
+  termoJp: L('Termo enviado em japonês', 'Term sent in Japanese'),
+  locale: L('pt-BR', 'en-US'),
+  moeda: en ? 'USD' : 'BRL',
+  taxaPadrao: en ? 0.0065 : 0.035,
+  todasLojas: L('Todas as lojas', 'All shops'),
+  maoDir: L('Mão direita', 'Right hand'),
+  maoEsq: L('Mão esquerda', 'Left hand'),
+  partesTravel: L('Travel / multi-partes', 'Travel / multi-piece'),
+  partes2: L('2 partes', '2-piece'),
+  estNovo: L('Novo / sem uso', 'New / unused'),
+  estOtimo: L('Ótimo estado', 'Great condition'),
+  tipos: {
+    molinetes: {
+      nome: L('Molinetes', 'Spinning reels'),
+      jp: 'スピニングリール',
+      yaCat: '2084007564',
+      tbCat: '1227',
+      f1Label: L('Numeração', 'Reel size'),
+      f1Opts: [
+        ['', L('Qualquer tamanho', 'Any size')],
+        ['1000-2000', L('1000 – 2000 (leve)', '1000 – 2000 (light)')],
+        ['2500-3000', '2500 – C3000 / 3000'],
+        ['4000-5000', '4000 – C5000 / 5000'],
+        ['6000', '6000 (SW)'],
+        ['8000-10000', '8000 – 10000 (SW)'],
+        ['14000-20000', L('14000 – 20000+ (oceânico)', '14000 – 20000+ (offshore)')],
+      ],
+      f2Label: L('Recolhimento', 'Gear ratio'),
+      f2Opts: [
+        ['', L('Qualquer (PG / HG / XG)', 'Any (PG / HG / XG)')],
+        ['PG', L('PG (força / torque)', 'PG (power gear)')],
+        ['HG', L('HG (rápido)', 'HG (high gear)')],
+        ['XG', L('XG (extra rápido)', 'XG (extra high gear)')],
+      ],
+      placeholder: '8000HG, C3000XG, 22, 19...',
+    },
+    carretilhas: {
+      nome: L('Carretilhas', 'Baitcasting & jigging reels'),
+      jp: 'ベイトリール',
+      yaCat: '25182',
+      tbCat: '1211',
+      f1Label: L('Lado da manivela', 'Handle side'),
+      f1Opts: [
+        ['', L('Direita ou esquerda', 'Right or left')],
+        ['direita', L('Mão direita (右)', 'Right hand (右)')],
+        ['esquerda', L('Mão esquerda (左)', 'Left hand (左)')],
+      ],
+      f2Label: L('Porte / tipo', 'Reel style'),
+      f2Opts: [
+        ['', L('Qualquer porte', 'Any style')],
+        ['jigging', L('Jigging / redonda (1000–3000 / 300)', 'Jigging / round (1000–3000 / 300)')],
+        ['baixo', L('Perfil baixo (100–200 / DC)', 'Low profile (100–200 / DC)')],
+        ['ic', L('Com contador digital (IC / CT)', 'Digital counter (IC / CT)')],
+        ['eletrica', L('Elétrica (電動)', 'Electric (電動)')],
+      ],
+      placeholder: '1500HG, 2000NRPG, DC, BFS...',
+    },
+    canicos: {
+      nome: L('Caniços', 'Fishing rods'),
+      jp: 'ルアーロッド',
+      yaCat: '2084005512',
+      tbCat: '1',
+      f1Label: L('Modalidade', 'Discipline'),
+      f1Opts: [
+        ['', L('Todas', 'All')],
+        ['jigging', L('Jigging / embarcado', 'Offshore jigging')],
+        ['slow', 'Slow Pitch'],
+        ['shore', L('Shore / costão e praia', 'Shore jigging / surf')],
+        ['casting', L('Casting / plugs oceânicos', 'Offshore casting / plugging')],
+        ['bass', L('Bass / arremesso', 'Bass / freshwater lure')],
+        ['light', L('Light game (rockfish / aji)', 'Light game')],
+      ],
+      f2Label: L('Divisão / conjunto', 'Sections / reel type'),
+      f2Opts: [
+        ['', L('Qualquer', 'Any')],
+        ['travel', L('Travel / 3+ partes (fácil envio)', 'Travel / 3+ pcs (easy shipping)')],
+        ['2pcs', L('2 partes (2ピース)', '2-piece (2ピース)')],
+        ['spinning', L('Para molinete (スピニング)', 'Spinning rod')],
+        ['bait', L('Para carretilha (ベイト)', 'Baitcasting rod')],
+      ],
+      placeholder: '100MH, 60B-3, S624, 4ピース...',
+    },
+  },
+  tags: {
+    usados: L('Usados', 'Used'),
+    leiloes: L('Leilões', 'Auctions'),
+    freteJp: L('Frete no Japão grátis', 'Free shipping in Japan'),
+    novos: L('Novos e lojas', 'New and shops'),
+    novos2: L('Novos', 'New'),
+    flea: L('Mercado de pulgas', 'Flea market'),
+    rank: L('Usados com nota', 'Graded used'),
+    loja: L('Loja de pesca JP', 'JP tackle shop'),
+    proxy: L('Envio ao Brasil', 'Ships abroad'),
+    multi: L('Várias lojas', 'Many shops'),
+  },
+};
+---
+<Base title={titulo} description={descricao} ativo="" lang={lang} noindex={true}>
+  <div class="page-head" slot="head">
+    <div class="crumbs"><a href={rota(lang, '/')}>{L('Início', 'Home')}</a> › {titulo}</div>
+    <h1>{titulo}</h1>
+    <p>{L('Escolha o tipo de equipamento e a marca japonesa para ver anúncios reais de lojas e leilões no Japão, com foto, estado de conservação e preço em ienes e reais.', 'Choose the tackle category and Japanese maker to browse real listings from shops and auctions in Japan, with photos, condition grades and prices in yen and USD.')}</p>
+    <p class="gv-cambio"><span>{L('Câmbio de referência', 'Reference rate')}</span> <b id="eq-cambio">{en ? '¥100 ≈ $0.65' : '¥100 ≈ R$ 3,50'}</b> <span id="eq-hora"></span></p>
+  </div>
+
+  <main class="wrap gv eq">
+    <section aria-labelledby="eq-t0">
+      <div class="sec-head">
+        <div><span class="kicker">{L('Passo 1', 'Step 1')}</span><h2 id="eq-t0">{L('Escolha o tipo de equipamento', 'Pick the tackle category')}</h2></div>
+      </div>
+      <div class="eq-tipos" id="eq-tipos" role="group" aria-label={L('Tipo de equipamento', 'Tackle category')}>
+        <button type="button" class="eq-tipo" data-tipo="molinetes" aria-pressed="true">
+          <strong>{L('Molinetes', 'Spinning reels')}</strong>
+          <small>{L('Stella, Saltiga, Twin Power, Certate, Vanquish…', 'Stella, Saltiga, Twin Power, Certate, Vanquish…')}</small>
+        </button>
+        <button type="button" class="eq-tipo" data-tipo="carretilhas" aria-pressed="false">
+          <strong>{L('Carretilhas', 'Baitcasters & jigging')}</strong>
+          <small>{L('Ocea Jigger, Antares, Conquest, Saltiga IC, Steez…', 'Ocea Jigger, Antares, Conquest, Saltiga IC, Steez…')}</small>
+        </button>
+        <button type="button" class="eq-tipo" data-tipo="canicos" aria-pressed="false">
+          <strong>{L('Caniços', 'Fishing rods')}</strong>
+          <small>{L('Yamaga, Zenaq, Ripple, MC Works\', Shimano, Daiwa…', 'Yamaga, Zenaq, Ripple, MC Works\', Shimano, Daiwa…')}</small>
+        </button>
+      </div>
+    </section>
+
+    <section aria-labelledby="eq-t1">
+      <div class="sec-head">
+        <div><span class="kicker">{L('Passo 2', 'Step 2')}</span><h2 id="eq-t1">{L('Escolha o fabricante', 'Pick the maker')}</h2></div>
+        <button type="button" class="gv-btn-outras" id="eq-abrir-modal" hidden>
+          <span id="eq-outra-label"></span> ▾
+        </button>
+      </div>
+      <div class="gv-marcas-grade" id="eq-marcas" role="group" aria-label={L('Fabricantes', 'Makers')}></div>
+
+      <dialog class="gv-modal" id="eq-modal" aria-labelledby="eq-modal-t">
+        <div class="gv-modal-cab">
+          <h3 id="eq-modal-t">{tx.modalTit}</h3>
+          <button type="button" class="gv-modal-x" id="eq-fechar-modal" aria-label={L('Fechar', 'Close')}>×</button>
+        </div>
+        <input type="search" class="input gv-modal-q" id="eq-modal-q" placeholder={L('Buscar marca em português ou japonês…', 'Search brand in English or Japanese…')} autocomplete="off">
+        <div class="gv-modal-lista" id="eq-modal-lista"></div>
+      </dialog>
+    </section>
+
+    <section aria-labelledby="eq-t2">
+      <div class="sec-head"><div><span class="kicker">{L('Passo 3', 'Step 3')}</span><h2 id="eq-t2">{L('Refine a busca', 'Refine the search')}</h2></div></div>
+      <form class="gv-form" id="eq-form">
+        <div class="art-chips-h gv-modos" id="eq-modos" role="group" aria-label={L('Modo de busca', 'Search mode')}>
+          <button type="button" data-modo="novidades" aria-pressed="true">{L('Recém-listados', 'Newly listed')}</button>
+          <button type="button" data-modo="menor" aria-pressed="false">{L('Menor preço', 'Lowest price')}</button>
+          <button type="button" data-modo="conservacao" aria-pressed="false">{L('Novos e bem conservados', 'New & top condition')}</button>
+          <button type="button" data-modo="encerrando" aria-pressed="false">{L('Encerrando hoje', 'Ending today')}</button>
+          <button type="button" data-modo="travel" id="eq-modo-travel" aria-pressed="false" hidden>{L('Travel / multi-partes', 'Travel / multi-piece')}</button>
+        </div>
+
+        <div class="gv-campos eq-campos-top">
+          <label class="gv-campo"><span>{L('Série / linha', 'Series / line')}</span><select id="eq-sel-modelo"></select></label>
+          <label class="gv-campo"><span id="eq-lbl-f1">{L('Numeração', 'Reel size')}</span><select id="eq-sel-f1"></select></label>
+          <label class="gv-campo"><span id="eq-lbl-f2">{L('Recolhimento', 'Gear ratio')}</span><select id="eq-sel-f2"></select></label>
+          <div class="gv-campo gv-campo-btn">
+            <span aria-hidden="true">&nbsp;</span>
+            <button type="submit" class="btn gv-buscar" id="eq-btn-buscar">{tx.buscar}</button>
+          </div>
+        </div>
+
+        <details class="gv-avancado">
+          <summary>{L('Mais filtros (código exato, leilão, faixa de preço em ienes)', 'More filters (exact code, auction, yen price range)')}</summary>
+          <div class="gv-campos" style="margin-top:12px">
+            <label class="gv-campo"><span>{L('Código / termo extra (opcional)', 'Model code / extra term')}</span><input class="input" type="search" id="eq-extra" placeholder="8000HG, 1500XG, 100MH..." autocomplete="off"></label>
+            <label class="gv-campo"><span>{L('Tipo de compra', 'Purchase type')}</span>
+              <select id="eq-sel-venda"><option value="todos">{L('Leilão e preço fixo', 'Auction and fixed price')}</option><option value="fixo">{L('Só preço fixo', 'Fixed price only')}</option><option value="leilao">{L('Só leilão', 'Auction only')}</option></select></label>
+            <label class="gv-campo"><span>{L('Preço mínimo (¥)', 'Minimum price (¥)')}</span><input class="input" type="number" id="eq-min-yen" min="0" step="1000" inputmode="numeric"></label>
+            <label class="gv-campo"><span>{L('Preço máximo (¥)', 'Maximum price (¥)')}</span><input class="input" type="number" id="eq-max-yen" min="0" step="5000" inputmode="numeric"></label>
+          </div>
+          <label class="gv-chk" style="margin-top:12px"><input type="checkbox" id="eq-sem-spam" checked> {L('Ocultar peças avulsas (carretéis, manivelas, engrenagens, capas), caixas vazias e sucata (ジャンク)', 'Hide spare parts (spools, handles, gears, bags), empty boxes and broken/junk items')}</label>
+          <p class="gv-termo" style="margin-top:10px">{tx.termoJp}: <code id="eq-query-jp">スピニングリール</code></p>
+        </details>
+      </form>
+    </section>
+
+    <section aria-labelledby="eq-res-titulo" class="gv-res">
+      <div class="sec-head">
+        <div><span class="kicker">{L('Anúncios', 'Listings')}</span><h2 id="eq-res-titulo">{L('Toque em "Buscar" para ver os anúncios', 'Tap "Search" to see the listings')}</h2></div>
+      </div>
+      <p class="gv-nota" id="eq-res-sub">{L('A busca com foto consulta lojas e leilões do Japão ao vivo e leva cerca de 5 a 10 segundos.', 'The photo search checks shops and auctions in Japan live and takes about 5 to 10 seconds.')}</p>
+      <div class="art-chips-h gv-fontes" id="eq-fontes" role="group" aria-label={L('Filtrar por loja', 'Filter by shop')}>
+        <button type="button" data-fonte="todas" aria-pressed="true">{tx.todasLojas}</button>
+        <button type="button" data-fonte="yahoo-auctions" aria-pressed="false">Yahoo! Auctions</button>
+        <button type="button" data-fonte="yahoo-flea" aria-pressed="false">Yahoo!フリマ</button>
+        <button type="button" data-fonte="berrynet" aria-pressed="false">Tackle Berry</button>
+        <button type="button" data-fonte="yellowfish" aria-pressed="false">Yellowfish</button>
+      </div>
+      <label class="gv-ordem"><span>{L('Ordenar por', 'Sort by')}</span>
+        <select id="eq-sel-ordem">
+          <option value="padrao">{L('Recomendado para o modo', 'Recommended for the mode')}</option>
+          <option value="menor">{L('Menor preço', 'Lowest price')}</option>
+          <option value="conservacao">{L('Melhor estado de conservação', 'Best condition first')}</option>
+          <option value="tempo">{L('Encerrando mais cedo', 'Ending soonest')}</option>
+          <option value="lances">{L('Mais disputados', 'Most contested')}</option>
+        </select></label>
+      <div id="eq-estado" class="vazio-box gv-estado" hidden aria-live="polite"></div>
+      <div id="eq-grade" class="gv-grade" aria-live="polite"></div>
+    </section>
+
+    <section aria-labelledby="eq-t3">
+      <details class="gv-outras-lojas">
+        <summary id="eq-t3">{L('Buscar o mesmo equipamento em outras 12 lojas do Japão (Mercari, Rakuten, Amazon JP, Buyee...)', 'Search the same tackle on 12 other Japanese sites (Mercari, Rakuten, Amazon JP, Buyee...)')}</summary>
+        <p class="gv-nota" style="margin-top:10px">{L('Um toque abre a busca pronta, em japonês, na categoria selecionada.', 'One tap opens the ready-made search in Japanese in the selected category.')}</p>
+        <div class="gv-atalhos" id="eq-atalhos"></div>
+      </details>
+    </section>
+
+    <section class="gv-aviso" aria-labelledby="eq-aviso-t">
+      <h2 id="eq-aviso-t">{L('Como funciona e o que observar antes de comprar no Japão', 'How it works and what to check before buying in Japan')}</h2>
+      <ul>
+        <li>{L('O Jigpedia não vende equipamentos nem recebe comissão. Os anúncios são de terceiros e abrem direto no site japonês ou no redirecionador escolhido.', 'Jigpedia does not sell tackle and earns no commission. Listings belong to third parties and open on the Japanese site or chosen forwarding service.')}</li>
+        <li>{L('Notas do Tackle Berry: Rank N (novo), S (sem uso aparente), A (pouquíssimas marcas), B+ (bom estado, marcas normais de uso) e B (marcas visíveis).', 'Tackle Berry grades: Rank N (new), S (like new), A (minimal marks), B+ (good used condition) and B (visible wear).')}</li>
+        <li>{L('Atenção ao frete internacional de caniços: varas inteiriças (1 peça) acima de 1,50 m costumam exigir transportadora privada cara (FedEx/DHL/UPS). Caniços de 2 partes ou Travel (パックロッド) cabem com muito mais facilidade nos envios convencionais.', 'Watch international shipping on rods: 1-piece rods over 1.5 m usually require expensive courier freight. 2-piece or Travel (pack) rods are much easier and cheaper to ship abroad.')}</li>
+        <li>{L('Em carretilhas, confirme sempre na foto e na descrição japonesa o lado da manivela: 右 (direita) ou 左 (esquerda). Na Shimano, finais pares (ex.: 1500, 200) costumam ser mão direita e ímpares (1501, 201) mão esquerda.', 'On baitcasters, always double-check handle side in the photos and Japanese description: 右 (right) or 左 (left). On Shimano, even numbers (1500, 200) are usually right-hand and odd numbers (1501, 201) left-hand.')}</li>
+        <li>{L('O valor em reais mostra apenas a conversão direta do iene do dia, sem frete doméstico/internacional, taxa do redirecionador (Buyee, ZenMarket, FromJapan) nem tributação aduaneira.', 'Prices in local currency reflect only the reference exchange rate and exclude shipping, proxy fees and import duties.')}</li>
+      </ul>
+    </section>
+  </main>
+
+  <script type="application/json" id="eq-dados" set:html={JSON.stringify(catalogo)}></script>
+  <script type="application/json" id="eq-tx" set:html={JSON.stringify(tx)}></script>
+  <script>
+    const catalogo = JSON.parse(document.getElementById('eq-dados').textContent || '{}');
+    const T = JSON.parse(document.getElementById('eq-tx').textContent || '{}');
+    const $ = id => document.getElementById(id);
+    const elTipos = $('eq-tipos'), elMarcas = $('eq-marcas'), elBtnModal = $('eq-abrir-modal'), elOutraLbl = $('eq-outra-label'),
+      elModal = $('eq-modal'), elFecharModal = $('eq-fechar-modal'), elModalQ = $('eq-modal-q'), elModalLista = $('eq-modal-lista'),
+      elSelModelo = $('eq-sel-modelo'), elLblF1 = $('eq-lbl-f1'), elSelF1 = $('eq-sel-f1'), elLblF2 = $('eq-lbl-f2'), elSelF2 = $('eq-sel-f2'),
+      elModoTravel = $('eq-modo-travel'), elExtra = $('eq-extra'), elSelVenda = $('eq-sel-venda'), elMin = $('eq-min-yen'), elMax = $('eq-max-yen'),
+      elSpam = $('eq-sem-spam'), elOrdem = $('eq-sel-ordem'), elQuery = $('eq-query-jp'), elAtalhos = $('eq-atalhos'),
+      elGrade = $('eq-grade'), elEstado = $('eq-estado'), elTitulo = $('eq-res-titulo'), elSub = $('eq-res-sub'),
+      elCambio = $('eq-cambio'), elHora = $('eq-hora'), elBtn = $('eq-btn-buscar'), elForm = $('eq-form');
+
+    const MAX_GRID = 13;
+    const fmt = (s, v = {}) => Object.keys(v).reduce((t, k) => t.split('{' + k + '}').join(v[k]), s);
+    const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const seguro = u => (/^https?:\/\//i.test(u || '') ? u : '#');
+
+    let estado = {
+      tipo: 'molinetes',
+      fabId: catalogo.molinetes?.[0]?.id || 'shimano',
+      modeloSlug: '',
+      f1: '',
+      f2: '',
+      extra: '',
+      modo: 'novidades',
+      venda: 'todos',
+      minYen: '',
+      maxYen: '',
+      semSpam: true,
+      ordem: 'padrao',
+      fonte: 'todas',
+    };
+    let ultimo = { itens: [], cambioJpyBrl: 0.035, cambioJpyUsd: 0.0065, removidosSpam: 0 };
+    let req = 0, buscou = false;
+
+    const marcasAtuais = () => catalogo[estado.tipo] || [];
+    const fabAtual = () => marcasAtuais().find(m => m.id === estado.fabId) || null;
+    const modeloAtual = () => { const f = fabAtual(); return f && estado.modeloSlug ? f.models.find(m => m.slug === estado.modeloSlug) || null : null; };
+
+    function lerUrl() {
+      const sp = new URLSearchParams(location.search);
+      const t = sp.get('tipo');
+      if (t && catalogo[t]) estado.tipo = t;
+      if (sp.has('fab')) estado.fabId = sp.get('fab') || '';
+      else estado.fabId = marcasAtuais()[0]?.id || '';
+      for (const [k, c] of [['modelo', 'modeloSlug'], ['f1', 'f1'], ['f2', 'f2'], ['extra', 'extra'], ['modo', 'modo'], ['venda', 'venda'], ['minYen', 'minYen'], ['maxYen', 'maxYen']]) {
+        if (sp.has(k)) estado[c] = sp.get(k) || (k === 'modo' ? 'novidades' : k === 'venda' ? 'todos' : '');
+      }
+      if (estado.tipo !== 'canicos' && estado.modo === 'travel') estado.modo = 'novidades';
+      return sp.get('q') === '1';
+    }
+
+    function gravarUrl(comBusca) {
+      const sp = new URLSearchParams();
+      if (estado.tipo !== 'molinetes') sp.set('tipo', estado.tipo);
+      if (estado.fabId) sp.set('fab', estado.fabId);
+      if (estado.modeloSlug) sp.set('modelo', estado.modeloSlug);
+      if (estado.f1) sp.set('f1', estado.f1);
+      if (estado.f2) sp.set('f2', estado.f2);
+      if (estado.extra) sp.set('extra', estado.extra);
+      if (estado.modo !== 'novidades') sp.set('modo', estado.modo);
+      if (estado.venda !== 'todos') sp.set('venda', estado.venda);
+      if (estado.minYen) sp.set('minYen', estado.minYen);
+      if (estado.maxYen) sp.set('maxYen', estado.maxYen);
+      if (comBusca) sp.set('q', '1');
+      const qs = sp.toString();
+      history.replaceState(null, '', qs ? `${location.pathname}?${qs}` : location.pathname);
+    }
+
+    function htmlLogo(f) {
+      const cls = `gv-logo${f.logoBg === 'dark' ? ' escuro' : ''}`;
+      return f.logo
+        ? `<span class="${cls}"><img src="${esc(f.logo)}" alt="" loading="lazy" width="40" height="40"></span>`
+        : `<span class="${cls}"><b>${esc(f.sigla || f.name.slice(0, 3))}</b></span>`;
+    }
+
+    function renderizarMarcas() {
+      const lista = marcasAtuais();
+      if (estado.fabId && !lista.some(f => f.id === estado.fabId)) {
+        estado.fabId = lista[0]?.id || '';
+      }
+      const top = lista.slice(0, MAX_GRID);
+      const resto = lista.slice(MAX_GRID);
+      const cfgT = T.tipos[estado.tipo];
+
+      elMarcas.innerHTML = [
+        `<button type="button" class="gv-marca${estado.fabId === '' ? ' ativo' : ''}" data-fab="" aria-pressed="${estado.fabId === '' ? 'true' : 'false'}"><span class="gv-logo gv-todas">JP</span><span class="gv-nome"><b>${esc(T.todasMarcas)}</b><small>${esc(cfgT.jp)}</small></span></button>`,
+        ...top.map(f => {
+          const on = f.id === estado.fabId;
+          return `<button type="button" class="gv-marca${on ? ' ativo' : ''}" data-fab="${esc(f.id)}" aria-pressed="${on ? 'true' : 'false'}">${htmlLogo(f)}<span class="gv-nome"><b>${esc(f.name)}</b><small>${esc(f.nameJa || '—')}</small></span></button>`;
+        }),
+      ].join('');
+
+      if (resto.length > 0) {
+        elBtnModal.hidden = false;
+        const f = fabAtual();
+        const noTop = !f || top.some(x => x.id === f.id);
+        elBtnModal.classList.toggle('on', !noTop);
+        elOutraLbl.textContent = !noTop ? `${f.name} (${f.nameJa})` : fmt(T.outrasMarcas, { n: resto.length });
+        elModalLista.innerHTML = lista.map(m => (
+          `<button type="button" class="gv-modal-item" data-fab="${esc(m.id)}" data-busca="${esc(`${m.name} ${m.nameJa}`.toLowerCase())}">${htmlLogo(m)}<span class="gv-nome"><b>${esc(m.name)}</b><small>${esc(m.nameJa || '—')} · ${m.models.length}</small></span></button>`
+        )).join('');
+      } else {
+        elBtnModal.hidden = true;
+      }
+    }
+
+    function popularCamposTipo(manter) {
+      const cfgT = T.tipos[estado.tipo];
+      const f = fabAtual();
+      const modAnt = manter ? estado.modeloSlug : '';
+      const f1Ant = manter ? estado.f1 : '';
+      const f2Ant = manter ? estado.f2 : '';
+
+      elSelModelo.innerHTML = `<option value="">${esc(T.todosModelos)}</option>` +
+        (f?.models || []).map(m => `<option value="${esc(m.slug)}"${m.slug === modAnt ? ' selected' : ''}>${esc(m.nameJa && m.nameJa !== m.name ? `${m.name} (${m.nameJa})` : m.name)}</option>`).join('');
+      estado.modeloSlug = elSelModelo.value;
+
+      elLblF1.textContent = cfgT.f1Label;
+      elSelF1.innerHTML = cfgT.f1Opts.map(([v, l]) => `<option value="${esc(v)}"${v === f1Ant ? ' selected' : ''}>${esc(l)}</option>`).join('');
+      estado.f1 = elSelF1.value;
+
+      elLblF2.textContent = cfgT.f2Label;
+      elSelF2.innerHTML = cfgT.f2Opts.map(([v, l]) => `<option value="${esc(v)}"${v === f2Ant ? ' selected' : ''}>${esc(l)}</option>`).join('');
+      estado.f2 = elSelF2.value;
+
+      elExtra.placeholder = cfgT.placeholder;
+      elModoTravel.hidden = estado.tipo !== 'canicos';
+      if (estado.tipo !== 'canicos' && estado.modo === 'travel') estado.modo = 'novidades';
+    }
+
+    const marcaTxt = f => (f ? (f.nameJa ? f.nameJa.split(/[／/・|]/)[0].trim() : f.name) : '');
+    const modeloTxt = m => (m ? (m.nameJa || m.name || '').trim() : '');
+
+    function termoFiltroCurto() {
+      const p = [];
+      if (estado.tipo === 'molinetes') {
+        if (estado.f1) p.push(estado.f1.split('-')[0]);
+        if (estado.f2) p.push(estado.f2);
+      } else if (estado.tipo === 'carretilhas') {
+        if (estado.f1 === 'direita') p.push('右');
+        else if (estado.f1 === 'esquerda') p.push('左');
+        if (estado.f2 === 'jigging') p.push('ジギング');
+        else if (estado.f2 === 'ic') p.push('IC');
+        else if (estado.f2 === 'eletrica') p.push('電動');
+      } else if (estado.tipo === 'canicos') {
+        const mapM = { jigging: 'ジギング', slow: 'スロー', shore: 'ショア', casting: 'キャスティング', bass: 'バス', light: 'ライトゲーム' };
+        if (estado.f1 && mapM[estado.f1]) p.push(mapM[estado.f1]);
+        if (estado.modo === 'travel' || estado.f2 === 'travel') p.push('パックロッド');
+        else if (estado.f2 === '2pcs') p.push('2ピース');
+        else if (estado.f2 === 'spinning') p.push('スピニング');
+        else if (estado.f2 === 'bait') p.push('ベイト');
+      }
+      return p;
+    }
+
+    function atalhos() {
+      const cfgT = T.tipos[estado.tipo];
+      const f = fabAtual(), m = modeloAtual();
+      const base = [marcaTxt(f), modeloTxt(m), ...termoFiltroCurto(), estado.extra].filter(Boolean);
+      const comCat = [...base];
+      if (!comCat.length || (!m && comCat.length === 1)) comCat.push(cfgT.jp);
+      const completa = comCat.join(' ').trim();
+      const curta = base.join(' ').trim() || cfgT.jp;
+      elQuery.textContent = completa;
+
+      const e = encodeURIComponent, menor = estado.modo === 'menor';
+      const ya = (() => {
+        const u = new URL('https://auctions.yahoo.co.jp/search/search');
+        u.searchParams.set('auccat', cfgT.yaCat);
+        if (base.length) u.searchParams.set('va', base.join(' '));
+        if (menor) { u.searchParams.set('s1', 'cbids'); u.searchParams.set('o1', 'a'); u.searchParams.set('aucminprice', estado.minYen || '2000'); }
+        if (estado.modo === 'encerrando') { u.searchParams.set('s1', 'end'); u.searchParams.set('o1', 'a'); }
+        return u.toString();
+      })();
+
+      const g = T.tags, links = [
+        ['Mercari JP', g.usados, `https://jp.mercari.com/search?keyword=${e(completa)}&status=on_sale${menor ? '&sort=price&order=asc' : '&sort=created_time&order=desc'}`],
+        ['Yahoo! Auctions', g.leiloes, ya],
+        ['Yahoo!フリマ', g.freteJp, `https://paypayfleamarket.yahoo.co.jp/search/${e(completa)}?open=1${menor ? '&sort=price&order=asc' : ''}`],
+        ['Rakuten 楽天市場', g.novos, `https://search.rakuten.co.jp/search/mall/${e(completa)}/${menor ? '?s=2' : ''}`],
+        ['Yahoo! Shopping', g.novos2, `https://shopping.yahoo.co.jp/search?p=${e(completa)}${menor ? '&X=2' : ''}`],
+        ['Rakuma ラクマ', g.flea, `https://fril.jp/s?query=${e(completa)}&transaction=selling${menor ? '&sort=sell_price&order=asc' : ''}`],
+        ['Tackle Berry', g.rank, `https://b-net.tackleberry.co.jp/products/list?category_id=${cfgT.tbCat}&name=${e(curta)}&orderby=${menor ? '5' : '4'}`],
+        ['Amazon.co.jp', g.novos2, `https://www.amazon.co.jp/s?k=${e(completa)}&i=sporting${menor ? '&s=price-asc-rank' : ''}`],
+        ['Casting Online', g.loja, `https://store.castingnet.jp/shop/goods/search.aspx?search=x&keyword=${e(curta)}`],
+        ['Buyee', g.proxy, `https://buyee.jp/item/search/query/${e(curta)}/category/${cfgT.yaCat}?translationType=1`],
+        ['ZenMarket', g.proxy, `https://zenmarket.jp/${T.locale === 'pt-BR' ? 'pt' : 'en'}/yahoo.aspx?c=${cfgT.yaCat}&q=${e(completa)}`],
+        ['FromJapan', g.multi, `https://www.fromjapan.co.jp/japan/en/item/search/${e(completa)}/-/auc_all/`],
+      ];
+      elAtalhos.innerHTML = links.map(([n, tag, url]) => `<a class="chip gv-ext" href="${url}" target="_blank" rel="noopener noreferrer"><b>${n} ↗</b> <span>${tag}</span></a>`).join('');
+    }
+
+    const yen = v => '¥' + Math.round(Number(v) || 0).toLocaleString(T.locale);
+    const taxaAtual = d => (T.moeda === 'USD' ? (d?.cambioJpyUsd || T.taxaPadrao) : (d?.cambioJpyBrl || T.taxaPadrao));
+    const moedaLocal = (y, taxa) => {
+      const v = (Number(y) || 0) * (taxa || T.taxaPadrao);
+      return v.toLocaleString(T.locale, { style: 'currency', currency: T.moeda, maximumFractionDigits: v >= 100 ? 0 : 2 });
+    };
+    function tempo(s) {
+      if (s == null) return '';
+      if (s <= 0) return T.encerrado;
+      const d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60);
+      return d > 0 ? `${d}d ${h}h` : h > 0 ? `${h}h ${m}m` : `${Math.max(1, m)}m`;
+    }
+
+    function mostrar() {
+      const taxa = taxaAtual(ultimo);
+      let lista = [...(ultimo.itens || [])];
+      if (estado.fonte !== 'todas') lista = lista.filter(i => i.source === estado.fonte);
+
+      const o = estado.ordem;
+      if (o === 'menor') lista.sort((a, b) => a.priceYen - b.priceYen);
+      else if (o === 'conservacao') {
+        const p = x => (x.estadoTop === 'novo' ? 0 : x.estadoTop === 'otimo' ? 1 : 2);
+        lista.sort((a, b) => p(a) - p(b) || a.priceYen - b.priceYen);
+      } else if (o === 'tempo') lista.sort((a, b) => (a.leftSeconds ?? 9e9) - (b.leftSeconds ?? 9e9));
+      else if (o === 'lances') lista.sort((a, b) => (b.bids + b.watchers) - (a.bids + a.watchers));
+
+      const tot = { todas: (ultimo.itens || []).length };
+      for (const it of ultimo.itens || []) tot[it.source] = (tot[it.source] || 0) + 1;
+      document.querySelectorAll('[data-fonte]').forEach(b => {
+        const f = b.getAttribute('data-fonte');
+        const base = b.getAttribute('data-r') || b.textContent.replace(/\s*\(\d+\)$/, '');
+        b.setAttribute('data-r', base);
+        b.textContent = `${base} (${tot[f] || 0})`;
+        b.setAttribute('aria-pressed', f === estado.fonte ? 'true' : 'false');
+        b.classList.toggle('on', f === estado.fonte);
+      });
+
+      const cfgT = T.tipos[estado.tipo], f = fabAtual(), m = modeloAtual();
+      const rotulo = [cfgT.nome, f ? f.name : '', m ? m.name : ''].filter(Boolean).join(' · ');
+      elTitulo.textContent = `${lista.length} ${lista.length === 1 ? T.anuncio : T.anuncios} ${T.comFoto} · ${rotulo}`;
+      elSub.textContent = T.dicaCard + (ultimo.removidosSpam > 0 ? fmt(T.ocultados, { n: ultimo.removidosSpam }) : '');
+
+      if (!lista.length) {
+        elGrade.innerHTML = '';
+        elEstado.hidden = false;
+        elEstado.innerHTML = `<strong>${T.vazioTit}</strong><p>${T.vazioDica}</p>`;
+        return;
+      }
+      elEstado.hidden = true;
+      elGrade.innerHTML = lista.map(it => {
+        const t = tempo(it.leftSeconds), urgente = it.leftSeconds != null && it.leftSeconds < 7200, url = esc(seguro(it.url));
+        const pills = [];
+        if (it.estadoTop === 'novo') pills.push(`<span class="eq-pill ok">${T.estNovo}</span>`);
+        else if (it.estadoTop === 'otimo') pills.push(`<span class="eq-pill ok">${T.estOtimo}</span>`);
+        if (it.mao === 'dir') pills.push(`<span class="eq-pill">${T.maoDir}</span>`);
+        else if (it.mao === 'esq') pills.push(`<span class="eq-pill">${T.maoEsq}</span>`);
+        if (it.partes === 'travel') pills.push(`<span class="eq-pill travel">${T.partesTravel}</span>`);
+        else if (it.partes === '2pcs') pills.push(`<span class="eq-pill">${T.partes2}</span>`);
+        const faixaPills = pills.length ? `<div class="eq-pills">${pills.join('')}</div>` : '';
+
+        const modo = it.buyNowYen && it.buyNowYen !== it.priceYen
+          ? `<span class="gv-tag">${T.compreJa}: ${yen(it.buyNowYen)}</span>`
+          : (it.isFixedPrice ? `<span class="gv-tag">${T.fixo}</span>` : `<span class="gv-tag">${it.bids} ${it.bids === 1 ? T.lance : T.lances}</span>`);
+        const frete = it.freeShipping ? `<span>${T.freteGratis}</span>` : (it.shippingYen ? `<span>+¥${it.shippingYen} ${T.freteJp}</span>` : '');
+        const proxy = it.source === 'yahoo-auctions'
+          ? `https://buyee.jp/item/yahoo/auction/${encodeURIComponent(it.rawId)}`
+          : `https://zenmarket.jp/${T.locale === 'pt-BR' ? 'pt' : 'en'}/s/?q=${encodeURIComponent(it.url)}`;
+
+        return `<article class="gv-card"><a class="gv-foto" href="${url}" target="_blank" rel="noopener noreferrer"><img src="${esc(seguro(it.image))}" alt="${esc(it.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="gv-badge">${esc(it.sourceLabel)}</span>${t ? `<span class="gv-tempo${urgente ? ' urgente' : ''}">${t}</span>` : ''}</a>
+          <div class="gv-corpo">${faixaPills}<h3><a href="${url}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a></h3>
+          <p class="gv-preco"><b>${yen(it.priceYen)}</b> <span>≈ ${moedaLocal(it.priceYen, taxa)}</span></p>
+          <p class="gv-meta">${modo}${frete}${it.watchers > 0 ? `<span>${it.watchers} ${T.olhando}</span>` : ''}${it.condition ? `<span>${esc(it.condition)}</span>` : ''}</p>
+          <p class="gv-acoes"><a class="btn" href="${url}" target="_blank" rel="noopener noreferrer">${T.ver} ↗</a><a class="gv-proxy" href="${esc(proxy)}" target="_blank" rel="noopener noreferrer" title="${T.proxyTit}">${it.source === 'yahoo-auctions' ? 'Buyee' : 'ZenMarket'} ↗</a></p></div></article>`;
+      }).join('');
+    }
+
+    async function buscar() {
+      const minha = ++req;
+      buscou = true;
+      gravarUrl(true);
+      atalhos();
+      const f = fabAtual(), m = modeloAtual(), sp = new URLSearchParams();
+      sp.set('tipo', estado.tipo);
+      if (f) { sp.set('marcaJa', f.nameJa || ''); sp.set('marcaEn', f.name || ''); }
+      if (m) sp.set('modelo', modeloTxt(m));
+      if (estado.f1) sp.set('f1', estado.f1);
+      if (estado.f2) sp.set('f2', estado.f2);
+      if (estado.extra) sp.set('extra', estado.extra);
+      sp.set('modo', estado.modo);
+      sp.set('venda', estado.venda);
+      sp.set('semSpam', estado.semSpam ? '1' : '0');
+      if (estado.minYen) sp.set('minYen', estado.minYen);
+      if (estado.maxYen) sp.set('maxYen', estado.maxYen);
+
+      elBtn.disabled = true;
+      elBtn.textContent = T.buscando;
+      elTitulo.textContent = T.titBuscando;
+      elGrade.innerHTML = '';
+      elEstado.hidden = false;
+      elEstado.innerHTML = `<p class="gv-loading"><span class="gv-spinner" aria-hidden="true"></span>${T.carregando}</p>`;
+
+      try {
+        const r = await fetch(`/api/equipamentos?${sp.toString()}`), d = await r.json();
+        if (minha !== req) return;
+        if (!r.ok || d.erro) throw new Error(d.erro || `HTTP ${r.status}`);
+        ultimo = d;
+        elCambio.textContent = `¥100 ≈ ${(100 * taxaAtual(d)).toLocaleString(T.locale, { style: 'currency', currency: T.moeda })}`;
+        elHora.textContent = `· ${T.atualizado} ${new Date().toLocaleTimeString(T.locale, { hour: '2-digit', minute: '2-digit' })}`;
+        mostrar();
+      } catch {
+        if (minha !== req) return;
+        elEstado.hidden = false;
+        elEstado.innerHTML = `<strong>${T.falhaTit}</strong><p>${T.falhaDica}</p>`;
+        elTitulo.textContent = T.titFalha;
+      } finally {
+        if (minha === req) {
+          elBtn.disabled = false;
+          elBtn.textContent = T.buscar;
+        }
+      }
+    }
+
+    function sincronizar() {
+      elTipos.querySelectorAll('.eq-tipo').forEach(b => {
+        const on = b.getAttribute('data-tipo') === estado.tipo;
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('ativo', on);
+      });
+      renderizarMarcas();
+      document.querySelectorAll('#eq-modos button').forEach(b => {
+        const on = b.getAttribute('data-modo') === estado.modo;
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('on', on);
+      });
+      elSelVenda.value = estado.venda;
+      elExtra.value = estado.extra;
+      elMin.value = estado.minYen;
+      elMax.value = estado.maxYen;
+      elSpam.checked = estado.semSpam;
+      elOrdem.value = estado.ordem;
+    }
+
+    const mudou = () => { sincronizar(); atalhos(); gravarUrl(buscou); };
+
+    elTipos.addEventListener('click', ev => {
+      const b = ev.target.closest('.eq-tipo');
+      if (!b) return;
+      const novoTipo = b.getAttribute('data-tipo');
+      if (!novoTipo || novoTipo === estado.tipo) return;
+      estado.tipo = novoTipo;
+      if (!marcasAtuais().some(m => m.id === estado.fabId)) {
+        estado.fabId = marcasAtuais()[0]?.id || '';
+      }
+      estado.modeloSlug = '';
+      estado.f1 = '';
+      estado.f2 = '';
+      popularCamposTipo(false);
+      mudou();
+    });
+
+    elMarcas.addEventListener('click', ev => {
+      const b = ev.target.closest('.gv-marca');
+      if (!b) return;
+      estado.fabId = b.getAttribute('data-fab') || '';
+      estado.modeloSlug = '';
+      popularCamposTipo(true);
+      mudou();
+    });
+
+    elBtnModal?.addEventListener('click', () => {
+      elModal?.showModal();
+      if (elModalQ) {
+        elModalQ.value = '';
+        elModalLista?.querySelectorAll('.gv-modal-item').forEach(x => { x.hidden = false; });
+        elModalQ.focus();
+      }
+    });
+    elFecharModal?.addEventListener('click', () => elModal?.close());
+    elModal?.addEventListener('click', ev => { if (ev.target === elModal) elModal.close(); });
+    elModalQ?.addEventListener('input', () => {
+      const q = elModalQ.value.trim().toLowerCase();
+      elModalLista?.querySelectorAll('.gv-modal-item').forEach(x => { x.hidden = !!q && !x.dataset.busca.includes(q); });
+    });
+    elModalLista?.addEventListener('click', ev => {
+      const b = ev.target.closest('.gv-modal-item');
+      if (!b) return;
+      estado.fabId = b.getAttribute('data-fab') || '';
+      estado.modeloSlug = '';
+      popularCamposTipo(true);
+      mudou();
+      elModal?.close();
+    });
+
+    elSelModelo.addEventListener('change', () => { estado.modeloSlug = elSelModelo.value; atalhos(); gravarUrl(buscou); });
+    elSelF1.addEventListener('change', () => { estado.f1 = elSelF1.value; atalhos(); gravarUrl(buscou); });
+    elSelF2.addEventListener('change', () => { estado.f2 = elSelF2.value; atalhos(); gravarUrl(buscou); });
+    elSelVenda.addEventListener('change', () => { estado.venda = elSelVenda.value; gravarUrl(buscou); });
+    elSpam.addEventListener('change', () => { estado.semSpam = elSpam.checked; });
+    document.querySelectorAll('#eq-modos button').forEach(b => b.addEventListener('click', () => {
+      estado.modo = b.getAttribute('data-modo') || 'novidades';
+      mudou();
+    }));
+    elOrdem.addEventListener('change', () => { estado.ordem = elOrdem.value; if (buscou) mostrar(); });
+    document.querySelectorAll('[data-fonte]').forEach(b => b.addEventListener('click', () => {
+      estado.fonte = b.getAttribute('data-fonte') || 'todas';
+      if (buscou) mostrar();
+    }));
+    for (const el of [elExtra, elMin, elMax]) el.addEventListener('input', () => {
+      estado.extra = elExtra.value.trim();
+      estado.minYen = elMin.value.trim();
+      estado.maxYen = elMax.value.trim();
+      atalhos();
+    });
+    elForm.addEventListener('submit', ev => {
+      ev.preventDefault();
+      estado.extra = elExtra.value.trim();
+      estado.minYen = elMin.value.trim();
+      estado.maxYen = elMax.value.trim();
+      buscar();
+    });
+
+    const rodar = lerUrl();
+    popularCamposTipo(true);
+    sincronizar();
+    atalhos();
+    if (rodar) buscar();
+  </script>
+</Base>
+
+<style is:global>
+.gv{padding-bottom:var(--e7)}
+.gv>section{margin-top:var(--e6);padding:0}
+.gv-cambio{margin:var(--e2) 0 0;font-size:14px;color:#d5d9e5}.gv-cambio b{color:#fff}
+
+.eq-tipos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.eq-tipo{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:64px;padding:12px 16px;border:1.5px solid var(--line);border-radius:var(--r-md);background:var(--white);color:var(--ink);cursor:pointer;text-align:left;min-width:0;transition:border-color .15s,background .15s,box-shadow .15s}
+.eq-tipo:hover{border-color:var(--indigo)}
+.eq-tipo strong{font-size:16px;font-weight:800;line-height:1.2}
+.eq-tipo small{font-size:12.5px;color:var(--muted);line-height:1.35}
+.eq-tipo[aria-pressed="true"]{background:var(--indigo);border-color:var(--indigo);color:#fff;box-shadow:var(--sombra-cartao)}
+.eq-tipo[aria-pressed="true"] small{color:#c9d2e6}
+@media (max-width:680px){.eq-tipos{grid-template-columns:1fr;gap:8px}.eq-tipo{min-height:52px;padding:10px 14px}}
+
+.gv-marcas-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:10px}
+.gv-marca{display:flex;align-items:center;gap:10px;min-height:var(--alvo,44px);padding:8px 12px 8px 8px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--white);color:var(--ink);cursor:pointer;text-align:left;min-width:0;transition:border-color .15s,background .15s}
+.gv-marca:hover{border-color:var(--indigo)}
+.gv-marca[aria-pressed="true"]{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.gv-logo{flex:0 0 38px;width:38px;height:38px;border-radius:8px;background:var(--paper);display:grid;place-items:center;overflow:hidden;font-size:11px;font-weight:700;color:var(--indigo);padding:3px}
+.gv-logo.escuro{background:var(--indigo);color:#fff}.gv-logo img{width:100%;height:100%;object-fit:contain}
+.gv-nome{display:flex;flex-direction:column;line-height:1.2;min-width:0}.gv-nome b{font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.gv-nome small{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gv-marca[aria-pressed="true"] .gv-nome small{color:#c9d2e6}
+.gv-btn-outras{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid var(--indigo);background:#fff;color:var(--indigo);font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+.gv-btn-outras:hover,.gv-btn-outras.on{background:var(--indigo);color:#fff}
+.gv-btn-outras[hidden]{display:none}
+.gv-modal{width:min(680px,calc(100vw - 24px));max-height:82vh;border:1px solid var(--line);border-radius:var(--r-lg);padding:20px;background:#fff;color:var(--ink);box-shadow:0 24px 60px -16px rgba(10,21,43,.55)}
+.gv-modal::backdrop{background:rgba(10,21,43,.58);backdrop-filter:blur(2px)}
+.gv-modal-cab{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.gv-modal-cab h3{margin:0;font-size:18px;color:var(--indigo)}
+.gv-modal-x{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--indigo);font-size:22px;line-height:1;display:grid;place-items:center}
+.gv-modal-q{width:100%;min-height:44px;margin-bottom:12px}
+.gv-modal-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;max-height:54vh;overflow-y:auto;padding-right:4px}
+.gv-modal-item{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);text-align:left;min-width:0}
+.gv-modal-item:hover{border-color:var(--indigo);background:var(--paper)}
+.gv-modal-item[hidden]{display:none}
+@media (max-width:560px){.gv-marcas-grade{grid-template-columns:1fr 1fr;gap:8px}.gv-modal-lista{grid-template-columns:1fr}}
+
+.gv-form{display:grid;gap:var(--e3)}
+.gv-modos{margin:0}
+.gv-modos button[hidden]{display:none}
+.art-chips-h button[aria-pressed="true"]{background:var(--ai);border-color:var(--ai);color:#fff}
+.gv-campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:var(--e3)}
+.gv-campo{display:flex;flex-direction:column;gap:4px;min-width:0;font-size:13px;color:var(--muted)}
+.gv-campo select,.gv-campo .input{width:100%;min-width:0;min-height:var(--alvo,44px)}
+.gv-chk{display:flex;align-items:flex-start;gap:var(--e2);font-size:14px;color:var(--ink)}.gv-chk input{margin-top:4px;width:18px;height:18px;flex:none}
+.gv-termo{margin:0;font-size:13px;color:var(--muted)}.gv-termo code{background:var(--paper-2);padding:2px 8px;border-radius:8px;color:var(--ink);overflow-wrap:anywhere}
+.gv-buscar{justify-self:start;min-height:var(--alvo,44px);padding:0 22px}.gv-buscar[disabled]{opacity:.6;cursor:progress}
+.gv-nota{margin:0 0 var(--e3);font-size:14px;color:var(--muted)}
+.gv-atalhos{display:flex;flex-wrap:wrap;gap:var(--e2)}
+.gv-ext{min-height:40px;gap:8px}.gv-ext span{font-size:12px;color:var(--muted)}
+.gv-fontes{margin:0 0 var(--e3)}
+.gv-ordem{display:flex;align-items:center;gap:var(--e2);margin:0 0 var(--e4);font-size:14px;color:var(--muted)}
+.gv-estado{margin:var(--e4) 0}.gv-estado p{margin:6px 0 0}
+.gv-loading{display:flex;align-items:center;gap:var(--e3);margin:0;justify-content:center}
+.gv-spinner{width:18px;height:18px;border:3px solid var(--line);border-top-color:var(--shu);border-radius:50%;animation:gv-gira .8s linear infinite;flex:none}
+@keyframes gv-gira{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.gv-spinner{animation:none}}
+.gv-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:var(--e4)}
+.gv-card{display:flex;flex-direction:column;min-width:0;background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;box-shadow:var(--sombra-cartao)}
+.gv-foto{position:relative;display:grid;place-items:center;aspect-ratio:1/1;background:#fff;padding:10px;overflow:hidden}
+.gv-foto img{max-width:100%;max-height:100%;object-fit:contain}
+.gv-badge,.gv-tempo{position:absolute;top:8px;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;background:var(--indigo);color:#fff}
+.gv-badge{left:8px}.gv-tempo{right:8px;background:var(--paper-2);color:var(--ink)}.gv-tempo.urgente{background:var(--shu);color:#fff}
+.gv-corpo{display:flex;flex-direction:column;gap:6px;padding:12px 14px 14px;border-top:1px solid var(--paper-2);flex:1}
+.gv-corpo h3{margin:0;font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.gv-corpo h3 a{color:var(--ink)}.gv-corpo h3 a:hover{color:var(--ai)}
+.eq-pills{display:flex;flex-wrap:wrap;gap:6px}
+.eq-pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:700;background:var(--paper-2);color:var(--indigo)}
+.eq-pill.ok{background:var(--shu-soft);color:var(--shu)}
+.eq-pill.travel{background:var(--indigo);color:#fff}
+.gv-preco{margin:0}.gv-preco b{font-size:20px;color:var(--indigo)}.gv-preco span{margin-left:6px;font-size:13px;color:var(--muted)}
+.gv-meta{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0;font-size:12px;color:var(--muted)}.gv-tag{padding:1px 8px;border-radius:999px;background:var(--paper-2);color:var(--ink);font-weight:600}
+.gv-acoes{display:flex;flex-wrap:wrap;gap:var(--e2);margin:auto 0 0;padding-top:6px}.gv-acoes .btn{min-height:40px;padding:0 14px;font-size:14px}
+.gv-proxy{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:600;color:var(--ai)}
+.gv-aviso{padding:var(--e5);border-radius:var(--r-lg);background:var(--paper-2)}
+.gv-aviso h2{margin:0 0 var(--e3);font-size:18px}.gv-aviso ul{margin:0;padding-left:20px;font-size:14px;line-height:1.55}.gv-aviso li{margin:6px 0}
+.gv-campo-btn{justify-content:flex-end}.gv-campo-btn .gv-buscar{width:100%}
+.gv-avancado,.gv-outras-lojas{background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:12px 16px}
+.gv-avancado summary,.gv-outras-lojas summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--indigo);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:32px}
+.gv-avancado summary::after,.gv-outras-lojas summary::after{content:"▾";color:var(--muted)}
+.gv-avancado[open] summary::after,.gv-outras-lojas[open] summary::after{content:"▴"}
+@media (min-width:940px){.eq-campos-top{grid-template-columns:1.25fr 1fr 1fr auto}}
+@media (max-width:560px){
+  .gv-buscar{justify-self:stretch}
+  .gv-campos{grid-template-columns:1fr 1fr}
+  .eq-campos-top .gv-campo:first-child{grid-column:1/-1}
+  .eq-campos-top .gv-campo-btn{grid-column:1/-1}
+  .eq-campos-top .gv-campo-btn span{display:none}
+  .gv-avancado .gv-campo:first-child{grid-column:1/-1}
+  .sec-head{flex-wrap:wrap;gap:8px}
+}
+</style>

@@ -21,21 +21,26 @@ const linksExternosEmNovaAba = defineHastPlugin({
 });
 
 import { executarBuscaGarimpo } from './src/lib/garimpo-core.js';
+import { executarBuscaEquipamentos } from './src/lib/equipamentos-core.js';
 
 const apiGarimpoLocal = {
   name: 'api-garimpo-local',
   configureServer(server) {
-    server.middlewares.use('/api/garimpo', async (req, res) => {
-      try {
-        const u = new URL(req.url || '', 'http://localhost');
-        const dados = await executarBuscaGarimpo(u.searchParams);
-        res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
-        res.end(JSON.stringify(dados));
-      } catch (err) {
-        res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8' });
-        res.end(JSON.stringify({ erro: err?.message || 'Erro local', itens: [], total: 0 }));
-      }
-    });
+    const registrar = (rota, fn) => {
+      server.middlewares.use(rota, async (req, res) => {
+        try {
+          const u = new URL(req.url || '', 'http://localhost');
+          const dados = await fn(u.searchParams);
+          res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
+          res.end(JSON.stringify(dados));
+        } catch (err) {
+          res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8' });
+          res.end(JSON.stringify({ erro: err?.message || 'Erro local', itens: [], total: 0 }));
+        }
+      });
+    };
+    registrar('/api/garimpo', executarBuscaGarimpo);
+    registrar('/api/equipamentos', executarBuscaEquipamentos);
   },
 };
 

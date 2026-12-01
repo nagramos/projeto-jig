@@ -1,17 +1,27 @@
 // Worker do Jigpedia no Cloudflare:
-// - /api/garimpo: busca anúncios e fotos ao vivo nos marketplaces japoneses para a página pública /jigs-a-venda/
+// - /api/garimpo: busca anúncios de metal jigs para /jigs-a-venda/
+// - /api/equipamentos: busca anúncios de molinetes, carretilhas e caniços para /app/equipamentos/
 //   (resultado guardado no cache do Cloudflare por 10 minutos por busca, para não consultar os sites japoneses a cada visita)
 // - demais rotas: servidas diretamente pelos arquivos estáticos gerados pelo Astro em ./dist (via env.ASSETS)
 import { executarBuscaGarimpo } from './lib/garimpo-core.js';
+import { executarBuscaEquipamentos } from './lib/equipamentos-core.js';
 
 const TTL_CACHE = 600; // segundos
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8', 'X-Robots-Tag': 'noindex' };
 
+const ROTAS_API = {
+  '/api/garimpo': executarBuscaGarimpo,
+  '/api/garimpo/': executarBuscaGarimpo,
+  '/api/equipamentos': executarBuscaEquipamentos,
+  '/api/equipamentos/': executarBuscaEquipamentos,
+};
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    const handlerApi = ROTAS_API[url.pathname];
 
-    if (url.pathname === '/api/garimpo' || url.pathname === '/api/garimpo/') {
+    if (handlerApi) {
       if (request.method === 'OPTIONS') {
         return new Response(null, { status: 204, headers: { 'Access-Control-Allow-Methods': 'GET, OPTIONS' } });
       }
@@ -23,13 +33,14 @@ export default {
         return new Response(JSON.stringify({ erro: 'Busca longa demais', itens: [], total: 0 }), { status: 400, headers: JSON_HEADERS });
       }
       // a mesma busca (parâmetros na mesma ordem) usa o mesmo resultado em cache
+      const baseRota = url.pathname.replace(/\/$/, '');
       const params = [...url.searchParams.entries()].filter(([, v]) => v !== '').sort(([a], [b]) => a.localeCompare(b));
-      const chave = new Request(`${url.origin}/api/garimpo?${new URLSearchParams(params).toString()}`, { method: 'GET' });
+      const chave = new Request(`${url.origin}${baseRota}?${new URLSearchParams(params).toString()}`, { method: 'GET' });
       const cache = caches.default;
       const guardado = await cache.match(chave);
       if (guardado) return guardado;
       try {
-        const dados = await executarBuscaGarimpo(url.searchParams);
+        const dados = await handlerApi(url.searchParams);
         const resposta = new Response(JSON.stringify(dados), {
           status: 200,
           headers: { ...JSON_HEADERS, 'Cache-Control': `public, max-age=${TTL_CACHE}` },

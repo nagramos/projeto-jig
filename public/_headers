@@ -24,3 +24,6 @@
 
 /api/*
   X-Robots-Tag: noindex
+
+/app/equipamentos/*
+  X-Robots-Tag: noindex

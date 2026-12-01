@@ -7,6 +7,7 @@ const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
 const textosJs = { um: t('{n} marca', { n: '#' }), varios: t('{n} marcas', { n: '#' }) };
 const grupos = Object.entries(Object.groupBy(fabricantes, f => f.name[0].toUpperCase()));
+const letras = new Set(grupos.map(([l]) => l));
 ---
 <Base title={t('Marcas')} ativo="fabricantes" lang={lang} alternates={{ pt: '/fabricantes/', en: '/en/fabricantes/' }} description={t('{n} marcas e {j} jigs, em ordem alfabética.', { n: fabricantes.length, j: jigs.length })}>
   <div class="page-head" slot="head">
@@ -15,15 +16,29 @@ const grupos = Object.entries(Object.groupBy(fabricantes, f => f.name[0].toUpper
     <p>{t('{n} marcas e {j} jigs, em ordem alfabética.', { n: fabricantes.length, j: jigs.length })}</p>
   </div>
   <main class="wrap">
-    <form class="filtros" id="filtros" onsubmit="return false" style="padding-top:24px">
-      <select name="pais" aria-label={t('País da marca')}>
-        <option value="">{t('Todos os países')}</option>
-        {paises.map(p => <option value={p.code}>{nomePais(p.code, lang)} ({p.marcas})</option>)}
-      </select>
+    <form class="filtros filtros-marcas" id="filtros" onsubmit="return false" style="margin-top:24px">
+      <div class="f-campo">
+        <label for="fab-q">{t('Buscar')}</label>
+        <input id="fab-q" class="input" name="q" type="search" placeholder={t('Buscar marca…')} autocomplete="off">
+      </div>
+      <div class="f-campo">
+        <label for="fab-pais">{t('País')}</label>
+        <select id="fab-pais" name="pais" aria-label={t('País da marca')}>
+          <option value="">{t('Todos os países')}</option>
+          {paises.map(p => <option value={p.code}>{nomePais(p.code, lang)} ({p.marcas})</option>)}
+        </select>
+      </div>
       <span class="contagem" id="contagem">{t('{n} marcas', { n: fabricantes.length })}</span>
     </form>
+
+    <nav class="fab-az" aria-label="A–Z">
+      {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => letras.has(l)
+        ? <a href={`#letra-${l}`}>{l}</a>
+        : <span aria-hidden="true">{l}</span>)}
+    </nav>
+
     {grupos.map(([letra, lista]) => (
-      <section class="letra-grupo" style="padding:28px 0 6px">
+      <section class="letra-grupo" id={`letra-${letra}`} style="padding:24px 0 6px">
         <div class="sec-head" style="margin-bottom:16px"><h2>{letra}</h2></div>
         <div class="fab-grid">{lista.map(f => <BrandTile fab={f} lang={lang} />)}</div>
       </section>
@@ -36,16 +51,26 @@ const grupos = Object.entries(Object.groupBy(fabricantes, f => f.name[0].toUpper
 <script>
   const T = JSON.parse(document.getElementById('i18n-fabs').textContent);
   const sel = document.querySelector('select[name=pais]');
+  const inp = document.querySelector('input[name=q]');
   const marcas = [...document.querySelectorAll('.fab-grid .brand')];
+  const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const p0 = new URLSearchParams(location.search).get('pais'); if (p0) sel.value = p0;
   function aplicar() {
+    const q = norm(inp.value.trim());
     let n = 0;
-    for (const m of marcas) { const ok = !sel.value || m.dataset.pais === sel.value; m.hidden = !ok; if (ok) n++; }
+    for (const m of marcas) {
+      const nome = norm(m.querySelector('.cap span')?.textContent || m.textContent);
+      const ok = (!sel.value || m.dataset.pais === sel.value) && (!q || nome.includes(q));
+      m.hidden = !ok;
+      if (ok) n++;
+    }
     document.querySelectorAll('.letra-grupo').forEach(g => { g.hidden = ![...g.querySelectorAll('.brand')].some(m => !m.hidden); });
     document.getElementById('contagem').textContent = (n === 1 ? T.um : T.varios).replace('#', String(n));
     const u = new URL(location.href); sel.value ? u.searchParams.set('pais', sel.value) : u.searchParams.delete('pais'); history.replaceState(null, '', u);
   }
-  sel.addEventListener('input', aplicar); aplicar();
+  sel.addEventListener('input', aplicar);
+  inp.addEventListener('input', aplicar);
+  aplicar();
 </script>
 <style>
   .brand[hidden], .letra-grupo[hidden] { display: none }

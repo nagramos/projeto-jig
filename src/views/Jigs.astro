@@ -1,9 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
-import { jigs, jigsVerticais, fabricantes, FAIXAS, paises, nomePais, urlJig, pesos, faixaPesos, faixasDoJig, fabricante, totalJigsMarca } from '../lib/dados.js';
+import { jigs, jigsVerticais, fabricantes, FAIXAS, paises, nomePais, urlJig, fabricante, totalJigsMarca } from '../lib/dados.js';
+import { termosCor } from '../lib/cores.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
-import { norm, camposBusca } from '../lib/busca.js';
 const { lang = 'pt', soVertical = false } = Astro.props; // soVertical: página /jigs/pesca-vertical/ (só os jigs marcados pelo fabricante como pesca vertical)
 const t = tr(lang);
 const base = soVertical ? jigsVerticais : jigs;
@@ -13,6 +13,7 @@ const marcasOpc = soVertical
 const paisesOpc = soVertical
   ? Object.entries(Object.groupBy(base, j => fabricante(j.manufacturer)?.country || '')).filter(([c]) => c).map(([code, l]) => ({ code, jigs: l.length })).sort((a, b) => b.jigs - a.jigs)
   : paises;
+const coresOpc = termosCor.filter(x => x.fotos.length).sort((a, b) => b.nJigs - a.nJigs);
 const titulo = soVertical ? t('Jigs para pesca vertical (slow jig)') : t('Catálogo de jigs');
 const descricao = soVertical
   ? t('{j} jigs de {m} marcas que o próprio fabricante indica para pesca vertical (slow jig). Filtre por marca, peso ou nome.', { j: base.length.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR'), m: marcasOpc.length })
@@ -26,19 +27,27 @@ const jsonLd = soVertical ? [
   { '@context': 'https://schema.org', '@type': 'CollectionPage', name: titulo, description: descricao, url: SITE + rota(lang, '/jigs/pesca-vertical/'),
     mainEntity: { '@type': 'ItemList', numberOfItems: base.length, itemListElement: base.slice(0, 60).map((j, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + urlJig(j, lang), name: `${fabricante(j.manufacturer)?.name || ''} ${j.name}`.trim() })) } },
 ] : [];
-const PASSO = 60; // jigs por vez: a página abre leve e o "Carregar mais" mostra o resto
-const textosJs = { um: t('{n} jig', { n: '#' }), varios: t('{n} jigs', { n: '#' }), mais: t('Carregar mais'), restam: t('restam {n}', { n: '#' }), cor: t('cor'), cores: t('cores'), fora: t('Fora de linha'), passo: PASSO };
-// Dados compactos de todos os jigs (para filtrar e mostrar mais sem pôr 1.600 cartões na página)
-const itens = base.map(j => {
-  const fab = fabricante(j.manufacturer);
-  return {
-    d: j.id, u: urlJig(j, lang), n: j.name, m: fab?.name || '', f: j.manufacturer, g: [j.manufacturer, fab?.parent].filter(Boolean).join(' '), p: fab?.country || '',
-    x: faixasDoJig(j).join(' '), ...camposBusca(j, fab), e: pesos(j).filter(Number.isInteger).map(w => `${w}-g`).join(' '),
-    i: j.images?.main || '', w: faixaPesos(pesos(j), lang), c: j.colors?.length || 0, o: j.discontinued ? 1 : 0,
-  };
-});
+const PASSO = 50; // múltiplo de 5 no desktop e 2 no celular
+const textosJs = {
+  um: t('{n} jig', { n: '#' }),
+  varios: t('{n} jigs', { n: '#' }),
+  mais: t('Carregar mais'),
+  restam: t('restam {n}', { n: '#' }),
+  cor: t('cor'),
+  cores: t('cores'),
+  fora: t('Fora de linha'),
+  passo: PASSO,
+  totalInicial: base.length,
+  soVertical,
+  indiceUrl: rota(lang, '/jigs/indice.json'),
+  vendaBase: rota(lang, '/jigs-a-venda/'),
+  abrirMarca: t('Abrir página completa'),
+  famSub: t('Famílias, história e linha completa'),
+  aVendaJp: t('Ver à venda no Japão'),
+  modelos: t('modelos'),
+};
 ---
-<Base title={titulo} ativo="jigs" lang={lang} alternates={alternates} description={descricao} jsonLd={jsonLd} noindex={soVertical && base.length === 0}>
+<Base title={titulo} ativo={soVertical ? 'vertical' : 'jigs'} lang={lang} alternates={alternates} description={descricao} jsonLd={jsonLd} noindex={soVertical && base.length === 0}>
   <div class="page-head" slot="head">
     <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {soVertical ? <><a href={rota(lang, '/jigs/')}>Jigs</a> › {t('Pesca vertical')}</> : 'Jigs'}</div>
     <h1>{titulo}</h1>
@@ -46,27 +55,81 @@ const itens = base.map(j => {
   </div>
 
   <main class="wrap">
-    <section style="padding-top:28px">
-      <form class="filtros" id="filtros" onsubmit="return false">
-        <select name="fabricante" aria-label={t('Marca')}>
-          <option value="">{t('Todas as marcas')}</option>
-          {marcasOpc.map(f => <option value={f.id}>{f.name} ({f.total})</option>)}
-        </select>
-        <select name="pais" aria-label={t('País da marca')}>
-          <option value="">{t('Todos os países')}</option>
-          {paisesOpc.map(p => <option value={p.code}>{nomePais(p.code, lang)} ({p.jigs})</option>)}
-        </select>
-        <select name="peso" aria-label={t('Faixa de peso')}>
-          <option value="">{t('Todos os pesos')}</option>
-          {FAIXAS.map(f => <option value={f.id}>{t(f.label)}</option>)}
-        </select>
-        <input class="input" name="q" type="search" placeholder={t('Digite marca ou modelo')} aria-label={t('Buscar jig ou fabricante')}>
-        <span class="contagem" id="contagem">{t('{n} jigs', { n: base.length })}</span>
+    <section style="padding-top:24px">
+      <form class="filtros filtros-v2" id="filtros" onsubmit="return false">
+        <div class="filtros-topo">
+          <div class="f-busca-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+            <input class="input" name="q" type="search" placeholder={t('Digite marca ou modelo')} aria-label={t('Buscar jig ou fabricante')}>
+          </div>
+          <button type="button" class="btn-filtros-mob" id="abrir-filtros" aria-expanded="false" aria-controls="filtros-grade">
+            {t('Filtros')} <span id="filtros-badge" hidden></span> ▾
+          </button>
+        </div>
+        <div class="filtros-grade" id="filtros-grade">
+          <div class="f-campo">
+            <label for="f-fab">{t('Marca')}</label>
+            <select id="f-fab" name="fabricante">
+              <option value="">{t('Todas as marcas')}</option>
+              {marcasOpc.map(f => <option value={f.id}>{f.name} ({f.total})</option>)}
+            </select>
+          </div>
+          <div class="f-campo">
+            <label for="f-pais">{t('País')}</label>
+            <select id="f-pais" name="pais">
+              <option value="">{t('Todos os países')}</option>
+              {paisesOpc.map(p => <option value={p.code}>{nomePais(p.code, lang)} ({p.jigs})</option>)}
+            </select>
+          </div>
+          <div class="f-campo">
+            <label for="f-peso">{t('Peso')}</label>
+            <select id="f-peso" name="peso">
+              <option value="">{t('Todos os pesos')}</option>
+              {FAIXAS.map(f => <option value={f.id}>{t(f.label)}</option>)}
+            </select>
+          </div>
+          <div class="f-campo">
+            <label for="f-cor">{t('Cor')}</label>
+            <select id="f-cor" name="cor">
+              <option value="">{t('Todas as cores')}</option>
+              {coresOpc.map(c => <option value={c.slug}>{c.nome} ({c.ja})</option>)}
+            </select>
+          </div>
+          {!soVertical && (
+            <div class="f-campo">
+              <label for="f-tipo">{t('Tipo')}</label>
+              <select id="f-tipo" name="tipo">
+                <option value="">{t('Todas as modalidades')}</option>
+                <option value="vertical">{t('Pesca vertical')}</option>
+                <option value="tg">{t('Tungstênio (TG)')}</option>
+                <option value="video">{t('Com vídeo')}</option>
+                <option value="jp">{t('Com anúncios no Japão')}</option>
+              </select>
+            </div>
+          )}
+          <div class="f-campo">
+            <label for="f-ordem">{t('Ordenar')}</label>
+            <select id="f-ordem" name="ordem">
+              <option value="az">{t('Ordenar: A–Z')}</option>
+              <option value="cores">{t('Ordenar: Mais cores')}</option>
+              <option value="recentes">{t('Ordenar: Mais recentes')}</option>
+              <option value="leve">{t('Ordenar: Mais leves')}</option>
+            </select>
+          </div>
+        </div>
+        <div class="filtros-rodape">
+          <span class="contagem" id="contagem">{t('{n} jigs', { n: base.length })}</span>
+          <button type="button" class="btn-limpar-filtros" id="limpar-filtros" hidden>{t('Limpar filtros')}</button>
+        </div>
       </form>
+
+      <!-- Destaque da Marca: aparece automaticamente quando o visitante seleciona uma marca no filtro -->
+      <div class="marca-banner" id="marca-banner" hidden></div>
+
       <div class="grid-jigs" id="lista">
         {base.slice(0, PASSO).map((j, i) => <JigCard jig={j} lang={lang} prioridade={i < 8} />)}
       </div>
-      <div class="mais-box"><button type="button" class="vmais" id="mais" hidden></button></div>
+      <div class="mais-box"><button type="button" class="vmais" id="mais" hidden={base.length <= PASSO}>{t('Carregar mais')} ({t('restam {n}', { n: Math.max(0, base.length - PASSO) })})</button></div>
       <div class="vazio-box" id="nada" hidden>{t('Nenhum jig encontrado com esses filtros.')}</div>
     </section>
     {soVertical && (
@@ -81,31 +144,71 @@ const itens = base.map(j => {
 </Base>
 
 <script type="application/json" id="i18n-jigs" set:html={JSON.stringify(textosJs)}></script>
-<script type="application/json" id="palavras-marcas" set:html={JSON.stringify(Object.fromEntries(fabricantes.map(f => [f.id, norm([f.name, f.nameJa].filter(Boolean).join(' '))])))}></script>
-<script type="application/json" id="dados-jigs" set:html={JSON.stringify(itens)}></script>
 <script>
   import { norm, pontua } from '../lib/busca.js';
   const T = JSON.parse(document.getElementById('i18n-jigs').textContent);
-  const MARCAS = JSON.parse(document.getElementById('palavras-marcas').textContent);
-  const TODOS = JSON.parse(document.getElementById('dados-jigs').textContent);
   const form = document.getElementById('filtros');
   const lista = document.getElementById('lista');
   const contagem = document.getElementById('contagem');
   const nada = document.getElementById('nada');
   const mais = document.getElementById('mais');
+  const limpar = document.getElementById('limpar-filtros');
+  const btnMob = document.getElementById('abrir-filtros');
+  const gradeMob = document.getElementById('filtros-grade');
+  const badgeMob = document.getElementById('filtros-badge');
+  const banner = document.getElementById('marca-banner');
+
+  const CHAVES = ['fabricante', 'pais', 'peso', 'cor', 'tipo', 'ordem', 'q'];
   const params = new URLSearchParams(location.search);
-  // peso exato (ex.: ?peso=30-g) não é uma faixa da lista: entra como uma opção a mais, já selecionada
   const pesoUrl = params.get('peso');
-  if (pesoUrl && /^\d+-g$/.test(pesoUrl) && ![...form.elements.peso.options].some(o => o.value === pesoUrl)) form.elements.peso.add(new Option(pesoUrl.replace('-g', ' g'), pesoUrl));
-  for (const k of ['fabricante', 'pais', 'peso', 'q']) if (params.get(k)) form.elements[k].value = params.get(k);
+  if (pesoUrl && /^\d+-g$/.test(pesoUrl) && ![...form.elements.peso.options].some(o => o.value === pesoUrl)) {
+    form.elements.peso.add(new Option(pesoUrl.replace('-g', ' g'), pesoUrl));
+  }
+  for (const k of CHAVES) if (params.get(k) && form.elements[k]) form.elements[k].value = params.get(k);
+
+  btnMob?.addEventListener('click', () => {
+    const aberto = gradeMob.classList.toggle('aberto');
+    btnMob.setAttribute('aria-expanded', String(aberto));
+  });
 
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  // mesmo cartão do componente JigCard
   const cartao = j => `<a class="card" href="${esc(j.u)}">${j.i
     ? `<div class="img"><img src="${esc(j.i)}" alt="${esc(j.m ? j.m + ' ' + j.n : j.n)}" loading="lazy" decoding="async">${window.jigFav.html('jig:' + j.d, true)}</div>`
     : `<div class="img vazio">${window.jigFav.html('jig:' + j.d, true)}</div>`}<div class="body"><div class="mk">${esc(j.m)}</div><h3><span class="nm">${esc(j.n)}</span>${j.o ? `<span class="fora">${esc(T.fora)}</span>` : ''}</h3><div class="w"><span class="p">${esc(j.w)}</span>${j.c > 0 ? `<span class="c"><i aria-hidden="true"></i>${j.c} ${j.c === 1 ? T.cor : T.cores}</span>` : ''}</div></div></a>`;
 
-  let filtrados = TODOS, mostrados = 0, primeiro = true;
+  let MARCAS = null, FABS = null, TODOS = null, promessa = null;
+  let filtrados = [], mostrados = lista.children.length;
+
+  async function carregarIndice() {
+    if (TODOS) return;
+    if (!promessa) {
+      promessa = fetch(T.indiceUrl).then(r => r.json()).then(d => {
+        MARCAS = d.marcas || {};
+        FABS = d.fabsInfo || {};
+        TODOS = T.soVertical ? (d.itens || []).filter(x => x.v) : (d.itens || []);
+        filtrados = TODOS;
+      });
+    }
+    await promessa;
+  }
+
+  function pintarBannerMarca(fabId) {
+    const f = fabId && FABS?.[fabId];
+    if (!f) { banner.hidden = true; banner.innerHTML = ''; return; }
+    banner.innerHTML = `
+      <a class="mb-logo${f.dk ? ' dark' : ''}" href="${esc(f.u)}">${f.l ? `<img src="${esc(f.l)}" alt="${esc(f.n)}">` : `<b>${esc(f.n)}</b>`}</a>
+      <div class="mb-info">
+        <b>${esc(f.n)}${f.ja ? ` <span class="jp">${esc(f.ja)}</span>` : ''}</b>
+        <span>${[f.pn, `${f.t} ${T.modelos}`, T.famSub].filter(Boolean).join(' · ')}</span>
+      </div>
+      <div class="mb-acoes">
+        <a class="btn indigo" href="${esc(f.u)}">${esc(T.abrirMarca)} →</a>
+        ${f.p === 'JP' ? `<a class="btn-venda-discreto" href="${esc(T.vendaBase)}?fab=${encodeURIComponent(fabId)}&q=1"><span class="ico-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>${esc(T.aVendaJp)}</a>` : ''}
+      </div>
+    `;
+    banner.hidden = false;
+  }
+
   function pintar(reiniciar) {
     if (reiniciar) { lista.innerHTML = ''; mostrados = 0; }
     const fim = Math.min(mostrados + T.passo, filtrados.length);
@@ -115,32 +218,80 @@ const itens = base.map(j => {
     mais.hidden = resta <= 0;
     mais.textContent = `${T.mais} (${T.restam.replace('#', String(resta))})`;
   }
-  function aplicar() {
+
+  function contarAtivos() {
+    let n = 0;
+    for (const k of ['fabricante', 'pais', 'peso', 'cor', 'tipo']) {
+      const el = form.elements[k];
+      if (!el) continue;
+      const on = !!el.value;
+      el.classList.toggle('ativo', on);
+      if (on) n++;
+    }
+    if (badgeMob) { badgeMob.hidden = !n; badgeMob.textContent = `(${n})`; }
+    const temAlgum = n > 0 || !!form.elements.q.value.trim() || (form.elements.ordem?.value && form.elements.ordem.value !== 'az');
+    if (limpar) limpar.hidden = !temAlgum;
+    return temAlgum;
+  }
+
+  async function aplicar() {
+    contarAtivos();
+    await carregarIndice();
     const fab = form.elements.fabricante.value;
     const pais = form.elements.pais.value;
     const peso = form.elements.peso.value;
+    const cor = form.elements.cor?.value || '';
+    const tipo = form.elements.tipo?.value || '';
+    const ordem = form.elements.ordem?.value || 'az';
     const palavras = norm(form.elements.q.value).split(' ').filter(Boolean);
-    filtrados = TODOS.filter(c => (!fab || c.g.split(' ').includes(fab)) && (!pais || c.p === pais) && (!peso || c.x.split(' ').includes(peso) || c.e.split(' ').includes(peso)));
+
+    pintarBannerMarca(fab);
+
+    filtrados = TODOS.filter(c =>
+      (!fab || c.g.split(' ').includes(fab)) &&
+      (!pais || c.p === pais) &&
+      (!peso || c.x.split(' ').includes(peso) || c.e.split(' ').includes(peso)) &&
+      (!cor || (c.cr && c.cr.split(' ').includes(cor))) &&
+      (!tipo || (tipo === 'vertical' ? c.v : tipo === 'tg' ? c.tg : tipo === 'video' ? c.vd : tipo === 'jp' ? c.p === 'JP' : true))
+    );
+
     if (palavras.length) {
-      // todas as palavras da busca, em qualquer campo e ordem; marca + modelo exatos primeiro, depois as variantes
       const pontos = new Map();
       filtrados = filtrados.filter(c => { const s = pontua(palavras, c, MARCAS[c.f] || ''); if (s === null) return false; pontos.set(c, s); return true; });
       filtrados = filtrados.map((c, i) => [c, i]).sort((a, b) => pontos.get(b[0]) - pontos.get(a[0]) || a[1] - b[1]).map(x => x[0]);
+    } else if (ordem === 'cores') {
+      filtrados = [...filtrados].sort((a, b) => b.c - a.c || a.n.localeCompare(b.n));
+    } else if (ordem === 'recentes') {
+      filtrados = [...filtrados].sort((a, b) => b.dt - a.dt || a.n.localeCompare(b.n));
+    } else if (ordem === 'leve') {
+      filtrados = [...filtrados].sort((a, b) => a.wm - b.wm || a.n.localeCompare(b.n));
     }
+
     const n = filtrados.length;
     contagem.textContent = (n === 1 ? T.um : T.varios).replace('#', String(n));
     nada.hidden = n > 0;
-    // primeira passada sem filtro: os primeiros cartões já vieram no HTML
-    if (primeiro && n === TODOS.length) { mostrados = lista.children.length; const resta = n - mostrados; mais.hidden = resta <= 0; mais.textContent = `${T.mais} (${T.restam.replace('#', String(resta))})`; }
-    else pintar(true);
-    primeiro = false;
+    pintar(true);
+
     const u = new URL(location.href);
-    for (const k of ['fabricante', 'pais', 'peso', 'q']) form.elements[k].value ? u.searchParams.set(k, form.elements[k].value.trim()) : u.searchParams.delete(k);
+    for (const k of CHAVES) {
+      const val = form.elements[k]?.value?.trim();
+      if (val && !(k === 'ordem' && val === 'az')) u.searchParams.set(k, val);
+      else u.searchParams.delete(k);
+    }
     history.replaceState(null, '', u);
   }
+
   form.addEventListener('input', aplicar);
-  mais.addEventListener('click', () => pintar(false));
-  aplicar();
+  limpar?.addEventListener('click', () => {
+    for (const k of CHAVES) if (form.elements[k]) form.elements[k].value = k === 'ordem' ? 'az' : '';
+    aplicar();
+  });
+  mais.addEventListener('click', async () => {
+    await carregarIndice();
+    pintar(false);
+  });
+
+  if (contarAtivos()) aplicar();
 </script>
 
 <style>

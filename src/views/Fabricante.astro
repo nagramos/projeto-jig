@@ -96,6 +96,12 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
       </div>
     </div>
     <div class="maker-links">
+      {fab.country === 'JP' && (
+        <a class="mlink mlink-venda" href={`${rota(lang, '/jigs-a-venda/')}?fab=${encodeURIComponent(fab.id)}&q=1`} title={t('Ver {m} à venda no Japão', { m: fab.name })}>
+          <i><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></i>
+          {t('À venda')}
+        </a>
+      )}
       {links.map(l => <a class="mlink" href={l.url} target="_blank" rel="noopener" set:html={`<i>${l.icone}</i>${l.nome}`} />)}
       <Compartilhar so="compartilhar" variante="mlink" lang={lang} />
     </div>
@@ -169,6 +175,14 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
           {lista.map(s => <button type="button" class="chip" data-s={s.nome}>{s.nome} <span>{s.quantidade}</span></button>)}
         </div>
       )}
+      {lista.length === 0 && jigsFab.length >= 6 && (
+        <div class="chips" id="peso-grupos" style="margin-bottom:16px">
+          <button type="button" class="chip on" data-g="">{t('Todas as faixas')} <span>{jigsFab.length}</span></button>
+          <button type="button" class="chip" data-g="leve">{t('Leve (até 20 g)')}</button>
+          <button type="button" class="chip" data-g="medio">{t('Médio (21–60 g)')}</button>
+          <button type="button" class="chip" data-g="pesado">{t('Pesado (+60 g)')}</button>
+        </div>
+      )}
       <div class="filtros">
         <select id="peso" aria-label={t('Faixa de peso')}>
           <option value="">{t('Todos os pesos')}</option>
@@ -177,7 +191,11 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
         <button type="button" class="limpar-cat" id="limpar-cat" hidden>{t('Mostrar todos os modelos')}</button>
       </div>
       <div class="grid-jigs" id="lista">
-        {jigsGrade.map((j, i) => <div class="item" data-serie={j.series || ''} data-outros={nomesFam.has(j.series) ? '0' : '1'}><JigCard jig={j} comFabricante={!!fab.jigsGrupo} etiqueta lang={lang} prioridade={i < 8} /></div>)}
+        {jigsGrade.map((j, i) => {
+          const ps = pesos(j);
+          const gr = [ps.some(w => w <= 20) ? 'leve' : '', ps.some(w => w > 20 && w <= 60) ? 'medio' : '', ps.some(w => w > 60) ? 'pesado' : ''].filter(Boolean).join(' ');
+          return <div class="item" data-serie={j.series || ''} data-outros={nomesFam.has(j.series) ? '0' : '1'} data-grupo={gr}><JigCard jig={j} comFabricante={!!fab.jigsGrupo} etiqueta lang={lang} prioridade={i < 8} /></div>;
+        })}
       </div>
     </section>
 
@@ -242,11 +260,14 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
   const peso = document.getElementById('peso');
   const contagem = document.getElementById('contagem');
   const botoes = [...document.querySelectorAll('#series button')];
+  const gBotoes = [...document.querySelectorAll('#peso-grupos button')];
   let serie = new URLSearchParams(location.search).get('serie') || '';
+  let grupo = '';
   function aplicar() {
     botoes.forEach(b => b.classList.toggle('on', b.dataset.s === serie));
+    gBotoes.forEach(b => b.classList.toggle('on', b.dataset.g === grupo));
     document.querySelectorAll('.fam').forEach(a => a.classList.toggle('on', a.dataset.s === serie));
-    const lc = document.getElementById('limpar-cat'); if (lc) lc.hidden = !serie;
+    const lc = document.getElementById('limpar-cat'); if (lc) lc.hidden = !serie && !grupo;
     const painel = document.getElementById('fam-painel');
     if (painel) {
       const art = serie && document.querySelector(`article[data-fam="${CSS.escape(serie)}"]`);
@@ -260,7 +281,9 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
     let n = 0;
     for (const it of itens) {
       const card = it.firstElementChild;
-      const ok = (!serie || (serie === '__outros' ? it.dataset.outros === '1' : it.dataset.serie === serie)) && (!peso.value || card.dataset.faixas.split(' ').includes(peso.value));
+      const ok = (!serie || (serie === '__outros' ? it.dataset.outros === '1' : it.dataset.serie === serie))
+        && (!grupo || (it.dataset.grupo && it.dataset.grupo.split(' ').includes(grupo)))
+        && (!peso.value || card.dataset.faixas.split(' ').includes(peso.value));
       it.hidden = !ok;
       if (ok) n++;
     }
@@ -268,6 +291,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
     contagem.textContent = (nomeFam ? nomeFam + ' · ' : '') + (n === 1 ? T.um : T.varios).replace('#', String(n));
   }
   botoes.forEach(b => b.addEventListener('click', () => { serie = b.dataset.s; aplicar(); }));
+  gBotoes.forEach(b => b.addEventListener('click', () => { grupo = b.dataset.g; aplicar(); }));
   document.querySelectorAll('.fam').forEach(a => a.addEventListener('click', e => { e.preventDefault(); serie = a.dataset.s; aplicar(); }));
   document.getElementById('fp-x')?.addEventListener('click', () => { serie = ''; aplicar(); });
   document.getElementById('fp-mais')?.addEventListener('click', e => {
@@ -276,7 +300,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
     document.getElementById('fam-painel').classList.toggle('aberto', abre);
   });
   peso.addEventListener('change', aplicar);
-  document.getElementById('limpar-cat')?.addEventListener('click', () => { serie = ''; aplicar(); });
+  document.getElementById('limpar-cat')?.addEventListener('click', () => { serie = ''; grupo = ''; aplicar(); });
   aplicar();
 </script>
 

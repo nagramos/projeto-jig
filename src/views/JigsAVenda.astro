@@ -14,12 +14,19 @@ const extrairPesos = j => {
     .filter(w => w != null && Number.isFinite(Number(w))).map(Number);
   return [...new Set(todos)].sort((a, b) => a - b);
 };
-// só fabricantes japoneses, do maior para o menor número de jigs no Jigpedia
+// Ordem curada das principais marcas japonesas (decisão do dono), seguida pelas demais por quantidade de modelos
+const ORDEM_JP = [
+  'major-craft', 'zeake', 'jackall', 'daiwa', 'shimano', 'seafloor-control',
+  'palms', 'xesta', 'duo', 'megabass', 'blueblue', 'issei', 'jackson',
+  'uroco', 'beat', 'hayabusa', 'shout', 'deepliner', 'cb-one', 'maria',
+];
+const posJp = id => { const i = ORDEM_JP.indexOf(id); return i === -1 ? 999 : i; };
 const marcasJp = fabricantes.filter(f => f.country === 'JP').map(f => ({
   id: f.id, name: f.name, nameJa: f.nameJa || '', logo: f.logo || '', logoBg: f.logoBg || 'light', count: totalJigsMarca(f),
   models: (f.jigsGrupo || f.jigs || []).map(j => ({ slug: j.slug, name: j.name, nameJa: j.nameJa || '', weights: extrairPesos(j) })),
-})).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'en'));
-const top20 = marcasJp.slice(0, 20);
+})).sort((a, b) => posJp(a.id) - posJp(b.id) || b.count - a.count || a.name.localeCompare(b.name, 'en'));
+const topMarcas = marcasJp.slice(0, 14);
+const demaisMarcas = marcasJp.slice(14);
 
 const titulo = L('Jigs à venda no Japão', 'Metal jigs for sale in Japan');
 const descricao = L(
@@ -59,21 +66,40 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
 
   <main class="wrap gv">
     <section aria-labelledby="gv-t1">
-      <div class="sec-head"><div><span class="kicker">{L('Passo 1', 'Step 1')}</span><h2 id="gv-t1">{L('Escolha o fabricante', 'Pick the maker')}</h2></div></div>
-      <div class="gv-marcas" id="gv-marcas" role="group" aria-label={L('Fabricantes japoneses', 'Japanese makers')}>
+      <div class="sec-head">
+        <div><span class="kicker">{L('Passo 1', 'Step 1')}</span><h2 id="gv-t1">{L('Escolha o fabricante', 'Pick the maker')}</h2></div>
+        <button type="button" class="gv-btn-outras" id="gv-abrir-modal">
+          <span id="gv-outra-label">{L(`Outras ${demaisMarcas.length} marcas JP`, `${demaisMarcas.length} more JP brands`)}</span> ▾
+        </button>
+      </div>
+      <div class="gv-marcas-grade" id="gv-marcas" role="group" aria-label={L('Principais fabricantes japoneses', 'Top Japanese makers')}>
         <button type="button" class="gv-marca" data-fab="" aria-pressed="false"><span class="gv-logo gv-todas">JP</span><span class="gv-nome"><b>{L('Todas', 'All')}</b><small>メタルジグ</small></span></button>
-        {top20.map((f, i) => (
+        {topMarcas.map((f, i) => (
           <button type="button" class="gv-marca" data-fab={f.id} aria-pressed={i === 0 ? 'true' : 'false'}>
             <span class:list={['gv-logo', { escuro: f.logoBg === 'dark' }]}>{f.logo ? <img src={f.logo} alt="" loading="lazy" width="40" height="40" /> : <b>{f.name.slice(0, 3)}</b>}</span>
             <span class="gv-nome"><b>{f.name}</b><small>{f.nameJa || '—'} · {f.count}</small></span>
           </button>
         ))}
       </div>
-      <p class="gv-outras"><label for="gv-sel-fab">{L('Outro fabricante japonês', 'Another Japanese maker')}</label>
-        <select id="gv-sel-fab">
-          <option value="">{L('Todas as marcas (メタルジグ)', 'All brands (メタルジグ)')}</option>
-          {marcasJp.map(f => <option value={f.id}>{f.name}{f.nameJa ? ` (${f.nameJa})` : ''} · {f.count}</option>)}
-        </select></p>
+      <dialog class="gv-modal" id="gv-modal" aria-labelledby="gv-modal-t">
+        <div class="gv-modal-cab">
+          <h3 id="gv-modal-t">{L('Todos os fabricantes japoneses', 'All Japanese makers')} ({marcasJp.length})</h3>
+          <button type="button" class="gv-modal-x" id="gv-fechar-modal" aria-label={L('Fechar', 'Close')}>×</button>
+        </div>
+        <input type="search" class="input gv-modal-q" id="gv-modal-q" placeholder={L('Buscar marca em português ou japonês…', 'Search brand in English or Japanese…')} autocomplete="off">
+        <div class="gv-modal-lista" id="gv-modal-lista">
+          {marcasJp.map(f => (
+            <button type="button" class="gv-modal-item" data-fab={f.id} data-busca={`${f.name} ${f.nameJa}`.toLowerCase()}>
+              <span class:list={['gv-logo', { escuro: f.logoBg === 'dark' }]}>{f.logo ? <img src={f.logo} alt="" loading="lazy" width="36" height="36" /> : <b>{f.name.slice(0, 3)}</b>}</span>
+              <span class="gv-nome"><b>{f.name}</b><small>{f.nameJa || '—'} · {f.count}</small></span>
+            </button>
+          ))}
+        </div>
+      </dialog>
+      <select id="gv-sel-fab" hidden aria-hidden="true">
+        <option value="">{L('Todas as marcas', 'All brands')}</option>
+        {marcasJp.map(f => <option value={f.id}>{f.name}</option>)}
+      </select>
     </section>
 
     <section aria-labelledby="gv-t2">
@@ -86,25 +112,27 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
           <button type="button" data-modo="tg" aria-pressed="false">{L('Tungstênio (TG)', 'Tungsten (TG)')}</button>
           <button type="button" data-modo="novidades" aria-pressed="false">{L('Recém-listados', 'Newly listed')}</button>
         </div>
-        <div class="gv-campos">
+        <div class="gv-campos gv-campos-top">
           <label class="gv-campo"><span>{L('Modelo', 'Model')}</span><select id="gv-sel-modelo"><option value="">{tx.todosModelos}</option></select></label>
           <label class="gv-campo"><span>{L('Peso', 'Weight')}</span><select id="gv-sel-peso"><option value="">{tx.qualquerPeso}</option></select></label>
-          <label class="gv-campo"><span>{L('Termo extra (opcional)', 'Extra term (optional)')}</span><input class="input" type="search" id="gv-extra" placeholder="グロー, スロー, 130g..." autocomplete="off"></label>
-          <label class="gv-campo"><span>{L('Tipo de compra', 'Purchase type')}</span>
-            <select id="gv-sel-venda"><option value="todos">{L('Leilão e preço fixo', 'Auction and fixed price')}</option><option value="fixo">{L('Só preço fixo', 'Fixed price only')}</option><option value="leilao">{L('Só leilão', 'Auction only')}</option></select></label>
-          <label class="gv-campo"><span>{L('Preço mínimo (¥)', 'Minimum price (¥)')}</span><input class="input" type="number" id="gv-min-yen" min="0" step="100" inputmode="numeric"></label>
-          <label class="gv-campo"><span>{L('Preço máximo (¥)', 'Maximum price (¥)')}</span><input class="input" type="number" id="gv-max-yen" min="0" step="500" inputmode="numeric"></label>
+          <div class="gv-campo gv-campo-btn">
+            <span aria-hidden="true">&nbsp;</span>
+            <button type="submit" class="btn gv-buscar" id="gv-btn-buscar">{tx.buscar}</button>
+          </div>
         </div>
-        <label class="gv-chk"><input type="checkbox" id="gv-sem-spam" checked> {L('Ocultar cópias e anúncios que só usam o nome da marca como isca', 'Hide copies and listings that only use the brand name as bait')}</label>
-        <p class="gv-termo">{tx.termoJp}: <code id="gv-query-jp">メタルジグ</code></p>
-        <button type="submit" class="btn gv-buscar" id="gv-btn-buscar">{tx.buscar}</button>
+        <details class="gv-avancado">
+          <summary>{L('Mais filtros (preço, leilão, termo extra)', 'More filters (price, auction, extra term)')}</summary>
+          <div class="gv-campos" style="margin-top:12px">
+            <label class="gv-campo"><span>{L('Termo extra (opcional)', 'Extra term (optional)')}</span><input class="input" type="search" id="gv-extra" placeholder="グロー, スロー, 130g..." autocomplete="off"></label>
+            <label class="gv-campo"><span>{L('Tipo de compra', 'Purchase type')}</span>
+              <select id="gv-sel-venda"><option value="todos">{L('Leilão e preço fixo', 'Auction and fixed price')}</option><option value="fixo">{L('Só preço fixo', 'Fixed price only')}</option><option value="leilao">{L('Só leilão', 'Auction only')}</option></select></label>
+            <label class="gv-campo"><span>{L('Preço mínimo (¥)', 'Minimum price (¥)')}</span><input class="input" type="number" id="gv-min-yen" min="0" step="100" inputmode="numeric"></label>
+            <label class="gv-campo"><span>{L('Preço máximo (¥)', 'Maximum price (¥)')}</span><input class="input" type="number" id="gv-max-yen" min="0" step="500" inputmode="numeric"></label>
+          </div>
+          <label class="gv-chk" style="margin-top:12px"><input type="checkbox" id="gv-sem-spam" checked> {L('Ocultar cópias e anúncios que só usam o nome da marca como isca', 'Hide copies and listings that only use the brand name as bait')}</label>
+          <p class="gv-termo" style="margin-top:10px">{tx.termoJp}: <code id="gv-query-jp">メタルジグ</code></p>
+        </details>
       </form>
-    </section>
-
-    <section aria-labelledby="gv-t3">
-      <div class="sec-head"><div><span class="kicker">{L('Outras lojas', 'Other shops')}</span><h2 id="gv-t3">{L('A mesma busca em outros sites do Japão', 'The same search on other Japanese sites')}</h2></div></div>
-      <p class="gv-nota">{L('Um toque abre a busca pronta, em japonês, na categoria de metal jigs.', 'One tap opens the ready-made search, in Japanese, in the metal jigs category.')}</p>
-      <div class="gv-atalhos" id="gv-atalhos"></div>
     </section>
 
     <section aria-labelledby="gv-res-titulo" class="gv-res">
@@ -128,6 +156,14 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
         </select></label>
       <div id="gv-estado" class="vazio-box gv-estado" hidden aria-live="polite"></div>
       <div id="gv-grade" class="gv-grade" aria-live="polite"></div>
+    </section>
+
+    <section aria-labelledby="gv-t3">
+      <details class="gv-outras-lojas">
+        <summary id="gv-t3">{L('Buscar o mesmo termo em outras 12 lojas do Japão (Mercari, Rakuten, Amazon JP, Buyee...)', 'Search the same term on 12 other Japanese sites (Mercari, Rakuten, Amazon JP, Buyee...)')}</summary>
+        <p class="gv-nota" style="margin-top:10px">{L('Um toque abre a busca pronta, em japonês, na categoria de metal jigs.', 'One tap opens the ready-made search, in Japanese, in the metal jigs category.')}</p>
+        <div class="gv-atalhos" id="gv-atalhos"></div>
+      </details>
     </section>
 
     <section class="gv-aviso" aria-labelledby="gv-aviso-t">
@@ -294,15 +330,40 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
       } finally { if (minha === req) { elBtn.disabled = false; elBtn.textContent = T.buscar; } }
     }
 
+    const modal = $('gv-modal'), btnModal = $('gv-abrir-modal'), btnFechar = $('gv-fechar-modal'), modalQ = $('gv-modal-q'), modalLista = $('gv-modal-lista'), outraLbl = $('gv-outra-label');
+    const outraLblDefault = outraLbl?.textContent || '';
     function sincronizar() {
       elSelFab.value = estado.fabId;
-      elMarcas.querySelectorAll('.gv-marca').forEach(b => { const on = b.getAttribute('data-fab') === estado.fabId; b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.classList.toggle('ativo', on); });
+      let noGrid = false;
+      elMarcas.querySelectorAll('.gv-marca').forEach(b => {
+        const on = b.getAttribute('data-fab') === estado.fabId;
+        if (on) noGrid = true;
+        b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.classList.toggle('ativo', on);
+      });
+      if (btnModal && outraLbl) {
+        const f = fabAtual();
+        const extra = !noGrid && f;
+        btnModal.classList.toggle('on', !!extra);
+        outraLbl.textContent = extra ? `${f.name}${f.nameJa ? ` (${f.nameJa})` : ''}` : outraLblDefault;
+      }
       document.querySelectorAll('#gv-modos button').forEach(b => { const on = b.getAttribute('data-modo') === estado.modo; b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.classList.toggle('on', on); });
       elSelVenda.value = estado.venda; elExtra.value = estado.extra; elMin.value = estado.minYen; elMax.value = estado.maxYen; elSpam.checked = estado.semSpam; elOrdem.value = estado.ordem;
     }
     const mudou = () => { sincronizar(); atalhos(); };
     elMarcas.addEventListener('click', ev => { const b = ev.target.closest('.gv-marca'); if (!b) return; estado.fabId = b.getAttribute('data-fab') || ''; estado.modeloSlug = ''; estado.peso = ''; popularModelos(false); mudou(); });
     elSelFab.addEventListener('change', () => { estado.fabId = elSelFab.value; estado.modeloSlug = ''; estado.peso = ''; popularModelos(false); mudou(); });
+    btnModal?.addEventListener('click', () => { modal?.showModal(); if (modalQ) { modalQ.value = ''; modalLista?.querySelectorAll('.gv-modal-item').forEach(x => x.hidden = false); modalQ.focus(); } });
+    btnFechar?.addEventListener('click', () => modal?.close());
+    modal?.addEventListener('click', ev => { if (ev.target === modal) modal.close(); });
+    modalQ?.addEventListener('input', () => {
+      const q = modalQ.value.trim().toLowerCase();
+      modalLista?.querySelectorAll('.gv-modal-item').forEach(x => { x.hidden = !!q && !x.dataset.busca.includes(q); });
+    });
+    modalLista?.addEventListener('click', ev => {
+      const b = ev.target.closest('.gv-modal-item'); if (!b) return;
+      estado.fabId = b.getAttribute('data-fab') || ''; estado.modeloSlug = ''; estado.peso = '';
+      popularModelos(false); mudou(); modal?.close();
+    });
     elSelModelo.addEventListener('change', () => { estado.modeloSlug = elSelModelo.value; popularPesos(''); atalhos(); });
     elSelPeso.addEventListener('change', () => { estado.peso = elSelPeso.value; atalhos(); });
     elSelVenda.addEventListener('change', () => { estado.venda = elSelVenda.value; });
@@ -323,15 +384,27 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
 .gv{padding-bottom:var(--e7)}
 .gv>section{margin-top:var(--e6);padding:0}
 .gv-cambio{margin:var(--e2) 0 0;font-size:14px;color:#d5d9e5}.gv-cambio b{color:#fff}
-.gv-marcas{display:flex;gap:var(--e2);overflow-x:auto;padding:2px 0 var(--e2);scroll-snap-type:x proximity}
-.gv-marca{flex:0 0 auto;scroll-snap-align:start;display:flex;align-items:center;gap:10px;min-height:var(--alvo,44px);padding:6px 14px 6px 8px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--white);color:var(--ink);cursor:pointer;text-align:left}
-.gv-marca:hover{border-color:var(--ai)}
+.gv-marcas-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:10px}
+.gv-marca{display:flex;align-items:center;gap:10px;min-height:var(--alvo,44px);padding:8px 12px 8px 8px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--white);color:var(--ink);cursor:pointer;text-align:left;min-width:0;transition:border-color .15s,background .15s}
+.gv-marca:hover{border-color:var(--indigo)}
 .gv-marca[aria-pressed="true"]{background:var(--indigo);border-color:var(--indigo);color:#fff}
-.gv-logo{flex:0 0 40px;width:40px;height:40px;border-radius:10px;background:var(--paper);display:grid;place-items:center;overflow:hidden;font-size:11px;font-weight:700;color:var(--indigo)}
+.gv-logo{flex:0 0 38px;width:38px;height:38px;border-radius:8px;background:var(--paper);display:grid;place-items:center;overflow:hidden;font-size:11px;font-weight:700;color:var(--indigo);padding:3px}
 .gv-logo.escuro{background:var(--indigo)}.gv-logo img{width:100%;height:100%;object-fit:contain}
-.gv-nome{display:flex;flex-direction:column;line-height:1.2}.gv-nome b{font-size:14px;white-space:nowrap}.gv-nome small{font-size:12px;color:var(--muted)}
+.gv-nome{display:flex;flex-direction:column;line-height:1.2;min-width:0}.gv-nome b{font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.gv-nome small{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .gv-marca[aria-pressed="true"] .gv-nome small{color:#c9d2e6}
-.gv-outras{display:flex;flex-wrap:wrap;align-items:center;gap:var(--e2);margin:var(--e3) 0 0;font-size:14px;color:var(--muted)}
+.gv-btn-outras{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid var(--indigo);background:#fff;color:var(--indigo);font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+.gv-btn-outras:hover,.gv-btn-outras.on{background:var(--indigo);color:#fff}
+.gv-modal{width:min(680px,calc(100vw - 24px));max-height:82vh;border:1px solid var(--line);border-radius:var(--r-lg);padding:20px;background:#fff;color:var(--ink);box-shadow:0 24px 60px -16px rgba(10,21,43,.55)}
+.gv-modal::backdrop{background:rgba(10,21,43,.58);backdrop-filter:blur(2px)}
+.gv-modal-cab{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.gv-modal-cab h3{margin:0;font-size:18px;color:var(--indigo)}
+.gv-modal-x{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--indigo);font-size:22px;line-height:1;display:grid;place-items:center}
+.gv-modal-q{width:100%;min-height:44px;margin-bottom:12px}
+.gv-modal-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;max-height:54vh;overflow-y:auto;padding-right:4px}
+.gv-modal-item{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);text-align:left;min-width:0}
+.gv-modal-item:hover{border-color:var(--indigo);background:var(--paper)}
+.gv-modal-item[hidden]{display:none}
+@media (max-width:560px){.gv-marcas-grade{grid-template-columns:1fr 1fr;gap:8px}.gv-modal-lista{grid-template-columns:1fr}}
 .gv-form{display:grid;gap:var(--e3)}
 .gv-modos{margin:0}
 .art-chips-h button[aria-pressed="true"]{background:var(--ai);border-color:var(--ai);color:#fff}
@@ -367,6 +440,11 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
 .gv-proxy{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:600;color:var(--ai)}
 .gv-aviso{padding:var(--e5);border-radius:var(--r-lg);background:var(--paper-2)}
 .gv-aviso h2{margin:0 0 var(--e3);font-size:18px}.gv-aviso ul{margin:0;padding-left:20px;font-size:14px;line-height:1.55}.gv-aviso li{margin:6px 0}
+.gv-campo-btn{justify-content:flex-end}.gv-campo-btn .gv-buscar{width:100%}
+.gv-avancado,.gv-outras-lojas{background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:12px 16px}
+.gv-avancado summary,.gv-outras-lojas summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--indigo);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:32px}
+.gv-avancado summary::after,.gv-outras-lojas summary::after{content:"▾";color:var(--muted)}
+.gv-avancado[open] summary::after,.gv-outras-lojas[open] summary::after{content:"▴"}
 @media (min-width:860px){.gv-campos{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:560px){.gv-buscar{justify-self:stretch}.gv-campos{grid-template-columns:1fr 1fr}.gv-campo:nth-child(3){grid-column:1/-1}}
+@media (max-width:560px){.gv-buscar{justify-self:stretch}.gv-campos{grid-template-columns:1fr 1fr}.gv-campos-top .gv-campo-btn{grid-column:1/-1}.gv-campos-top .gv-campo-btn span{display:none}.gv-avancado .gv-campo:first-child{grid-column:1/-1}}
 </style>

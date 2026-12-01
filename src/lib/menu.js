@@ -7,27 +7,29 @@
 // Um grupo pode ser link direto: { id, nome, href } (sem "itens"); o id do grupo é o valor de <Base ativo="...">.
 import { jigsVerticais } from './dados.js';
 import { glossarioEn, guiasEn } from './artigos.js';
-export const MAX_GRUPOS = 5;
+export const MAX_GRUPOS = 4;
 export const MENU = [
   { id: 'catalogo', nome: 'Catálogo', itens: [
     { id: 'jigs', nome: 'Jigs', href: '/jigs/' },
     ...(jigsVerticais.length ? [{ id: 'vertical', nome: 'Pesca vertical', href: '/jigs/pesca-vertical/' }] : []), // só aparece quando há jigs marcados
-    { id: 'fabricantes', nome: 'Marcas', href: '/fabricantes/' },
-    { id: 'peso', nome: 'Por peso', href: '/#peso' },
-    { id: 'a-venda', nome: 'Jigs à venda', href: '/jigs-a-venda/' }, // busca de anúncios no Japão (PT e EN)
+    { id: 'aprenda-cores', nome: 'Cores de jig', href: '/aprenda/cores/' },
+    { id: 'peso', nome: 'Por peso', href: '/#atributos' },
+    { id: 'ultimos', nome: 'Últimos jigs', href: '/ultimos/' },
+    { id: 'comparar', nome: 'Comparar', href: '/comparar/' },
   ] },
-  // grupo com "href" e sem "itens" = link direto, sem submenu
-  { id: 'videos', nome: 'Vídeos', href: '/videos/' },
-  { id: 'noticias', nome: 'Notícias', href: '/noticias/' },
+  { id: 'fabricantes', nome: 'Marcas', href: '/fabricantes/' },
   { id: 'aprenda', nome: 'Aprenda', itens: [ // aulas só em português; glossário e guias ganham /en/ quando há ao menos uma tradução
     { id: 'aprenda', nome: 'Aulas em vídeo', href: '/aprenda/', soPt: true },
     { id: 'aprenda-glossario', nome: 'Glossário', href: '/aprenda/glossario/', soPt: !glossarioEn.length },
     { id: 'aprenda-guias', nome: 'Guias', href: '/aprenda/guias/', soPt: !guiasEn.length },
-    { id: 'aprenda-cores', nome: 'Cores de jig', href: '/aprenda/cores/' },
-    { id: 'aprenda-tg', nome: 'Jigs de TG', href: '/aprenda/guias/jigs-de-tungstenio/' }, // guia de jigs de tungstênio (TG), PT e EN
+    { id: 'aprenda-tg', nome: 'Jigs de TG', href: '/aprenda/guias/jigs-de-tungstenio/' },
+    { id: 'videos', nome: 'Vídeos', href: '/videos/' },
+    { id: 'noticias', nome: 'Notícias', href: '/noticias/' },
   ] },
   { id: 'sobre', nome: 'Sobre', itens: [
     { id: 'projeto', nome: 'O projeto', href: '/projeto/' },
+    { id: 'jiglab', nome: 'Jiglab', href: '/jogos/jiglab/' },
+    { id: 'bora', nome: 'Bora', href: '/app/bora/' },
     { id: 'instagram', nome: 'Instagram', href: 'https://www.instagram.com/macrojig/', externo: true },
     { id: 'contato', nome: 'Contato', href: '/contato/' },
   ] },

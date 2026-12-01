@@ -110,20 +110,28 @@ async function fetchComCache(url, ttlSegundos = 180, headersExtras = {}) {
   return texto;
 }
 
-/** Obtém cotação atualizada de JPY -> BRL (com fallback seguro se a API externa oscilar). */
-let cacheCambioMem = { valor: 0.035, expira: 0 };
-export async function obterCambioJpyBrl() {
-  if (Date.now() < cacheCambioMem.expira) return cacheCambioMem.valor;
+/** Obtém cotação atualizada de JPY -> BRL e USD (com fallback seguro se a API externa oscilar). */
+let cacheCambioMem = { brl: 0.035, usd: 0.0065, expira: 0 };
+export async function obterCambioJpy() {
+  if (Date.now() < cacheCambioMem.expira) return cacheCambioMem;
   try {
-    const txt = await fetchComCache('https://api.frankfurter.app/latest?from=JPY&to=BRL', 21600);
+    const txt = await fetchComCache('https://api.frankfurter.app/latest?from=JPY&to=BRL,USD', 21600);
     const j = JSON.parse(txt);
-    const taxa = Number(j?.rates?.BRL);
-    if (taxa > 0.01 && taxa < 0.2) {
-      cacheCambioMem = { valor: taxa, expira: Date.now() + 3600_000 };
-      return taxa;
+    const brl = Number(j?.rates?.BRL);
+    const usd = Number(j?.rates?.USD);
+    if (brl > 0.01 && brl < 0.2) {
+      cacheCambioMem = {
+        brl,
+        usd: (usd > 0.002 && usd < 0.02) ? usd : cacheCambioMem.usd,
+        expira: Date.now() + 3600_000,
+      };
+      return cacheCambioMem;
     }
   } catch { /* usa fallback */ }
-  return cacheCambioMem.valor;
+  return cacheCambioMem;
+}
+export async function obterCambioJpyBrl() {
+  return (await obterCambioJpy()).brl;
 }
 
 /** 1. Busca no Yahoo! Auctions + Yahoo! Flea Market (categoria 2084005229: 海水 > ハードルアー > メタルジグ). */
@@ -375,7 +383,7 @@ export async function executarBuscaGarimpo(searchParams) {
   const params = { termosMarca, nomesAlt, modelo: modeloFinal, peso, modo, minYen, maxYen, tipoVenda };
 
   const promessas = [
-    obterCambioJpyBrl(),
+    obterCambioJpy(),
     fontesParam.includes('yahoo')
       ? buscarYahooAuctions(params).then(itens => ({ ok: true, itens })).catch(e => ({ ok: false, erro: e.message, itens: [] }))
       : Promise.resolve({ ok: true, itens: [] }),
@@ -387,7 +395,9 @@ export async function executarBuscaGarimpo(searchParams) {
       : Promise.resolve({ ok: true, itens: [] }),
   ];
 
-  const [cambioBrl, resYahoo, resBerry, resYellow] = await Promise.all(promessas);
+  const [cambio, resYahoo, resBerry, resYellow] = await Promise.all(promessas);
+  const cambioBrl = cambio.brl;
+  const cambioUsd = cambio.usd;
 
   let itens = [
     ...resYahoo.itens,
@@ -436,6 +446,7 @@ export async function executarBuscaGarimpo(searchParams) {
   return {
     atualizadoEm: new Date().toISOString(),
     cambioJpyBrl: cambioBrl,
+    cambioJpyUsd: cambioUsd,
     consulta: { termosMarca, modelo: modeloFinal, peso, modo, minYen, maxYen },
     statusFontes: {
       yahoo: { ok: resYahoo.ok, total: resYahoo.itens.length, erro: resYahoo.erro || null },

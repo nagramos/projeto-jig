@@ -240,6 +240,8 @@ const EN = {
   'Provador de cores 3D': '3D color tester',
   'Cores em 3D': 'Colors in 3D',
   'Descubra novos': 'Discover new',
+  'Ver todos os {n} jigs de pesca vertical': 'See all {n} vertical jigs',
+  'Ver todos os {n} jigs de tungstênio (TG)': 'See all {n} tungsten (TG) jigs',
 };
 const avisados = new Set();
 export function tr(lang) {

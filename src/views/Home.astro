@@ -36,9 +36,10 @@ const umPorMarca = (lista, n = 5) => {
   return out;
 };
 const ehTG = j => /\btg\b|tungst[eê]n|タングステン/i.test(`${j.name || ''} ${j.nameJa || ''} ${j.series || ''}`);
+const jigsTG = jigs.filter(ehTG);
 const vitDia = umPorMarca(embaralha(jigs.filter(j => j.images?.main && !j.discontinued && (j.colors?.length || 0) >= 3), dia, 17), 5);
 const vitVertical = umPorMarca(embaralha(jigsVerticais, dia, 23), 5);
-const vitTG = umPorMarca(embaralha(jigs.filter(ehTG), dia, 31), 5);
+const vitTG = umPorMarca(embaralha(jigsTG, dia, 31), 5);
 
 // Ilustração do topo: 3 cores da Jigpara Short
 const short = jigs.find(j => j.id === 'major-craft/jigpara-short');
@@ -54,6 +55,11 @@ const homeJs = {
   fora: t('Fora de linha'),
   abrir3d: t('Abrir provador de cores 3D'),
   fechar3d: t('Fechar provador 3D'),
+  ctaVit: {
+    'vit-descoberta': { txt: `${t('Explorar todos os {n} jigs', { n: total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR') })} →`, href: rota(lang, '/jigs/') },
+    'vit-vertical': { txt: `${t('Ver todos os {n} jigs de pesca vertical', { n: jigsVerticais.length })} →`, href: rota(lang, '/jigs/pesca-vertical/') },
+    'vit-tg': { txt: `${t('Ver todos os {n} jigs de tungstênio (TG)', { n: jigsTG.length })} →`, href: rota(lang, '/jigs/?tipo=tg') },
+  },
 };
 ---
 <Base ativo="" lang={lang} alternates={{ pt: '/', en: '/en/' }} jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Jigpedia', url: SITE + '/', inLanguage: ['pt-BR', 'en'], description: t('Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.'), potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + rota(lang, '/jigs/') + '?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } }]}>
@@ -214,7 +220,7 @@ const homeJs = {
         )}
 
         <div class="vit-mais">
-          <a class="btn indigo" href={rota(lang, '/jigs/')}>{t('Explorar todos os {n} jigs', { n: total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR') })} →</a>
+          <a class="btn indigo" id="vit-cta" href={rota(lang, '/jigs/')}>{t('Explorar todos os {n} jigs', { n: total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR') })} →</a>
         </div>
       </div>
     </section>
@@ -308,9 +314,12 @@ const homeJs = {
 
   const vitPaineis = ['vit-descoberta', 'vit-vertical', 'vit-tg'].map(id => document.getElementById(id)).filter(Boolean);
   const vitBotoes = [...document.querySelectorAll('.home-vitrine .attr-abas-v2 button')];
+  const vitCta = document.getElementById('vit-cta');
   function mostrarVitrine(idAlvo, btnAtivo) {
     vitPaineis.forEach(p => { p.hidden = p.id !== idAlvo; });
     vitBotoes.forEach(b => b.setAttribute('aria-pressed', String(b === btnAtivo)));
+    const meta = CFG.ctaVit?.[idAlvo];
+    if (vitCta && meta) { vitCta.textContent = meta.txt; vitCta.href = meta.href; }
   }
 
   document.querySelectorAll('[data-vit-alvo]').forEach(btn => btn.addEventListener('click', () => {

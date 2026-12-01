@@ -31,7 +31,7 @@ const demaisMarcas = marcasJp.slice(14);
 const titulo = L('Jigs à venda no Japão', 'Metal jigs for sale in Japan');
 const descricao = L(
   'Encontre metal jigs à venda em lojas e leilões do Japão: escolha o fabricante, o modelo e o peso e veja anúncios com foto, preço em ienes e reais, lotes e o link para o vendedor.',
-  'Find metal jigs for sale in Japanese shops and auctions: pick the maker, model and weight and see listings with photos, prices in yen and reais, lots and a link to the seller.');
+  'Find metal jigs for sale in Japanese shops and auctions: pick the maker, model and weight and see listings with photos, prices in yen and USD, lots and a link to the seller.');
 const tx = {
   todosModelos: L('Todos os modelos da marca', 'All models of the brand'), qualquerPeso: L('Qualquer peso', 'Any weight'),
   buscando: L('Buscando...', 'Searching...'), buscar: L('Buscar anúncios com foto', 'Search listings with photos'),
@@ -49,7 +49,7 @@ const tx = {
   lance: L('lance', 'bid'), lances: L('lances', 'bids'), freteGratis: L('Frete no Japão grátis', 'Free shipping in Japan'), freteJp: L('frete no Japão', 'shipping in Japan'),
   olhando: L('olhando', 'watching'), ver: L('Ver anúncio', 'View listing'), proxyTit: L('Abrir pelo redirecionador de compras (envio ao Brasil)', 'Open through a forwarding service (shipping abroad)'),
   encerrado: L('Encerrado', 'Ended'), atualizado: L('Atualizado às', 'Updated at'), termoJp: L('Termo enviado em japonês', 'Term sent in Japanese'),
-  locale: L('pt-BR', 'en-US'), todasLojas: L('Todas as lojas', 'All shops'), abrirNoSite: L('Abrir em', 'Open on'),
+  locale: L('pt-BR', 'en-US'), moeda: en ? 'USD' : 'BRL', taxaPadrao: en ? 0.0065 : 0.035, todasLojas: L('Todas as lojas', 'All shops'), abrirNoSite: L('Abrir em', 'Open on'),
   tags: { usados: L('Usados e lotes', 'Used and lots'), leiloes: L('Leilões', 'Auctions'), freteJp: L('Frete no Japão grátis', 'Free shipping in Japan'), novos: L('Novos e lojas', 'New and shops'), novos2: L('Novos', 'New'), flea: L('Mercado de pulgas', 'Flea market'), rank: L('Usados', 'Used'), loja: L('Loja do Japão', 'Japanese shop'), proxy: L('Envio ao Brasil', 'Ships abroad'), multi: L('Várias lojas', 'Many shops') },
 };
 const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo, url: SITE + rota(lang, '/jigs-a-venda/'), inLanguage: en ? 'en' : 'pt-BR', description: descricao,
@@ -60,8 +60,8 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
   <div class="page-head" slot="head">
     <div class="crumbs"><a href={rota(lang, '/')}>{L('Início', 'Home')}</a> › {titulo}</div>
     <h1>{titulo}</h1>
-    <p>{L('Escolha um fabricante japonês e veja anúncios de lojas e leilões do Japão, com foto, preço em ienes e em reais.', 'Pick a Japanese maker and see listings from shops and auctions in Japan, with photos and prices in yen and reais.')}</p>
-    <p class="gv-cambio"><span>{L('Câmbio de referência', 'Reference rate')}</span> <b id="gv-cambio">¥100 ≈ R$ 3,50</b> <span id="gv-hora"></span></p>
+    <p>{L('Escolha um fabricante japonês e veja anúncios de lojas e leilões do Japão, com foto, preço em ienes e em reais.', 'Pick a Japanese maker and see listings from shops and auctions in Japan, with photos and prices in yen and USD.')}</p>
+    <p class="gv-cambio"><span>{L('Câmbio de referência', 'Reference rate')}</span> <b id="gv-cambio">{en ? '¥100 ≈ $0.65' : '¥100 ≈ R$ 3,50'}</b> <span id="gv-hora"></span></p>
   </div>
 
   <main class="wrap gv">
@@ -171,7 +171,7 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
       <ul>
         <li>{L('O Jigpedia não vende jigs e não recebe comissão por compras. Os anúncios são de terceiros e abrem no site do vendedor.', 'Jigpedia does not sell jigs and earns no commission on purchases. Listings belong to third parties and open on the seller site.')}</li>
         <li>{L('Fotos, títulos e preços vêm dos sites de origem e podem mudar ou sumir a qualquer momento. Confira o anúncio antes de comprar.', 'Photos, titles and prices come from the source sites and can change or disappear at any time. Check the listing before you buy.')}</li>
-        <li>{L('Preço em reais é uma estimativa pelo câmbio de referência e não inclui frete internacional, impostos nem taxas do redirecionador.', 'The price in reais is an estimate at the reference rate and does not include international shipping, taxes or forwarding fees.')}</li>
+        <li>{L('Preço em reais é uma estimativa pelo câmbio de referência e não inclui frete internacional, impostos nem taxas do redirecionador.', 'The price in USD is an estimate at the reference rate and does not include international shipping, taxes or forwarding fees.')}</li>
         <li>{L('Muitos vendedores japoneses não enviam para fora do Japão. Para comprar de outro país, use um redirecionador de compras, como Buyee, ZenMarket ou FromJapan, e leia as regras dele.', 'Many Japanese sellers do not ship abroad. To buy from another country, use a forwarding service such as Buyee, ZenMarket or FromJapan, and read its rules.')}</li>
         <li>{L('Cuidado com cópias: anúncios com "〜風" ou "互換品" no título não são o jig original.', 'Watch out for copies: listings with "〜風" or "互換品" in the title are not the original jig.')}</li>
       </ul>
@@ -263,13 +263,14 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
     }
 
     const yen = v => '¥' + Math.round(Number(v) || 0).toLocaleString(T.locale);
-    const brl = (y, taxa) => { const v = (Number(y) || 0) * (taxa || 0.035); return v.toLocaleString(T.locale, { style: 'currency', currency: 'BRL', maximumFractionDigits: v >= 100 ? 0 : 2 }); };
+    const taxaAtual = d => (T.moeda === 'USD' ? (d?.cambioJpyUsd || T.taxaPadrao) : (d?.cambioJpyBrl || T.taxaPadrao));
+    const moedaLocal = (y, taxa) => { const v = (Number(y) || 0) * (taxa || T.taxaPadrao); return v.toLocaleString(T.locale, { style: 'currency', currency: T.moeda, maximumFractionDigits: v >= 100 ? 0 : 2 }); };
     function tempo(s) { if (s == null) return ''; if (s <= 0) return T.encerrado; const d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60); return d > 0 ? `${d}d ${h}h` : h > 0 ? `${h}h ${m}m` : `${Math.max(1, m)}m`; }
     const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     const seguro = u => (/^https?:\/\//i.test(u || '') ? u : '#');
 
     function mostrar() {
-      const taxa = ultimo.cambioJpyBrl || 0.035;
+      const taxa = taxaAtual(ultimo);
       let lista = [...(ultimo.itens || [])];
       if (estado.fonte !== 'todas') lista = lista.filter(i => i.source === estado.fonte);
       const o = estado.ordem;
@@ -292,13 +293,13 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
       elEstado.hidden = true;
       elGrade.innerHTML = lista.map(it => {
         const t = tempo(it.leftSeconds), urgente = it.leftSeconds != null && it.leftSeconds < 7200, url = esc(seguro(it.url));
-        const lote = it.lotCount >= 2 ? `<p class="gv-lote">${T.lote} <b>${it.lotCount} ${T.un}</b> · ~<b>${yen(it.unitPriceYen)}</b>${T.porJig} (${brl(it.unitPriceYen, taxa)})</p>` : '';
+        const lote = it.lotCount >= 2 ? `<p class="gv-lote">${T.lote} <b>${it.lotCount} ${T.un}</b> · ~<b>${yen(it.unitPriceYen)}</b>${T.porJig} (${moedaLocal(it.unitPriceYen, taxa)})</p>` : '';
         const modo = it.buyNowYen && it.buyNowYen !== it.priceYen ? `<span class="gv-tag">${T.compreJa}: ${yen(it.buyNowYen)}</span>` : (it.isFixedPrice ? `<span class="gv-tag">${T.fixo}</span>` : `<span class="gv-tag">${it.bids} ${it.bids === 1 ? T.lance : T.lances}</span>`);
         const frete = it.freeShipping ? `<span>${T.freteGratis}</span>` : (it.shippingYen ? `<span>+¥${it.shippingYen} ${T.freteJp}</span>` : '');
         const proxy = it.source === 'yahoo-auctions' ? `https://buyee.jp/item/yahoo/auction/${encodeURIComponent(it.rawId)}` : `https://zenmarket.jp/${T.locale === 'pt-BR' ? 'pt' : 'en'}/s/?q=${encodeURIComponent(it.url)}`;
         return `<article class="gv-card"><a class="gv-foto" href="${url}" target="_blank" rel="noopener noreferrer"><img src="${esc(seguro(it.image))}" alt="${esc(it.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="gv-badge">${esc(it.sourceLabel)}</span>${t ? `<span class="gv-tempo${urgente ? ' urgente' : ''}">${t}</span>` : ''}</a>
           <div class="gv-corpo">${lote}<h3><a href="${url}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a></h3>
-          <p class="gv-preco"><b>${yen(it.priceYen)}</b> <span>≈ ${brl(it.priceYen, taxa)}</span></p>
+          <p class="gv-preco"><b>${yen(it.priceYen)}</b> <span>≈ ${moedaLocal(it.priceYen, taxa)}</span></p>
           <p class="gv-meta">${modo}${frete}${it.watchers > 0 ? `<span>${it.watchers} ${T.olhando}</span>` : ''}${it.condition ? `<span>${esc(it.condition)}</span>` : ''}</p>
           <p class="gv-acoes"><a class="btn" href="${url}" target="_blank" rel="noopener noreferrer">${T.ver} ↗</a><a class="gv-proxy" href="${esc(proxy)}" target="_blank" rel="noopener noreferrer" title="${T.proxyTit}">${it.source === 'yahoo-auctions' ? 'Buyee' : 'ZenMarket'} ↗</a></p></div></article>`;
       }).join('');
@@ -321,7 +322,7 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
         if (minha !== req) return;
         if (!r.ok || d.erro) throw new Error(d.erro || `HTTP ${r.status}`);
         ultimo = d;
-        elCambio.textContent = `¥100 ≈ ${(100 * (d.cambioJpyBrl || 0.035)).toLocaleString(T.locale, { style: 'currency', currency: 'BRL' })}`;
+        elCambio.textContent = `¥100 ≈ ${(100 * taxaAtual(d)).toLocaleString(T.locale, { style: 'currency', currency: T.moeda })}`;
         elHora.textContent = `· ${T.atualizado} ${new Date().toLocaleTimeString(T.locale, { hour: '2-digit', minute: '2-digit' })}`;
         mostrar();
       } catch (err) {

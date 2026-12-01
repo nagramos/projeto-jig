@@ -1716,10 +1716,15 @@ header.top .ib.venda-mob[aria-current=page]{background:var(--shu);border-color:v
 .hs-item small{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hs-item i{font-style:normal;font-weight:700;color:var(--shu)}
 .hero-atalhos{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 var(--e5)}
-.hero-atalhos a{display:inline-flex;align-items:center;min-height:34px;padding:0 13px;border-radius:999px;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:12.5px;font-weight:600;transition:background .15s,border-color .15s}
-.hero-atalhos a:hover{background:rgba(255,255,255,.22)}
+.hero-atalhos a,.hero-atalhos .hero-chip-btn{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.32);color:#fff;font-size:13px;font-weight:700;transition:background .15s,border-color .15s}
+.hero-atalhos a:hover,.hero-atalhos .hero-chip-btn:hover{background:rgba(255,255,255,.26)}
 .hero-atalhos a.destaque{background:var(--shu);border-color:var(--shu)}
 .hero-atalhos a.destaque:hover{background:#b8381f}
+.attr-pe-acoes{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.attr-pe-acoes a{font-size:14px;font-weight:700;color:var(--ai)}
+.prov-colapsavel{margin-top:var(--secao-y)}
+.prov-colapsavel[hidden]{display:none}
+.eco-card.eco-apps p{color:#e2e8f5}
 @media (max-width:860px){
   .hero{padding-bottom:24px;min-height:0}
   .hero .art{top:34%;opacity:.9}

@@ -218,6 +218,12 @@ const EN = {
   'Comparar': 'Compare',
   'Jiglab': 'Jiglab',
   'Bora': 'Bora',
+  'App e Jogo': 'App & Game',
+  'Provador 3D': '3D Color Tester',
+  'Abrir provador de cores 3D': 'Open 3D color tester',
+  'Fechar provador 3D': 'Close 3D tester',
+  'Guias, glossário e aulas': 'Guides, glossary and lessons',
+  'Mais do Jigpedia': 'More from Jigpedia',
 };
 const avisados = new Set();
 export function tr(lang) {

@@ -3,10 +3,10 @@ import Base from '../layouts/Base.astro';
 import BrandTile from '../components/BrandTile.astro';
 import JigCard from '../components/JigCard.astro';
 import SecaoCab from '../components/SecaoCab.astro';
-import AprendaHome from '../components/AprendaHome.astro';
+import ProvadorCores from '../components/ProvadorCores.astro';
 import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
 import { temHubPeso, urlPeso } from '../lib/hubs.js';
-import { fabricantes, jigs, jigsVerticais, ultimos, FAIXAS, faixasDoJig, paises, nomePais, totalJigsMarca, videosCatalogo, noticias } from '../lib/dados.js';
+import { fabricantes, jigs, jigsVerticais, ultimos, FAIXAS, faixasDoJig, paises, totalJigsMarca, videosCatalogo, noticias } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 
 const { lang = 'pt' } = Astro.props;
@@ -45,13 +45,14 @@ const corImg = code => short?.colors?.find(c => c.code === code)?.image;
 const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg('03')].filter(Boolean);
 
 const nVideos = videosCatalogo().length;
-const ultimaNoticia = noticias[0] || null;
 const homeJs = {
   indiceUrl: rota(lang, '/jigs/indice.json'),
   sugestoes: t('Sugestões'),
   cores: t('cores'),
   cor: t('cor'),
   ver: t('Ver'),
+  abrir3d: t('Abrir provador de cores 3D'),
+  fechar3d: t('Fechar provador 3D'),
 };
 ---
 <Base ativo="" lang={lang} alternates={{ pt: '/', en: '/en/' }} jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Jigpedia', url: SITE + '/', inLanguage: ['pt-BR', 'en'], description: t('Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.'), potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + rota(lang, '/jigs/') + '?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } }]}>
@@ -74,7 +75,7 @@ const homeJs = {
         <a href={temHubPeso('31-40') ? urlPeso('31-40', lang) : rota(lang, '/jigs/?peso=31-40')}>31–40 g</a>
         {jigsVerticais.length > 0 && <a href={rota(lang, '/jigs/pesca-vertical/')}>{t('Pesca vertical')}</a>}
         <a href={rota(lang, '/jigs/?tipo=tg')}>{t('Tungstênio (TG)')}</a>
-        <a href={rota(lang, '/jigs/?cor=glow')}>Glow</a>
+        <button type="button" class="hero-chip-btn" data-abrir-provador>{t('Provador 3D')}</button>
         <a class="destaque" href={rota(lang, '/jigs-a-venda/')}>{t('Jigs à venda')} →</a>
       </div>
       <div class="stats">
@@ -138,7 +139,10 @@ const homeJs = {
                 </a>
               ))}
             </div>
-            <p class="attr-pe"><a href={urlCores(lang)}>{t('Todas as cores')} ({nTermosCor}) →</a></p>
+            <div class="attr-pe-acoes">
+              <button type="button" class="btn indigo" id="btn-toggle-prov" aria-expanded="false" aria-controls="prov-wrap" data-abrir-provador>{t('Abrir provador de cores 3D')}</button>
+              <a href={urlCores(lang)}>{t('Todas as cores')} ({nTermosCor}) →</a>
+            </div>
           </div>
 
           <div class="attr-painel" id="tab-mod" role="tabpanel" aria-labelledby="btn-tab-mod" hidden>
@@ -160,6 +164,11 @@ const homeJs = {
         </div>
       </div>
     </section>
+
+    <!-- Provador de Cores 3D recolhido por padrão, com acesso facilitado pela Home -->
+    <div id="prov-wrap" class="prov-colapsavel" hidden>
+      <ProvadorCores lang={lang} />
+    </div>
 
     <!-- 4. Vitrine Real de Modelos (Jigs no centro da Home) -->
     <section class="home-sec home-vitrine" aria-labelledby="vitrine-titulo">
@@ -194,31 +203,30 @@ const homeJs = {
       </div>
     </section>
 
-    <!-- 5. Aprenda + Faixa Compacta do Ecossistema -->
-    <AprendaHome lang={lang} />
-
+    <!-- 5. Rodapé de descoberta na ordem: 1) App e Jogo · 2) Aprenda · 3) Vídeos -->
     <section class="home-eco" aria-labelledby="eco-titulo">
       <div class="wrap">
-        <SecaoCab rotulo={t('Ecossistema')} titulo={t('Do Jigpedia para a água')} id="eco-titulo" />
+        <SecaoCab rotulo={t('Mais do Jigpedia')} titulo={t('Do Jigpedia para a água')} id="eco-titulo" />
         <div class="eco-grade">
-          <a class="eco-card" href={rota(lang, '/videos/')}>
-            <span class="eco-rot">{t('Vídeos')}</span>
-            <b>{t('Metal jig em ação')}</b>
-            <p>{t('{n} vídeos', { n: nVideos })} · {t('Vídeos para cada modelo')}</p>
-          </a>
-          <a class="eco-card" href={rota(lang, '/noticias/')}>
-            <span class="eco-rot">{t('Notícias do Japão')}</span>
-            <b>Jig News</b>
-            <p>{ultimaNoticia ? (lang === 'en' ? (ultimaNoticia.tituloEn || ultimaNoticia.titulo) : ultimaNoticia.titulo) : t('Notícias do Japão')}</p>
-          </a>
           <div class="eco-card eco-apps">
-            <span class="eco-rot">Big T · @macrojig</span>
+            <span class="eco-rot">{t('App e Jogo')}</span>
             <b>{t('Jogue e pesque')}</b>
+            <p>{t('Escolha o jig certo para cada peixe, cenário e condição do mar.')}</p>
             <div class="eco-btns">
               <a class="btn" href={rota(lang, '/jogos/jiglab/')}>Jiglab →</a>
               <a class="btn ghost" href={rota(lang, '/app/bora/')}>Bora →</a>
             </div>
           </div>
+          <a class="eco-card" href={lang === 'pt' ? '/aprenda/' : urlCores(lang)}>
+            <span class="eco-rot">{t('Aprenda')}</span>
+            <b>{t('Para entender os jigs')}</b>
+            <p>{t('Guias, glossário e aulas')} · {t('Cores de jig')} ({nTermosCor})</p>
+          </a>
+          <a class="eco-card" href={rota(lang, '/videos/')}>
+            <span class="eco-rot">{t('Vídeos')}</span>
+            <b>{t('Metal jig em ação')}</b>
+            <p>{t('{n} vídeos', { n: nVideos })} · {t('Vídeos para cada modelo')}</p>
+          </a>
         </div>
       </div>
     </section>
@@ -278,4 +286,21 @@ const homeJs = {
 
   document.addEventListener('click', e => { if (!e.target.closest('.hero-busca-wrap')) box.hidden = true; });
   inp?.addEventListener('keydown', e => { if (e.key === 'Escape') box.hidden = true; });
+
+  // Provador de cores 3D recolhido por padrão, com abertura sob demanda pela Home
+  const provWrap = document.getElementById('prov-wrap');
+  const btnProv = document.getElementById('btn-toggle-prov');
+  document.querySelectorAll('[data-abrir-provador]').forEach(btn => btn.addEventListener('click', () => {
+    if (!provWrap) return;
+    const abrir = provWrap.hidden || btn !== btnProv;
+    provWrap.hidden = !abrir;
+    if (btnProv) {
+      btnProv.setAttribute('aria-expanded', String(abrir));
+      btnProv.textContent = abrir ? CFG.fechar3d : CFG.abrir3d;
+    }
+    if (abrir) {
+      window.dispatchEvent(new Event('resize'));
+      provWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }));
 </script>

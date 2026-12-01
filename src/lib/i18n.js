@@ -224,6 +224,20 @@ const EN = {
   'Fechar provador 3D': 'Close 3D tester',
   'Guias, glossário e aulas': 'Guides, glossary and lessons',
   'Mais do Jigpedia': 'More from Jigpedia',
+  'Por Peso': 'By Weight',
+  'Por Cor': 'By Color',
+  'Marcas (A–Z)': 'Brands (A–Z)',
+  'Filtrar marca…': 'Filter brand…',
+  'Buscar marca…': 'Search brand…',
+  'Descoberta': 'Discovery',
+  'Ver outros': 'Shuffle',
+  'Abrir página completa': 'Open full brand page',
+  'Famílias, história e linha completa': 'Families, history and full lineup',
+  'Tipo': 'Type',
+  'Ordenar': 'Sort',
+  'Todas as marcas': 'All brands',
+  'Jigs à venda no Japão': 'Jigs for sale in Japan',
+  'Provador de cores 3D': '3D color tester',
 };
 const avisados = new Set();
 export function tr(lang) {

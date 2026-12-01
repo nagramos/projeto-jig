@@ -6,20 +6,15 @@ import SecaoCab from '../components/SecaoCab.astro';
 import ProvadorCores from '../components/ProvadorCores.astro';
 import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
 import { temHubPeso, urlPeso } from '../lib/hubs.js';
-import { fabricantes, jigs, jigsVerticais, ultimos, FAIXAS, faixasDoJig, paises, totalJigsMarca, videosCatalogo, noticias } from '../lib/dados.js';
+import { fabricantes, jigs, jigsVerticais, ultimos, FAIXAS, faixasDoJig, paises, videosCatalogo } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
 const total = jigs.length;
+const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
 
-// Top 12 marcas por quantidade de jigs (com logo) para a grade limpa da Home
-const topMarcas = [...fabricantes]
-  .filter(f => f.logo && totalJigsMarca(f) > 0)
-  .sort((a, b) => totalJigsMarca(b) - totalJigsMarca(a) || a.name.localeCompare(b.name))
-  .slice(0, 12);
-
-// Cores em destaque para a aba "Cor"
+// Cores em destaque para a aba "Por Cor"
 const LINHA_COR = ['glow', 'iwashi', 'akakin', 'blue-pink', 'zebra', 'keimura', 'chartreuse', 'holo'];
 const coresLinha = LINHA_COR.map(s => termosCor.find(x => x.slug === s)).filter(x => x?.quadro?.length === 3);
 const nTermosCor = termosCor.filter(x => x.fotos.length).length;
@@ -27,17 +22,14 @@ const nTermosCor = termosCor.filter(x => x.fotos.length).length;
 // Contagem por faixa de peso
 const porFaixa = Object.fromEntries(FAIXAS.map(f => [f.id, jigs.filter(j => faixasDoJig(j).includes(f.id)).length]));
 
-// Vitrine real de jigs (3 abas: Recentes, Pesca vertical, Mais cores)
-const vitRecentes = ultimos(8);
+// Vitrine de 10 jigs (5x2 no desktop, 2x5 no celular — fecha linhas perfeitamente)
+// A aba "Descoberta" sorteia 10 jigs novos a cada acesso no navegador (1 por marca); o HTML já sai com 10 recentes para SEO.
+const vitRecentes = ultimos(10);
 const vitVertical = (() => {
   const vistos = new Set();
-  const l = jigsVerticais.filter(j => j.images?.main && !vistos.has(j.manufacturer) && vistos.add(j.manufacturer)).slice(0, 8);
-  return l.length >= 4 ? l : jigsVerticais.filter(j => j.images?.main).slice(0, 8);
+  const l = jigsVerticais.filter(j => j.images?.main && !vistos.has(j.manufacturer) && vistos.add(j.manufacturer)).slice(0, 10);
+  return l.length >= 5 ? l : jigsVerticais.filter(j => j.images?.main).slice(0, 10);
 })();
-const vitMaisCores = [...jigs]
-  .filter(j => j.images?.main && (j.colors?.length || 0) > 0)
-  .sort((a, b) => (b.colors?.length || 0) - (a.colors?.length || 0))
-  .slice(0, 8);
 
 // Ilustração do topo: 3 cores da Jigpara Short
 const short = jigs.find(j => j.id === 'major-craft/jigpara-short');
@@ -50,13 +42,13 @@ const homeJs = {
   sugestoes: t('Sugestões'),
   cores: t('cores'),
   cor: t('cor'),
-  ver: t('Ver'),
+  fora: t('Fora de linha'),
   abrir3d: t('Abrir provador de cores 3D'),
   fechar3d: t('Fechar provador 3D'),
 };
 ---
 <Base ativo="" lang={lang} alternates={{ pt: '/', en: '/en/' }} jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Jigpedia', url: SITE + '/', inLanguage: ['pt-BR', 'en'], description: t('Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.'), potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + rota(lang, '/jigs/') + '?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } }]}>
-  <!-- 1. Hero focado em Busca com Autocomplete + Atalhos Rápidos -->
+  <!-- 1. Hero focado em Busca com Autocomplete + 1 linha limpa de atalhos -->
   <div class="hero" slot="head">
     <div class="txt">
       <p class="sub">{t('A enciclopédia dos jigs de todo o mundo')}</p>
@@ -72,11 +64,9 @@ const homeJs = {
         <div class="hero-sug" id="hero-sug" hidden></div>
       </div>
       <div class="hero-atalhos">
-        <a href={temHubPeso('31-40') ? urlPeso('31-40', lang) : rota(lang, '/jigs/?peso=31-40')}>31–40 g</a>
-        {jigsVerticais.length > 0 && <a href={rota(lang, '/jigs/pesca-vertical/')}>{t('Pesca vertical')}</a>}
-        <a href={rota(lang, '/jigs/?tipo=tg')}>{t('Tungstênio (TG)')}</a>
-        <button type="button" class="hero-chip-btn" data-abrir-provador>{t('Provador 3D')}</button>
-        <a class="destaque" href={rota(lang, '/jigs-a-venda/')}>{t('Jigs à venda')} →</a>
+        <a class="destaque" href={rota(lang, '/jigs-a-venda/')}>{t('Jigs à venda no Japão')} →</a>
+        <button type="button" class="hero-chip-btn" data-abrir-provador>{t('Provador de cores 3D')}</button>
+        <button type="button" class="hero-chip-btn" data-ir-marcas>{t('Todas as marcas')}</button>
       </div>
       <div class="stats">
         <div><b>{fabricantes.length}</b><span>{t('marcas')}</span></div>
@@ -90,37 +80,29 @@ const homeJs = {
       <div class="sun"></div>
       {arte[0] && <img class="j3" src={arte[0]} alt="" width="800" height="800" fetchpriority="high" decoding="async">}
       {arte[1] && <img class="j1" src={arte[1]} alt="" width="800" height="800" fetchpriority="high" decoding="async">}
-      {arte[2] && <img class="j2" src={arte[2]} alt="" width="800" height="800" decoding="async">}
+      {arte[2] && <img class="j2" src={arte[2]} alt="" width="800" height="800" fetchpriority="high" decoding="async">}
     </div>
   </div>
 
   <main id="conteudo">
-    <!-- 2. Principais Marcas (Grid limpo + link para todas as 269 A–Z) -->
-    <section class="home-sec home-marcas" id="fabricantes" aria-labelledby="marcas-titulo">
-      <div class="wrap">
-        <SecaoCab rotulo={t('Marcas')} titulo={t('Principais marcas')} href={rota(lang, '/fabricantes/')} link={t('Todas as {n} marcas (A–Z)', { n: fabricantes.length })} id="marcas-titulo" />
-        <div class="home-marcas-grid">
-          {topMarcas.map((f, i) => <BrandTile fab={f} lang={lang} prioridade={i < 4} />)}
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Explorar por Atributo (Módulo unificado em 3 abas: Peso / Cor / Modalidade) -->
+    <!-- 2. Bloco Unificado "Explore os jigs" (4 abas bem visíveis à esquerda: Peso · Cor · Modalidade · Marcas A–Z) -->
     <section class="home-sec home-atributos" id="atributos" aria-labelledby="atributos-titulo">
       <div class="wrap">
         <div class="attr-box">
-          <div class="attr-cab">
+          <div class="attr-cab-v2">
             <div>
-              <span class="sh-rot">{t('Descoberta rápida')}</span>
-              <h2 id="atributos-titulo">{t('Explore por atributo')}</h2>
+              <span class="sh-rot">{t('Catálogo')}</span>
+              <h2 id="atributos-titulo">{t('Explore os jigs')}</h2>
             </div>
-            <div class="attr-abas" role="tablist" aria-label={t('Explore por atributo')}>
-              <button type="button" role="tab" aria-selected="true" aria-controls="tab-peso" id="btn-tab-peso">{t('Peso')}</button>
-              <button type="button" role="tab" aria-selected="false" aria-controls="tab-cor" id="btn-tab-cor">{t('Cor')}</button>
+            <div class="attr-abas-v2" role="tablist" aria-label={t('Explore os jigs')}>
+              <button type="button" role="tab" aria-selected="true" aria-controls="tab-peso" id="btn-tab-peso">{t('Por Peso')}</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="tab-cor" id="btn-tab-cor">{t('Por Cor')}</button>
               <button type="button" role="tab" aria-selected="false" aria-controls="tab-mod" id="btn-tab-mod">{t('Modalidade')}</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="tab-marcas" id="btn-tab-marcas">{t('Marcas (A–Z)')}</button>
             </div>
           </div>
 
+          <!-- Aba 1 (padrão): Por Peso -->
           <div class="attr-painel" id="tab-peso" role="tabpanel" aria-labelledby="btn-tab-peso">
             <div class="regua-wrap">
               <div class="regua">
@@ -129,6 +111,7 @@ const homeJs = {
             </div>
           </div>
 
+          <!-- Aba 2: Por Cor -->
           <div class="attr-painel" id="tab-cor" role="tabpanel" aria-labelledby="btn-tab-cor" hidden>
             <div class="cor-linha-trilho rolavel">
               {coresLinha.map(x => (
@@ -145,20 +128,40 @@ const homeJs = {
             </div>
           </div>
 
+          <!-- Aba 3: Modalidade (ordem: 1º Jigs à venda · 2º TG · 3º Pesca vertical) -->
           <div class="attr-painel" id="tab-mod" role="tabpanel" aria-labelledby="btn-tab-mod" hidden>
             <div class="mod-grade">
-              <a class="mod-card" href={rota(lang, '/jigs/pesca-vertical/')}>
-                <b>{t('Pesca vertical')}</b>
-                <span>{t('{n} jigs', { n: jigsVerticais.length })} · Slow Jig &amp; Speed Jig</span>
+              <a class="mod-card mod-venda" href={rota(lang, '/jigs-a-venda/')}>
+                <b>{t('Jigs à venda no Japão')}</b>
+                <span>Yahoo! Auctions · Tackle Berry · Yellowfish</span>
               </a>
               <a class="mod-card" href={rota(lang, '/jigs/?tipo=tg')}>
                 <b>{t('Tungstênio (TG)')}</b>
                 <span>{t('Jigs de TG')} · {t('Catálogo')}</span>
               </a>
-              <a class="mod-card mod-venda" href={rota(lang, '/jigs-a-venda/')}>
-                <b>{t('Jigs à venda')} ({t('no Japão')})</b>
-                <span>Yahoo! Auctions · Tackle Berry · Yellowfish</span>
+              <a class="mod-card" href={rota(lang, '/jigs/pesca-vertical/')}>
+                <b>{t('Pesca vertical')}</b>
+                <span>{t('{n} jigs', { n: jigsVerticais.length })} · Slow Jig &amp; Speed Jig</span>
               </a>
+            </div>
+          </div>
+
+          <!-- Aba 4: Marcas (A–Z) com alfabeto + filtro + logos deslizando -->
+          <div class="attr-painel" id="tab-marcas" role="tabpanel" aria-labelledby="btn-tab-marcas" hidden>
+            <div class="marcas-tab-topo">
+              <div class="letters" id="letters">
+                {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => <button type="button" data-l={l} disabled={!letras.has(l)} aria-label={t('Marcas com {l}', { l })}>{l}</button>)}
+              </div>
+              <div class="marcas-tab-ctrl">
+                <input type="search" id="home-marca-q" class="input" placeholder={t('Filtrar marca…')} aria-label={t('Filtrar marca…')}>
+                <div class="arrows"><button type="button" id="prev" aria-label={t('Anterior')}>‹</button><button type="button" id="next" aria-label={t('Próximo')}>›</button></div>
+              </div>
+            </div>
+            <div class="brands rolavel home-brands-rail" id="brands">
+              {fabricantes.map(f => <BrandTile fab={f} lang={lang} />)}
+            </div>
+            <div class="attr-pe-acoes">
+              <a href={rota(lang, '/fabricantes/')}>{t('Todas as {n} marcas (A–Z)', { n: fabricantes.length })} →</a>
             </div>
           </div>
         </div>
@@ -170,22 +173,28 @@ const homeJs = {
       <ProvadorCores lang={lang} />
     </div>
 
-    <!-- 4. Vitrine Real de Modelos (Jigs no centro da Home) -->
+    <!-- 3. Vitrine Real de 10 Jigs (5x2 sem linha quebrada, dinâmica a cada acesso) -->
     <section class="home-sec home-vitrine" aria-labelledby="vitrine-titulo">
       <div class="wrap">
-        <div class="vit-cab">
+        <div class="vit-cab-v2">
           <div>
             <span class="sh-rot">{t('Catálogo vivo')}</span>
             <h2 id="vitrine-titulo">{t('Jigs em destaque')}</h2>
           </div>
-          <div class="vit-abas" role="tablist" aria-label={t('Jigs em destaque')}>
-            <button type="button" role="tab" aria-selected="true" aria-controls="vit-recentes" id="btn-vit-rec">{t('Recentes')}</button>
-            {vitVertical.length > 0 && <button type="button" role="tab" aria-selected="false" aria-controls="vit-vertical" id="btn-vit-ver">{t('Pesca vertical')}</button>}
-            <button type="button" role="tab" aria-selected="false" aria-controls="vit-cores" id="btn-vit-cor">{t('Mais cores')}</button>
+          <div class="vit-ctrl-v2">
+            <div class="attr-abas-v2" role="tablist" aria-label={t('Jigs em destaque')}>
+              <button type="button" role="tab" aria-selected="true" aria-controls="vit-descoberta" id="btn-vit-desc">{t('Descoberta')}</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="vit-recentes" id="btn-vit-rec">{t('Recentes')}</button>
+              {vitVertical.length > 0 && <button type="button" role="tab" aria-selected="false" aria-controls="vit-vertical" id="btn-vit-ver">{t('Pesca vertical')}</button>}
+            </div>
+            <button type="button" class="btn-sortear" id="btn-sortear" title={t('Ver outros')}>↻ {t('Ver outros')}</button>
           </div>
         </div>
 
-        <div class="grid-jigs" id="vit-recentes" role="tabpanel" aria-labelledby="btn-vit-rec">
+        <div class="grid-jigs" id="vit-descoberta" role="tabpanel" aria-labelledby="btn-vit-desc">
+          {vitRecentes.map(j => <JigCard jig={j} lang={lang} />)}
+        </div>
+        <div class="grid-jigs" id="vit-recentes" role="tabpanel" aria-labelledby="btn-vit-rec" hidden>
           {vitRecentes.map(j => <JigCard jig={j} lang={lang} />)}
         </div>
         {vitVertical.length > 0 && (
@@ -193,9 +202,6 @@ const homeJs = {
             {vitVertical.map(j => <JigCard jig={j} lang={lang} />)}
           </div>
         )}
-        <div class="grid-jigs" id="vit-cores" role="tabpanel" aria-labelledby="btn-vit-cor" hidden>
-          {vitMaisCores.map(j => <JigCard jig={j} lang={lang} />)}
-        </div>
 
         <div class="vit-mais">
           <a class="btn indigo" href={rota(lang, '/jigs/')}>{t('Explorar todos os {n} jigs', { n: total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR') })} →</a>
@@ -203,7 +209,7 @@ const homeJs = {
       </div>
     </section>
 
-    <!-- 5. Rodapé de descoberta na ordem: 1) App e Jogo · 2) Aprenda · 3) Vídeos -->
+    <!-- 4. Rodapé de descoberta na ordem: 1) App e Jogo · 2) Aprenda · 3) Vídeos -->
     <section class="home-eco" aria-labelledby="eco-titulo">
       <div class="wrap">
         <SecaoCab rotulo={t('Mais do Jigpedia')} titulo={t('Do Jigpedia para a água')} id="eco-titulo" />
@@ -237,39 +243,95 @@ const homeJs = {
 <script>
   import { norm, pontua } from '../lib/busca.js';
   const CFG = JSON.parse(document.getElementById('home-v2-cfg').textContent);
-
-  // Abas genéricas (Atributos e Vitrine)
-  document.querySelectorAll('[role="tablist"]').forEach(list => {
-    const tabs = [...list.querySelectorAll('[role="tab"]')];
-    tabs.forEach(tab => tab.addEventListener('click', () => {
-      tabs.forEach(t => {
-        const on = t === tab;
-        t.setAttribute('aria-selected', String(on));
-        const p = document.getElementById(t.getAttribute('aria-controls'));
-        if (p) p.hidden = !on;
-      });
-    }));
-  });
-
-  // Autocomplete instantâneo na busca do Hero (carrega /jigs/indice.json só ao digitar)
-  const inp = document.getElementById('busca-hero');
-  const box = document.getElementById('hero-sug');
-  let idx = null, loading = null;
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+  // Abas (Explore os jigs e Vitrine)
+  function ativarAba(tab) {
+    const list = tab.closest('[role="tablist"]');
+    if (!list) return;
+    list.querySelectorAll('[role="tab"]').forEach(t => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', String(on));
+      const p = document.getElementById(t.getAttribute('aria-controls'));
+      if (p) p.hidden = !on;
+    });
+    const sortBtn = document.getElementById('btn-sortear');
+    if (sortBtn && list.closest('.home-vitrine')) sortBtn.hidden = tab.id !== 'btn-vit-desc';
+  }
+  document.querySelectorAll('[role="tablist"] [role="tab"]').forEach(tab => tab.addEventListener('click', () => ativarAba(tab)));
+
+  // Botão "Todas as marcas" no Hero -> abre a aba Marcas (A-Z) e rola até lá
+  document.querySelectorAll('[data-ir-marcas]').forEach(btn => btn.addEventListener('click', () => {
+    const tab = document.getElementById('btn-tab-marcas');
+    if (tab) ativarAba(tab);
+    document.getElementById('atributos')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }));
+
+  // Aba Marcas (A-Z): setas, salto por letra e filtro rápido
+  const brandsBox = document.getElementById('brands');
+  if (brandsBox) {
+    const passo = () => brandsBox.clientWidth * 0.8;
+    document.getElementById('prev')?.addEventListener('click', () => brandsBox.scrollBy({ left: -passo(), behavior: 'smooth' }));
+    document.getElementById('next')?.addEventListener('click', () => brandsBox.scrollBy({ left: passo(), behavior: 'smooth' }));
+    document.querySelectorAll('#letters button').forEach(b => b.addEventListener('click', () => {
+      const el = brandsBox.querySelector(`.brand:not([hidden])[data-l="${b.dataset.l}"]`);
+      if (el) brandsBox.scrollTo({ left: el.offsetLeft, behavior: 'smooth' });
+    }));
+    const mq = document.getElementById('home-marca-q');
+    mq?.addEventListener('input', () => {
+      const q = norm(mq.value);
+      brandsBox.querySelectorAll('.brand').forEach(el => {
+        const nome = norm(el.querySelector('.cap span')?.textContent || el.textContent || '');
+        el.hidden = !!q && !nome.includes(q);
+      });
+      brandsBox.scrollTo({ left: 0 });
+    });
+  }
+
+  // Índice compartilhado para Autocomplete + Vitrine dinâmica de 10 jigs
+  let idx = null, loading = null;
   async function ensureIdx() {
     if (idx) return idx;
     if (!loading) loading = fetch(CFG.indiceUrl).then(r => r.json()).then(d => (idx = d));
     return loading;
   }
 
+  const cartao = j => `<a class="card" href="${esc(j.u)}"><div class="img"><img src="${esc(j.i)}" alt="${esc(j.m ? j.m + ' ' + j.n : j.n)}" loading="lazy" decoding="async">${window.jigFav.html('jig:' + j.d, true)}</div><div class="body"><div class="mk">${esc(j.m)}</div><h3><span class="nm">${esc(j.n)}</span>${j.o ? `<span class="fora">${esc(CFG.fora)}</span>` : ''}</h3><div class="w"><span class="p">${esc(j.w)}</span>${j.c > 0 ? `<span class="c"><i aria-hidden="true"></i>${j.c} ${j.c === 1 ? CFG.cor : CFG.cores}</span>` : ''}</div></div></a>`;
+
+  async function sortearDescoberta() {
+    const box = document.getElementById('vit-descoberta');
+    if (!box) return;
+    const d = await ensureIdx();
+    const candidatos = d.itens.filter(j => j.i && !j.o && j.c >= 3);
+    // Embaralhamento Fisher-Yates e no máximo 1 jig por marca para máxima variedade
+    const copia = [...candidatos];
+    for (let i = copia.length - 1; i > 0; i--) {
+      const r = Math.floor(Math.random() * (i + 1));
+      [copia[i], copia[r]] = [copia[r], copia[i]];
+    }
+    const escolhidos = [], vistas = new Set();
+    for (const j of copia) {
+      if (vistas.has(j.f)) continue;
+      vistas.add(j.f);
+      escolhidos.push(j);
+      if (escolhidos.length >= 10) break;
+    }
+    if (escolhidos.length === 10) box.innerHTML = escolhidos.map(cartao).join('');
+  }
+  document.getElementById('btn-sortear')?.addEventListener('click', sortearDescoberta);
+  // Dinâmico a cada acesso
+  sortearDescoberta();
+
+  // Autocomplete instantâneo na busca do Hero
+  const inp = document.getElementById('busca-hero');
+  const sugBox = document.getElementById('hero-sug');
   inp?.addEventListener('focus', () => { ensureIdx(); }, { once: true });
   inp?.addEventListener('input', async () => {
     const raw = inp.value.trim();
-    if (raw.length < 2) { box.hidden = true; return; }
+    if (raw.length < 2) { sugBox.hidden = true; return; }
     const d = await ensureIdx();
     const palavras = norm(raw).split(' ').filter(Boolean);
-    if (!palavras.length) { box.hidden = true; return; }
+    if (!palavras.length) { sugBox.hidden = true; return; }
     const achados = [];
     for (const c of d.itens) {
       const s = pontua(palavras, c, d.marcas[c.f] || '');
@@ -277,15 +339,15 @@ const homeJs = {
     }
     achados.sort((a, b) => b[0] - a[0]);
     const top = achados.slice(0, 6).map(x => x[1]);
-    if (!top.length) { box.hidden = true; return; }
-    box.innerHTML = `<div class="hs-rot">${esc(CFG.sugestoes)}</div>` + top.map(j =>
+    if (!top.length) { sugBox.hidden = true; return; }
+    sugBox.innerHTML = `<div class="hs-rot">${esc(CFG.sugestoes)}</div>` + top.map(j =>
       `<a class="hs-item" href="${esc(j.u)}">${j.i ? `<img src="${esc(j.i)}" alt="" loading="lazy">` : '<span class="hs-vazio"></span>'}<span><b>${esc(j.m)} · ${esc(j.n)}</b><small>${esc(j.w)}${j.c ? ` · ${j.c} ${j.c === 1 ? CFG.cor : CFG.cores}` : ''}</small></span><i>→</i></a>`
     ).join('');
-    box.hidden = false;
+    sugBox.hidden = false;
   });
 
-  document.addEventListener('click', e => { if (!e.target.closest('.hero-busca-wrap')) box.hidden = true; });
-  inp?.addEventListener('keydown', e => { if (e.key === 'Escape') box.hidden = true; });
+  document.addEventListener('click', e => { if (!e.target.closest('.hero-busca-wrap')) sugBox.hidden = true; });
+  inp?.addEventListener('keydown', e => { if (e.key === 'Escape') sugBox.hidden = true; });
 
   // Provador de cores 3D recolhido por padrão, com abertura sob demanda pela Home
   const provWrap = document.getElementById('prov-wrap');

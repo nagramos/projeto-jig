@@ -1822,3 +1822,64 @@ a.eco-card:hover{border-color:var(--indigo)}
 .cor-chip small{font-size:12px;color:var(--muted)}
 .cor-chip .p{margin:0;padding-left:6px;border-left:1px solid var(--line);font-size:11.5px;font-variant-numeric:tabular-nums}
 
+/* =====================================================================
+   Jigpedia v2.1 — Abas à esquerda, Marcas A-Z no card, Vitrine 5x2,
+   Filtros rotulados com contraste e Banner da Marca no Catálogo
+   ===================================================================== */
+.attr-cab-v2,.vit-cab-v2{display:flex;flex-direction:column;gap:14px;margin-bottom:20px}
+.attr-cab-v2 h2,.vit-cab-v2 h2{margin:4px 0 0;font-size:clamp(22px,2.8vw,28px);line-height:1.15;color:var(--indigo)}
+.attr-abas-v2{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.attr-abas-v2 button{min-height:42px;padding:0 18px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper);color:var(--indigo);font-size:14px;font-weight:700;transition:background .15s,border-color .15s,color .15s}
+.attr-abas-v2 button:hover{border-color:var(--indigo);background:#fff}
+.attr-abas-v2 button[aria-selected="true"]{background:var(--indigo);border-color:var(--indigo);color:#fff}
+
+.vit-ctrl-v2{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.vit-ctrl-v2 .attr-abas-v2{padding-bottom:0;border-bottom:0}
+.btn-sortear{min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--indigo);font-size:13.5px;font-weight:700;transition:border-color .15s,background .15s}
+.btn-sortear:hover{border-color:var(--shu);color:var(--shu);background:var(--shu-soft)}
+.btn-sortear[hidden]{display:none}
+
+.marcas-tab-topo{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
+.marcas-tab-ctrl{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.marcas-tab-ctrl .input{max-width:300px;min-height:42px;background:#fff}
+.home-brands-rail .brand{flex:0 0 116px;max-width:116px}
+.home-brands-rail .tile{height:88px}
+.home-brands-rail .tile img{max-height:46px;max-width:88%}
+
+/* Catálogo: filtros rotulados de alto contraste + Banner da Marca */
+.f-busca-wrap{position:relative;flex:1;min-width:0;display:flex;align-items:center}
+.f-busca-wrap svg{position:absolute;left:14px;width:18px;height:18px;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round;pointer-events:none}
+.f-busca-wrap .input{width:100%;padding-left:42px;background:#fff;border:1.5px solid #c9c3b6}
+.f-busca-wrap .input:focus{border-color:var(--indigo);outline:none;box-shadow:0 0 0 3px rgba(15,31,61,.1)}
+.f-campo{display:flex;flex-direction:column;gap:4px;min-width:0}
+.f-campo label{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.filtros-v2 .filtros-grade{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.filtros-v2 select{background:#fff;border:1.5px solid #c9c3b6;border-radius:8px;font-size:13.5px;font-weight:600;color:var(--ink);padding:0 10px}
+.filtros-v2 select:hover{border-color:var(--indigo)}
+.filtros-v2 select.ativo{background:#eef3fa;border-color:var(--indigo);color:var(--indigo)}
+@media (max-width:1100px){.filtros-v2 .filtros-grade{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){.filtros-v2 .filtros-grade{grid-template-columns:1fr 1fr}}
+
+.marca-banner{display:flex;flex-wrap:wrap;align-items:center;gap:16px 20px;margin:0 0 22px;padding:18px 20px;background:#fff;border:1.5px solid var(--indigo);border-radius:var(--r-lg);box-shadow:var(--sombra-cartao)}
+.marca-banner[hidden]{display:none}
+.mb-logo{width:84px;height:60px;flex:none;display:grid;place-items:center;padding:8px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.mb-logo.dark{background:var(--indigo);border-color:var(--indigo)}
+.mb-logo img{max-width:100%;max-height:100%;object-fit:contain}
+.mb-info{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:2px}
+.mb-info b{font-size:20px;color:var(--indigo);line-height:1.2}
+.mb-info b .jp{font-size:14px;font-weight:500;color:var(--muted);margin-left:6px}
+.mb-info span{font-size:13.5px;color:var(--muted)}
+.mb-acoes{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+/* Página /fabricantes/: busca + barra A-Z fixa */
+.filtros-marcas{display:grid;grid-template-columns:1.4fr 1fr auto;gap:12px;align-items:end}
+.filtros-marcas .input,.filtros-marcas select{background:#fff;border:1.5px solid #c9c3b6}
+.filtros-marcas .contagem{padding-bottom:10px}
+@media (max-width:700px){.filtros-marcas{grid-template-columns:1fr}}
+.fab-az{position:sticky;top:69px;z-index:20;display:flex;flex-wrap:wrap;gap:4px;margin:16px 0 8px;padding:10px 12px;background:rgba(247,245,240,.96);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:var(--r-md)}
+.fab-az a,.fab-az span{display:grid;place-items:center;min-width:30px;height:32px;border-radius:6px;font-size:13px;font-weight:700}
+.fab-az a{color:var(--indigo);background:#fff;border:1px solid var(--line)}
+.fab-az a:hover{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.fab-az span{color:var(--muted);opacity:.35}
+
+

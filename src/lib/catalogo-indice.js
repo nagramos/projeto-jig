@@ -1,7 +1,7 @@
 // Índice compacto do catálogo (/jigs/indice.json e /en/jigs/indice.json).
 // Carregado sob demanda pelo Catálogo (/jigs/) e pela busca com autocomplete da Home,
 // evitando embutir ~450 KB de JSON inline no HTML de cada página.
-import { jigs, fabricantes, fabricante, urlJig, pesos, faixaPesos, faixasDoJig, ehVertical, atualizadoEm } from './dados.js';
+import { jigs, fabricantes, fabricante, urlJig, urlFab, nomePais, pesos, faixaPesos, faixasDoJig, ehVertical, atualizadoEm, totalJigsMarca } from './dados.js';
 import { norm, camposBusca } from './busca.js';
 import { termosCor } from './cores.js';
 
@@ -23,6 +23,17 @@ const coresPorJig = (() => {
 
 export function gerarIndiceCatalogo(lang = 'pt') {
   const marcas = Object.fromEntries(fabricantes.map(f => [f.id, norm([f.name, f.nameJa].filter(Boolean).join(' '))]));
+  const fabsInfo = Object.fromEntries(fabricantes.map(f => [f.id, {
+    n: f.name,
+    ja: f.nameJa || '',
+    l: f.logo || '',
+    dk: f.logoBg === 'dark' ? 1 : 0,
+    p: f.country || '',
+    pn: nomePais(f.country, lang),
+    u: urlFab(f, lang),
+    t: totalJigsMarca(f),
+    ed: f.editorial ? 1 : 0,
+  }]));
   const itens = jigs.map(j => {
     const fab = fabricante(j.manufacturer);
     const ps = pesos(j);
@@ -50,5 +61,5 @@ export function gerarIndiceCatalogo(lang = 'pt') {
       dt: atualizadoEm(j),
     };
   });
-  return { marcas, itens };
+  return { marcas, fabsInfo, itens };
 }

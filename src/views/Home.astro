@@ -6,7 +6,8 @@ import SecaoCab from '../components/SecaoCab.astro';
 import ProvadorCores from '../components/ProvadorCores.astro';
 import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
 import { temHubPeso, urlPeso } from '../lib/hubs.js';
-import { fabricantes, jigs, jigsVerticais, ultimos, FAIXAS, faixasDoJig, paises, videosCatalogo } from '../lib/dados.js';
+import { fabricantes, jigs, jigsVerticais, FAIXAS, faixasDoJig, paises, videosCatalogo } from '../lib/dados.js';
+import { diaBrasilia, embaralha } from '../lib/sorteio.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 
 const { lang = 'pt' } = Astro.props;
@@ -22,13 +23,22 @@ const nTermosCor = termosCor.filter(x => x.fotos.length).length;
 // Contagem por faixa de peso
 const porFaixa = Object.fromEntries(FAIXAS.map(f => [f.id, jigs.filter(j => faixasDoJig(j).includes(f.id)).length]));
 
-// Vitrine de 5 jigs (1 linha limpa no desktop) — dinâmica a cada acesso
-const vitRecentes = ultimos(5);
-const vitVertical = (() => {
-  const vistos = new Set();
-  const l = jigsVerticais.filter(j => j.images?.main && !vistos.has(j.manufacturer) && vistos.add(j.manufacturer)).slice(0, 5);
-  return l.length >= 5 ? l : jigsVerticais.filter(j => j.images?.main).slice(0, 5);
-})();
+// Vitrine de 5 jigs (1 linha): sugestão aleatória do dia (1 por marca) + Vertical + TG
+const dia = diaBrasilia();
+const umPorMarca = (lista, n = 5) => {
+  const vistos = new Set(), out = [];
+  for (const j of lista) {
+    if (!j.images?.main || j.discontinued || vistos.has(j.manufacturer)) continue;
+    vistos.add(j.manufacturer);
+    out.push(j);
+    if (out.length >= n) break;
+  }
+  return out;
+};
+const ehTG = j => /\btg\b|tungst[eê]n|タングステン/i.test(`${j.name || ''} ${j.nameJa || ''} ${j.series || ''}`);
+const vitDia = umPorMarca(embaralha(jigs.filter(j => j.images?.main && !j.discontinued && (j.colors?.length || 0) >= 3), dia, 17), 5);
+const vitVertical = umPorMarca(embaralha(jigsVerticais, dia, 23), 5);
+const vitTG = umPorMarca(embaralha(jigs.filter(ehTG), dia, 31), 5);
 
 // Ilustração do topo: 3 cores da Jigpara Short
 const short = jigs.find(j => j.id === 'major-craft/jigpara-short');
@@ -172,7 +182,7 @@ const homeJs = {
       <ProvadorCores lang={lang} />
     </div>
 
-    <!-- 3. Vitrine Real de 5 Jigs (1 linha limpa no desktop, dinâmica a cada acesso) -->
+    <!-- 3. Vitrine Real de 5 Jigs (1 linha: sugestão do dia + 3 botões funcionais) -->
     <section class="home-sec home-vitrine" aria-labelledby="vitrine-titulo">
       <div class="wrap">
         <div class="vit-cab-v2">
@@ -181,24 +191,25 @@ const homeJs = {
             <h2 id="vitrine-titulo">{t('Jigs em destaque')}</h2>
           </div>
           <div class="vit-ctrl-v2">
-            <div class="attr-abas-v2" role="tablist" aria-label={t('Jigs em destaque')}>
-              <button type="button" role="tab" aria-selected="true" aria-controls="vit-descoberta" id="btn-vit-desc">{t('Descoberta')}</button>
-              <button type="button" role="tab" aria-selected="false" aria-controls="vit-recentes" id="btn-vit-rec">{t('Recentes')}</button>
-              {vitVertical.length > 0 && <button type="button" role="tab" aria-selected="false" aria-controls="vit-vertical" id="btn-vit-ver">{t('Pesca vertical')}</button>}
+            <div class="attr-abas-v2" role="group" aria-label={t('Jigs em destaque')}>
+              <button type="button" class="btn-descubra-novos" id="btn-sortear" aria-pressed="true">↻ {t('Descubra novos')}</button>
+              {vitVertical.length > 0 && <button type="button" data-vit-alvo="vit-vertical" aria-pressed="false">{t('Pesca vertical')}</button>}
+              {vitTG.length > 0 && <button type="button" data-vit-alvo="vit-tg" aria-pressed="false">{t('Tungstênio (TG)')}</button>}
             </div>
-            <button type="button" class="btn-sortear" id="btn-sortear" title={t('Ver outros')}>↻ {t('Ver outros')}</button>
           </div>
         </div>
 
-        <div class="grid-jigs" id="vit-descoberta" role="tabpanel" aria-labelledby="btn-vit-desc">
-          {vitRecentes.map(j => <JigCard jig={j} lang={lang} />)}
-        </div>
-        <div class="grid-jigs" id="vit-recentes" role="tabpanel" aria-labelledby="btn-vit-rec" hidden>
-          {vitRecentes.map(j => <JigCard jig={j} lang={lang} />)}
+        <div class="grid-jigs" id="vit-descoberta">
+          {vitDia.map(j => <JigCard jig={j} lang={lang} />)}
         </div>
         {vitVertical.length > 0 && (
-          <div class="grid-jigs" id="vit-vertical" role="tabpanel" aria-labelledby="btn-vit-ver" hidden>
+          <div class="grid-jigs" id="vit-vertical" hidden>
             {vitVertical.map(j => <JigCard jig={j} lang={lang} />)}
+          </div>
+        )}
+        {vitTG.length > 0 && (
+          <div class="grid-jigs" id="vit-tg" hidden>
+            {vitTG.map(j => <JigCard jig={j} lang={lang} />)}
           </div>
         )}
 
@@ -244,7 +255,7 @@ const homeJs = {
   const CFG = JSON.parse(document.getElementById('home-v2-cfg').textContent);
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-  // Abas (Explore os jigs e Vitrine)
+  // Abas (Explore os jigs)
   function ativarAba(tab) {
     const list = tab.closest('[role="tablist"]');
     if (!list) return;
@@ -254,8 +265,6 @@ const homeJs = {
       const p = document.getElementById(t.getAttribute('aria-controls'));
       if (p) p.hidden = !on;
     });
-    const sortBtn = document.getElementById('btn-sortear');
-    if (sortBtn && list.closest('.home-vitrine')) sortBtn.hidden = tab.id !== 'btn-vit-desc';
   }
   document.querySelectorAll('[role="tablist"] [role="tab"]').forEach(tab => tab.addEventListener('click', () => ativarAba(tab)));
 
@@ -287,7 +296,7 @@ const homeJs = {
     });
   }
 
-  // Índice compartilhado para Autocomplete + Vitrine dinâmica de 5 jigs (1 linha)
+  // Índice compartilhado para Autocomplete + botão "↻ Descubra novos"
   let idx = null, loading = null;
   async function ensureIdx() {
     if (idx) return idx;
@@ -297,9 +306,22 @@ const homeJs = {
 
   const cartao = j => `<a class="card" href="${esc(j.u)}"><div class="img"><img src="${esc(j.i)}" alt="${esc(j.m ? j.m + ' ' + j.n : j.n)}" loading="lazy" decoding="async">${window.jigFav.html('jig:' + j.d, true)}</div><div class="body"><div class="mk">${esc(j.m)}</div><h3><span class="nm">${esc(j.n)}</span>${j.o ? `<span class="fora">${esc(CFG.fora)}</span>` : ''}</h3><div class="w"><span class="p">${esc(j.w)}</span>${j.c > 0 ? `<span class="c"><i aria-hidden="true"></i>${j.c} ${j.c === 1 ? CFG.cor : CFG.cores}</span>` : ''}</div></div></a>`;
 
+  const vitPaineis = ['vit-descoberta', 'vit-vertical', 'vit-tg'].map(id => document.getElementById(id)).filter(Boolean);
+  const vitBotoes = [...document.querySelectorAll('.home-vitrine .attr-abas-v2 button')];
+  function mostrarVitrine(idAlvo, btnAtivo) {
+    vitPaineis.forEach(p => { p.hidden = p.id !== idAlvo; });
+    vitBotoes.forEach(b => b.setAttribute('aria-pressed', String(b === btnAtivo)));
+  }
+
+  document.querySelectorAll('[data-vit-alvo]').forEach(btn => btn.addEventListener('click', () => {
+    mostrarVitrine(btn.dataset.vitAlvo, btn);
+  }));
+
   async function sortearDescoberta() {
     const box = document.getElementById('vit-descoberta');
+    const btn = document.getElementById('btn-sortear');
     if (!box) return;
+    mostrarVitrine('vit-descoberta', btn);
     const d = await ensureIdx();
     const candidatos = d.itens.filter(j => j.i && !j.o && j.c >= 3);
     const copia = [...candidatos];
@@ -317,8 +339,6 @@ const homeJs = {
     if (escolhidos.length === 5) box.innerHTML = escolhidos.map(cartao).join('');
   }
   document.getElementById('btn-sortear')?.addEventListener('click', sortearDescoberta);
-  // Dinâmico a cada acesso
-  sortearDescoberta();
 
   // Autocomplete instantâneo na busca do Hero
   const inp = document.getElementById('busca-hero');

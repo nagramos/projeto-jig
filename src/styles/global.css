@@ -1831,7 +1831,7 @@ a.eco-card:hover{border-color:var(--indigo)}
 .attr-abas-v2{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 .attr-abas-v2 button{min-height:42px;padding:0 18px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper);color:var(--indigo);font-size:14px;font-weight:700;transition:background .15s,border-color .15s,color .15s}
 .attr-abas-v2 button:hover{border-color:var(--indigo);background:#fff}
-.attr-abas-v2 button[aria-selected="true"]{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.attr-abas-v2 button[aria-selected="true"],.attr-abas-v2 button[aria-pressed="true"]{background:var(--indigo);border-color:var(--indigo);color:#fff}
 
 .vit-ctrl-v2{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 .vit-ctrl-v2 .attr-abas-v2{padding-bottom:0;border-bottom:0}

@@ -135,8 +135,10 @@ async function buscarYahooAuctions({ termosMarca, modelo, peso, modo, minYen, ma
   const obrigatorias = [];
   const opcionais = [];
 
-  if (termosMarca.length === 1) obrigatorias.push(termosMarca[0]);
-  else if (termosMarca.length > 1) opcionais.push(...termosMarca);
+  // Marcas cujo nome em katakana repete um nome de cor (ex.: ブルーブルー) precisam de aspas no Yahoo! Auctions para não casar com "ブルー" (azul)
+  const termoYahoo = t => (/^(ブルーブルー|レッド|ピンク|ゴールド|シルバー)$/i.test(t) ? `"${t}"` : t);
+  if (termosMarca.length === 1) obrigatorias.push(termoYahoo(termosMarca[0]));
+  else if (termosMarca.length > 1) opcionais.push(...termosMarca.map(termoYahoo));
 
   if (modelo) obrigatorias.push(modelo);
   if (peso) obrigatorias.push(peso);
@@ -392,6 +394,25 @@ export async function executarBuscaGarimpo(searchParams) {
     ...resBerry.itens,
     ...resYellow.itens,
   ];
+
+  // Garante que buscas por marca (ex.: BLUEBLUE / ブルーブルー) não tragam anúncios genéricos só com a cor "azul" (ブルー) ou spam de descrição
+  const ehBuscaMarca = termosMarca.length > 0 && !(termosMarca.length === 1 && termosMarca[0] === 'メタルジグ');
+  if (ehBuscaMarca) {
+    const alvos = [...termosMarca, ...nomesAlt]
+      .flatMap(x => {
+        const n = normalizarJp(x).toUpperCase();
+        // Aceita também variação com espaço para nomes compostos como BLUEBLUE -> BLUE BLUE
+        return n === 'BLUEBLUE' ? [n, 'BLUE BLUE'] : [n];
+      })
+      .filter(Boolean);
+    const modNorm = modelo ? normalizarJp(modelo).toUpperCase() : '';
+    itens = itens.filter(it => {
+      const tit = normalizarJp(it.title || '').toUpperCase();
+      if (alvos.some(a => tit.includes(a))) return true;
+      if (modNorm && tit.includes(modNorm)) return true;
+      return false;
+    });
+  }
 
   const removidosSpam = ocultarSpam ? itens.filter(i => i.spamSuspect).length : 0;
   if (ocultarSpam) itens = itens.filter(i => !i.spamSuspect);

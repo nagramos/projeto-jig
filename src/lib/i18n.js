@@ -238,6 +238,7 @@ const EN = {
   'Todas as marcas': 'All brands',
   'Jigs à venda no Japão': 'Jigs for sale in Japan',
   'Provador de cores 3D': '3D color tester',
+  'Cores em 3D': 'Colors in 3D',
 };
 const avisados = new Set();
 export function tr(lang) {

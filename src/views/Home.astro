@@ -22,13 +22,12 @@ const nTermosCor = termosCor.filter(x => x.fotos.length).length;
 // Contagem por faixa de peso
 const porFaixa = Object.fromEntries(FAIXAS.map(f => [f.id, jigs.filter(j => faixasDoJig(j).includes(f.id)).length]));
 
-// Vitrine de 10 jigs (5x2 no desktop, 2x5 no celular — fecha linhas perfeitamente)
-// A aba "Descoberta" sorteia 10 jigs novos a cada acesso no navegador (1 por marca); o HTML já sai com 10 recentes para SEO.
-const vitRecentes = ultimos(10);
+// Vitrine de 5 jigs (1 linha limpa no desktop) — dinâmica a cada acesso
+const vitRecentes = ultimos(5);
 const vitVertical = (() => {
   const vistos = new Set();
-  const l = jigsVerticais.filter(j => j.images?.main && !vistos.has(j.manufacturer) && vistos.add(j.manufacturer)).slice(0, 10);
-  return l.length >= 5 ? l : jigsVerticais.filter(j => j.images?.main).slice(0, 10);
+  const l = jigsVerticais.filter(j => j.images?.main && !vistos.has(j.manufacturer) && vistos.add(j.manufacturer)).slice(0, 5);
+  return l.length >= 5 ? l : jigsVerticais.filter(j => j.images?.main).slice(0, 5);
 })();
 
 // Ilustração do topo: 3 cores da Jigpara Short
@@ -65,7 +64,7 @@ const homeJs = {
       </div>
       <div class="hero-atalhos">
         <a class="destaque" href={rota(lang, '/jigs-a-venda/')}>{t('Jigs à venda no Japão')} →</a>
-        <button type="button" class="hero-chip-btn" data-abrir-provador>{t('Provador de cores 3D')}</button>
+        <button type="button" class="hero-chip-btn" data-abrir-provador>{t('Cores em 3D')}</button>
         <button type="button" class="hero-chip-btn" data-ir-marcas>{t('Todas as marcas')}</button>
       </div>
       <div class="stats">
@@ -85,7 +84,7 @@ const homeJs = {
   </div>
 
   <main id="conteudo">
-    <!-- 2. Bloco Unificado "Explore os jigs" (4 abas bem visíveis à esquerda: Peso · Cor · Modalidade · Marcas A–Z) -->
+    <!-- 2. Bloco Unificado "Explore os jigs" (ordem: Peso · Marcas · Cores [aberta] · Modalidade) -->
     <section class="home-sec home-atributos" id="atributos" aria-labelledby="atributos-titulo">
       <div class="wrap">
         <div class="attr-box">
@@ -95,15 +94,15 @@ const homeJs = {
               <h2 id="atributos-titulo">{t('Explore os jigs')}</h2>
             </div>
             <div class="attr-abas-v2" role="tablist" aria-label={t('Explore os jigs')}>
-              <button type="button" role="tab" aria-selected="true" aria-controls="tab-peso" id="btn-tab-peso">{t('Por Peso')}</button>
-              <button type="button" role="tab" aria-selected="false" aria-controls="tab-cor" id="btn-tab-cor">{t('Por Cor')}</button>
-              <button type="button" role="tab" aria-selected="false" aria-controls="tab-mod" id="btn-tab-mod">{t('Modalidade')}</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="tab-peso" id="btn-tab-peso">{t('Por Peso')}</button>
               <button type="button" role="tab" aria-selected="false" aria-controls="tab-marcas" id="btn-tab-marcas">{t('Marcas (A–Z)')}</button>
+              <button type="button" role="tab" aria-selected="true" aria-controls="tab-cor" id="btn-tab-cor">{t('Por Cor')}</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="tab-mod" id="btn-tab-mod">{t('Modalidade')}</button>
             </div>
           </div>
 
-          <!-- Aba 1 (padrão): Por Peso -->
-          <div class="attr-painel" id="tab-peso" role="tabpanel" aria-labelledby="btn-tab-peso">
+          <!-- Aba 1: Por Peso -->
+          <div class="attr-painel" id="tab-peso" role="tabpanel" aria-labelledby="btn-tab-peso" hidden>
             <div class="regua-wrap">
               <div class="regua">
                 {FAIXAS.map(f => <a href={temHubPeso(f.id) ? urlPeso(f.id, lang) : rota(lang, `/jigs/?peso=${f.id}`)}>{t(f.label)}<span>{t('{n} jigs', { n: porFaixa[f.id] || 0 })}</span></a>)}
@@ -111,42 +110,7 @@ const homeJs = {
             </div>
           </div>
 
-          <!-- Aba 2: Por Cor -->
-          <div class="attr-painel" id="tab-cor" role="tabpanel" aria-labelledby="btn-tab-cor" hidden>
-            <div class="cor-linha-trilho rolavel">
-              {coresLinha.map(x => (
-                <a class="cor-quadro" href={urlTermoCor(x, lang)}>
-                  <span class="cor-pilha">{x.quadro.map(src => <img src={src} alt="" loading="lazy" decoding="async">)}</span>
-                  <span class="cor-nome">{x.nome}</span>
-                  <span class="cor-sub"><span class="jp">{x.ja}</span></span>
-                </a>
-              ))}
-            </div>
-            <div class="attr-pe-acoes">
-              <button type="button" class="btn indigo" id="btn-toggle-prov" aria-expanded="false" aria-controls="prov-wrap" data-abrir-provador>{t('Abrir provador de cores 3D')}</button>
-              <a href={urlCores(lang)}>{t('Todas as cores')} ({nTermosCor}) →</a>
-            </div>
-          </div>
-
-          <!-- Aba 3: Modalidade (ordem: 1º Jigs à venda · 2º TG · 3º Pesca vertical) -->
-          <div class="attr-painel" id="tab-mod" role="tabpanel" aria-labelledby="btn-tab-mod" hidden>
-            <div class="mod-grade">
-              <a class="mod-card mod-venda" href={rota(lang, '/jigs-a-venda/')}>
-                <b>{t('Jigs à venda no Japão')}</b>
-                <span>Yahoo! Auctions · Tackle Berry · Yellowfish</span>
-              </a>
-              <a class="mod-card" href={rota(lang, '/jigs/?tipo=tg')}>
-                <b>{t('Tungstênio (TG)')}</b>
-                <span>{t('Jigs de TG')} · {t('Catálogo')}</span>
-              </a>
-              <a class="mod-card" href={rota(lang, '/jigs/pesca-vertical/')}>
-                <b>{t('Pesca vertical')}</b>
-                <span>{t('{n} jigs', { n: jigsVerticais.length })} · Slow Jig &amp; Speed Jig</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Aba 4: Marcas (A–Z) com alfabeto + filtro + logos deslizando -->
+          <!-- Aba 2: Marcas (A–Z) com alfabeto + filtro + logos deslizando -->
           <div class="attr-painel" id="tab-marcas" role="tabpanel" aria-labelledby="btn-tab-marcas" hidden>
             <div class="marcas-tab-topo">
               <div class="letters" id="letters">
@@ -164,6 +128,41 @@ const homeJs = {
               <a href={rota(lang, '/fabricantes/')}>{t('Todas as {n} marcas (A–Z)', { n: fabricantes.length })} →</a>
             </div>
           </div>
+
+          <!-- Aba 3 (aberta por padrão): Por Cor -->
+          <div class="attr-painel" id="tab-cor" role="tabpanel" aria-labelledby="btn-tab-cor">
+            <div class="cor-linha-trilho rolavel">
+              {coresLinha.map(x => (
+                <a class="cor-quadro" href={urlTermoCor(x, lang)}>
+                  <span class="cor-pilha">{x.quadro.map(src => <img src={src} alt="" loading="lazy" decoding="async">)}</span>
+                  <span class="cor-nome">{x.nome}</span>
+                  <span class="cor-sub"><span class="jp">{x.ja}</span></span>
+                </a>
+              ))}
+            </div>
+            <div class="attr-pe-acoes">
+              <button type="button" class="btn indigo" id="btn-toggle-prov" aria-expanded="false" aria-controls="prov-wrap" data-abrir-provador>{t('Abrir provador de cores 3D')}</button>
+              <a href={urlCores(lang)}>{t('Todas as cores')} ({nTermosCor}) →</a>
+            </div>
+          </div>
+
+          <!-- Aba 4: Modalidade (ordem: 1º Jigs à venda · 2º TG · 3º Pesca vertical) -->
+          <div class="attr-painel" id="tab-mod" role="tabpanel" aria-labelledby="btn-tab-mod" hidden>
+            <div class="mod-grade">
+              <a class="mod-card mod-venda" href={rota(lang, '/jigs-a-venda/')}>
+                <b>{t('Jigs à venda no Japão')}</b>
+                <span>Yahoo! Auctions · Tackle Berry · Yellowfish</span>
+              </a>
+              <a class="mod-card" href={rota(lang, '/jigs/?tipo=tg')}>
+                <b>{t('Tungstênio (TG)')}</b>
+                <span>{t('Jigs de TG')} · {t('Catálogo')}</span>
+              </a>
+              <a class="mod-card" href={rota(lang, '/jigs/pesca-vertical/')}>
+                <b>{t('Pesca vertical')}</b>
+                <span>{t('{n} jigs', { n: jigsVerticais.length })} · Slow Jig &amp; Speed Jig</span>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -173,7 +172,7 @@ const homeJs = {
       <ProvadorCores lang={lang} />
     </div>
 
-    <!-- 3. Vitrine Real de 10 Jigs (5x2 sem linha quebrada, dinâmica a cada acesso) -->
+    <!-- 3. Vitrine Real de 5 Jigs (1 linha limpa no desktop, dinâmica a cada acesso) -->
     <section class="home-sec home-vitrine" aria-labelledby="vitrine-titulo">
       <div class="wrap">
         <div class="vit-cab-v2">
@@ -288,7 +287,7 @@ const homeJs = {
     });
   }
 
-  // Índice compartilhado para Autocomplete + Vitrine dinâmica de 10 jigs
+  // Índice compartilhado para Autocomplete + Vitrine dinâmica de 5 jigs (1 linha)
   let idx = null, loading = null;
   async function ensureIdx() {
     if (idx) return idx;
@@ -303,7 +302,6 @@ const homeJs = {
     if (!box) return;
     const d = await ensureIdx();
     const candidatos = d.itens.filter(j => j.i && !j.o && j.c >= 3);
-    // Embaralhamento Fisher-Yates e no máximo 1 jig por marca para máxima variedade
     const copia = [...candidatos];
     for (let i = copia.length - 1; i > 0; i--) {
       const r = Math.floor(Math.random() * (i + 1));
@@ -314,9 +312,9 @@ const homeJs = {
       if (vistas.has(j.f)) continue;
       vistas.add(j.f);
       escolhidos.push(j);
-      if (escolhidos.length >= 10) break;
+      if (escolhidos.length >= 5) break;
     }
-    if (escolhidos.length === 10) box.innerHTML = escolhidos.map(cartao).join('');
+    if (escolhidos.length === 5) box.innerHTML = escolhidos.map(cartao).join('');
   }
   document.getElementById('btn-sortear')?.addEventListener('click', sortearDescoberta);
   // Dinâmico a cada acesso

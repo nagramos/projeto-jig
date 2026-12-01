@@ -86,25 +86,27 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
           <button type="button" data-modo="tg" aria-pressed="false">{L('Tungstênio (TG)', 'Tungsten (TG)')}</button>
           <button type="button" data-modo="novidades" aria-pressed="false">{L('Recém-listados', 'Newly listed')}</button>
         </div>
-        <div class="gv-campos">
+        <div class="gv-campos gv-campos-top">
           <label class="gv-campo"><span>{L('Modelo', 'Model')}</span><select id="gv-sel-modelo"><option value="">{tx.todosModelos}</option></select></label>
           <label class="gv-campo"><span>{L('Peso', 'Weight')}</span><select id="gv-sel-peso"><option value="">{tx.qualquerPeso}</option></select></label>
-          <label class="gv-campo"><span>{L('Termo extra (opcional)', 'Extra term (optional)')}</span><input class="input" type="search" id="gv-extra" placeholder="グロー, スロー, 130g..." autocomplete="off"></label>
-          <label class="gv-campo"><span>{L('Tipo de compra', 'Purchase type')}</span>
-            <select id="gv-sel-venda"><option value="todos">{L('Leilão e preço fixo', 'Auction and fixed price')}</option><option value="fixo">{L('Só preço fixo', 'Fixed price only')}</option><option value="leilao">{L('Só leilão', 'Auction only')}</option></select></label>
-          <label class="gv-campo"><span>{L('Preço mínimo (¥)', 'Minimum price (¥)')}</span><input class="input" type="number" id="gv-min-yen" min="0" step="100" inputmode="numeric"></label>
-          <label class="gv-campo"><span>{L('Preço máximo (¥)', 'Maximum price (¥)')}</span><input class="input" type="number" id="gv-max-yen" min="0" step="500" inputmode="numeric"></label>
+          <div class="gv-campo gv-campo-btn">
+            <span aria-hidden="true">&nbsp;</span>
+            <button type="submit" class="btn gv-buscar" id="gv-btn-buscar">{tx.buscar}</button>
+          </div>
         </div>
-        <label class="gv-chk"><input type="checkbox" id="gv-sem-spam" checked> {L('Ocultar cópias e anúncios que só usam o nome da marca como isca', 'Hide copies and listings that only use the brand name as bait')}</label>
-        <p class="gv-termo">{tx.termoJp}: <code id="gv-query-jp">メタルジグ</code></p>
-        <button type="submit" class="btn gv-buscar" id="gv-btn-buscar">{tx.buscar}</button>
+        <details class="gv-avancado">
+          <summary>{L('Mais filtros (preço, leilão, termo extra)', 'More filters (price, auction, extra term)')}</summary>
+          <div class="gv-campos" style="margin-top:12px">
+            <label class="gv-campo"><span>{L('Termo extra (opcional)', 'Extra term (optional)')}</span><input class="input" type="search" id="gv-extra" placeholder="グロー, スロー, 130g..." autocomplete="off"></label>
+            <label class="gv-campo"><span>{L('Tipo de compra', 'Purchase type')}</span>
+              <select id="gv-sel-venda"><option value="todos">{L('Leilão e preço fixo', 'Auction and fixed price')}</option><option value="fixo">{L('Só preço fixo', 'Fixed price only')}</option><option value="leilao">{L('Só leilão', 'Auction only')}</option></select></label>
+            <label class="gv-campo"><span>{L('Preço mínimo (¥)', 'Minimum price (¥)')}</span><input class="input" type="number" id="gv-min-yen" min="0" step="100" inputmode="numeric"></label>
+            <label class="gv-campo"><span>{L('Preço máximo (¥)', 'Maximum price (¥)')}</span><input class="input" type="number" id="gv-max-yen" min="0" step="500" inputmode="numeric"></label>
+          </div>
+          <label class="gv-chk" style="margin-top:12px"><input type="checkbox" id="gv-sem-spam" checked> {L('Ocultar cópias e anúncios que só usam o nome da marca como isca', 'Hide copies and listings that only use the brand name as bait')}</label>
+          <p class="gv-termo" style="margin-top:10px">{tx.termoJp}: <code id="gv-query-jp">メタルジグ</code></p>
+        </details>
       </form>
-    </section>
-
-    <section aria-labelledby="gv-t3">
-      <div class="sec-head"><div><span class="kicker">{L('Outras lojas', 'Other shops')}</span><h2 id="gv-t3">{L('A mesma busca em outros sites do Japão', 'The same search on other Japanese sites')}</h2></div></div>
-      <p class="gv-nota">{L('Um toque abre a busca pronta, em japonês, na categoria de metal jigs.', 'One tap opens the ready-made search, in Japanese, in the metal jigs category.')}</p>
-      <div class="gv-atalhos" id="gv-atalhos"></div>
     </section>
 
     <section aria-labelledby="gv-res-titulo" class="gv-res">
@@ -128,6 +130,14 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
         </select></label>
       <div id="gv-estado" class="vazio-box gv-estado" hidden aria-live="polite"></div>
       <div id="gv-grade" class="gv-grade" aria-live="polite"></div>
+    </section>
+
+    <section aria-labelledby="gv-t3">
+      <details class="gv-outras-lojas">
+        <summary id="gv-t3">{L('Buscar o mesmo termo em outras 12 lojas do Japão (Mercari, Rakuten, Amazon JP, Buyee...)', 'Search the same term on 12 other Japanese sites (Mercari, Rakuten, Amazon JP, Buyee...)')}</summary>
+        <p class="gv-nota" style="margin-top:10px">{L('Um toque abre a busca pronta, em japonês, na categoria de metal jigs.', 'One tap opens the ready-made search, in Japanese, in the metal jigs category.')}</p>
+        <div class="gv-atalhos" id="gv-atalhos"></div>
+      </details>
     </section>
 
     <section class="gv-aviso" aria-labelledby="gv-aviso-t">
@@ -367,6 +377,11 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
 .gv-proxy{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:600;color:var(--ai)}
 .gv-aviso{padding:var(--e5);border-radius:var(--r-lg);background:var(--paper-2)}
 .gv-aviso h2{margin:0 0 var(--e3);font-size:18px}.gv-aviso ul{margin:0;padding-left:20px;font-size:14px;line-height:1.55}.gv-aviso li{margin:6px 0}
+.gv-campo-btn{justify-content:flex-end}.gv-campo-btn .gv-buscar{width:100%}
+.gv-avancado,.gv-outras-lojas{background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:12px 16px}
+.gv-avancado summary,.gv-outras-lojas summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--indigo);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:32px}
+.gv-avancado summary::after,.gv-outras-lojas summary::after{content:"▾";color:var(--muted)}
+.gv-avancado[open] summary::after,.gv-outras-lojas[open] summary::after{content:"▴"}
 @media (min-width:860px){.gv-campos{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:560px){.gv-buscar{justify-self:stretch}.gv-campos{grid-template-columns:1fr 1fr}.gv-campo:nth-child(3){grid-column:1/-1}}
+@media (max-width:560px){.gv-buscar{justify-self:stretch}.gv-campos{grid-template-columns:1fr 1fr}.gv-campos-top .gv-campo-btn{grid-column:1/-1}.gv-campos-top .gv-campo-btn span{display:none}.gv-avancado .gv-campo:first-child{grid-column:1/-1}}
 </style>

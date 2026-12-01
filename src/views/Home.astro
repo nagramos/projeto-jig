@@ -1,51 +1,82 @@
 ---
 import Base from '../layouts/Base.astro';
 import BrandTile from '../components/BrandTile.astro';
-import LinhaDescobrir from '../components/LinhaDescobrir.astro';
-import Noticias from '../components/Noticias.astro';
+import JigCard from '../components/JigCard.astro';
 import SecaoCab from '../components/SecaoCab.astro';
-import VideosHome from '../components/VideosHome.astro';
-import ProvadorCores from '../components/ProvadorCores.astro';
 import AprendaHome from '../components/AprendaHome.astro';
-import GarimpoHome from '../components/GarimpoHome.astro';
 import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
-import { temHubPeso, urlPeso, mapaPaisHub } from '../lib/hubs.js';
-import { fabricantes, jigs, home, fabricante, urlJig, urlFab, pesos, faixaPesos, FAIXAS, faixasDoJig, paises, nomePais } from '../lib/dados.js';
+import { temHubPeso, urlPeso } from '../lib/hubs.js';
+import { fabricantes, jigs, jigsVerticais, ultimos, FAIXAS, faixasDoJig, paises, nomePais, totalJigsMarca, videosCatalogo, noticias } from '../lib/dados.js';
 import { tr, rota, SITE } from '../lib/i18n.js';
 
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
-const nomeP = p => nomePais(p.code, lang);
-
 const total = jigs.length;
-const topPaises = paises.slice(0, 5);
-const continentes = Object.entries(Object.groupBy(paises, p => p.continente));
-const textosJs = { marca: t('marca'), marcas: t('marcas'), ver: t('Ver os jigs →'), limpar: t('Limpar'), video: t('Vídeo'), jigsUrl: rota(lang, '/jigs/'), paisHub: mapaPaisHub(lang) };
-const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
-// linha "Escolha pela cor": 8 termos do dicionário, cada um com as 3 fotos reais escolhidas
+
+// Top 12 marcas por quantidade de jigs (com logo) para a grade limpa da Home
+const topMarcas = [...fabricantes]
+  .filter(f => f.logo && totalJigsMarca(f) > 0)
+  .sort((a, b) => totalJigsMarca(b) - totalJigsMarca(a) || a.name.localeCompare(b.name))
+  .slice(0, 12);
+
+// Cores em destaque para a aba "Cor"
 const LINHA_COR = ['glow', 'iwashi', 'akakin', 'blue-pink', 'zebra', 'keimura', 'chartreuse', 'holo'];
 const coresLinha = LINHA_COR.map(s => termosCor.find(x => x.slug === s)).filter(x => x?.quadro?.length === 3);
 const nTermosCor = termosCor.filter(x => x.fotos.length).length;
-// quantos jigs há em cada faixa de peso (para a régua)
+
+// Contagem por faixa de peso
 const porFaixa = Object.fromEntries(FAIXAS.map(f => [f.id, jigs.filter(j => faixasDoJig(j).includes(f.id)).length]));
 
-// ilustração do topo: 3 cores da Jigpara Short
+// Vitrine real de jigs (3 abas: Recentes, Pesca vertical, Mais cores)
+const vitRecentes = ultimos(8);
+const vitVertical = (() => {
+  const vistos = new Set();
+  const l = jigsVerticais.filter(j => j.images?.main && !vistos.has(j.manufacturer) && vistos.add(j.manufacturer)).slice(0, 8);
+  return l.length >= 4 ? l : jigsVerticais.filter(j => j.images?.main).slice(0, 8);
+})();
+const vitMaisCores = [...jigs]
+  .filter(j => j.images?.main && (j.colors?.length || 0) > 0)
+  .sort((a, b) => (b.colors?.length || 0) - (a.colors?.length || 0))
+  .slice(0, 8);
+
+// Ilustração do topo: 3 cores da Jigpara Short
 const short = jigs.find(j => j.id === 'major-craft/jigpara-short');
 const corImg = code => short?.colors?.find(c => c.code === code)?.image;
 const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg('03')].filter(Boolean);
+
+const nVideos = videosCatalogo().length;
+const ultimaNoticia = noticias[0] || null;
+const homeJs = {
+  indiceUrl: rota(lang, '/jigs/indice.json'),
+  sugestoes: t('Sugestões'),
+  cores: t('cores'),
+  cor: t('cor'),
+  ver: t('Ver'),
+};
 ---
 <Base ativo="" lang={lang} alternates={{ pt: '/', en: '/en/' }} jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Jigpedia', url: SITE + '/', inLanguage: ['pt-BR', 'en'], description: t('Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.'), potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + rota(lang, '/jigs/') + '?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } }]}>
+  <!-- 1. Hero focado em Busca com Autocomplete + Atalhos Rápidos -->
   <div class="hero" slot="head">
     <div class="txt">
       <p class="sub">{t('A enciclopédia dos jigs de todo o mundo')}</p>
       <h1>Jigpedia</h1>
       <p class="tag">{t('Jigs para curiosos')}</p>
-      <form class="hero-busca" action={rota(lang, '/jigs/')} method="get" role="search">
-        <label class="sr-only" for="busca-hero">{t('Buscar')}</label>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-        <input id="busca-hero" name="q" type="search" placeholder={t('Digite marca ou modelo')} autocomplete="off" enterkeyhint="search">
-        <button class="btn" type="submit">{t('Buscar')} <i aria-hidden="true">→</i></button>
-      </form>
+      <div class="hero-busca-wrap">
+        <form class="hero-busca" action={rota(lang, '/jigs/')} method="get" role="search">
+          <label class="sr-only" for="busca-hero">{t('Buscar')}</label>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          <input id="busca-hero" name="q" type="search" placeholder={t('Digite marca ou modelo')} autocomplete="off" enterkeyhint="search">
+          <button class="btn" type="submit">{t('Buscar')} <i aria-hidden="true">→</i></button>
+        </form>
+        <div class="hero-sug" id="hero-sug" hidden></div>
+      </div>
+      <div class="hero-atalhos">
+        <a href={temHubPeso('31-40') ? urlPeso('31-40', lang) : rota(lang, '/jigs/?peso=31-40')}>31–40 g</a>
+        {jigsVerticais.length > 0 && <a href={rota(lang, '/jigs/pesca-vertical/')}>{t('Pesca vertical')}</a>}
+        <a href={rota(lang, '/jigs/?tipo=tg')}>{t('Tungstênio (TG)')}</a>
+        <a href={rota(lang, '/jigs/?cor=glow')}>Glow</a>
+        <a class="destaque" href={rota(lang, '/jigs-a-venda/')}>{t('Jigs à venda')} →</a>
+      </div>
       <div class="stats">
         <div><b>{fabricantes.length}</b><span>{t('marcas')}</span></div>
         <div class="slash">/</div>
@@ -63,160 +94,188 @@ const arte = [corImg('81') || corImg('05'), corImg('60') || corImg('02'), corImg
   </div>
 
   <main id="conteudo">
-  <div class="explore" id="fabricantes">
-    <div class="wrap">
-      <SecaoCab rotulo={t('Catálogo')} titulo={t('Explore os jigs')} href={rota(lang, '/jigs/')} link={t('Ver o catálogo')} id="explore-titulo" />
-
-      <div class="ex-linha">
-        <div class="ex-rot"><h3>{t('Marca')}<span class="n">{t('{n} marcas, de A a Z', { n: fabricantes.length })}</span></h3>
-          <div class="arrows"><button id="prev" aria-label={t('Anterior')}>‹</button><button id="next" aria-label={t('Próximo')}>›</button></div></div>
-        <div class="ex-cont">
-          <div class="letters" id="letters">
-            {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => <button type="button" data-l={l} disabled={!letras.has(l)} aria-label={t('Marcas com {l}', { l })}>{l}</button>)}
-          </div>
-          <div class="brands rolavel" id="brands">
-            <a class="brand all" href={rota(lang, '/jigs/')}><div class="tile"><div class="wm"><b>{t('Todos')}</b><small>{t('{n} jigs', { n: total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR') })}</small></div></div><div class="cap"><span>{t('Catálogo')}</span><span></span></div></a>
-            {fabricantes.map((f, i) => <BrandTile fab={f} lang={lang} prioridade={i < 3} />)}
-          </div>
+    <!-- 2. Principais Marcas (Grid limpo + link para todas as 269 A–Z) -->
+    <section class="home-sec home-marcas" id="fabricantes" aria-labelledby="marcas-titulo">
+      <div class="wrap">
+        <SecaoCab rotulo={t('Marcas')} titulo={t('Principais marcas')} href={rota(lang, '/fabricantes/')} link={t('Todas as {n} marcas (A–Z)', { n: fabricantes.length })} id="marcas-titulo" />
+        <div class="home-marcas-grid">
+          {topMarcas.map((f, i) => <BrandTile fab={f} lang={lang} prioridade={i < 4} />)}
         </div>
       </div>
+    </section>
 
-      <div class="ex-linha pais" id="pais">
-        <div class="ex-rot"><h3>{t('País')}<span class="n">{t('{n} países', { n: paises.length })}</span></h3></div>
-        <div class="ex-cont">
-          <div class="faixas rolavel" id="pais-chips">
-            <button type="button" class="chip-pais todos" id="pais-todos" aria-pressed="true">{t('Todos')}</button>
-            {topPaises.map(p => <button type="button" class="chip-pais" data-pais={p.code} aria-pressed="false"><span class="sig" aria-hidden="true">{p.code}</span>{nomeP(p)} <small>{p.marcas}</small></button>)}
-            {paises.length > topPaises.length && <button type="button" class="chip-pais mais" id="pais-abrir" aria-expanded="false" aria-controls="pais-painel">{t('Outros {n} países', { n: paises.length - topPaises.length })} ▾</button>}
+    <!-- 3. Explorar por Atributo (Módulo unificado em 3 abas: Peso / Cor / Modalidade) -->
+    <section class="home-sec home-atributos" id="atributos" aria-labelledby="atributos-titulo">
+      <div class="wrap">
+        <div class="attr-box">
+          <div class="attr-cab">
+            <div>
+              <span class="sh-rot">{t('Descoberta rápida')}</span>
+              <h2 id="atributos-titulo">{t('Explore por atributo')}</h2>
+            </div>
+            <div class="attr-abas" role="tablist" aria-label={t('Explore por atributo')}>
+              <button type="button" role="tab" aria-selected="true" aria-controls="tab-peso" id="btn-tab-peso">{t('Peso')}</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="tab-cor" id="btn-tab-cor">{t('Cor')}</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="tab-mod" id="btn-tab-mod">{t('Modalidade')}</button>
+            </div>
           </div>
-          <div class="pais-painel" id="pais-painel" hidden>
-            <input class="input" id="pais-busca" type="search" placeholder={t('Buscar país…')} aria-label={t('Buscar país')}>
-            {continentes.map(([c, lista]) => (
-              <div class="pais-grupo"><h3>{t(c)}</h3>
-                <div class="pais-lista">{lista.map(p => <button type="button" class="chip-p" data-pais={p.code} data-nome={nomeP(p).toLowerCase()}>{nomeP(p)} <small>{p.marcas}</small></button>)}</div>
+
+          <div class="attr-painel" id="tab-peso" role="tabpanel" aria-labelledby="btn-tab-peso">
+            <div class="regua-wrap">
+              <div class="regua">
+                {FAIXAS.map(f => <a href={temHubPeso(f.id) ? urlPeso(f.id, lang) : rota(lang, `/jigs/?peso=${f.id}`)}>{t(f.label)}<span>{t('{n} jigs', { n: porFaixa[f.id] || 0 })}</span></a>)}
               </div>
-            ))}
+            </div>
           </div>
-          <p class="pais-info" id="pais-info" hidden></p>
-        </div>
-      </div>
 
-      <div class="ex-linha" id="peso">
-        <div class="ex-rot"><h3>{t('Peso')}<span class="n">{t('de 6 g a mais de 120 g')}</span></h3></div>
-        <div class="ex-cont regua-wrap">
-          <div class="regua">
-            {FAIXAS.map(f => <a href={temHubPeso(f.id) ? urlPeso(f.id, lang) : rota(lang, `/jigs/?peso=${f.id}`)}>{t(f.label)}<span>{t('{n} jigs', { n: porFaixa[f.id] || 0 })}</span></a>)}
+          <div class="attr-painel" id="tab-cor" role="tabpanel" aria-labelledby="btn-tab-cor" hidden>
+            <div class="cor-linha-trilho rolavel">
+              {coresLinha.map(x => (
+                <a class="cor-quadro" href={urlTermoCor(x, lang)}>
+                  <span class="cor-pilha">{x.quadro.map(src => <img src={src} alt="" loading="lazy" decoding="async">)}</span>
+                  <span class="cor-nome">{x.nome}</span>
+                  <span class="cor-sub"><span class="jp">{x.ja}</span></span>
+                </a>
+              ))}
+            </div>
+            <p class="attr-pe"><a href={urlCores(lang)}>{t('Todas as cores')} ({nTermosCor}) →</a></p>
           </div>
-        </div>
-      </div>
 
-      {coresLinha.length > 0 && (
-        <div class="ex-linha">
-          <div class="ex-rot"><h3>{t('Cor')}<span class="n">{t('{n} cores explicadas', { n: nTermosCor })}</span></h3><a class="ex-acao" href={urlCores(lang)}>{t('Todas')} →</a></div>
-          <div class="ex-cont cor-linha-trilho rolavel">
-            {coresLinha.map(x => (
-              <a class="cor-quadro" href={urlTermoCor(x, lang)}>
-                <span class="cor-pilha">{x.quadro.map(src => <img src={src} alt="" loading="lazy" decoding="async">)}</span>
-                <span class="cor-nome">{x.nome}</span>
-                <span class="cor-sub"><span class="jp">{x.ja}</span></span>
+          <div class="attr-painel" id="tab-mod" role="tabpanel" aria-labelledby="btn-tab-mod" hidden>
+            <div class="mod-grade">
+              <a class="mod-card" href={rota(lang, '/jigs/pesca-vertical/')}>
+                <b>{t('Pesca vertical')}</b>
+                <span>{t('{n} jigs', { n: jigsVerticais.length })} · Slow Jig &amp; Speed Jig</span>
               </a>
-            ))}
+              <a class="mod-card" href={rota(lang, '/jigs/?tipo=tg')}>
+                <b>{t('Tungstênio (TG)')}</b>
+                <span>{t('Jigs de TG')} · {t('Catálogo')}</span>
+              </a>
+              <a class="mod-card mod-venda" href={rota(lang, '/jigs-a-venda/')}>
+                <b>{t('Jigs à venda')} ({t('no Japão')})</b>
+                <span>Yahoo! Auctions · Tackle Berry · Yellowfish</span>
+              </a>
+            </div>
           </div>
         </div>
-      )}
-    </div>
-  </div>
-
-  <ProvadorCores lang={lang} />
-
-  <LinhaDescobrir lang={lang} />
-
-  <VideosHome lang={lang} />
-
-  <AprendaHome lang={lang} />
-
-  <GarimpoHome lang={lang} />
-
-  <section class="jogos" aria-labelledby="jogos-titulo">
-    <div class="wrap">
-      <SecaoCab rotulo={t('Do Jigpedia para a água')} titulo={t('Jogue e pesque')} id="jogos-titulo" />
-      <div class="jg-grade">
-        <a class="jg-card" href={rota(lang, '/jogos/jiglab/')}>
-          <picture>
-            <img src="/images/home/jiglab-card-16x9.webp" width="1200" height="675" alt={t('Capturas do jogo Jiglab: a tela de escolha do jig e uma pescaria em andamento')} loading="lazy">
-          </picture>
-          <div class="jg-corpo">
-            <h3>Jiglab <span class="jg-selo">{t('Jogo grátis')}</span></h3>
-            <p>{t('Escolha o jig certo para cada peixe, cenário e condição do mar.')}</p>
-            <span class="btn">{t('Jogar agora')} <i aria-hidden="true">→</i></span>
-          </div>
-        </a>
-        <a class="jg-card" href={rota(lang, '/app/bora/')}>
-          <picture>
-            <img src="/images/home/bora-card-16x9.webp" width="1200" height="675" alt={t('Dois celulares com o Bora aberto: mapa do ponto de pesca com vento, maré e ondas')} loading="lazy">
-          </picture>
-          <div class="jg-corpo">
-            <h3>Bora <span class="jg-selo">{t('App grátis')} · beta</span></h3>
-            <p>{t('Vento, maré, ondas e Lua no seu ponto de pesca. Seu ponto, seu mar.')}</p>
-            <span class="btn">{t('Abrir o Bora')} <i aria-hidden="true">→</i></span>
-          </div>
-        </a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <Noticias lang={lang} />
+    <!-- 4. Vitrine Real de Modelos (Jigs no centro da Home) -->
+    <section class="home-sec home-vitrine" aria-labelledby="vitrine-titulo">
+      <div class="wrap">
+        <div class="vit-cab">
+          <div>
+            <span class="sh-rot">{t('Catálogo vivo')}</span>
+            <h2 id="vitrine-titulo">{t('Jigs em destaque')}</h2>
+          </div>
+          <div class="vit-abas" role="tablist" aria-label={t('Jigs em destaque')}>
+            <button type="button" role="tab" aria-selected="true" aria-controls="vit-recentes" id="btn-vit-rec">{t('Recentes')}</button>
+            {vitVertical.length > 0 && <button type="button" role="tab" aria-selected="false" aria-controls="vit-vertical" id="btn-vit-ver">{t('Pesca vertical')}</button>}
+            <button type="button" role="tab" aria-selected="false" aria-controls="vit-cores" id="btn-vit-cor">{t('Mais cores')}</button>
+          </div>
+        </div>
+
+        <div class="grid-jigs" id="vit-recentes" role="tabpanel" aria-labelledby="btn-vit-rec">
+          {vitRecentes.map(j => <JigCard jig={j} lang={lang} />)}
+        </div>
+        {vitVertical.length > 0 && (
+          <div class="grid-jigs" id="vit-vertical" role="tabpanel" aria-labelledby="btn-vit-ver" hidden>
+            {vitVertical.map(j => <JigCard jig={j} lang={lang} />)}
+          </div>
+        )}
+        <div class="grid-jigs" id="vit-cores" role="tabpanel" aria-labelledby="btn-vit-cor" hidden>
+          {vitMaisCores.map(j => <JigCard jig={j} lang={lang} />)}
+        </div>
+
+        <div class="vit-mais">
+          <a class="btn indigo" href={rota(lang, '/jigs/')}>{t('Explorar todos os {n} jigs', { n: total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR') })} →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Aprenda + Faixa Compacta do Ecossistema -->
+    <AprendaHome lang={lang} />
+
+    <section class="home-eco" aria-labelledby="eco-titulo">
+      <div class="wrap">
+        <SecaoCab rotulo={t('Ecossistema')} titulo={t('Do Jigpedia para a água')} id="eco-titulo" />
+        <div class="eco-grade">
+          <a class="eco-card" href={rota(lang, '/videos/')}>
+            <span class="eco-rot">{t('Vídeos')}</span>
+            <b>{t('Metal jig em ação')}</b>
+            <p>{t('{n} vídeos', { n: nVideos })} · {t('Vídeos para cada modelo')}</p>
+          </a>
+          <a class="eco-card" href={rota(lang, '/noticias/')}>
+            <span class="eco-rot">{t('Notícias do Japão')}</span>
+            <b>Jig News</b>
+            <p>{ultimaNoticia ? (lang === 'en' ? (ultimaNoticia.tituloEn || ultimaNoticia.titulo) : ultimaNoticia.titulo) : t('Notícias do Japão')}</p>
+          </a>
+          <div class="eco-card eco-apps">
+            <span class="eco-rot">Big T · @macrojig</span>
+            <b>{t('Jogue e pesque')}</b>
+            <div class="eco-btns">
+              <a class="btn" href={rota(lang, '/jogos/jiglab/')}>Jiglab →</a>
+              <a class="btn ghost" href={rota(lang, '/app/bora/')}>Bora →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 </Base>
 
-<script type="application/json" id="i18n-home" set:html={JSON.stringify(textosJs)}></script>
+<script type="application/json" id="home-v2-cfg" set:html={JSON.stringify(homeJs)}></script>
 <script>
-  // Faixas que rolam para o lado: esfuma a borda enquanto houver itens daquele lado.
-  document.querySelectorAll('#letters, .rolavel').forEach(el => {
-    const ver = () => {
-      const sobra = el.scrollWidth - el.clientWidth;
-      el.classList.toggle('esfuma-d', sobra > 4 && el.scrollLeft < sobra - 4);
-      el.classList.toggle('esfuma-e', sobra > 4 && el.scrollLeft > 4);
-    };
-    el.addEventListener('scroll', ver, { passive: true });
-    if ('ResizeObserver' in window) new ResizeObserver(ver).observe(el); else ver();
-  });
-  const T = JSON.parse(document.getElementById('i18n-home').textContent);
-  // fabricantes: setas (só no computador) e letras levam ao primeiro fabricante da letra
-  const box = document.getElementById('brands');
-  const passo = () => box.clientWidth * 0.8;
-  document.getElementById('prev').onclick = () => box.scrollBy({ left: -passo(), behavior: 'smooth' });
-  document.getElementById('next').onclick = () => box.scrollBy({ left: passo(), behavior: 'smooth' });
-  document.querySelectorAll('#letters button').forEach(b => b.addEventListener('click', () => {
-    const el = box.querySelector(`.brand:not(.all):not([hidden])[data-l="${b.dataset.l}"]`);
-    if (el) box.scrollTo({ left: el.offsetLeft, behavior: 'smooth' });
-  }));
+  import { norm, pontua } from '../lib/busca.js';
+  const CFG = JSON.parse(document.getElementById('home-v2-cfg').textContent);
 
-  // país da marca: filtra a faixa de fabricantes aqui mesmo e leva aos jigs do país
-  const nomes = Object.fromEntries([...document.querySelectorAll('.chip-p')].map(b => [b.dataset.pais, b.firstChild.textContent.trim()]));
-  const painel = document.getElementById('pais-painel'), abrir = document.getElementById('pais-abrir'), info = document.getElementById('pais-info');
-  let atual = '';
-  function escolher(code) {
-    atual = !code || atual === code ? '' : code;
-    let n = 0;
-    box.querySelectorAll('.brand:not(.all)').forEach(el => { const ok = !atual || el.dataset.pais === atual; el.hidden = !ok; if (ok) n++; });
-    box.querySelector('.brand.all').hidden = !!atual;
-    box.scrollTo({ left: 0 });
-    document.querySelectorAll('#pais-chips [data-pais]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.pais === atual)));
-    document.getElementById('pais-todos').setAttribute('aria-pressed', String(!atual));
-    document.querySelectorAll('.chip-p').forEach(b => b.classList.toggle('on', b.dataset.pais === atual));
-    info.hidden = !atual;
-    if (atual) info.innerHTML = `${n} ${n === 1 ? T.marca : T.marcas} · ${nomes[atual]} · <a href="${T.paisHub[atual] || `${T.jigsUrl}?pais=${atual}`}">${T.ver}</a> · <button type="button" id="pais-limpar">${T.limpar}</button>`;
-    document.querySelectorAll('#letters button').forEach(b => { b.disabled = !box.querySelector(`.brand:not(.all):not([hidden])[data-l="${b.dataset.l}"]`); });
-  }
-  document.getElementById('pais-chips').addEventListener('click', e => { const b = e.target.closest('[data-pais]'); if (b) escolher(b.dataset.pais); else if (e.target.closest('#pais-todos')) escolher(''); });
-  painel.addEventListener('click', e => { const b = e.target.closest('.chip-p'); if (b) { escolher(b.dataset.pais); painel.hidden = true; abrir?.setAttribute('aria-expanded', 'false'); } });
-  info.addEventListener('click', e => { if (e.target.id === 'pais-limpar') escolher(atual); });
-  if (abrir) abrir.onclick = () => { painel.hidden = !painel.hidden; abrir.setAttribute('aria-expanded', String(!painel.hidden)); if (!painel.hidden) document.getElementById('pais-busca').focus(); };
-  document.getElementById('pais-busca')?.addEventListener('input', e => {
-    const q = e.target.value.trim().toLowerCase();
-    painel.querySelectorAll('.chip-p').forEach(b => { b.hidden = !!q && !b.dataset.nome.includes(q); });
-    painel.querySelectorAll('.pais-grupo').forEach(g => { g.hidden = ![...g.querySelectorAll('.chip-p')].some(b => !b.hidden); });
+  // Abas genéricas (Atributos e Vitrine)
+  document.querySelectorAll('[role="tablist"]').forEach(list => {
+    const tabs = [...list.querySelectorAll('[role="tab"]')];
+    tabs.forEach(tab => tab.addEventListener('click', () => {
+      tabs.forEach(t => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        const p = document.getElementById(t.getAttribute('aria-controls'));
+        if (p) p.hidden = !on;
+      });
+    }));
   });
-  const pPais = new URLSearchParams(location.search).get('pais'); if (pPais && nomes[pPais]) escolher(pPais);
+
+  // Autocomplete instantâneo na busca do Hero (carrega /jigs/indice.json só ao digitar)
+  const inp = document.getElementById('busca-hero');
+  const box = document.getElementById('hero-sug');
+  let idx = null, loading = null;
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  async function ensureIdx() {
+    if (idx) return idx;
+    if (!loading) loading = fetch(CFG.indiceUrl).then(r => r.json()).then(d => (idx = d));
+    return loading;
+  }
+
+  inp?.addEventListener('focus', () => { ensureIdx(); }, { once: true });
+  inp?.addEventListener('input', async () => {
+    const raw = inp.value.trim();
+    if (raw.length < 2) { box.hidden = true; return; }
+    const d = await ensureIdx();
+    const palavras = norm(raw).split(' ').filter(Boolean);
+    if (!palavras.length) { box.hidden = true; return; }
+    const achados = [];
+    for (const c of d.itens) {
+      const s = pontua(palavras, c, d.marcas[c.f] || '');
+      if (s !== null) achados.push([s, c]);
+    }
+    achados.sort((a, b) => b[0] - a[0]);
+    const top = achados.slice(0, 6).map(x => x[1]);
+    if (!top.length) { box.hidden = true; return; }
+    box.innerHTML = `<div class="hs-rot">${esc(CFG.sugestoes)}</div>` + top.map(j =>
+      `<a class="hs-item" href="${esc(j.u)}">${j.i ? `<img src="${esc(j.i)}" alt="" loading="lazy">` : '<span class="hs-vazio"></span>'}<span><b>${esc(j.m)} · ${esc(j.n)}</b><small>${esc(j.w)}${j.c ? ` · ${j.c} ${j.c === 1 ? CFG.cor : CFG.cores}` : ''}</small></span><i>→</i></a>`
+    ).join('');
+    box.hidden = false;
+  });
+
+  document.addEventListener('click', e => { if (!e.target.closest('.hero-busca-wrap')) box.hidden = true; });
+  inp?.addEventListener('keydown', e => { if (e.key === 'Escape') box.hidden = true; });
 </script>

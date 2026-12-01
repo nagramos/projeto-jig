@@ -70,10 +70,29 @@ const jsonLd = [
 
   <main class="wrap">
     <div class="jig-top">
-      <div class:list={['jig-photo', { vazio: !jig.images?.main }]} id="foto">
-        <Favorito id={`jig:${jig.id}`} lang={lang} />
-        {jig.images?.main && <img id="foto-img" src={jig.images.main} alt={`${fab.name} ${jig.name}`}>}
-        <span class="legenda" id="foto-legenda">{jig.images?.main ? '' : t('Foto ainda não cadastrada')}</span>
+      <div class="jig-media">
+        <div class:list={['jig-photo', { vazio: !jig.images?.main }]} id="foto">
+          <Favorito id={`jig:${jig.id}`} lang={lang} />
+          {jig.images?.main && <img id="foto-img" src={jig.images.main} alt={`${fab.name} ${jig.name}`}>}
+          <span class="legenda" id="foto-legenda">{jig.images?.main ? '' : t('Foto ainda não cadastrada')}</span>
+        </div>
+        {versoes.map((v, k) => {
+          const comFoto = (v.colors || []).filter(c => c.image);
+          return comFoto.length > 1 && (
+            <div class="painel-versao cor-tira-wrap" data-v={v.id} hidden={k > 0}>
+              <div class="cor-tira-rot">{t('Toque para trocar a cor na foto')}</div>
+              <div class="cor-tira rolavel" role="list">
+                {comFoto.slice(0, 12).map(c => (
+                  <button type="button" class="cor-mini" data-img={c.image} data-nome={c.code != null && c.code !== '' ? `#${c.code} ${c.name}` : c.name} title={c.code != null && c.code !== '' ? `#${c.code} ${c.name}` : c.name}>
+                    <img src={c.image} alt={`${jig.name} · ${c.name}`} loading="lazy" decoding="async">
+                    <span>{c.code != null && c.code !== '' ? `#${c.code}` : c.name}</span>
+                  </button>
+                ))}
+                {comFoto.length > 12 && <a class="cor-mini cor-mini-mais" href="#secao-cores">+{comFoto.length - 12}</a>}
+              </div>
+            </div>
+          );
+        })}
       </div>
 
       <div class="jig-info">
@@ -136,7 +155,13 @@ const jsonLd = [
         })}
 
         <div class="acoes">
-          {jig.links?.manufacturer && <a class="btn" href={jig.links.manufacturer} target="_blank" rel="noopener">{t('Ver no fabricante ↗')}</a>}
+          {fab.country === 'JP' && (
+            <a class="btn-venda-discreto" href={`${rota(lang, '/jigs-a-venda/')}?fab=${encodeURIComponent(fab.id)}&modelo=${encodeURIComponent(jig.slug)}&q=1`} title={t('Ver anúncios deste modelo no Japão')}>
+              <span class="ico-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
+              {t('Ver à venda no Japão')}
+            </a>
+          )}
+          {jig.links?.manufacturer && <a class="btn indigo" href={jig.links.manufacturer} target="_blank" rel="noopener">{t('Ver no fabricante ↗')}</a>}
           {comprar.map(l => <a class="btn ghost" href={l.url || l} target="_blank" rel="noopener">{t('Onde comprar')}{l.store ? `: ${l.store}` : ''} ↗</a>)}
           <Compartilhar lang={lang} cartao={cartao} />
           <a class="btn ghost" href={`${rota(lang, '/comparar/')}?a=${jig.id}`} rel="nofollow">{t('Comparar')}</a>
@@ -157,20 +182,20 @@ const jsonLd = [
         </div>
       </div>
       <section style="padding-top:10px" id="secao-cores">
-        {versoes.map((v, k) => (
+        {versoes.map((v, k) => {
+          const comFoto = (v.colors || []).filter(c => c.image);
+          const semFoto = (v.colors || []).filter(c => !c.image);
+          return (
           <div class="painel-versao" data-v={v.id} hidden={k > 0}>
             <div class="sec-head">
               <div><div class="kicker">Lineup <span class="jp">カラー</span></div><h2>{t('Cores')}{comVersoes && <> · {v.name}</>} <span class="muted n-cores" style="font-weight:400">({(v.colors || []).length})</span></h2></div>
               <span class="muted filtro-txt" style="font-size:14px">{t('Todas as cores')}</span>
             </div>
-            {(v.colors || []).length > 0 && (
+            {comFoto.length > 0 && (
               <div class="cores">
-                  {v.colors.map((c, ci) => (
-                    <div class:list={['cor', { ilustrativa: !c.image, extra: ci >= 10 }]} data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={c.code != null && c.code !== '' ? `#${c.code} ${c.name}` : c.name}>
-                      {c.image
-                        ? <button type="button" class="cor-ver" aria-label={t('Mostrar a cor {c} na foto', { c: c.code != null && c.code !== '' ? `#${c.code} ${c.name}` : c.name })} aria-pressed="false"><img src={c.image} alt={`${jig.name} ${fab.name} · ${c.name}`} loading="lazy" decoding="async"></button>
-                        : (!jig.semFotoIlustrativa && (v.image || jig.images?.main)) && <img src={v.image || jig.images.main} alt={t('{j} (foto ilustrativa)', { j: jig.name })} loading="lazy" decoding="async">}
-                      {!c.image && !jig.semFotoIlustrativa && (v.image || jig.images?.main) && <span class="ilus">{t('Foto ilustrativa')}</span>}
+                  {comFoto.map((c, ci) => (
+                    <div class:list={['cor', { extra: ci >= 10 }]} data-pesos={(c.weightsG || []).join(' ')} data-img={c.image} data-nome={c.code != null && c.code !== '' ? `#${c.code} ${c.name}` : c.name}>
+                      <button type="button" class="cor-ver" aria-label={t('Mostrar a cor {c} na foto', { c: c.code != null && c.code !== '' ? `#${c.code} ${c.name}` : c.name })} aria-pressed="false"><img src={c.image} alt={`${jig.name} ${fab.name} · ${c.name}`} loading="lazy" decoding="async"></button>
                       <b>{c.code != null && c.code !== '' && `#${c.code}`}{c.isNew && <span class="novo">{t('NOVA')}</span>}</b>
                       <div class="n">{c.name}</div>
                       <div class="ja jp">{c.nameJa}</div>
@@ -180,7 +205,22 @@ const jsonLd = [
                   ))}
               </div>
             )}
-            {(v.colors || []).length > 10 && <button type="button" class="btn ghost ver-todas" data-txt={t('Ver todas as {n} cores')}>{t('Ver todas as {n} cores', { n: v.colors.length })}</button>}
+            {comFoto.length > 10 && <button type="button" class="btn ghost ver-todas" data-txt={t('Ver todas as {n} cores')}>{t('Ver todas as {n} cores', { n: comFoto.length })}</button>}
+            {semFoto.length > 0 && (
+              <div class="cores-sem-foto">
+                <h3>{t('Outras cores cadastradas (sem foto individual)')}</h3>
+                <div class="cores-chips">
+                  {semFoto.map(c => (
+                    <span class="cor cor-chip" data-pesos={(c.weightsG || []).join(' ')}>
+                      {c.code != null && c.code !== '' && <b>#{c.code}</b>}
+                      <span>{c.name}</span>
+                      {c.nameJa && <small class="jp">{c.nameJa}</small>}
+                      {c.weightsG?.length > 0 && <small class="p">{c.weightsG.map(num).join('·')} g</small>}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
             {(v.colors || []).some(c => c.jan?.length) && (
               <details class="jan-bloco">
                 <summary>{t('Códigos JAN ({n} cores)', { n: v.colors.filter(c => c.jan?.length).length })}</summary>
@@ -195,7 +235,8 @@ const jsonLd = [
               </details>
             )}
           </div>
-        ))}
+          );
+        })}
       </section>
     )}
 
@@ -341,11 +382,13 @@ const jsonLd = [
       alvo.querySelectorAll('.cor').forEach(c => { const ok = !pv || c.dataset.pesos.split(' ').includes(pv); c.hidden = !ok; if (ok) n++; });
       alvo.querySelector('.n-cores').textContent = `(${n})`;
       alvo.querySelector('.filtro-txt').textContent = pv ? T.em.replace('#', pv.replace('.', T.dec)) : T.todas;
-      // corte de 10 cores no celular: recalcula sobre as cores visíveis
+      // corte de 10 cores no celular: recalcula sobre as cores visíveis com foto
       let k = 0;
-      alvo.querySelectorAll('.cor').forEach(c => c.classList.toggle('extra', !c.hidden && ++k > 10));
+      alvo.querySelectorAll('.cores .cor').forEach(c => c.classList.toggle('extra', !c.hidden && ++k > 10));
       const vt = alvo.querySelector('.ver-todas');
-      if (vt) { vt.hidden = n <= 10 || alvo.classList.contains('abertas'); vt.textContent = vt.dataset.txt.replace('{n}', n); }
+      if (vt) { const visFoto = alvo.querySelectorAll('.cores .cor:not([hidden])').length; vt.hidden = visFoto <= 10 || alvo.classList.contains('abertas'); vt.textContent = vt.dataset.txt.replace('{n}', visFoto); }
+      const sf = alvo.querySelector('.cores-sem-foto');
+      if (sf) sf.hidden = !sf.querySelector('.cor-chip:not([hidden])');
       // medidas: com um peso escolhido, a tabela vira o resumo "40 g · 92 mm"
       const med = p.querySelector('.medidas');
       if (med) {
@@ -358,6 +401,15 @@ const jsonLd = [
   });
 
   document.querySelectorAll('#secao-cores .ver-todas').forEach(b => b.addEventListener('click', () => { b.closest('.painel-versao').classList.add('abertas'); b.hidden = true; }));
+
+  // Tira de miniaturas logo abaixo da foto principal: troca a foto na hora
+  document.querySelectorAll('.cor-mini[data-img]').forEach(b => b.addEventListener('click', () => {
+    if (!foto) return;
+    foto.src = b.dataset.img;
+    legenda.textContent = b.dataset.nome || '';
+    document.querySelectorAll('.cor-mini.on').forEach(x => x.classList.remove('on'));
+    b.classList.add('on');
+  }));
 
   // Tocar numa cor: troca a foto principal sem tirar o visitante do lugar.
   // Se a foto principal estiver fora da tela, a cor aparece num painel flutuante.

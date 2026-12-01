@@ -73,6 +73,7 @@ export const paises = Object.values(Object.groupBy(fabricantes.filter(f => f.cou
 export const fabricante = id => fabricantes.find(f => f.id === id);
 /** Pesca vertical: marcado jig a jig e só quando o FABRICANTE classifica o modelo assim (modalidade: 'vertical' + modalidadeFonte {url, trecho}). Sem classificação do fabricante, não marcamos. */
 export const ehVertical = j => j.modalidade === 'vertical';
+export const ehTG = j => /\btg\b|tungst[eê]n|タングステン/i.test(`${j.name || ''} ${j.nameJa || ''} ${j.series || ''}`);
 export const jigsVerticais = jigs.filter(ehVertical);
 /** Quantidade de modelos de uma marca como a página da marca mostra: inclui as marcas filhas (jigsGrupo), quando há. */
 export const totalJigsMarca = f => (f.jigsGrupo || f.jigs).length;
@@ -99,6 +100,29 @@ export function faixaPesos(lista, lang = 'pt') {
   const n = x => num(x, lang);
   if (lista.length === 1 || lista[0] === lista.at(-1)) return `${n(lista[0])} g`;
   return `${n(lista[0])}–${n(lista.at(-1))} g`;
+}
+
+/** Equivalente em onças (oz) para páginas em inglês: 2 casas abaixo de 1 oz, 1 casa a partir de 1 oz. */
+export function gramasParaOz(g) {
+  const oz = Number(g) / 28.349523125;
+  if (!Number.isFinite(oz) || oz <= 0) return '';
+  return `${Number(oz.toFixed(oz < 1 ? 2 : 1))} oz`;
+}
+
+/** Faixa em onças para uma lista ordenada de pesos em gramas: "0.71–2.1 oz". */
+export function faixaOz(lista) {
+  if (!lista?.length) return '';
+  const min = gramasParaOz(lista[0]);
+  if (lista.length === 1 || lista[0] === lista.at(-1)) return min;
+  const max = gramasParaOz(lista.at(-1));
+  return min === max ? min : `${min.replace(' oz', '')}–${max}`;
+}
+
+/** Equivalente em polegadas (in) para comprimentos em mm nas páginas em inglês. */
+export function mmParaIn(mm) {
+  const pol = Number(mm) / 25.4;
+  if (!Number.isFinite(pol) || pol <= 0) return '';
+  return `${Number(pol.toFixed(1))} in`;
 }
 
 /** Faixas de peso usadas nos filtros (sem sobreposição) */

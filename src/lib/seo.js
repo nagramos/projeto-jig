@@ -1,6 +1,6 @@
 // Títulos e descrições das páginas de marca e de jig, escritos para o que as pessoas digitam no Google
 // ("jig Major Craft", "Jigpara Short cores e pesos"). Só dados reais do catálogo; nada inventado.
-import { pesos, textoPesos, nomePais, totalCores } from './dados.js';
+import { pesos, textoPesos, faixaOz, nomePais, totalCores, ehVertical, ehTG } from './dados.js';
 
 /** Corta em até `max` caracteres, no fim de uma palavra, sem deixar o texto pendurado. */
 export function cortar(texto, max = 155) {
@@ -11,9 +11,19 @@ export function cortar(texto, max = 155) {
 }
 const temMarca = (nome, marca) => nome.toLowerCase().includes(marca.toLowerCase());
 
+/** Termo principal em inglês conforme a classificação real do modelo no catálogo. */
+function tipoEn(jig, nome) {
+  const tg = ehTG(jig), vert = ehVertical(jig);
+  const temJig = /\bjig\b/i.test(nome);
+  if (tg && vert) return 'tungsten slow pitch jig';
+  if (tg) return /tungsten/i.test(nome) ? (temJig ? '' : 'metal jig') : (temJig ? 'tungsten' : 'tungsten jig');
+  if (vert) return /slow\s*pitch|vertical/i.test(nome) ? (temJig ? '' : 'jig') : (temJig ? 'slow pitch' : 'slow pitch jig');
+  return temJig ? '' : 'metal jig';
+}
+
 export function tituloFab(fab, lang = 'pt') {
   const e = fab.editorial?.meta?.[lang === 'en' ? 'en' : 'pt']?.title; if (e) return e;
-  return lang === 'en' ? `${fab.name} jigs: models, weights and colors` : `Jigs ${fab.name}: modelos, pesos e cores`;
+  return lang === 'en' ? `${fab.name} metal jigs: models, weights & colors` : `Jigs ${fab.name}: modelos, pesos e cores`;
 }
 // O título da ficha leva o nome e a marca e, se couber, o que a página traz. O Google corta por volta de 60 caracteres e o site
 // acrescenta " · Jigpedia" (11), então o texto aqui tem até 54: tenta a versão completa, depois duas mais curtas e, por último, só o nome.
@@ -21,9 +31,24 @@ const TITULO_MAX = 54;
 export function tituloJig(jig, fab, lang = 'pt') {
   const nome = temMarca(jig.name, fab.name) ? jig.name : `${jig.name} ${fab.name}`;
   const comMedidas = (jig.sizes || []).some(s => s.lengthMm); // só promete "medidas" se a ficha mostra comprimento
-  const versoes = lang === 'en'
-    ? [...(comMedidas ? [`${nome}: weights, colors and sizes`] : []), `${nome}: weights and colors`, `${nome}: weights`]
-    : [...(comMedidas ? [`${nome}: pesos, cores e medidas`] : []), `${nome}: pesos e cores`, `${nome}: pesos`];
+  if (lang === 'en') {
+    const tipo = tipoEn(jig, nome);
+    const versoes = tipo
+      ? [
+          ...(comMedidas ? [`${nome} ${tipo}: weights, colors & sizes`] : []),
+          `${nome} ${tipo}: weights & colors`,
+          `${nome} — ${tipo}`,
+          `${nome}: weights & colors`,
+          `${nome}: weights`,
+        ]
+      : [
+          ...(comMedidas ? [`${nome}: weights, colors & sizes`] : []),
+          `${nome}: weights & colors`,
+          `${nome}: weights`,
+        ];
+    return versoes.find(v => v.length <= TITULO_MAX) || nome;
+  }
+  const versoes = [...(comMedidas ? [`${nome}: pesos, cores e medidas`] : []), `${nome}: pesos e cores`, `${nome}: pesos`];
   return versoes.find(v => v.length <= TITULO_MAX) || nome;
 }
 
@@ -37,19 +62,31 @@ export function descricaoFab(fab, jigsFab, lang = 'pt') {
   const top = [...jigsFab].sort((a, b) => (b.colors?.length || 0) - (a.colors?.length || 0)).slice(0, 3).map(j => j.name);
   const lista = top.length > 1 ? `${top.slice(0, -1).join(', ')} ${lang === 'en' ? 'and' : 'e'} ${top.at(-1)}` : top.join('');
   if (lang === 'en') {
-    return cortar(`${fab.name}${pais ? ` (${pais})` : ''}: ${n} ${n === 1 ? 'jig' : 'jigs'}${faixa ? ` from ${faixa}` : ''}${cores ? `, ${cores} colors` : ''}, with photos and sizes.${lista ? ` Models: ${lista}.` : ''} On Jigpedia.`);
+    const oz = faixaOz(todos);
+    const temVert = jigsFab.some(ehVertical);
+    const temTg = jigsFab.some(ehTG);
+    const extras = [temVert && 'slow pitch', temTg && 'tungsten'].filter(Boolean);
+    const tipoFab = extras.length ? ` (${extras.join(' & ')})` : '';
+    return cortar(`${fab.name}${pais ? ` (${pais})` : ''}: ${n} ${n === 1 ? 'metal jig' : 'metal jigs'}${tipoFab}${faixa ? ` from ${faixa}${oz ? ` (${oz})` : ''}` : ''}${cores ? `, ${cores} colors` : ''}, photos & sizes.${lista ? ` Models: ${lista}.` : ''} On Jigpedia.`);
   }
   return cortar(`${fab.name}${pais ? ` (${pais})` : ''}: ${n} ${n === 1 ? 'jig' : 'jigs'}${faixa ? ` de ${faixa}` : ''}${cores ? `, ${cores} cores` : ''}, com fotos e medidas.${lista ? ` Modelos: ${lista}.` : ''} Na Jigpedia.`);
 }
 
 export function descricaoJig(jig, fab, lang = 'pt') {
   const cores = jig.colors || [];
-  const pesosTxt = textoPesos(pesos(jig), lang);
+  const listaPesos = pesos(jig);
+  const pesosTxt = textoPesos(listaPesos, lang);
   const comps = [...new Set((jig.sizes || []).filter(s => s.lengthMm).map(s => s.lengthMm))];
   const jan = cores.some(c => c.jan?.length);
   const pais = nomePais(fab.country, lang);
   if (lang === 'en') {
-    return cortar(`Metal jig ${jig.name} by ${fab.name}${pais ? ` (${pais})` : ''}: ${pesosTxt || 'weights to be added'}${comps.length ? `, ${comps.slice(0, 3).join(' / ')} mm` : ''}${cores.length ? `, ${cores.length} ${cores.length === 1 ? 'color' : 'colors'}` : ''}. Photos, ${jan ? 'JAN codes, ' : ''}sizes and the maker's link on Jigpedia.`);
+    const oz = faixaOz(listaPesos);
+    const tg = ehTG(jig), vert = ehVertical(jig);
+    const prefixo = tg && vert ? 'Tungsten slow pitch metal jig'
+      : tg ? 'Tungsten (TG) metal jig'
+      : vert ? 'Slow pitch & vertical metal jig'
+      : 'Metal jig';
+    return cortar(`${prefixo} ${jig.name} by ${fab.name}${pais ? ` (${pais})` : ''}: ${pesosTxt ? `${pesosTxt}${oz ? ` (${oz})` : ''}` : 'weights to be added'}${comps.length ? `, ${comps.slice(0, 3).join(' / ')} mm` : ''}${cores.length ? `, ${cores.length} ${cores.length === 1 ? 'color' : 'colors'}` : ''}. Photos, ${jan ? 'JAN codes, ' : ''}sizes & specs on Jigpedia.`);
   }
   return cortar(`Metal jig ${jig.name} (${fab.name}${pais ? `, ${pais}` : ''}): ${pesosTxt || 'pesos a cadastrar'}${comps.length ? `, ${comps.slice(0, 3).join(' / ')} mm` : ''}${cores.length ? `, ${cores.length} ${cores.length === 1 ? 'cor' : 'cores'}` : ''}. Fotos, ${jan ? 'códigos JAN, ' : ''}medidas e link do fabricante na Jigpedia.`);
 }

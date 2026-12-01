@@ -1,0 +1,545 @@
+// Base curada de marcas e séries japonesas de molinetes, carretilhas e caniços para /app/equipamentos/.
+// Reaproveita automaticamente logo e logoBg quando a marca já existe no catálogo de fabricantes da Jigpedia.
+import { fabricantes } from './dados.js';
+
+const fabPorId = new Map(fabricantes.map(f => [f.id, f]));
+
+const s = (slug, name, nameJa) => ({ slug, name, nameJa });
+
+const CATALOGO_MARCAS = [
+  {
+    id: 'shimano', name: 'SHIMANO', nameJa: 'シマノ', sigla: 'SHI',
+    molinetes: [
+      s('stella-sw', 'Stella SW', 'ステラSW'),
+      s('stella', 'Stella', 'ステラ'),
+      s('twin-power-sw', 'Twin Power SW', 'ツインパワーSW'),
+      s('twin-power', 'Twin Power', 'ツインパワー'),
+      s('vanquish', 'Vanquish', 'ヴァンキッシュ'),
+      s('stradic-sw', 'Stradic SW', 'ストラディックSW'),
+      s('stradic', 'Stradic', 'ストラディック'),
+      s('saragosa-sw', 'Saragosa SW', 'サラゴサSW'),
+      s('spheros-sw', 'Spheros SW', 'スフェロスSW'),
+      s('biomaster-sw', 'Biomaster SW', 'バイオマスターSW'),
+      s('exsence', 'Exsence', 'エクスセンス'),
+      s('vanford', 'Vanford', 'ヴァンフォード'),
+      s('ultegra', 'Ultegra', 'アルテグラ'),
+      s('miravel', 'Miravel', 'ミラベル'),
+      s('soare', 'Soare', 'ソアレ'),
+    ],
+    carretilhas: [
+      s('ocea-jigger', 'Ocea Jigger', 'オシアジガー'),
+      s('ocea-conquest', 'Ocea Conquest', 'オシアコンクエスト'),
+      s('calcutta-conquest', 'Calcutta Conquest', 'カルカッタコンクエスト'),
+      s('antares', 'Antares', 'アンタレス'),
+      s('metanium', 'Metanium', 'メタニウム'),
+      s('grappler', 'Grappler', 'グラップラー'),
+      s('torium', 'Torium', 'トリウム'),
+      s('talica', 'Talica', 'タリカ'),
+      s('barchetta', 'Barchetta', 'バルケッタ'),
+      s('engetsu', 'Engetsu', '炎月'),
+      s('scorpion', 'Scorpion', 'スコーピオン'),
+      s('aldebaran', 'Aldebaran', 'アルデバラン'),
+      s('bantam', 'Bantam', 'バンタム'),
+      s('slx', 'SLX', 'SLX'),
+      s('forcemaster', 'ForceMaster (elétrica)', 'フォースマスター'),
+    ],
+    canicos: [
+      s('ocea-jigger-rod', 'Ocea Jigger', 'オシアジガー'),
+      s('ocea-plugger', 'Ocea Plugger', 'オシアプラッガー'),
+      s('grappler-rod', 'Grappler', 'グラップラー'),
+      s('coltsniper', 'Coltsniper', 'コルトスナイパー'),
+      s('game-type-j', 'Game Type J / Slow J', 'ゲームタイプ'),
+      s('world-shaula', 'World Shaula', 'ワールドシャウラ'),
+      s('scorpion-rod', 'Scorpion', 'スコーピオン'),
+      s('poison-glorious', 'Poison Glorious', 'ポイズングロリアス'),
+      s('poison-adrena', 'Poison Adrena', 'ポイズンアドレナ'),
+      s('zodias', 'Zodias', 'ゾディアス'),
+      s('exsence-rod', 'Exsence', 'エクスセンス'),
+      s('lunamis', 'Lunamis', 'ルナミス'),
+      s('dialuna', 'Dialuna', 'ディアルーナ'),
+      s('engetsu-rod', 'Engetsu', '炎月'),
+      s('soare-rod', 'Soare', 'ソアレ'),
+    ],
+  },
+  {
+    id: 'daiwa', name: 'DAIWA', nameJa: 'ダイワ', sigla: 'DAI',
+    molinetes: [
+      s('saltiga', 'Saltiga', 'ソルティガ'),
+      s('certate-sw', 'Certate SW', 'セルテートSW'),
+      s('certate', 'Certate', 'セルテート'),
+      s('exist', 'Exist', 'イグジスト'),
+      s('airity', 'Airity', 'エアリティ'),
+      s('luvias', 'Luvias', 'ルビアス'),
+      s('caldia-sw', 'Caldia SW', 'カルディアSW'),
+      s('caldia', 'Caldia', 'カルディア'),
+      s('catalina', 'Catalina', 'キャタリナ'),
+      s('blast', 'Blast', 'ブラスト'),
+      s('bg-sw', 'BG SW', 'BG SW'),
+      s('lexa', 'Lexa', 'レグザ'),
+      s('freams', 'Freams', 'フリームス'),
+      s('gekkabijin', 'Gekkabijin', '月下美人'),
+      s('emeraldas', 'Emeraldas', 'エメラルダス'),
+    ],
+    carretilhas: [
+      s('saltiga-ic', 'Saltiga IC', 'ソルティガIC'),
+      s('saltiga-bj', 'Saltiga / BJ', 'ソルティガ'),
+      s('catalina-bj', 'Catalina', 'キャタリナ'),
+      s('steez', 'Steez', 'スティーズ'),
+      s('zillion', 'Zillion', 'ジリオン'),
+      s('tatula', 'Tatula', 'タトゥーラ'),
+      s('alphas', 'Alphas', 'アルファス'),
+      s('ryoga', 'Ryoga', 'リョウガ'),
+      s('millionaire', 'Millionaire', 'ミリオネア'),
+      s('kohga', 'Kohga', '紅牙'),
+      s('tierra', 'Tierra IC / A IC', 'ティエラ'),
+      s('basara', 'Basara', 'バサラ'),
+      s('spartan', 'Spartan', 'スパルタン'),
+      s('seaborg', 'Seaborg (elétrica)', 'シーボーグ'),
+      s('leoblitz', 'LeoBlitz (elétrica)', 'レオブリッツ'),
+    ],
+    canicos: [
+      s('saltiga-rod', 'Saltiga (SJ / J / C / AP)', 'ソルティガ'),
+      s('outrage', 'Outrage', 'アウトレイジ'),
+      s('catalina-rod', 'Catalina', 'キャタリナ'),
+      s('blast-rod', 'Blast', 'ブラスト'),
+      s('vadel', 'Vadel', 'ヴァデル'),
+      s('dragger', 'Dragger', 'ドラッガー'),
+      s('over-there', 'Over There', 'オーバーゼア'),
+      s('morethan', 'Morethan', 'モアザン'),
+      s('lateo', 'Lateo', 'ラテオ'),
+      s('heartland', 'HeartLand', 'ハートランド'),
+      s('steez-rod', 'Steez', 'スティーズ'),
+      s('black-label', 'Black Label', 'ブラックレーベル'),
+      s('kohga-rod', 'Kohga', '紅牙'),
+      s('gekkabijin-rod', 'Gekkabijin', '月下美人'),
+      s('emeraldas-rod', 'Emeraldas', 'エメラルダス'),
+    ],
+  },
+  {
+    id: 'abu-garcia', name: 'Abu Garcia', nameJa: 'アブガルシア', sigla: 'ABU',
+    molinetes: [
+      s('zenon-sp', 'Zenon', 'ゼノン'),
+      s('revo-sp', 'Revo', 'レボ'),
+      s('roxani-sp', 'Roxani', 'ロキサーニ'),
+      s('superior', 'Superior', 'スーペリア'),
+      s('cardinal', 'Cardinal', 'カーディナル'),
+    ],
+    carretilhas: [
+      s('ambassadeur', 'Ambassadeur', 'アンバサダー'),
+      s('revo-bait', 'Revo', 'レボ'),
+      s('zenon-bait', 'Zenon', 'ゼノン'),
+      s('roxani-bait', 'Roxani', 'ロキサーニ'),
+      s('salty-stage-bv', 'Salty Stage', 'ソルティーステージ'),
+      s('max-dlc', 'Max DLC', 'マックスDLC'),
+    ],
+    canicos: [
+      s('salty-stage', 'Salty Stage Prototype / KR-X', 'ソルティーステージ'),
+      s('salty-style', 'Salty Style', 'ソルティースタイル'),
+      s('zoomsafari', 'ZoomSafari (Travel)', 'ズームサファリ'),
+      s('hornet-stinger', 'Hornet Stinger Plus', 'ホーネットスティンガー'),
+      s('fantasista', 'Fantasista', 'ファンタジスタ'),
+      s('oceanfield', 'Oceanfield', 'オーシャンフィールド'),
+    ],
+  },
+  {
+    id: 'tailwalk', name: 'tailwalk', nameJa: 'テイルウォーク', sigla: 'TW',
+    molinetes: [
+      s('kuroshio', 'Kuroshio', 'クロシオ'),
+      s('speaky', 'Speaky', 'スピーキー'),
+      s('durisen', 'Durisen', 'デュリセン'),
+    ],
+    carretilhas: [
+      s('elan', 'Elan (Wide Power / SW)', 'エラン'),
+      s('wide-basal', 'Wide Basal', 'ワイドバサル'),
+      s('basal', 'Basal', 'バサル'),
+      s('fullrange-reel', 'Fullrange', 'フルレンジ'),
+      s('octopas', 'Octopas', 'オクトパス'),
+      s('tai-game-reel', 'Tai Game', 'タイゲーム'),
+    ],
+    canicos: [
+      s('slow-bump', 'Slow Bump', 'スローバンプ'),
+      s('jigforce', 'Jigforce', 'ジグフォース'),
+      s('outback', 'Outback (Travel)', 'アウトバック'),
+      s('namazon', 'Namazon / Mobilly', 'ナマゾン'),
+      s('salty-shape', 'Salty Shape Dash', 'ソルティシェイプ'),
+      s('hi-tide', 'Hi-Tide', 'ハイタイド'),
+      s('fullrange-rod', 'Fullrange', 'フルレンジ'),
+      s('ajist', 'Ajist', 'アジスト'),
+    ],
+  },
+  {
+    id: 'megabass', name: 'MEGABASS', nameJa: 'メガバス', sigla: 'MB',
+    molinetes: [
+      s('lin', 'Lin', 'リン'),
+      s('luvito', 'Luvito', 'ラビット'),
+    ],
+    carretilhas: [
+      s('monoblock', 'Monoblock', 'モノブロック'),
+      s('pagani', 'Pagani', 'パガーニ'),
+      s('zonda', 'Zonda', 'ゾンダ'),
+      s('rhodium', 'Rhodium', 'ロジウム'),
+    ],
+    canicos: [
+      s('destroyer', 'Destroyer', 'デストロイヤー'),
+      s('valkyrie', 'Valkyrie (World Expedition)', 'ヴァルキリー'),
+      s('cookai', 'Cookai', '空海'),
+      s('shadow-pangea', 'Shadow Pangea', 'シャドウパンゲア'),
+      s('orochi', 'Orochi', 'オロチ'),
+      s('shoraku', 'Shoraku', '礁楽'),
+    ],
+  },
+  {
+    id: 'studio-ocean-mark', name: 'STUDIO OCEAN MARK', nameJa: 'スタジオオーシャンマーク', sigla: 'SOM',
+    molinetes: [],
+    carretilhas: [
+      s('blue-heaven', 'Blue Heaven', 'ブルーヘブン'),
+      s('ogm-blue-heaven', 'OGM Blue Heaven', 'OGMブルーヘブン'),
+    ],
+    canicos: [],
+  },
+  {
+    id: 'okuma', name: 'OKUMA', nameJa: 'オクマ', sigla: 'OKU',
+    molinetes: [
+      s('makaira-sp', 'Makaira', 'マカイラ'),
+      s('tesoro-sp', 'Tesoro', 'テソロ'),
+      s('azores', 'Azores', 'アゾレス'),
+      s('itx', 'ITX', 'ITX'),
+    ],
+    carretilhas: [
+      s('cavalla', 'Cavalla', 'カバラ'),
+      s('makaira', 'Makaira', 'マカイラ'),
+      s('metaloid', 'Metaloid', 'メタロイド'),
+      s('tesoro-bt', 'Tesoro', 'テソロ'),
+    ],
+    canicos: [],
+  },
+  {
+    id: 'penn', name: 'PENN', nameJa: 'ペン', sigla: 'PEN',
+    molinetes: [
+      s('slammer', 'Slammer', 'スラマー'),
+      s('authority', 'Authority', 'オーソリティ'),
+      s('spinfisher', 'Spinfisher', 'スピンフィッシャー'),
+      s('battle', 'Battle', 'バトル'),
+    ],
+    carretilhas: [
+      s('fathom', 'Fathom', 'ファゾム'),
+      s('international', 'International', 'インターナショナル'),
+      s('squall', 'Squall', 'スコール'),
+      s('senator', 'Senator', 'セネター'),
+    ],
+    canicos: [],
+  },
+  // Especialistas e grandes marcas de caniços no Japão
+  {
+    id: 'major-craft', name: 'Major Craft', nameJa: 'メジャークラフト', sigla: 'MC',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('giant-killing', 'Giant Killing (1G / 5G)', 'ジャイアントキリング'),
+      s('crostage', 'Crostage (inkl. 4pcs)', 'クロステージ'),
+      s('triple-cross', 'Triple Cross', 'トリプルクロス'),
+      s('tidrift', 'Tidrift', 'タイドリフト'),
+      s('jigpara-rod', 'Jigpara', 'ジグパラ'),
+      s('solpara', 'Solpara', 'ソルパラ'),
+      s('days', 'Days', 'デイズ'),
+      s('benkei', 'Benkei', 'ベンケイ'),
+      s('finetail', 'Finetail', 'ファインテール'),
+    ],
+  },
+  {
+    id: 'yamaga-blanks', name: 'YAMAGA Blanks', nameJa: 'ヤマガブランクス', sigla: 'YB',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('bluesniper', 'BlueSniper', 'ブルースナイパー'),
+      s('galahad', 'Galahad', 'ギャラハド'),
+      s('seawalk', 'SeaWalk', 'シーウォーク'),
+      s('ballistick', 'Ballistick', 'バリスティック'),
+      s('early', 'Early', 'アーリー'),
+      s('bluecurrent', 'BlueCurrent', 'ブルーカレント'),
+      s('calista', 'Calista', 'カリスタ'),
+      s('mebius', 'Mebius', 'メビウス'),
+    ],
+  },
+  {
+    id: 'zenaq', name: 'ZENAQ', nameJa: 'ゼナック', sigla: 'ZNQ',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('muthos', 'Muthos (Accura / Sonio)', 'ミュートス'),
+      s('fokeeto', 'Fokeeto Ikari / Twitch', 'フォキート'),
+      s('tobizo', 'Tobizo', 'トビゾー'),
+      s('plaisir-answer', 'Plaisir Answer', 'プレジールアンサー'),
+      s('inqlude', 'Inqlude', 'インクルード'),
+      s('spirado', 'Spirado Blackart', 'スピラド'),
+      s('expedition', 'Expedition (Travel)', 'エクスペディション'),
+      s('snipe', 'Snipe', 'スナイプ'),
+    ],
+  },
+  {
+    id: 'ripple-fisher', name: 'Ripple Fisher', nameJa: 'リップルフィッシャー', sigla: 'RF',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('runner-exceed', 'RunnerExceed', 'ランナーエクシード'),
+      s('ultimo', 'Ultimo', 'ウルティモ'),
+      s('selfish', 'Selfish', 'セルフィッシュ'),
+      s('ocean-ridge', 'OceanRidge', 'オーシャンリッジ'),
+      s('monster-impact', 'MonsterImpact', 'モンスターインパクト'),
+      s('avarice', 'Avarice', 'アヴァリス'),
+      s('silver-stream', 'SilverStream', 'シルバーストリーム'),
+      s('real-crescent', 'RealCrescent', 'リアルクレセント'),
+    ],
+  },
+  {
+    id: 'mc-works', name: "Mc Works'", nameJa: 'MCワークス', sigla: 'MCW',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('raging-bull', 'Raging Bull', 'レイジングブル'),
+      s('explosion', 'Explosion', 'エクスプロージョン'),
+      s('slow-hand', 'Slow Hand', 'スローハンド'),
+      s('dual-edge', 'Dual Edge', 'デュアルエッジ'),
+      s('northern-blue', 'Northern Blue', 'ノーザンブルー'),
+      s('real-fusion', 'Real Fusion', 'リアルフュージョン'),
+      s('wild-breaker', 'Wild Breaker', 'ワイルドブレーカー'),
+    ],
+  },
+  {
+    id: 'palms', name: 'PALMS', nameJa: 'パームス', sigla: 'PLM',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('metal-witch', 'Metal Witch Quest', 'メタルウィッチ'),
+      s('sea-rapture', 'Sea Rapture', 'シーラプチャー'),
+      s('shore-gun', 'Shore Gun Evolv', 'ショアガン'),
+      s('quattro', 'Quattro (Travel 4pcs)', 'クワトロ'),
+      s('pinwheel', 'Pinwheel', 'ピンウィール'),
+      s('molla', 'Molla', 'モーラ'),
+      s('baymatic', 'Baymatic', 'ベイマチック'),
+    ],
+  },
+  {
+    id: 'tenryu', name: 'TENRYU', nameJa: 'テンリュウ', sigla: 'TEN',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('jig-zam', 'Jig-Zam (Dragg Force / Wildmark)', 'ジグザム'),
+      s('horizon', 'Horizon (Progressive / MJ / LJ)', 'ホライゾン'),
+      s('power-master', 'Power Master', 'パワーマスター'),
+      s('spike', 'Spike', 'スパイク'),
+      s('swat', 'Swat', 'スワット'),
+      s('speed-stick', 'Speed Stick', 'スピードスティック'),
+      s('lunakia', 'Lunakia', 'ルナキア'),
+      s('rayz', 'Rayz', 'レイズ'),
+    ],
+  },
+  {
+    id: 'olympic', name: 'OLYMPIC (Graphiteleader)', nameJa: 'オリムピック', sigla: 'OLY',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('protone', 'Protone', 'プロトン'),
+      s('remoto', 'Remoto', 'リモート'),
+      s('argento', 'Argento', 'アルジェント'),
+      s('calamaretti', 'Calamaretti', 'カラマレッティー'),
+      s('corto', 'Corto', 'コルト'),
+      s('vigore', 'Vigore', 'ヴィゴーレ'),
+      s('tiro', 'Tiro', 'ティーロ'),
+    ],
+  },
+  {
+    id: 'evergreen', name: 'EVERGREEN', nameJa: 'エバーグリーン', sigla: 'EG',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('poseidon', 'Poseidon (Slow / High Pitch Jerker)', 'ポセイドン'),
+      s('slow-jerker', 'Slow Jerker', 'スロージャーカー'),
+      s('zephyr', 'Zephyr Avantgarde', 'ゼファー'),
+      s('salty-sensation', 'Salty Sensation', 'ソルティセンセーション'),
+      s('kaleido', 'Kaleido', 'カレイド'),
+      s('heracles', 'Heracles', 'ヘラクレス'),
+    ],
+  },
+  {
+    id: 'xesta', name: 'XESTA', nameJa: 'ゼスタ', sigla: 'XES',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('slow-emotion', 'Slow Emotion', 'スローエモーション'),
+      s('draggner', 'Draggner', 'ドラグナー'),
+      s('runway', 'Runway XR / SLS', 'ランウェイ'),
+      s('black-star', 'Black Star', 'ブラックスター'),
+      s('scramble', 'Scramble', 'スクランブル'),
+      s('assault-jet', 'Assault Jet', 'アサルトジェット'),
+    ],
+  },
+  {
+    id: 'seafloor-control', name: 'SEAFLOOR CONTROL', nameJa: 'シーフロアコントロール', sigla: 'SFC',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('jam-rod', 'JAM Rod', 'ジャムロッド'),
+      s('jerex', 'JEREX', 'ジャレク'),
+      s('rapiere', 'Rapiere', 'レイピア'),
+      s('stylus', 'Stylus', 'スタイラス'),
+    ],
+  },
+  {
+    id: 'deepliner', name: 'DEEPLINER', nameJa: 'ディープライナー', sigla: 'DL',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('logical', 'Logical', 'ロジカル'),
+      s('mania-fellows', 'Mania Fellows', 'マニアフェローズ'),
+    ],
+  },
+  {
+    id: 'cb-one', name: 'CB ONE', nameJa: 'シービーワン', sigla: 'CB1',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('vf', 'VF', 'VF'),
+      s('ssr', 'SSR', 'SSR'),
+      s('hrm', 'HRM', 'HRM'),
+      s('enfinity', 'Enfinity', 'アンフィニティ'),
+      s('stand-up-tuna', 'Stand Up Tuna', 'スタンドアップツナ'),
+    ],
+  },
+  {
+    id: 'tulala', name: 'TULALA', nameJa: 'ツララ', sigla: 'TUL',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('monstruo', 'Monstruo', 'モンストロ'),
+      s('glissando', 'Glissando', 'グリッサンド'),
+      s('el-horizonte', 'El Horizonte', 'エルホリゾンテ'),
+      s('portamento', 'Portamento (Travel)', 'ポルタメント'),
+      s('staccato', 'Staccato', 'スタッカート'),
+      s('harmonix', 'Harmonix', 'ハーモニクス'),
+    ],
+  },
+  {
+    id: 'fishman', name: 'Fishman', nameJa: 'フィッシュマン', sigla: 'FSH',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('brist', 'Brist (Comodo / Marino / Vendaval)', 'ブリスト'),
+      s('beams', 'Beams (Crawna / Lower / Inte)', 'ビームス'),
+    ],
+  },
+  {
+    id: 'gamakatsu', name: 'Gamakatsu (LUXXE)', nameJa: 'がまかつ', sigla: 'GMK',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('luxxe', 'LUXXE', 'ラグゼ'),
+      s('jigger', 'LUXXE Jigger', 'ジグレヴォ'),
+      s('yoihime', 'Yoihime', '宵姫'),
+      s('cheetah', 'Cheetah', 'チータ'),
+      s('coyote', 'Coyote', 'コヨーテ'),
+    ],
+  },
+  {
+    id: 'apia', name: 'Apia', nameJa: 'アピア', sigla: 'API',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('foojin-z', "Foojin'Z", 'フージンZ'),
+      s('foojin-rs', "Foojin'RS", 'フージンRS'),
+      s('grandage', 'Grandage (STD / Atlas / Brute)', 'グランデージ'),
+    ],
+  },
+  {
+    id: 'jackall', name: 'JACKALL', nameJa: 'ジャッカル', sigla: 'JKL',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('bambluz', 'Bambluz', 'バンブルズ'),
+      s('bin-bin-stick', 'Bin-Bin Stick', 'ビンビンスティック'),
+      s('brs', 'BRS', 'BRS'),
+      s('gsw', 'GSW', 'GSW'),
+      s('revoltage', 'Revoltage', 'リボルテージ'),
+    ],
+  },
+  {
+    id: 'smith', name: 'SMITH', nameJa: 'スミス', sigla: 'SMI',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('offshore-stick', 'Offshore Stick (HSJ / AMJX / GTK)', 'オフショアスティック'),
+      s('koz-expedition', 'KOZ Expedition', 'KOZエクスペディション'),
+      s('troutin-spin', "Troutin' Spin", 'トラウティンスピン'),
+    ],
+  },
+  {
+    id: 'jackson', name: 'JACKSON', nameJa: 'ジャクソン', sigla: 'JKS',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('surf-tribe', 'Surf Tribe', 'サーフトライブ'),
+      s('ocean-gate', 'Ocean Gate', 'オーシャンゲート'),
+    ],
+  },
+  {
+    id: 'nature-boys', name: 'NATURE BOYS', nameJa: 'ネイチャーボーイズ', sigla: 'NB',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('iron-range', 'Iron Range', 'アイアンレンジ'),
+      s('iron-will', 'Iron Will', 'アイアンウィル'),
+      s('iron-whip', 'Iron Whip', 'アイアンウィップ'),
+    ],
+  },
+  {
+    id: 'souls', name: 'SOULS', nameJa: 'ソウルズ', sigla: 'SLS',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('ps-xvi', 'Performance Studio XVI', 'パフォーマンススタジオ'),
+      s('avantgarde-souls', 'Avantgarde', 'アバンギャルド'),
+    ],
+  },
+  {
+    id: 'blueblue', name: 'BLUEBLUE', nameJa: 'ブルーブルー', sigla: 'BB',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('balbal', 'BALBAL', 'バルバル'),
+      s('henry', 'Gladius / Henry', 'ブルーブルー'),
+    ],
+  },
+  {
+    id: 'tict', name: 'TICT', nameJa: 'ティクト', sigla: 'TCT',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('sram', 'SRAM', 'スラム'),
+      s('ice-cube', 'Ice Cube', 'アイスキューブ'),
+      s('minimalism', 'Minimalism (Travel)', 'ミニマリズム'),
+    ],
+  },
+  {
+    id: 'breaden', name: 'BREADEN', nameJa: 'ブリーデン', sigla: 'BRD',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('glamour-rock-fish', 'Glamour Rock Fish', 'グラマーロックフィッシュ'),
+      s('monster-calling', 'Monster Calling', 'モンスターコーリング'),
+    ],
+  },
+  {
+    id: 'crazy-ocean', name: 'CRAZY OCEAN', nameJa: 'クレイジーオーシャン', sigla: 'CO',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('ocean-sensor', 'Ocean Sensor', 'オーシャンセンサー'),
+      s('ocean-torque', 'Ocean Torque', 'オーシャントルク'),
+      s('ocean-glaive', 'Ocean Glaive', 'オーシャングレイブ'),
+    ],
+  },
+  {
+    id: 'issei', name: 'ISSEI', nameJa: '一誠', sigla: 'ISS',
+    molinetes: [], carretilhas: [],
+    canicos: [
+      s('kaitaro', 'Umineko / Kaitaro (海太郎)', '海太郎'),
+      s('lycoris', 'Lycoris', 'リコリス'),
+    ],
+  },
+];
+
+export function obterCatalogoEquipamentos() {
+  const tipos = ['molinetes', 'carretilhas', 'canicos'];
+  const res = {};
+  for (const tipo of tipos) {
+    res[tipo] = CATALOGO_MARCAS
+      .filter(m => Array.isArray(m[tipo]) && m[tipo].length > 0)
+      .map(m => {
+        const ref = fabPorId.get(m.id);
+        return {
+          id: m.id,
+          name: ref?.name || m.name,
+          nameJa: m.nameJa || ref?.nameJa || '',
+          sigla: m.sigla || m.name.slice(0, 3).toUpperCase(),
+          logo: ref?.logo || '',
+          logoBg: ref?.logoBg || 'light',
+          models: m[tipo],
+        };
+      });
+  }
+  return res;
+}

@@ -1797,10 +1797,14 @@ a.eco-card:hover{border-color:var(--indigo)}
 }
 
 /* Ficha do Jig v2: tira de cores sob a foto, botão discreto de compra e chips sem foto */
-.jig-media{display:flex;flex-direction:column;gap:12px}
+.jig-top>*{min-width:0;max-width:100%}
+.jig-media{display:flex;flex-direction:column;gap:12px;min-width:0;max-width:100%}
+.jig-photo{max-width:100%;overflow:hidden}
+.jig-photo img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 @media (min-width:861px){.jig-media{position:sticky;top:84px}.jig-media .jig-photo{position:relative;top:0}}
+.cor-tira-wrap{min-width:0;max-width:100%}
 .cor-tira-rot{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-.cor-tira{gap:8px;padding-bottom:4px}
+.cor-tira{gap:8px;padding-bottom:4px;max-width:100%}
 .cor-mini{flex:0 0 78px;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--indigo);font-size:11px;font-weight:700;transition:border-color .15s}
 .cor-mini:hover,.cor-mini.on{border-color:var(--shu)}
 .cor-mini.on{box-shadow:0 0 0 1px var(--shu) inset}

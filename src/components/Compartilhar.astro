@@ -3,12 +3,12 @@
 // Sem `cartao`: menu de compartilhamento do celular com o link, ou copia o link (como sempre).
 // Com `cartao` (ficha do jig): nos aparelhos que aceitam compartilhar imagem, entrega o cartão do jig (Stories, WhatsApp...); nos demais, volta ao link.
 const { lang = 'pt', so = 'ambos', cartao = null, variante = null } = Astro.props; // so: 'ambos' | 'compartilhar' | 'erro'; variante 'mlink': botão redondo com ícone, no cabeçalho escuro da marca
-const en = lang === 'en';
+const en = lang === 'en', ja = lang === 'ja';
 const L = {
-  compartilhar: en ? 'Share' : 'Compartilhar',
-  copiado: en ? 'Link copied' : 'Link copiado',
-  erro: en ? 'Spotted a mistake?' : 'Viu algum erro?',
-  novamente: en ? 'Tap again to share' : 'Toque de novo para compartilhar',
+  compartilhar: ja ? '共有' : en ? 'Share' : 'Compartilhar',
+  copiado: ja ? 'リンクをコピーしました' : en ? 'Link copied' : 'Link copiado',
+  erro: ja ? '誤りを報告' : en ? 'Spotted a mistake?' : 'Viu algum erro?',
+  novamente: ja ? 'もう一度タップして共有' : en ? 'Tap again to share' : 'Toque de novo para compartilhar',
 };
 ---
 {so !== 'erro' && variante === 'mlink' && <button type="button" class="mlink btn-comp" data-copiado={L.copiado} data-titulo={L.compartilhar} data-novamente={L.novamente}><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.6"/><circle cx="17.5" cy="6" r="2.6"/><circle cx="17.5" cy="18" r="2.6"/><path d="m8.3 10.8 7-3.6M8.3 13.2l7 3.6"/></svg></i><span class="rot">{L.compartilhar}</span></button>}

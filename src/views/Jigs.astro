@@ -3,9 +3,10 @@ import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import { jigs, jigsVerticais, fabricantes, FAIXAS, paises, nomePais, urlJig, fabricante, totalJigsMarca } from '../lib/dados.js';
 import { termosCor } from '../lib/cores.js';
-import { tr, rota, SITE } from '../lib/i18n.js';
+import { tr, rota, SITE, localeL } from '../lib/i18n.js';
 const { lang = 'pt', soVertical = false } = Astro.props; // soVertical: página /jigs/pesca-vertical/ (só os jigs marcados pelo fabricante como pesca vertical)
 const t = tr(lang);
+const loc = localeL(lang);
 const base = soVertical ? jigsVerticais : jigs;
 const marcasOpc = soVertical
   ? fabricantes.map(f => ({ id: f.id, name: f.name, total: base.filter(j => j.manufacturer === f.id).length })).filter(f => f.total > 0)
@@ -16,9 +17,11 @@ const paisesOpc = soVertical
 const coresOpc = termosCor.filter(x => x.fotos.length).sort((a, b) => b.nJigs - a.nJigs);
 const titulo = soVertical ? t('Jigs para pesca vertical (slow jig)') : t('Catálogo de jigs');
 const descricao = soVertical
-  ? t('{j} jigs de {m} marcas que o próprio fabricante indica para pesca vertical (slow jig). Filtre por marca, peso ou nome.', { j: base.length.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR'), m: marcasOpc.length })
-  : t('{j} jigs de {m} marcas. Filtre por marca, peso ou nome.', { j: jigs.length.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR'), m: fabricantes.length });
-const alternates = soVertical ? { pt: '/jigs/pesca-vertical/', en: '/en/jigs/pesca-vertical/' } : { pt: '/jigs/', en: '/en/jigs/' };
+  ? t('{j} jigs de {m} marcas que o próprio fabricante indica para pesca vertical (slow jig). Filtre por marca, peso ou nome.', { j: base.length.toLocaleString(loc), m: marcasOpc.length })
+  : t('{j} jigs de {m} marcas. Filtre por marca, peso ou nome.', { j: jigs.length.toLocaleString(loc), m: fabricantes.length });
+const alternates = soVertical
+  ? { pt: '/jigs/pesca-vertical/', en: '/en/jigs/pesca-vertical/', ja: '/ja/jigs/pesca-vertical/' }
+  : { pt: '/jigs/', en: '/en/jigs/', ja: '/ja/jigs/' };
 const jsonLd = soVertical ? [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },

@@ -3,24 +3,24 @@
 // (Android e iPhone), já que o próprio Bora ainda não mostra essa instrução na primeira visita.
 // Subdomínio oficial do Bora V2 no Cloudflare Workers (Custom Domain em jigpedia.com).
 import Base from '../layouts/Base.astro';
-import { tr, rota, SITE } from '../lib/i18n.js';
+import { tr, rota, SITE, HTML_LANG } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
 const BORA_URL = 'https://bora.jigpedia.com/';
-const caminho = lang === 'en' ? '/en/app/bora/' : '/app/bora/';
+const caminho = rota(lang, '/app/bora/');
 const jsonLd = [{
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Bora', url: SITE + caminho,
   description: t('Bora é um app grátis com tábua de marés (preamar e baixa-mar), vento, ondas e Lua no seu ponto de pesca, para Android e iPhone.'),
   applicationCategory: 'WeatherApplication', operatingSystem: 'Android, iOS, Web',
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' },
-  inLanguage: lang === 'en' ? 'en' : 'pt-BR', publisher: { '@type': 'Organization', name: 'Jigpedia', url: SITE },
+  offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'ja' ? 'JPY' : lang === 'en' ? 'USD' : 'BRL' },
+  inLanguage: HTML_LANG[lang], publisher: { '@type': 'Organization', name: 'Jigpedia', url: SITE },
 }];
 ---
 <Base
   title={t('Bora: tábua de marés, vento e ondas grátis')}
   ativo=""
   lang={lang}
-  alternates={{ pt: '/app/bora/', en: '/en/app/bora/' }}
+  alternates={{ pt: '/app/bora/', en: '/en/app/bora/', ja: '/ja/app/bora/' }}
   description={t('Bora é um app grátis com tábua de marés (preamar e baixa-mar), vento, ondas e Lua no seu ponto de pesca, para Android e iPhone.')}
   jsonLd={jsonLd}
 >

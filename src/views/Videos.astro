@@ -8,7 +8,7 @@ import { POR_PAGINA } from './videos-paginas.js';
 // Página Vídeos de Metal Jig: galeria geral ou de uma marca (prop "fab"). O servidor desenha a página pedida (24 vídeos);
 // o resto vem por "Mostrar mais", pelos filtros (arquivo /videos/busca.json) ou pelos links de página.
 const { lang = 'pt', fab = null, pagina = 1 } = Astro.props;
-const t = tr(lang), en = lang === 'en';
+const t = tr(lang), en = lang === 'en', ja = lang === 'ja';
 const todos = registrosVideos(lang);
 const marcasMapa = new Map();
 for (const r of todos) if (r.f) marcasMapa.set(r.f, { id: r.f, name: r.fn, n: (marcasMapa.get(r.f)?.n || 0) + 1 });
@@ -19,17 +19,20 @@ const lista = videos.slice((pagina - 1) * POR_PAGINA, pagina * POR_PAGINA);
 const IDIOMA = { ja: '日本語', en: 'English', pt: 'Português', tr: 'Türkçe', ko: '한국어' };
 const base = fab ? `/videos/${fab.id}/` : '/videos/';
 const caminho = pagina > 1 ? `${base}pagina/${pagina}/` : base;
-const nomeH = en ? 'Metal Jig Videos' : 'Vídeos de Metal Jig';
-const titulo0 = fab ? (en ? `${fab.name} videos: metal jigs by model` : `Vídeos ${fab.name}: metal jigs por modelo`) : (en ? 'Metal jig videos by brand and model' : 'Vídeos de metal jig por fabricante e modelo');
-const titulo = pagina > 1 ? `${titulo0} · ${en ? 'p.' : 'p.'} ${pagina}` : titulo0;
-const h1 = fab ? (en ? `${fab.name} videos` : `Vídeos ${fab.name}`) : nomeH;
+const nomeH = ja ? 'メタルジグ動画' : en ? 'Metal Jig Videos' : 'Vídeos de Metal Jig';
+const fabNome = fab ? (ja ? (fab.nameJa || fab.name) : fab.name) : '';
+const titulo0 = fab
+  ? (ja ? `${fabNome}のメタルジグ動画一覧` : en ? `${fab.name} videos: metal jigs by model` : `Vídeos ${fab.name}: metal jigs por modelo`)
+  : (ja ? 'メタルジグ動画一覧：メーカー・モデル別' : en ? 'Metal jig videos by brand and model' : 'Vídeos de metal jig por fabricante e modelo');
+const titulo = pagina > 1 ? `${titulo0} · ${ja ? `${pagina}ページ` : `p. ${pagina}`}` : titulo0;
+const h1 = fab ? (ja ? `${fabNome}の動画` : en ? `${fab.name} videos` : `Vídeos ${fab.name}`) : nomeH;
 const sub = fab
-  ? (en ? `${videos.length} videos of ${fab.name} metal jigs, by model.` : `${videos.length} ${videos.length === 1 ? 'vídeo' : 'vídeos'} de metal jigs ${fab.name}, por modelo.`)
-  : (en ? `By brand and model. ${videos.length} videos from ${marcas.length} brands.` : `Por fabricante e modelo. ${videos.length} vídeos de ${marcas.length} marcas.`);
+  ? (ja ? `${fabNome}のメタルジグ動画（全${videos.length}本）をモデル別に掲載。` : en ? `${videos.length} videos of ${fab.name} metal jigs, by model.` : `${videos.length} ${videos.length === 1 ? 'vídeo' : 'vídeos'} de metal jigs ${fab.name}, por modelo.`)
+  : (ja ? `${marcas.length}メーカー・全${videos.length}本のメタルジグ実釣・アクション動画。` : en ? `By brand and model. ${videos.length} videos from ${marcas.length} brands.` : `Por fabricante e modelo. ${videos.length} vídeos de ${marcas.length} marcas.`);
 const desc = cortar(fab
-  ? (en ? `Watch ${videos.length} videos of ${fab.name} metal jigs: official demos, real fishing and underwater footage, linked to each model.` : `Assista a ${videos.length} vídeos de metal jigs ${fab.name}: demonstrações oficiais, pescarias reais e imagens submarinas, ligados a cada modelo.`)
-  : (en ? `${videos.length} metal jig videos from ${marcas.length} brands: official demos, real fishing and underwater footage, each linked to its model page.` : `${videos.length} vídeos de metal jig de ${marcas.length} marcas: demonstrações oficiais, pescarias reais e imagens submarinas, cada um ligado à página do modelo.`), 155);
-const descPag = pagina > 1 ? cortar(`${en ? 'Page' : 'Página'} ${pagina} ${en ? 'of' : 'de'} ${totalPag}: ${desc}`, 155) : desc;
+  ? (ja ? `${fabNome}のメタルジグ動画${videos.length}本：メーカー公式解説、実釣、水中アクション映像を各モデルページと連動して紹介。` : en ? `Watch ${videos.length} videos of ${fab.name} metal jigs: official demos, real fishing and underwater footage, linked to each model.` : `Assista a ${videos.length} vídeos de metal jigs ${fab.name}: demonstrações oficiais, pescarias reais e imagens submarinas, ligados a cada modelo.`)
+  : (ja ? `${marcas.length}メーカー・${videos.length}本のメタルジグ動画：公式デモ、実釣、水中映像を各モデルと紐付けて検索できます。` : en ? `${videos.length} metal jig videos from ${marcas.length} brands: official demos, real fishing and underwater footage, each linked to its model page.` : `${videos.length} vídeos de metal jig de ${marcas.length} marcas: demonstrações oficiais, pescarias reais e imagens submarinas, cada um ligado à página do modelo.`), ja ? 125 : 155);
+const descPag = pagina > 1 ? cortar(ja ? `${pagina}/${totalPag}ページ：${desc}` : `${en ? 'Page' : 'Página'} ${pagina} ${en ? 'of' : 'de'} ${totalPag}: ${desc}`, ja ? 125 : 155) : desc;
 const ld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
   { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
   { '@type': 'ListItem', position: 2, name: nomeH, item: SITE + rota(lang, '/videos/') },
@@ -45,7 +48,7 @@ const cfg = {
 };
 const cartao = r => ({ r, tipo: r.k ? tipoNome(r.k) : '', idioma: r.l && r.l !== lang ? (IDIOMA[r.l] || r.l) : '' });
 ---
-<Base title={titulo} description={descPag} ativo="videos" lang={lang} alternates={{ pt: caminho, en: rota('en', caminho) }} jsonLd={ld}>
+<Base title={titulo} description={descPag} ativo="videos" lang={lang} alternates={{ pt: caminho, en: rota('en', caminho), ja: rota('ja', caminho) }} jsonLd={ld}>
   <div class="page-head" slot="head">
     <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {fab ? <><a href={rota(lang, '/videos/')}>{nomeH}</a> › {fab.name}</> : nomeH}</div>
     <h1>{h1}</h1>
@@ -67,7 +70,7 @@ const cartao = r => ({ r, tipo: r.k ? tipoNome(r.k) : '', idioma: r.l && r.l !==
         {tiposUsados.map(k => <button type="button" class="chip" data-tipo={k}>{tipoNome(k)}</button>)}
       </div>
     )}
-    {fab && <p class="vvoltar"><a href={rota(lang, '/videos/')}>← {en ? 'All brands' : 'Todas as marcas'}</a> · <a href={rota(lang, `/fabricantes/${fab.id}/`)}>{en ? `All ${fab.name} jigs` : `Todos os jigs ${fab.name}`}</a></p>}
+    {fab && <p class="vvoltar"><a href={rota(lang, '/videos/')}>← {t('Todas as marcas')}</a> · <a href={rota(lang, `/fabricantes/${fab.id}/`)}>{ja ? `${fabNome}の全ジグを見る` : en ? `All ${fab.name} jigs` : `Todos os jigs ${fab.name}`}</a></p>}
 
     <div class="vgrid" id="vgrid">
       {lista.map(r => (
@@ -102,7 +105,7 @@ const cartao = r => ({ r, tipo: r.k ? tipoNome(r.k) : '', idioma: r.l && r.l !==
     {!fab && (
       <details class="vmarcas-det">
         <summary>{t('Páginas por marca')} ({marcas.length})</summary>
-        <nav class="chips vmarcas" aria-label={en ? 'Brands' : 'Marcas'}>{marcas.map(m => <a class="chip" href={rota(lang, `/videos/${m.id}/`)}>{m.name}<span>{m.n}</span></a>)}</nav>
+        <nav class="chips vmarcas" aria-label={t('Marcas')}>{marcas.map(m => <a class="chip" href={rota(lang, `/videos/${m.id}/`)}>{m.name}<span>{m.n}</span></a>)}</nav>
       </details>
     )}
   </main>

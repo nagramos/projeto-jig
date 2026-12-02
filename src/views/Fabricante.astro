@@ -4,7 +4,7 @@ import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
 import Compartilhar from '../components/Compartilhar.astro';
 import { fabricantes, FAIXAS, series, faixaTotal, totalCores, faixasDoJig, rotuloPais, nomePais, urlFab, urlJig, pesos, textoPesos } from '../lib/dados.js';
-import { tr, rota, SITE } from '../lib/i18n.js';
+import { tr, rota, SITE, dataL } from '../lib/i18n.js';
 import { tituloFab, descricaoFab } from '../lib/seo.js';
 import SILHUETAS from '../../data/familias-silhuetas.json';
 
@@ -17,11 +17,13 @@ const cores = totalCores(jigsFab);
 const paisNome = nomePais(fab.country, lang);
 // em inglês, sem texto traduzido, entra uma frase objetiva montada com os dados (evita página vazia)
 const fontesMarca = [...new Map((fab.summarySources || []).map(u => [new URL(u).hostname.replace(/^www\./, ''), u])).entries()].slice(0, 3);
-const resumo = lang === 'en'
-  ? (fab.summary?.en || `${fab.name}${fab.nameJa ? ` (${fab.nameJa})` : ''} is a jig brand${paisNome ? ` from ${paisNome}` : ''}. Jigpedia lists ${jigsFab.length} ${jigsFab.length === 1 ? 'model' : 'models'} with weights${totalCores(jigsFab) ? ', colors' : ''} and lengths.`)
-  : (fab.summary?.pt || '');
-const historia = lang === 'en' ? (fab.history?.en || '') : (fab.history?.pt || '');
-const ed = fab.editorial || null; const L = o => (o ? (lang === 'en' ? o.en : o.pt) : '');
+const resumo = lang === 'ja'
+  ? (fab.summary?.ja || '')
+  : lang === 'en'
+    ? (fab.summary?.en || `${fab.name}${fab.nameJa ? ` (${fab.nameJa})` : ''} is a jig brand${paisNome ? ` from ${paisNome}` : ''}. Jigpedia lists ${jigsFab.length} ${jigsFab.length === 1 ? 'model' : 'models'} with weights${totalCores(jigsFab) ? ', colors' : ''} and lengths.`)
+    : (fab.summary?.pt || '');
+const historia = lang === 'ja' ? (fab.history?.ja || '') : lang === 'en' ? (fab.history?.en || '') : (fab.history?.pt || '');
+const ed = lang === 'ja' ? null : (fab.editorial || null); const L = o => (o ? (lang === 'en' ? o.en : o.pt) : '');
 const dados = [
   [t('Sede'), fab.headquarters && fab.headquarters !== nomePais(fab.country) && fab.headquarters !== nomePais(fab.country, lang) ? fab.headquarters : null],
   [t('Fundação'), fab.founded],
@@ -29,7 +31,6 @@ const dados = [
 ].filter(([, v]) => v);
 
 // famílias (séries), perguntas frequentes e nota de fonte: tudo montado só com dados do catálogo
-const dataBr = s => (s ? s.split('-').reverse().join('/') : '');
 // cartões de categoria: séries com 2+ modelos; as de um modelo só (e os jigs sem série) ficam juntas em "Outros". A foto é a do modelo com mais cores da categoria.
 const nomesFam = new Set(lista.filter(s => s.quantidade >= 2).map(s => s.nome));
 const dadosCat = (nome, chave, js) => ({ nome, chave, quantidade: js.length, faixa: faixaTotal(js, lang), cores: totalCores(js), foto: [...js].filter(j => j.images?.main).sort((a, b) => (b.colors?.length || 0) - (a.colors?.length || 0))[0]?.images.main || null });
@@ -79,7 +80,7 @@ if (jigsFab.length >= 2) jsonLd.push({ '@context': 'https://schema.org', '@type'
   itemListElement: jigsFab.slice(0, 100).map((j, i) => ({ '@type': 'ListItem', position: i + 1, name: j.name, url: SITE + urlJig(j, lang) })) });
 if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 ---
-<Base title={tituloFab(fab, lang)} description={descricaoFab(fab, jigsFab, lang)} ativo="fabricantes" lang={lang} alternates={{ pt: urlFab(fab), en: urlFab(fab, 'en') }} imagem={jigsFab.find(j => j.images?.main)?.images.main} jsonLd={jsonLd}>
+<Base title={tituloFab(fab, lang)} description={descricaoFab(fab, jigsFab, lang)} ativo="fabricantes" lang={lang} alternates={{ pt: urlFab(fab), en: urlFab(fab, 'en'), ja: urlFab(fab, 'ja') }} imagem={jigsFab.find(j => j.images?.main)?.images.main} jsonLd={jsonLd}>
   <div class="maker-hero" slot="head">
     <div class:list={['tile', { dark: fab.logoBg === 'dark' }]}>
       {fab.logo ? <img src={fab.logo} alt={fab.name}> : <div class="wm">{fab.name}</div>}
@@ -234,7 +235,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
         <div class="sl-corpo sobre-marca">
           {dados.length > 0 && <dl class="dados-marca">{dados.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
           {resumo && <p>{resumo}</p>}
-          {fab.historyLink?.url && <p class="fontes-marca"><a href={fab.historyLink.url} target="_blank" rel="noopener">{lang === 'en' ? fab.historyLink.en : fab.historyLink.pt} ↗</a></p>}
+          {fab.historyLink?.url && (lang === 'ja' ? fab.historyLink.ja : lang === 'en' ? fab.historyLink.en : fab.historyLink.pt) && <p class="fontes-marca"><a href={fab.historyLink.url} target="_blank" rel="noopener">{lang === 'ja' ? fab.historyLink.ja : lang === 'en' ? fab.historyLink.en : fab.historyLink.pt} ↗</a></p>}
           {fontesMarca.length > 0 && <p class="fontes-marca">{t('Fontes')}: {fontesMarca.map(([h, u], i) => <>{i > 0 && ', '}<a href={u} target="_blank" rel="noopener">{h} ↗</a></>)}</p>}
           {fab.filhas && <p>{t('Marcas do grupo')}: {fab.filhas.map((x, i) => <>{i > 0 && ', '}<a href={urlFab(x, lang)}>{x.name}</a></>)}</p>}
           {fab.marcaMae && <p>{t('Parte do grupo')} <a href={urlFab(fab.marcaMae, lang)}>{fab.marcaMae.name}</a>.</p>}
@@ -246,7 +247,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
     <aside class="nota-indep">
       <b>{t('Um projeto informativo')}</b>
       <p>{t('A Jigpedia é uma enciclopédia sem loja: não vende produtos. Os dados e as fotos vêm do site oficial do fabricante, e as imagens e marcas pertencem a ele.')}
-        {ultimaLeitura && <> {t('Última leitura do site oficial: {d}.', { d: lang === 'en' ? ultimaLeitura : dataBr(ultimaLeitura) })}</>}
+        {ultimaLeitura && <> {t('Última leitura do site oficial: {d}.', { d: dataL(ultimaLeitura, lang) })}</>}
         {fab.links?.website && <> <a href={fab.links.website} target="_blank" rel="noopener">{t('Ver o catálogo oficial')} ↗</a></>}</p>
       {ed?.fontes?.length > 0 && <><b class="fontes-t">{t('Fontes dos textos')}</b><ul class="fontes-lista">{ed.fontes.map(f => <li><a href={f.url} target="_blank" rel="noopener">{L(f)} ↗</a></li>)}</ul></>}
     </aside>

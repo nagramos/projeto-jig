@@ -5,13 +5,13 @@ import { termosCor, GRUPOS_COR, urlCores, urlTermoCor, termosJuntos, outrosTermo
 import { fabricante, faixaPesos, FAIXAS, ehVertical } from '../lib/dados.js';
 import { tr, rota, SITE, HTML_LANG } from '../lib/i18n.js';
 const { termo, lang = 'pt' } = Astro.props;
-const t = tr(lang), en = lang === 'en';
-const txt = en ? termo.en : termo.pt;
+const t = tr(lang), pt = lang === 'pt', en = lang === 'en', ja = lang === 'ja';
+const txt = ja ? '' : (en ? termo.en : termo.pt);
 const grupo = GRUPOS_COR.find(g => g.id === termo.grupo);
-const titulo = en ? `${termo.nome} (${termo.ja}) jig color` : `Cor de jig ${termo.nome} (${termo.ja})`;
+const titulo = ja ? `${termo.ja}（${termo.nome}）のメタルジグカラー一覧` : en ? `${termo.nome} (${termo.ja}) jig color` : `Cor de jig ${termo.nome} (${termo.ja})`;
 const resumo = t('{c} cores em {j} jigs de {m} marcas.', { c: termo.nCores, j: termo.nJigs, m: termo.nMarcas });
-const desc = `${termo.nome} (${termo.ja}): ${txt} ${resumo}`;
-const alternates = { pt: urlTermoCor(termo, 'pt'), en: urlTermoCor(termo, 'en') };
+const desc = ja ? `${termo.ja}（${termo.nome}）カラーのメタルジグ一覧。${resumo}` : `${termo.nome} (${termo.ja}): ${txt} ${resumo}`;
+const alternates = { pt: urlTermoCor(termo, 'pt'), en: urlTermoCor(termo, 'en'), ja: urlTermoCor(termo, 'ja') };
 const juntos = termosJuntos(termo, 6);
 // as 3 fotos escolhidas abrem a parede; depois, as demais cores com foto, por marca
 const escolhidas = new Set(termo.fotos);
@@ -30,17 +30,17 @@ const textosJs = { um: t('{n} foto', { n: '#' }), varios: t('{n} fotos', { n: '#
 const outros = termosCor.filter(o => o.grupo === termo.grupo && o.slug !== termo.slug && o.fotos.length);
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-    ...[[t('Início'), rota(lang, '/')], ...(en ? [] : [[t('Aprenda'), '/aprenda/']]), [t('Cores de jig'), urlCores(lang)], [termo.nome, urlTermoCor(termo, lang)]]
+    ...[[t('Início'), rota(lang, '/')], ...(pt ? [[t('Aprenda'), '/aprenda/']] : []), [t('Cores de jig'), urlCores(lang)], [ja ? termo.ja : termo.nome, urlTermoCor(termo, lang)]]
       .map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + u }))] },
-  { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: termo.nome, alternateName: [...new Set([termo.ja, ...termo.sinonimos])], description: txt,
+  { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: ja ? termo.ja : termo.nome, alternateName: [...new Set([termo.ja, termo.nome, ...termo.sinonimos])], description: desc,
     url: SITE + urlTermoCor(termo, lang), inLanguage: HTML_LANG[lang], inDefinedTermSet: { '@type': 'DefinedTermSet', name: t('Cores de jig'), url: SITE + urlCores(lang) } },
 ];
 ---
 <Base title={titulo} description={desc} ativo="aprenda-cores" lang={lang} alternates={alternates} jsonLd={jsonLd} imagem={termo.fotos[0]?.cor.image}>
   <div class="page-head" slot="head">
-    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> ›{!en && <Fragment> <a href="/aprenda/">{t('Aprenda')}</a> ›</Fragment>} <a href={urlCores(lang)}>{t('Cores de jig')}</a> › {termo.nome}</div>
-    <h1>{termo.nome} <span class="jp cor-h1-ja">{termo.ja}</span></h1>
-    <p>{txt} {resumo}</p>
+    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> ›{pt && <Fragment> <a href="/aprenda/">{t('Aprenda')}</a> ›</Fragment>} <a href={urlCores(lang)}>{t('Cores de jig')}</a> › {ja ? termo.ja : termo.nome}</div>
+    <h1>{ja ? termo.ja : termo.nome} <span class="jp cor-h1-ja">{ja ? termo.nome : termo.ja}</span></h1>
+    <p>{txt ? `${txt} ${resumo}` : resumo}</p>
   </div>
   <main class="wrap">
     <section style="padding-top:28px">
@@ -58,7 +58,7 @@ const jsonLd = [
       </form>
       {(juntos.length > 0 || nVert > 0) && (
         <div class="art-chips-h cor-chips" role="group" aria-label={t('Combinar com outro termo')}>
-          {juntos.map(j => <button type="button" data-com={j.termo.slug} aria-pressed="false">+ {j.termo.nome} <small>{j.total}</small></button>)}
+          {juntos.map(j => <button type="button" data-com={j.termo.slug} aria-pressed="false">+ {ja ? j.termo.ja : j.termo.nome} <small>{j.total}</small></button>)}
           {nVert > 0 && <button type="button" data-vert="1" aria-pressed="false">{t('Pesca vertical')} <small>{nVert}</small></button>}
         </div>
       )}
@@ -75,13 +75,13 @@ const jsonLd = [
     </section>
     {outros.length > 0 && (
       <section style="padding-top:0">
-        <div class="sec-head"><div><h2>{t('Outros termos')}: {en ? grupo.en : grupo.pt}</h2></div><a class="more" href={urlCores(lang)}>{t('Todas as cores')}</a></div>
+        <div class="sec-head"><div><h2>{t('Outros termos')}: {grupo[lang] || grupo.pt}</h2></div><a class="more" href={urlCores(lang)}>{t('Todas as cores')}</a></div>
         <div class="cores-quadros">
           {outros.map(x => (
             <a class="cor-quadro" href={urlTermoCor(x, lang)}>
               <span class="cor-pilha">{x.quadro.map(src => <img src={src} alt="" loading="lazy" decoding="async">)}</span>
-              <span class="cor-nome">{x.nome}</span>
-              <span class="cor-sub"><span class="jp">{x.ja}</span></span>
+              <span class="cor-nome">{ja ? x.ja : x.nome}</span>
+              <span class="cor-sub"><span class="jp">{ja ? x.nome : x.ja}</span></span>
             </a>
           ))}
         </div>

@@ -55,7 +55,8 @@ export function cortar(texto, max = 155) {
   const t = texto.replace(/\s+/g, ' ').trim();
   if (t.length <= max) return t;
   const c = t.slice(0, max - 1);
-  return c.slice(0, c.lastIndexOf(' ')).replace(/[,;:(\s]+$/, '') + '…';
+  const sp = c.lastIndexOf(' ');
+  return (sp > max * 0.5 ? c.slice(0, sp) : c).replace(/[,;:(\s、。・]+$/, '') + '…';
 }
 
 /** Texto de contexto do país (escrito com fontes), se houver: { pt, en, fontes } */

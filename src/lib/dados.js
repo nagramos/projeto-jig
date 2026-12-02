@@ -1,5 +1,5 @@
 // Carrega os dados da pasta data/ (JSON) e oferece funções de apoio para as páginas.
-import { rota, numL, paisEn } from './i18n.js';
+import { rota, numL, paisEn, paisJa } from './i18n.js';
 
 const arquivosFab = import.meta.glob('../../data/manufacturers/*.json', { eager: true, import: 'default' });
 const arquivosJig = import.meta.glob('../../data/jigs/*/*.json', { eager: true, import: 'default' });
@@ -61,7 +61,7 @@ export const PAISES = { JP: 'Japão', AU: 'Austrália', KR: 'Coreia do Sul', US:
 export const CONTINENTES = { JP: 'Ásia', KR: 'Ásia', CN: 'Ásia', TW: 'Ásia', MY: 'Ásia', ID: 'Ásia', PH: 'Ásia', TH: 'Ásia', VN: 'Ásia', SG: 'Ásia', IN: 'Ásia', HK: 'Ásia', TR: 'Ásia', IR: 'Ásia', IL: 'Ásia', AE: 'Ásia', SA: 'Ásia',
   SI: 'Europa', SK: 'Europa', LT: 'Europa', LV: 'Europa', EE: 'Europa', IS: 'Europa', SE: 'Europa', IT: 'Europa', ES: 'Europa', FI: 'Europa', NO: 'Europa', DK: 'Europa', RU: 'Europa', FR: 'Europa', DE: 'Europa', GB: 'Europa', PT: 'Europa', GR: 'Europa', PL: 'Europa', CZ: 'Europa', HR: 'Europa', NL: 'Europa', BE: 'Europa', CH: 'Europa', AT: 'Europa', IE: 'Europa', UA: 'Europa', HU: 'Europa', RO: 'Europa', BG: 'Europa', RS: 'Europa',
   US: 'Américas', CA: 'Américas', MX: 'Américas', CR: 'Américas', BR: 'Américas', AR: 'Américas', CL: 'Américas', PE: 'Américas', CO: 'Américas', UY: 'Américas', EC: 'Américas', BO: 'Américas', PY: 'Américas', VE: 'Américas', PA: 'Américas', LK: 'Ásia', MV: 'Ásia', PK: 'Ásia', AU: 'Oceania', NZ: 'Oceania', ZA: 'África', EG: 'África', MA: 'África' };
-export const nomePais = (codigo, lang = 'pt') => (codigo ? (lang === 'en' ? paisEn(codigo) : PAISES[codigo] || codigo) : '');
+export const nomePais = (codigo, lang = 'pt') => (codigo ? (lang === 'ja' ? paisJa(codigo) : lang === 'en' ? paisEn(codigo) : PAISES[codigo] || codigo) : '');
 /** "Austrália · AU" */
 export const rotuloPais = (codigo, lang = 'pt') => (codigo ? `${nomePais(codigo, lang)} · ${codigo}` : '');
 

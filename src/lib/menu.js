@@ -18,11 +18,11 @@ export const MENU = [
     { id: 'comparar', nome: 'Comparar', href: '/comparar/' },
   ] },
   { id: 'fabricantes', nome: 'Marcas', href: '/fabricantes/' },
-  { id: 'aprenda', nome: 'Aprenda', itens: [ // aulas só em português; glossário e guias ganham /en/ quando há ao menos uma tradução
-    { id: 'aprenda', nome: 'Aulas em vídeo', href: '/aprenda/', soPt: true },
-    { id: 'aprenda-glossario', nome: 'Glossário', href: '/aprenda/glossario/', soPt: !glossarioEn.length },
-    { id: 'aprenda-guias', nome: 'Guias', href: '/aprenda/guias/', soPt: !guiasEn.length },
-    { id: 'aprenda-tg', nome: 'Jigs de TG', href: '/aprenda/guias/jigs-de-tungstenio/' },
+  { id: 'aprenda', nome: 'Aprenda', itens: [ // aulas só em português; glossário e guias ganham /en/ quando há ao menos uma tradução; em /ja/ só vídeos e notícias
+    { id: 'aprenda', nome: 'Aulas em vídeo', href: '/aprenda/', soPt: true, semJa: true },
+    { id: 'aprenda-glossario', nome: 'Glossário', href: '/aprenda/glossario/', soPt: !glossarioEn.length, semJa: true },
+    { id: 'aprenda-guias', nome: 'Guias', href: '/aprenda/guias/', soPt: !guiasEn.length, semJa: true },
+    { id: 'aprenda-tg', nome: 'Jigs de TG', href: '/aprenda/guias/jigs-de-tungstenio/', semJa: true },
     { id: 'videos', nome: 'Vídeos', href: '/videos/' },
     { id: 'noticias', nome: 'Notícias', href: '/noticias/' },
   ] },

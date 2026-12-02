@@ -2,7 +2,11 @@
 import { jigs, fabricante, urlJig, pesos, textoPesos, nomePais, ehVertical } from './dados.js';
 import { numL } from './i18n.js';
 
-const TIPO = { 'metal-jig': ['Metal jig', 'Metal jig'], 'jig-hibrido': ['Jig híbrido', 'Hybrid jig'], 'tai-rubber': ['Tai rubber', 'Tai rubber'] };
+const TIPO = {
+  'metal-jig': { pt: 'Metal jig', en: 'Metal jig', ja: 'メタルジグ' },
+  'jig-hibrido': { pt: 'Jig híbrido', en: 'Hybrid jig', ja: 'ハイブリッドジグ' },
+  'tai-rubber': { pt: 'Tai rubber', en: 'Tai rubber', ja: 'タイラバ' },
+};
 
 function faixaMm(j, lang) {
   const l = [...new Set((j.sizes || []).map(s => s.lengthMm).filter(Boolean))].sort((a, b) => a - b);
@@ -11,13 +15,12 @@ function faixaMm(j, lang) {
 }
 
 export function dadosComparar(lang = 'pt') {
-  const en = lang === 'en';
   return jigs.map(j => {
     const f = fabricante(j.manufacturer);
     return {
       d: j.id, u: urlJig(j, lang), n: j.name, m: f?.name || '', p: f?.country ? nomePais(f.country, lang) : '',
       i: j.images?.main || '', w: textoPesos(pesos(j), lang), q: pesos(j).length, l: faixaMm(j, lang), c: j.colors?.length || 0,
-      t: TIPO[j.category]?.[en ? 1 : 0] || '', v: ehVertical(j) ? 1 : 0, o: j.discontinued ? 1 : 0, s: j.series || '',
+      t: TIPO[j.category]?.[lang] || TIPO[j.category]?.pt || '', v: ehVertical(j) ? 1 : 0, o: j.discontinued ? 1 : 0, s: j.series || '',
     };
   });
 }

@@ -9,7 +9,7 @@ const textosJs = { um: t('{n} marca', { n: '#' }), varios: t('{n} marcas', { n: 
 const grupos = Object.entries(Object.groupBy(fabricantes, f => f.name[0].toUpperCase()));
 const letras = new Set(grupos.map(([l]) => l));
 ---
-<Base title={t('Marcas')} ativo="fabricantes" lang={lang} alternates={{ pt: '/fabricantes/', en: '/en/fabricantes/' }} description={t('{n} marcas e {j} jigs, em ordem alfabética.', { n: fabricantes.length, j: jigs.length })}>
+<Base title={t('Marcas')} ativo="fabricantes" lang={lang} alternates={{ pt: '/fabricantes/', en: '/en/fabricantes/', ja: '/ja/fabricantes/' }} description={t('{n} marcas e {j} jigs, em ordem alfabética.', { n: fabricantes.length, j: jigs.length })}>
   <div class="page-head" slot="head">
     <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {t('Marcas')}</div>
     <h1>{t('Marcas')}</h1>

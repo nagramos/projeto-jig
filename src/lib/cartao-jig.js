@@ -37,8 +37,9 @@ function fotoH(c, f, x, y, w, h, pad) {
 // fabricante em destaque; embaixo, pesos e cores separados por um filete
 function dadosJig(c, d, y) {
   c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillStyle = IND; c.font = `700 56px ${SANS}`; c.fillText(d.marca, L / 2, y);
-  const en = d.lang === 'en', rotCores = d.cores === 1 ? (en ? 'color' : 'cor') : (en ? 'colors' : 'cores');
-  const partes = [d.pesos, d.cores ? `${d.cores} ${rotCores}` : ''].filter(Boolean); c.font = `500 46px ${SANS}`;
+  const en = d.lang === 'en', ja = d.lang === 'ja';
+  const rotCores = ja ? 'カラー' : d.cores === 1 ? (en ? 'color' : 'cor') : (en ? 'colors' : 'cores');
+  const partes = [d.pesos, d.cores ? `${d.cores}${ja ? '' : ' '}${rotCores}` : ''].filter(Boolean); c.font = `500 46px ${SANS}`;
   const gap = 36, ws = partes.map(t => c.measureText(t).width), tot = ws.reduce((m, n) => m + n, 0) + gap * 2 * (partes.length - 1) + (partes.length > 1 ? 3 * (partes.length - 1) : 0);
   let x = (L - tot) / 2; c.textAlign = 'left'; c.fillStyle = '#3c4a66';
   partes.forEach((t, i) => { c.fillText(t, x, y + 66); x += ws[i]; if (i < partes.length - 1) { x += gap; c.fillStyle = '#9aa6bd'; c.fillRect(x, y + 66 - 40, 3, 52); c.fillStyle = '#3c4a66'; x += 3 + gap; } });
@@ -51,7 +52,7 @@ export async function gerarCartao(d) {
   try { await Promise.all([document.fonts.load('700 100px "Noto Serif JP"'), document.fonts.load('500 40px "Noto Sans JP"'), document.fonts.load('700 40px "Noto Sans JP"')]); } catch (e) { /* segue com a fonte reserva */ }
   const amostras = extras.filter(Boolean);
   const cv = document.createElement('canvas'); cv.width = L; cv.height = A; const c = cv.getContext('2d');
-  papel(c); marca(c, d.lang === 'en' ? 'jigs for the curious' : 'jigs para curiosos');
+  papel(c); marca(c, d.lang === 'ja' ? 'メタルジグ図鑑' : d.lang === 'en' ? 'jigs for the curious' : 'jigs para curiosos');
   c.save(); c.translate(0, 26);
   tituloJig(c, d.nome, 712, 900);
   c.save(); c.globalCompositeOperation = 'multiply'; fotoH(c, foto, 70, 740, 940, 430, 20); c.restore(); // multiplicar: o fundo claro da foto some no papel

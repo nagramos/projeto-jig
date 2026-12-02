@@ -1,0 +1,6 @@
+---
+import V from '../../../../views/Videos.astro';
+import { marcasComVideo } from '../../../../views/videos-paginas.js';
+export function getStaticPaths() { return marcasComVideo().map(fab => ({ params: { id: fab.id }, props: { fab } })); }
+---
+<V fab={Astro.props.fab} lang="ja" />

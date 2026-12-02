@@ -1,18 +1,20 @@
 ---
 // Cartão de notícia: artigo (link para a fonte), vídeo (miniatura do YouTube + player que só carrega ao clicar) ou post de rede social.
 // Só título, fonte, data e link; nenhuma foto copiada, a miniatura vem do próprio YouTube.
-import { tr } from '../lib/i18n.js';
+import { tr, rota } from '../lib/i18n.js';
 import { marcaDe, LINHAS } from '../lib/noticias.js';
 const { n, lang = 'pt', mostrarLinha = false } = Astro.props;
 const t = tr(lang);
 const FONTE_COR = { 'LureNewsR': 'f-ln', 'TSURI HACK': 'f-th', 'Lure Magazine Plus': 'f-lm' };
 const cls = FONTE_COR[n.fonte] || (n.formato === 'video' ? 'f-vd' : n.formato === 'post' ? 'f-ig' : 'f-ln');
 const d = new Date(n.data + 'T12:00:00Z');
-const p = new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'pt-BR', { timeZone: 'UTC', day: '2-digit', month: 'short' }).formatToParts(d);
+const p = new Intl.DateTimeFormat(lang === 'ja' ? 'ja-JP' : lang === 'en' ? 'en-GB' : 'pt-BR', { timeZone: 'UTC', day: '2-digit', month: 'short' }).formatToParts(d);
 const dia = p.find(x => x.type === 'day')?.value; const mes = (p.find(x => x.type === 'month')?.value || '').replace('.', '');
 const ano = n.data.slice(0, 4);
-const titulo = (lang === 'en' ? n.en : n.pt) || n.pt || n.en || n.titulo;
-const original = titulo !== n.titulo && n.idioma !== (lang === 'en' ? 'en' : 'pt') ? n.titulo : null;
+const titulo = lang === 'ja'
+  ? (n.ja || (n.idioma === 'ja' ? n.titulo : null) || n.titulo || n.en)
+  : ((lang === 'en' ? n.en : n.pt) || n.pt || n.en || n.titulo);
+const original = titulo !== n.titulo && n.idioma !== lang ? n.titulo : null;
 const marca = marcaDe(n.marca);
 const linha = LINHAS.find(l => l.id === n.linha) || LINHAS[0];
 const FORMATO = { video: 'Vídeo', artigo: 'Artigo', post: 'Post' };
@@ -41,13 +43,13 @@ const IDIOMA = { ja: '日本語', en: 'EN', pt: 'PT' };
         {mostrarLinha && <span class="noti-assunto">{t(linha.nome)}</span>}
         {n.idioma !== lang && <span class="noti-idioma">{IDIOMA[n.idioma] || ''}</span>}
       </span>
-      <time class="noti-data" datetime={n.data}>{dia} {mes} {ano}</time>
+      <time class="noti-data" datetime={n.data}>{lang === 'ja' ? `${ano}/${String(d.getUTCMonth() + 1).padStart(2, '0')}/${String(d.getUTCDate()).padStart(2, '0')}` : `${dia} ${mes} ${ano}`}</time>
     </div>
     <h3><a href={n.url} target="_blank" rel="noopener noreferrer">{titulo}</a></h3>
     {original && <p class="noti-orig" lang={n.idioma}>{original}</p>}
     <div class="noti-pe">
       <span class="noti-fonte"><i aria-hidden="true"></i>{n.fonte}</span>
-      {marca && <a class="noti-marca" href={(lang === 'en' ? '/en' : '') + `/fabricantes/${marca.id}/`}>{marca.name} →</a>}
+      {marca && <a class="noti-marca" href={rota(lang, `/fabricantes/${marca.id}/`)}>{marca.name} →</a>}
       <a class="noti-ler" href={n.url} target="_blank" rel="noopener noreferrer">{n.formato === 'video' ? t('Abrir no YouTube') : t('Ler na fonte')} <i aria-hidden="true">↗</i></a>
     </div>
   </div>

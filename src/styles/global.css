@@ -1539,6 +1539,12 @@ nav.main .search input::placeholder{color:#5f6b80}
 nav.main .search button{color:var(--indigo)}
 header.top .ib{border-color:#d8d3c8;background:#fff;color:var(--indigo)}
 header.top .ib:active{background:#ece8df}
+nav.main .langs{display:inline-flex;align-items:center;gap:2px;height:30px;padding:0 6px;border:1px solid #d8d3c8;border-radius:999px;background:#fff;margin-left:4px;white-space:nowrap}
+nav.main .langs .lang{display:inline-grid;place-items:center;min-width:0;height:22px;padding:0 5px;border:0;border-radius:999px;font-size:11.5px;font-weight:700;letter-spacing:.03em;color:var(--muted);margin:0}
+nav.main .langs .lang:hover{background:#ece8df;color:var(--indigo)}
+nav.main .langs .lang.ativo{background:var(--indigo);color:#fff}
+nav.main .langs .lang-sep{font-size:11px;color:#c2bcb0;user-select:none}
+@media (max-width:480px){nav.main .langs{padding:0 4px;margin-left:0}nav.main .langs .lang{padding:0 4px;font-size:11px}}
 nav.main .lang{border-color:#d8d3c8;color:var(--indigo)}
 nav.main .lang:hover{background:#ece8df;color:var(--indigo)}
 @media (min-width:861px){.jig-photo{top:84px}}

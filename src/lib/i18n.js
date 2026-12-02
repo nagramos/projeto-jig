@@ -1,14 +1,14 @@
-// Idiomas do site: português (padrão, na raiz) e inglês (em /en/).
-// Os textos do site são escritos em português; o inglês é um dicionário "texto em português" -> "texto em inglês".
+// Idiomas do site: português (padrão, na raiz), inglês (em /en/) e japonês (em /ja/).
+// Os textos do site são escritos em português; inglês e japonês são dicionários "texto em português" -> tradução.
 // Uso nas páginas:  const t = tr(lang);  t('Marcas')   t('{n} marcas', { n: 3 })
 // Texto sem tradução no dicionário aparece em português e é avisado no build ("i18n faltando: ...").
 export const SITE = 'https://jigpedia.com';
-export const LANGS = ['pt', 'en'];
-export const HTML_LANG = { pt: 'pt-BR', en: 'en' };
-export const OUTRO = { pt: 'en', en: 'pt' };
+export const LANGS = ['pt', 'en', 'ja'];
+export const HTML_LANG = { pt: 'pt-BR', en: 'en', ja: 'ja' };
+export const OUTRO = { pt: 'en', en: 'pt', ja: 'en' };
 
-/** Endereço de uma página no idioma: rota('en', '/jigs/') -> '/en/jigs/' */
-export const rota = (lang, caminho) => (lang === 'en' && caminho.startsWith('/') && !caminho.startsWith('//') ? '/en' + caminho : caminho);
+/** Endereço de uma página no idioma: rota('en', '/jigs/') -> '/en/jigs/', rota('ja', '/jigs/') -> '/ja/jigs/' */
+export const rota = (lang, caminho) => ((lang === 'en' || lang === 'ja') && caminho.startsWith('/') && !caminho.startsWith('//') ? '/' + lang + caminho : caminho);
 
 const EN = {
   'Jigs à venda': 'Jigs for sale',
@@ -243,13 +243,251 @@ const EN = {
   'Ver todos os {n} jigs de pesca vertical': 'See all {n} vertical jigs',
   'Ver todos os {n} jigs de tungstênio (TG)': 'See all {n} tungsten (TG) jigs',
 };
+
+const JA = {
+  'Jigs à venda': '販売中のジグ',
+  'À venda': '販売中', 'no Japão': '日本国内',
+  'Acender a luz': 'ライトを点ける',
+  'Conheça': 'チェック', 'A cor do seu Jig': 'ジグのカラー', 'Slow Jig e Speed Jig': 'スロージギング・スピードジギング', 'A Jigpedia está cadastrando todos os modelos do Japão.': 'Jigpediaは日本の全メタルジグモデルを収録中です。',
+  'País': '国', 'Peso': '重さ', '{n} marcas, de A a Z': '{n}メーカー（A–Z）', '{n} países': '{n}か国', 'de 6 g a mais de 120 g': '6gから120g超まで', '{n} cores explicadas': '{n}カラー解説', 'Todas': 'すべて', 'Outros {n} países': 'その他{n}か国',
+  'Cores dos jigs': 'ジグのカラー', 'Conheça cada cor': 'カラー一覧を見る', 'Metal jig em ação': 'メタルジグ実釣・アクション動画', 'Vídeos para cada modelo': 'モデル別の動画', 'Por modelo': 'モデル別',
+  'Dois celulares com o Bora aberto: mapa do ponto de pesca com vento, maré e ondas': 'Boraを表示した2台のスマートフォン：風・潮汐・波の釣り場マップ',
+  'Tela do Bora no celular: mapa do ponto de pesca com vento, maré e ondas, e a régua de horário embaixo': 'スマートフォンのBora画面：風・潮汐・波の釣り場マップと時間スライダー',
+  // home revisada
+  'Gire e veja a cor': '回してカラーを確認', 'Arraste para girar': 'ドラッグして回転', 'Formato do jig': 'ジグの形状', 'Longo': 'ロング', 'Curto': 'ショート', 'Escolha a cor': 'カラーを選択',
+  'Cor anterior': '前のカラー', 'Próxima cor': '次のカラー', '{n} cores no catálogo, de {m} marcas': 'カタログ収録：{n}カラー（{m}メーカー）', 'Ver as {n} cores {c}': '{c}のカラー全{n}件を見る',
+  // jiglab no celular
+  'Jogue com o celular deitado': 'スマホを横向きにしてプレイ', 'No celular, o Jiglab abre na tela toda. Gire o aparelho para jogar.': 'スマホではJiglabが全画面で開きます。端末を横向きにして遊んでください。', 'Jogar em tela cheia': '全画面でプレイ',
+  // ficha do jig: inspetor da cor
+  'Cor selecionada': '選択中のカラー', 'Fechar': '閉じる', 'Ver no topo': 'トップで見る', 'Mostrar a cor {c} na foto': '写真でカラー「{c}」を表示',
+  'Apagar a luz': 'ライトを消す', 'Voltar à luz normal': '通常光に戻す', 'Simular luz UV': 'UVライトをシミュレート',
+  'O jig que gira é uma ilustração da Jigpedia, não um produto. As fotos são de jigs reais.': '回転するジグはJigpediaのイラストであり実際の製品ではありません。写真は実物のジグです。',
+  'Escolha pela cor': 'カラーから探す', 'Todas as cores': 'すべてのカラー', 'Jigs para pesca vertical': 'スロージギング・バーチカル用ジグ', 'Ver os {n} jigs': '{n}モデルを見る',
+  '{n} jigs de {m} marcas que o próprio fabricante indica para pesca vertical (slow jig). Cada ficha traz a frase e o link da fonte.': 'メーカー公式にバーチカル・スロージギング用として案内されている{m}メーカー・{n}モデル。各ページに公式引用と出典リンクを掲載。',
+  'termo do dia': '今日の用語', 'guia do dia': '今日のガイド', 'Ver as cores': 'カラーを見る', 'O que significam akakin, iwashi, keimura e mais {n} nomes de cor': 'アカキン、イワシ、ケイムラなど{n}種類以上のカラー解説',
+  'Vídeos': '動画', 'Vídeos de metal jig': 'メタルジグ動画', 'Jigs em ação': '実釣・アクション動画', 'Aulas': 'レッスン', 'Ver todas as aulas': 'すべてのレッスンを見る', 'Tipo de vídeo': '動画の種類',
+  // dicionário de cores (/aprenda/cores/)
+  'Cores de jig': 'ジグのカラー一覧', 'O que significam os nomes de cor dos jigs japoneses, como akakin, iwashi, keimura e glow, com fotos de jigs reais de cada cor.': 'アカキン・イワシ・ケイムラ・グローなど、メタルジグの定番カラーを実物写真付きで一覧検索。',
+  'Cada quadro mostra a cor em jigs reais de três marcas. Toque para ver todos os jigs dessa cor.': '各カードに3メーカーの実物写真を掲載。タップするとそのカラーの全メタルジグ一覧を見られます。',
+  'Os nomes vêm das cores oficiais de cada fabricante. A Jigpedia traduz o termo; indicação de uso só entra quando o fabricante a faz.': 'カラー名は各メーカーの公式表記に基づいています。',
+  '{c} cores em {j} jigs de {m} marcas.': '{m}メーカー・{j}モデルから{c}カラーを収録。', 'Também escrito': '別表記', '{n} foto': '{n}枚の写真', '{n} fotos': '{n}枚の写真',
+  'Combinar com outro termo': '他のカラー要素と組み合わせる', 'Nenhuma cor com esses filtros. Tire um filtro para ver mais.': 'この条件に一致するカラーはありません。フィルターを外してお試しください。', 'Outros termos': '関連カラー',
+  'Jigs {m} por família': '{m}のシリーズ別メタルジグ', '{f} famílias e {k} modelos. Toque numa família para ver só os modelos dela.': '{f}シリーズ・{k}モデル。シリーズをタップすると該当モデルだけを表示します。', 'Todos os jigs': 'すべてのジグ',
+  'desde {a}': '{a}年設立',
+  'Como a linha se organiza': 'ラインナップ構成', 'Cada família em detalhe': 'シリーズ詳細', 'Linha do tempo': '沿革', 'História': '歴史', 'Fontes dos textos': '出典',
+  'Outros modelos': 'その他のモデル', 'Mostrar todos os modelos': 'すべてのモデルを表示', 'Sobre esta família': 'このシリーズについて', 'Todos os tipos': 'すべての種類', 'Ver ficha do jig': 'スペックページを見る', 'Abrir no YouTube': 'YouTubeで開く', 'Variante': 'バリエーション', 'Páginas por marca': 'メーカー別ページ', 'Páginas': 'ページ', 'Não foi possível carregar mais vídeos. Tente de novo.': '動画の読み込みに失敗しました。もう一度お試しください。', 'Ação subaquática': '水中アクション', 'Demonstração': '解説・デモ', 'Pescaria': '実釣', 'Técnica': 'テクニック', 'Canal': 'チャンネル', 'Ver todos': 'すべて表示', 'Ler mais': '続きを読む', 'Ler menos': '閉じる',
+  // página de marca enciclopédica
+  'Quantos jigs da {m} estão na Jigpedia?': 'Jigpediaに{m}のメタルジグは何モデル掲載されていますか？',
+  'A Jigpedia tem {k} modelos da {m}, com pesos de {f} e {c} cores cadastradas.': 'Jigpediaでは{m}のメタルジグを{k}モデル（重さ{f}、全{c}カラー）掲載しています。',
+  'Qual é o jig mais leve e o mais pesado da {m}?': '{m}で最軽量・最重量のメタルジグはどれですか？',
+  'O mais leve do catálogo é o {a}, de {pa}; o mais pesado é o {b}, de {pb}.': '最軽量は{a}（{pa}）、最重量は{b}（{pb}）です。',
+  'Quais são as séries da {m}?': '{m}の主なシリーズは？',
+  'As séries cadastradas são: {l}.': '掲載中のシリーズ：{l}。',
+  'Qual modelo da {m} tem mais cores?': '{m}で最もカラー数が多いモデルは？',
+  'O {a}, com {c} cores cadastradas.': '{a}で、{c}カラーを掲載しています。',
+  'A {m} tem jigs fora de linha?': '{m}に廃盤モデルはありますか？',
+  '{k} dos {n} modelos estão marcados como fora de linha pelo fabricante.': '{n}モデル中{k}モデルがメーカー廃盤（生産終了）として記録されています。',
+  'Onde está o catálogo oficial da {m}?': '{m}の公式カタログはどこにありますか？',
+  'No site oficial do fabricante: {u}. A Jigpedia é um projeto informativo e não vende produtos.': 'メーカー公式サイト（{u}）でご覧いただけます。Jigpediaは情報データベースであり、商品の販売は行っていません。',
+  'Jigs {m}': '{m}のメタルジグ',
+  'A linha': 'ラインナップ',
+  'Famílias de {m}': '{m}のシリーズ',
+  '{n} cores': '{n}カラー',
+  'Dúvidas comuns': 'よくある質問',
+  'Perguntas frequentes sobre {m}': '{m}に関するよくある質問',
+  'Um projeto informativo': 'Jigpediaについて',
+  'A Jigpedia é uma enciclopédia sem loja: não vende produtos. Os dados e as fotos vêm do site oficial do fabricante, e as imagens e marcas pertencem a ele.': 'Jigpediaは商品の販売を行わないメタルジグ専門データベースです。スペック・写真は各メーカーの公式サイトに基づいており、画像および商標の権利は各メーカーに帰属します。',
+  'Última leitura do site oficial: {d}.': '公式サイト最終確認日：{d}。',
+  'Ver o catálogo oficial': '公式カタログを見る',
+  // menu e estrutura
+  'Catálogo': 'カタログ', 'Jigs': 'ジグ一覧', 'Marcas': 'メーカー', 'Por peso': '重さ別', 'Aprenda': '学ぶ', 'Glossário': '用語集', 'Guias': 'ガイド', 'Jigs de TG': 'タングステン(TG)', 'Sobre': 'サイト案内',
+  'O projeto': 'Jigpediaについて', 'Contato': 'お問い合わせ', 'em breve': '近日公開', 'Em breve': '近日公開',
+  'Buscar jig ou fabricante…': 'ジグ名・メーカー名で検索…', 'Digite marca ou modelo': 'メーカー名やモデル名を入力', 'Buscar jig ou fabricante': 'ジグ・メーカーを検索', 'Buscar': '検索', 'Abrir menu': 'メニューを開く', 'Fechar menu': 'メニューを閉じる', 'Menu': 'メニュー',
+  'Jigpedia — ir para a página inicial': 'Jigpedia — トップページへ',
+  'Atualizado em {d}': '更新日：{d}', 'Imagens e marcas © de cada fabricante': '画像・商標の著作権は各メーカーに帰属します',
+  'Jigpedia — a enciclopédia dos jigs': 'Jigpedia — メタルジグ図鑑・スペックデータベース',
+  'Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.': 'Jigpedia（ジグペディア）：世界中のメタルジグの重さ・カラー・サイズ・JANコード・動画を網羅したデータベース。',
+  'Início': 'ホーム', 'Português': 'Português', 'Mudar para inglês': 'Switch to English', 'Mudar para português': 'Mudar para português',
+  // home
+  'A enciclopédia dos jigs de todo o mundo': '世界中のメタルジグを網羅した図鑑データベース', 'Jigs para curiosos': 'メタルジグ図鑑',
+  'marcas': 'メーカー', 'jigs': 'モデル', 'Instagram': 'Instagram', 'YouTube': 'YouTube', 'países': 'か国', 'marca': 'メーカー', 'país': '国', 'jig': 'モデル', 'cor': 'カラー', 'cores': 'カラー', 'modelo': 'モデル', 'modelos': 'モデル', 'Modelos': 'モデル一覧',
+  'Anterior': '前へ', 'Próximo': '次へ', 'Marcas com {l}': '{l}で始まるメーカー', 'Ver': '見る', 'TODOS': 'すべて', 'os Jigs': 'ジグ一覧', 'Todos': 'すべて',
+  'Escolha pelo país': '国から探す', 'Outros países': 'その他の国', 'Buscar país…': '国を検索…', 'Buscar país': '国を検索', 'Escolha pelo peso': '重さから探す',
+  'Ver os jigs →': 'ジグを見る →', 'Limpar': 'クリア', 'Até 6 g': '6g以下',
+  'Começar a aprender': '学び始める', 'Vídeos por Jig': 'モデル別動画', 'Vídeos de Metal Jig': 'メタルジグ動画', 'Buscar vídeo': '動画を検索', 'Buscar por modelo, marca ou título': 'モデル名・メーカー・タイトルで検索', 'Nenhum vídeo encontrado. Tente outro modelo ou marca.': '該当する動画が見つかりません。別のモデルやメーカーでお試しください。', '{n} vídeo': '{n}本の動画', '{n} vídeos': '{n}本の動画', 'Fontes': '出典', 'Carregar mais': 'もっと見る', 'restam {n}': '残り{n}件', 'Códigos JAN ({n} cores)': 'JANコード一覧（{n}カラー）', 'Cor': 'カラー', 'Código JAN por peso': '重さ別JANコード', 'Explore os jigs': 'メタルジグを探す', 'Ver todas as marcas': '全メーカーを見る', 'Conhecimento': '知識', 'Notícias do Japão': '日本の最新ニュース', 'Todo dia': '毎日更新', 'Aulas em vídeo': '動画レッスン', 'Termo do dia': '今日の用語', 'Guias e Glossário': 'ガイド＆用語集', 'Guia do dia': '今日のガイド', 'Ler o verbete': '解説を読む', 'Ler o guia': 'ガイドを読む', 'Glossário completo': '用語集一覧', 'Todos os guias': 'ガイド一覧', 'Assistir: {t}': '再生：{t}', 'Vídeo': '動画',
+  'Coleção': 'コレクション', 'Os jigs que fizeram história': '名作メタルジグ', 'Explorar': '探す',
+  'Do Jigpedia para a água': 'Jigpediaのアプリ＆ゲーム', 'Jogue e pesque': '遊んで学ぶジギング', 'Jogo grátis': '無料ゲーム', 'App grátis': '無料アプリ',
+  'Escolha o jig certo para cada peixe, cenário e condição do mar.': 'ターゲット・ポイント・海の状況に合わせて最適なメタルジグを選ぼう。', 'Jogar agora': '今すぐプレイ',
+  'Vento, maré, ondas e Lua no seu ponto de pesca. Seu ponto, seu mar.': '釣り場の風・潮汐・波・月齢をひと目でチェック。', 'Abrir o Bora': 'Boraを開く',
+  'Capturas do jogo Jiglab: a tela de escolha do jig e uma pescaria em andamento': 'Jiglabゲームのスクリーンショット：ジグ選択画面と実釣シーン',
+  'Ícone do Bora: um pampo saltando sobre ondas, com o sol vermelho ao fundo': 'Boraのアイコン：波間を跳ねる魚と赤い太陽',
+  // página do jogo Jiglab
+  'Jiglab: escolha o jig certo para cada peixe, cenário e condição do mar. Um jogo educativo do Jigpedia.': 'Jiglab：ターゲットや海の状況に合わせてメタルジグを選ぶJigpediaの無料ブラウザゲーム。',
+  'Jiglab: jogo de pesca online e grátis': 'Jiglab：無料ブラウザ釣りゲーム',
+  'Jiglab é um jogo de pesca online e grátis: escolha o jig certo para cada peixe, cenário e condição do mar, sem baixar nada.': 'Jiglabはダウンロード不要の無料ブラウザ釣りゲーム。魚種やフィールド、潮・風に合わせて最適なジグを選びましょう。',
+  'Jiglab é um protótipo educativo do Jigpedia.': 'JiglabはJigpediaの学習用プロトタイプゲームです。',
+  'Como jogar': '遊び方',
+  'Veja o peixe-alvo e as condições no topo: cenário, maré, vento, água e hora do dia.': '画面上部でターゲットの魚と状況（ポイント・潮・風・水色・時間帯）を確認します。',
+  'Escolha um dos quatro jigs da lista: cada um cai e se recolhe de um jeito diferente.': '4種類のメタルジグから1つを選びます。それぞれフォール姿勢やアクションが異なります。',
+  'Toque em Lançar e depois em Arremessar! para jogar a isca na água.': 'キャストボタンをタップしてジグを海へ投げ入れます。',
+  'Segure Recolher para puxar a linha e toque em Jerk para dar um puxão. Ajuste o ângulo da Vara e a velocidade do Molinete para variar a recolhida.': '巻き上げを長押ししてリトリーブ、ジャークボタンでシャクります。ロッド角度やリーリング速度でアクションを変化させましょう。',
+  'Toque em Analisar o mar (📡) para ver pistas de onde está o cardume.': 'ソナー（📡）をタップすると魚の群れがいるレンジのヒントを確認できます。',
+  'Pegou um peixe? Ele entra no Álbum de peixes. Tente o Desafio do dia ou apenas Contemplar o cenário, sem pressa.': '魚を釣ると図鑑に登録されます。デイリーチャレンジやのんびり観賞モードも楽しめます。',
+  'Troque o Cenário, ajuste o som ou o modo Economia no menu (☰), e jogue em Tela cheia (⛶) se quiser.': 'メニュー（☰）からポイント変更・音量調整・省エネモード切替が可能。全画面（⛶）でも遊べます。',
+  'Protótipo educativo do Jigpedia: as regras são simplificadas e a profundidade do desenho é exagerada, para ensinar os conceitos. Os quatro jigs do jogo (F-SARDINE, R-SARDINE, Z-SARDINE e S-BIT) são uma homenagem de fã à linha da Zeake, sem vínculo oficial com o fabricante.': 'Jigpediaの学習用プロトタイプです。ジギングの概念を分かりやすくするためルールや水深表現を簡略化しています。ゲーム内の4つのジグ（F-SARDINE、R-SARDINE、Z-SARDINE、S-BIT）はZeakeへのファンオマージュであり、メーカー公式のものではありません。',
+  // página do app Bora
+  'Bora: vento, maré, ondas e Lua no seu ponto de pesca. Grátis, para Android e iPhone.': 'Bora：釣り場の潮汐・風・波・月齢がわかる無料アプリ（Android・iPhone対応）。',
+  'Bora: tábua de marés, vento e ondas grátis': 'Bora：無料のタイドグラフ・風・波予報アプリ',
+  'Bora é um app grátis com tábua de marés (preamar e baixa-mar), vento, ondas e Lua no seu ponto de pesca, para Android e iPhone.': 'Boraは釣り場のタイドグラフ（満潮・干潮）、風向き、波高、月齢をチェックできる無料PWAアプリです。',
+  'Em testes (beta): o índice de condições para pesca ainda está em desenvolvimento.': 'ベータテスト中：釣況インデックスは現在開発中です。',
+  'Como instalar no celular': 'スマホへのインストール方法',
+  'Não precisa de loja de aplicativos: o Bora é instalado direto do navegador, em alguns toques.': 'アプリストア不要：ブラウザから数タップでホーム画面に追加できます。',
+  'Abra o Bora no Chrome.': 'ChromeでBoraを開きます。',
+  'Toque no menu ⋮ no canto superior direito.': '右上のメニュー（⋮）をタップします。',
+  'Toque em "Instalar aplicativo" (ou "Adicionar à tela inicial").': '「アプリをインストール」（または「ホーム画面に追加」）をタップします。',
+  'Confirme: o ícone do Bora aparece na tela inicial, como um app comum.': '確認すると、通常のアプリと同じようにホーム画面にBoraのアイコンが追加されます。',
+  'Abra o Bora no Safari (precisa ser o Safari, não o Chrome).': 'SafariでBoraを開きます（ChromeではなくSafariをご利用ください）。',
+  'Toque no ícone de compartilhar (o quadrado com a seta para cima).': '共有アイコン（上向き矢印のついた四角）をタップします。',
+  'Role e toque em "Adicionar à Tela de Início".': '下にスクロールして「ホーム画面に追加」をタップします。',
+  'Toque em "Adicionar": o ícone do Bora aparece na tela inicial.': '「追加」をタップするとホーム画面にBoraのアイコンが表示されます。',
+  // continentes
+  'Ásia': 'アジア', 'Europa': 'ヨーロッパ', 'Américas': 'アメリカ大陸', 'Oceania': 'オセアニア', 'África': 'アフリカ', 'Outros': 'その他',
+  // Descubra
+  'Descubra': '発見', 'País em foco': '注目の国', 'Marca em foco': '注目のメーカー', 'Novidades': '新着',
+  'Explore →': '探す →', 'Conheça →': '詳しく見る →', 'Confira →': 'チェックする →', 'Atualizações': '最新アップデート',
+  '{n} marcas · {j} jigs': '{n}メーカー・{j}モデル', '{n} marca · {j} jigs': '{n}メーカー・{j}モデル', 'Últimos cadastrados': '新着登録モデル',
+  // fabricantes
+  '{n} marcas e {j} jigs, em ordem alfabética.': '{n}メーカー・{j}モデルをアルファベット順で一覧表示。', 'País da marca': 'メーカーの国籍', 'Todos os países': 'すべての国',
+  '{n} marcas': '{n}メーカー', '{n} marca': '{n}メーカー',
+  'Marca de origem': 'メーカー国籍', 'País de origem da marca (não é o país de fabricação). Ver todos os jigs de marcas deste país.': 'ブランドの所在国（製造国とは異なる場合があります）。この国の全メーカーのジグを見る。',
+  // jigs lista
+  'Jigs para pesca vertical (slow jig)': 'スロージギング・バーチカル用メタルジグ', 'Pesca vertical': 'スロージギング・バーチカル', '{j} jigs de {m} marcas que o próprio fabricante indica para pesca vertical (slow jig). Filtre por marca, peso ou nome.': 'メーカー公式にバーチカル・スロージギング対応とされている{m}メーカー・{j}モデル。メーカー・重さ・モデル名で絞り込めます。', 'Como esta lista é feita': 'この一覧の収録基準', 'Na pesca vertical (jigging), o jig é deixado afundar até a profundidade do peixe e trabalhado com a vara. O slow pitch é uma das técnicas dessa modalidade.': 'バーチカルジギングは船からジグを垂直に落とし込み、ロッドワークで魚を誘う釣法です。スローピッチジャークもその代表的なテクニックです。', 'Aparecem aqui só os modelos que o próprio fabricante indica para pesca vertical; cada ficha traz o trecho e o endereço da fonte. Quando o fabricante não classifica o modelo, a Jigpedia não o inclui. A lista cresce marca a marca.': 'ここにはメーカー公式サイトでバーチカル・スロージギング用と明記されているモデルのみを収録しています。各ページに公式の引用と出典リンクを掲載しています。', 'Indicado pelo fabricante para pesca vertical.': 'メーカー公式のバーチカル・スロージギング対応モデル。', 'Fonte ↗': '出典 ↗', 'Ver vídeos de metal jig': 'メタルジグ動画を見る', 'Catálogo de jigs': 'メタルジグカタログ', '{j} jigs de {m} marcas. Filtre por marca, peso ou nome.': '{m}メーカー・{j}モデルを収録。メーカー・重さ・カラー・モデル名で検索できます。',
+  'Marca': 'メーカー', 'Todas as marcas': 'すべてのメーカー', 'Faixa de peso': '重さの範囲', 'Todos os pesos': 'すべての重さ', 'Nome do jig…': 'ジグ名を入力…', 'Buscar por nome': 'モデル名で検索',
+  '{n} jigs': '{n}モデル', '{n} jig': '{n}モデル', 'Nenhum jig encontrado com esses filtros.': 'この条件に一致するメタルジグは見つかりませんでした。', 'Fora de linha': '廃盤',
+  // fabricante
+  'Sede': '本社', 'Fundação': '設立', 'Fabricação': '製造国', 'Site oficial': '公式サイト',
+  'modelos': 'モデル', 'pesos': 'ウエイト', 'faixa de peso': 'ウエイト範囲', 'cores cadastradas': '収録カラー', 'A marca': 'メーカーについて', 'Sobre {n}': '{n}について', 'Catálogo ': 'カタログ',
+  'Todas as séries': 'すべてのシリーズ', '{n} modelos': '{n}モデル', '{n} modelo': '{n}モデル',
+  '{n}: {j} jigs com pesos, cores e medidas.': '{n}のメタルジグ{j}モデル：重さ・カラー・サイズ一覧。',
+  // ficha
+  'Foto ainda não cadastrada': '写真はまだ登録されていません', 'Ver todos os jigs {n}': '{n}のメタルジグ一覧を見る', 'Série {s}': '{s}シリーズ', 'Versões': 'バリエーション',
+  '({n}) · escolha uma para ver pesos, medidas e cores': '（全{n}種）· 選択して重さ・サイズ・カラーを表示',
+  'Pesos disponíveis': 'ウエイト（重さ）', 'Ver todas as {n} cores': '全{n}カラーを見る', 'Comprimento': '全長', 'Ver no fabricante ↗': 'メーカー公式サイト ↗', 'Comparar': '比較する', 'Onde comprar': '購入先',
+  'Cadastro básico: nome, pesos e link do fabricante.': '基本データ登録済み：モデル名・ウエイト・メーカーリンク。', 'Cores': 'カラーラインナップ',
+  'Cores disponíveis em {p} g': '{p}gの展開カラー', 'Foto ilustrativa': 'イメージ写真', '{j} (foto ilustrativa)': '{j}（イメージ写真）', 'NOVA': 'NEW',
+  'Do fabricante': 'メーカー公式情報', 'Características': '特徴・スペック', 'Fotos das cores': 'カラー写真', 'Mais fotos': 'その他の写真', '{j}, foto do fabricante': '{j}・メーカー公式写真',
+  'Acervo histórico': 'アーカイブ', 'Imagens históricas': 'アーカイブ画像', 'Fotografias do produto': '製品写真', 'Imagens promocionais': 'プロモーション画像', 'Embalagens': 'パッケージ', 'Páginas de catálogo': 'カタログページ',
+  'Fotografias, embalagens e páginas de catálogo originais deste modelo. A edição do catálogo mostra que o modelo já existia naquela época; não é a data de lançamento. Toque numa imagem para abrir o arquivo original.': 'このモデルの当時の製品写真・パッケージ・カタログページです。カタログ掲載年は当時存在していた記録であり、発売日ではありません。画像をタップするとオリジナルを開きます。',
+  'Abrir o arquivo original': 'オリジナル画像を開く', 'Como pescar com jigs': '使い方・アクション', 'Ir para Aprenda →': '詳しく見る →',
+  'Fonte: ': '出典：', 'cadastro manual': '手動登録', 'Mais notícias': 'ニュース一覧', 'dados lidos na fonte em {d}': '公式データ取得日：{d}', 'última conferência por pessoa em {d}': '最終確認日：{d}', 'coletado em {d}': '取得日：{d}', 'conferido em {d}': '確認日：{d}', '{m} {j}: foto {n} de {t}': '{m} {j}：写真 {n}/{t}', 'ainda não conferido por pessoa': '未確認', 'fora de linha': '廃盤',
+  'Todos os {n} modelos →': '全{n}モデルを見る →', 'Não informado': '情報なし', 'Lineup': 'ラインナップ',
+  '{j} ({f}): {p}{c}.': '{j}（{f}）：{p}{c}。', 'pesos a cadastrar': 'ウエイト未登録', ', {n} cores': '・{n}カラー', ', {n} cor': '・{n}カラー',
+  // jigs em ação / últimos
+  'Jigs em ação — vídeos': 'メタルジグ動画一覧', '{v} vídeos de pesca e demonstrações, de {m} marcas.': '{m}メーカーの実釣・アクション動画{v}本。', 'Mostrar mais vídeos': 'もっと動画を見る', 'Assistir {j}': '{j}を再生',
+  'Notícias do mundo do jig': 'ジギング最新ニュース', 'Ver todas': 'すべて見る', 'Metal jig': 'メタルジグ', 'Blade jig': 'ブレードジグ', 'Light shore jig': 'ライトショアジギング', 'Surf': 'サーフ', 'Isca': 'ルアー', 'Ler na fonte': '元記事を読む',
+  'Seleção semanal de notícias sobre jigs, shore jigging e pesca de surf com iscas artificiais, com link para a fonte original.': 'メタルジグ・ショアジギング・サーフルアーの最新ニュースを毎週厳選してお届けします。',
+  'Seleção feita toda segunda-feira em portais japoneses de pesca. Mostramos só o título e levamos você à matéria original.': '日本の釣りメディアから毎週月曜日にピックアップ。タイトルのみ表示し、元記事へリンクしています。',
+  'Marcas do grupo': 'グループブランド', 'Parte do grupo': '所属グループ',
+  'Últimos jigs': '新着メタルジグ', 'Os 12 mais recentes do catálogo, do mais novo ao mais antigo.': 'カタログに新しく追加された最新12モデル。',
+  'Os 12 jigs mais recentes do catálogo Jigpedia, do mais novo ao mais antigo.': 'Jigpediaカタログに最近追加された最新12モデルを新着順で表示。',
+  'Mostramos só os 12 mais novos. Para ver tudo, use a lista de jigs ou as marcas.': '最新12モデルのみ表示しています。すべて見るにはカタログまたはメーカー一覧をご利用ください。',
+  'Cadastrado em {d} de {m}': '登録日：{m}{d}', 'Página não encontrada': 'ページが見つかりません', 'Ir para o início': 'ホームへ戻る', 'Ver o catálogo': 'カタログを見る',
+  'Ainda não há notícias. A primeira coleta automática roda na próxima segunda-feira.': 'まだニュースはありません。次回の自動収集をお待ちください。',
+  'Artigo': '記事', 'Artigos': '記事', 'Assistir': '視聴する', 'Avaliações e testes': 'インプレ・テスト', 'Eventos e lojas': 'イベント・ショップ',
+  'Faltou alguma fonte ou post de marca no Instagram? Mande o link e ele entra na próxima atualização.': '掲載してほしいメディアやメーカー公式投稿があればリンクをお知らせください。',
+  'Filtrar': '絞り込み', 'Mais recentes': '新着', 'Notícias': 'ニュース', 'Novos jigs': '新作ジグ', 'Post': '投稿', 'Posts': '投稿', 'Tudo': 'すべて', 'Técnica e dicas': 'テクニック・コツ',
+  'Varas, molinetes e linhas': 'ロッド・リール・ライン', 'Vídeos dos fabricantes': 'メーカー公式動画',
+  'Lançamentos, testes e vídeos do Japão dos últimos 6 meses, reunidos automaticamente toda segunda-feira. Mostramos só o título e levamos você à fonte original.': '過去6か月間の新作・インプレ・メーカー公式動画を毎週月曜日に自動収集。タイトルと元記事へのリンクを掲載しています。',
+  // Aprenda (glossário e guias)
+  'Glossário do metal jig': 'メタルジグ用語集', 'Guias do metal jig': 'メタルジグガイド',
+  'Glossário de metal jig: peso, 号, centro de gravidade, tipos de queda, assist e técnicas, explicados termo a termo.': 'メタルジグ用語集：重さ・号数・重心バランス・フォール・アシストフックなどを解説。',
+  'Guias sobre metal jig: como ler as especificações, escolher o tipo de jig e usar cada técnica.': 'メタルジグガイド：スペックの見方、タイプ別の選び方、テクニック解説。',
+  '{n} de {t} já traduzidos para o inglês. Os demais estão em português:': '{t}件中{n}件が翻訳済みです：',
+  'glossário completo em português': 'ポルトガル語版用語集', 'todos os guias em português': 'ポルトガル語版ガイド一覧',
+  'Em breve.': '近日公開。', 'Buscar no glossário': '用語集を検索', 'Buscar nos guias': 'ガイドを検索', 'Buscar termo…': '用語を検索…', 'Buscar guia…': 'ガイドを検索…',
+  'Filtrar por categoria': 'カテゴリで絞り込み', 'termos': '用語', 'guias': 'ガイド', 'resultado': '件', 'resultados': '件',
+  'Nada encontrado. Tente outra palavra ou limpe o filtro.': '一致する項目がありません。別のキーワードでお試しください。',
+  'Equipamento': 'タックル', 'Queda': 'フォール', 'Material': '素材', 'Micro jig': 'マイクロジグ', 'Testes': 'インプレ',
+  'Neste artigo': '目次', 'Marcas citadas': '関連メーカー', 'Jigs citados': '関連モデル',
+  'Aprofunde nos guias': '関連ガイド', 'Guias relacionados': '関連ガイド', 'Termos relacionados': '関連用語', 'Termos do glossário': '関連用語',
+  'Revisado em {d}. Trajetórias e esquemas deste site são ilustrações, não medições de um modelo.': '確認日：{d}。図解はイメージであり実測値ではありません。',
+  'Ler o original em português': 'ポルトガル語原文を読む',
+  'Para entender os jigs': 'メタルジグを知る', 'Guias e termos desta ficha': '関連ガイド・用語', 'Guia': 'ガイド', 'Termo': '用語',
+  'Novos jigs, varas e molinetes para light shore jigging, avaliações, vídeos dos fabricantes, eventos e técnica: o que há de novo no Japão, dos últimos 6 meses.': 'ライトショアジギングの新作ジグ・ロッド・リール、インプレ、メーカー動画、イベント・テクニックの最新ニュース。',
+  // redesign v2
+  'Ver à venda no Japão': '国内の中古・通販を探す',
+  'Ver anúncios deste modelo no Japão': 'このモデルの国内出品を検索',
+  'Ver {m} à venda no Japão': '{m}の国内出品を検索',
+  'Toque para trocar a cor na foto': 'タップして写真のカラーを切り替え',
+  'Outras cores cadastradas (sem foto individual)': 'その他の登録カラー（個別写真なし）',
+  'Todas as modalidades': 'すべてのタイプ',
+  'Tungstênio (TG)': 'タングステン (TG)',
+  'Com vídeo': '動画あり',
+  'Com anúncios no Japão': '日本メーカー',
+  'Ordenar: A–Z': '並び替え：A–Z順',
+  'Ordenar: Mais cores': '並び替え：カラー数順',
+  'Ordenar: Mais recentes': '並び替え：新着順',
+  'Ordenar: Mais leves': '並び替え：軽い順',
+  'Filtros': '絞り込み',
+  'Limpar filtros': 'フィルターをクリア',
+  'Principais marcas': '主要メーカー',
+  'Todas as {n} marcas (A–Z)': '全{n}メーカーを見る（A–Z）',
+  'Descoberta rápida': 'クイック検索',
+  'Explore por atributo': '条件から探す',
+  'Modalidade': 'タイプ別',
+  'Catálogo vivo': 'ピックアップ',
+  'Jigs em destaque': '注目メタルジグ',
+  'Recentes': '新着',
+  'Mais cores': 'カラー充実',
+  'Explorar todos os {n} jigs': '全{n}モデルを見る',
+  'Sugestões': '候補',
+  'Ecossistema': 'エコシステム',
+  'Mais filtros': '詳細フィルター',
+  'Ocultar filtros': 'フィルターを閉じる',
+  'Leve (até 20 g)': 'ライト（20g以下）',
+  'Médio (21–60 g)': 'ミディアム（21–60g）',
+  'Pesado (+60 g)': 'ヘビー（60g超）',
+  'Todas as faixas': 'すべての重さ',
+  'Jiglab': 'Jiglab',
+  'Bora': 'Bora',
+  'App e Jogo': 'アプリ＆ゲーム',
+  'Provador 3D': '3Dカラープレビュー',
+  'Abrir provador de cores 3D': '3Dカラープレビューを開く',
+  'Fechar provador 3D': '3Dプレビューを閉じる',
+  'Guias, glossário e aulas': 'ガイド・用語集・レッスン',
+  'Mais do Jigpedia': 'Jigpediaをもっと楽しむ',
+  'Por Peso': '重さ別',
+  'Por Cor': 'カラー別',
+  'Marcas (A–Z)': 'メーカー (A–Z)',
+  'Filtrar marca…': 'メーカーを絞り込む…',
+  'Buscar marca…': 'メーカーを検索…',
+  'Descoberta': 'ランダム表示',
+  'Ver outros': 'シャッフル',
+  'Abrir página completa': 'メーカー詳細ページへ',
+  'Famílias, história e linha completa': 'シリーズ・歴史・全ラインナップ',
+  'Tipo': 'タイプ',
+  'Ordenar': '並び替え',
+  'Jigs à venda no Japão': '販売中のジグを検索',
+  'Provador de cores 3D': '3Dカラープレビュー',
+  'Cores em 3D': '3Dカラー',
+  'Descubra novos': '別のジグを見る',
+  'Ver todos os {n} jigs de pesca vertical': 'スロージギング用全{n}モデルを見る',
+  'Ver todos os {n} jigs de tungstênio (TG)': 'タングステン(TG)全{n}モデルを見る',
+  // faixas de peso literais (para não disparar aviso em ja)
+  '7–10 g': '7–10 g', '11–20 g': '11–20 g', '21–30 g': '21–30 g', '31–40 g': '31–40 g',
+  '41–50 g': '41–50 g', '51–80 g': '51–80 g', '81–120 g': '81–120 g', '+120 g': '120g超',
+};
+
 const avisados = new Set();
 export function tr(lang) {
   return (s, v) => {
     let t = s;
     if (lang === 'en') {
       if (s in EN) t = EN[s];
-      else if (/[a-zA-ZÀ-ÿ]{3}/.test(s) && !avisados.has(s)) { avisados.add(s); console.warn(`i18n faltando: ${s}`); }
+      else if (/[a-zA-ZÀ-ÿ]{3}/.test(s) && !avisados.has(`en:${s}`)) { avisados.add(`en:${s}`); console.warn(`[i18n] faltando (en): ${s}`); }
+    } else if (lang === 'ja') {
+      if (s in JA) t = JA[s];
+      else if (/[a-zA-ZÀ-ÿ]{3}/.test(s) && !avisados.has(`ja:${s}`)) { avisados.add(`ja:${s}`); console.warn(`[i18n] faltando (ja): ${s}`); }
     }
     if (v) for (const k of Object.keys(v)) t = t.split('{' + k + '}').join(v[k]);
     return t;
@@ -257,10 +495,19 @@ export function tr(lang) {
 }
 
 const nomesEn = new Intl.DisplayNames(['en'], { type: 'region' });
+const nomesJa = new Intl.DisplayNames(['ja'], { type: 'region' });
 /** Nome do país no idioma (o português continua vindo de PAISES em dados.js) */
 export const paisEn = code => { try { return nomesEn.of(code) || code; } catch { return code; } };
+export const paisJa = code => { try { return nomesJa.of(code) || code; } catch { return code; } };
 
-/** Formata um número (decimal com vírgula em português, ponto em inglês) */
-export const numL = (n, lang) => (lang === 'en' ? String(n) : String(n).replace('.', ','));
-/** Data aaaa-mm-dd(...) para dd/mm/aaaa (pt) ou dd/mm/yyyy (en) */
-export const dataL = (d, lang) => ((d && /^\d{4}-\d{2}-\d{2}/.test(d)) ? d.slice(0, 10).split('-').reverse().join('/') : tr(lang)('Não informado'));
+/** Locale BCP-47 para formatadores Intl/toLocaleString */
+export const localeL = lang => (lang === 'ja' ? 'ja-JP' : lang === 'en' ? 'en-US' : 'pt-BR');
+
+/** Formata um número (decimal com vírgula em português, ponto em inglês e japonês) */
+export const numL = (n, lang) => (lang === 'pt' ? String(n).replace('.', ',') : String(n));
+/** Data aaaa-mm-dd(...) para dd/mm/aaaa (pt), dd/mm/yyyy (en) ou yyyy/mm/dd (ja) */
+export const dataL = (d, lang) => {
+  if (!d || !/^\d{4}-\d{2}-\d{2}/.test(d)) return tr(lang)('Não informado');
+  if (lang === 'ja') return d.slice(0, 10).replace(/-/g, '/');
+  return d.slice(0, 10).split('-').reverse().join('/');
+};

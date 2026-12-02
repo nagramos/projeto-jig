@@ -1,0 +1,8 @@
+---
+import V from '../../../../views/Jig.astro';
+import { jigs } from '../../../../lib/dados.js';
+export function getStaticPaths() {
+  return jigs.map(jig => ({ params: { fab: jig.manufacturer, slug: jig.slug }, props: { jig } }));
+}
+---
+<V jig={Astro.props.jig} lang="ja" />

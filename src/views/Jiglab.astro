@@ -4,15 +4,15 @@
 // a partir de ferramentas/brutos/jiglab/jiglab-fonte.html — edite a fonte, nunca o jogo.html direto)
 // e, abaixo, instruções de como jogar escritas por nós.
 import Base from '../layouts/Base.astro';
-import { tr, rota, SITE } from '../lib/i18n.js';
+import { tr, rota, SITE, HTML_LANG } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
-const caminho = lang === 'en' ? '/en/jogos/jiglab/' : '/jogos/jiglab/';
+const caminho = rota(lang, '/jogos/jiglab/');
 const jsonLd = [{
   '@context': 'https://schema.org', '@type': 'VideoGame', name: 'Jiglab', url: SITE + caminho,
   description: t('Jiglab é um jogo de pesca online e grátis: escolha o jig certo para cada peixe, cenário e condição do mar, sem baixar nada.'),
   genre: 'Educational', gamePlatform: 'Web Browser', applicationCategory: 'Game', isAccessibleForFree: true,
-  inLanguage: lang === 'en' ? 'en' : 'pt-BR', publisher: { '@type': 'Organization', name: 'Jigpedia', url: SITE },
+  inLanguage: HTML_LANG[lang], publisher: { '@type': 'Organization', name: 'Jigpedia', url: SITE },
 }];
 const passos = [
   t('Veja o peixe-alvo e as condições no topo: cenário, maré, vento, água e hora do dia.'),
@@ -28,7 +28,7 @@ const passos = [
   title={t('Jiglab: jogo de pesca online e grátis')}
   ativo=""
   lang={lang}
-  alternates={{ pt: '/jogos/jiglab/', en: '/en/jogos/jiglab/' }}
+  alternates={{ pt: '/jogos/jiglab/', en: '/en/jogos/jiglab/', ja: '/ja/jogos/jiglab/' }}
   description={t('Jiglab é um jogo de pesca online e grátis: escolha o jig certo para cada peixe, cenário e condição do mar, sem baixar nada.')}
   jsonLd={jsonLd}
   cabecalhoMinimo
@@ -44,7 +44,7 @@ const passos = [
       <div class="jg-celular">
         <a class="jg-cel-mockup" href="/jogos/jiglab/jogo" aria-label={t('Jogar em tela cheia')}>
           <span class="jg-cel-cam" aria-hidden="true"></span>
-          <img src="/images/home/jiglab-tela-celular.webp" alt={lang === 'en' ? 'Jiglab game preview on landscape phone' : 'Prévia do jogo Jiglab no celular deitado'} width="520" height="240" loading="eager" decoding="async" />
+          <img src="/images/home/jiglab-tela-celular.webp" alt={lang === 'ja' ? 'スマホ横画面でのJiglabゲーム画面プレビュー' : lang === 'en' ? 'Jiglab game preview on landscape phone' : 'Prévia do jogo Jiglab no celular deitado'} width="520" height="240" loading="eager" decoding="async" />
         </a>
         <p class="jg-cel-tit">{t('Jogue com o celular deitado')}</p>
         <p class="jg-cel-txt">{t('No celular, o Jiglab abre na tela toda. Gire o aparelho para jogar.')}</p>

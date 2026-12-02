@@ -3,10 +3,14 @@
 import Base from '../layouts/Base.astro';
 import { rota } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
-const en = lang === 'en';
-const titulo = en ? 'Compare jigs' : 'Comparar jigs';
-const desc = en ? 'Two metal jigs side by side: weights, length, colors and type.' : 'Dois jigs metálicos lado a lado: pesos, comprimento, cores e tipo.';
-const T = en ? {
+const en = lang === 'en', ja = lang === 'ja';
+const titulo = ja ? 'メタルジグを比較' : en ? 'Compare jigs' : 'Comparar jigs';
+const desc = ja ? '2つのメタルジグを並べて比較：重さ・全長・カラー数・タイプ。' : en ? 'Two metal jigs side by side: weights, length, colors and type.' : 'Dois jigs metálicos lado a lado: pesos, comprimento, cores e tipo.';
+const T = ja ? {
+  buscar: 'ジグを検索', escolha: 'ジグを選択', trocar: '変更', ficha: 'スペックページを見る', nada: '該当するジグが見つかりません。',
+  rot: { m: 'メーカー', p: 'メーカー国籍', w: 'ウエイト', q: 'ウエイト展開数', l: '全長', c: 'カラー数', t: 'タイプ', v: 'バーチカル / スロージグ', o: '販売状況' },
+  sim: '対応（メーカー公式）', linha: '現行モデル', fora: '廃盤', dif: '強調表示された行はスペックが異なります。', erro: 'データの読み込みに失敗しました。もう一度お試しください。',
+} : en ? {
   buscar: 'Search a jig', escolha: 'Choose a jig', trocar: 'Change', ficha: 'See jig page', nada: 'No jig found.',
   rot: { m: 'Brand', p: 'Brand origin', w: 'Weights', q: 'Number of weights', l: 'Length', c: 'Colors listed', t: 'Type', v: 'Vertical / slow jig', o: 'Status' },
   sim: 'Yes (per manufacturer)', linha: 'In production', fora: 'Discontinued', dif: 'Highlighted rows are different.', erro: 'Could not load the jigs. Try again.',
@@ -17,15 +21,15 @@ const T = en ? {
 };
 const cfg = { T, json: rota(lang, '/comparar/jigs.json') };
 ---
-<Base title={titulo} description={desc} ativo="" lang={lang} noindex={true} alternates={{ pt: '/comparar/', en: '/en/comparar/' }}>
+<Base title={titulo} description={desc} ativo="" lang={lang} noindex={true} alternates={{ pt: '/comparar/', en: '/en/comparar/', ja: '/ja/comparar/' }}>
   <div class="page-head" slot="head">
-    <div class="crumbs"><a href={rota(lang, '/')}>{en ? 'Home' : 'Início'}</a> › <a href={rota(lang, '/jigs/')}>{en ? 'Catalog' : 'Catálogo'}</a> › {titulo}</div>
+    <div class="crumbs"><a href={rota(lang, '/')}>{ja ? 'ホーム' : en ? 'Home' : 'Início'}</a> › <a href={rota(lang, '/jigs/')}>{ja ? 'カタログ' : en ? 'Catalog' : 'Catálogo'}</a> › {titulo}</div>
     <h1>{titulo}</h1>
     <p>{desc}</p>
   </div>
 
   <main class="wrap cmp">
-    <noscript><p class="aviso">{en ? 'The comparison needs JavaScript enabled.' : 'O comparador precisa do JavaScript ligado.'}</p></noscript>
+    <noscript><p class="aviso">{ja ? '比較機能を使うにはJavaScriptを有効にしてください。' : en ? 'The comparison needs JavaScript enabled.' : 'O comparador precisa do JavaScript ligado.'}</p></noscript>
     <div class="cmp-grade" id="cmp-grade">
       {['a', 'b'].map(k => (
         <div class="cmp-col" data-k={k}>

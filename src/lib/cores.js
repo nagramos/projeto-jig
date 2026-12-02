@@ -8,10 +8,10 @@ const arquivo = import.meta.glob('../../data/cores-termos.json', { eager: true, 
 const DADOS = Object.values(arquivo)[0] || { termos: [] };
 
 export const GRUPOS_COR = [
-  { id: 'efeito', pt: 'Efeitos', en: 'Effects' },
-  { id: 'cor', pt: 'Cores', en: 'Colors' },
-  { id: 'padrao', pt: 'Padrões', en: 'Patterns' },
-  { id: 'isca', pt: 'Iscas imitadas', en: 'Baitfish' },
+  { id: 'efeito', pt: 'Efeitos', en: 'Effects', ja: '効果・発光' },
+  { id: 'cor', pt: 'Cores', en: 'Colors', ja: 'カラー' },
+  { id: 'padrao', pt: 'Padrões', en: 'Patterns', ja: 'パターン' },
+  { id: 'isca', pt: 'Iscas imitadas', en: 'Baitfish', ja: 'ベイトフィッシュ' },
 ];
 
 const casa = (t, nomeJa) => !!nomeJa && t.sinonimos.some(s => nomeJa.includes(s)) && !t.excluir.some(x => nomeJa.includes(x));

@@ -8,10 +8,11 @@ import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
 import { temHubPeso, urlPeso } from '../lib/hubs.js';
 import { fabricantes, jigs, jigsVerticais, FAIXAS, faixasDoJig, paises, videosCatalogo } from '../lib/dados.js';
 import { diaBrasilia, embaralha } from '../lib/sorteio.js';
-import { tr, rota, SITE } from '../lib/i18n.js';
+import { tr, rota, SITE, localeL } from '../lib/i18n.js';
 
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
+const loc = localeL(lang);
 const total = jigs.length;
 const letras = new Set(fabricantes.map(f => f.name[0].toUpperCase()));
 
@@ -56,13 +57,13 @@ const homeJs = {
   abrir3d: t('Abrir provador de cores 3D'),
   fechar3d: t('Fechar provador 3D'),
   ctaVit: {
-    'vit-descoberta': { txt: `${t('Explorar todos os {n} jigs', { n: total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR') })} →`, href: rota(lang, '/jigs/') },
+    'vit-descoberta': { txt: `${t('Explorar todos os {n} jigs', { n: total.toLocaleString(loc) })} →`, href: rota(lang, '/jigs/') },
     'vit-vertical': { txt: `${t('Ver todos os {n} jigs de pesca vertical', { n: jigsVerticais.length })} →`, href: rota(lang, '/jigs/pesca-vertical/') },
     'vit-tg': { txt: `${t('Ver todos os {n} jigs de tungstênio (TG)', { n: jigsTG.length })} →`, href: rota(lang, '/jigs/?tipo=tg') },
   },
 };
 ---
-<Base ativo="" lang={lang} alternates={{ pt: '/', en: '/en/' }} jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Jigpedia', url: SITE + '/', inLanguage: ['pt-BR', 'en'], description: t('Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.'), potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + rota(lang, '/jigs/') + '?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } }]}>
+<Base ativo="" lang={lang} alternates={{ pt: '/', en: '/en/', ja: '/ja/' }} jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Jigpedia', url: SITE + '/', inLanguage: ['pt-BR', 'en', 'ja'], description: t('Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.'), potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + rota(lang, '/jigs/') + '?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } }]}>
   <!-- 1. Hero focado em Busca com Autocomplete + 1 linha limpa de atalhos -->
   <div class="hero" slot="head">
     <div class="txt">
@@ -86,7 +87,7 @@ const homeJs = {
       <div class="stats">
         <div><b>{fabricantes.length}</b><span>{t('marcas')}</span></div>
         <div class="slash">/</div>
-        <div><b>{total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR')}</b><span>{t('jigs')}</span></div>
+        <div><b>{total.toLocaleString(loc)}</b><span>{t('jigs')}</span></div>
         <div class="slash">/</div>
         <div><b>{paises.length}</b><span>{t('países')}</span></div>
       </div>
@@ -220,7 +221,7 @@ const homeJs = {
         )}
 
         <div class="vit-mais">
-          <a class="btn indigo" id="vit-cta" href={rota(lang, '/jigs/')}>{t('Explorar todos os {n} jigs', { n: total.toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR') })} →</a>
+          <a class="btn indigo" id="vit-cta" href={rota(lang, '/jigs/')}>{t('Explorar todos os {n} jigs', { n: total.toLocaleString(loc) })} →</a>
         </div>
       </div>
     </section>
@@ -240,9 +241,9 @@ const homeJs = {
             </div>
           </div>
           <a class="eco-card" href={lang === 'pt' ? '/aprenda/' : urlCores(lang)}>
-            <span class="eco-rot">{t('Aprenda')}</span>
-            <b>{t('Para entender os jigs')}</b>
-            <p>{t('Guias, glossário e aulas')} · {t('Cores de jig')} ({nTermosCor})</p>
+            <span class="eco-rot">{lang === 'ja' ? t('Cores de jig') : t('Aprenda')}</span>
+            <b>{lang === 'ja' ? t('Conheça cada cor') : t('Para entender os jigs')}</b>
+            <p>{lang === 'ja' ? t('Cada quadro mostra a cor em jigs reais de três marcas. Toque para ver todos os jigs dessa cor.') : `${t('Guias, glossário e aulas')} · ${t('Cores de jig')} (${nTermosCor})`}</p>
           </a>
           <a class="eco-card" href={rota(lang, '/videos/')}>
             <span class="eco-rot">{t('Vídeos')}</span>

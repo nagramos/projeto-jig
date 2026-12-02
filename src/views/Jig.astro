@@ -7,12 +7,12 @@ import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
 import { nomePais, jigs, fabricante, urlFab, urlJig, pesos, textoPesos, faixaPesos, gramasParaOz, mmParaIn, atualizadoEm, ehVertical } from '../lib/dados.js';
 import { artigosDoJig, urlArtigo, CATEGORIAS } from '../lib/artigos.js';
-import { tr, rota, SITE, numL, dataL } from '../lib/i18n.js';
+import { tr, rota, SITE, HTML_LANG, numL, dataL } from '../lib/i18n.js';
 import { tituloJig, descricaoJig, janDaCor } from '../lib/seo.js';
 
 const { jig, lang = 'pt' } = Astro.props;
 const t = tr(lang);
-const artigosJig = artigosDoJig(jig, lang); // em inglês, só os artigos já traduzidos
+const artigosJig = lang === 'ja' ? [] : artigosDoJig(jig, lang); // em inglês, só os artigos já traduzidos; em japonês, omitido nesta fase
 const fab = fabricante(jig.manufacturer);
 const lista = pesos(jig);
 const num = n => numL(n, lang);
@@ -42,7 +42,9 @@ const descricao = lang === 'en'
   : `${jig.name} (${fab.name}): ${pesosTxt || 'pesos a cadastrar'}${cores.length ? `, ${cores.length} cores` : ''}.`;
 // em inglês, sem descrição traduzida, entra um texto objetivo montado com os dados (nome, marca, pesos, medidas e cores)
 const resumoEn = `${jig.name}${jig.nameJa && jig.nameJa !== jig.name ? ` (${jig.nameJa})` : ''} is a jig by ${fab.name}${paisNome ? `, a brand from ${paisNome}` : ''}. ${pesosTxt ? `Available weights: ${pesosTxt}. ` : ''}${comprimentos.length ? `Length: ${comprimentos.slice(0, 6).join(' / ')} mm. ` : ''}${cores.length ? `${cores.length} ${cores.length === 1 ? 'color is' : 'colors are'} listed${cores.some(c => c.image) ? ' with photos' : ''}.` : ''}`.trim();
-const textoDesc = lang === 'en' ? (jig.description?.en || '') : (jig.description?.pt || '');
+const textoDesc = lang === 'ja' ? (jig.description?.ja || '') : lang === 'en' ? (jig.description?.en || '') : (jig.description?.pt || '');
+const featsVisiveis = lang === 'ja' ? (jig.features || []).filter(f => f.ja) : (jig.features || []);
+const comoPescar = lang === 'ja' ? (jig.howToFish?.ja || '') : lang === 'en' ? (jig.howToFish?.en || '') : (jig.howToFish?.pt || '');
 // Imagens históricas (só aparece em modelos que tenham `historicalImages` no JSON; hoje, os da Maria)
 const HIST_GRUPOS = [
   { id: 'produto', nome: t('Fotografias do produto') },
@@ -61,11 +63,11 @@ const jsonLd = [
     { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
     { '@type': 'ListItem', position: 2, name: fab.name, item: SITE + urlFab(fab, lang) },
     { '@type': 'ListItem', position: 3, name: jig.name, item: SITE + urlJig(jig, lang) } ] },
-  { '@context': 'https://schema.org', '@type': 'WebPage', name: tituloPag, description: descricaoPag, url: SITE + urlJig(jig, lang), inLanguage: lang === 'en' ? 'en' : 'pt-BR', image: jig.images?.main ? (/^https?:/.test(jig.images.main) ? jig.images.main : SITE + jig.images.main) : undefined, dateModified: new Date(atualizadoEm(jig) || Date.now()).toISOString().slice(0, 10), about: { '@type': 'Thing', name: jig.name, alternateName: jig.nameJa || undefined, description: lang === 'en' ? `Metal jig by ${fab.name}` : `Metal jig da marca ${fab.name}`, sameAs: jig.links?.manufacturer || undefined } },
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: tituloPag, description: descricaoPag, url: SITE + urlJig(jig, lang), inLanguage: HTML_LANG[lang], image: jig.images?.main ? (/^https?:/.test(jig.images.main) ? jig.images.main : SITE + jig.images.main) : undefined, dateModified: new Date(atualizadoEm(jig) || Date.now()).toISOString().slice(0, 10), about: { '@type': 'Thing', name: jig.name, alternateName: jig.nameJa || undefined, description: lang === 'ja' ? `${fab.nameJa || fab.name}のメタルジグ` : lang === 'en' ? `Metal jig by ${fab.name}` : `Metal jig da marca ${fab.name}`, sameAs: jig.links?.manufacturer || undefined } },
 // Não usamos o tipo Product: a Jigpedia não vende, então a página nunca teria oferta, avaliação ou nota (o Google exige um dos três e avisa do erro).
 ];
 ---
-<Base title={tituloPag} description={descricaoPag} ativo="jigs" lang={lang} alternates={{ pt: urlJig(jig), en: urlJig(jig, 'en') }} imagem={jig.images?.main} jsonLd={jsonLd} tipo="article">
+<Base title={tituloPag} description={descricaoPag} ativo="jigs" lang={lang} alternates={{ pt: urlJig(jig), en: urlJig(jig, 'en'), ja: urlJig(jig, 'ja') }} imagem={jig.images?.main} jsonLd={jsonLd} tipo="article">
   <div class="crumbs" slot="head" style="padding:0 0 14px"><a href={rota(lang, '/')}>{t('Início')}</a> › <a href={urlFab(fab, lang)}>{fab.name}</a> › {jig.name}</div>
 
   <main class="wrap">
@@ -149,7 +151,7 @@ const jsonLd = [
                   )}
                 </>
               )}
-              {(lang === 'en' ? v.description?.en : v.description?.pt) && <p class="desc-versao">{lang === 'en' ? v.description.en : v.description.pt}</p>}
+              {(lang === 'ja' ? v.description?.ja : lang === 'en' ? v.description?.en : v.description?.pt) && <p class="desc-versao">{lang === 'ja' ? v.description.ja : lang === 'en' ? v.description.en : v.description.pt}</p>}
             </div>
           );
         })}
@@ -199,7 +201,7 @@ const jsonLd = [
                       <b>{c.code != null && c.code !== '' && `#${c.code}`}{c.isNew && <span class="novo">{t('NOVA')}</span>}</b>
                       <div class="n">{c.name}</div>
                       <div class="ja jp">{c.nameJa}</div>
-                      {termosDaCor(c.nameJa).length > 0 && <div class="cor-termos">{termosDaCor(c.nameJa).map(x => <a href={urlTermoCor(x, lang)}>{x.nome}</a>)}</div>}
+                      {termosDaCor(c.nameJa).length > 0 && <div class="cor-termos">{termosDaCor(c.nameJa).map(x => <a href={urlTermoCor(x, lang)}>{lang === 'ja' ? x.ja : x.nome}</a>)}</div>}
                       <div class="p">{(c.weightsG || []).map(num).join(' · ')} g</div>
                     </div>
                   ))}
@@ -240,13 +242,13 @@ const jsonLd = [
       </section>
     )}
 
-    {(jig.features?.length > 0 || textoDesc || lang === 'en') && (
+    {(featsVisiveis.length > 0 || textoDesc || lang === 'en') && (
       <section style="padding-top:0">
         <div class="sec-head"><div><div class="kicker">{t('Do fabricante')} <span class="jp">特徴</span></div><h2>{t('Características')}</h2></div></div>
         <div class="carac" id="carac">
           <div class="carac-corpo">
             {textoDesc ? <p class="desc-jig">{textoDesc}</p> : (lang === 'en' && <p class="desc-jig">{resumoEn}</p>)}
-            {jig.features?.length > 0 && <ul class="feats">{jig.features.map(f => <li>{f.image && <a href={f.image} target="_blank" rel="noopener" class="feat-img"><img src={f.image} alt={f.title || jig.name} loading="lazy" decoding="async"></a>}{f.title && <strong>{f.title}. </strong>}{(lang === 'en' ? f.en : f.pt) || <span class="jp">{f.ja}</span>}</li>)}</ul>}
+            {featsVisiveis.length > 0 && <ul class="feats">{featsVisiveis.map(f => <li>{f.image && <a href={f.image} target="_blank" rel="noopener" class="feat-img"><img src={f.image} alt={f.title || jig.name} loading="lazy" decoding="async"></a>}{f.title && <strong>{f.title}. </strong>}{lang === 'ja' ? f.ja : (lang === 'en' ? f.en : f.pt) || <span class="jp">{f.ja}</span>}</li>)}</ul>}
           </div>
           <button type="button" class="carac-btn" id="carac-btn" aria-expanded="false" aria-controls="carac" data-mais={t('Ler mais')} data-menos={t('Ler menos')} hidden>{t('Ler mais')} <span aria-hidden="true">▾</span></button>
         </div>
@@ -262,7 +264,7 @@ const jsonLd = [
 
     {jig.videos?.length > 0 && (
       <section style="padding-top:0">
-        <div class="sec-head"><div><div class="kicker">{t('Vídeos')} <span class="jp">動画</span></div><h2>{lang === 'en' ? `${jig.name} videos` : `Vídeos do ${jig.name}`}</h2></div></div>
+        <div class="sec-head"><div><div class="kicker">{t('Vídeos')} <span class="jp">動画</span></div><h2>{lang === 'ja' ? `${jig.nameJa || jig.name}の動画` : lang === 'en' ? `${jig.name} videos` : `Vídeos do ${jig.name}`}</h2></div></div>
         <div class="videos">{jig.videos.map(v => (
           <figure class="vfig">
             <div class="video"><button class="facade" type="button" data-id={v.youtubeId} data-t={v.title || jig.name} aria-label={t('Assistir {j}', { j: v.title || jig.name })}>
@@ -270,7 +272,7 @@ const jsonLd = [
             {(v.title || v.channel) && <figcaption>{v.title && <b>{v.title}</b>}{v.channel && <span>{t('Canal')}: {v.channel}{v.lang && v.lang !== lang ? ` · ${({ ja: '日本語', en: 'English', pt: 'Português', tr: 'Türkçe' })[v.lang] || v.lang}` : ''}</span>}</figcaption>}
           </figure>
         ))}</div>
-        <p class="vmais-link"><a href={rota(lang, `/videos/${fab.id}/`)}>{lang === 'en' ? `More ${fab.name} videos →` : `Mais vídeos ${fab.name} →`}</a></p>
+        <p class="vmais-link"><a href={rota(lang, `/videos/${fab.id}/`)}>{lang === 'ja' ? `${fab.nameJa || fab.name}の動画をすべて見る →` : lang === 'en' ? `More ${fab.name} videos →` : `Mais vídeos ${fab.name} →`}</a></p>
       </section>
     )}
 
@@ -305,15 +307,15 @@ const jsonLd = [
       </section>
     )}
 
-    {(lang === 'en' ? jig.howToFish?.en : jig.howToFish?.pt) && (
+    {comoPescar && (
       <section style="padding-top:0">
         <div class="howto">
           <div class="k">釣</div>
           <div>
             <h3>{t('Como pescar com jigs')}</h3>
-            <p>{lang === 'en' ? jig.howToFish.en : jig.howToFish.pt}</p>
+            <p>{comoPescar}</p>
           </div>
-          <a href="/aprenda/">{t('Ir para Aprenda →')}</a>
+          {lang !== 'ja' && <a href="/aprenda/">{t('Ir para Aprenda →')}</a>}
         </div>
       </section>
     )}
@@ -350,7 +352,7 @@ const jsonLd = [
   </main>
 </Base>
 
-<script type="application/json" id="i18n-jig" set:html={JSON.stringify({ todas: t('Todas as cores'), em: t('Cores disponíveis em {p} g', { p: '#' }), dec: lang === 'en' ? '.' : ',' })}></script>
+<script type="application/json" id="i18n-jig" set:html={JSON.stringify({ todas: t('Todas as cores'), em: t('Cores disponíveis em {p} g', { p: '#' }), dec: lang === 'pt' ? ',' : '.' })}></script>
 <script>
   const T = JSON.parse(document.getElementById('i18n-jig').textContent);
   // Versões (abas), filtro de cores por peso e troca da foto principal ao clicar numa cor

@@ -5,9 +5,9 @@ import { tr, rota } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
 const lista = novidades(12);
-const dm = e => { const d = new Date(e.quando); const p = new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: 'short' }).formatToParts(d); return { dia: p.find(x => x.type === 'day')?.value, mes: (p.find(x => x.type === 'month')?.value || '').replace('.', '') }; };
+const dm = e => { const d = new Date(e.quando); const p = new Intl.DateTimeFormat(lang === 'ja' ? 'ja-JP' : lang === 'en' ? 'en-GB' : 'pt-BR', { timeZone: lang === 'ja' ? 'Asia/Tokyo' : 'America/Sao_Paulo', day: '2-digit', month: 'short' }).formatToParts(d); return { dia: p.find(x => x.type === 'day')?.value, mes: (p.find(x => x.type === 'month')?.value || '').replace('.', '') }; };
 ---
-<Base title={t('Últimos jigs')} description={t('Os 12 jigs mais recentes do catálogo Jigpedia, do mais novo ao mais antigo.')} ativo="" lang={lang} alternates={{ pt: '/ultimos/', en: '/en/ultimos/' }}>
+<Base title={t('Últimos jigs')} description={t('Os 12 jigs mais recentes do catálogo Jigpedia, do mais novo ao mais antigo.')} ativo="" lang={lang} alternates={{ pt: '/ultimos/', en: '/en/ultimos/', ja: '/ja/ultimos/' }}>
   <div class="page-head ult-topo" slot="head">
     <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {t('Últimos jigs')}</div>
     <h1>{t('Últimos jigs')}</h1>

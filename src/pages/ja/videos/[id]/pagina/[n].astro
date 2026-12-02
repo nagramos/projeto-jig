@@ -1,0 +1,9 @@
+---
+import V from '../../../../../views/Videos.astro';
+import { marcasComVideo, totalPaginas } from '../../../../../views/videos-paginas.js';
+export function getStaticPaths() {
+  return marcasComVideo().flatMap(fab => Array.from({ length: totalPaginas(fab.id) - 1 }, (_, i) => ({ params: { id: fab.id, n: String(i + 2) }, props: { fab } })));
+}
+const { n } = Astro.params;
+---
+<V fab={Astro.props.fab} lang="ja" pagina={Number(n)} />

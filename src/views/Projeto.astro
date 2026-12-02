@@ -1,19 +1,44 @@
 ---
 import Base from '../layouts/Base.astro';
 import { fabricantes, jigs, paises, totalCores } from '../lib/dados.js';
-import { rota, SITE } from '../lib/i18n.js';
+import { rota, SITE, HTML_LANG, localeL } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
-const en = lang === 'en';
+const en = lang === 'en', ja = lang === 'ja';
 const n = { marcas: fabricantes.length, jigs: jigs.length, paises: paises.length, cores: totalCores(jigs) };
-const f = x => x.toLocaleString(en ? 'en-US' : 'pt-BR');
+const f = x => x.toLocaleString(localeL(lang));
 // Texto da página (30 linhas): escrito para quem pesquisa jigs e para os buscadores. Os números vêm do catálogo.
-const secoes = en ? [
+const secoes = ja ? [
+  ['Jigpediaとは', [
+    `Jigpediaは世界中のメタルジグを収録した無料データベースです（${n.paises}か国・${f(n.marcas)}メーカー・${f(n.jigs)}モデル）。`,
+    '各モデルページにウエイト（重さ）、メーカー公開の全長、カラーラインナップ、写真、JANコードを掲載しています。',
+    'ショアジギング、ライトショアジギング（LSJ）、スーパーライトジギング（SLJ）、オフショア・スロージギング用のメタルジグ、マイクロジグ、タングステンジグ、ブレードジグまで幅広く網羅。',
+    'Jigpediaは商品の販売を一切行わない中立的な図鑑サイトです。購入前のスペック比較にお役立てください。',
+    '日本語・英語・ポルトガル語の3言語に対応し、すべてのメーカー・モデルページを閲覧できます。',
+  ]],
+  ['データの出典について', [
+    'スペックやカラー情報は、ショップの転載ではなく各メーカーの公式サイト・公式カタログ・製品ページから直接収集しています。',
+    '各ジグページには公式データの取得日と最終確認日を表示しています。',
+    '全長やJANコードなど公式で確認できない数値は推測せず空欄のままにしています。',
+    'メーカーページには出典リンクを明記しており、一次情報をいつでも確認できます。',
+  ]],
+  ['Jigpediaの使い方', [
+    'メーカー別、重さ別、カラー別、国別から探せるほか、モデル名や重さでのキーワード検索にも対応しています。',
+    'メーカーページではシリーズ別に整理されており、ラインナップ全体をひと目で把握できます。',
+    '比較機能では2つのメタルジグの重さ・全長・カラー数を並べて比較できます。',
+    '動画ページではメーカー・モデル別の実釣・水中アクション映像をまとめてチェックできます。',
+  ]],
+  ['修正・掲載リクエスト', [
+    'データの誤りや未掲載モデル、より鮮明な写真にお気づきの際は、Instagram @MacroJig のDMよりお知らせください。',
+    'メーカー様・代理店様からの公式カタログ・新製品情報の掲載リクエストも歓迎しております。',
+    'いただいた修正は公式サイトと照合のうえ反映いたします。',
+  ]],
+] : en ? [
   ['What Jigpedia is', [
     `Jigpedia is a free encyclopedia of metal jigs: ${f(n.jigs)} models from ${f(n.marcas)} brands in ${n.paises} countries.`,
     'Each jig page lists its weights, lengths when the maker publishes them, colors, photos and JAN codes.',
     'It covers metal jigs, micro jigs, tungsten jigs and blade jigs for shore jigging, light shore jigging (LSJ), super light jigging (SLJ) and offshore jigging.',
     'Jigpedia does not sell anything: it is a neutral reference, so you can compare models before you buy.',
-    'The site is in Portuguese (Brazil) and English, and every brand and jig page exists in both languages.',
+    'The site is in Portuguese (Brazil), English and Japanese, and every brand and jig page exists in all three languages.',
   ]],
   ['Where the information comes from', [
     'Data comes from the makers\' official pages, catalogs and product sheets, read directly and not copied from stores.',
@@ -56,7 +81,7 @@ const secoes = en ? [
     'Cada página de jig mostra os pesos, os comprimentos quando o fabricante os informa, as cores, as fotos e os códigos JAN.',
     'Reúne metal jigs, micro jigs, jigs de tungstênio e blade jigs para shore jigging, light shore jigging (LSJ), super light jigging (SLJ) e jigging offshore.',
     'O Jigpedia não vende nada: é uma referência neutra, para você comparar modelos antes de comprar.',
-    'O site está em português do Brasil e em inglês, e toda página de marca e de jig existe nos dois idiomas.',
+    'O site está em português do Brasil, inglês e japonês, e toda página de marca e de jig existe nos três idiomas.',
   ]],
   ['De onde vêm as informações', [
     'Os dados vêm das páginas oficiais, dos catálogos e das fichas técnicas dos fabricantes, lidos direto na fonte e não copiados de lojas.',
@@ -94,20 +119,24 @@ const secoes = en ? [
     'Siga o projeto no Instagram @MacroJig para ver as marcas e os jigs novos assim que chegam.',
   ]],
 ];
-const titulo = en ? 'About the project' : 'O projeto';
-const descricao = en ? `Jigpedia is a free, neutral encyclopedia of metal jigs: ${f(n.jigs)} models from ${f(n.marcas)} brands, with weights, colors, photos and official sources.` : `O Jigpedia é uma enciclopédia gratuita e neutra de metal jigs: ${f(n.jigs)} modelos de ${f(n.marcas)} marcas, com pesos, cores, fotos e fontes oficiais.`;
+const titulo = ja ? 'Jigpediaについて' : en ? 'About the project' : 'O projeto';
+const descricao = ja
+  ? `Jigpediaは無料のメタルジグ図鑑・スペックデータベース：${f(n.marcas)}メーカー・${f(n.jigs)}モデルの重さ・カラー・写真・公式出典を掲載。`
+  : en
+    ? `Jigpedia is a free, neutral encyclopedia of metal jigs: ${f(n.jigs)} models from ${f(n.marcas)} brands, with weights, colors, photos and official sources.`
+    : `O Jigpedia é uma enciclopédia gratuita e neutra de metal jigs: ${f(n.jigs)} modelos de ${f(n.marcas)} marcas, com pesos, cores, fotos e fontes oficiais.`;
 const ld = [
-  { '@context': 'https://schema.org', '@type': 'AboutPage', name: titulo, url: SITE + rota(lang, '/projeto/'), inLanguage: en ? 'en' : 'pt-BR', description: descricao, about: { '@type': 'Thing', name: en ? 'Metal jigs' : 'Metal jigs' } },
+  { '@context': 'https://schema.org', '@type': 'AboutPage', name: titulo, url: SITE + rota(lang, '/projeto/'), inLanguage: HTML_LANG[lang], description: descricao, about: { '@type': 'Thing', name: ja ? 'メタルジグ' : 'Metal jigs' } },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-    { '@type': 'ListItem', position: 1, name: en ? 'Home' : 'Início', item: SITE + rota(lang, '/') },
+    { '@type': 'ListItem', position: 1, name: ja ? 'ホーム' : en ? 'Home' : 'Início', item: SITE + rota(lang, '/') },
     { '@type': 'ListItem', position: 2, name: titulo, item: SITE + rota(lang, '/projeto/') } ] },
 ];
 ---
-<Base title={en ? 'About Jigpedia: the metal jig encyclopedia' : 'Sobre o Jigpedia: a enciclopédia de metal jigs'} description={descricao} ativo="projeto" lang={lang} alternates={{ pt: '/projeto/', en: '/en/projeto/' }} jsonLd={ld}>
+<Base title={ja ? 'Jigpediaについて：メタルジグ図鑑データベース' : en ? 'About Jigpedia: the metal jig encyclopedia' : 'Sobre o Jigpedia: a enciclopédia de metal jigs'} description={descricao} ativo="projeto" lang={lang} alternates={{ pt: '/projeto/', en: '/en/projeto/', ja: '/ja/projeto/' }} jsonLd={ld}>
   <div class="page-head" slot="head">
-    <div class="crumbs"><a href={rota(lang, '/')}>{en ? 'Home' : 'Início'}</a> › {titulo}</div>
-    <h1>{en ? 'About Jigpedia' : 'Sobre o Jigpedia'}</h1>
-    <p>{en ? 'A free, neutral encyclopedia of metal jigs, built on official sources.' : 'Uma enciclopédia gratuita e neutra de metal jigs, feita com fontes oficiais.'}</p>
+    <div class="crumbs"><a href={rota(lang, '/')}>{ja ? 'ホーム' : en ? 'Home' : 'Início'}</a> › {titulo}</div>
+    <h1>{ja ? 'Jigpediaについて' : en ? 'About Jigpedia' : 'Sobre o Jigpedia'}</h1>
+    <p>{ja ? 'メーカー公式情報に基づいた、無料のメタルジグ専門データベース。' : en ? 'A free, neutral encyclopedia of metal jigs, built on official sources.' : 'Uma enciclopédia gratuita e neutra de metal jigs, feita com fontes oficiais.'}</p>
   </div>
   <main class="wrap" style="max-width:760px">
     {secoes.map(([h, linhas]) => (
@@ -116,6 +145,6 @@ const ld = [
         {linhas.map(l => <p>{l}</p>)}
       </section>
     ))}
-    <p><a href={rota(lang, '/contato/')}>{en ? 'Contact' : 'Contato'}</a> · <a href="https://www.instagram.com/macrojig/" target="_blank" rel="noopener">Instagram @MacroJig ↗</a></p>
+    <p><a href={rota(lang, '/contato/')}>{ja ? 'お問い合わせ' : en ? 'Contact' : 'Contato'}</a> · <a href="https://www.instagram.com/macrojig/" target="_blank" rel="noopener">Instagram @MacroJig ↗</a></p>
   </main>
 </Base>

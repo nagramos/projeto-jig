@@ -6,8 +6,10 @@ node_modules/
 dist/
 .astro/
 
-# Configurações locais do Claude Code (só deste computador)
+# Configurações locais do Claude Code e variáveis de ambiente locais
 .claude/settings.local.json
+.env
+.env.*
 
 # Sistema
 .DS_Store

@@ -12,8 +12,9 @@ export async function enviarR2(chave, buf, tipo = 'image/webp') {
   const publico = `${R2_URL}/${chave}`;
   const ja = await fetch(publico, { method: 'HEAD' }).catch(() => null);
   if (ja?.ok) return publico;
+  const token = process.env.CLOUDFLARE_R2_TOKEN || 'proxy-injected';
   const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${CONTA}/r2/buckets/${BUCKET}/objects/${chave}`, {
-    method: 'PUT', body: buf, headers: { 'Content-Type': tipo, Authorization: 'Bearer proxy-injected' } });
+    method: 'PUT', body: buf, headers: { 'Content-Type': tipo, Authorization: `Bearer ${token}` } });
   const j = await r.json().catch(() => ({}));
   if (!r.ok || !j.success) throw new Error(`R2 ${chave}: HTTP ${r.status} ${JSON.stringify(j.errors || '')}`);
   return publico;

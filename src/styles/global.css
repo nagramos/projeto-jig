@@ -1729,6 +1729,21 @@ header.top .ib.venda-mob[aria-current=page]{background:var(--shu);border-color:v
 .hero-atalhos a.destaque:hover{background:#b8381f}
 .attr-pe-acoes{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
 .attr-pe-acoes a{font-size:14px;font-weight:700;color:var(--ai)}
+.prov-convite{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-top:16px;padding:12px 16px;border-radius:var(--r-md);background:radial-gradient(ellipse 75% 120% at 15% 50%,rgba(124,77,255,.18),transparent 60%),radial-gradient(ellipse 65% 110% at 5% 50%,rgba(52,211,153,.14),transparent 55%),var(--indigo);color:#fff}
+.prov-convite-info{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;min-width:0}
+.prov-convite-selo{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:11px;letter-spacing:.09em;white-space:nowrap}
+.prov-convite-selo b{color:#f8fafc;font-weight:800}
+.prov-convite-selo i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.prov-convite-selo .luz-glow{background:#4ade80;box-shadow:0 0 8px #4ade80}
+.prov-convite-selo .luz-uv{background:#a78bfa;box-shadow:0 0 8px #a78bfa}
+.prov-convite-info p{margin:0;font-size:14px;font-weight:600;color:#e2e8f5;line-height:1.35}
+.prov-convite-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-left:auto}
+.btn-prov-3d{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 18px;border:0;border-radius:999px;background:var(--shu);color:#fff;font-size:14px;font-weight:800;cursor:pointer;box-shadow:0 6px 16px -6px rgba(212,67,42,.65);transition:background .15s,transform .15s}
+.btn-prov-3d:hover{background:#b8381f;transform:translateY(-1px)}
+.btn-prov-3d svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.prov-convite-link{font-size:13.5px;font-weight:700;color:#cbd5e1;white-space:nowrap;text-decoration:none}
+.prov-convite-link:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.prov-convite{padding:14px}.prov-convite-acoes{width:100%;justify-content:space-between;margin-left:0}}
 .prov-colapsavel{margin-top:var(--secao-y)}
 .prov-colapsavel[hidden]{display:none}
 .eco-card.eco-apps p{color:#e2e8f5}

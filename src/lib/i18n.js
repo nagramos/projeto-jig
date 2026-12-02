@@ -242,9 +242,13 @@ const EN = {
   'Descubra novos': 'Discover new',
   'Ver todos os {n} jigs de pesca vertical': 'See all {n} vertical jigs',
   'Ver todos os {n} jigs de tungstênio (TG)': 'See all {n} tungsten (TG) jigs',
+  'Gire o jig em 3D e veja cada cor sob luz normal, UV e no escuro': 'Rotate the jig in 3D and see each color under daylight, UV and in the dark',
+  'Testar em 3D': 'Try in 3D',
 };
 
 const JA = {
+  'Gire o jig em 3D e veja cada cor sob luz normal, UV e no escuro': '3Dジグを回して通常光・UV（ケイムラ）・暗闇（グロー）での発色を確認',
+  'Testar em 3D': '3Dで試す',
   'Jigs à venda': '販売中のジグ',
   'À venda': '販売中', 'no Japão': '日本国内',
   'Acender a luz': 'ライトを点ける',

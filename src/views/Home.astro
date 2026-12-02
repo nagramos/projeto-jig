@@ -54,7 +54,7 @@ const homeJs = {
   cores: t('cores'),
   cor: t('cor'),
   fora: t('Fora de linha'),
-  abrir3d: t('Abrir provador de cores 3D'),
+  abrir3d: t('Testar em 3D'),
   fechar3d: t('Fechar provador 3D'),
   ctaVit: {
     'vit-descoberta': { txt: `${t('Explorar todos os {n} jigs', { n: total.toLocaleString(loc) })} →`, href: rota(lang, '/jigs/') },
@@ -161,9 +161,22 @@ const descHome = lang === 'pt'
                 </a>
               ))}
             </div>
-            <div class="attr-pe-acoes">
-              <button type="button" class="btn indigo" id="btn-toggle-prov" aria-expanded="false" aria-controls="prov-wrap" data-abrir-provador>{t('Abrir provador de cores 3D')}</button>
-              <a href={urlCores(lang)}>{t('Todas as cores')} ({nTermosCor}) →</a>
+            <div class="prov-convite">
+              <div class="prov-convite-info">
+                <span class="prov-convite-selo">
+                  <i class="luz-glow" aria-hidden="true"></i>
+                  <i class="luz-uv" aria-hidden="true"></i>
+                  <b>3D · UV · GLOW</b>
+                </span>
+                <p>{t('Gire o jig em 3D e veja cada cor sob luz normal, UV e no escuro')}</p>
+              </div>
+              <div class="prov-convite-acoes">
+                <button type="button" class="btn-prov-3d" id="btn-toggle-prov" aria-expanded="false" aria-controls="prov-wrap" data-abrir-provador>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+                  <span data-rotulo>{t('Testar em 3D')}</span>
+                </button>
+                <a class="prov-convite-link" href={urlCores(lang)}>{t('Todas as cores')} ({nTermosCor}) →</a>
+              </div>
             </div>
           </div>
 
@@ -390,7 +403,8 @@ const descHome = lang === 'pt'
     provWrap.hidden = !abrir;
     if (btnProv) {
       btnProv.setAttribute('aria-expanded', String(abrir));
-      btnProv.textContent = abrir ? CFG.fechar3d : CFG.abrir3d;
+      const rot = btnProv.querySelector('[data-rotulo]') || btnProv;
+      rot.textContent = abrir ? CFG.fechar3d : CFG.abrir3d;
     }
     if (abrir) {
       window.dispatchEvent(new Event('resize'));

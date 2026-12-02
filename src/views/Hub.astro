@@ -4,7 +4,7 @@ import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import BrandTile from '../components/BrandTile.astro';
 import { hubsPeso, hubsPais, topMarcas, urlPeso, cortar, textoPais } from '../lib/hubs.js';
-import { nomePais, pesos, totalCores, faixaTotal } from '../lib/dados.js';
+import { nomePais, pesos, totalCores, faixaTotal, gramasParaOz, faixaOz } from '../lib/dados.js';
 import { tr, rota, SITE, HTML_LANG } from '../lib/i18n.js';
 
 const { hub, tipo, lang = 'pt' } = Astro.props; // tipo: 'peso' | 'pais'
@@ -17,23 +17,32 @@ const nPais = new Set(hub.jigs.map(j => (j.manufacturer))).size;
 let titulo, h1, descricao, intro, vizinhos = [], caminho;
 if (tipo === 'peso') {
   const rotulo = hub.tipo === 'exato' ? `${hub.peso} g` : (ja ? t(hub.faixa.label) : en ? hub.faixa.label.replace('Até', 'Up to') : hub.faixa.label);
-  const rotuloH1 = hub.tipo === 'exato' ? (ja ? `${hub.peso}g` : `${hub.peso} g`) : rotulo;
+  const ozTxt = en
+    ? (hub.tipo === 'exato'
+      ? gramasParaOz(hub.peso)
+      : hub.faixa.min === 0 ? `up to ${gramasParaOz(hub.faixa.max)}`
+      : hub.faixa.max === Infinity ? `over ${gramasParaOz(120)}`
+      : faixaOz([Math.ceil(hub.faixa.min), hub.faixa.max]))
+    : '';
+  const rotuloH1 = hub.tipo === 'exato'
+    ? (ja ? `${hub.peso}g` : en && ozTxt ? `${hub.peso} g (${ozTxt})` : `${hub.peso} g`)
+    : (en && ozTxt ? `${rotulo} (${ozTxt})` : rotulo);
   const marcas = topMarcas(hub.jigs, 3);
   const nMarcas = nPais;
   const lista = marcas.map(m => `${ja ? (m.fab.nameJa || m.fab.name) : m.fab.name} (${m.n})`);
   const topTxt = ja ? lista.join('、') : (lista.length > 1 ? `${lista.slice(0, -1).join(', ')} ${en ? 'and' : 'e'} ${lista.at(-1)}` : lista.join(''));
   h1 = ja ? `${rotuloH1}のメタルジグ一覧` : en ? `${rotuloH1} metal jigs` : `Metal jigs de ${rotuloH1}`;
-  titulo = ja ? `${rotuloH1}のメタルジグ：モデル・メーカー・カラー一覧` : en ? `${rotuloH1} metal jigs: models, brands and colors` : `Metal jigs de ${rotuloH1}: modelos, marcas e cores`;
+  titulo = ja ? `${rotuloH1}のメタルジグ：モデル・メーカー・カラー一覧` : en ? `${rotuloH1} metal jigs: models, brands & colors` : `Metal jigs e jumping jigs de ${rotuloH1}: modelos, marcas e cores`;
   descricao = cortar(ja
     ? `${rotuloH1}のメタルジグ${hub.jigs.length}モデル（${nMarcas}メーカー）を写真・カラー・サイズ付きで一覧掲載。${topTxt ? `主なメーカー：${topTxt}。` : ''}Jigpedia。`
     : en
       ? `${hub.jigs.length} metal jigs of ${rotuloH1} from ${nMarcas} brands, with photos, colors and sizes.${topTxt ? ` Models from ${topTxt}.` : ''} On Jigpedia.`
-      : `${hub.jigs.length} metal jigs de ${rotuloH1} de ${nMarcas} marcas, com fotos, cores e medidas.${topTxt ? ` Modelos de ${topTxt}.` : ''} Na Jigpedia.`);
+      : `${hub.jigs.length} metal jigs e iscas artificiais metálicas de ${rotuloH1} de ${nMarcas} marcas, com fotos, cores e medidas.${topTxt ? ` Modelos de ${topTxt}.` : ''} Na Jigpedia.`);
   intro = ja
     ? `Jigpediaに収録されている${rotuloH1}のメタルジグは${nMarcas}メーカー・${hub.jigs.length}モデルです。${topTxt ? `収録モデルが多いメーカーは${topTxt}です。` : ''}各ページに全カラー写真・全長・メーカー公式リンクを掲載しています。`
     : en
-      ? `Jigpedia lists ${hub.jigs.length} jigs of ${rotuloH1} from ${nMarcas} brands.${topTxt ? ` The brands with the most models in this weight are ${topTxt}.` : ''} Each page shows photos of every color, sizes and the maker's link.`
-      : `A Jigpedia reúne ${hub.jigs.length} jigs de ${rotuloH1} de ${nMarcas} marcas.${topTxt ? ` As marcas com mais modelos nesse peso são ${topTxt}.` : ''} Cada ficha mostra as fotos de cada cor, as medidas e o link do fabricante.`;
+      ? `Jigpedia lists ${hub.jigs.length} metal jigs of ${rotuloH1} from ${nMarcas} brands.${topTxt ? ` The brands with the most models in this weight are ${topTxt}.` : ''} Each page shows photos of every color, sizes and the maker's link.`
+      : `A Jigpedia reúne ${hub.jigs.length} iscas artificiais metálicas (metal jigs e jumping jigs) de ${rotuloH1}, de ${nMarcas} marcas.${topTxt ? ` As marcas com mais modelos nesse peso são ${topTxt}.` : ''} Cada ficha mostra as fotos de cada cor, as medidas e o link do fabricante.`;
   caminho = `/peso/${hub.id}/`;
   const exatos = hubsPeso.filter(h => h.tipo === 'exato');
   const i = exatos.findIndex(h => h.id === hub.id);

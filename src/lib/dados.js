@@ -75,6 +75,7 @@ export const fabricante = id => fabricantes.find(f => f.id === id);
 export const ehVertical = j => j.modalidade === 'vertical';
 export const ehTG = j => /\btg\b|tungst[eê]n|タングステン/i.test(`${j.name || ''} ${j.nameJa || ''} ${j.series || ''}`);
 export const jigsVerticais = jigs.filter(ehVertical);
+export const jigsTG = jigs.filter(ehTG);
 /** Quantidade de modelos de uma marca como a página da marca mostra: inclui as marcas filhas (jigsGrupo), quando há. */
 export const totalJigsMarca = f => (f.jigsGrupo || f.jigs).length;
 export const urlJig = (j, lang = 'pt') => rota(lang, `/jigs/${j.manufacturer}/${j.slug}/`);

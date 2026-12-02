@@ -59,11 +59,15 @@ const homeJs = {
   ctaVit: {
     'vit-descoberta': { txt: `${t('Explorar todos os {n} jigs', { n: total.toLocaleString(loc) })} →`, href: rota(lang, '/jigs/') },
     'vit-vertical': { txt: `${t('Ver todos os {n} jigs de pesca vertical', { n: jigsVerticais.length })} →`, href: rota(lang, '/jigs/pesca-vertical/') },
-    'vit-tg': { txt: `${t('Ver todos os {n} jigs de tungstênio (TG)', { n: jigsTG.length })} →`, href: rota(lang, '/jigs/?tipo=tg') },
+    'vit-tg': { txt: `${t('Ver todos os {n} jigs de tungstênio (TG)', { n: jigsTG.length })} →`, href: rota(lang, '/jigs/tungstenio/') },
   },
 };
+const tituloHome = lang === 'pt' ? 'Enciclopédia de metal jigs, jumping jigs e iscas artificiais' : undefined;
+const descHome = lang === 'pt'
+  ? `Jigpedia — a enciclopédia de metal jigs, jumping jigs e iscas artificiais metálicas: ${total.toLocaleString('pt-BR')} modelos de ${fabricantes.length} marcas com pesos, cores, medidas e vídeos.`
+  : undefined;
 ---
-<Base ativo="" lang={lang} alternates={{ pt: '/', en: '/en/', ja: '/ja/' }} jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Jigpedia', url: SITE + '/', inLanguage: ['pt-BR', 'en', 'ja'], description: t('Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.'), potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + rota(lang, '/jigs/') + '?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } }]}>
+<Base title={tituloHome} description={descHome} ativo="" lang={lang} alternates={{ pt: '/', en: '/en/', ja: '/ja/' }} jsonLd={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Jigpedia', url: SITE + '/', inLanguage: ['pt-BR', 'en', 'ja'], description: descHome || t('Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.'), potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + rota(lang, '/jigs/') + '?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } }]}>
   <!-- 1. Hero focado em Busca com Autocomplete + 1 linha limpa de atalhos -->
   <div class="hero" slot="head">
     <div class="txt">
@@ -170,9 +174,9 @@ const homeJs = {
                 <b>{t('Jigs à venda no Japão')}</b>
                 <span>Yahoo! Auctions · Tackle Berry · Yellowfish</span>
               </a>
-              <a class="mod-card" href={rota(lang, '/jigs/?tipo=tg')}>
+              <a class="mod-card" href={rota(lang, '/jigs/tungstenio/')}>
                 <b>{t('Tungstênio (TG)')}</b>
-                <span>{t('Jigs de TG')} · {t('Catálogo')}</span>
+                <span>{t('{n} jigs', { n: jigsTG.length })} · {t('Catálogo')}</span>
               </a>
               <a class="mod-card" href={rota(lang, '/jigs/pesca-vertical/')}>
                 <b>{t('Pesca vertical')}</b>

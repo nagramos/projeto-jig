@@ -1,33 +1,61 @@
 ---
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
-import { jigs, jigsVerticais, fabricantes, FAIXAS, paises, nomePais, urlJig, fabricante, totalJigsMarca } from '../lib/dados.js';
+import { jigs, jigsVerticais, jigsTG, fabricantes, FAIXAS, paises, nomePais, urlJig, fabricante, totalJigsMarca } from '../lib/dados.js';
 import { termosCor } from '../lib/cores.js';
-import { tr, rota, SITE, localeL } from '../lib/i18n.js';
-const { lang = 'pt', soVertical = false } = Astro.props; // soVertical: página /jigs/pesca-vertical/ (só os jigs marcados pelo fabricante como pesca vertical)
+import { tr, rota, SITE, localeL, HTML_LANG } from '../lib/i18n.js';
+const { lang = 'pt', soVertical = false, soTG = false } = Astro.props; // soVertical: /jigs/pesca-vertical/, soTG: /jigs/tungstenio/
 const t = tr(lang);
 const loc = localeL(lang);
-const base = soVertical ? jigsVerticais : jigs;
-const marcasOpc = soVertical
+const base = soTG ? jigsTG : soVertical ? jigsVerticais : jigs;
+const marcasOpc = (soVertical || soTG)
   ? fabricantes.map(f => ({ id: f.id, name: f.name, total: base.filter(j => j.manufacturer === f.id).length })).filter(f => f.total > 0)
   : fabricantes.filter(f => totalJigsMarca(f) > 0).map(f => ({ id: f.id, name: f.name, total: totalJigsMarca(f) }));
-const paisesOpc = soVertical
+const paisesOpc = (soVertical || soTG)
   ? Object.entries(Object.groupBy(base, j => fabricante(j.manufacturer)?.country || '')).filter(([c]) => c).map(([code, l]) => ({ code, jigs: l.length })).sort((a, b) => b.jigs - a.jigs)
   : paises;
 const coresOpc = termosCor.filter(x => x.fotos.length).sort((a, b) => b.nJigs - a.nJigs);
-const titulo = soVertical ? t('Jigs para pesca vertical (slow jig)') : t('Catálogo de jigs');
-const descricao = soVertical
-  ? t('{j} jigs de {m} marcas que o próprio fabricante indica para pesca vertical (slow jig). Filtre por marca, peso ou nome.', { j: base.length.toLocaleString(loc), m: marcasOpc.length })
-  : t('{j} jigs de {m} marcas. Filtre por marca, peso ou nome.', { j: jigs.length.toLocaleString(loc), m: fabricantes.length });
-const alternates = soVertical
-  ? { pt: '/jigs/pesca-vertical/', en: '/en/jigs/pesca-vertical/', ja: '/ja/jigs/pesca-vertical/' }
-  : { pt: '/jigs/', en: '/en/jigs/', ja: '/ja/jigs/' };
-const jsonLd = soVertical ? [
+
+const tituloH1 = soTG
+  ? (lang === 'ja' ? 'タングステン（TG）メタルジグ一覧' : lang === 'en' ? 'Tungsten (TG) metal jigs' : 'Jigs de tungstênio (TG)')
+  : soVertical
+    ? (lang === 'pt' ? 'Jumping Jigs e Slow Jigs (Pesca Vertical)' : t('Jigs para pesca vertical (slow jig)'))
+    : t('Catálogo de jigs');
+
+const tituloSeo = soTG
+  ? (lang === 'ja' ? 'タングステン（TG）メタルジグ一覧：モデル・重さ・カラー' : lang === 'en' ? 'Tungsten (TG) metal jigs: models, weights & colors' : 'Jigs de tungstênio (TG): metal jigs compactos, pesos e cores')
+  : soVertical
+    ? (lang === 'pt' ? 'Jumping Jigs e Slow Jigs (Pesca Vertical): modelos, pesos e cores' : tituloH1)
+    : (lang === 'pt' ? 'Catálogo de metal jigs, jumping jigs e iscas artificiais' : tituloH1);
+
+const descricao = soTG
+  ? (lang === 'ja'
+    ? `タングステン（TG）製メタルジグ${base.length.toLocaleString(loc)}モデル（${marcasOpc.length}メーカー）。重さ・メーカー・カラーで絞り込み、スペックと写真を比較できます。`
+    : lang === 'en'
+      ? `${base.length.toLocaleString(loc)} tungsten (TG) metal jigs from ${marcasOpc.length} brands. High-density compact jigs — filter by brand, weight, color or name.`
+      : `${base.length.toLocaleString(loc)} jigs de tungstênio (TG) de ${marcasOpc.length} marcas: iscas artificiais metálicas compactas que afundam mais rápido. Filtre por marca, peso ou cor.`)
+  : soVertical
+    ? (lang === 'pt'
+      ? `${base.length.toLocaleString(loc)} jumping jigs e slow jigs de ${marcasOpc.length} marcas indicados pelo fabricante para pesca vertical. Filtre por marca, peso ou nome.`
+      : t('{j} jigs de {m} marcas que o próprio fabricante indica para pesca vertical (slow jig). Filtre por marca, peso ou nome.', { j: base.length.toLocaleString(loc), m: marcasOpc.length }))
+    : (lang === 'pt'
+      ? `${jigs.length.toLocaleString(loc)} metal jigs, jumping jigs e iscas artificiais metálicas de ${fabricantes.length} marcas. Filtre por marca, peso, cor ou nome.`
+      : t('{j} jigs de {m} marcas. Filtre por marca, peso ou nome.', { j: jigs.length.toLocaleString(loc), m: fabricantes.length }));
+
+const alternates = soTG
+  ? { pt: '/jigs/tungstenio/', en: '/en/jigs/tungstenio/', ja: '/ja/jigs/tungstenio/' }
+  : soVertical
+    ? { pt: '/jigs/pesca-vertical/', en: '/en/jigs/pesca-vertical/', ja: '/ja/jigs/pesca-vertical/' }
+    : { pt: '/jigs/', en: '/en/jigs/', ja: '/ja/jigs/' };
+
+const caminhoAtual = soTG ? '/jigs/tungstenio/' : soVertical ? '/jigs/pesca-vertical/' : '/jigs/';
+const ativoAtual = soTG ? 'tg' : soVertical ? 'vertical' : 'jigs';
+const jsonLd = (soVertical || soTG) ? [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
-    { '@type': 'ListItem', position: 2, name: 'Jigs', item: SITE + rota(lang, '/jigs/') },
-    { '@type': 'ListItem', position: 3, name: t('Pesca vertical'), item: SITE + rota(lang, '/jigs/pesca-vertical/') }] },
-  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: titulo, description: descricao, url: SITE + rota(lang, '/jigs/pesca-vertical/'),
+    { '@type': 'ListItem', position: 2, name: t('Jigs'), item: SITE + rota(lang, '/jigs/') },
+    { '@type': 'ListItem', position: 3, name: soTG ? t('Tungstênio (TG)') : t('Pesca vertical'), item: SITE + rota(lang, caminhoAtual) }] },
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: tituloSeo, description: descricao, url: SITE + rota(lang, caminhoAtual), inLanguage: HTML_LANG[lang],
     mainEntity: { '@type': 'ItemList', numberOfItems: base.length, itemListElement: base.slice(0, 60).map((j, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + urlJig(j, lang), name: `${fabricante(j.manufacturer)?.name || ''} ${j.name}`.trim() })) } },
 ] : [];
 const PASSO = 50; // múltiplo de 5 no desktop e 2 no celular
@@ -42,6 +70,7 @@ const textosJs = {
   passo: PASSO,
   totalInicial: base.length,
   soVertical,
+  soTG,
   indiceUrl: rota(lang, '/jigs/indice.json'),
   vendaBase: rota(lang, '/jigs-a-venda/'),
   abrirMarca: t('Abrir página completa'),
@@ -50,10 +79,10 @@ const textosJs = {
   modelos: t('modelos'),
 };
 ---
-<Base title={titulo} ativo={soVertical ? 'vertical' : 'jigs'} lang={lang} alternates={alternates} description={descricao} jsonLd={jsonLd} noindex={soVertical && base.length === 0}>
+<Base title={tituloSeo} ativo={ativoAtual} lang={lang} alternates={alternates} description={descricao} jsonLd={jsonLd} noindex={(soVertical || soTG) && base.length === 0}>
   <div class="page-head" slot="head">
-    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {soVertical ? <><a href={rota(lang, '/jigs/')}>Jigs</a> › {t('Pesca vertical')}</> : 'Jigs'}</div>
-    <h1>{titulo}</h1>
+    <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {(soVertical || soTG) ? <><a href={rota(lang, '/jigs/')}>{t('Jigs')}</a> › {soTG ? t('Tungstênio (TG)') : t('Pesca vertical')}</> : t('Jigs')}</div>
+    <h1>{tituloH1}</h1>
     <p>{descricao}</p>
   </div>
 
@@ -95,10 +124,10 @@ const textosJs = {
             <label for="f-cor">{t('Cor')}</label>
             <select id="f-cor" name="cor">
               <option value="">{t('Todas as cores')}</option>
-              {coresOpc.map(c => <option value={c.slug}>{c.nome} ({c.ja})</option>)}
+              {coresOpc.map(c => <option value={c.slug}>{lang === 'ja' ? c.ja : `${c.nome} (${c.ja})`}</option>)}
             </select>
           </div>
-          {!soVertical && (
+          {!soVertical && !soTG && (
             <div class="f-campo">
               <label for="f-tipo">{t('Tipo')}</label>
               <select id="f-tipo" name="tipo">
@@ -141,6 +170,17 @@ const textosJs = {
         <p>{t('Na pesca vertical (jigging), o jig é deixado afundar até a profundidade do peixe e trabalhado com a vara. O slow pitch é uma das técnicas dessa modalidade.')}</p>
         <p>{t('Aparecem aqui só os modelos que o próprio fabricante indica para pesca vertical; cada ficha traz o trecho e o endereço da fonte. Quando o fabricante não classifica o modelo, a Jigpedia não o inclui. A lista cresce marca a marca.')}</p>
         <p><a href={rota(lang, '/videos/')}>{t('Ver vídeos de metal jig')} →</a></p>
+      </section>
+    )}
+    {soTG && (
+      <section class="vert-sobre" style="padding-top:0">
+        <h2>{lang === 'ja' ? 'タングステン（TG）メタルジグの特徴' : lang === 'en' ? 'Why tungsten (TG) metal jigs?' : 'O que diferencia um jig de tungstênio (TG)?'}</h2>
+        <p>{lang === 'ja'
+          ? 'タングステンは鉛より高比重（約1.7倍）のため、同じ重さでもシルエットを小さくコンパクトに仕上げられます。潮流が速いポイントや深場での底取りが速く、マイクロベイトパターンやSLJ・ショアジギングで威力を発揮します。'
+          : lang === 'en'
+            ? 'Tungsten is much denser than lead, allowing a smaller, more compact silhouette for the exact same weight. TG jigs cast farther into wind, sink faster through strong current and excel when fish feed on tiny baitfish.'
+            : 'O tungstênio tem densidade muito maior que o chumbo, permitindo um corpo bem menor e mais compacto para o mesmo peso. Essas iscas artificiais arremessam mais longe contra o vento, afundam mais rápido na correnteza e imitam presas pequenas com precisão.'}</p>
+        {lang !== 'ja' && <p><a href={rota(lang, '/aprenda/guias/jigs-de-tungstenio/')}>{lang === 'en' ? 'Read the complete Tungsten (TG) Jigs guide' : 'Leia o guia completo sobre Jigs de Tungstênio'} →</a></p>}
       </section>
     )}
   </main>
@@ -188,7 +228,7 @@ const textosJs = {
       promessa = fetch(T.indiceUrl).then(r => r.json()).then(d => {
         MARCAS = d.marcas || {};
         FABS = d.fabsInfo || {};
-        TODOS = T.soVertical ? (d.itens || []).filter(x => x.v) : (d.itens || []);
+        TODOS = T.soTG ? (d.itens || []).filter(x => x.tg) : T.soVertical ? (d.itens || []).filter(x => x.v) : (d.itens || []);
         filtrados = TODOS;
       });
     }

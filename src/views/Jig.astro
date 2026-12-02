@@ -58,12 +58,25 @@ const hostFonte = fonteUrl ? new URL(fonteUrl).hostname.replace(/^www\./, '') : 
 const dataBR = d => dataL(d, lang);
 const tituloPag = tituloJig(jig, fab, lang);
 const descricaoPag = descricaoJig(jig, fab, lang);
+const dataMod = new Date(atualizadoEm(jig) || Date.now()).toISOString().slice(0, 10);
+const todosJan = [...new Set(versoes.flatMap(v => (v.colors || []).flatMap(c => c.jan || [])).filter(Boolean))].slice(0, 30);
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
     { '@type': 'ListItem', position: 2, name: fab.name, item: SITE + urlFab(fab, lang) },
     { '@type': 'ListItem', position: 3, name: jig.name, item: SITE + urlJig(jig, lang) } ] },
-  { '@context': 'https://schema.org', '@type': 'WebPage', name: tituloPag, description: descricaoPag, url: SITE + urlJig(jig, lang), inLanguage: HTML_LANG[lang], image: jig.images?.main ? (/^https?:/.test(jig.images.main) ? jig.images.main : SITE + jig.images.main) : undefined, dateModified: new Date(atualizadoEm(jig) || Date.now()).toISOString().slice(0, 10), about: { '@type': 'Thing', name: jig.name, alternateName: jig.nameJa || undefined, description: lang === 'ja' ? `${fab.nameJa || fab.name}のメタルジグ` : lang === 'en' ? `Metal jig by ${fab.name}` : `Metal jig da marca ${fab.name}`, sameAs: jig.links?.manufacturer || undefined } },
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: tituloPag, description: descricaoPag, url: SITE + urlJig(jig, lang), inLanguage: HTML_LANG[lang], image: jig.images?.main ? (/^https?:/.test(jig.images.main) ? jig.images.main : SITE + jig.images.main) : undefined, dateModified: dataMod, about: { '@type': 'Thing', name: jig.name, alternateName: jig.nameJa || undefined, identifier: todosJan.length ? todosJan : undefined, description: lang === 'ja' ? `${fab.nameJa || fab.name}のメタルジグ` : lang === 'en' ? `Metal jig by ${fab.name}` : `Isca artificial metal jig da marca ${fab.name}`, sameAs: jig.links?.manufacturer || undefined } },
+  ...(jig.videos || []).filter(v => v.youtubeId).map(v => ({
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: v.title || `${fab.name} ${jig.name}`,
+    description: descricaoPag,
+    thumbnailUrl: [`https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg`],
+    uploadDate: dataMod,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${v.youtubeId}`,
+    contentUrl: `https://www.youtube.com/watch?v=${v.youtubeId}`,
+    ...(v.channel ? { author: { '@type': 'Person', name: v.channel } } : {}),
+  })),
 // Não usamos o tipo Product: a Jigpedia não vende, então a página nunca teria oferta, avaliação ou nota (o Google exige um dos três e avisa do erro).
 ];
 ---

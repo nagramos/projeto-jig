@@ -16,6 +16,7 @@ const canonica = urlAbs(caminho);
 const imgSocial = urlAbs(imagem || '/images/og-padrao.png');
 const LANG_LABEL = { pt: 'PT', en: 'EN', ja: '日本語' };
 const LANG_TITLE = { pt: 'Mudar para português', en: 'Switch to English', ja: '日本語に切り替え' };
+const OG_LOCALE = { pt: 'pt_BR', en: 'en_US', ja: 'ja_JP' };
 const hrefLang = l => alternates?.[l] || rota(l, '/');
 const atualizado = new Date().toLocaleDateString(lang === 'ja' ? 'ja-JP' : lang === 'en' ? 'en-GB' : 'pt-BR', { timeZone: lang === 'ja' ? 'Asia/Tokyo' : 'America/Sao_Paulo' }); // data da construção do site
 const itensVisiveis = itens => (lang === 'ja' ? itens.filter(i => !i.semJa && !i.soPt) : itens);
@@ -41,7 +42,8 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
   <meta property="og:description" content={desc}>
   <meta property="og:url" content={canonica}>
   <meta property="og:image" content={imgSocial}>
-  <meta property="og:locale" content={lang === 'ja' ? 'ja_JP' : lang === 'en' ? 'en_US' : 'pt_BR'}>
+  <meta property="og:locale" content={OG_LOCALE[lang] || 'pt_BR'}>
+  {alternates && Object.entries(alternates).filter(([l, h]) => Boolean(h) && l !== lang && OG_LOCALE[l]).map(([l]) => <meta property="og:locale:alternate" content={OG_LOCALE[l]}>)}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content={tituloCompleto}>
   <meta name="twitter:description" content={desc}>

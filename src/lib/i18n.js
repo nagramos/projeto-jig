@@ -71,8 +71,8 @@ const EN = {
   'Buscar jig ou fabricante…': 'Search jigs or brands…', 'Digite marca ou modelo': 'Type brand or model', 'Buscar jig ou fabricante': 'Search jigs or brands', 'Buscar': 'Search', 'Abrir menu': 'Open menu', 'Fechar menu': 'Close menu', 'Menu': 'Menu',
   'Jigpedia — ir para a página inicial': 'Jigpedia — go to the home page',
   'Atualizado em {d}': 'Updated on {d}', 'Imagens e marcas © de cada fabricante': 'Images and brands © their respective manufacturers',
-  'Jigpedia — a enciclopédia dos jigs': 'Jigpedia — the jig encyclopedia',
-  'Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.': 'Jigpedia — the jig encyclopedia: colors, weights, lengths and videos of every model.',
+  'Jigpedia — a enciclopédia dos jigs': 'Jigpedia — metal jig & slow pitch fishing lure encyclopedia',
+  'Jigpedia — a enciclopédia dos jigs: cores, pesos, medidas e vídeos de cada modelo.': 'Jigpedia — the metal jig & slow pitch fishing lure encyclopedia: weights, colors, lengths, JAN codes and videos of every model.',
   'Início': 'Home', 'Português': 'Português', 'Mudar para inglês': 'Switch to English', 'Mudar para português': 'Mudar para português',
   // home
   'A enciclopédia dos jigs de todo o mundo': 'The encyclopedia of jigs from around the world', 'Jigs para curiosos': 'Jigs for the curious',

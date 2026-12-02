@@ -5,13 +5,14 @@
 //   externo  abre em outra aba
 //   soPt     a página existe só em português (no inglês o endereço não ganha o prefixo /en e o nome ganha "(PT)")
 // Um grupo pode ser link direto: { id, nome, href } (sem "itens"); o id do grupo é o valor de <Base ativo="...">.
-import { jigsVerticais } from './dados.js';
+import { jigsVerticais, jigsTG } from './dados.js';
 import { glossarioEn, guiasEn } from './artigos.js';
 export const MAX_GRUPOS = 4;
 export const MENU = [
   { id: 'catalogo', nome: 'Catálogo', itens: [
     { id: 'jigs', nome: 'Jigs', href: '/jigs/' },
     ...(jigsVerticais.length ? [{ id: 'vertical', nome: 'Pesca vertical', href: '/jigs/pesca-vertical/' }] : []), // só aparece quando há jigs marcados
+    ...(jigsTG.length ? [{ id: 'tg', nome: 'Tungstênio (TG)', href: '/jigs/tungstenio/' }] : []),
     { id: 'aprenda-cores', nome: 'Cores de jig', href: '/aprenda/cores/' },
     { id: 'peso', nome: 'Por peso', href: '/#atributos' },
     { id: 'ultimos', nome: 'Últimos jigs', href: '/ultimos/' },

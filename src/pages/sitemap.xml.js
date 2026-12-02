@@ -1,7 +1,7 @@
 // Mapa do site para os buscadores: todas as páginas em português e em inglês, com os endereços alternativos (hreflang).
 import { totalPaginas, marcasComVideo } from '../views/videos-paginas.js';
 import { registrosAulas, paginasAulas, totalPaginasLista, tem } from '../lib/aulas.js';
-import { jigs, jigsVerticais, fabricantes, urlJig, urlFab, atualizadoEm, noticias, videosCatalogo } from '../lib/dados.js';
+import { jigs, jigsVerticais, jigsTG, fabricantes, urlJig, urlFab, atualizadoEm, noticias, videosCatalogo } from '../lib/dados.js';
 import { SITE, rota } from '../lib/i18n.js';
 import { glossario, guias, urlArtigo, urlLista, parDoArtigo, listaArtigos } from '../lib/artigos.js';
 import { hubsPeso, hubsPais } from '../lib/hubs.js';
@@ -15,6 +15,7 @@ export function GET() {
   const comTodos = (caminho, lastmod = hoje) => itens.push({ pt: caminho, en: rota('en', caminho), ja: rota('ja', caminho), lastmod });
   comTodos('/'); comTodos('/fabricantes/'); comTodos('/jigs/'); comTodos('/videos/');
   if (jigsVerticais.length) comTodos('/jigs/pesca-vertical/', dia(Math.max(...jigsVerticais.map(atualizadoEm)))); // só entra no mapa quando há jigs marcados
+  if (jigsTG.length) comTodos('/jigs/tungstenio/', dia(Math.max(...jigsTG.map(atualizadoEm))));
   comTodos('/jigs-a-venda/'); comTodos('/projeto/'); comTodos('/contato/'); comTodos('/jogos/jiglab/'); comTodos('/app/bora/');
   const ultimoJig = dia(Math.max(...jigs.map(atualizadoEm)));
   comTodos('/ultimos/', ultimoJig);

@@ -3,8 +3,8 @@
   "slug": "scramble-turbolj",
   "manufacturer": "xesta",
   "name": "SCRAMBLE turboLJ",
-  "nameJa": null,
-  "series": null,
+  "nameJa": "スクランブル ターボ LJ",
+  "series": "SCRAMBLE",
   "category": "metal-jig",
   "status": "reviewed",
   "sizes": [
@@ -12,22 +12,22 @@
       "weightG": 100,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2000
     },
     {
       "weightG": 120,
       "lengthMm": null,
       "widthMm": null,
-      "priceJpy": null
+      "priceJpy": 2100
     }
   ],
   "variants": [],
   "colors": [
     {
       "code": "184",
-      "nameJa": "PHBIW",
-      "name": "PHBIW",
-      "nameReviewed": false,
+      "nameJa": "ピンクヘッドイワシ",
+      "name": "PHBIW (Pink Head Iwashi)",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
       "isNew": false,
@@ -41,9 +41,9 @@
     },
     {
       "code": "188",
-      "nameJa": "CHCC",
-      "name": "CHCC",
-      "nameReviewed": false,
+      "nameJa": "チャートキャンディ",
+      "name": "CHCC (Chart Candy)",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
       "isNew": false,
@@ -57,9 +57,9 @@
     },
     {
       "code": "265",
-      "nameJa": "SEXYPL",
-      "name": "SEXYPL",
-      "nameReviewed": false,
+      "nameJa": "セクシーピンクグロー",
+      "name": "SEXYPL (Sexy Pink Glow)",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
       "isNew": false,
@@ -73,9 +73,9 @@
     },
     {
       "code": "267",
-      "nameJa": "LHSCHT",
-      "name": "LHSCHT",
-      "nameReviewed": false,
+      "nameJa": "ヘッドチャートテール",
+      "name": "LHSCHT (Head Chart Tail)",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
       "isNew": false,
@@ -89,9 +89,9 @@
     },
     {
       "code": "268",
-      "nameJa": "PSZL",
-      "name": "PSZL",
-      "nameReviewed": false,
+      "nameJa": "ピンクシルバーゼブラグロー",
+      "name": "PSZL (Pink Silver Zebra Glow)",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
       "isNew": false,
@@ -105,9 +105,9 @@
     },
     {
       "code": "307",
-      "nameJa": "DNSE",
-      "name": "DNSE",
-      "nameReviewed": false,
+      "nameJa": "DNAイワシ",
+      "name": "DNSE (DNA Iwashi)",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
       "isNew": false,
@@ -121,9 +121,9 @@
     },
     {
       "code": "308",
-      "nameJa": "MNYW",
-      "name": "MNYW",
-      "nameReviewed": false,
+      "nameJa": "メロンイエロー",
+      "name": "MNYW (Melon Yellow)",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
       "isNew": false,
@@ -137,9 +137,9 @@
     },
     {
       "code": "309",
-      "nameJa": "NSPCL",
-      "name": "NSPCL",
-      "nameReviewed": false,
+      "nameJa": "ナイトスパンコール",
+      "name": "NSPCL (Night Spangle)",
+      "nameReviewed": true,
       "family": null,
       "familyJa": null,
       "isNew": false,
@@ -191,8 +191,8 @@
     "reader": "xesta",
     "url": "https://xesta.jp/scramble-turbo-lj/",
     "fetchedAt": "2026-11-06",
-    "reviewedAt": "2026-11-06",
-    "note": "Descrição em português e inglês traduzida do texto oficial em japonês da Xesta (22/11/2026)."
+    "reviewedAt": "2026-12-02",
+    "note": "Descrição em português e inglês traduzida do texto oficial em japonês da Xesta (22/11/2026); nameJa, cores oficiais, preços e modalidade vertical conferidos na página oficial em 02/12/2026."
   },
   "discontinued": false,
   "features": [],
@@ -214,5 +214,11 @@
       "image": "/images/jigs/xesta/scramble-turbolj/uso-3.webp",
       "source": "https://xesta.jp/wp/wp-content/uploads/2026/09/LJ_2.jpg"
     }
-  ]
+  ],
+  "modalidade": "vertical",
+  "modalidadeFonte": {
+    "url": "https://xesta.jp/scramble-turbo-lj/",
+    "trecho": "SCRAMBLE turboに”LJ”(ライトジギング)シリーズが新登場！",
+    "idioma": "ja"
+  }
 }

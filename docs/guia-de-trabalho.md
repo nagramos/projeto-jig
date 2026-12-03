@@ -12,6 +12,7 @@ Conteúdo: 1. Regras · 2. Decisões · 3. Fila geral (com a prioridade atual e 
 - Não inventar: tradução fiel ao japonês, afirmações atribuídas ao fabricante; sem fonte, não entra.
 - Sem anotação de "decisão do dono" nas descrições do site.
 - Sem coração (favoritos) nos cards da home.
+- Ecossistema e regras de domínios: ver docs/ECOSSISTEMA.md
 
 ## 2. Decisões já tomadas (não reabrir)
 - **Site próprio não é obrigatório (decisão de 28/11/2026).** Basta a marca ter presença própria verificável: site, loja oficial em marketplace (Shopee, Tokopedia, Lazada, Mercado Livre etc.) ou Instagram. Se não tiver nenhum desses, vale a loja que comercializa os jigs dela. Todas as outras regras continuam: só metal jig e afins, até 60 g para famílias novas, foto oficial (da marca ou da loja), link para a página de onde os dados vieram e logo. Prompts antigos em `docs/prompts-gpt/` que excluem "marcas só em marketplace ou Instagram" estão superados nesse ponto.

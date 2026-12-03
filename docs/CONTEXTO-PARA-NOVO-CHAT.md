@@ -12,6 +12,7 @@ Jigpedia (https://jigpedia.com): enciclopédia dos jigs (iscas metálicas) de to
 - Notícias: curadoria toda segunda de manhã (`docs/Noticias-semanais.md`); só título, fonte, data e link; títulos traduzidos em `data/noticias-traducoes.json` (`node ferramentas/noticias/pendentes-traducao.js` lista o que falta).
 - Texto dos artigos: próprio, com fonte citada; nada inventado; "não verificado" quando faltar dado.
 - Relatórios e decisões: não prometer o que não foi testado; dizer o que foi e o que não foi conferido (por exemplo, "não testei em celular de verdade").
+- Ecossistema e regras de domínios: ver docs/ECOSSISTEMA.md
 
 ## Onde está cada coisa
 - Dados: `data/manufacturers/`, `data/jigs/<marca>/`, notícias em `data/noticias*.json`.

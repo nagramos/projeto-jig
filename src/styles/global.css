@@ -129,7 +129,7 @@ section{padding:60px 0}
 
 /* ---------- página do jig ---------- */
 .jig-top{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding:32px 0 40px;align-items:start}
-.jig-photo{background:#fff;border:1px solid var(--line);border-radius:16px;aspect-ratio:5/3;display:grid;place-items:center;padding:24px;position:sticky;top:16px}
+.jig-photo{background:#fff;border:1px solid var(--line);border-radius:16px;aspect-ratio:1/1;display:grid;place-items:center;padding:24px;position:sticky;top:16px}
 .jig-photo img{max-height:100%;object-fit:contain}
 .jig-photo.vazio{background:#fff var(--jig-vazio) center/40% no-repeat}
 .jig-photo .legenda{position:absolute;left:16px;bottom:12px;font-size:12px;color:var(--muted)}
@@ -1820,8 +1820,8 @@ a.eco-card:hover{border-color:var(--indigo)}
 /* Ficha do Jig v2: tira de cores sob a foto, botão discreto de compra e chips sem foto */
 .jig-top>*{min-width:0;max-width:100%}
 .jig-media{display:flex;flex-direction:column;gap:12px;min-width:0;max-width:100%}
-.jig-photo{max-width:100%;overflow:hidden}
-.jig-photo img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.jig-photo{max-width:100%;overflow:hidden;grid-template:minmax(0,1fr)/minmax(0,1fr)}
+.jig-photo img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;min-height:0}
 @media (min-width:861px){.jig-media{position:sticky;top:84px}.jig-media .jig-photo{position:relative;top:0}}
 .cor-tira-wrap{min-width:0;max-width:100%}
 .cor-tira-rot{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}

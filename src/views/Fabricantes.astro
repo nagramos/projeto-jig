@@ -8,8 +8,13 @@ const t = tr(lang);
 const textosJs = { um: t('{n} marca', { n: '#' }), varios: t('{n} marcas', { n: '#' }) };
 const grupos = Object.entries(Object.groupBy(fabricantes, f => f.name[0].toUpperCase()));
 const letras = new Set(grupos.map(([l]) => l));
+const nM = fabricantes.length, nJ = jigs.length.toLocaleString(lang === 'pt' ? 'pt-BR' : 'en-US');
+const tituloSeo = lang === 'ja' ? `メタルジグのメーカー${nM}社：日本と世界のブランド一覧` : lang === 'en' ? `${nM} metal jig brands from Japan and around the world` : `${nM} marcas de metal jig do Japão e do mundo`;
+const descSeo = lang === 'ja' ? `メタルジグのメーカー${nM}社・${nJ}モデルを、所在国・重さ・カラー付きで掲載。情報は各メーカー公式サイトで確認しています。`
+  : lang === 'en' ? `Catalog of ${nM} metal jig brands with country of origin, ${nJ} models, weights and colors checked against official sites.`
+  : `Catálogo de ${nM} marcas de metal jig, com país de origem, ${nJ} modelos, pesos e cores conferidos nos sites oficiais.`;
 ---
-<Base title={t('Marcas')} ativo="fabricantes" lang={lang} alternates={{ pt: '/fabricantes/', en: '/en/fabricantes/', ja: '/ja/fabricantes/' }} description={t('{n} marcas e {j} jigs, em ordem alfabética.', { n: fabricantes.length, j: jigs.length })}>
+<Base title={tituloSeo} ativo="fabricantes" lang={lang} alternates={{ pt: '/fabricantes/', en: '/en/fabricantes/', ja: '/ja/fabricantes/' }} description={descSeo}>
   <div class="page-head" slot="head">
     <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {t('Marcas')}</div>
     <h1>{t('Marcas')}</h1>

@@ -55,20 +55,21 @@ if (tipo === 'peso') {
   const todos = [...new Set(js.flatMap(pesos))].sort((a, b) => a - b);
   const faixa = todos.length ? (todos.length === 1 ? `${todos[0]} g` : `${todos[0]}–${todos.at(-1)} g`) : '';
   const cores = totalCores(js);
+  const nMarcas = n => ja ? `${n}社` : en ? `${n} ${n === 1 ? 'brand' : 'brands'}` : `${n} ${n === 1 ? 'marca' : 'marcas'}`;
   const topM = hub.marcas.slice(0, 3).map(f => `${ja ? (f.nameJa || f.name) : f.name} (${f.jigs.length})`);
   const topTxt = ja ? topM.join('、') : (topM.length > 1 ? `${topM.slice(0, -1).join(', ')} ${en ? 'and' : 'e'} ${topM.at(-1)}` : topM.join(''));
   h1 = ja ? `${nome}のメタルジグメーカー一覧` : en ? `Jig brands: ${nome}` : `Marcas de jig: ${nome}`;
-  titulo = ja ? `${nome}のメタルジグメーカー（${hub.marcas.length}社・${js.length}モデル）` : en ? `Jig brands: ${nome} (${hub.marcas.length} brands, ${js.length} jigs)` : `Marcas de jig: ${nome} (${hub.marcas.length} marcas, ${js.length} jigs)`;
+  titulo = ja ? `${nome}のメタルジグメーカー（${hub.marcas.length}社・${js.length}モデル）` : en ? `Jig brands: ${nome} (${nMarcas(hub.marcas.length)}, ${js.length} jigs)` : `Marcas de jig: ${nome} (${nMarcas(hub.marcas.length)}, ${js.length} jigs)`;
   descricao = cortar(ja
     ? `${nome}のメタルジグメーカー${hub.marcas.length}社・${js.length}モデル${faixa ? `（${faixa}）` : ''}、全${cores}カラーを写真・サイズ付きで掲載。${topTxt ? `代表メーカー：${topTxt}。` : ''}Jigpedia。`
     : en
-      ? `${nome}: ${hub.marcas.length} jig brands and ${js.length} jigs${faixa ? ` from ${faixa}` : ''}, ${cores} colors, with photos and sizes.${topTxt ? ` Brands: ${topTxt}.` : ''} On Jigpedia.`
-      : `${nome}: ${hub.marcas.length} marcas de jig e ${js.length} jigs${faixa ? ` de ${faixa}` : ''}, ${cores} cores, com fotos e medidas.${topTxt ? ` Marcas: ${topTxt}.` : ''} Na Jigpedia.`);
+      ? `${nome}: ${nMarcas(hub.marcas.length)} and ${js.length} jigs${faixa ? ` from ${faixa}` : ''}, ${cores} colors, with photos and sizes.${topTxt ? ` Brands: ${topTxt}.` : ''} On Jigpedia.`
+      : `${nome}: ${nMarcas(hub.marcas.length)} de jig e ${js.length} jigs${faixa ? ` de ${faixa}` : ''}, ${cores} cores, com fotos e medidas.${topTxt ? ` Marcas: ${topTxt}.` : ''} Na Jigpedia.`);
   intro = ja
     ? `${nome}に拠点を置く${hub.marcas.length}メーカー・${js.length}モデル${faixa ? `（重さ${faixa}）` : ''}、全${cores}カラーを収録しています。${topTxt ? `掲載数の多いメーカー：${topTxt}。` : ''}※国はブランドの所在国であり、製造国とは異なる場合があります。`
     : en
-      ? `Country: ${nome}. Jigpedia lists ${hub.marcas.length} brands and ${js.length} jigs from this country${faixa ? `, from ${faixa}` : ''}, in ${cores} colors.${topTxt ? ` Brands with the most models: ${topTxt}.` : ''} The country is the brand's origin, which is not always where the jig is made.`
-      : `País: ${nome}. A Jigpedia cataloga ${hub.marcas.length} marcas e ${js.length} jigs desse país${faixa ? `, de ${faixa}` : ''}, em ${cores} cores.${topTxt ? ` Marcas com mais modelos: ${topTxt}.` : ''} O país é a origem da marca, que nem sempre é onde o jig é fabricado.`;
+      ? `Country: ${nome}. Jigpedia lists ${nMarcas(hub.marcas.length)} and ${js.length} jigs from this country${faixa ? `, from ${faixa}` : ''}, in ${cores} colors.${topTxt ? ` Brands with the most models: ${topTxt}.` : ''} The country is the brand's origin, which is not always where the jig is made.`
+      : `País: ${nome}. A Jigpedia cataloga ${nMarcas(hub.marcas.length)} e ${js.length} jigs desse país${faixa ? `, de ${faixa}` : ''}, em ${cores} cores.${topTxt ? ` Marcas com mais modelos: ${topTxt}.` : ''} O país é a origem da marca, que nem sempre é onde o jig é fabricado.`;
   caminho = `/pais/${hub.slug}/`;
   vizinhos = hubsPais.filter(h => h.code !== hub.code).slice(0, 8).map(h => ({ href: rota(lang, `/pais/${h.slug}/`), nome: nomePais(h.code, lang) }));
 }

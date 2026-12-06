@@ -1909,3 +1909,15 @@ a.eco-card:hover{border-color:var(--indigo)}
 .fab-az span{color:var(--muted);opacity:.35}
 
 
+
+/* cabeçalho no celular: com o botão "À venda" (venda-mob) são quatro ícones; sem apertar, o menu (hambúrguer) saía da tela */
+@media (max-width:480px){
+  header.top nav.main{gap:4px}
+  header.top nav.main .logo{font-size:17px;gap:6px}
+  header.top nav.main .logo .marca{width:30px;height:30px}
+  header.top nav.main .ib{width:36px;height:36px}
+  header.top nav.main .ib svg{width:19px;height:19px}
+  header.top nav.main .langs{padding:0 3px;gap:0}
+  header.top nav.main .langs .lang{padding:0 3px;font-size:10.5px}
+}
+@media (max-width:380px){header.top nav.main .logo{font-size:0;gap:0}}

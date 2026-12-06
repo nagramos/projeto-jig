@@ -9,6 +9,12 @@
   "status": "reviewed",
   "sizes": [
     {
+      "weightG": 1.5,
+      "lengthMm": 25,
+      "widthMm": null,
+      "priceJpy": null
+    },
+    {
       "weightG": 3,
       "lengthMm": 32,
       "widthMm": null,
@@ -170,6 +176,7 @@
       "familyJa": null,
       "isNew": false,
       "weightsG": [
+        1.5,
         3,
         5,
         7,
@@ -196,7 +203,10 @@
   ],
   "links": {
     "manufacturer": "https://www.duo-inc.co.jp/product/12",
-    "additional": [],
+    "additional": [
+      "https://item.rakuten.co.jp/fishing-you/4525918096854-a/",
+      "https://store.shopping.yahoo.co.jp/sector3/4525918096915.html"
+    ],
     "whereToBuy": []
   },
   "howToFish": {
@@ -232,5 +242,6 @@
       "image": "/images/jigs/duo/tetra-works-tetrajig/uso-3.webp",
       "source": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2020/10/C1460F3B-C349-4B29-A7B1-DDDB575FE220.jpeg"
     }
-  ]
+  ],
+  "notes": "1,5 g (25 mm, ゼブラグロー, JAN 4525918096915): SKU localizado em varejistas (Fishing You, Setor); a ficha atual da DUO começa em 3 g."
 }

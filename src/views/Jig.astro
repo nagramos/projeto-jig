@@ -88,7 +88,7 @@ const jsonLd = [
       <div class="jig-media">
         <div class:list={['jig-photo', { vazio: !jig.images?.main }]} id="foto">
           <Favorito id={`jig:${jig.id}`} lang={lang} />
-          {jig.images?.main && <img id="foto-img" src={jig.images.main} alt={`${fab.name} ${jig.name}`}>}
+          {jig.images?.main && <img id="foto-img" src={jig.images.main} alt={`${fab.name} ${jig.name}`} width="800" height="800" fetchpriority="high" decoding="async">}
           <span class="legenda" id="foto-legenda">{jig.images?.main ? '' : t('Foto ainda não cadastrada')}</span>
         </div>
         {versoes.map((v, k) => {

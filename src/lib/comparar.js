@@ -6,6 +6,8 @@ const TIPO = {
   'metal-jig': { pt: 'Metal jig', en: 'Metal jig', ja: 'メタルジグ' },
   'jig-hibrido': { pt: 'Jig híbrido', en: 'Hybrid jig', ja: 'ハイブリッドジグ' },
   'tai-rubber': { pt: 'Tai rubber', en: 'Tai rubber', ja: 'タイラバ' },
+  'vib': { pt: 'Vibração (VIB)', en: 'Vibration (VIB)', ja: 'バイブレーション' },
+  'jig-head': { pt: 'Jig head', en: 'Jig head', ja: 'ジグヘッド' },
 };
 
 function faixaMm(j, lang) {

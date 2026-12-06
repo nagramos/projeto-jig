@@ -6,6 +6,7 @@ import { tr, rota, SITE } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang), pt = lang === 'pt', ja = lang === 'ja';
 const titulo = t('Cores de jig');
+const tituloSeo = lang === 'ja' ? 'ジグのカラー一覧：アカキン・イワシ・ケイムラ・グローの意味' : lang === 'en' ? 'Jig colors: what akakin, iwashi, keimura and glow mean' : 'Cores de jig: o que significam akakin, iwashi, keimura e glow';
 const desc = t('O que significam os nomes de cor dos jigs japoneses, como akakin, iwashi, keimura e glow, com fotos de jigs reais de cada cor.');
 const alternates = { pt: urlCores('pt'), en: urlCores('en'), ja: urlCores('ja') };
 const grupos = GRUPOS_COR.map(g => ({ ...g, termos: termosCor.filter(x => x.grupo === g.id && x.fotos.length) })).filter(g => g.termos.length);
@@ -17,7 +18,7 @@ const jsonLd = [
     hasDefinedTerm: termosCor.map(x => ({ '@type': 'DefinedTerm', name: ja ? x.ja : x.nome, alternateName: ja ? x.nome : x.ja, url: SITE + urlTermoCor(x, lang) })) },
 ];
 ---
-<Base title={titulo} description={desc} ativo="aprenda-cores" lang={lang} alternates={alternates} jsonLd={jsonLd}>
+<Base title={tituloSeo} description={desc} ativo="aprenda-cores" lang={lang} alternates={alternates} jsonLd={jsonLd}>
   <div class="page-head" slot="head">
     <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> ›{pt && <Fragment> <a href="/aprenda/">{t('Aprenda')}</a> ›</Fragment>} {titulo}</div>
     <h1>{titulo}</h1>

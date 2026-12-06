@@ -5,9 +5,11 @@ import { tr, rota } from '../lib/i18n.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
 const lista = novidades(12);
+const tituloSeo = lang === 'ja' ? '新着メタルジグ：カタログに追加された最新モデル' : lang === 'en' ? 'Latest metal jigs added to the catalog' : 'Últimos metal jigs adicionados ao catálogo';
+const descSeo = lang === 'ja' ? 'Jigpedia のカタログに新しく追加された最新12モデルを、重さ・カラー・写真付きで新しい順に掲載。' : lang === 'en' ? 'The 12 most recent metal jigs in the Jigpedia catalog, with weights, colors and photos, from newest to oldest.' : 'Os 12 metal jigs mais recentes do catálogo Jigpedia, com pesos, cores e fotos, do mais novo ao mais antigo.';
 const dm = e => { const d = new Date(e.quando); const p = new Intl.DateTimeFormat(lang === 'ja' ? 'ja-JP' : lang === 'en' ? 'en-GB' : 'pt-BR', { timeZone: lang === 'ja' ? 'Asia/Tokyo' : 'America/Sao_Paulo', day: '2-digit', month: 'short' }).formatToParts(d); return { dia: p.find(x => x.type === 'day')?.value, mes: (p.find(x => x.type === 'month')?.value || '').replace('.', '') }; };
 ---
-<Base title={t('Últimos jigs')} description={t('Os 12 jigs mais recentes do catálogo Jigpedia, do mais novo ao mais antigo.')} ativo="" lang={lang} alternates={{ pt: '/ultimos/', en: '/en/ultimos/', ja: '/ja/ultimos/' }}>
+<Base title={tituloSeo} description={descSeo} ativo="" lang={lang} alternates={{ pt: '/ultimos/', en: '/en/ultimos/', ja: '/ja/ultimos/' }}>
   <div class="page-head ult-topo" slot="head">
     <div class="crumbs"><a href={rota(lang, '/')}>{t('Início')}</a> › {t('Últimos jigs')}</div>
     <h1>{t('Últimos jigs')}</h1>

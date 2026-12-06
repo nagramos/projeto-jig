@@ -12,13 +12,15 @@ const titulo = t(ehGlossario ? 'Glossário do metal jig' : 'Guias do metal jig')
 const desc = t(ehGlossario
   ? 'Glossário de metal jig: peso, 号, centro de gravidade, tipos de queda, assist e técnicas, explicados termo a termo.'
   : 'Guias sobre metal jig: como ler as especificações, escolher o tipo de jig e usar cada técnica.');
+const tituloSeo = ehGlossario ? titulo : (lang === 'ja' ? 'メタルジグガイド：スペックの読み方・ジグの種類・使い方' : en ? 'Metal jig guides: specs, jig types and techniques' : 'Guias de metal jig: especificações, tipos de jig e técnicas');
+const descSeo = ehGlossario ? desc : (lang === 'ja' ? 'メタルジグのスペックの読み方、種類の選び方、使い方をまとめたガイド。' : en ? 'How to read metal jig specs, choose the right type and use each technique.' : 'Como ler as especificações de um metal jig, escolher o tipo certo e usar cada técnica.');
 const cats = Object.entries(CATEGORIAS).filter(([id]) => itens.some(a => a.categoria === id));
 const url = urlLista(tipo, lang), urlAprenda = lang === 'pt' ? '/aprenda/' : null // as aulas (/aprenda/) existem só em português: a trilha em inglês pula esse passo;
 const alternates = listaArtigos(tipo, 'en').length ? { pt: urlLista(tipo, 'pt'), en: urlLista(tipo, 'en') } : null;
 const S = 'https://jigpedia.com';
 const ui = { termos: t('termos'), guias: t('guias'), resultado: t('resultado'), resultados: t('resultados') };
 ---
-<Base title={titulo} description={desc} ativo={ehGlossario ? 'aprenda-glossario' : 'aprenda-guias'} lang={lang} alternates={alternates} noindex={en && itens.length === 0}
+<Base title={tituloSeo} description={descSeo} ativo={ehGlossario ? 'aprenda-glossario' : 'aprenda-guias'} lang={lang} alternates={alternates} noindex={en && itens.length === 0}
   jsonLd={[{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     ...[[t('Início'), rota(lang, '/')], ...(urlAprenda ? [[t('Aprenda'), urlAprenda]] : []), [titulo, url]]
       .map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: S + u }))] }]}>

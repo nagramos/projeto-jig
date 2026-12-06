@@ -60,6 +60,15 @@ const tituloPag = tituloJig(jig, fab, lang);
 const descricaoPag = descricaoJig(jig, fab, lang);
 const dataMod = new Date(atualizadoEm(jig) || Date.now()).toISOString().slice(0, 10);
 const todosJan = [...new Set(versoes.flatMap(v => (v.colors || []).flatMap(c => c.jan || [])).filter(Boolean))].slice(0, 30);
+// descrição do vídeo: o que sabemos dele (título, canal) e a que jig se refere; não reaproveita a descrição da ficha
+const descVideo = v => {
+  const nome = `${fab.name} ${jig.name}`;
+  const canal = v.channel ? (lang === 'ja' ? `（${v.channel}）` : ` (${v.channel})`) : '';
+  const titulo = v.title || nome;
+  return lang === 'ja' ? `${titulo}${canal}。${nome}の動画。`
+    : lang === 'en' ? `${titulo}${canal}. Video about the ${nome} metal jig.`
+    : `${titulo}${canal}. Vídeo sobre o metal jig ${nome}.`;
+};
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: t('Início'), item: SITE + rota(lang, '/') },
@@ -70,7 +79,7 @@ const jsonLd = [
     '@context': 'https://schema.org',
     '@type': 'VideoObject',
     name: v.title || `${fab.name} ${jig.name}`,
-    description: descricaoPag,
+    description: descVideo(v),
     thumbnailUrl: [`https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg`],
     uploadDate: dataMod,
     embedUrl: `https://www.youtube-nocookie.com/embed/${v.youtubeId}`,

@@ -5,16 +5,14 @@
 // - demais rotas: servidas diretamente pelos arquivos estáticos gerados pelo Astro em ./dist (via env.ASSETS)
 import { executarBuscaGarimpo } from './lib/garimpo-core.js';
 import { executarBuscaEquipamentos } from './lib/equipamentos-core.js';
+import { JIGS_A_VENDA, EQUIPAMENTOS_A_VENDA } from './lib/recursos.js';
 
 const TTL_CACHE = 600; // segundos
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8', 'X-Robots-Tag': 'noindex' };
 
-const ROTAS_API = {
-  '/api/garimpo': executarBuscaGarimpo,
-  '/api/garimpo/': executarBuscaGarimpo,
-  '/api/equipamentos': executarBuscaEquipamentos,
-  '/api/equipamentos/': executarBuscaEquipamentos,
-};
+const ROTAS_API = {};
+if (JIGS_A_VENDA) { ROTAS_API['/api/garimpo'] = ROTAS_API['/api/garimpo/'] = executarBuscaGarimpo; }
+if (EQUIPAMENTOS_A_VENDA) { ROTAS_API['/api/equipamentos'] = ROTAS_API['/api/equipamentos/'] = executarBuscaEquipamentos; }
 
 export default {
   async fetch(request, env, ctx) {

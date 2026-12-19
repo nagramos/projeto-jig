@@ -6,6 +6,7 @@ import SecaoCab from '../components/SecaoCab.astro';
 import ProvadorCores from '../components/ProvadorCores.astro';
 import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
 import { temHubPeso, urlPeso } from '../lib/hubs.js';
+import { JIGS_A_VENDA } from '../lib/recursos.js';
 import { fabricantes, jigs, jigsVerticais, FAIXAS, faixasDoJig, paises, videosCatalogo } from '../lib/dados.js';
 import { diaBrasilia, embaralha } from '../lib/sorteio.js';
 import { tr, rota, SITE, localeL } from '../lib/i18n.js';
@@ -84,7 +85,7 @@ const descHome = lang === 'pt'
         <div class="hero-sug" id="hero-sug" hidden></div>
       </div>
       <div class="hero-atalhos">
-        <a class="destaque" href={rota(lang, '/jigs-a-venda/')}>{t('Jigs à venda no Japão')} →</a>
+        {JIGS_A_VENDA && <a class="destaque" href={rota(lang, '/jigs-a-venda/')}>{t('Jigs à venda no Japão')} →</a>}
         <button type="button" class="hero-chip-btn" data-abrir-provador>{t('Cores em 3D')}</button>
         <button type="button" class="hero-chip-btn" data-ir-marcas>{t('Todas as marcas')}</button>
       </div>
@@ -180,13 +181,13 @@ const descHome = lang === 'pt'
             </div>
           </div>
 
-          <!-- Aba 4: Modalidade (ordem: 1º Jigs à venda · 2º TG · 3º Pesca vertical) -->
+          <!-- Aba 4: Modalidade -->
           <div class="attr-painel" id="tab-mod" role="tabpanel" aria-labelledby="btn-tab-mod" hidden>
             <div class="mod-grade">
-              <a class="mod-card mod-venda" href={rota(lang, '/jigs-a-venda/')}>
+              {JIGS_A_VENDA && (              <a class="mod-card mod-venda" href={rota(lang, '/jigs-a-venda/')}>
                 <b>{t('Jigs à venda no Japão')}</b>
                 <span>Yahoo! Auctions · Tackle Berry · Yellowfish</span>
-              </a>
+              </a>)}
               <a class="mod-card" href={rota(lang, '/jigs/tungstenio/')}>
                 <b>{t('Tungstênio (TG)')}</b>
                 <span>{t('{n} jigs', { n: jigsTG.length })} · {t('Catálogo')}</span>

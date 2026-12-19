@@ -1,4 +1,7 @@
 ---
 import V from '../../views/JigsAVenda.astro';
+import { JIGS_A_VENDA } from '../../lib/recursos.js';
+// Desligada em src/lib/recursos.js: a URL antiga leva para a home.
+if (!JIGS_A_VENDA) return Astro.redirect('/en/', 301);
 ---
 <V lang="en" />

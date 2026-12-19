@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
+import { JIGS_A_VENDA } from '../lib/recursos.js';
 import { jigs, jigsVerticais, jigsTG, fabricantes, FAIXAS, paises, nomePais, urlJig, fabricante, totalJigsMarca } from '../lib/dados.js';
 import { termosCor } from '../lib/cores.js';
 import { tr, rota, SITE, localeL, HTML_LANG } from '../lib/i18n.js';
@@ -72,6 +73,7 @@ const textosJs = {
   soVertical,
   soTG,
   indiceUrl: rota(lang, '/jigs/indice.json'),
+  vendaOn: JIGS_A_VENDA,
   vendaBase: rota(lang, '/jigs-a-venda/'),
   abrirMarca: t('Abrir página completa'),
   famSub: t('Famílias, história e linha completa'),
@@ -246,7 +248,7 @@ const textosJs = {
       </div>
       <div class="mb-acoes">
         <a class="btn indigo" href="${esc(f.u)}">${esc(T.abrirMarca)} →</a>
-        ${f.p === 'JP' ? `<a class="btn-venda-discreto" href="${esc(T.vendaBase)}?fab=${encodeURIComponent(fabId)}&q=1"><span class="ico-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>${esc(T.aVendaJp)}</a>` : ''}
+        ${T.vendaOn && f.p === 'JP' ? `<a class="btn-venda-discreto" href="${esc(T.vendaBase)}?fab=${encodeURIComponent(fabId)}&q=1"><span class="ico-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>${esc(T.aVendaJp)}</a>` : ''}
       </div>
     `;
     banner.hidden = false;

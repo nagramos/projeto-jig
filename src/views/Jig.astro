@@ -2,6 +2,7 @@
 import Compartilhar from '../components/Compartilhar.astro';
 import { termosDaCor, urlTermoCor } from '../lib/cores.js';
 import Favorito from '../components/Favorito.astro';
+import { JIGS_A_VENDA } from '../lib/recursos.js';
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
@@ -179,7 +180,7 @@ const jsonLd = [
         })}
 
         <div class="acoes">
-          {fab.country === 'JP' && (
+          {JIGS_A_VENDA && fab.country === 'JP' && (
             <a class="btn-venda-discreto" href={`${rota(lang, '/jigs-a-venda/')}?fab=${encodeURIComponent(fab.id)}&modelo=${encodeURIComponent(jig.slug)}&q=1`} title={t('Ver anúncios deste modelo no Japão')}>
               <span class="ico-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
               {t('Ver à venda no Japão')}

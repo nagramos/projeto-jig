@@ -5,6 +5,7 @@ import { jigs, jigsVerticais, jigsTG, fabricantes, urlJig, urlFab, atualizadoEm,
 import { SITE, rota } from '../lib/i18n.js';
 import { glossario, guias, urlArtigo, urlLista, parDoArtigo, listaArtigos } from '../lib/artigos.js';
 import { hubsPeso, hubsPais } from '../lib/hubs.js';
+import { JIGS_A_VENDA } from '../lib/recursos.js';
 import { termosCor, urlCores, urlTermoCor } from '../lib/cores.js';
 
 const dia = ms => new Date(ms || Date.now()).toISOString().slice(0, 10);
@@ -16,7 +17,8 @@ export function GET() {
   comTodos('/'); comTodos('/fabricantes/'); comTodos('/jigs/'); comTodos('/videos/');
   if (jigsVerticais.length) comTodos('/jigs/pesca-vertical/', dia(Math.max(...jigsVerticais.map(atualizadoEm)))); // só entra no mapa quando há jigs marcados
   if (jigsTG.length) comTodos('/jigs/tungstenio/', dia(Math.max(...jigsTG.map(atualizadoEm))));
-  comTodos('/jigs-a-venda/'); comTodos('/projeto/'); comTodos('/contato/'); comTodos('/jogos/jiglab/'); comTodos('/app/bora/');
+  if (JIGS_A_VENDA) comTodos('/jigs-a-venda/');
+  comTodos('/projeto/'); comTodos('/contato/'); comTodos('/jogos/jiglab/'); comTodos('/app/bora/');
   const ultimoJig = dia(Math.max(...jigs.map(atualizadoEm)));
   comTodos('/ultimos/', ultimoJig);
   comTodos('/noticias/', noticias[0]?.data || hoje);

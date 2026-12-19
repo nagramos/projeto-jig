@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
 import Compartilhar from '../components/Compartilhar.astro';
+import { JIGS_A_VENDA } from '../lib/recursos.js';
 import { fabricantes, FAIXAS, series, faixaTotal, totalCores, faixasDoJig, rotuloPais, nomePais, urlFab, urlJig, pesos, textoPesos } from '../lib/dados.js';
 import { tr, rota, SITE, dataL } from '../lib/i18n.js';
 import { tituloFab, descricaoFab } from '../lib/seo.js';
@@ -97,7 +98,7 @@ if (faq.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPag
       </div>
     </div>
     <div class="maker-links">
-      {fab.country === 'JP' && (
+      {JIGS_A_VENDA && fab.country === 'JP' && (
         <a class="mlink mlink-venda" href={`${rota(lang, '/jigs-a-venda/')}?fab=${encodeURIComponent(fab.id)}&q=1`} title={t('Ver {m} à venda no Japão', { m: fab.name })}>
           <i><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></i>
           {t('À venda')}

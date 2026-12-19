@@ -1,4 +1,7 @@
 ---
 import V from '../../views/EquipamentosAVenda.astro';
+import { EQUIPAMENTOS_A_VENDA } from '../../lib/recursos.js';
+// Desligada em src/lib/recursos.js: a URL antiga leva para a home.
+if (!EQUIPAMENTOS_A_VENDA) return Astro.redirect('/', 301);
 ---
 <V lang="pt" />

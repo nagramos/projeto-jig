@@ -1,0 +1,134 @@
+---
+// Página do jogo Ajing Lab dentro do Jigpedia: descrição, telas, recursos e convite.
+// O jogo em si roda em ajinglab.jigpedia.com (projeto, repositório e Worker separados); o botão "Jogar" leva para lá.
+// Os fatos (6 locais, 12 horários, 45 peixes, recursos) vêm da apresentação do próprio jogo; atualize aqui se o jogo mudar.
+import Base from '../layouts/Base.astro';
+import { tr, rota, SITE, HTML_LANG } from '../lib/i18n.js';
+import { AJING_LAB, AJING_LAB_PAGINA, urlLightGame } from '../lib/lightgame.js';
+const { lang = 'pt' } = Astro.props;
+const t = tr(lang);
+const caminho = rota(lang, AJING_LAB_PAGINA);
+const descricao = t('Ajing Lab é um jogo de pesca de ajing para o celular: monte a isca, escolha o píer e pesque aji, saba e mebaru em 6 locais do Brasil e do Japão.');
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'VideoGame', name: 'Ajing Lab', url: SITE + caminho,
+  description: descricao, genre: 'Fishing', gamePlatform: 'Web Browser', applicationCategory: 'Game',
+  inLanguage: HTML_LANG[lang], author: { '@type': 'Person', name: 'MacroJig' }, publisher: { '@type': 'Organization', name: 'Jigpedia', url: SITE },
+}];
+const telas = [
+  ['/images/jogos/ajing-lab-locais.webp', t('Ajing Lab: tela de escolha do local, com seis píeres do Brasil e do Japão'), t('Escolha o píer')],
+  ['/images/jogos/ajing-lab-isca.webp', t('Ajing Lab: apresentação da montagem da isca, com soft baits, jigheads e metal jigs'), t('Monte a isca')],
+  ['/images/jogos/ajing-lab-diario.webp', t('Ajing Lab: apresentação da pontuação e da coleção de peixes, com os peixes raros'), t('Colecione peixes')],
+];
+const recursos = [
+  [t('6 locais e 12 horários'), t('Pesque nos píeres de Búzios e Jurujuba, no Brasil, e de Tomonoura, Amakusa, Mojikō e Kannonzaki, no Japão. O cenário e os peixes mudam com o local e o horário.')],
+  [t('Monte a sua isca'), t('Escolha entre soft bait com jighead, leve e natural, e metal jig, pesado e que afunda rápido. Depois, a cor e o peso. Cores com o selo Glow brilham no escuro.')],
+  [t('Mire e lance'), t('Arremesse sob o cais, perto ou longe: cada peixe tem o seu lugar. Cuidado com cordas e redes, que podem enroscar a sua isca.')],
+  [t('Trabalhe a isca'), t('Hold segura a altura, Reel recolhe, Twitch dá um pulo na isca e Hook fisga na hora da mordida. Combinar Twitch e Reel ativa um bônus.')],
+  [t('45 peixes e um mar vivo'), t('Xerelete e sororoca em Búzios, bonefish e linguado em Jurujuba, madai e suzuki no Japão, com peixes raros em cada local. Lulas, tartarugas, raias e gaivotas passam pelo cenário.')],
+  [t('Diário, conquistas e ranking'), t('Cada captura rende pontos, nota e tamanho. Guarde tudo no Diário, cace os peixes raros e compartilhe o seu card.')],
+];
+---
+<Base
+  title={t('Ajing Lab: jogo de pesca de ajing no celular')}
+  ativo=""
+  lang={lang}
+  alternates={{ pt: '/jogos/ajing-lab/', en: '/en/jogos/ajing-lab/', ja: '/ja/jogos/ajing-lab/' }}
+  description={descricao}
+  jsonLd={jsonLd}
+>
+  <div class="crumbs" slot="head"><a href={rota(lang, '/')}>{t('Início')}</a> › Ajing Lab</div>
+  <main class="al-pagina">
+    <div class="wrap">
+      <section class="al-topo">
+        <div class="al-txt">
+          <p class="al-kicker">{t('Jogo de pesca')}</p>
+          <h1>Ajing Lab</h1>
+          <p class="al-lede">{t('Um laboratório de ajing no seu celular: monte a isca, escolha o píer e descubra o que vive embaixo do cais.')}</p>
+          <ul class="al-nums" aria-label={t('Em números')}>
+            <li><b>6</b> {t('locais')}</li>
+            <li><b>12</b> {t('horários')}</li>
+            <li><b>45</b> {t('peixes')}</li>
+          </ul>
+          <a class="al-jogar" href={AJING_LAB}>{t('Jogar o Ajing Lab')} <span aria-hidden="true">→</span></a>
+          <p class="al-dica">{t('Abre em tela cheia. Jogue com o celular em pé.')}</p>
+        </div>
+        <div class="al-telas" role="list">
+          {telas.map(([src, alt, leg]) => (
+            <figure class="al-tela" role="listitem">
+              <a href={AJING_LAB} tabindex="-1" aria-hidden="true"><img src={src} alt={alt} width="520" height="1125" loading="lazy" decoding="async" /></a>
+              <figcaption>{leg}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
+      <section class="al-recursos" aria-labelledby="al-rec-t">
+        <h2 id="al-rec-t">{t('O que você faz no jogo')}</h2>
+        <ul class="al-grade">
+          {recursos.map(([tit, txt]) => (
+            <li><h3>{tit}</h3><p>{txt}</p></li>
+          ))}
+        </ul>
+        <p class="al-nota">{t('Pontos e notas são parâmetros ilustrativos do jogo. Os dados do seu diário ficam somente no seu aparelho.')}</p>
+      </section>
+
+      <section class="al-convite">
+        <div>
+          <h2>{t('Pronto para pescar?')}</h2>
+          <p>{t('Abra o Ajing Lab, escolha o píer e lance a primeira isca.')}</p>
+        </div>
+        <a class="al-jogar" href={AJING_LAB}>{t('Jogar o Ajing Lab')} <span aria-hidden="true">→</span></a>
+      </section>
+
+      <p class="al-rodape">
+        {t('O Ajing Lab é um projeto do MacroJig, separado do Jigpedia.')}
+        {' '}<a href={urlLightGame(lang)}>{t('Quer conhecer as iscas de verdade? Veja o catálogo Light Game.')}</a>
+      </p>
+    </div>
+  </main>
+</Base>
+
+<style>
+  .al-pagina{padding:var(--e6) 0 var(--e7)}
+  .al-topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:var(--e6);align-items:center}
+  .al-kicker{margin:0 0 var(--e2);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--shu)}
+  .al-txt h1{margin:0 0 var(--e3);font-size:clamp(34px,5vw,52px);line-height:1.05;color:var(--indigo)}
+  .al-lede{margin:0 0 var(--e4);font-size:18px;line-height:1.5;color:var(--ink);max-width:36ch}
+  .al-nums{display:flex;flex-wrap:wrap;gap:var(--e2);margin:0 0 var(--e5);padding:0;list-style:none}
+  .al-nums li{padding:6px 14px;border-radius:999px;background:var(--white);border:1px solid var(--line);font-size:14px;color:var(--muted)}
+  .al-nums b{font-size:16px;color:var(--indigo)}
+  .al-jogar{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:var(--alvo);padding:0 26px;border-radius:999px;background:var(--shu);color:#fff;font-weight:800;font-size:17px;text-decoration:none}
+  .al-jogar:hover{background:#b8381f;color:#fff}
+  .al-jogar:focus-visible{outline:3px solid var(--foco);outline-offset:3px}
+  .al-dica{margin:var(--e3) 0 0;font-size:13px;color:var(--muted)}
+  .al-telas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--e4)}
+  .al-tela{margin:0;min-width:0}
+  .al-tela a{display:block;padding:6px;border-radius:22px;background:linear-gradient(145deg,#1d2438,#0c101c);box-shadow:var(--sombra-cartao)}
+  .al-tela img{display:block;width:100%;height:auto;border-radius:16px;background:#0f1f3d}
+  .al-tela:nth-child(2){transform:translateY(14px)}
+  .al-tela figcaption{margin-top:var(--e3);text-align:center;font-size:13px;font-weight:700;color:var(--indigo)}
+  .al-recursos{margin-top:var(--e7)}
+  .al-recursos h2,.al-convite h2{margin:0 0 var(--e4);font-size:clamp(22px,3vw,28px);color:var(--indigo)}
+  .al-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--e4);margin:0;padding:0;list-style:none}
+  .al-grade li{padding:var(--e5);border-radius:var(--r-lg);background:var(--white);border:1px solid var(--line)}
+  .al-grade h3{margin:0 0 var(--e2);font-size:17px;color:var(--indigo)}
+  .al-grade p{margin:0;font-size:15px;line-height:1.55;color:var(--muted)}
+  .al-nota{margin:var(--e4) 0 0;font-size:13px;color:var(--muted)}
+  .al-convite{display:flex;align-items:center;justify-content:space-between;gap:var(--e5);margin-top:var(--e7);padding:var(--e6);border-radius:var(--r-lg);color:#fff;background:var(--indigo) var(--seigaiha)}
+  .al-convite h2{color:#fff;margin-bottom:var(--e2)}
+  .al-convite p{margin:0;color:rgba(243,238,227,.86)}
+  .al-rodape{margin:var(--e5) 0 0;font-size:14px;color:var(--muted)}
+  .al-rodape a{color:var(--ai);text-decoration:underline;text-underline-offset:3px}
+  @media (max-width:860px){
+    .al-topo{grid-template-columns:minmax(0,1fr);gap:var(--e5)}
+    .al-grade{grid-template-columns:minmax(0,1fr)}
+    .al-convite{flex-direction:column;align-items:flex-start;padding:var(--e5)}
+  }
+  @media (max-width:560px){
+    .al-jogar{width:100%}
+    .al-telas{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:var(--e2)}
+    .al-tela{scroll-snap-align:start}
+    .al-tela:nth-child(2){transform:none}
+  }
+  @media (prefers-reduced-motion:no-preference){.al-jogar{transition:background .15s}}
+</style>

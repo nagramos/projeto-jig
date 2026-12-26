@@ -6,7 +6,7 @@ Projetos independentes, cada um com repositório e Worker próprios, na mesma co
 |---|---|---|---|
 | Jigpedia | nagramos/projeto-jig | projeto-jig | jigpedia.com |
 | Light Game (catálogo de iscas leves para aji e mebaru; no repositório chama-se Ajing) | nagramos/Ajing (público) | ajing | ajing.jigpedia.com (PT na raiz, /en/ e /ja/) |
-| Bora 2.0 (carta tática costeira: maré, vento, ondas, batimetria) | a confirmar | bora-v2 | bora.jigpedia.com |
+| Bora 2.0 (carta tática costeira: maré, vento, ondas, batimetria) | nagramos/bora-v2 (privado) | bora-v2 | bora.jigpedia.com |
 | Ajing Lab (jogo de pesca de ajing, MacroJig) | nagramos/ajing-lab (privado) | ajing-lab | ajinglab.jigpedia.com |
 
 ## Quem é quem

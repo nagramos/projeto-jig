@@ -25,6 +25,14 @@ Jigpedia (https://jigpedia.com): enciclopédia dos jigs (iscas metálicas) de to
 ## Redesenho da home (concluído em 18/11/2026)
 Direção A do estudo do GPT, em 5 etapas: tokens e cabeçalho único de seção; família de cartões, botões e foco; busca em destaque no hero (a ilustração dos jigs sobre o círculo vermelho é preservada; trocar os jigs = trocar as três imagens em `Home.astro`); faixa Aprenda em duas colunas no computador e rodapé; metadados do Jig News em uma linha. Preferências do Nik: seções com mesmo padrão e espaço igual em cima e embaixo; linhas que rolam para o lado com cartões de largura fixa; sem bege nem verde-mar escuro; sem ícone/kanji decorativo nos títulos; → para página do site e ↗ para site de fora.
 
+## Home, menu e projetos irmãos (atualizado em 26/12/2026)
+- **Menu:** Catálogo, Marcas, **Light Game** (selo "Novo", link externo no idioma atual), Aprenda, Sobre (O projeto, **Ajing Lab**, **Bora**, Instagram, Contato). Definido em `src/lib/menu.js`; `MAX_GRUPOS = 5` corta grupos extras em silêncio.
+- **Home:** hero com atalhos (Cores em 3D, Todas as marcas, Light Game, e Jigs à venda quando ligado), "Explore os jigs", faixa "Novo" do Light Game (números e fotos fixos em `src/lib/lightgame.js`), vitrine, e "Do Jigpedia para a água" (card App e Jogo com **Ajing Lab** e **Bora 2.0**, Aprenda, Vídeos). Sem coração nos cards da home.
+- **Rodapé:** linha "Projetos" (Light Game, Ajing Lab, Bora).
+- **Páginas:** `/jogos/ajing-lab/` (jogo, telas, recursos, instalar no celular) e `/app/bora/` (Bora 2.0, novidades, instalar). O Jiglab antigo está desligado (`JIGLAB_ATIVO = false`; `/jogos/jiglab/` redireciona).
+- **Chaves** em `src/lib/recursos.js`: `JIGS_A_VENDA` (ligada em 26/12/2026), `EQUIPAMENTOS_A_VENDA` (desligada), `JIGLAB_ATIVO` (desligada). Selos "Novo": Light Game e Ajing Lab até 28/02/2027 (somem sozinhos); Bora 2.0 é fixo.
+- Cabeçalho do desktop: com o botão "À venda" há regras extras de largura em `global.css` (final do arquivo); conferir 861 a 1440 px em PT, EN e JA ao mexer no menu.
+
 ## Em aberto
 - Escolher os próximos países para o GPT (sugestão: Coreia do Sul, Taiwan, Brasil, Argentina; BR-01 e AM-01 prontos).
 - Itens de `docs/Pendencias-importacao.md`; tradução EN do site e dos artigos, depois ES; três branches só de documentos sem PR (`lista-marcas-gpt`, `pacote-gpt-chile`, `pacote-pendentes-gpt`).

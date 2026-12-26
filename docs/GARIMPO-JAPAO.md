@@ -2,6 +2,8 @@
 
 Este documento explica **como usar a ferramenta Garimpo Japão** da Jigpedia e reúne as **referências técnicas para o Claude** integrá-la na Home aberta e no restante do site.
 
+> **Situação em 26/12/2026:** a ferramenta virou a página pública `/jigs-a-venda/` (PT, EN, JA), controlada por `JIGS_A_VENDA` em `src/lib/recursos.js` (desligada pelo PR 392 e religada em 26/12/2026 pelo PR 394). A busca ao vivo é `/api/garimpo`. Onde este documento diz `/app/garimpo/`, leia `/jigs-a-venda/`; `/app/equipamentos/` segue desligada (`EQUIPAMENTOS_A_VENDA`).
+
 ---
 
 ## 1. O que é a ferramenta

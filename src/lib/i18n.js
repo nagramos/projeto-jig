@@ -289,6 +289,18 @@ const EN = {
   'Abra o Ajing Lab, escolha o píer e lance a primeira isca.': 'Open Ajing Lab, pick a pier and cast your first lure.',
   'O Ajing Lab é um projeto do MacroJig, separado do Jigpedia.': 'Ajing Lab is a MacroJig project, separate from Jigpedia.',
   'Quer conhecer as iscas de verdade? Veja o catálogo Light Game.': 'Want to meet the real lures? See the Light Game catalog.',
+  'iPhone e iPad (Safari)': 'iPhone and iPad (Safari)',
+  'Abra o Ajing Lab no Safari.': 'Open Ajing Lab in Safari.',
+  'Toque em Compartilhar, o quadrado com a seta para cima.': 'Tap Share, the square with the arrow pointing up.',
+  'Escolha Adicionar à Tela de Início e toque em Adicionar.': 'Choose Add to Home Screen and tap Add.',
+  'Android (Chrome)': 'Android (Chrome)',
+  'Abra o Ajing Lab no Chrome.': 'Open Ajing Lab in Chrome.',
+  'Toque nos três pontinhos, no canto de cima.': 'Tap the three dots in the top corner.',
+  'Escolha Instalar app ou Adicionar à tela inicial e confirme.': 'Choose Install app or Add to Home screen and confirm.',
+  'Instale no celular': 'Install it on your phone',
+  'Coloque o Ajing Lab na tela inicial e abra como um app, em tela cheia e sem a barra do navegador. Não precisa de loja de aplicativos.': 'Put Ajing Lab on your home screen and open it like an app, full screen and without the browser bar. No app store needed.',
+  'O jogo precisa de internet para abrir. Se o ícone não aparecer na primeira vez, abra o Ajing Lab de novo pelo navegador e repita os passos.': 'The game needs internet to open. If the icon does not show up the first time, open Ajing Lab again in the browser and repeat the steps.',
+  'Como instalar no celular': 'How to install on your phone',
 };
 
 const JA = {
@@ -570,6 +582,18 @@ const JA = {
   'Abra o Ajing Lab, escolha o píer e lance a primeira isca.': 'Ajing Labを開き、桟橋を選んで最初の一投を。',
   'O Ajing Lab é um projeto do MacroJig, separado do Jigpedia.': 'Ajing LabはMacroJigのプロジェクトで、Jigpediaとは別です。',
   'Quer conhecer as iscas de verdade? Veja o catálogo Light Game.': '本物のルアーを知りたい方は、ライトゲームのカタログへ。',
+  'iPhone e iPad (Safari)': 'iPhone・iPad（Safari）',
+  'Abra o Ajing Lab no Safari.': 'SafariでAjing Labを開きます。',
+  'Toque em Compartilhar, o quadrado com a seta para cima.': '上向きの矢印が付いた四角い「共有」ボタンをタップします。',
+  'Escolha Adicionar à Tela de Início e toque em Adicionar.': '「ホーム画面に追加」を選び、「追加」をタップします。',
+  'Android (Chrome)': 'Android（Chrome）',
+  'Abra o Ajing Lab no Chrome.': 'ChromeでAjing Labを開きます。',
+  'Toque nos três pontinhos, no canto de cima.': '右上の3つの点をタップします。',
+  'Escolha Instalar app ou Adicionar à tela inicial e confirme.': '「アプリをインストール」または「ホーム画面に追加」を選んで確定します。',
+  'Instale no celular': 'スマホにインストール',
+  'Coloque o Ajing Lab na tela inicial e abra como um app, em tela cheia e sem a barra do navegador. Não precisa de loja de aplicativos.': 'Ajing Labをホーム画面に追加すると、ブラウザのバーなしで全画面のアプリのように開けます。アプリストアは不要です。',
+  'O jogo precisa de internet para abrir. Se o ícone não aparecer na primeira vez, abra o Ajing Lab de novo pelo navegador e repita os passos.': 'ゲームを開くにはインターネット接続が必要です。アイコンが表示されない場合は、ブラウザでAjing Labをもう一度開いて手順を繰り返してください。',
+  'Como instalar no celular': 'スマホへのインストール方法',
 };
 
 const avisados = new Set();

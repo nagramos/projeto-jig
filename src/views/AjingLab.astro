@@ -19,6 +19,10 @@ const telas = [
   ['/images/jogos/ajing-lab-isca.webp', t('Ajing Lab: apresentação da montagem da isca, com soft baits, jigheads e metal jigs'), t('Monte a isca')],
   ['/images/jogos/ajing-lab-diario.webp', t('Ajing Lab: apresentação da pontuação e da coleção de peixes, com os peixes raros'), t('Colecione peixes')],
 ];
+const instalar = [
+  [t('iPhone e iPad (Safari)'), [t('Abra o Ajing Lab no Safari.'), t('Toque em Compartilhar, o quadrado com a seta para cima.'), t('Escolha Adicionar à Tela de Início e toque em Adicionar.')]],
+  [t('Android (Chrome)'), [t('Abra o Ajing Lab no Chrome.'), t('Toque nos três pontinhos, no canto de cima.'), t('Escolha Instalar app ou Adicionar à tela inicial e confirme.')]],
+];
 const recursos = [
   [t('6 locais e 12 horários'), t('Pesque nos píeres de Búzios e Jurujuba, no Brasil, e de Tomonoura, Amakusa, Mojikō e Kannonzaki, no Japão. O cenário e os peixes mudam com o local e o horário.')],
   [t('Monte a sua isca'), t('Escolha entre soft bait com jighead, leve e natural, e metal jig, pesado e que afunda rápido. Depois, a cor e o peso. Cores com o selo Glow brilham no escuro.')],
@@ -50,7 +54,7 @@ const recursos = [
             <li><b>45</b> {t('peixes')}</li>
           </ul>
           <a class="al-jogar" href={AJING_LAB}>{t('Jogar o Ajing Lab')} <span aria-hidden="true">→</span></a>
-          <p class="al-dica">{t('Abre em tela cheia. Jogue com o celular em pé.')}</p>
+          <p class="al-dica">{t('Abre em tela cheia. Jogue com o celular em pé.')} <a href="#instalar">{t('Como instalar no celular')}</a></p>
         </div>
         <div class="al-telas" role="list">
           {telas.map(([src, alt, leg]) => (
@@ -70,6 +74,20 @@ const recursos = [
           ))}
         </ul>
         <p class="al-nota">{t('Pontos e notas são parâmetros ilustrativos do jogo. Os dados do seu diário ficam somente no seu aparelho.')}</p>
+      </section>
+
+      <section class="al-instalar" id="instalar" aria-labelledby="al-inst-t">
+        <h2 id="al-inst-t">{t('Instale no celular')}</h2>
+        <p class="al-inst-lede">{t('Coloque o Ajing Lab na tela inicial e abra como um app, em tela cheia e sem a barra do navegador. Não precisa de loja de aplicativos.')}</p>
+        <div class="al-inst-grade">
+          {instalar.map(([tit, passos]) => (
+            <div class="al-inst-card">
+              <h3>{tit}</h3>
+              <ol>{passos.map(p => <li>{p}</li>)}</ol>
+            </div>
+          ))}
+        </div>
+        <p class="al-nota">{t('O jogo precisa de internet para abrir. Se o ícone não aparecer na primeira vez, abra o Ajing Lab de novo pelo navegador e repita os passos.')}</p>
       </section>
 
       <section class="al-convite">
@@ -114,6 +132,15 @@ const recursos = [
   .al-grade h3{margin:0 0 var(--e2);font-size:17px;color:var(--indigo)}
   .al-grade p{margin:0;font-size:15px;line-height:1.55;color:var(--muted)}
   .al-nota{margin:var(--e4) 0 0;font-size:13px;color:var(--muted)}
+  .al-instalar{margin-top:var(--e7)}
+  .al-instalar h2{margin:0 0 var(--e2);font-size:clamp(22px,3vw,28px);color:var(--indigo)}
+  .al-inst-lede{margin:0 0 var(--e4);font-size:16px;line-height:1.5;color:var(--ink);max-width:62ch}
+  .al-inst-grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--e4)}
+  .al-inst-card{padding:var(--e5);border-radius:var(--r-lg);background:var(--white);border:1px solid var(--line)}
+  .al-inst-card h3{margin:0 0 var(--e3);font-size:17px;color:var(--indigo)}
+  .al-inst-card ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:var(--e2)}
+  .al-inst-card li{font-size:15px;line-height:1.5;color:var(--ink)}
+  .al-dica a{color:var(--ai);text-decoration:underline;text-underline-offset:3px}
   .al-convite{display:flex;align-items:center;justify-content:space-between;gap:var(--e5);margin-top:var(--e7);padding:var(--e6);border-radius:var(--r-lg);color:#fff;background:var(--indigo) var(--seigaiha)}
   .al-convite h2{color:#fff;margin-bottom:var(--e2)}
   .al-convite p{margin:0;color:rgba(243,238,227,.86)}
@@ -121,7 +148,7 @@ const recursos = [
   .al-rodape a{color:var(--ai);text-decoration:underline;text-underline-offset:3px}
   @media (max-width:860px){
     .al-topo{grid-template-columns:minmax(0,1fr);gap:var(--e5)}
-    .al-grade{grid-template-columns:minmax(0,1fr)}
+    .al-grade,.al-inst-grade{grid-template-columns:minmax(0,1fr)}
     .al-convite{flex-direction:column;align-items:flex-start;padding:var(--e5)}
   }
   @media (max-width:560px){

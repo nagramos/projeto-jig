@@ -10,6 +10,7 @@ import { JIGS_A_VENDA } from '../lib/recursos.js';
 import { fabricantes, jigs, jigsVerticais, FAIXAS, faixasDoJig, paises, videosCatalogo } from '../lib/dados.js';
 import { diaBrasilia, embaralha } from '../lib/sorteio.js';
 import { tr, rota, SITE, localeL } from '../lib/i18n.js';
+import { LIGHT_GAME, AJING_LAB, urlLightGame, lightGameNovo, miniLightGame } from '../lib/lightgame.js';
 
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
@@ -88,6 +89,7 @@ const descHome = lang === 'pt'
         {JIGS_A_VENDA && <a class="destaque" href={rota(lang, '/jigs-a-venda/')}>{t('Jigs à venda no Japão')} →</a>}
         <button type="button" class="hero-chip-btn" data-abrir-provador>{t('Cores em 3D')}</button>
         <button type="button" class="hero-chip-btn" data-ir-marcas>{t('Todas as marcas')}</button>
+        <a href={urlLightGame(lang)}>{t('Light Game')}{lightGameNovo() && <small class="novo">{t('Novo')}</small>}</a>
       </div>
       <div class="stats">
         <div><b>{fabricantes.length}</b><span>{t('marcas')}</span></div>
@@ -207,6 +209,24 @@ const descHome = lang === 'pt'
       <ProvadorCores lang={lang} />
     </div>
 
+    <!-- 2b. Faixa "Novo": Light Game (projeto separado, ajing.jigpedia.com). Números e fotos em src/lib/lightgame.js -->
+    <section class="home-novo" aria-labelledby="novo-titulo">
+      <div class="wrap">
+        <a class="novo-faixa" href={urlLightGame(lang)}>
+          <span class="novo-txt">
+            <span class="eco-rot">{lightGameNovo() ? t('Novo') : t('Mais do Jigpedia')} · {t('Light Game')}</span>
+            <b id="novo-titulo">{t('Iscas japonesas para aji e mebaru')}</b>
+            <span class="novo-p">{t('Worms, jigheads, plugs e metais de {m} marcas do Japão. Cada ficha traz o termo de busca em japonês pronto para copiar e procurar nas lojas.', { m: LIGHT_GAME.marcas })}</span>
+            <span class="novo-num">{t('{n} iscas', { n: LIGHT_GAME.iscas })} · {t('{m} marcas', { m: LIGHT_GAME.marcas })}</span>
+            <span class="btn novo-btn">{t('Ver as iscas')} →</span>
+          </span>
+          <span class="novo-fotos" aria-hidden="true">
+            {LIGHT_GAME.fotos.map(([c, alt]) => <img src={miniLightGame(c)} alt="" width="210" height="158" loading="lazy" decoding="async">)}
+          </span>
+        </a>
+      </div>
+    </section>
+
     <!-- 3. Vitrine Real de 5 Jigs (1 linha: sugestão do dia + 3 botões funcionais) -->
     <section class="home-sec home-vitrine" aria-labelledby="vitrine-titulo">
       <div class="wrap">
@@ -252,9 +272,9 @@ const descHome = lang === 'pt'
           <div class="eco-card eco-apps">
             <span class="eco-rot">{t('App e Jogo')}</span>
             <b>{t('Jogue e pesque')}</b>
-            <p>{t('Escolha o jig certo para cada peixe, cenário e condição do mar.')}</p>
+            <p>{t('Monte a isca, escolha o ponto e pesque aji, saba e mebaru no celular.')}</p>
             <div class="eco-btns">
-              <a class="btn" href={rota(lang, '/jogos/jiglab/')}>Jiglab →</a>
+              <a class="btn" href={AJING_LAB}>Ajing Lab →</a>
               <a class="btn ghost" href={rota(lang, '/app/bora/')}>Bora →</a>
             </div>
           </div>

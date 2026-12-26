@@ -1,0 +1,19 @@
+// Light Game (ajing.jigpedia.com) e Ajing Lab (ajinglab.jigpedia.com): projetos separados, com Worker e repositório próprios (ver docs/ECOSSISTEMA.md).
+// Os números e as fotos da faixa "Novo" da home são fixos: atualize quando o catálogo do Light Game crescer.
+export const LIGHT_GAME = {
+  base: 'https://ajing.jigpedia.com',
+  iscas: 488,
+  marcas: 37,
+  novoAte: '2027-02-28', // o selo "Novo" some sozinho depois desta data (no próximo build)
+  fotos: [
+    ['xesta/abare-iwashi', 'Xesta Abare Iwashi'],
+    ['magbite-plug/baron-dor', 'Magbite Baron D’or'],
+    ['issei-umitaro/568', 'Issei Umitaro jighead'],
+    ['metal2/jackson-gallop-baby', 'Jackson Gallop Baby'],
+  ],
+
+};
+export const AJING_LAB = 'https://ajinglab.jigpedia.com/';
+export const urlLightGame = lang => LIGHT_GAME.base + (lang === 'pt' ? '/' : `/${lang}/`);
+export const lightGameNovo = () => new Date() < new Date(LIGHT_GAME.novoAte);
+export const miniLightGame = chave => `${LIGHT_GAME.base}/mini/${chave}.webp`;

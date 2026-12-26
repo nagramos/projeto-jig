@@ -7,7 +7,9 @@
 // Um grupo pode ser link direto: { id, nome, href } (sem "itens"); o id do grupo é o valor de <Base ativo="...">.
 import { jigsVerticais, jigsTG } from './dados.js';
 import { glossarioEn, guiasEn } from './artigos.js';
-export const MAX_GRUPOS = 4;
+import { LIGHT_GAME, AJING_LAB } from './lightgame.js';
+export const MAX_GRUPOS = 5; // 5 grupos no topo; o .slice no fim corta o que passar disso
+// ext: endereço de outro projeto do ecossistema (a página do projeto vem no idioma atual quando extIdioma); novoAte: mostra o selo "Novo" até a data.
 export const MENU = [
   { id: 'catalogo', nome: 'Catálogo', itens: [
     { id: 'jigs', nome: 'Jigs', href: '/jigs/' },
@@ -19,6 +21,7 @@ export const MENU = [
     { id: 'comparar', nome: 'Comparar', href: '/comparar/' },
   ] },
   { id: 'fabricantes', nome: 'Marcas', href: '/fabricantes/' },
+  { id: 'lightgame', nome: 'Light Game', href: '/', ext: LIGHT_GAME.base, extIdioma: true, novoAte: LIGHT_GAME.novoAte },
   { id: 'aprenda', nome: 'Aprenda', itens: [ // aulas só em português; glossário e guias ganham /en/ quando há ao menos uma tradução; em /ja/ só vídeos e notícias
     { id: 'aprenda', nome: 'Aulas em vídeo', href: '/aprenda/', soPt: true, semJa: true },
     { id: 'aprenda-glossario', nome: 'Glossário', href: '/aprenda/glossario/', soPt: !glossarioEn.length, semJa: true },
@@ -29,7 +32,7 @@ export const MENU = [
   ] },
   { id: 'sobre', nome: 'Sobre', itens: [
     { id: 'projeto', nome: 'O projeto', href: '/projeto/' },
-    { id: 'jiglab', nome: 'Jiglab', href: '/jogos/jiglab/' },
+    { id: 'ajinglab', nome: 'Ajing Lab', href: '/', ext: AJING_LAB.replace(/\/$/, '') },
     { id: 'bora', nome: 'Bora', href: '/app/bora/' },
     { id: 'instagram', nome: 'Instagram', href: 'https://www.instagram.com/macrojig/', externo: true },
     { id: 'contato', nome: 'Contato', href: '/contato/' },

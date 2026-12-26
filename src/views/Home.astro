@@ -214,14 +214,13 @@ const descHome = lang === 'pt'
       <div class="wrap">
         <a class="novo-faixa" href={urlLightGame(lang)}>
           <span class="novo-txt">
-            <span class="eco-rot">{lightGameNovo() ? t('Novo') : t('Mais do Jigpedia')} · {t('Light Game')}</span>
-            <b id="novo-titulo">{t('Iscas japonesas para aji e mebaru')}</b>
-            <span class="novo-p">{t('Worms, jigheads, plugs e metais de {m} marcas do Japão. Cada ficha traz o termo de busca em japonês pronto para copiar e procurar nas lojas.', { m: LIGHT_GAME.marcas })}</span>
-            <span class="novo-num">{t('{n} iscas', { n: LIGHT_GAME.iscas })} · {t('{m} marcas', { m: LIGHT_GAME.marcas })}</span>
-            <span class="btn novo-btn">{t('Ver as iscas')} →</span>
+            <span class="novo-sel"><span class="novo-marca">{t('Light Game')}</span>{lightGameNovo() && <small class="novo">{t('Novo')}</small>}</span>
+            <b id="novo-titulo">{t('Iscas para ajing')}</b>
+            <span class="novo-p">{t('{n} iscas de {m} marcas, com o termo de busca em japonês pronto para copiar.', { n: LIGHT_GAME.iscas, m: LIGHT_GAME.marcas })}</span>
+            <span class="novo-ver">{t('Ver as iscas')} →</span>
           </span>
           <span class="novo-fotos" aria-hidden="true">
-            {LIGHT_GAME.fotos.map(([c, alt]) => <img src={miniLightGame(c)} alt="" width="210" height="158" loading="lazy" decoding="async">)}
+            {LIGHT_GAME.fotos.map(([c]) => <img src={miniLightGame(c)} alt="" width="210" height="158" loading="lazy" decoding="async">)}
           </span>
         </a>
       </div>

@@ -5,10 +5,11 @@ export const LIGHT_GAME = {
   iscas: 488,
   marcas: 37,
   novoAte: '2027-02-28', // o selo "Novo" some sozinho depois desta data (no próximo build)
+  // ordem fixa: worm, jighead, vibe, microjig; só fotos de fundo branco, um item por foto, sem texto
   fotos: [
     ['xesta/abare-iwashi', 'Xesta Abare Iwashi'],
-    ['magbite-plug/baron-dor', 'Magbite Baron D’or'],
-    ['issei-umitaro/568', 'Issei Umitaro jighead'],
+    ['major-craft/ad-head', 'Major Craft AD Head'],
+    ['bassday/range-vib-45es-azing', 'Bassday Range Vib 45ES Ajing'],
     ['metal2/jackson-gallop-baby', 'Jackson Gallop Baby'],
   ],
 

@@ -301,6 +301,16 @@ const EN = {
   'Coloque o Ajing Lab na tela inicial e abra como um app, em tela cheia e sem a barra do navegador. Não precisa de loja de aplicativos.': 'Put Ajing Lab on your home screen and open it like an app, full screen and without the browser bar. No app store needed.',
   'O jogo precisa de internet para abrir. Se o ícone não aparecer na primeira vez, abra o Ajing Lab de novo pelo navegador e repita os passos.': 'The game needs internet to open. If the icon does not show up the first time, open Ajing Lab again in the browser and repeat the steps.',
   'Como instalar no celular': 'How to install on your phone',
+  'Tela do Bora 2.0 no celular: mapa do ponto de pesca com curvas de profundidade, relevo, setas de vento, maré, ondas e a régua de horário embaixo': 'Bora 2.0 on a phone: fishing-spot map with depth contours, terrain, wind arrows, tide, waves and the time slider at the bottom',
+  'Novidades do Bora 2.0': "What's new in Bora 2.0",
+  'Carta com batimetria': 'Chart with bathymetry',
+  'Curvas de profundidade no mapa e o fundo no seu ponto, para ler a costa antes de lançar.': 'Depth contours on the map and the bottom depth at your spot, to read the coast before you cast.',
+  'Vento com relevo': 'Wind with terrain',
+  'O vento considera o relevo da costa, e as setas no mapa mostram de onde ele sopra.': 'The wind accounts for the coastal terrain, and the arrows on the map show where it blows from.',
+  'Maré harmônica': 'Harmonic tide',
+  'Altura da maré agora e quando ela vira, calculada por tábua harmônica.': 'Tide height now and when it turns, calculated from a harmonic tide table.',
+  'Ondas e sombra solar': 'Waves and sun shadow',
+  'Altura e período das ondas e a posição do sol, para saber onde cai a sombra.': "Wave height and period and the sun's position, to know where the shadow falls.",
 };
 
 const JA = {
@@ -594,6 +604,16 @@ const JA = {
   'Coloque o Ajing Lab na tela inicial e abra como um app, em tela cheia e sem a barra do navegador. Não precisa de loja de aplicativos.': 'Ajing Labをホーム画面に追加すると、ブラウザのバーなしで全画面のアプリのように開けます。アプリストアは不要です。',
   'O jogo precisa de internet para abrir. Se o ícone não aparecer na primeira vez, abra o Ajing Lab de novo pelo navegador e repita os passos.': 'ゲームを開くにはインターネット接続が必要です。アイコンが表示されない場合は、ブラウザでAjing Labをもう一度開いて手順を繰り返してください。',
   'Como instalar no celular': 'スマホへのインストール方法',
+  'Tela do Bora 2.0 no celular: mapa do ponto de pesca com curvas de profundidade, relevo, setas de vento, maré, ondas e a régua de horário embaixo': 'スマホでのBora 2.0：等深線、地形、風の矢印、潮、波、下部の時刻スライダーを表示した釣りポイントの地図',
+  'Novidades do Bora 2.0': 'Bora 2.0の新機能',
+  'Carta com batimetria': '水深（バシメトリー）付きの海図',
+  'Curvas de profundidade no mapa e o fundo no seu ponto, para ler a costa antes de lançar.': '地図上の等深線と、ポイントの水深を表示。キャストの前に海岸の地形を読めます。',
+  'Vento com relevo': '地形を考慮した風',
+  'O vento considera o relevo da costa, e as setas no mapa mostram de onde ele sopra.': '海岸の地形を考慮した風を表示し、地図上の矢印で風向きが分かります。',
+  'Maré harmônica': '調和解析による潮汐',
+  'Altura da maré agora e quando ela vira, calculada por tábua harmônica.': '現在の潮位と潮の変わり目を、調和解析の潮汐表から計算して表示します。',
+  'Ondas e sombra solar': '波と太陽の影',
+  'Altura e período das ondas e a posição do sol, para saber onde cai a sombra.': '波の高さと周期、太陽の位置から、影が落ちる場所が分かります。',
 };
 
 const avisados = new Set();

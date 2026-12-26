@@ -4,7 +4,7 @@
 // Os fatos (6 locais, 12 horários, 45 peixes, recursos) vêm da apresentação do próprio jogo; atualize aqui se o jogo mudar.
 import Base from '../layouts/Base.astro';
 import { tr, rota, SITE, HTML_LANG } from '../lib/i18n.js';
-import { AJING_LAB, AJING_LAB_PAGINA, urlLightGame } from '../lib/lightgame.js';
+import { AJING_LAB, AJING_LAB_PAGINA, ajingLabNovo, urlLightGame } from '../lib/lightgame.js';
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
 const caminho = rota(lang, AJING_LAB_PAGINA);
@@ -45,7 +45,7 @@ const recursos = [
     <div class="wrap">
       <section class="al-topo">
         <div class="al-txt">
-          <p class="al-kicker">{t('Jogo de pesca')}</p>
+          <p class="al-kicker">{t('Jogo de pesca')}{ajingLabNovo() && <small class="novo">{t('Novo')}</small>}</p>
           <h1>Ajing Lab</h1>
           <p class="al-lede">{t('Um laboratório de ajing no seu celular: monte a isca, escolha o píer e descubra o que vive embaixo do cais.')}</p>
           <ul class="al-nums" aria-label={t('Em números')}>

@@ -1958,3 +1958,4 @@ header.top .g-btn .novo{display:none} /* no menu do desktop o selo não cabe; el
 @media (min-width:861px) and (max-width:1240px){nav.main:has(>.cta-venda) .g-btn{padding-inline:7px;font-size:14px}nav.main>.cta-venda{padding:0 10px}nav.main>.cta-venda+.search{min-width:110px}}
 @media (min-width:861px) and (max-width:1000px){nav.main>.cta-venda+.search{min-width:70px}nav.main:has(>.cta-venda) .g-btn{padding-inline:5px;font-size:13.5px}}
 @media (min-width:861px) and (max-width:940px){nav.main>.cta-venda+.search{display:none}}
+.eco-btns .btn:not(.ghost) .novo{background:#fff;color:var(--shu)}

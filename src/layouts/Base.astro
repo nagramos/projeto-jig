@@ -3,7 +3,7 @@ import '../styles/global.css';
 import { MENU } from '../lib/menu.js';
 import { JIGS_A_VENDA } from '../lib/recursos.js';
 import { SITE, LANGS, HTML_LANG, rota, tr } from '../lib/i18n.js';
-import { urlLightGame, AJING_LAB_PAGINA } from '../lib/lightgame.js';
+import { urlLightGame, AJING_LAB_PAGINA, ajingLabNovo } from '../lib/lightgame.js';
 const {
   title, description, ativo = '', lang = 'pt', alternates = null, imagem = null, jsonLd = [], noindex = false, tipo = 'website',
   // cabeçalho e rodapé reduzidos (páginas como a do Jiglab, que têm sua própria área de conteúdo abaixo): sem menu/busca, só logo e idioma; rodapé sem as linhas de atualização/direitos.
@@ -75,7 +75,7 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
               {g.href ? <a class="g-btn" href={hrefItem(g)} aria-current={g.id === ativo ? 'page' : undefined}>{t(g.nome)}{ehNovo(g) && <small class="novo">{t('Novo')}</small>}</a> : <button type="button" class="g-btn" aria-haspopup="true">{t(g.nome)}</button>}
               {!g.href && <div class="sub">
                 {itensVisiveis(g.itens).map(i => i.href
-                  ? <a href={hrefItem(i)} target={i.externo ? '_blank' : undefined} rel={i.externo ? 'noopener' : undefined} aria-current={i.id === ativo ? 'page' : undefined}>{nomeItem(i)}</a>
+                  ? <a href={hrefItem(i)} target={i.externo ? '_blank' : undefined} rel={i.externo ? 'noopener' : undefined} aria-current={i.id === ativo ? 'page' : undefined}>{nomeItem(i)}{ehNovo(i) && <small class="novo">{t('Novo')}</small>}</a>
                   : <span class="em-breve">{t(i.nome)} <small>{t('em breve')}</small></span>)}
               </div>}
             </li>
@@ -123,7 +123,7 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
           <button type="button" class="sf-btn" aria-expanded={g.id === grupoAtivo ? 'true' : 'false'}><span>{t(g.nome)}</span><i aria-hidden="true"></i></button>
           <div class="sf-itens">
             {itensVisiveis(g.itens).map(i => i.href
-              ? <a href={hrefItem(i)} target={i.externo ? '_blank' : undefined} rel={i.externo ? 'noopener' : undefined} aria-current={i.id === ativo ? 'page' : undefined}>{nomeItem(i)}</a>
+              ? <a href={hrefItem(i)} target={i.externo ? '_blank' : undefined} rel={i.externo ? 'noopener' : undefined} aria-current={i.id === ativo ? 'page' : undefined}>{nomeItem(i)}{ehNovo(i) && <small class="novo">{t('Novo')}</small>}</a>
               : <span class="em-breve">{t(i.nome)} <small>{t('em breve')}</small></span>)}
           </div>
         </div>
@@ -138,7 +138,7 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
       <a class="ig" href="https://www.instagram.com/macrojig/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6"/></svg><span>@macrojig</span></a>
       {rodapeMinimo
         ? (rodapeNota && <span>{rodapeNota}</span>)
-        : (<Fragment><nav class="rod-projetos" aria-label={t('Projetos')}><span>{t('Projetos')}</span><a href={urlLightGame(lang)}>{t('Light Game')}</a><a href={rota(lang, AJING_LAB_PAGINA)}>Ajing Lab</a><a href={rota(lang, '/app/bora/')}>Bora</a></nav>{JIGS_A_VENDA && <a class="rod-venda" href={rota(lang, '/jigs-a-venda/')}>{t('Jigs à venda')}</a>}<span>{t('Atualizado em {d}', { d: atualizado })}</span><span>{t('Imagens e marcas © de cada fabricante')}</span></Fragment>)}
+        : (<Fragment><nav class="rod-projetos" aria-label={t('Projetos')}><span>{t('Projetos')}</span><a href={urlLightGame(lang)}>{t('Light Game')}</a><a href={rota(lang, AJING_LAB_PAGINA)}>Ajing Lab{ajingLabNovo() && <small class="novo">{t('Novo')}</small>}</a><a href={rota(lang, '/app/bora/')}>Bora</a></nav>{JIGS_A_VENDA && <a class="rod-venda" href={rota(lang, '/jigs-a-venda/')}>{t('Jigs à venda')}</a>}<span>{t('Atualizado em {d}', { d: atualizado })}</span><span>{t('Imagens e marcas © de cada fabricante')}</span></Fragment>)}
     </div>
   </footer>
 <script is:inline>

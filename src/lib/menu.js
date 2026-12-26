@@ -7,7 +7,7 @@
 // Um grupo pode ser link direto: { id, nome, href } (sem "itens"); o id do grupo é o valor de <Base ativo="...">.
 import { jigsVerticais, jigsTG } from './dados.js';
 import { glossarioEn, guiasEn } from './artigos.js';
-import { LIGHT_GAME, AJING_LAB_PAGINA } from './lightgame.js';
+import { LIGHT_GAME, AJING_LAB_PAGINA, AJING_LAB_NOVO_ATE } from './lightgame.js';
 export const MAX_GRUPOS = 5; // 5 grupos no topo; o .slice no fim corta o que passar disso
 // ext: endereço de outro projeto do ecossistema (a página do projeto vem no idioma atual quando extIdioma); novoAte: mostra o selo "Novo" até a data.
 export const MENU = [
@@ -32,7 +32,7 @@ export const MENU = [
   ] },
   { id: 'sobre', nome: 'Sobre', itens: [
     { id: 'projeto', nome: 'O projeto', href: '/projeto/' },
-    { id: 'ajinglab', nome: 'Ajing Lab', href: AJING_LAB_PAGINA },
+    { id: 'ajinglab', nome: 'Ajing Lab', href: AJING_LAB_PAGINA, novoAte: AJING_LAB_NOVO_ATE },
     { id: 'bora', nome: 'Bora', href: '/app/bora/' },
     { id: 'instagram', nome: 'Instagram', href: 'https://www.instagram.com/macrojig/', externo: true },
     { id: 'contato', nome: 'Contato', href: '/contato/' },

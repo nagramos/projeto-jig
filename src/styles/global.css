@@ -1925,3 +1925,31 @@ a.eco-card:hover{border-color:var(--indigo)}
   header.top nav.main .langs .lang{padding:0 3px;font-size:10.5px}
 }
 @media (max-width:380px){header.top nav.main .logo{font-size:0;gap:0}}
+
+/* ---- Light Game / Ajing Lab: selo "Novo", faixa da home e links de projetos no rodapé ---- */
+.novo{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:999px;background:var(--shu);color:#fff;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.5;vertical-align:middle}
+.hero-atalhos a .novo{margin-left:8px}
+.home-novo{padding:var(--e5,24px) 0 0}
+.novo-faixa{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding:24px 28px;background:var(--indigo);color:#fff;border:1px solid var(--indigo);border-radius:var(--r-lg);box-shadow:var(--sombra-cartao);transition:box-shadow .15s}
+.novo-faixa:hover{box-shadow:var(--sombra-hover)}
+.novo-txt{display:flex;flex-direction:column;gap:8px;min-width:0}
+.novo-txt .eco-rot{color:var(--sea)}
+.novo-txt b{font-size:24px;line-height:1.2;color:#fff}
+.novo-p{font-size:15px;line-height:1.5;color:#e2e8f5;max-width:52ch}
+.novo-num{font-size:13px;font-weight:700;color:var(--sea);font-variant-numeric:tabular-nums}
+.novo-btn{align-self:flex-start;margin-top:6px;pointer-events:none}
+.novo-faixa:hover .novo-btn{background:#b9371f}
+.novo-fotos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.novo-fotos img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:10px;padding:6px}
+.rod-projetos{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.rod-projetos span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8b97b5}
+.rod-projetos a{display:inline-flex;align-items:center;min-height:36px;color:#e8ecf6;font-weight:600}
+.rod-projetos a:hover{color:#fff;text-decoration:underline}
+@media (max-width:860px){
+  .novo-faixa{grid-template-columns:1fr;gap:16px;padding:20px 18px}
+  .novo-txt b{font-size:21px}
+  .novo-btn{align-self:stretch;justify-content:center}
+}
+.g-btn{white-space:nowrap}
+header.top .g-btn .novo{display:none} /* no menu do desktop o selo não cabe; ele aparece no painel do celular, no atalho do hero e na faixa da home */
+@media (min-width:861px) and (max-width:1000px){nav.main{gap:6px}nav.main .search{min-width:96px}.g-btn{padding-inline:6px;font-size:14px}.grupos{margin-left:0}nav.main .langs{padding-inline:6px}}

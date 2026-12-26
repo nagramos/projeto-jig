@@ -16,6 +16,8 @@ export const LIGHT_GAME = {
 export const AJING_LAB = 'https://ajinglab.jigpedia.com/';
 // página do jogo dentro do Jigpedia (descrição, telas e convite); o botão "Jogar" abre AJING_LAB
 export const AJING_LAB_PAGINA = '/jogos/ajing-lab/';
+export const AJING_LAB_NOVO_ATE = '2027-02-28'; // o selo "Novo" do Ajing Lab some sozinho depois desta data (no próximo build)
+export const ajingLabNovo = () => new Date() < new Date(AJING_LAB_NOVO_ATE);
 export const urlLightGame = lang => LIGHT_GAME.base + (lang === 'pt' ? '/' : `/${lang}/`);
 export const lightGameNovo = () => new Date() < new Date(LIGHT_GAME.novoAte);
 export const miniLightGame = chave => `${LIGHT_GAME.base}/mini/${chave}.webp`;

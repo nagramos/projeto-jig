@@ -10,7 +10,7 @@ import { JIGS_A_VENDA } from '../lib/recursos.js';
 import { fabricantes, jigs, jigsVerticais, FAIXAS, faixasDoJig, paises, videosCatalogo } from '../lib/dados.js';
 import { diaBrasilia, embaralha } from '../lib/sorteio.js';
 import { tr, rota, SITE, localeL } from '../lib/i18n.js';
-import { LIGHT_GAME, AJING_LAB_PAGINA, urlLightGame, lightGameNovo, miniLightGame } from '../lib/lightgame.js';
+import { LIGHT_GAME, AJING_LAB_PAGINA, ajingLabNovo, urlLightGame, lightGameNovo, miniLightGame } from '../lib/lightgame.js';
 
 const { lang = 'pt' } = Astro.props;
 const t = tr(lang);
@@ -274,7 +274,7 @@ const descHome = lang === 'pt'
             <b>{t('Jogue e pesque')}</b>
             <p>{t('Monte a isca, escolha o ponto e pesque aji, saba e mebaru no celular.')}</p>
             <div class="eco-btns">
-              <a class="btn" href={rota(lang, AJING_LAB_PAGINA)}>Ajing Lab →</a>
+              <a class="btn" href={rota(lang, AJING_LAB_PAGINA)}>Ajing Lab {ajingLabNovo() ? <small class="novo">{t('Novo')}</small> : '→'}</a>
               <a class="btn ghost" href={rota(lang, '/app/bora/')}>Bora 2.0 <small class="novo">{t('Novo')}</small></a>
             </div>
           </div>

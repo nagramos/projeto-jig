@@ -1,4 +1,7 @@
 ---
 import V from '../../views/Jiglab.astro';
+import { JIGLAB_ATIVO } from '../../lib/recursos.js';
+// com JIGLAB_ATIVO desligado, a página antiga leva para o Ajing Lab
+if (!JIGLAB_ATIVO) return Astro.redirect('/jogos/ajing-lab/', 301);
 ---
 <V lang="pt" />

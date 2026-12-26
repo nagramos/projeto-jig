@@ -18,7 +18,7 @@ export function GET() {
   if (jigsVerticais.length) comTodos('/jigs/pesca-vertical/', dia(Math.max(...jigsVerticais.map(atualizadoEm)))); // só entra no mapa quando há jigs marcados
   if (jigsTG.length) comTodos('/jigs/tungstenio/', dia(Math.max(...jigsTG.map(atualizadoEm))));
   if (JIGS_A_VENDA) comTodos('/jigs-a-venda/');
-  comTodos('/projeto/'); comTodos('/contato/'); comTodos('/jogos/jiglab/'); comTodos('/app/bora/');
+  comTodos('/projeto/'); comTodos('/contato/'); comTodos('/jogos/ajing-lab/'); comTodos('/app/bora/');
   const ultimoJig = dia(Math.max(...jigs.map(atualizadoEm)));
   comTodos('/ultimos/', ultimoJig);
   comTodos('/noticias/', noticias[0]?.data || hoje);

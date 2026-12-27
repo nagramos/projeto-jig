@@ -3,6 +3,7 @@ import Compartilhar from '../components/Compartilhar.astro';
 import { termosDaCor, urlTermoCor } from '../lib/cores.js';
 import Favorito from '../components/Favorito.astro';
 import { JIGS_A_VENDA } from '../lib/recursos.js';
+import { termoJapao, mercadosJapao, urlVendaDoJig } from '../lib/japao.js';
 import Base from '../layouts/Base.astro';
 import JigCard from '../components/JigCard.astro';
 import OrigemMarca from '../components/OrigemMarca.astro';
@@ -19,6 +20,7 @@ const lista = pesos(jig);
 const num = n => numL(n, lang);
 const cores = jig.colors || [];
 const comprar = jig.links?.whereToBuy || [];
+const japao = JIGS_A_VENDA && fab.country === 'JP' ? (() => { const termo = termoJapao(jig, fab); return { termo, lojas: mercadosJapao(termo), usados: urlVendaDoJig(rota(lang, '/jigs-a-venda/'), jig) }; })() : null;
 // cartão de compartilhamento (imagem 1080×1920 gerada no aparelho): só quando o jig tem foto principal
 const amostrasCor = (() => { const l = cores.map(c => c.image).filter(i => i && i !== jig.images?.main); if (!l.length) return []; const n = Math.min(5, l.length), passo = l.length / n; return Array.from({ length: n }, (_, k) => l[Math.floor(k * passo)]); })();
 const cartao = jig.images?.main ? {
@@ -180,17 +182,21 @@ const jsonLd = [
         })}
 
         <div class="acoes">
-          {JIGS_A_VENDA && fab.country === 'JP' && (
-            <a class="btn-venda-discreto" href={`${rota(lang, '/jigs-a-venda/')}?fab=${encodeURIComponent(fab.id)}&modelo=${encodeURIComponent(jig.slug)}&q=1`} title={t('Ver anúncios deste modelo no Japão')}>
-              <span class="ico-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
-              {t('Ver à venda no Japão')}
-            </a>
-          )}
           {jig.links?.manufacturer && <a class="btn indigo" href={jig.links.manufacturer} target="_blank" rel="noopener">{t('Ver no fabricante ↗')}</a>}
           {comprar.map(l => <a class="btn ghost" href={l.url || l} target="_blank" rel="noopener">{t('Onde comprar')}{l.store ? `: ${l.store}` : ''} ↗</a>)}
           <Compartilhar lang={lang} cartao={cartao} />
           <a class="btn ghost" href={`${rota(lang, '/comparar/')}?a=${jig.id}`} rel="nofollow">{t('Comparar')}</a>
         </div>
+        {japao && (
+          <section class="jp-compra" aria-labelledby="jp-compra-t">
+            <h3 id="jp-compra-t">{t('Comprar no Japão')}</h3>
+            <p class="jp-termo"><span>{t('Busca pronta em japonês')}:</span> <b lang="ja">{japao.termo}</b></p>
+            <div class="jp-lojas">
+              {japao.lojas.map(([nome, url]) => <a class="btn ghost" href={url} target="_blank" rel="noopener noreferrer">{nome}</a>)}
+            </div>
+            <a class="jp-usados" href={japao.usados}>{t('Usados e leilões, com foto e preço')} →</a>
+          </section>
+        )}
         {jig.status === 'basic' && <div class="aviso">{t('Cadastro básico: nome, pesos e link do fabricante.')}</div>}
       </div>
     </div>

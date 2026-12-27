@@ -182,6 +182,9 @@ const EN = {
   'Novos jigs, varas e molinetes para light shore jigging, avaliações, vídeos dos fabricantes, eventos e técnica: o que há de novo no Japão, dos últimos 6 meses.': 'New jigs, rods and reels for light shore jigging, reviews, manufacturer videos, events and technique: what is new in Japan over the last 6 months.',
   // redesign v2
   'Ver à venda no Japão': 'See for sale in Japan',
+  'Comprar no Japão': 'Buy in Japan',
+  'Busca pronta em japonês': 'Ready-made Japanese search',
+  'Usados e leilões, com foto e preço': 'Used and auctions, with photos and prices',
   'Ver anúncios deste modelo no Japão': 'See listings for this model in Japan',
   'Ver {m} à venda no Japão': 'See {m} for sale in Japan',
   'Toque para trocar a cor na foto': 'Tap to switch the color in the photo',
@@ -487,6 +490,9 @@ const JA = {
   'Novos jigs, varas e molinetes para light shore jigging, avaliações, vídeos dos fabricantes, eventos e técnica: o que há de novo no Japão, dos últimos 6 meses.': 'ライトショアジギングの新作ジグ・ロッド・リール、インプレ、メーカー動画、イベント・テクニックの最新ニュース。',
   // redesign v2
   'Ver à venda no Japão': '国内の中古・通販を探す',
+  'Comprar no Japão': '日本で買う',
+  'Busca pronta em japonês': '日本語の検索ワード',
+  'Usados e leilões, com foto e preço': '中古・オークション（写真と価格つき）',
   'Ver anúncios deste modelo no Japão': 'このモデルの国内出品を検索',
   'Ver {m} à venda no Japão': '{m}の国内出品を検索',
   'Toque para trocar a cor na foto': 'タップして写真のカラーを切り替え',

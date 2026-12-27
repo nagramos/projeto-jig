@@ -10,17 +10,17 @@ const T = ja ? {
   jigs: 'メタルジグ', videos: '動画', aulas: 'レッスン', vazioT: 'まだ保存されていません', vazio: 'ジグや動画のハートアイコンをタップするとここに保存されます。',
   copiar: 'リストのリンクをコピー', copiado: 'リンクをコピーしました', compartilhar: 'リストを共有', canal: 'チャンネル', ficha: 'スペックページを見る', fora: '廃盤', cor: 'カラー', cores: 'カラー',
   assistir: '@を再生', banner: '共有されたお気に入りリスト（#件）。', salvarTudo: 'すべてお気に入りに保存', salvou: 'お気に入りに保存しました。', ver: 'お気に入りを見る', erro: 'リストの読み込みに失敗しました。もう一度お試しください。',
-  ver1: 'ジグ一覧を見る', ver2: '動画を見る', ver3: '',
+  venda: '国内で探す', ver1: 'ジグ一覧を見る', ver2: '動画を見る', ver3: '',
 } : en ? {
   jigs: 'Jigs', videos: 'Videos', aulas: 'Video lessons', vazioT: 'Nothing saved yet', vazio: 'Tap the heart on a jig, video or lesson to keep it here.',
   copiar: 'Copy link to my list', copiado: 'Link copied', compartilhar: 'Share my list', canal: 'Channel', ficha: 'See jig page', fora: 'Discontinued', cor: 'color', cores: 'colors',
   assistir: 'Watch @', banner: 'This is a list shared with you (# items).', salvarTudo: 'Save all to my favorites', salvou: 'Saved to your favorites.', ver: 'See my favorites', erro: 'Could not load the list. Try again.',
-  ver1: 'Browse jigs', ver2: 'Browse videos', ver3: 'Video lessons (Portuguese)',
+  venda: 'See in Japan', ver1: 'Browse jigs', ver2: 'Browse videos', ver3: 'Video lessons (Portuguese)',
 } : {
   jigs: 'Jigs', videos: 'Vídeos', aulas: 'Aulas em vídeo', vazioT: 'Nada salvo ainda', vazio: 'Toque no coração de um jig, vídeo ou aula para guardá-lo aqui.',
   copiar: 'Copiar link da minha lista', copiado: 'Link copiado', compartilhar: 'Compartilhar minha lista', canal: 'Canal', ficha: 'Ver ficha do jig', fora: 'Fora de linha', cor: 'cor', cores: 'cores',
   assistir: 'Assistir @', banner: 'Esta é uma lista compartilhada com você (# itens).', salvarTudo: 'Salvar tudo nos meus favoritos', salvou: 'Salvo nos seus favoritos.', ver: 'Ver meus favoritos', erro: 'Não foi possível carregar a lista. Tente de novo.',
-  ver1: 'Ver os jigs', ver2: 'Ver os vídeos', ver3: 'Aulas em vídeo',
+  venda: 'Ver no Japão', ver1: 'Ver os jigs', ver2: 'Ver os vídeos', ver3: 'Aulas em vídeo',
 };
 const cfg = { lang, T, nivel: ROTULOS.nivel, jigsJson: rota(lang, '/favoritos/jigs.json'), videosJson: rota(lang, '/videos/busca.json'), aulasJson: '/aprenda/busca.json', base: rota(lang, '/favoritos/') };
 ---
@@ -66,7 +66,7 @@ const cfg = { lang, T, nivel: ROTULOS.nivel, jigsJson: rota(lang, '/favoritos/ji
   const por = tipo => ids.filter(x => x.startsWith(tipo + ':')).map(x => x.slice(tipo.length + 1));
   const busca = url => fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); });
 
-  const cartaoJig = j => `<a class="card" href="${esc(j.u)}"><div class="img${j.i ? '' : ' vazio'}">${j.i ? `<img src="${esc(j.i)}" alt="${esc(j.m ? j.m + ' ' + j.n : j.n)}" loading="lazy" decoding="async">` : ''}${window.jigFav.html('jig:' + j.d, true)}</div><div class="body"><div class="mk">${esc(j.m)}</div><h3><span class="nm">${esc(j.n)}</span>${j.o ? `<span class="fora">${esc(T.fora)}</span>` : ''}</h3><div class="w"><span class="p">${esc(j.w)}</span>${j.c > 0 ? `<span class="c"><i aria-hidden="true"></i>${j.c} ${j.c === 1 ? T.cor : T.cores}</span>` : ''}</div></div></a>`;
+  const cartaoJig = j => `<div class="fv-item"><a class="card" href="${esc(j.u)}"><div class="img${j.i ? '' : ' vazio'}">${j.i ? `<img src="${esc(j.i)}" alt="${esc(j.m ? j.m + ' ' + j.n : j.n)}" loading="lazy" decoding="async">` : ''}${window.jigFav.html('jig:' + j.d, true)}</div><div class="body"><div class="mk">${esc(j.m)}</div><h3><span class="nm">${esc(j.n)}</span>${j.o ? `<span class="fora">${esc(T.fora)}</span>` : ''}</h3><div class="w"><span class="p">${esc(j.w)}</span>${j.c > 0 ? `<span class="c"><i aria-hidden="true"></i>${j.c} ${j.c === 1 ? T.cor : T.cores}</span>` : ''}</div></div></a>${j.v ? `<a class="btn-venda-discreto" href="${esc(j.v)}"><span class="ico-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>${esc(T.venda)}</a>` : ''}</div>`;
   const thumb = (id, t, extra) => `<div class="video"><button class="facade" type="button" data-id="${esc(id)}" data-t="${esc(t)}" aria-label="${esc(T.assistir.replace('@', t))}"><img src="https://i.ytimg.com/vi/${esc(id)}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async" onerror="this.remove()"><span class="play"></span></button>${extra || ''}</div>`;
   const cartaoVideo = r => `<article class="vcard" data-fv="video:${esc(r.i)}">${thumb(r.i, r.t)}<h3 class="vt">${esc(r.t)}</h3><p class="vc">${esc(T.canal)}: ${esc(r.c)}</p>${r.j && r.j[0] ? `<p class="vl"><a href="${esc(r.j[0][1])}">${esc(T.ficha)}</a></p>` : ''}${window.jigFav.html('video:' + r.i, false, 'card')}</article>`;
   const cartaoAula = r => `<article class="vcard au-card" data-fv="aula:${esc(r.i)}">${thumb(r.i, r.t, `<span class="au-nv">${esc(C.nivel[r.n] || '')}</span>`)}<h3 class="vt">${esc(r.t)}</h3><p class="vc">${esc(r.c)}</p><p class="vl"><a href="/aprenda/">${esc(T.aulas)}</a></p>${window.jigFav.html('aula:' + r.i, false, 'card')}</article>`;
@@ -116,7 +116,7 @@ const cfg = { lang, T, nivel: ROTULOS.nivel, jigsJson: rota(lang, '/favoritos/ji
     // ao desmarcar o coração, o cartão sai da lista
     document.addEventListener('jigfav', e => {
       if (e.detail.salvo) return;
-      document.querySelectorAll(`.fv .fav[data-fav="${CSS.escape(e.detail.id)}"]`).forEach(b => (b.closest('.card, .vcard') || b).remove());
+      document.querySelectorAll(`.fv .fav[data-fav="${CSS.escape(e.detail.id)}"]`).forEach(b => (b.closest('.fv-item, .card, .vcard') || b).remove());
       atualizaResumo();
     });
     $('fv-copiar').addEventListener('click', async () => {

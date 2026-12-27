@@ -9,6 +9,7 @@ import { temHubPeso, urlPeso } from '../lib/hubs.js';
 import { JIGS_A_VENDA } from '../lib/recursos.js';
 import { fabricantes, jigs, jigsVerticais, FAIXAS, faixasDoJig, paises, videosCatalogo } from '../lib/dados.js';
 import { diaBrasilia, embaralha } from '../lib/sorteio.js';
+import vitrineAptas from '../../data/home-vitrine-aptas.json'; // jigs com foto boa para a vitrine (ferramentas/gerar-vitrine-aptas.py)
 import { tr, rota, SITE, localeL } from '../lib/i18n.js';
 import { LIGHT_GAME, AJING_LAB_PAGINA, ajingLabNovo, urlLightGame, lightGameNovo, miniLightGame } from '../lib/lightgame.js';
 
@@ -40,9 +41,11 @@ const umPorMarca = (lista, n = 5) => {
 };
 const ehTG = j => /\btg\b|tungst[eê]n|タングステン/i.test(`${j.name || ''} ${j.nameJa || ''} ${j.series || ''}`);
 const jigsTG = jigs.filter(ehTG);
-const vitDia = umPorMarca(embaralha(jigs.filter(j => j.images?.main && !j.discontinued && (j.colors?.length || 0) >= 3), dia, 17), 5);
-const vitVertical = umPorMarca(embaralha(jigsVerticais, dia, 23), 5);
-const vitTG = umPorMarca(embaralha(jigsTG, dia, 31), 5);
+const aptaVit = new Set(vitrineAptas);
+const comFotoBoa = lista => lista.filter(j => aptaVit.has(j.id));
+const vitDia = umPorMarca(embaralha(comFotoBoa(jigs).filter(j => !j.discontinued && (j.colors?.length || 0) >= 3), dia, 17), 5);
+const vitVertical = umPorMarca(embaralha(comFotoBoa(jigsVerticais), dia, 23), 5);
+const vitTG = umPorMarca(embaralha(comFotoBoa(jigsTG), dia, 31), 5);
 
 // Ilustração do topo: 3 cores da Jigpara Short
 const short = jigs.find(j => j.id === 'major-craft/jigpara-short');
@@ -244,16 +247,16 @@ const descHome = lang === 'pt'
         </div>
 
         <div class="grid-jigs" id="vit-descoberta">
-          {vitDia.map(j => <JigCard jig={j} lang={lang} />)}
+          {vitDia.map(j => <JigCard jig={j} lang={lang} favorito={false} />)}
         </div>
         {vitVertical.length > 0 && (
           <div class="grid-jigs" id="vit-vertical" hidden>
-            {vitVertical.map(j => <JigCard jig={j} lang={lang} />)}
+            {vitVertical.map(j => <JigCard jig={j} lang={lang} favorito={false} />)}
           </div>
         )}
         {vitTG.length > 0 && (
           <div class="grid-jigs" id="vit-tg" hidden>
-            {vitTG.map(j => <JigCard jig={j} lang={lang} />)}
+            {vitTG.map(j => <JigCard jig={j} lang={lang} favorito={false} />)}
           </div>
         )}
 

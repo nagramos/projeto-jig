@@ -83,7 +83,7 @@ const marca = '<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle
         </ul>}
         {JIGS_A_VENDA && !cabecalhoMinimo && <a class="cta-venda" href={rota(lang, '/jigs-a-venda/')} aria-current={ativo === 'a-venda' ? 'page' : undefined}><svg class="ico-sacola" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>{t('À venda')}</a>}
         {!cabecalhoMinimo && <form class="search" action={rota(lang, '/jigs/')} method="get" role="search">
-          <input name="q" type="search" placeholder={t('Digite marca ou modelo')} aria-label={t('Buscar')}>
+          <input name="q" type="search" placeholder={t('Buscar')} aria-label={t('Buscar')}>
           <button type="submit" aria-label={t('Buscar')}>⌕</button>
         </form>}
         <span class="langs" role="group" aria-label="Language">

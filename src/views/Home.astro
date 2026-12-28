@@ -92,7 +92,6 @@ const descHome = lang === 'pt'
         {JIGS_A_VENDA && <a class="destaque" href={rota(lang, '/jigs-a-venda/')}>{t('Jigs à venda no Japão')} →</a>}
         <button type="button" class="hero-chip-btn" data-abrir-provador>{t('Cores em 3D')}</button>
         <button type="button" class="hero-chip-btn" data-ir-marcas>{t('Todas as marcas')}</button>
-        <a href={urlLightGame(lang)}>{t('Light Game')}{lightGameNovo() && <small class="novo">{t('Novo')}</small>}</a>
       </div>
       <div class="stats">
         <div><b>{fabricantes.length}</b><span>{t('marcas')}</span></div>
@@ -212,23 +211,6 @@ const descHome = lang === 'pt'
       <ProvadorCores lang={lang} />
     </div>
 
-    <!-- 2b. Faixa "Novo": Light Game (projeto separado, ajing.jigpedia.com). Números e fotos em src/lib/lightgame.js -->
-    <section class="home-novo" aria-labelledby="novo-titulo">
-      <div class="wrap">
-        <a class="novo-faixa" href={urlLightGame(lang)}>
-          <span class="novo-txt">
-            <span class="novo-sel"><span class="novo-marca">{t('Light Game')}</span>{lightGameNovo() && <small class="novo">{t('Novo')}</small>}</span>
-            <b id="novo-titulo">{t('Iscas para ajing')}</b>
-            <span class="novo-p">{t('{n} iscas de {m} marcas, com o termo de busca em japonês pronto para copiar.', { n: LIGHT_GAME.iscas, m: LIGHT_GAME.marcas })}</span>
-            <span class="novo-ver">{t('Ver as iscas')} →</span>
-          </span>
-          <span class="novo-fotos" aria-hidden="true">
-            {LIGHT_GAME.fotos.map(([c]) => <img src={miniLightGame(c)} alt="" width="210" height="158" loading="lazy" decoding="async">)}
-          </span>
-        </a>
-      </div>
-    </section>
-
     <!-- 3. Vitrine Real de 5 Jigs (1 linha: sugestão do dia + 3 botões funcionais) -->
     <section class="home-sec home-vitrine" aria-labelledby="vitrine-titulo">
       <div class="wrap">
@@ -263,6 +245,23 @@ const descHome = lang === 'pt'
         <div class="vit-mais">
           <a class="btn indigo" id="vit-cta" href={rota(lang, '/jigs/')}>{t('Explorar todos os {n} jigs', { n: total.toLocaleString(loc) })} →</a>
         </div>
+      </div>
+    </section>
+
+    <!-- 2b. Faixa "Novo": Light Game (projeto separado, ajing.jigpedia.com). Números e fotos em src/lib/lightgame.js -->
+    <section class="home-novo" aria-labelledby="novo-titulo">
+      <div class="wrap">
+        <a class="novo-faixa" href={urlLightGame(lang)}>
+          <span class="novo-txt">
+            <span class="novo-sel"><span class="novo-marca">{t('Light Game')}</span>{lightGameNovo() && <small class="novo">{t('Novo')}</small>}</span>
+            <b id="novo-titulo">{t('Iscas para ajing')}</b>
+            <span class="novo-p">{t('{n} iscas de {m} marcas, com o termo de busca em japonês pronto para copiar.', { n: LIGHT_GAME.iscas, m: LIGHT_GAME.marcas })}</span>
+            <span class="novo-ver">{t('Ver as iscas')} →</span>
+          </span>
+          <span class="novo-fotos" aria-hidden="true">
+            {LIGHT_GAME.fotos.map(([c]) => <img src={miniLightGame(c)} alt="" width="210" height="158" loading="lazy" decoding="async">)}
+          </span>
+        </a>
       </div>
     </section>
 

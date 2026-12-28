@@ -1972,3 +1972,18 @@ header.top .g-btn .novo{display:none} /* no menu do desktop o selo não cabe; el
 .fv-item{display:flex;flex-direction:column;gap:8px;min-width:0}
 .fv-item .btn-venda-discreto{justify-content:center;padding-right:12px;white-space:nowrap}
 @media (max-width:560px){.jp-lojas .btn{flex:1 1 auto}}
+
+/* Pendências da home (itens 3, 4, 7, 8): seta nos cards vazios, alvos de toque maiores, busca e rodapé no celular */
+.eco-go{margin-top:auto;padding-top:8px;font-size:20px;line-height:1;color:var(--ai);font-weight:700}
+a.eco-card:hover .eco-go{color:var(--indigo)}
+nav.main .langs .lang,nav.main .logo{position:relative}
+nav.main .langs .lang::after{content:"";position:absolute;inset:-7px -3px}
+nav.main .logo::after{content:"";position:absolute;inset:-8px -4px}
+.prov-convite-link{display:inline-flex;align-items:center;min-height:36px}
+footer.site .rod-venda{display:inline-flex;align-items:center;min-height:36px}
+@media (max-width:560px){
+  .hero-busca .btn i{display:none}
+  .hero-busca .btn{padding:0 16px}
+  footer.site .rod-projetos{grid-column:1/-1}
+  footer.site .rod-venda{grid-column:1/-1;justify-self:start}
+}

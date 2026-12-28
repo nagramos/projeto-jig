@@ -12,7 +12,7 @@ export function mercadosJapao(termo) {
   const e = encodeURIComponent(termo);
   return [
     ['Rakuten', `https://search.rakuten.co.jp/search/mall/${e}/201916/`],
-    ['Amazon JP', `https://www.amazon.co.jp/s?k=${e}`],
+    ['Amazon JP', `https://www.amazon.co.jp/s?k=${e}&i=sporting`],
     ['Yahoo! Shopping', `https://shopping.yahoo.co.jp/search?p=${e}&cid=38074`],
   ];
 }

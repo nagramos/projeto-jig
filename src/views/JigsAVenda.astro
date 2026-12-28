@@ -30,9 +30,9 @@ const demaisMarcas = marcasJp.slice(14);
 
 const titulo = L('Jigs à venda no Japão', 'Metal jigs for sale in Japan', '販売中のメタルジグ検索');
 const descricao = L(
-  'Encontre metal jigs à venda em lojas e leilões do Japão: escolha o fabricante, o modelo e o peso e veja anúncios com foto, preço em ienes e reais, lotes e o link para o vendedor.',
-  'Find metal jigs for sale in Japanese shops and auctions: pick the maker, model and weight and see listings with photos, prices in yen and USD, lots and a link to the seller.',
-  'ヤフオク・Yahoo!フリマ・タックルベリー・イエローフィッシュのメタルジグ出品を横断検索。メーカー・モデル・重さで絞り込み、写真付き価格やまとめ売りの1個あたり単価を確認できます。');
+  'Compre metal jigs japoneses: escolha marca, modelo e peso, abra a busca pronta na Rakuten, Amazon JP e Yahoo! Shopping ou procure usados e leilões com foto e preço em ienes e reais.',
+  'Buy Japanese metal jigs: pick brand, model and weight, open the ready-made search on Rakuten, Amazon JP and Yahoo! Shopping, or look for used items and auctions with photos and prices in yen and USD.',
+  'メーカー・モデル・重さを選んで、楽天市場・Amazon・Yahoo!ショッピングの検索を開く、またはヤフオクなどの中古・オークション出品を写真付きで確認できます。');
 const tx = {
   ja,
   todosModelos: L('Todos os modelos da marca', 'All models of the brand', 'メーカーの全モデル'), qualquerPeso: L('Qualquer peso', 'Any weight', '重さ指定なし'),
@@ -44,8 +44,8 @@ const tx = {
   dicaCard: L('Toque em um anúncio para abrir a página do vendedor', 'Tap a listing to open the seller page', 'タップすると販売元のページが開きます'),
   ocultados: L(' · {n} cópias e anúncios de spam ocultados', ' · {n} copies and spam listings hidden', ' · 互換品・スパム出品{n}件を非表示'),
   vazioTit: L('Nenhum anúncio com foto para esta busca.', 'No listings with photos for this search.', 'この条件の写真付き出品は見つかりませんでした。'),
-  vazioDica: L('Tente "Todos os modelos", tire o peso ou use os botões das outras lojas acima.', 'Try "All models", clear the weight or use the buttons for the other shops above.', '「メーカーの全モデル」にするか、重さ指定を外すか、下の他ショップ検索をお試しください。'),
-  falhaTit: L('Não foi possível consultar agora', 'Could not check right now', '現在検索できませんでした'), falhaDica: L('Os botões das outras lojas, acima, continuam funcionando.', 'The buttons for the other shops, above, still work.', '下の他ショップ検索リンクは引き続きご利用いただけます。'),
+  vazioDica: L('Tente "Todos os modelos", tire o peso ou use os botões das lojas acima.', 'Try "All models", clear the weight or use the shop buttons above.', '「メーカーの全モデル」にするか、重さ指定を外すか、上のショップ検索をお試しください。'),
+  falhaTit: L('Não foi possível consultar agora', 'Could not check right now', '現在検索できませんでした'), falhaDica: L('Os botões das lojas, acima, continuam funcionando.', 'The shop buttons above still work.', '上のショップ検索リンクは引き続きご利用いただけます。'),
   titFalha: L('Falha temporária na busca', 'Temporary search failure', '一時的な検索エラー'),
   lote: L('Lote', 'Lot', 'まとめ売り'), un: L('un.', 'pcs', '個'), porJig: L('/jig', '/jig', '/個'), compreJa: L('Compre já', 'Buy now', '即決'), fixo: L('Preço fixo', 'Fixed price', '定額'),
   lance: L('lance', 'bid', '件入札'), lances: L('lances', 'bids', '件入札'), freteGratis: L('Frete no Japão grátis', 'Free shipping in Japan', '送料無料'), freteJp: L('frete no Japão', 'shipping in Japan', '送料'),
@@ -62,7 +62,7 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
   <div class="page-head" slot="head">
     <div class="crumbs"><a href={rota(lang, '/')}>{L('Início', 'Home', 'ホーム')}</a> › {titulo}</div>
     <h1>{titulo}</h1>
-    <p>{L('Escolha um fabricante japonês e veja anúncios de lojas e leilões do Japão, com foto, preço em ienes e em reais.', 'Pick a Japanese maker and see listings from shops and auctions in Japan, with photos and prices in yen and USD.', 'メーカー・モデル・重さを選ぶだけで、ヤフオク・Yahoo!フリマ・タックルベリー・イエローフィッシュの写真付き出品をまとめて検索できます。')}</p>
+    <p>{L('Escolha a marca e o modelo. Depois compre novo nas lojas do Japão ou procure usados e leilões: são compras diferentes, e cada uma tem o seu bloco.', 'Pick the brand and model. Then buy new from Japanese shops or look for used items and auctions: they are different purchases, each in its own block.', 'メーカーとモデルを選び、ショップで新品を買うか、中古・オークションを探すか決めます。2つは別の買い方なので、ブロックを分けています。')}</p>
     {!ja && <p class="gv-cambio"><span>{L('Câmbio de referência', 'Reference rate', '')}</span> <b id="gv-cambio">{en ? '¥100 ≈ $0.65' : '¥100 ≈ R$ 3,50'}</b> <span id="gv-hora"></span></p>}
   </div>
 
@@ -75,9 +75,9 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
         </button>
       </div>
       <div class="gv-marcas-grade" id="gv-marcas" role="group" aria-label={L('Principais fabricantes japoneses', 'Top Japanese makers', '主要国内メーカー')}>
-        <button type="button" class="gv-marca" data-fab="" aria-pressed="false"><span class="gv-logo gv-todas">JP</span><span class="gv-nome"><b>{L('Todas', 'All', 'すべて')}</b><small>メタルジグ</small></span></button>
-        {topMarcas.map((f, i) => (
-          <button type="button" class="gv-marca" data-fab={f.id} aria-pressed={i === 0 ? 'true' : 'false'}>
+        <button type="button" class="gv-marca" data-fab="" aria-pressed="false"><span class="gv-logo gv-todas">JP</span><span class="gv-nome"><b>{L('Qualquer marca', 'Any brand', 'メーカー問わず')}</b><small>{L('metal jigs em geral', 'metal jigs in general', 'メタルジグ全般')}</small></span></button>
+        {topMarcas.map(f => (
+          <button type="button" class="gv-marca" data-fab={f.id} aria-pressed="false">
             <span class:list={['gv-logo', { escuro: f.logoBg === 'dark' }]}>{f.logo ? <img src={f.logo} alt="" loading="lazy" width="40" height="40" /> : <b>{f.name.slice(0, 3)}</b>}</span>
             <span class="gv-nome"><b>{f.name}</b><small>{f.nameJa || '—'} · {f.count}</small></span>
           </button>
@@ -104,24 +104,35 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
       </select>
     </section>
 
-    <section aria-labelledby="gv-t2">
-      <div class="sec-head"><div><span class="kicker">{L('Passo 2', 'Step 2', 'ステップ 2')}</span><h2 id="gv-t2">{L('Refine a busca', 'Refine the search', '条件を絞り込む')}</h2></div></div>
+    <section class="gv-passo2" aria-labelledby="gv-t2">
+      <div class="sec-head"><div><span class="kicker">{L('Passo 2', 'Step 2', 'ステップ 2')}</span><h2 id="gv-t2">{L('Modelo e peso (opcional)', 'Model and weight (optional)', 'モデルと重さ（任意）')}</h2></div></div>
+      <div class="gv-campos gv-campos-top">
+        <label class="gv-campo"><span>{L('Modelo', 'Model', 'モデル')}</span><select id="gv-sel-modelo"><option value="">{tx.todosModelos}</option></select></label>
+        <label class="gv-campo"><span>{L('Peso', 'Weight', '重さ')}</span><select id="gv-sel-peso"><option value="">{tx.qualquerPeso}</option></select></label>
+      </div>
+    </section>
+
+    <section class="gv-bloco gv-novo" aria-labelledby="gv-tn">
+      <div class="sec-head"><div><span class="kicker">{L('Compra nova', 'Buying new', '新品を買う')}</span><h2 id="gv-tn">{L('Comprar novo nas lojas', 'Buy new from shops', 'ショップで新品を買う')}</h2></div></div>
+      <p class="gv-nota">{L('Lojas com estoque e preço fixo. Um toque abre a busca pronta, em japonês, direto na loja.', 'Shops with stock and fixed prices. One tap opens the ready-made search, in Japanese, on the shop.', 'ワンタップで各ショップの検索結果（日本語キーワード入力済み）が開きます。')}</p>
+      <p class="gv-termo">{tx.termoJp}: <code id="gv-query-novo">—</code></p>
+      <div class="gv-lojas-novas" id="gv-lojas-novas"></div>
+      <p class="gv-dica" id="gv-dica-novo">{L('Escolha uma marca no passo 1 para ativar os botões.', 'Pick a brand in step 1 to enable the buttons.', 'ステップ1でメーカーを選ぶとボタンが使えます。')}</p>
+    </section>
+
+    <section class="gv-bloco gv-usado gv-res" aria-labelledby="gv-tu">
+      <div class="sec-head"><div><span class="kicker">{L('Outra compra', 'A different purchase', '別の買い方')}</span><h2 id="gv-tu">{L('Usados e leilões', 'Used items and auctions', '中古・オークション')}</h2></div></div>
+      <p class="gv-nota">{L('Anúncios de vendedores individuais e de lojas de usados: peça única, às vezes em leilão, sem garantia de loja. A busca ao vivo traz foto e preço e leva cerca de 10 segundos.', 'Listings from individual sellers and used-tackle shops: one-off items, sometimes auctions, no shop warranty. The live search shows photos and prices and takes about 10 seconds.', '個人出品・中古専門店の出品です（一点物・オークションあり・ショップ保証なし）。写真と価格つきの結果が出るまで約10秒かかります。')}</p>
       <form class="gv-form" id="gv-form">
-        <div class="art-chips-h gv-modos" id="gv-modos" role="group" aria-label={L('Modo de busca', 'Search mode', '検索モード')}>
-          <button type="button" data-modo="lotes" aria-pressed="true">{L('Ofertas em lote', 'Lots', 'まとめ売り')}</button>
+        <div class="art-chips-h gv-modos" id="gv-modos" role="group" aria-label={L('Foco da busca', 'Search focus', '検索の絞り込み')}>
+          <button type="button" data-modo="todos" aria-pressed="true">{L('Todos', 'All', 'すべて')}</button>
           <button type="button" data-modo="menor" aria-pressed="false">{L('Menor preço', 'Lowest price', '安い順')}</button>
           <button type="button" data-modo="encerrando" aria-pressed="false">{L('Encerrando hoje', 'Ending today', '本日終了')}</button>
           <button type="button" data-modo="tg" aria-pressed="false">{L('Tungstênio (TG)', 'Tungsten (TG)', 'タングステン (TG)')}</button>
           <button type="button" data-modo="novidades" aria-pressed="false">{L('Recém-listados', 'Newly listed', '新着順')}</button>
+          <button type="button" data-modo="lotes" aria-pressed="false">{L('Lotes', 'Lots', 'まとめ売り')}</button>
         </div>
-        <div class="gv-campos gv-campos-top">
-          <label class="gv-campo"><span>{L('Modelo', 'Model', 'モデル')}</span><select id="gv-sel-modelo"><option value="">{tx.todosModelos}</option></select></label>
-          <label class="gv-campo"><span>{L('Peso', 'Weight', '重さ')}</span><select id="gv-sel-peso"><option value="">{tx.qualquerPeso}</option></select></label>
-          <div class="gv-campo gv-campo-btn">
-            <span aria-hidden="true">&nbsp;</span>
-            <button type="submit" class="btn gv-buscar" id="gv-btn-buscar">{tx.buscar}</button>
-          </div>
-        </div>
+        <button type="submit" class="btn gv-buscar" id="gv-btn-buscar" disabled>{tx.buscar}</button>
         <details class="gv-avancado">
           <summary>{L('Mais filtros (preço, leilão, termo extra)', 'More filters (price, auction, extra term)', '詳細フィルター（価格帯・出品形式・追加キーワード）')}</summary>
           <div class="gv-campos" style="margin-top:12px">
@@ -135,35 +146,35 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
           <p class="gv-termo" style="margin-top:10px">{tx.termoJp}: <code id="gv-query-jp">メタルジグ</code></p>
         </details>
       </form>
-    </section>
-
-    <section aria-labelledby="gv-res-titulo" class="gv-res">
-      <div class="sec-head"><div><span class="kicker">{L('Anúncios', 'Listings', '出品一覧')}</span><h2 id="gv-res-titulo">{L('Toque em "Buscar" para ver os anúncios', 'Tap "Search" to see the listings', '「検索」をタップして出品を表示')}</h2></div></div>
-      <p class="gv-nota" id="gv-res-sub">{L('A busca com foto consulta lojas e leilões do Japão na hora e leva cerca de 10 segundos.', 'The photo search checks shops and auctions in Japan live and takes about 10 seconds.', '各サイトをリアルタイムに横断検索するため、結果表示まで約10秒かかります。')}</p>
-      <div class="art-chips-h gv-fontes" id="gv-fontes" role="group" aria-label={L('Filtrar por loja', 'Filter by shop', 'ショップで絞り込み')}>
-        <button type="button" data-fonte="todas" aria-pressed="true">{tx.todasLojas}</button>
-        <button type="button" data-fonte="yahoo-auctions" aria-pressed="false">{ja ? 'ヤフオク' : 'Yahoo! Auctions'}</button>
-        <button type="button" data-fonte="yahoo-flea" aria-pressed="false">Yahoo!フリマ</button>
-        <button type="button" data-fonte="berrynet" aria-pressed="false">{ja ? 'タックルベリー' : 'Tackle Berry'}</button>
-        <button type="button" data-fonte="yellowfish" aria-pressed="false">{ja ? 'イエローフィッシュ' : 'Yellowfish'}</button>
+      <p class="gv-dica" id="gv-dica-usado">{L('Escolha uma marca no passo 1 para poder buscar.', 'Pick a brand in step 1 to search.', 'ステップ1でメーカーを選ぶと検索できます。')}</p>
+      <h3 class="gv-res-tit" id="gv-res-titulo" hidden></h3>
+      <div id="gv-controles" hidden>
+        <p class="gv-nota" id="gv-res-sub"></p>
+        <div class="art-chips-h gv-fontes" id="gv-fontes" role="group" aria-label={L('Filtrar por loja', 'Filter by shop', 'ショップで絞り込み')}>
+          <button type="button" data-fonte="todas" aria-pressed="true">{tx.todasLojas}</button>
+          <button type="button" data-fonte="yahoo-auctions" aria-pressed="false">{ja ? 'ヤフオク' : 'Yahoo! Auctions'}</button>
+          <button type="button" data-fonte="yahoo-flea" aria-pressed="false">Yahoo!フリマ</button>
+          <button type="button" data-fonte="berrynet" aria-pressed="false">{ja ? 'タックルベリー' : 'Tackle Berry'}</button>
+          <button type="button" data-fonte="yellowfish" aria-pressed="false">{ja ? 'イエローフィッシュ' : 'Yellowfish'}</button>
+        </div>
+        <label class="gv-ordem"><span>{L('Ordenar por', 'Sort by', '並び替え')}</span>
+          <select id="gv-sel-ordem">
+            <option value="padrao">{L('Recomendado', 'Recommended', 'おすすめ順')}</option>
+            <option value="unidade">{L('Menor preço por jig', 'Lowest price per jig', '1個あたり単価が安い順')}</option>
+            <option value="menor">{L('Menor preço total', 'Lowest total price', '合計価格が安い順')}</option>
+            <option value="maior-lote">{L('Maior lote', 'Biggest lot', '本数が多い順')}</option>
+            <option value="tempo">{L('Encerrando mais cedo', 'Ending soonest', '残り時間が短い順')}</option>
+            <option value="lances">{L('Mais disputados', 'Most contested', '入札・ウォッチが多い順')}</option>
+          </select></label>
       </div>
-      <label class="gv-ordem"><span>{L('Ordenar por', 'Sort by', '並び替え')}</span>
-        <select id="gv-sel-ordem">
-          <option value="padrao">{L('Recomendado para o modo', 'Recommended for the mode', 'モードのおすすめ順')}</option>
-          <option value="unidade">{L('Menor preço por jig', 'Lowest price per jig', '1個あたり単価が安い順')}</option>
-          <option value="menor">{L('Menor preço total', 'Lowest total price', '合計価格が安い順')}</option>
-          <option value="maior-lote">{L('Maior lote', 'Biggest lot', '本数が多い順')}</option>
-          <option value="tempo">{L('Encerrando mais cedo', 'Ending soonest', '残り時間が短い順')}</option>
-          <option value="lances">{L('Mais disputados', 'Most contested', '入札・ウォッチが多い順')}</option>
-        </select></label>
       <div id="gv-estado" class="vazio-box gv-estado" hidden aria-live="polite"></div>
       <div id="gv-grade" class="gv-grade" aria-live="polite"></div>
     </section>
 
     <section aria-labelledby="gv-t3">
       <details class="gv-outras-lojas">
-        <summary id="gv-t3">{L('Buscar o mesmo termo em outras 12 lojas do Japão (Mercari, Rakuten, Amazon JP, Buyee...)', 'Search the same term on 12 other Japanese sites (Mercari, Rakuten, Amazon JP, Buyee...)', '他の9つのショップで同じキーワードを検索（メルカリ・楽天市場・Amazon JPなど）')}</summary>
-        <p class="gv-nota" style="margin-top:10px">{L('Um toque abre a busca pronta, em japonês, na categoria de metal jigs.', 'One tap opens the ready-made search, in Japanese, in the metal jigs category.', 'ワンタップで各サイトのメタルジグカテゴリ検索結果が開きます。')}</p>
+        <summary id="gv-t3">{L('Mais lojas e redirecionadores de compra (Mercari, Rakuma, Buyee, ZenMarket...)', 'More shops and forwarding services (Mercari, Rakuma, Buyee, ZenMarket...)', '他のショップ（メルカリ・ラクマなど）')}</summary>
+        <p class="gv-nota" style="margin-top:10px">{L('A mesma busca, pronta, em outras lojas. Redirecionadores compram por você e enviam ao Brasil.', 'The same ready-made search on other sites. Forwarding services buy for you and ship abroad.', 'ワンタップで各サイトのメタルジグ検索結果が開きます。')}</p>
         <div class="gv-atalhos" id="gv-atalhos"></div>
       </details>
     </section>
@@ -171,6 +182,7 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
     <section class="gv-aviso" aria-labelledby="gv-aviso-t">
       <h2 id="gv-aviso-t">{L('Como funciona e o que você precisa saber', 'How it works and what you should know', 'ご利用にあたって')}</h2>
       <ul>
+        <li>{L('Comprar novo: a loja tem o estoque e o preço fixo. Usados e leilões: cada anúncio é uma peça única de outro vendedor, sem garantia de loja, e o preço pode subir até o fim do leilão.', 'New: the shop holds the stock at a fixed price. Used and auctions: each listing is a one-off item from another seller, with no shop warranty, and the price can rise until the auction ends.', '新品はショップの在庫・定額です。中古・オークションは個人等の一点物で、ショップ保証はなく、オークションは終了まで価格が上がることがあります。')}</li>
         <li>{L('O Jigpedia não vende jigs e não recebe comissão por compras. Os anúncios são de terceiros e abrem no site do vendedor.', 'Jigpedia does not sell jigs and earns no commission on purchases. Listings belong to third parties and open on the seller site.', 'Jigpediaは商品の販売や仲介を行っておらず、アフィリエイト報酬も受け取っていません。各出品は外部の販売元サイトで開きます。')}</li>
         <li>{L('Fotos, títulos e preços vêm dos sites de origem e podem mudar ou sumir a qualquer momento. Confira o anúncio antes de comprar.', 'Photos, titles and prices come from the source sites and can change or disappear at any time. Check the listing before you buy.', '写真・タイトル・価格は元サイトの情報です。在庫や価格は随時変動するため、購入前に必ず販売ページでご確認ください。')}</li>
         {!ja && <li>{L('Preço em reais é uma estimativa pelo câmbio de referência e não inclui frete internacional, impostos nem taxas do redirecionador.', 'The price in USD is an estimate at the reference rate and does not include international shipping, taxes or forwarding fees.', '')}</li>}
@@ -190,25 +202,28 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
     const elSelFab = $('gv-sel-fab'), elMarcas = $('gv-marcas'), elSelModelo = $('gv-sel-modelo'), elSelPeso = $('gv-sel-peso'), elExtra = $('gv-extra'),
       elSelVenda = $('gv-sel-venda'), elMin = $('gv-min-yen'), elMax = $('gv-max-yen'), elSpam = $('gv-sem-spam'), elOrdem = $('gv-sel-ordem'),
       elQuery = $('gv-query-jp'), elAtalhos = $('gv-atalhos'), elGrade = $('gv-grade'), elEstado = $('gv-estado'), elTitulo = $('gv-res-titulo'),
-      elSub = $('gv-res-sub'), elCambio = $('gv-cambio'), elHora = $('gv-hora'), elBtn = $('gv-btn-buscar'), elForm = $('gv-form');
+      elSub = $('gv-res-sub'), elQueryNovo = $('gv-query-novo'), elLojasNovas = $('gv-lojas-novas'), elDicaNovo = $('gv-dica-novo'), elDicaUsado = $('gv-dica-usado'), elControles = $('gv-controles'), elCambio = $('gv-cambio'), elHora = $('gv-hora'), elBtn = $('gv-btn-buscar'), elForm = $('gv-form');
     const PESOS = ['20g', '30g', '40g', '60g', '80g', '100g', '120g', '150g', '180g', '200g', '250g', '300g'];
     const fmt = (s, v = {}) => Object.keys(v).reduce((t, k) => t.split('{' + k + '}').join(v[k]), s);
-    let estado = { fabId: marcas[0]?.id || '', modeloSlug: '', peso: '', extra: '', modo: 'lotes', venda: 'todos', minYen: '', maxYen: '', semSpam: true, ordem: 'padrao', fonte: 'todas' };
+    // nada vem escolhido: a pessoa começa do zero (escolheu fica verdadeiro ao tocar numa marca, em "Qualquer marca" ou ao abrir um link com ?fab=)
+    let escolheu = false;
+    let estado = { fabId: '', modeloSlug: '', peso: '', extra: '', modo: 'todos', venda: 'todos', minYen: '', maxYen: '', semSpam: true, ordem: 'padrao', fonte: 'todas' };
     let ultimo = { itens: [], cambioJpyBrl: 0.035, removidosSpam: 0 };
     let req = 0, buscou = false;
 
     function lerUrl() {
       const sp = new URLSearchParams(location.search);
-      for (const [k, c] of [['fab', 'fabId'], ['modelo', 'modeloSlug'], ['peso', 'peso'], ['extra', 'extra'], ['modo', 'modo'], ['venda', 'venda'], ['minYen', 'minYen'], ['maxYen', 'maxYen']]) if (sp.has(k)) estado[c] = sp.get(k) || (k === 'modo' ? 'lotes' : k === 'venda' ? 'todos' : '');
+      for (const [k, c] of [['fab', 'fabId'], ['modelo', 'modeloSlug'], ['peso', 'peso'], ['extra', 'extra'], ['modo', 'modo'], ['venda', 'venda'], ['minYen', 'minYen'], ['maxYen', 'maxYen']]) if (sp.has(k)) estado[c] = sp.get(k) || (k === 'modo' ? 'todos' : k === 'venda' ? 'todos' : '');
+      if (sp.has('fab')) { escolheu = true; if (estado.fabId === 'todas') estado.fabId = ''; }
       return sp.get('q') === '1';
     }
     function gravarUrl(comBusca) {
       const sp = new URLSearchParams();
-      if (estado.fabId) sp.set('fab', estado.fabId);
+      if (estado.fabId) sp.set('fab', estado.fabId); else if (escolheu) sp.set('fab', 'todas');
       if (estado.modeloSlug) sp.set('modelo', estado.modeloSlug);
       if (estado.peso) sp.set('peso', estado.peso);
       if (estado.extra) sp.set('extra', estado.extra);
-      if (estado.modo !== 'lotes') sp.set('modo', estado.modo);
+      if (estado.modo !== 'todos') sp.set('modo', estado.modo);
       if (estado.venda !== 'todos') sp.set('venda', estado.venda);
       if (estado.minYen) sp.set('minYen', estado.minYen);
       if (estado.maxYen) sp.set('maxYen', estado.maxYen);
@@ -222,7 +237,7 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
     function popularModelos(manter) {
       const f = fabAtual(), antigo = manter ? estado.modeloSlug : '', pesoAntigo = manter ? estado.peso : '';
       elSelModelo.innerHTML = `<option value="">${T.todosModelos}</option>`;
-      for (const m of (f?.models || [])) { const o = document.createElement('option'); o.value = m.slug; o.textContent = m.nameJa ? `${m.name} (${m.nameJa})` : m.name; if (m.slug === antigo) o.selected = true; elSelModelo.appendChild(o); }
+      for (const m of (f?.models || [])) { const o = document.createElement('option'); o.value = m.slug; o.textContent = m.nameJa && m.nameJa.toLowerCase() !== m.name.toLowerCase() ? `${m.name} (${m.nameJa})` : m.name; if (m.slug === antigo) o.selected = true; elSelModelo.appendChild(o); }
       estado.modeloSlug = elSelModelo.value; popularPesos(pesoAntigo);
     }
     function popularPesos(preferido = '') {
@@ -238,11 +253,23 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
       const f = fabAtual(), m = modeloAtual();
       const base = [marcaTxt(f), modeloTxt(m, f), estado.peso, estado.extra].filter(Boolean);
       const comJig = [...base]; if (!comJig.some(p => p.includes('ジグ'))) comJig.push('メタルジグ');
+      const termoLoja = comJig.join(' ').trim(); // compra nova: o termo do jig, sem lote nem TG
       if (estado.modo === 'tg' && !comJig.some(p => /tg|タングステン/i.test(p))) comJig.push('TG');
       const completa = [...comJig, estado.modo === 'lotes' ? 'まとめ売り セット' : ''].filter(Boolean).join(' ').trim();
       const curta = [...base, estado.modo === 'lotes' ? 'セット' : '', estado.modo === 'tg' ? 'TG' : ''].filter(Boolean).join(' ').trim() || 'メタルジグ';
       elQuery.textContent = completa;
+      elQueryNovo.textContent = escolheu ? termoLoja : '—';
       const e = encodeURIComponent, menor = estado.modo === 'menor';
+      const lojasNovas = [
+        ['Rakuten', `https://search.rakuten.co.jp/search/mall/${e(termoLoja)}/201916/`],
+        ['Amazon JP', `https://www.amazon.co.jp/s?k=${e(termoLoja)}&i=sporting`],
+        ['Yahoo! Shopping', `https://shopping.yahoo.co.jp/search?p=${e(termoLoja)}&cid=38074`],
+      ];
+      elLojasNovas.innerHTML = lojasNovas.map(([n, url]) => escolheu
+        ? `<a class="btn gv-loja" href="${url}" target="_blank" rel="noopener noreferrer">${n} ↗</a>`
+        : `<span class="btn gv-loja off" aria-disabled="true">${n}</span>`).join('');
+      elDicaNovo.hidden = escolheu; elDicaUsado.hidden = escolheu;
+      if (!escolheu) { elAtalhos.innerHTML = ''; return; }
       const ya = (() => { const u = new URL('https://auctions.yahoo.co.jp/search/search'); u.searchParams.set('auccat', '2084005229'); if (base.length) u.searchParams.set('va', base.join(' '));
         if (estado.modo === 'lotes') u.searchParams.set('vo', 'まとめ売り セット 引退');
         if (menor) { u.searchParams.set('s1', 'cbids'); u.searchParams.set('o1', 'a'); u.searchParams.set('aucminprice', estado.minYen || '200'); }
@@ -251,11 +278,8 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
         ['Mercari JP', g.usados, `https://jp.mercari.com/search?keyword=${e(completa)}&category_id=2992&status=on_sale${menor ? '&sort=price&order=asc' : '&sort=created_time&order=desc'}`],
         ['Yahoo! Auctions', g.leiloes, ya],
         ['Yahoo!フリマ', g.freteJp, `https://paypayfleamarket.yahoo.co.jp/search/${e(completa)}?categoryIds=48453&open=1${menor ? '&sort=price&order=asc' : ''}`],
-        ['Rakuten 楽天市場', g.novos, `https://search.rakuten.co.jp/search/mall/${e(completa)}/201916/${menor ? '?s=2' : ''}`],
-        ['Yahoo! Shopping', g.novos2, `https://shopping.yahoo.co.jp/search?p=${e(completa)}&cid=38074${menor ? '&X=2' : ''}`],
         ['Rakuma ラクマ', g.flea, `https://fril.jp/s?query=${e(completa)}&category_id=952&transaction=selling${menor ? '&sort=sell_price&order=asc' : ''}`],
         ['Tackle Berry', g.rank, `https://b-net.tackleberry.co.jp/products/list?category_id=1305&name=${e(curta)}&orderby=${menor ? '5' : '4'}`],
-        ['Amazon.co.jp', g.novos2, `https://www.amazon.co.jp/s?k=${e(completa)}&i=sporting${menor ? '&s=price-asc-rank' : ''}`],
         ['Casting Online', g.loja, `https://store.castingnet.jp/shop/goods/search.aspx?search=x&keyword=${e(curta)}`],
         ...(T.ja ? [] : [
           ['Buyee', g.proxy, `https://buyee.jp/item/search/query/${e(curta)}/category/2084005229?translationType=1`],
@@ -278,6 +302,7 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
       let lista = [...(ultimo.itens || [])];
       if (estado.fonte !== 'todas') lista = lista.filter(i => i.source === estado.fonte);
       const o = estado.ordem;
+      if (o === 'padrao' && estado.modo === 'todos') lista.sort((a, b) => (a.unitPriceYen || a.priceYen) - (b.unitPriceYen || b.priceYen));
       if (o === 'unidade') lista.sort((a, b) => (a.unitPriceYen || a.priceYen) - (b.unitPriceYen || b.priceYen));
       else if (o === 'menor') lista.sort((a, b) => a.priceYen - b.priceYen);
       else if (o === 'maior-lote') lista.sort((a, b) => (b.lotCount || 1) - (a.lotCount || 1) || a.priceYen - b.priceYen);
@@ -313,6 +338,7 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
     }
 
     async function buscar() {
+      if (!escolheu) return;
       const minha = ++req; buscou = true; gravarUrl(true); atalhos();
       const f = fabAtual(), m = modeloAtual(), sp = new URLSearchParams();
       if (f) { sp.set('marcaJa', f.nameJa || ''); sp.set('marcaEn', f.name || ''); } else sp.set('marcaJa', 'メタルジグ');
@@ -322,29 +348,30 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
       sp.set('modo', estado.modo); sp.set('venda', estado.venda); sp.set('semSpam', estado.semSpam ? '1' : '0');
       if (estado.minYen) sp.set('minYen', estado.minYen);
       if (estado.maxYen) sp.set('maxYen', estado.maxYen);
-      elBtn.disabled = true; elBtn.textContent = T.buscando; elTitulo.textContent = T.titBuscando; elGrade.innerHTML = '';
+      elBtn.disabled = true; elBtn.textContent = T.buscando; elTitulo.hidden = false; elTitulo.textContent = T.titBuscando; elGrade.innerHTML = '';
       elEstado.hidden = false; elEstado.innerHTML = `<p class="gv-loading"><span class="gv-spinner" aria-hidden="true"></span>${T.carregando}</p>`;
       try {
         const r = await fetch(`/api/garimpo?${sp.toString()}`), d = await r.json();
         if (minha !== req) return;
         if (!r.ok || d.erro) throw new Error(d.erro || `HTTP ${r.status}`);
-        ultimo = d;
+        ultimo = d; elControles.hidden = false;
         if (!T.ja && elCambio) elCambio.textContent = `¥100 ≈ ${(100 * taxaAtual(d)).toLocaleString(T.locale, { style: 'currency', currency: T.moeda })}`;
         if (!T.ja && elHora) elHora.textContent = `· ${T.atualizado} ${new Date().toLocaleTimeString(T.locale, { hour: '2-digit', minute: '2-digit' })}`;
         mostrar();
       } catch (err) {
         if (minha !== req) return;
         elEstado.hidden = false; elEstado.innerHTML = `<strong>${T.falhaTit}</strong><p>${T.falhaDica}</p>`; elTitulo.textContent = T.titFalha;
-      } finally { if (minha === req) { elBtn.disabled = false; elBtn.textContent = T.buscar; } }
+      } finally { if (minha === req) { elBtn.disabled = !escolheu; elBtn.textContent = T.buscar; } }
     }
 
     const modal = $('gv-modal'), btnModal = $('gv-abrir-modal'), btnFechar = $('gv-fechar-modal'), modalQ = $('gv-modal-q'), modalLista = $('gv-modal-lista'), outraLbl = $('gv-outra-label');
     const outraLblDefault = outraLbl?.textContent || '';
     function sincronizar() {
       elSelFab.value = estado.fabId;
+      elBtn.disabled = !escolheu;
       let noGrid = false;
       elMarcas.querySelectorAll('.gv-marca').forEach(b => {
-        const on = b.getAttribute('data-fab') === estado.fabId;
+        const on = escolheu && b.getAttribute('data-fab') === estado.fabId;
         if (on) noGrid = true;
         b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.classList.toggle('ativo', on);
       });
@@ -358,8 +385,8 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
       elSelVenda.value = estado.venda; elExtra.value = estado.extra; elMin.value = estado.minYen; elMax.value = estado.maxYen; elSpam.checked = estado.semSpam; elOrdem.value = estado.ordem;
     }
     const mudou = () => { sincronizar(); atalhos(); };
-    elMarcas.addEventListener('click', ev => { const b = ev.target.closest('.gv-marca'); if (!b) return; estado.fabId = b.getAttribute('data-fab') || ''; estado.modeloSlug = ''; estado.peso = ''; popularModelos(false); mudou(); });
-    elSelFab.addEventListener('change', () => { estado.fabId = elSelFab.value; estado.modeloSlug = ''; estado.peso = ''; popularModelos(false); mudou(); });
+    elMarcas.addEventListener('click', ev => { const b = ev.target.closest('.gv-marca'); if (!b) return; escolheu = true; estado.fabId = b.getAttribute('data-fab') || ''; estado.modeloSlug = ''; estado.peso = ''; popularModelos(false); mudou(); });
+    elSelFab.addEventListener('change', () => { escolheu = true; estado.fabId = elSelFab.value; estado.modeloSlug = ''; estado.peso = ''; popularModelos(false); mudou(); });
     btnModal?.addEventListener('click', () => { modal?.showModal(); if (modalQ) { modalQ.value = ''; modalLista?.querySelectorAll('.gv-modal-item').forEach(x => x.hidden = false); modalQ.focus(); } });
     btnFechar?.addEventListener('click', () => modal?.close());
     modal?.addEventListener('click', ev => { if (ev.target === modal) modal.close(); });
@@ -369,14 +396,14 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
     });
     modalLista?.addEventListener('click', ev => {
       const b = ev.target.closest('.gv-modal-item'); if (!b) return;
-      estado.fabId = b.getAttribute('data-fab') || ''; estado.modeloSlug = ''; estado.peso = '';
+      escolheu = true; estado.fabId = b.getAttribute('data-fab') || ''; estado.modeloSlug = ''; estado.peso = '';
       popularModelos(false); mudou(); modal?.close();
     });
     elSelModelo.addEventListener('change', () => { estado.modeloSlug = elSelModelo.value; popularPesos(''); atalhos(); });
     elSelPeso.addEventListener('change', () => { estado.peso = elSelPeso.value; atalhos(); });
     elSelVenda.addEventListener('change', () => { estado.venda = elSelVenda.value; });
     elSpam.addEventListener('change', () => { estado.semSpam = elSpam.checked; });
-    document.querySelectorAll('#gv-modos button').forEach(b => b.addEventListener('click', () => { estado.modo = b.getAttribute('data-modo') || 'lotes'; mudou(); }));
+    document.querySelectorAll('#gv-modos button').forEach(b => b.addEventListener('click', () => { estado.modo = b.getAttribute('data-modo') || 'todos'; mudou(); }));
     elOrdem.addEventListener('change', () => { estado.ordem = elOrdem.value; if (buscou) mostrar(); });
     document.querySelectorAll('[data-fonte]').forEach(b => b.addEventListener('click', () => { estado.fonte = b.getAttribute('data-fonte') || 'todas'; if (buscou) mostrar(); }));
     for (const el of [elExtra, elMin, elMax]) el.addEventListener('input', () => { estado.extra = elExtra.value.trim(); estado.minYen = elMin.value.trim(); estado.maxYen = elMax.value.trim(); atalhos(); });
@@ -455,4 +482,19 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: titulo
 .gv-avancado[open] summary::after,.gv-outras-lojas[open] summary::after{content:"▴"}
 @media (min-width:860px){.gv-campos{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:560px){.gv-buscar{justify-self:stretch}.gv-campos{grid-template-columns:1fr 1fr}.gv-campos-top .gv-campo-btn{grid-column:1/-1}.gv-campos-top .gv-campo-btn span{display:none}.gv-avancado .gv-campo:first-child{grid-column:1/-1}}
+
+/* ---- Página reorganizada: passos 1 e 2, bloco "Comprar novo" e bloco "Usados e leilões" ---- */
+.gv>section.gv-bloco{padding:var(--e5);background:var(--white);border:1px solid var(--line);border-left:5px solid var(--ai);border-radius:var(--r-lg);box-shadow:var(--sombra-cartao)}
+.gv>section.gv-usado{border-left-color:var(--shu)}
+.gv-bloco .sec-head{margin-bottom:var(--e3)}
+.gv-lojas-novas{display:flex;flex-wrap:wrap;gap:var(--e2);margin-top:var(--e3)}
+.gv-loja{min-height:var(--alvo,44px);padding:0 20px}
+.gv-loja.off{background:var(--paper-2);color:var(--muted);cursor:not-allowed;box-shadow:none}
+.gv-dica{margin:var(--e3) 0 0;font-size:13px;color:var(--muted)}
+.gv-usado .gv-form{margin-top:var(--e3)}
+.gv-res-tit{margin:var(--e5) 0 var(--e2);font-size:18px;color:var(--ink)}
+.gv-modos,.gv-fontes{flex-wrap:wrap;overflow:visible}
+.gv .gv-passo2 .gv-campos{grid-template-columns:1fr}
+@media (min-width:560px){.gv .gv-passo2 .gv-campos{grid-template-columns:repeat(2,minmax(0,1fr));max-width:620px}}
+@media (max-width:560px){.gv>section.gv-bloco{padding:var(--e4)}}
 </style>

@@ -1959,3 +1959,16 @@ header.top .g-btn .novo{display:none} /* no menu do desktop o selo não cabe; el
 @media (min-width:861px) and (max-width:1000px){nav.main>.cta-venda+.search{min-width:70px}nav.main:has(>.cta-venda) .g-btn{padding-inline:5px;font-size:13.5px}}
 @media (min-width:861px) and (max-width:940px){nav.main>.cta-venda+.search{display:none}}
 .eco-btns .btn:not(.ghost) .novo{background:#fff;color:var(--shu)}
+
+/* ---- Ficha do jig: "Comprar no Japão" (3 lojas com a busca pronta) e botão nos favoritos ---- */
+.jp-compra{margin-top:20px;padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:var(--r-md)}
+.jp-compra h3{font-size:16px;margin:0 0 6px;color:var(--ink)}
+.jp-termo{margin:0 0 12px;font-size:13px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}
+.jp-termo b{color:var(--ink);font-weight:700}
+.jp-lojas{display:flex;flex-wrap:wrap;gap:8px}
+.jp-lojas .btn{min-height:40px;padding:0 14px;font-size:13.5px}
+.jp-usados{display:inline-block;margin-top:12px;font-size:14px;font-weight:700;color:var(--shu)}
+.jp-usados:hover{text-decoration:underline}
+.fv-item{display:flex;flex-direction:column;gap:8px;min-width:0}
+.fv-item .btn-venda-discreto{justify-content:center;padding-right:12px;white-space:nowrap}
+@media (max-width:560px){.jp-lojas .btn{flex:1 1 auto}}

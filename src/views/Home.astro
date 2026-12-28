@@ -284,11 +284,13 @@ const descHome = lang === 'pt'
             <span class="eco-rot">{lang === 'ja' ? t('Cores de jig') : t('Aprenda')}</span>
             <b>{lang === 'ja' ? t('Conheça cada cor') : t('Para entender os jigs')}</b>
             <p>{lang === 'ja' ? t('Cada quadro mostra a cor em jigs reais de três marcas. Toque para ver todos os jigs dessa cor.') : `${t('Guias, glossário e aulas')} · ${t('Cores de jig')} (${nTermosCor})`}</p>
+            <span class="eco-go" aria-hidden="true">→</span>
           </a>
           <a class="eco-card" href={rota(lang, '/videos/')}>
             <span class="eco-rot">{t('Vídeos')}</span>
             <b>{t('Metal jig em ação')}</b>
             <p>{t('{n} vídeos', { n: nVideos })} · {t('Vídeos para cada modelo')}</p>
+            <span class="eco-go" aria-hidden="true">→</span>
           </a>
         </div>
       </div>
